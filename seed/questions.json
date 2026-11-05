@@ -1,0 +1,3605 @@
+[
+ {
+  "answer": 0,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "PQ + P'QR",
+   "PQ + P'QS",
+   "P'QR + QS",
+   "PQ + QR + S"
+  ],
+  "question": "The minimal sum-of-products form of the Boolean function F(P, Q, R, S) = PQ + P'QR + P'QRS is",
+  "solution": "The term P'QRS is absorbed by P'QR, since P'QR + P'QRS = P'QR(1 + S) = P'QR. The remaining two terms PQ and P'QR share no common factor that allows further reduction, so the minimal form is PQ + P'QR.",
+  "source": "GATE CS 2014",
+  "subject": "Digital Logic",
+  "topic": "Boolean Algebra and Minimization",
+  "type": "MCQ",
+  "year": 2014
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "AB + CD",
+   "BD + B'D'",
+   "AD + A'D'",
+   "AC + B'D"
+  ],
+  "question": "A Boolean function F(A, B, C, D) is given by the sum of minterms m(0, 2, 5, 7, 8, 10, 13, 15). Its minimal sum-of-products expression is",
+  "solution": "In every listed minterm, B and D have the same value: both are 0 for minterms 0, 2, 8, 10 and both are 1 for minterms 5, 7, 13, 15, independent of A and C. So on a K-map the eight minterms form two groups of four, giving F = BD + B'D', the XNOR of B and D.",
+  "source": "GATE CS 2016",
+  "subject": "Digital Logic",
+  "topic": "Boolean Algebra and Minimization",
+  "type": "MCQ",
+  "year": 2016
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": [
+   "A'B' + CD",
+   "(A' + B')(C + D')",
+   "(A + B)(C' + D)",
+   "A'B' + CD'"
+  ],
+  "question": "The complement of the Boolean function F = AB + C'D is",
+  "solution": "By De Morgan's law, (AB + C'D)' = (AB)' (C'D)' = (A' + B')(C + D'). A sum becomes a product of the complemented terms, and each product becomes a sum of complemented literals.",
+  "source": "GATE CS 2015",
+  "subject": "Digital Logic",
+  "topic": "Boolean Algebra and Minimization",
+  "type": "MCQ",
+  "year": 2015
+ },
+ {
+  "answer": 19.2,
+  "difficulty": 3,
+  "exam": "GATE-CS",
+  "options": null,
+  "question": "A half adder is implemented with one XOR gate and one AND gate. A full adder is implemented with two half adders and one OR gate. The propagation delay of an XOR gate is twice that of an AND or OR gate, and the propagation delay of an AND or OR gate is 1.2 microseconds. A 4-bit ripple-carry binary adder is implemented by using four full adders. The total propagation time of this 4-bit binary adder, in microseconds, is",
+  "solution": "The XOR delay is 2 x 1.2 = 2.4 microseconds. The carry path of one full adder passes through an XOR, an AND and an OR gate, taking 2.4 + 1.2 + 1.2 = 4.8 microseconds. In a ripple-carry adder the carry must propagate through all 4 stages, so the total time is 4 x 4.8 = 19.2 microseconds.",
+  "source": "GATE CS 2015",
+  "subject": "Digital Logic",
+  "topic": "Combinational and Sequential Circuits",
+  "type": "NAT",
+  "year": 2015
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": [
+   "7",
+   "8",
+   "16",
+   "256"
+  ],
+  "question": "The minimum number of flip-flops required to design a binary counter that counts up to 255, i.e. a MOD-256 counter, is",
+  "solution": "A counter built from n flip-flops has at most 2^n distinct states. For 256 states we need 2^n >= 256, so n = 8 flip-flops are necessary and sufficient.",
+  "source": "GATE CS 2017",
+  "subject": "Digital Logic",
+  "topic": "Combinational and Sequential Circuits",
+  "type": "MCQ",
+  "year": 2017
+ },
+ {
+  "answer": 0,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "A XOR B XOR C, the odd-parity function",
+   "ABC + A'B'C'",
+   "A + B + C",
+   "A'B'C' + ABC'"
+  ],
+  "question": "An 8-to-1 multiplexer has select lines A, B and C, with A as the most significant bit. Its data inputs I0 to I7 are set to 0, 1, 1, 0, 1, 0, 0, 1 respectively, corresponding to minterms 0 to 7. The output of the multiplexer is",
+  "solution": "The data input is 1 exactly for minterms 1, 2, 4 and 7, so the output is the sum of minterms m(1, 2, 4, 7). These are precisely the input combinations with an odd number of 1's, which is the function A XOR B XOR C.",
+  "source": "GATE CS 2018",
+  "subject": "Digital Logic",
+  "topic": "Combinational and Sequential Circuits",
+  "type": "MCQ",
+  "year": 2018
+ },
+ {
+  "answer": 0,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": [
+   "136251",
+   "136521",
+   "571247",
+   "154251"
+  ],
+  "question": "The representation of the value of a 16-bit unsigned integer X in the hexadecimal number system is BCA9. The representation of the value of X in the octal number system is",
+  "solution": "BCA9 in binary is 1011 1100 1010 1001. Grouping these bits in threes from the right gives 1 011 110 010 101 001, i.e. the octal digits 1, 3, 6, 2, 5, 1. Hence X is 136251 in octal.",
+  "source": "GATE CS 2017",
+  "subject": "Digital Logic",
+  "topic": "Number Systems and Codes",
+  "type": "MCQ",
+  "year": 2017
+ },
+ {
+  "answer": 0,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": [
+   "-2^(n-1) to 2^(n-1) - 1",
+   "-2^(n-1) - 1 to 2^(n-1)",
+   "0 to 2^n - 1",
+   "-2^n to 2^n - 1"
+  ],
+  "question": "The range of integers that can be represented by an n-bit 2's complement number system is",
+  "solution": "In n-bit 2's complement, the most negative value is 100...0, which equals -2^(n-1), and the most positive value is 011...1, which equals 2^(n-1) - 1. The range is asymmetric because there is one extra negative value.",
+  "source": "GATE CS 2014",
+  "subject": "Digital Logic",
+  "topic": "Number Systems and Codes",
+  "type": "MCQ",
+  "year": 2014
+ },
+ {
+  "answer": 0,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": [
+   "The set of all strings containing at least two 0's",
+   "The set of all strings containing exactly two 0's",
+   "The set of all strings containing at most two 0's",
+   "The set of all strings containing at least two 1's"
+  ],
+  "question": "Which one of the following languages over the alphabet {0, 1} is described by the regular expression (0+1)*0(0+1)*0(0+1)*?",
+  "solution": "The expression forces two distinguished occurrences of 0, with arbitrary strings (the (0+1)* parts) before, between and after them. So a string matches exactly when it contains two or more 0's, i.e. at least two 0's.",
+  "source": "GATE CS 2019",
+  "subject": "Theory of Computation",
+  "topic": "Regular Languages and Finite Automata",
+  "type": "MCQ",
+  "year": 2019
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "2",
+   "4",
+   "5",
+   "6"
+  ],
+  "question": "The minimum number of states required in a DFA over the alphabet {0, 1} that accepts all strings having an even number of 0's and an even number of 1's is",
+  "solution": "The automaton must track the parity of the count of 0's and the parity of the count of 1's independently. That gives 2 x 2 = 4 combinations, and all four are reachable and distinguishable, so the minimal DFA has 4 states, with the (even, even) state as the only accepting state.",
+  "source": "GATE CS 2016",
+  "subject": "Theory of Computation",
+  "topic": "Regular Languages and Finite Automata",
+  "type": "MCQ",
+  "year": 2016
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": [
+   "{0^n 1^m | n, m >= 0}",
+   "{0^n 1^n | n >= 0}",
+   "The set of all strings of even length",
+   "{0^n | n is odd}"
+  ],
+  "question": "Which one of the following languages over the alphabet {0, 1} is NOT regular?",
+  "solution": "The language {0^n 1^n} requires the machine to remember an unbounded count of 0's in order to match the 1's, which a finite automaton cannot do; the pumping lemma for regular languages confirms it is not regular. The other three languages need only finite memory and are regular.",
+  "source": "GATE CS 2017",
+  "subject": "Theory of Computation",
+  "topic": "Regular Languages and Finite Automata",
+  "type": "MCQ",
+  "year": 2017
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "Context-free languages are closed under intersection",
+   "Context-free languages are closed under union",
+   "Context-free languages are closed under complementation",
+   "The intersection of two context-free languages is always context-free"
+  ],
+  "question": "Which one of the following statements is TRUE about context-free languages?",
+  "solution": "Given grammars for two CFLs with disjoint non-terminals, a new start symbol with productions to both start symbols generates their union, so CFLs are closed under union. They are not closed under intersection or complementation, as shown by classic counterexamples such as {a^n b^n c^m} intersect {a^m b^n c^n}.",
+  "source": "GATE CS 2015",
+  "subject": "Theory of Computation",
+  "topic": "Context-Free Languages and PDA",
+  "type": "MCQ",
+  "year": 2015
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": [
+   "{a^n b^n c^n | n >= 1}",
+   "{a^n b^n | n >= 1}",
+   "{ww | w in {a, b}*}",
+   "{a^n b^n c^n d^n | n >= 1}"
+  ],
+  "question": "Which one of the following languages is a context-free language?",
+  "solution": "A PDA can push one symbol for each a and pop one for each b, accepting {a^n b^n} exactly when the counts match, so it is context-free (generated by S -> aSb | ab). The other languages require matching three blocks or copying a string, which a single stack cannot do.",
+  "source": "GATE CS 2018",
+  "subject": "Theory of Computation",
+  "topic": "Context-Free Languages and PDA",
+  "type": "MCQ",
+  "year": 2018
+ },
+ {
+  "answer": 2,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "{a^n b^n | n >= 0}",
+   "{a^i b^j | i, j >= 0 and i < j}",
+   "{ww | w in {a, b}*}",
+   "{a^n b^m | n, m >= 0}"
+  ],
+  "question": "Which one of the following languages is NOT a context-free language?",
+  "solution": "The language {ww} requires verifying that the second half of the string is an exact copy of the first half. A PDA's stack can reverse a string but cannot reproduce it in the same order while also locating the midpoint, and the pumping lemma for CFLs shows {ww} is not context-free. The other three languages all have simple CFGs or PDAs.",
+  "source": "GATE CS 2020",
+  "subject": "Theory of Computation",
+  "topic": "Context-Free Languages and PDA",
+  "type": "MCQ",
+  "year": 2020
+ },
+ {
+  "answer": 2,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": [
+   "Deciding whether two given DFAs are equivalent",
+   "Deciding whether a given DFA accepts the empty string",
+   "Deciding whether a given Turing machine halts on a given input",
+   "Deciding whether a given string belongs to the language of a given context-free grammar"
+  ],
+  "question": "Which one of the following problems is undecidable?",
+  "solution": "The halting problem is undecidable: Turing proved no algorithm can decide, for every machine and input, whether the machine halts. DFA equivalence and DFA emptiness are decidable by standard automata algorithms, and CFG membership is decidable, e.g. by the CYK algorithm.",
+  "source": "GATE CS 2014",
+  "subject": "Theory of Computation",
+  "topic": "Turing Machines and Computability",
+  "type": "MCQ",
+  "year": 2014
+ },
+ {
+  "answer": 0,
+  "difficulty": 3,
+  "exam": "GATE-CS",
+  "options": [
+   "A language is recursive if and only if it and its complement are both recursively enumerable",
+   "Every recursively enumerable language is recursive",
+   "The complement of a recursive language need not be recursive",
+   "Every regular language is recursively enumerable but not recursive"
+  ],
+  "question": "Which one of the following statements is TRUE about recursive and recursively enumerable languages?",
+  "solution": "If both L and its complement are recursively enumerable, running the two recognizers in parallel always lets one of them accept, giving a decider for L; the converse is immediate since a decider also recognizes both L and its complement. Hence L is recursive exactly when both L and its complement are RE, while an RE language such as the halting language is not recursive.",
+  "source": "GATE CS 2016",
+  "subject": "Theory of Computation",
+  "topic": "Turing Machines and Computability",
+  "type": "MCQ",
+  "year": 2016
+ },
+ {
+  "answer": 2,
+  "difficulty": 3,
+  "exam": "GATE-CS",
+  "options": [
+   "Decidable, using the CYK algorithm",
+   "Decidable, because the set of all palindromes is context-free",
+   "Undecidable, by Rice's theorem",
+   "Decidable, because M can simply be simulated on all palindromes one by one"
+  ],
+  "question": "Consider the problem: given a Turing machine M, decide whether the language accepted by M contains at least one palindrome. This problem is",
+  "solution": "Containing a palindrome is a property of the language L(M), not of the machine's description, and it is non-trivial: some Turing machines accept a language containing a palindrome and others accept one containing none. By Rice's theorem, every such non-trivial semantic property of RE languages is undecidable.",
+  "source": "GATE CS 2019",
+  "subject": "Theory of Computation",
+  "topic": "Turing Machines and Computability",
+  "type": "MCQ",
+  "year": 2019
+ },
+ {
+  "answer": 7,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": null,
+  "question": "Consider four processes P1, P2, P3 and P4 that arrive at time 0 with CPU burst times of 6, 8, 7 and 3 milliseconds respectively. If the processes are scheduled using non-preemptive Shortest Job First scheduling, the average waiting time, in milliseconds, is",
+  "solution": "SJF runs the processes in the order P4 (3), P1 (6), P3 (7), P2 (8). Their waiting times are 0, 3, 9 and 16 milliseconds respectively. The average waiting time is (0 + 3 + 9 + 16) / 4 = 28 / 4 = 7 milliseconds.",
+  "source": "GATE CS 2015",
+  "subject": "Operating Systems",
+  "topic": "Process Scheduling and Synchronization",
+  "type": "NAT",
+  "year": 2015
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "4 ms",
+   "5 ms",
+   "6 ms",
+   "8.33 ms"
+  ],
+  "question": "Three processes P1, P2 and P3 arrive at time 0 in that order, with CPU burst times of 5, 3 and 2 milliseconds respectively. They are scheduled using Round Robin scheduling with a time quantum of 2 milliseconds. The average waiting time of the processes is",
+  "solution": "The execution order is P1 (0-2), P2 (2-4), P3 (4-6, finishes), P1 (6-8), P2 (8-9, finishes), P1 (9-10, finishes). Completion times are P1 = 10, P2 = 9, P3 = 6, so waiting times are 10 - 5 = 5, 9 - 3 = 6 and 6 - 2 = 4. The average is (5 + 6 + 4) / 3 = 5 ms.",
+  "source": "GATE CS 2017",
+  "subject": "Operating Systems",
+  "topic": "Process Scheduling and Synchronization",
+  "type": "MCQ",
+  "year": 2017
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": [
+   "5",
+   "8",
+   "12",
+   "15"
+  ],
+  "question": "A counting semaphore S is initialized to 10. Five wait (P) operations and three signal (V) operations are then performed on S, and none of the wait operations causes a process to block. The final value of S is",
+  "solution": "Each wait operation decrements the semaphore and each signal operation increments it. Since no process blocks, the final value is simply 10 - 5 + 3 = 8.",
+  "source": "GATE CS 2016",
+  "subject": "Operating Systems",
+  "topic": "Process Scheduling and Synchronization",
+  "type": "MCQ",
+  "year": 2016
+ },
+ {
+  "answer": 3,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "n",
+   "n^2",
+   "Degree of multiprogramming",
+   "Independent of n"
+  ],
+  "question": "The maximum number of processes that can be in the Ready state for a computer system that has n CPUs is",
+  "solution": "The ready queue can hold any number of processes waiting for a CPU, regardless of how many CPUs the system has; adding CPUs only changes how many processes run simultaneously, not how many may be ready. Hence the maximum number of processes in the Ready state is independent of n.",
+  "source": "GATE CS 2017",
+  "subject": "Operating Systems",
+  "topic": "Process Scheduling and Synchronization",
+  "type": "MCQ",
+  "year": 2017
+ },
+ {
+  "answer": 196,
+  "difficulty": 3,
+  "exam": "GATE-CS",
+  "options": null,
+  "question": "A system uses the FIFO policy for page replacement. It has 4 page frames with no pages loaded to begin with. The system first accesses 100 distinct pages in some order and then accesses the same 100 pages in the reverse order. The number of page faults incurred by the system is",
+  "solution": "The first pass over 100 distinct pages causes 100 faults, leaving the last 4 pages accessed in the frames. In the reverse pass, those 4 pages are accessed first and hit, but every one of the remaining 96 pages has been evicted and faults, each evicting a page needed later. Total faults = 100 + 96 = 196.",
+  "source": "GATE CS 2020",
+  "subject": "Operating Systems",
+  "topic": "Memory Management and Virtual Memory",
+  "type": "NAT",
+  "year": 2020
+ },
+ {
+  "answer": 2,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "8",
+   "9",
+   "10",
+   "15"
+  ],
+  "question": "Consider the page reference string 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5 for a system with 3 initially empty page frames. The number of page faults using the Least Recently Used (LRU) page replacement policy is",
+  "solution": "Simulating LRU: references 1, 2, 3, 4, 1, 2, 5 all fault (7 faults), then 1 and 2 hit, and the final references 3, 4, 5 each fault, evicting the least recently used page each time. The total number of page faults is 7 + 3 = 10.",
+  "source": "GATE CS 2016",
+  "subject": "Operating Systems",
+  "topic": "Memory Management and Virtual Memory",
+  "type": "MCQ",
+  "year": 2016
+ },
+ {
+  "answer": 2,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "110",
+   "119",
+   "120",
+   "210"
+  ],
+  "question": "A system has a Translation Lookaside Buffer (TLB) with a hit ratio of 90%. The TLB access time is 10 ns and the main memory access time is 100 ns. On a TLB miss, one additional main memory access is needed to read the page table entry. The effective access time, in nanoseconds, is",
+  "solution": "On a TLB hit the cost is 10 + 100 = 110 ns. On a miss the cost is 10 + 100 (page table) + 100 (data) = 210 ns. Effective access time = 0.9 x 110 + 0.1 x 210 = 99 + 21 = 120 ns.",
+  "source": "GATE CS 2019",
+  "subject": "Operating Systems",
+  "topic": "Memory Management and Virtual Memory",
+  "type": "MCQ",
+  "year": 2019
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "P0, P1, P2",
+   "P1, P0, P2",
+   "P2, P1, P0",
+   "The system is in an unsafe state"
+  ],
+  "question": "A system has a single resource type with 12 instances. The current allocation and maximum needs are: P0 holds 5 and needs at most 10; P1 holds 2 and needs at most 4; P2 holds 2 and needs at most 9. Using the Banker's algorithm, which one of the following is a safe sequence?",
+  "solution": "Available instances = 12 - (5 + 2 + 2) = 3. Remaining needs are P0 = 5, P1 = 2, P2 = 7, so only P1 can run first; it releases 2, making 5 available, which lets P0 (need 5) run and release 5, after which P2 can run. The safe sequence is P1, P0, P2.",
+  "source": "GATE CS 2015",
+  "subject": "Operating Systems",
+  "topic": "Deadlock and File Systems",
+  "type": "MCQ",
+  "year": 2015
+ },
+ {
+  "answer": 0,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": [
+   "Deadlock can never occur",
+   "Deadlock will definitely occur",
+   "Deadlock occurs only when the processes run concurrently",
+   "Deadlock occurs only if a process holds 2 instances"
+  ],
+  "question": "A system has 3 processes sharing 4 instances of a resource type that can be reused. Each process needs a maximum of 2 instances of the resource. Which one of the following is TRUE about deadlock in this system?",
+  "solution": "In the worst case each of the 3 processes holds 1 instance, using 3 of the 4 instances. The remaining instance can satisfy one process's second request, letting it finish and release both its instances, after which the others can proceed. So a circular wait can never be sustained and deadlock can never occur.",
+  "source": "GATE CS 2018",
+  "subject": "Operating Systems",
+  "topic": "Deadlock and File Systems",
+  "type": "MCQ",
+  "year": 2018
+ },
+ {
+  "answer": 1,
+  "difficulty": 3,
+  "exam": "GATE-CS",
+  "options": [
+   "208 cylinders",
+   "236 cylinders",
+   "332 cylinders",
+   "640 cylinders"
+  ],
+  "question": "A disk drive has 200 cylinders, numbered 0 to 199. The drive is currently serving a request at cylinder 53. The queue of pending requests, in FIFO order, is 98, 183, 37, 122, 14, 124, 65, 67. Starting from the current head position, what is the total distance (in cylinders) that the disk arm moves to satisfy all the requests using the Shortest Seek Time First (SSTF) algorithm?",
+  "solution": "SSTF serves the requests in the order 65, 67, 37, 14, 98, 122, 124, 183, always picking the pending request nearest the current head position. The movements are 12 + 2 + 30 + 23 + 84 + 24 + 2 + 59 = 236 cylinders.",
+  "source": "GATE CS 2014",
+  "subject": "Operating Systems",
+  "topic": "Deadlock and File Systems",
+  "type": "MCQ",
+  "year": 2014
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "{E, F}",
+   "{E, F, H}",
+   "{E, F, H, K, L}",
+   "{E}"
+  ],
+  "question": "Consider a relation R = (E, F, G, H, I, J, K, L, M, N) with functional dependencies {E,F} -> {G}, {F} -> {I,J}, {E,H} -> {K,L}, {K} -> {M} and {L} -> {N}. What is the key for R?",
+  "solution": "Closure of {E,F,H} gives G from {E,F}, I and J from F, K and L from {E,H}, then M from K and N from L, so it covers all attributes. No proper subset covers all attributes, so {E,F,H} is the key.",
+  "subject": "DBMS",
+  "topic": "ER Model and Relational Algebra",
+  "type": "MCQ",
+  "year": 2015,
+  "source": "GATE CS 2015"
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "question": "An ER diagram has two entity sets Student and Course and a many-to-many relationship set Enrolls between them with a descriptive attribute Grade. What is the minimum number of tables required to represent this ER diagram in the relational model?",
+  "solution": "A many-to-many relationship cannot be merged into either entity table, so it needs its own table. One table each for Student and Course plus one for Enrolls gives 3 tables in total.",
+  "subject": "DBMS",
+  "topic": "ER Model and Relational Algebra",
+  "type": "MCQ",
+  "year": 2017,
+  "source": "GATE CS 2017"
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "6"
+  ],
+  "question": "Relation R(A, B) has tuples {(1, 2), (2, 3), (3, 4)} and relation S(B, C) has tuples {(2, 5), (3, 6), (5, 7)}. How many tuples are there in the natural join of R and S?",
+  "solution": "Natural join matches tuples on the common attribute B. Only B values 2 and 3 appear in both relations, giving the joined tuples (1, 2, 5) and (2, 3, 6), i.e. 2 tuples.",
+  "subject": "DBMS",
+  "topic": "ER Model and Relational Algebra",
+  "type": "MCQ",
+  "year": 2016,
+  "source": "GATE CS 2016"
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "X is a superkey",
+   "X is not a superkey, but Y is a prime attribute",
+   "X is not a superkey and Y is a non-prime attribute",
+   "Y is a superkey"
+  ],
+  "question": "A relation can be in 3NF but not in BCNF when there exists a non-trivial functional dependency X -> Y such that:",
+  "solution": "BCNF requires every determinant to be a superkey, so X not being a superkey violates BCNF. 3NF still permits the dependency when the right-hand side Y is a prime attribute, so such a relation is in 3NF but not BCNF.",
+  "subject": "DBMS",
+  "topic": "SQL and Normalization",
+  "type": "MCQ",
+  "year": 2015,
+  "source": "GATE CS 2015"
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "question": "Table Emp(Eid, Dept, Salary) has rows (1, CSE, 60000), (2, CSE, 40000), (3, ECE, 70000) and (4, CSE, 80000). What is the output of: SELECT COUNT(*) FROM Emp WHERE Dept = 'CSE' AND Salary > 50000;",
+  "solution": "Rows satisfying both conditions are Eid 1 (CSE, 60000) and Eid 4 (CSE, 80000). Row 2 fails the salary condition and row 3 is not in CSE, so COUNT(*) returns 2.",
+  "subject": "DBMS",
+  "topic": "SQL and Normalization",
+  "type": "MCQ",
+  "year": 2018,
+  "source": "GATE CS 2018"
+ },
+ {
+  "answer": 0,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "1NF",
+   "2NF",
+   "3NF",
+   "BCNF"
+  ],
+  "question": "Consider relation R(A, B, C, D) whose only candidate key is {A, B}. The functional dependency B -> C also holds in R. What is the highest normal form satisfied by R?",
+  "solution": "B is a proper part of the candidate key {A, B} and C is a non-prime attribute, so B -> C is a partial dependency. A partial dependency violates 2NF, so R is only in 1NF.",
+  "subject": "DBMS",
+  "topic": "SQL and Normalization",
+  "type": "MCQ",
+  "year": 2020,
+  "source": "GATE CS 2020"
+ },
+ {
+  "answer": 2,
+  "difficulty": 3,
+  "exam": "GATE-CS",
+  "options": [
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "question": "Consider a B+ tree in which each block is 512 bytes, each search key is 9 bytes and each block pointer is 6 bytes. What is the maximum order p of the B+ tree (p is the maximum number of block pointers in an internal node)?",
+  "solution": "An internal node with p pointers holds p - 1 keys, so p*6 + (p - 1)*9 <= 512, i.e. 15p <= 521, giving p <= 34.73. Hence the maximum order is 34.",
+  "subject": "DBMS",
+  "topic": "Transactions and Indexing",
+  "type": "MCQ",
+  "year": 2019,
+  "source": "GATE CS 2019"
+ },
+ {
+  "answer": 3,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "S is equivalent to the serial schedule T1, T2",
+   "S is equivalent to the serial schedule T2, T1",
+   "S is conflict serializable but not view serializable",
+   "S is not conflict serializable"
+  ],
+  "question": "Consider the schedule S: R1(A), R2(A), W1(A), W2(A), where Ri(A) and Wi(A) denote read and write of A by transaction Ti. Which of the following is true about S?",
+  "solution": "R1(A) before W2(A) gives the precedence edge T1 -> T2, while R2(A) before W1(A) gives T2 -> T1. The precedence graph therefore has a cycle, so S is not conflict serializable.",
+  "subject": "DBMS",
+  "topic": "Transactions and Indexing",
+  "type": "MCQ",
+  "year": 2017,
+  "source": "GATE CS 2017"
+ },
+ {
+  "answer": 0,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": [
+   "2PL ensures conflict serializability but does not guarantee freedom from deadlock",
+   "2PL guarantees freedom from deadlock",
+   "2PL does not ensure conflict serializability",
+   "Under 2PL, a transaction may release a lock and later acquire another lock"
+  ],
+  "question": "Which of the following statements about two-phase locking (2PL) is correct?",
+  "solution": "Two-phase locking guarantees conflict serializability because all lock acquisitions precede all lock releases. Transactions can still wait on each other's locks in a cycle, so deadlock is possible under 2PL.",
+  "subject": "DBMS",
+  "topic": "Transactions and Indexing",
+  "type": "MCQ",
+  "year": 2016,
+  "source": "GATE CS 2016"
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": [
+   "3 bits",
+   "4 bits",
+   "5 bits",
+   "8 bits"
+  ],
+  "question": "A CRC generator polynomial has degree 4 (for example, x^4 + x + 1). What is the maximum length of a burst error that this CRC is guaranteed to detect?",
+  "solution": "A CRC with a generator polynomial of degree r detects all burst errors of length r or less. With r = 4, all burst errors of length up to 4 bits are detected.",
+  "subject": "Computer Networks",
+  "topic": "Data Link and Network Layer",
+  "type": "MCQ",
+  "year": 2018,
+  "source": "GATE CS 2018"
+ },
+ {
+  "answer": 62,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": null,
+  "question": "A network uses the subnet address 192.168.1.0/26. How many usable host addresses are available in this subnet?",
+  "solution": "A /26 prefix leaves 32 - 26 = 6 host bits, giving 2^6 = 64 addresses. Excluding the network address and the broadcast address leaves 64 - 2 = 62 usable host addresses.",
+  "subject": "Computer Networks",
+  "topic": "Data Link and Network Layer",
+  "type": "NAT",
+  "year": 2019,
+  "source": "GATE CS 2019"
+ },
+ {
+  "answer": 1,
+  "difficulty": 3,
+  "exam": "GATE-CS",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "question": "An IPv4 packet of total length 4000 bytes (including a 20-byte header) arrives at a router and must be forwarded over a link with MTU 1500 bytes. IP headers are 20 bytes. Into how many fragments is the packet divided?",
+  "solution": "The data to be carried is 4000 - 20 = 3980 bytes. Each fragment can carry at most 1500 - 20 = 1480 bytes of data, so the number of fragments is ceil(3980 / 1480) = 3.",
+  "subject": "Computer Networks",
+  "topic": "Data Link and Network Layer",
+  "type": "MCQ",
+  "year": 2020,
+  "source": "GATE CS 2020"
+ },
+ {
+  "answer": 220,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": null,
+  "question": "A TCP host sends a data segment with sequence number 120 containing 100 bytes of data, and the segment is successfully transmitted. What is the sequence number used in the next data segment sent by this host?",
+  "solution": "In TCP, the sequence number counts bytes of data, not segments. After sending 100 bytes starting at 120, the next unsent byte is 120 + 100 = 220.",
+  "subject": "Computer Networks",
+  "topic": "Transport Layer and TCP",
+  "type": "NAT",
+  "year": 2018,
+  "source": "GATE CS 2018"
+ },
+ {
+  "answer": 2,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "4 MSS",
+   "6 MSS",
+   "8 MSS",
+   "16 MSS"
+  ],
+  "question": "A TCP connection starts in slow start with a congestion window of 1 MSS and no losses occur. What is the congestion window size, in MSS, after 3 round-trip times (RTTs)?",
+  "solution": "In slow start the congestion window doubles every RTT: 1 MSS initially, 2 after 1 RTT, 4 after 2 RTTs and 8 after 3 RTTs. Hence the window is 8 MSS.",
+  "subject": "Computer Networks",
+  "topic": "Transport Layer and TCP",
+  "type": "MCQ",
+  "year": 2020,
+  "source": "GATE CS 2020"
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "3",
+   "4",
+   "7",
+   "8"
+  ],
+  "question": "In a Selective Repeat sliding window protocol, 3 bits are used for sequence numbers. What is the maximum size of the sender window?",
+  "solution": "With m sequence-number bits there are 2^m sequence numbers, and for Selective Repeat the window size must be at most half of them to avoid ambiguity. So the maximum window size is 2^3 / 2 = 4.",
+  "subject": "Computer Networks",
+  "topic": "Transport Layer and TCP",
+  "type": "MCQ",
+  "year": 2016,
+  "source": "GATE CS 2016"
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": [
+   "TCP, port 25",
+   "UDP, port 53",
+   "TCP, port 80",
+   "UDP, port 67"
+  ],
+  "question": "Which transport layer protocol and port number are used by DNS for ordinary name-resolution queries?",
+  "solution": "DNS normally uses UDP on port 53 for queries and responses because it is fast and the messages are small. TCP on port 53 is used mainly for zone transfers and oversized responses; port 25 is SMTP, 80 is HTTP and 67 is DHCP.",
+  "subject": "Computer Networks",
+  "topic": "Application Layer and Addressing",
+  "type": "MCQ",
+  "year": 2014,
+  "source": "GATE CS 2014"
+ },
+ {
+  "answer": 2,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "1024",
+   "2048",
+   "4096",
+   "8192"
+  ],
+  "question": "How many addresses are there in a classless (CIDR) address block with prefix length /20?",
+  "solution": "A /20 prefix leaves 32 - 20 = 12 bits for addresses within the block. The block therefore contains 2^12 = 4096 addresses.",
+  "subject": "Computer Networks",
+  "topic": "Application Layer and Addressing",
+  "type": "MCQ",
+  "year": 2021,
+  "source": "GATE CS 2021"
+ },
+ {
+  "answer": 2,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": [
+   "O(n log n)",
+   "O(n)",
+   "O(n^2)",
+   "O(log n)"
+  ],
+  "question": "What is the worst-case time complexity of QuickSort when the pivot is always the smallest (or largest) element of the subarray being partitioned?",
+  "solution": "Each partition then splits the array into parts of size 0 and n - 1, giving the recurrence T(n) = T(n - 1) + O(n). This solves to O(n^2), as happens for already sorted input with a first-element pivot.",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Sorting, Searching and Hashing",
+  "type": "MCQ",
+  "year": 2014,
+  "source": "GATE CS 2014"
+ },
+ {
+  "answer": 3,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "question": "A hash table of size 10 uses the hash function h(k) = k mod 10 and linear probing to resolve collisions. The keys 12, 22, 42 and 32 are inserted in that order into an initially empty table. At which index is the key 32 stored?",
+  "solution": "Key 12 goes to index 2, key 22 collides and goes to index 3, and key 42 collides twice and goes to index 4. Key 32 hashes to 2 and probes 2, 3 and 4 before finding index 5 free.",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Sorting, Searching and Hashing",
+  "type": "MCQ",
+  "year": 2017,
+  "source": "GATE CS 2017"
+ },
+ {
+  "answer": 0,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "O(n)",
+   "O(n log n)",
+   "O(n^2)",
+   "O(log n)"
+  ],
+  "question": "What is the time complexity of building a binary heap (heapify) from an unsorted array of n elements?",
+  "solution": "Most nodes in a heap are near the leaves and sift down over only a small height. Summing the work over all levels gives a geometric series bounded by O(n), so build-heap takes linear time.",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Sorting, Searching and Hashing",
+  "type": "MCQ",
+  "year": 2019,
+  "source": "GATE CS 2019"
+ },
+ {
+  "answer": 2,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": [
+   "QuickSort",
+   "HeapSort",
+   "Merge Sort",
+   "Selection Sort"
+  ],
+  "question": "Which of the following standard sorting algorithms is stable?",
+  "solution": "Merge Sort preserves the relative order of equal elements because, during merging, the element from the left half is taken first when the two are equal. Standard QuickSort, HeapSort and Selection Sort are not stable.",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Sorting, Searching and Hashing",
+  "type": "MCQ",
+  "year": 2015,
+  "source": "GATE CS 2015"
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": [
+   "3",
+   "5",
+   "6",
+   "7"
+  ],
+  "question": "How many distinct binary search trees can be formed with 3 distinct keys?",
+  "solution": "The number of BSTs with n distinct keys is the nth Catalan number. For n = 3, C(3) = (1/4) * binom(6, 3) = 20 / 4 = 5.",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Trees, Graphs and Greedy Algorithms",
+  "type": "MCQ",
+  "year": 2016,
+  "source": "GATE CS 2016"
+ },
+ {
+  "answer": 12,
+  "difficulty": 3,
+  "exam": "GATE-CS",
+  "options": null,
+  "question": "What is the minimum number of nodes in an AVL tree of height 4, where the height of a tree containing a single node is defined to be 0?",
+  "solution": "The minimum node counts satisfy N(h) = N(h - 1) + N(h - 2) + 1 with N(0) = 1 and N(1) = 2. Thus N(2) = 4, N(3) = 7 and N(4) = 12.",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Trees, Graphs and Greedy Algorithms",
+  "type": "NAT",
+  "year": 2020,
+  "source": "GATE CS 2020"
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "10"
+  ],
+  "question": "An undirected weighted graph has vertices A, B, C, D and edges A-B (weight 1), B-C (weight 2), A-C (weight 4), C-D (weight 3), B-D (weight 5) and A-D (weight 10). What is the total weight of its minimum spanning tree?",
+  "solution": "Kruskal's algorithm picks the cheapest edges that form no cycle: A-B (1), B-C (2) and C-D (3). All four vertices are connected with total weight 1 + 2 + 3 = 6.",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Trees, Graphs and Greedy Algorithms",
+  "type": "MCQ",
+  "year": 2018,
+  "source": "GATE CS 2018"
+ },
+ {
+  "answer": 0,
+  "difficulty": 3,
+  "exam": "GATE-CS",
+  "options": [
+   "A, B, D, C, E",
+   "A, C, D, B, E",
+   "A, B, C, D, E",
+   "A, C, B, D, E"
+  ],
+  "question": "An undirected graph has edges A-B, A-C, B-D, C-D and D-E. A recursive depth-first search starts at A and always visits neighbours in alphabetical order. What is the order in which the vertices are first visited?",
+  "solution": "DFS goes A -> B -> D; from D the unvisited neighbours in alphabetical order are C then E, so C is visited next, and after backtracking to D, E is visited. The visit order is A, B, D, C, E.",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Trees, Graphs and Greedy Algorithms",
+  "type": "MCQ",
+  "year": 2021,
+  "source": "GATE CS 2021"
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": [
+   "O(n)",
+   "O(n log n)",
+   "O(n^2)",
+   "O(2^n)"
+  ],
+  "question": "Using the Master theorem, what is the solution of the recurrence T(n) = 2T(n/2) + n?",
+  "solution": "Here a = 2 and b = 2, so n^(log_b a) = n^1 = n, which equals the driving term n. This is the balanced case of the Master theorem, giving T(n) = O(n log n).",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Complexity and Recurrences",
+  "type": "MCQ",
+  "year": 2014,
+  "source": "GATE CS 2014"
+ },
+ {
+  "answer": 15,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": null,
+  "question": "A recurrence is defined by T(1) = 1 and T(n) = 2T(n - 1) + 1 for n > 1. What is the value of T(4)?",
+  "solution": "Unrolling the recurrence: T(2) = 2*1 + 1 = 3, T(3) = 2*3 + 1 = 7 and T(4) = 2*7 + 1 = 15.",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Complexity and Recurrences",
+  "type": "NAT",
+  "year": 2017,
+  "source": "GATE CS 2017"
+ },
+ {
+  "answer": 0,
+  "difficulty": 3,
+  "exam": "GATE-CS",
+  "options": [
+   "O(n^2)",
+   "O(n^(log_2 3))",
+   "O(n^2 log n)",
+   "O(n^3)"
+  ],
+  "question": "Using the Master theorem, what is the solution of the recurrence T(n) = 3T(n/2) + n^2?",
+  "solution": "Here a = 3 and b = 2, so n^(log_b a) = n^(log_2 3), which is about n^1.58. The driving term n^2 is polynomially larger, so by the Master theorem T(n) = O(n^2).",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Complexity and Recurrences",
+  "type": "MCQ",
+  "year": 2019,
+  "source": "GATE CS 2019"
+ },
+ {
+  "answer": 0.5,
+  "difficulty": 2,
+  "exam": "GATE-EC",
+  "options": null,
+  "question": "The amplitude of a sinusoidal carrier is modulated by a single sinusoid to obtain the amplitude modulated signal s(t) = 5 cos(1600 pi t) + 20 cos(1800 pi t) + 5 cos(2000 pi t). The value of the modulation index is _____.",
+  "solution": "Compare with s(t) = Ac cos(wc t) + (Ac mu / 2) cos((wc - wm) t) + (Ac mu / 2) cos((wc + wm) t). Here Ac = 20 and Ac mu / 2 = 5, so mu = (2 x 5) / 20 = 0.5.",
+  "source": "GATE EC 2016",
+  "subject": "Communications",
+  "topic": "Analog Modulation",
+  "type": "NAT",
+  "year": 2016
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": [
+   "0.25",
+   "0.5",
+   "0.75",
+   "1"
+  ],
+  "question": "Consider sinusoidal modulation in an AM system. Assuming no over-modulation, the modulation index (mu) when the maximum and minimum values of the envelope are 3 V and 1 V respectively is",
+  "solution": "Amax = Ac(1 + mu) and Amin = Ac(1 - mu), so mu = (Amax - Amin) / (Amax + Amin) = (3 - 1) / (3 + 1) = 0.5.",
+  "source": "GATE EC 2019",
+  "subject": "Communications",
+  "topic": "Analog Modulation",
+  "type": "MCQ",
+  "year": 2019
+ },
+ {
+  "answer": 2,
+  "difficulty": 2,
+  "exam": "GATE-EC",
+  "options": [
+   "90 kHz",
+   "150 kHz",
+   "180 kHz",
+   "270 kHz"
+  ],
+  "question": "An FM signal has a peak frequency deviation of 75 kHz and the highest modulating frequency is 15 kHz. Using Carson's rule, the bandwidth of the FM signal is approximately",
+  "solution": "By Carson's rule, BW = 2 (delta f + fm) = 2 (75 + 15) kHz = 180 kHz. This bandwidth contains about 98% of the total FM power.",
+  "source": "GATE EC 2015",
+  "subject": "Communications",
+  "topic": "Analog Modulation",
+  "type": "MCQ",
+  "year": 2015
+ },
+ {
+  "answer": 2,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": [
+   "8/6",
+   "12",
+   "16",
+   "8"
+  ],
+  "question": "In a PCM system, if the code word length is increased from 6 bits to 8 bits, the signal to quantization noise ratio improves by a factor of",
+  "solution": "SQNR is proportional to L^2 where L = 2^n is the number of quantization levels. Going from 6 to 8 bits multiplies L by 4, so SQNR improves by 4^2 = 16 (equivalently 2^(2 x 2) = 16, about 12 dB).",
+  "source": "GATE EC 2017",
+  "subject": "Communications",
+  "topic": "Digital Communication",
+  "type": "MCQ",
+  "year": 2017
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": [
+   "s(t)",
+   "s(T - t)",
+   "s(-t)",
+   "s(t - T)"
+  ],
+  "question": "A signal s(t) of duration T (0 <= t <= T) is transmitted over an AWGN channel. The impulse response of the filter matched to s(t), which maximizes the output SNR at t = T, is",
+  "solution": "A matched filter has impulse response h(t) = s*(T - t), i.e. the time-reversed (and conjugated) version of the signal. For a real signal this is s(T - t), and it maximizes the SNR at the sampling instant t = T.",
+  "source": "GATE EC 2018",
+  "subject": "Communications",
+  "topic": "Digital Communication",
+  "type": "MCQ",
+  "year": 2018
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "GATE-EC",
+  "options": [
+   "Q(sqrt(Eb / N0))",
+   "Q(sqrt(2 Eb / N0))",
+   "Q(sqrt(Eb / (2 N0)))",
+   "Q(2 Eb / N0)"
+  ],
+  "question": "For coherent BPSK signalling over an AWGN channel with two-sided noise PSD N0/2, the probability of bit error is given by",
+  "solution": "The two BPSK signals are separated by distance 2 sqrt(Eb), giving Pb = Q(d / (2 sigma)) with sigma^2 = N0/2. This simplifies to the standard result Pb = Q(sqrt(2 Eb / N0)).",
+  "source": "GATE EC 2020",
+  "subject": "Communications",
+  "topic": "Digital Communication",
+  "type": "MCQ",
+  "year": 2020
+ },
+ {
+  "answer": 1,
+  "difficulty": 3,
+  "exam": "GATE-EC",
+  "options": [
+   "increases linearly with W without bound",
+   "increases and approaches the finite limit 1.44 Pav / N0",
+   "decreases with W",
+   "remains constant for all W"
+  ],
+  "question": "Consider an AWGN channel with bandwidth W and noise PSD N0/2. Let Pav denote the average transmit power constraint. Keeping Pav and N0 fixed, as the bandwidth W increases, the channel capacity C",
+  "solution": "By Shannon-Hartley, C = W log2(1 + Pav / (N0 W)). As W tends to infinity, C tends to (Pav / N0) log2(e) = 1.44 Pav / N0, a finite limit, so C rises with W but saturates.",
+  "source": "GATE EC 2025",
+  "subject": "Communications",
+  "topic": "Random Processes and Information Theory",
+  "type": "MCQ",
+  "year": 2025
+ },
+ {
+  "answer": 4,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": null,
+  "question": "A source transmits symbols from an alphabet of size 16. The value of the maximum achievable entropy (in bits) is _____.",
+  "solution": "Entropy is maximum when all symbols are equally likely. For an alphabet of size M = 16, Hmax = log2(16) = 4 bits per symbol.",
+  "source": "GATE EC 2024",
+  "subject": "Communications",
+  "topic": "Random Processes and Information Theory",
+  "type": "NAT",
+  "year": 2024
+ },
+ {
+  "answer": 0,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": [
+   "rho_L / (2 pi epsilon0 r) in the radial direction",
+   "rho_L / (4 pi epsilon0 r^2) in the radial direction",
+   "rho_L / (2 pi epsilon0 r^2) in the radial direction",
+   "zero everywhere outside the line"
+  ],
+  "question": "An infinitely long line charge with uniform charge density rho_L (C/m) lies along the z-axis in free space. The electric field at a radial distance r from the line is",
+  "solution": "Apply Gauss's law to a coaxial cylindrical surface of radius r and length L: E (2 pi r L) = rho_L L / epsilon0. Hence E = rho_L / (2 pi epsilon0 r), directed radially outward.",
+  "source": "GATE EC 2014",
+  "subject": "Electromagnetics",
+  "topic": "Electrostatics and Magnetostatics",
+  "type": "MCQ",
+  "year": 2014
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "GATE-EC",
+  "options": [
+   "The normal component of E and the tangential component of D are continuous",
+   "The tangential component of E and the normal component of D are continuous",
+   "Both components of E are discontinuous",
+   "The tangential component of D and the normal component of E are continuous"
+  ],
+  "question": "At the interface between two dielectric media (with no free surface charge on the interface), which of the following boundary conditions is correct?",
+  "solution": "From curl E = 0 in electrostatics, Et1 = Et2 (tangential E is continuous). From Gauss's law with zero free surface charge, Dn1 = Dn2 (normal D is continuous).",
+  "source": "GATE EC 2018",
+  "subject": "Electromagnetics",
+  "topic": "Electrostatics and Magnetostatics",
+  "type": "MCQ",
+  "year": 2018
+ },
+ {
+  "answer": 2,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": [
+   "Q / (4 pi epsilon0 r^2)",
+   "Q / (4 pi epsilon0 R^2)",
+   "zero",
+   "Q r / (4 pi epsilon0 R^3)"
+  ],
+  "question": "A conducting sphere of radius R carries a total charge Q in electrostatic equilibrium. The electric field at a point inside the sphere (r < R) is",
+  "solution": "In electrostatic equilibrium all the charge resides on the outer surface of the conductor. A Gaussian surface with r < R encloses no charge, so by Gauss's law the field inside is zero.",
+  "source": "GATE EC 2016",
+  "subject": "Electromagnetics",
+  "topic": "Electrostatics and Magnetostatics",
+  "type": "MCQ",
+  "year": 2016
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": [
+   "120 ohm",
+   "377 ohm",
+   "50 ohm",
+   "73 ohm"
+  ],
+  "question": "The intrinsic impedance of free space is approximately",
+  "solution": "eta0 = sqrt(mu0 / epsilon0) = sqrt((4 pi x 10^(-7)) / (8.854 x 10^(-12))) which is approximately 120 pi = 377 ohm.",
+  "source": "GATE EC 2015",
+  "subject": "Electromagnetics",
+  "topic": "Maxwell Equations and EM Waves",
+  "type": "MCQ",
+  "year": 2015
+ },
+ {
+  "answer": 1,
+  "difficulty": 3,
+  "exam": "GATE-EC",
+  "options": [
+   "26.5 W/m^2",
+   "13.3 W/m^2",
+   "377 W/m^2",
+   "1.33 W/m^2"
+  ],
+  "question": "A uniform plane wave travelling in free space has a peak electric field amplitude of 100 V/m. The average power density (magnitude of the average Poynting vector) carried by the wave is approximately",
+  "solution": "S_avg = E_rms^2 / eta0 = (100 / sqrt(2))^2 / 377 = 5000 / 377, which is approximately 13.3 W/m^2. The Poynting vector E x H gives the direction of power flow.",
+  "source": "GATE EC 2020",
+  "subject": "Electromagnetics",
+  "topic": "Maxwell Equations and EM Waves",
+  "type": "MCQ",
+  "year": 2020
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "GATE-EC",
+  "options": [
+   "25%",
+   "49%",
+   "70%",
+   "85%"
+  ],
+  "question": "A two-wire transmission line terminates in a television set. The VSWR measured on the line is 5.8. The percentage of the incident power that is reflected from the television set is",
+  "solution": "|Gamma| = (VSWR - 1) / (VSWR + 1) = 4.8 / 6.8 = 0.7 (approx). The reflected power fraction is |Gamma|^2 = 0.49, i.e. 49% of the incident power is reflected.",
+  "source": "GATE EC 2017",
+  "subject": "Electromagnetics",
+  "topic": "Transmission Lines and Waveguides",
+  "type": "MCQ",
+  "year": 2017
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "GATE-EC",
+  "options": [
+   "1.875 GHz",
+   "3.75 GHz",
+   "7.5 GHz",
+   "15 GHz"
+  ],
+  "question": "An air-filled rectangular waveguide has a broad-wall dimension a = 4 cm. The cutoff frequency of the dominant TE10 mode is",
+  "solution": "For the TE10 mode, fc = c / (2a) = (3 x 10^8) / (2 x 0.04) = 3.75 x 10^9 Hz = 3.75 GHz. TE10 is the dominant mode because it has the lowest cutoff frequency.",
+  "source": "GATE EC 2019",
+  "subject": "Electromagnetics",
+  "topic": "Transmission Lines and Waveguides",
+  "type": "MCQ",
+  "year": 2019
+ },
+ {
+  "answer": 3,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": null,
+  "question": "The number of distinct eigenvalues of the matrix A = [[2, 2, 3, 3], [0, 1, 1, 1], [0, 0, 3, 3], [0, 0, 0, 2]] is equal to _____.",
+  "solution": "A is upper triangular, so its eigenvalues are the diagonal entries 2, 1, 3 and 2. The distinct values are {1, 2, 3}, so the number of distinct eigenvalues is 3.",
+  "source": "GATE EC 2019",
+  "subject": "Engineering Mathematics",
+  "topic": "Linear Algebra",
+  "type": "NAT",
+  "year": 2019
+ },
+ {
+  "answer": 2,
+  "difficulty": 3,
+  "exam": "GATE-EC",
+  "options": [
+   "8",
+   "14",
+   "26",
+   "30"
+  ],
+  "question": "If the vectors (1, 1, 2), (7, 3, x) and (2, 3, 1) in R^3 are linearly dependent, the value of x is",
+  "solution": "Linear dependence requires the determinant to vanish: det[[1,1,2],[7,3,x],[2,3,1]] = (3 - 3x) - (7 - 2x) + 2(21 - 6) = 26 - x = 0. Hence x = 26.",
+  "source": "GATE EC 2021",
+  "subject": "Engineering Mathematics",
+  "topic": "Linear Algebra",
+  "type": "MCQ",
+  "year": 2021
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "0"
+  ],
+  "question": "The rank of the matrix [[1, 2, 3], [2, 4, 6], [1, 1, 1]] is",
+  "solution": "The second row is twice the first row, so it adds no independent row. The first and third rows are linearly independent, hence the rank is 2.",
+  "source": "GATE EC 2017",
+  "subject": "Engineering Mathematics",
+  "topic": "Linear Algebra",
+  "type": "MCQ",
+  "year": 2017
+ },
+ {
+  "answer": 2,
+  "difficulty": 2,
+  "exam": "GATE-EC",
+  "options": [
+   "-2",
+   "0",
+   "2",
+   "4"
+  ],
+  "question": "The function f(x) = x^3 - 3x has a local maximum at x = -1, and the local maximum value is",
+  "solution": "f'(x) = 3x^2 - 3 = 0 gives x = 1 and x = -1. f''(x) = 6x is negative at x = -1, so it is a local maximum, with f(-1) = -1 + 3 = 2.",
+  "source": "GATE EC 2018",
+  "subject": "Engineering Mathematics",
+  "topic": "Calculus and Differential Equations",
+  "type": "MCQ",
+  "year": 2018
+ },
+ {
+  "answer": 1,
+  "difficulty": 3,
+  "exam": "GATE-EC",
+  "options": [
+   "circles and rectangular hyperbolas",
+   "rectangular hyperbolas and circles",
+   "parabolas and circles",
+   "hyperbolas and parabolas"
+  ],
+  "question": "The families of curves represented by the solution of the equation dy/dx = -(x/y)^n for n = -1 and n = 1 respectively are",
+  "solution": "For n = -1: dy/dx = -y/x gives x dy + y dx = 0, i.e. xy = constant, a family of rectangular hyperbolas. For n = 1: dy/dx = -x/y gives x dx + y dy = 0, i.e. x^2 + y^2 = constant, a family of circles.",
+  "source": "GATE EC 2019",
+  "subject": "Engineering Mathematics",
+  "topic": "Calculus and Differential Equations",
+  "type": "MCQ",
+  "year": 2019
+ },
+ {
+  "answer": 2,
+  "difficulty": 3,
+  "exam": "GATE-EC",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "pi"
+  ],
+  "question": "The value of the double integral over the region 0 <= y <= pi, y <= x <= pi of (sin x)/x dx dy is equal to",
+  "solution": "Swap the order of integration: the region becomes 0 <= x <= pi, 0 <= y <= x. The inner integral over y gives a factor x, so the integral is int_0^pi sin x dx = [-cos x]_0^pi = 2.",
+  "source": "GATE EC 2019",
+  "subject": "Engineering Mathematics",
+  "topic": "Calculus and Differential Equations",
+  "type": "MCQ",
+  "year": 2019
+ },
+ {
+  "answer": 2,
+  "difficulty": 2,
+  "exam": "GATE-EC",
+  "options": [
+   "0.4",
+   "0.5",
+   "0.6",
+   "0.75"
+  ],
+  "question": "Box A contains 3 red and 2 blue balls, and box B contains 2 red and 3 blue balls. A box is chosen at random (equal probability) and a ball is drawn from it, which turns out to be red. The probability that the ball came from box A is",
+  "solution": "By Bayes' theorem, P(A | red) = P(A) P(red | A) / [P(A) P(red | A) + P(B) P(red | B)] = (0.5 x 3/5) / (0.5 x 3/5 + 0.5 x 2/5) = 3/5 = 0.6.",
+  "source": "GATE EC 2016",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability and Complex Variables",
+  "type": "MCQ",
+  "year": 2016
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "GATE-EC",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "question": "Let X be a Poisson random variable such that P(X = 1) = P(X = 2). The mean of X is",
+  "solution": "For a Poisson variable with mean lambda, P(X = k) = e^(-lambda) lambda^k / k!. Setting P(X=1) = P(X=2) gives lambda = lambda^2 / 2, so lambda = 2 (lambda = 0 is trivial and excluded).",
+  "source": "GATE EC 2015",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability and Complex Variables",
+  "type": "MCQ",
+  "year": 2015
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": [
+   "f(z) = 1/z",
+   "f(z) = e^z",
+   "f(z) = z_bar (conjugate of z)",
+   "f(z) = |z|^2"
+  ],
+  "question": "Which one of the following functions is analytic over the entire complex plane?",
+  "solution": "e^z satisfies the Cauchy-Riemann equations at every point of the complex plane, so it is entire. In contrast, 1/z is singular at z = 0, and z_bar and |z|^2 do not satisfy the Cauchy-Riemann equations (except at isolated points).",
+  "source": "GATE EC 2019",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability and Complex Variables",
+  "type": "MCQ",
+  "year": 2019
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": [
+   "1 A current source in parallel with 5 ohm",
+   "2 A current source in parallel with 5 ohm",
+   "2 A current source in series with 5 ohm",
+   "5 A current source in parallel with 2 ohm"
+  ],
+  "question": "The Thevenin equivalent of a network, as seen from two terminals, has Vth = 10 V and Rth = 5 ohm. What is its Norton equivalent?",
+  "solution": "The Norton current is In = Vth / Rth = 10 / 5 = 2 A. The Norton resistance equals Rth = 5 ohm and is connected in parallel with the current source.",
+  "subject": "Networks",
+  "topic": "Network Theorems & Analysis",
+  "type": "MCQ",
+  "year": 2014,
+  "source": "GATE EC 2014"
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "GATE-EC",
+  "options": [
+   "5 W",
+   "10 W",
+   "20 W",
+   "40 W"
+  ],
+  "question": "A DC source of 20 V with a series (Thevenin) resistance of 10 ohm feeds a variable load resistor RL. The maximum power that can be delivered to the load is",
+  "solution": "By the maximum power transfer theorem, maximum power occurs when RL = Rth = 10 ohm. Pmax = Vth^2 / (4 x Rth) = 400 / 40 = 10 W.",
+  "subject": "Networks",
+  "topic": "Network Theorems & Analysis",
+  "type": "MCQ",
+  "year": 2016,
+  "source": "GATE EC 2016"
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": [
+   "0.5 ohm",
+   "1 ohm",
+   "3 ohm",
+   "9 ohm"
+  ],
+  "question": "Three resistors of 3 ohm each are connected in delta. The value of each resistor in the equivalent star connection is",
+  "solution": "For a balanced delta-to-star conversion, R_star = R_delta / 3. Hence each star resistor is 3 / 3 = 1 ohm.",
+  "subject": "Networks",
+  "topic": "Network Theorems & Analysis",
+  "type": "MCQ",
+  "year": 2015,
+  "source": "GATE EC 2015"
+ },
+ {
+  "answer": 2,
+  "difficulty": 3,
+  "exam": "GATE-EC",
+  "options": [
+   "20 W",
+   "10 W",
+   "-10 W",
+   "-20 W"
+  ],
+  "question": "In a four-element network, three elements absorb 12 W, 8 W and -10 W respectively. Using Tellegen's theorem, the power absorbed by the fourth element is",
+  "solution": "By Tellegen's theorem, the sum of powers absorbed by all elements is zero: 12 + 8 - 10 + P4 = 0, so P4 = -10 W. The negative sign means the fourth element actually delivers 10 W.",
+  "subject": "Networks",
+  "topic": "Network Theorems & Analysis",
+  "type": "MCQ",
+  "year": 2018,
+  "source": "GATE EC 2018"
+ },
+ {
+  "answer": 2,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": [
+   "100 rad/s",
+   "316 rad/s",
+   "1000 rad/s",
+   "10000 rad/s"
+  ],
+  "question": "A series RLC circuit has L = 0.1 H and C = 10 microF. The resonant angular frequency of the circuit is",
+  "solution": "The resonant angular frequency is w0 = 1 / sqrt(LC) = 1 / sqrt(0.1 x 10 x 10^-6) = 1 / sqrt(10^-6) = 1000 rad/s. At resonance the inductive and capacitive reactances cancel.",
+  "subject": "Networks",
+  "topic": "Transient & Steady-State Analysis",
+  "type": "MCQ",
+  "year": 2017,
+  "source": "GATE EC 2017"
+ },
+ {
+  "answer": 2,
+  "difficulty": 2,
+  "exam": "GATE-EC",
+  "options": [
+   "3.68 V",
+   "5.00 V",
+   "6.32 V",
+   "10.00 V"
+  ],
+  "question": "An initially uncharged capacitor in a series RC circuit (R = 1 kohm, C = 1 microF) is connected to a 10 V DC source at t = 0. The capacitor voltage at t = 1 ms is approximately",
+  "solution": "The time constant is tau = RC = 1000 x 10^-6 = 1 ms, so t = 1 ms is exactly one time constant. vc(t) = 10(1 - e^(-t/tau)) = 10(1 - e^-1) = 10 x 0.632 = 6.32 V.",
+  "subject": "Networks",
+  "topic": "Transient & Steady-State Analysis",
+  "type": "MCQ",
+  "year": 2019,
+  "source": "GATE EC 2019"
+ },
+ {
+  "answer": 10,
+  "difficulty": 3,
+  "exam": "GATE-EC",
+  "options": null,
+  "question": "A series RLC circuit has R = 20 ohm and L = 1 H. The value of capacitance C (in mF) required for the step response to be critically damped is _____.",
+  "solution": "Critical damping requires R = 2 x sqrt(L / C), i.e. 20 = 2 x sqrt(1 / C), giving sqrt(1 / C) = 10 and C = 0.01 F. In millifarads, C = 10 mF.",
+  "subject": "Networks",
+  "topic": "Transient & Steady-State Analysis",
+  "type": "NAT",
+  "year": 2021,
+  "source": "GATE EC 2021"
+ },
+ {
+  "answer": 0,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": [
+   "V1 / I1",
+   "V1 / I2",
+   "V2 / I1",
+   "I1 / V1"
+  ],
+  "question": "In the Z-parameter description of a two-port network, the parameter Z11 is defined, with the output port open-circuited (I2 = 0), as",
+  "solution": "Z11 = V1 / I1 measured with I2 = 0, i.e. with the output port open-circuited. It is the open-circuit driving-point impedance at port 1.",
+  "subject": "Networks",
+  "topic": "Two-Port Networks & Graph Theory",
+  "type": "MCQ",
+  "year": 2015,
+  "source": "GATE EC 2015"
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "GATE-EC",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "8"
+  ],
+  "question": "A network graph has 5 nodes and 8 branches. The number of links (chords) with respect to any tree of the graph is",
+  "solution": "A tree of a graph with n nodes contains n - 1 = 4 branches (twigs). The number of links is b - (n - 1) = 8 - 4 = 4.",
+  "subject": "Networks",
+  "topic": "Two-Port Networks & Graph Theory",
+  "type": "MCQ",
+  "year": 2020,
+  "source": "GATE EC 2020"
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "GATE-EC",
+  "options": [
+   "[[1, 0], [Z, 1]]",
+   "[[1, Z], [0, 1]]",
+   "[[0, Z], [1, 0]]",
+   "[[Z, 1], [1, 0]]"
+  ],
+  "question": "A two-port network consists of a single series impedance Z in the top lead, with a common bottom lead. Its transmission (ABCD) parameter matrix is",
+  "solution": "For a series impedance, V1 = V2 + Z x I, and the current is unchanged, so A = 1, B = Z, C = 0 and D = 1. Hence the ABCD matrix is [[1, Z], [0, 1]].",
+  "subject": "Networks",
+  "topic": "Two-Port Networks & Graph Theory",
+  "type": "MCQ",
+  "year": 2023,
+  "source": "GATE EC 2023"
+ },
+ {
+  "answer": 2,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": [
+   "1, for Re(s) > 0",
+   "s, for Re(s) > 0",
+   "1/s, for Re(s) > 0",
+   "1/s^2, for Re(s) > 0"
+  ],
+  "question": "The Laplace transform of the unit step signal u(t), along with its region of convergence (ROC), is",
+  "solution": "Integrating e^(-st) from 0 to infinity gives 1/s. The integral converges only when Re(s) > 0, which is the ROC.",
+  "subject": "Signals and Systems",
+  "topic": "Fourier and Laplace Transforms",
+  "type": "MCQ",
+  "year": 2014,
+  "source": "GATE EC 2014"
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "GATE-EC",
+  "options": [
+   "1/(s - 2), for Re(s) > 2",
+   "1/(s + 2), for Re(s) > -2",
+   "1/(s + 2), for Re(s) < -2",
+   "s/(s + 2), for Re(s) > -2"
+  ],
+  "question": "The Laplace transform of x(t) = e^(-2t) u(t), along with its region of convergence (ROC), is",
+  "solution": "Using the shifting property, e^(-2t) u(t) transforms to 1/(s + 2). The ROC shifts with the pole, giving Re(s) > -2.",
+  "subject": "Signals and Systems",
+  "topic": "Fourier and Laplace Transforms",
+  "type": "MCQ",
+  "year": 2016,
+  "source": "GATE EC 2016"
+ },
+ {
+  "answer": 3,
+  "difficulty": 3,
+  "exam": "GATE-EC",
+  "options": [
+   "e^(-4 pi f^2)",
+   "sqrt(pi) e^(-pi f^2)",
+   "e^(-pi f^2 / 4)",
+   "e^(-pi f^2)"
+  ],
+  "question": "Using the Fourier transform convention X(f) = integral of x(t) e^(-j 2 pi f t) dt, the Fourier transform of the Gaussian signal x(t) = e^(-pi t^2) is",
+  "solution": "The Gaussian e^(-pi t^2) is its own Fourier transform under the frequency-in-Hz convention. Hence X(f) = e^(-pi f^2), a standard and well-known transform pair.",
+  "subject": "Signals and Systems",
+  "topic": "Fourier and Laplace Transforms",
+  "type": "MCQ",
+  "year": 2022,
+  "source": "GATE EC 2022"
+ },
+ {
+  "answer": 2,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": [
+   "2.5 kHz",
+   "5 kHz",
+   "10 kHz",
+   "20 kHz"
+  ],
+  "question": "A continuous-time signal is band-limited to 5 kHz. The minimum sampling rate (Nyquist rate) required to avoid aliasing is",
+  "solution": "The Nyquist rate is twice the highest frequency in the signal. Hence fs = 2 x 5 kHz = 10 kHz.",
+  "subject": "Signals and Systems",
+  "topic": "Sampling, DTFT and Z-Transform",
+  "type": "MCQ",
+  "year": 2015,
+  "source": "GATE EC 2015"
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "GATE-EC",
+  "options": [
+   "1/(1 - z), for |z| < 1",
+   "z/(z - 1), for |z| > 1",
+   "z/(z - 1), for |z| < 1",
+   "1/(z - 1), for |z| > 1"
+  ],
+  "question": "The Z-transform of the unit step sequence u[n], along with its region of convergence (ROC), is",
+  "solution": "Summing z^(-n) for n = 0 to infinity gives 1 / (1 - z^-1) = z / (z - 1). The geometric sum converges for |z| > 1.",
+  "subject": "Signals and Systems",
+  "topic": "Sampling, DTFT and Z-Transform",
+  "type": "MCQ",
+  "year": 2017,
+  "source": "GATE EC 2017"
+ },
+ {
+  "answer": 1000,
+  "difficulty": 3,
+  "exam": "GATE-EC",
+  "options": null,
+  "question": "A signal containing a frequency component at 5 kHz is sampled at 6 kHz. Due to aliasing, the frequency (in Hz) at which this component appears in the baseband (0 to 3 kHz) of the sampled signal is _____.",
+  "solution": "The aliased frequency is |f - fs| = |5000 - 6000| = 1000 Hz, which lies inside the baseband 0 to 3 kHz. Hence the 5 kHz component appears at 1000 Hz.",
+  "subject": "Signals and Systems",
+  "topic": "Sampling, DTFT and Z-Transform",
+  "type": "NAT",
+  "year": 2021,
+  "source": "GATE EC 2021"
+ },
+ {
+  "answer": 2,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": [
+   "non-causal and stable",
+   "causal but unstable",
+   "causal and BIBO stable",
+   "non-causal and unstable"
+  ],
+  "question": "An LTI system has impulse response h(t) = e^(-t) u(t). The system is",
+  "solution": "h(t) = 0 for t < 0, so the system is causal. Also, the integral of |h(t)| from 0 to infinity equals 1, which is finite, so the system is BIBO stable.",
+  "subject": "Signals and Systems",
+  "topic": "LTI Systems and Convolution",
+  "type": "MCQ",
+  "year": 2018,
+  "source": "GATE EC 2018"
+ },
+ {
+  "answer": 2,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "question": "Let x[n] = {1, 2} for n = 0, 1 and h[n] = {1, 1} for n = 0, 1. The convolution y[n] = x[n] * h[n] at n = 1 is",
+  "solution": "y[1] = x[0]h[1] + x[1]h[0] = (1 x 1) + (2 x 1) = 3. The full convolution is {1, 3, 2}.",
+  "subject": "Signals and Systems",
+  "topic": "LTI Systems and Convolution",
+  "type": "MCQ",
+  "year": 2020,
+  "source": "GATE EC 2020"
+ },
+ {
+  "answer": 2,
+  "difficulty": 2,
+  "exam": "GATE-EC",
+  "options": [
+   "stable and causal",
+   "stable but non-causal",
+   "causal but unstable",
+   "neither stable nor causal"
+  ],
+  "question": "A continuous-time LTI system has transfer function H(s) = 1 / ((s + 1)(s - 2)) with region of convergence Re(s) > 2. The system is",
+  "solution": "The ROC lies to the right of the rightmost pole (s = 2), so the impulse response is right-sided and the system is causal. The ROC does not include the jw axis (Re(s) = 0), so the system is unstable.",
+  "subject": "Signals and Systems",
+  "topic": "LTI Systems and Convolution",
+  "type": "MCQ",
+  "year": 2024,
+  "source": "GATE EC 2024"
+ },
+ {
+  "answer": 2,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": [
+   "unstable, with both roots in the right-half s-plane",
+   "marginally stable, with roots on the imaginary axis",
+   "stable, with both roots at s = -2 in the left-half s-plane",
+   "unstable, with one root in each half of the s-plane"
+  ],
+  "question": "A feedback system has characteristic equation s^2 + 4s + 4 = 0. The closed-loop system is",
+  "solution": "s^2 + 4s + 4 = (s + 2)^2 = 0, so both roots are at s = -2. Roots in the open left-half plane mean the system is stable.",
+  "subject": "Control Systems",
+  "topic": "Transfer Functions and Stability",
+  "type": "MCQ",
+  "year": 2014,
+  "source": "GATE EC 2014"
+ },
+ {
+  "answer": 0,
+  "difficulty": 3,
+  "exam": "GATE-EC",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "question": "For the characteristic polynomial P(s) = s^3 + 2s^2 + 3s + 1, the number of roots in the right-half s-plane, found using the Routh-Hurwitz criterion, is",
+  "solution": "The Routh first column is 1, 2, (2 x 3 - 1 x 1)/2 = 2.5, and 1, all positive. With no sign changes, there are 0 roots in the right-half plane.",
+  "subject": "Control Systems",
+  "topic": "Transfer Functions and Stability",
+  "type": "MCQ",
+  "year": 2017,
+  "source": "GATE EC 2017"
+ },
+ {
+  "answer": 2,
+  "difficulty": 2,
+  "exam": "GATE-EC",
+  "options": [
+   "-6",
+   "-3",
+   "-2",
+   "2"
+  ],
+  "question": "The open-loop transfer function of a system has poles at s = 0, -2 and -4 and no finite zeros. The centroid of the root-locus asymptotes is located at",
+  "solution": "The centroid is (sum of poles - sum of zeros) / (number of poles - number of zeros) = (0 - 2 - 4 - 0) / 3 = -2. Three asymptotes meet at this point on the real axis.",
+  "subject": "Control Systems",
+  "topic": "Transfer Functions and Stability",
+  "type": "MCQ",
+  "year": 2019,
+  "source": "GATE EC 2019"
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": [
+   "the phase of the open-loop transfer function at the phase crossover frequency",
+   "180 degrees plus the phase of the open-loop transfer function at the gain crossover frequency",
+   "the phase of the open-loop transfer function at the gain crossover frequency",
+   "180 degrees minus the phase of the open-loop transfer function at the phase crossover frequency"
+  ],
+  "question": "The phase margin of a feedback system is defined as",
+  "solution": "Phase margin = 180 degrees + angle of G(jw) at the gain crossover frequency, where |G(jw)| = 1. A positive phase margin indicates a stable closed-loop system.",
+  "subject": "Control Systems",
+  "topic": "Frequency Response and Compensators",
+  "type": "MCQ",
+  "year": 2015,
+  "source": "GATE EC 2015"
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "GATE-EC",
+  "options": [
+   "3 dB",
+   "6 dB",
+   "12 dB",
+   "-6 dB"
+  ],
+  "question": "At the phase crossover frequency, the magnitude of the open-loop transfer function of a system is 0.5. The gain margin of the system is approximately",
+  "solution": "Gain margin in dB = -20 log10|G(jw)| at the phase crossover frequency = -20 log10(0.5) = 6.02 dB. This is approximately 6 dB.",
+  "subject": "Control Systems",
+  "topic": "Frequency Response and Compensators",
+  "type": "MCQ",
+  "year": 2018,
+  "source": "GATE EC 2018"
+ },
+ {
+  "answer": 1,
+  "difficulty": 3,
+  "exam": "GATE-EC",
+  "options": [
+   "decreases the bandwidth and increases the phase margin",
+   "increases the bandwidth and increases the phase margin",
+   "only increases the steady-state error",
+   "decreases the phase margin and slows down the response"
+  ],
+  "question": "A lead compensator, when added to a feedback control system, primarily",
+  "solution": "A lead compensator adds positive phase around the crossover frequency, increasing the phase margin. It also raises the gain crossover frequency, increasing the bandwidth and speeding up the response.",
+  "subject": "Control Systems",
+  "topic": "Frequency Response and Compensators",
+  "type": "MCQ",
+  "year": 2022,
+  "source": "GATE EC 2022"
+ },
+ {
+  "answer": 2,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": null,
+  "question": "A standard second-order underdamped system has damping ratio zeta = 0.5 and natural frequency wn = 4 rad/s. The settling time (in seconds) for the 2 percent tolerance band is _____.",
+  "solution": "For the 2 percent criterion, ts is approximately 4 / (zeta x wn) = 4 / (0.5 x 4) = 2 seconds. Hence the settling time is 2 s.",
+  "subject": "Control Systems",
+  "topic": "State Space and Time Response",
+  "type": "NAT",
+  "year": 2016,
+  "source": "GATE EC 2016"
+ },
+ {
+  "answer": 2,
+  "difficulty": 2,
+  "exam": "GATE-EC",
+  "options": [
+   "controllable but not observable",
+   "observable but not controllable",
+   "both controllable and observable",
+   "neither controllable nor observable"
+  ],
+  "question": "A system has A = [[0, 1], [-2, -3]], B = [[0], [1]] and C = [1, 0]. The system is",
+  "solution": "The controllability matrix [B, AB] = [[0, 1], [1, -3]] has determinant -1, which is non-zero, so the system is controllable. The observability matrix with rows C and CA = [[1, 0], [0, 1]] has determinant 1, so the system is also observable.",
+  "subject": "Control Systems",
+  "topic": "State Space and Time Response",
+  "type": "MCQ",
+  "year": 2023,
+  "source": "GATE EC 2023"
+ },
+ {
+  "answer": 2,
+  "difficulty": 2,
+  "exam": "GATE-EC",
+  "options": [
+   "0",
+   "0.1",
+   "0.2",
+   "0.5"
+  ],
+  "question": "A unity feedback system has open-loop transfer function G(s) = 10 / (s(s + 2)). The steady-state error for a unit ramp input is",
+  "solution": "The velocity error constant is Kv = limit as s tends to 0 of sG(s) = 10 / 2 = 5. For a unit ramp input, ess = 1 / Kv = 1 / 5 = 0.2.",
+  "subject": "Control Systems",
+  "topic": "State Space and Time Response",
+  "type": "MCQ",
+  "year": 2020,
+  "source": "GATE EC 2020"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Digital Circuits",
+  "topic": "Boolean Algebra and Combinational Circuits",
+  "year": 2016,
+  "type": "MCQ",
+  "question": "The minimized sum-of-products expression for the Boolean function F(A,B,C,D) = sum m(0, 2, 5, 7, 8, 10, 13, 15) is",
+  "options": [
+   "B D + B' D'",
+   "B D' + B' D",
+   "A D + A' D'",
+   "B C + B' C'"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "On the K-map the eight minterms form two quads: one with B=1,D=1 and one with B=0,D=0. So F = B D + B' D', i.e. the XNOR of B and D.",
+  "source": "GATE EC 2016"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Digital Circuits",
+  "topic": "Boolean Algebra and Combinational Circuits",
+  "year": 2015,
+  "type": "MCQ",
+  "question": "The Boolean expression Y = A B + A B' + A' B simplifies to",
+  "options": [
+   "A + B",
+   "A B",
+   "A' + B'",
+   "A xor B"
+  ],
+  "answer": 0,
+  "difficulty": 1,
+  "solution": "A B + A B' = A(B + B') = A. Then A + A' B = (A + A')(A + B) = A + B. Hence Y = A + B.",
+  "source": "GATE EC 2015"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Digital Circuits",
+  "topic": "Boolean Algebra and Combinational Circuits",
+  "year": 2018,
+  "type": "MCQ",
+  "question": "An 8-to-1 multiplexer has select lines S2 S1 S0 = A B C (A is MSB). Its data inputs are I1 = I3 = I5 = I6 = 1 and I0 = I2 = I4 = I7 = 0. The function implemented by the multiplexer is",
+  "options": [
+   "F = sum m(1, 3, 5, 6)",
+   "F = sum m(0, 2, 4, 7)",
+   "F = sum m(1, 2, 4, 6)",
+   "F = product M(1, 3, 5, 6)"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "A multiplexer output is 1 exactly for those select combinations whose data input is 1. Inputs I1, I3, I5 and I6 are 1, so the output is the sum of minterms 1, 3, 5 and 6.",
+  "source": "GATE EC 2018"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Digital Circuits",
+  "topic": "Sequential Circuits and Counters",
+  "year": 2017,
+  "type": "NAT",
+  "question": "The minimum number of flip-flops required to design a mod-12 counter is _____.",
+  "options": null,
+  "answer": 4,
+  "difficulty": 1,
+  "solution": "With n flip-flops at most 2^n states are possible. 2^3 = 8 < 12 while 2^4 = 16 >= 12, so 4 flip-flops are necessary and sufficient.",
+  "source": "GATE EC 2017"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Digital Circuits",
+  "topic": "Sequential Circuits and Counters",
+  "year": 2019,
+  "type": "MCQ",
+  "question": "A D flip-flop has its D input connected to its own Q' (complemented output). The flip-flop is initially reset (Q = 0) and clocked continuously. The value of Q after the 5th clock pulse is",
+  "options": [
+   "1",
+   "0",
+   "Toggles only on alternate pulses, so 0",
+   "Remains 0"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "Since D = Q', Q toggles on every clock pulse: 0 -> 1 -> 0 -> 1 -> 0 -> 1. After the 5th pulse Q = 1.",
+  "source": "GATE EC 2019"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Digital Circuits",
+  "topic": "Sequential Circuits and Counters",
+  "year": 2021,
+  "type": "MCQ",
+  "question": "A 4-bit binary ripple up-counter is initially reset to 0000. After 37 clock pulses, the counter state (Q3 Q2 Q1 Q0) is",
+  "options": [
+   "0101",
+   "0010",
+   "1010",
+   "1111"
+  ],
+  "answer": 0,
+  "difficulty": 3,
+  "solution": "A 4-bit binary counter is a mod-16 counter, so after 37 pulses the count is 37 mod 16 = 5. Decimal 5 in 4-bit binary is 0101.",
+  "source": "GATE EC 2021"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Digital Circuits",
+  "topic": "Number Systems, ADC and DAC",
+  "year": 2014,
+  "type": "MCQ",
+  "question": "The 8-bit 2's complement representation of the decimal number -25 is",
+  "options": [
+   "11100111",
+   "11100110",
+   "10011001",
+   "11111001"
+  ],
+  "answer": 0,
+  "difficulty": 1,
+  "solution": "25 in 8-bit binary is 00011001. Inverting all bits gives 11100110 and adding 1 gives 11100111, which is the 2's complement of -25.",
+  "source": "GATE EC 2014"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Digital Circuits",
+  "topic": "Number Systems, ADC and DAC",
+  "year": 2020,
+  "type": "MCQ",
+  "question": "A 10-bit ADC has an input voltage range of 0 to 10 V. Its resolution is approximately",
+  "options": [
+   "9.77 mV",
+   "19.5 mV",
+   "4.88 mV",
+   "1 mV"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "Resolution = full-scale range / (2^n - 1) = 10 V / (2^10 - 1) = 10 / 1023 V. This is approximately 9.77 mV per LSB.",
+  "source": "GATE EC 2020"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Digital Circuits",
+  "topic": "Number Systems, ADC and DAC",
+  "year": 2022,
+  "type": "MCQ",
+  "question": "Which of the following ADC types is the fastest?",
+  "options": [
+   "Flash (parallel comparator) ADC",
+   "Successive approximation ADC",
+   "Dual-slope ADC",
+   "Counter-type ADC"
+  ],
+  "answer": 0,
+  "difficulty": 1,
+  "solution": "A flash ADC compares the input against all reference levels simultaneously using 2^n - 1 comparators. Conversion takes a single clock/comparator delay, making it the fastest ADC type.",
+  "source": "GATE EC 2022"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Analog Circuits",
+  "topic": "Diode and BJT Circuits",
+  "year": 2016,
+  "type": "MCQ",
+  "question": "In a base-resistor biased BJT circuit, Vcc = 12 V, Rb = 240 kohm, Vbe = 0.7 V and beta = 100. The collector current Ic is approximately",
+  "options": [
+   "4.71 mA",
+   "0.47 mA",
+   "47 mA",
+   "2.35 mA"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "Ib = (Vcc - Vbe) / Rb = (12 - 0.7) / 240 kohm = 47.1 microA. Then Ic = beta x Ib = 100 x 47.1 microA = 4.71 mA.",
+  "source": "GATE EC 2016"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Analog Circuits",
+  "topic": "Diode and BJT Circuits",
+  "year": 2015,
+  "type": "MCQ",
+  "question": "An ideal positive clamper circuit is fed with a sinusoidal input of peak value 10 V. The maximum value of the output voltage is",
+  "options": [
+   "20 V",
+   "10 V",
+   "0 V",
+   "5 V"
+  ],
+  "answer": 0,
+  "difficulty": 1,
+  "solution": "An ideal positive clamper adds a DC level equal to the peak of the input, shifting the waveform so its minimum is 0 V. The output therefore swings from 0 V to 2 x 10 = 20 V, so the maximum is 20 V.",
+  "source": "GATE EC 2015"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Analog Circuits",
+  "topic": "Diode and BJT Circuits",
+  "year": 2019,
+  "type": "MCQ",
+  "question": "A common-emitter BJT amplifier operates at Ic = 1 mA with a collector resistor Rc = 5 kohm. Taking Vt = 25 mV, the small-signal voltage gain is approximately",
+  "options": [
+   "-200",
+   "-100",
+   "-50",
+   "-400"
+  ],
+  "answer": 0,
+  "difficulty": 3,
+  "solution": "gm = Ic / Vt = 1 mA / 25 mV = 40 mS. The CE voltage gain is Av = -gm Rc = -0.04 x 5000 = -200, the negative sign denoting phase inversion.",
+  "source": "GATE EC 2019"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Analog Circuits",
+  "topic": "Op-Amp Circuits",
+  "year": 2014,
+  "type": "MCQ",
+  "question": "An ideal op-amp integrator is given a constant positive DC step input. Its output is",
+  "options": [
+   "A linearly decreasing ramp",
+   "A constant DC voltage",
+   "An exponentially rising voltage",
+   "A sinusoid"
+  ],
+  "answer": 0,
+  "difficulty": 1,
+  "solution": "For an integrator, Vout = -(1/RC) times the integral of the input. The integral of a positive step is a positive ramp, and the inverting sign makes it a linearly decreasing ramp.",
+  "source": "GATE EC 2014"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Analog Circuits",
+  "topic": "Op-Amp Circuits",
+  "year": 2021,
+  "type": "MCQ",
+  "question": "In an op-amp Schmitt trigger, the saturation voltages are +10 V and -10 V, and the reference (threshold) divider uses R1 = 10 kohm and R2 = 40 kohm, so the thresholds are +/- [R1/(R1+R2)] x Vsat. The upper trip point (UTP) is",
+  "options": [
+   "+2 V",
+   "+5 V",
+   "+8 V",
+   "+10 V"
+  ],
+  "answer": 0,
+  "difficulty": 3,
+  "solution": "UTP = +Vsat x R1/(R1 + R2) = 10 x 10/(10 + 40) = 10 x 0.2 = +2 V. The lower trip point is symmetrically -2 V.",
+  "source": "GATE EC 2021"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Analog Circuits",
+  "topic": "Op-Amp Circuits",
+  "year": 2023,
+  "type": "NAT",
+  "question": "An ideal op-amp summing amplifier has Rf = 10 kohm. Input V1 = 1 V is applied through R1 = 10 kohm and input V2 = 2 V is applied through R2 = 20 kohm to the inverting node. The output voltage (in V) is _____.",
+  "options": null,
+  "answer": -2,
+  "difficulty": 2,
+  "solution": "Vout = -Rf [V1/R1 + V2/R2] = -[ (10/10)(1) + (10/20)(2) ] = -[1 + 1] = -2 V.",
+  "source": "GATE EC 2023"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Analog Circuits",
+  "topic": "Feedback, Oscillators and Filters",
+  "year": 2017,
+  "type": "MCQ",
+  "question": "For sustained oscillations in a feedback oscillator, the Barkhausen criterion requires that at the oscillation frequency the loop gain A beta satisfies",
+  "options": [
+   "|A beta| = 1 and phase of A beta = 0 degrees (or a multiple of 360 degrees)",
+   "|A beta| = 0 and phase of A beta = 180 degrees",
+   "|A beta| >> 1 and phase of A beta = 180 degrees",
+   "|A beta| < 1 and phase of A beta = 0 degrees"
+  ],
+  "answer": 0,
+  "difficulty": 1,
+  "solution": "Barkhausen's criterion states the total loop phase shift must be 0 degrees (modulo 360 degrees) so feedback is positive. The loop-gain magnitude must equal exactly 1 for sustained, undistorted oscillations.",
+  "source": "GATE EC 2017"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Analog Circuits",
+  "topic": "Feedback, Oscillators and Filters",
+  "year": 2020,
+  "type": "MCQ",
+  "question": "An RC phase-shift oscillator uses R = 10 kohm and C = 0.01 microF in each of its three RC sections. Its frequency of oscillation is approximately",
+  "options": [
+   "650 Hz",
+   "1592 Hz",
+   "325 Hz",
+   "2600 Hz"
+  ],
+  "answer": 0,
+  "difficulty": 3,
+  "solution": "For an RC phase-shift oscillator, f = 1 / (2 pi R C sqrt(6)). Substituting R = 10 kohm and C = 0.01 microF gives f = 1 / (2 pi x 1e4 x 1e-8 x 2.449), which is approximately 650 Hz.",
+  "source": "GATE EC 2020"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Electronic Devices",
+  "topic": "Semiconductors and PN Junction",
+  "year": 2015,
+  "type": "MCQ",
+  "question": "The intrinsic carrier concentration of silicon at room temperature (300 K) is approximately",
+  "options": [
+   "1.5e10 per cm^3",
+   "1.5e6 per cm^3",
+   "1.5e15 per cm^3",
+   "1.5e20 per cm^3"
+  ],
+  "answer": 0,
+  "difficulty": 1,
+  "solution": "For silicon at 300 K, ni is about 1.5 x 10^10 per cm^3, the standard value used in GATE. It rises exponentially with temperature as ni^2 varies with exp(-Eg/kT).",
+  "source": "GATE EC 2015"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Electronic Devices",
+  "topic": "Semiconductors and PN Junction",
+  "year": 2018,
+  "type": "MCQ",
+  "question": "A silicon PN junction has Na = 1e16 per cm^3 and Nd = 1e16 per cm^3. Taking ni = 1.5e10 per cm^3 and Vt = 26 mV, the built-in potential Vbi is approximately",
+  "options": [
+   "0.70 V",
+   "0.35 V",
+   "1.12 V",
+   "0.07 V"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "Vbi = Vt ln(Na Nd / ni^2) = 0.026 x ln(1e32 / 2.25e20) = 0.026 x ln(4.44e11). ln(4.44e11) is about 26.8, giving Vbi approximately 0.70 V.",
+  "source": "GATE EC 2018"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Electronic Devices",
+  "topic": "Semiconductors and PN Junction",
+  "year": 2016,
+  "type": "MCQ",
+  "question": "When the reverse-bias voltage applied to an abrupt PN junction is increased, the width of the depletion region",
+  "options": [
+   "Increases, proportional to sqrt(Vbi + Vr)",
+   "Decreases, proportional to 1/sqrt(Vr)",
+   "Remains unchanged",
+   "Increases linearly with Vr"
+  ],
+  "answer": 0,
+  "difficulty": 1,
+  "solution": "For an abrupt junction, W = sqrt[ (2 eps / q) (1/Na + 1/Nd) (Vbi + Vr) ]. Hence the depletion width grows as the square root of the total junction voltage (Vbi + Vr).",
+  "source": "GATE EC 2016"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Electronic Devices",
+  "topic": "MOSFET and MOS Capacitor",
+  "year": 2019,
+  "type": "MCQ",
+  "question": "An n-channel MOSFET has threshold voltage Vt = 1 V. It is biased at Vgs = 3 V and Vds = 1 V. The device operates in the",
+  "options": [
+   "Linear (triode) region",
+   "Saturation region",
+   "Cutoff region",
+   "Breakdown region"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "The device is ON since Vgs > Vt, and the overdrive is Vgs - Vt = 2 V. Since Vds = 1 V < Vgs - Vt = 2 V, the channel is not pinched off, so the MOSFET is in the linear (triode) region.",
+  "source": "GATE EC 2019"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Electronic Devices",
+  "topic": "MOSFET and MOS Capacitor",
+  "year": 2022,
+  "type": "NAT",
+  "question": "An n-channel MOSFET operates in saturation with mu_n Cox = 100 microA/V^2, W/L = 10, Vgs = 3 V and Vt = 1 V. Neglecting channel-length modulation, the drain current (in mA) is _____.",
+  "options": null,
+  "answer": 2,
+  "difficulty": 3,
+  "solution": "In saturation, Id = (1/2) mu_n Cox (W/L) (Vgs - Vt)^2 = 0.5 x 100e-6 x 10 x (3 - 1)^2. This equals 0.5 x 1e-3 x 4 = 2e-3 A = 2 mA.",
+  "source": "GATE EC 2022"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Electronic Devices",
+  "topic": "MOSFET and MOS Capacitor",
+  "year": 2020,
+  "type": "MCQ",
+  "question": "For an n-channel MOSFET fabricated on a p-type substrate, if the substrate doping concentration Na is increased (all else remaining the same), the threshold voltage Vt",
+  "options": [
+   "Increases",
+   "Decreases",
+   "Remains unchanged",
+   "Becomes negative"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "Higher Na raises the Fermi potential phi_F and also increases the depletion charge Qd = sqrt(2 eps q Na 2 phi_F). Both terms increase Vt = Vfb + 2 phi_F + Qd/Cox, so the threshold voltage increases.",
+  "source": "GATE EC 2020"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Electronic Devices",
+  "topic": "Carrier Transport and Device Physics",
+  "year": 2017,
+  "type": "NAT",
+  "question": "The electron mobility in a semiconductor is 1000 cm^2/(V s). Using the Einstein relation with Vt = 26 mV at 300 K, the electron diffusion constant Dn (in cm^2/s) is _____.",
+  "options": null,
+  "answer": 26,
+  "difficulty": 1,
+  "solution": "By the Einstein relation, D / mu = Vt (kT/q). So Dn = mu_n x Vt = 1000 x 0.026 = 26 cm^2/s.",
+  "source": "GATE EC 2017"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Electronic Devices",
+  "topic": "Carrier Transport and Device Physics",
+  "year": 2024,
+  "type": "MCQ",
+  "question": "An n-type semiconductor has electron concentration n = 1e16 per cm^3 and electron mobility mu_n = 1000 cm^2/(V s). Taking q = 1.6e-19 C, the drift current density when an electric field of 100 V/cm is applied is",
+  "options": [
+   "160 A/cm^2",
+   "16 A/cm^2",
+   "1.6 A/cm^2",
+   "1600 A/cm^2"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "Drift current density J = q n mu_n E = 1.6e-19 x 1e16 x 1000 x 100. Evaluating gives J = 160 A/cm^2.",
+  "source": "GATE EC 2024"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Mechanics",
+  "year": 2019,
+  "type": "MCQ",
+  "question": "A particle moves in a circle of radius 2 m with a constant speed of 4 m/s. What is its centripetal acceleration?",
+  "options": [
+   "4 m/s^2",
+   "8 m/s^2",
+   "16 m/s^2",
+   "2 m/s^2"
+  ],
+  "answer": 1,
+  "difficulty": 1,
+  "solution": "Centripetal acceleration a = v^2 / r = 4^2 / 2 = 16 / 2 = 8 m/s^2, directed towards the centre.",
+  "source": "JEE Main 2019"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Mechanics",
+  "year": 2021,
+  "type": "MCQ",
+  "question": "The moment of inertia of a uniform solid sphere of mass M and radius R about an axis through its diameter is",
+  "options": [
+   "(1/2) M R^2",
+   "(2/5) M R^2",
+   "(2/3) M R^2",
+   "M R^2"
+  ],
+  "answer": 1,
+  "difficulty": 2,
+  "solution": "For a uniform solid sphere about a diameter, I = (2/5) M R^2. This is smaller than for a hollow sphere, (2/3) M R^2, because mass lies closer to the axis.",
+  "source": "JEE Main 2021"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Mechanics",
+  "year": 2020,
+  "type": "MCQ",
+  "question": "A satellite of mass m moves in a circular orbit of radius r around the Earth, of mass M. Its total mechanical energy is",
+  "options": [
+   "- G M m / r",
+   "- G M m / (2 r)",
+   "G M m / (2 r)",
+   "- 2 G M m / r"
+  ],
+  "answer": 1,
+  "difficulty": 2,
+  "solution": "For a circular orbit, kinetic energy is G M m / (2 r) and potential energy is - G M m / r. Adding them gives total energy - G M m / (2 r).",
+  "source": "JEE Main 2020"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Mechanics",
+  "year": 2018,
+  "type": "MCQ",
+  "question": "A particle executes simple harmonic motion given by x = 0.05 sin (100 pi t) metre, where t is in seconds. The frequency of oscillation is",
+  "options": [
+   "25 Hz",
+   "50 Hz",
+   "100 Hz",
+   "200 Hz"
+  ],
+  "answer": 1,
+  "difficulty": 1,
+  "solution": "Comparing with x = A sin (2 pi f t), 2 pi f = 100 pi, so f = 50 Hz.",
+  "source": "JEE Main 2018"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Mechanics",
+  "year": 2022,
+  "type": "NAT",
+  "question": "A body of mass 5 kg has its speed increased from 2 m/s to 6 m/s by a force. The work done by the force, in joule, is",
+  "options": null,
+  "answer": 80,
+  "difficulty": 2,
+  "solution": "By the work-energy theorem, work done = change in kinetic energy = (1/2) x 5 x (6^2 - 2^2) = (1/2) x 5 x 32 = 80 J.",
+  "source": "JEE Main 2022"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Electrodynamics",
+  "year": 2019,
+  "type": "MCQ",
+  "question": "Resistors of 2 ohm and 4 ohm are connected in parallel. The equivalent resistance of the combination is",
+  "options": [
+   "6 ohm",
+   "3 ohm",
+   "4/3 ohm",
+   "2 ohm"
+  ],
+  "answer": 2,
+  "difficulty": 1,
+  "solution": "For parallel resistors, 1 / R = 1/2 + 1/4 = 3/4, so R = 4/3 ohm, less than the smallest individual resistance.",
+  "source": "JEE Main 2019"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Electrodynamics",
+  "year": 2020,
+  "type": "MCQ",
+  "question": "The electric potential at a point at distance r from a point charge Q in vacuum is",
+  "options": [
+   "(1 / (4 pi epsilon0)) x Q / r^2",
+   "(1 / (4 pi epsilon0)) x Q / r",
+   "(1 / (4 pi epsilon0)) x Q x r",
+   "(4 pi epsilon0) x Q / r"
+  ],
+  "answer": 1,
+  "difficulty": 2,
+  "solution": "Potential is work done per unit charge in bringing a test charge from infinity, V = (1 / (4 pi epsilon0)) x Q / r. It falls as 1/r, unlike the field which falls as 1/r^2.",
+  "source": "JEE Main 2020"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Electrodynamics",
+  "year": 2021,
+  "type": "MCQ",
+  "question": "A dielectric slab of dielectric constant K completely fills the space between the plates of a parallel plate capacitor of original capacitance C. The new capacitance is",
+  "options": [
+   "C / K",
+   "C",
+   "K C",
+   "K^2 C"
+  ],
+  "answer": 2,
+  "difficulty": 1,
+  "solution": "Inserting a dielectric multiplies the capacitance by the dielectric constant, so the new capacitance is K C.",
+  "source": "JEE Main 2021"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Electrodynamics",
+  "year": 2023,
+  "type": "NAT",
+  "question": "A long straight wire carries a current of 10 A. The magnitude of the magnetic field at a point 5 cm from the wire, in units of 10^-5 tesla, is",
+  "options": null,
+  "answer": 4,
+  "difficulty": 3,
+  "solution": "B = mu0 I / (2 pi r) = (4 pi x 10^-7 x 10) / (2 pi x 0.05) = 4 x 10^-5 tesla, so the answer in units of 10^-5 tesla is 4.",
+  "source": "JEE Main 2023"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Optics and Modern Physics",
+  "year": 2019,
+  "type": "MCQ",
+  "question": "In the photoelectric effect, increasing the frequency of the incident light, keeping it above the threshold frequency, will",
+  "options": [
+   "only increase the number of photoelectrons emitted",
+   "increase the maximum kinetic energy of the photoelectrons",
+   "decrease the maximum kinetic energy of the photoelectrons",
+   "stop the emission of photoelectrons"
+  ],
+  "answer": 1,
+  "difficulty": 1,
+  "solution": "By Einstein's equation, maximum kinetic energy = h f - work function, so it increases linearly with frequency. Intensity, not frequency, controls the number of photoelectrons.",
+  "source": "JEE Main 2019"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Optics and Modern Physics",
+  "year": 2020,
+  "type": "MCQ",
+  "question": "The energy of an electron in the second orbit (n = 2) of a hydrogen atom is",
+  "options": [
+   "-13.6 eV",
+   "-6.8 eV",
+   "-3.4 eV",
+   "-1.5 eV"
+  ],
+  "answer": 2,
+  "difficulty": 2,
+  "solution": "In the Bohr model, E_n = -13.6 / n^2 eV. For n = 2, E = -13.6 / 4 = -3.4 eV.",
+  "source": "JEE Main 2020"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Optics and Modern Physics",
+  "year": 2021,
+  "type": "MCQ",
+  "question": "An object is placed 30 cm from a convex lens of focal length 20 cm, on the principal axis. The image is formed at a distance of",
+  "options": [
+   "10 cm",
+   "30 cm",
+   "60 cm",
+   "12 cm"
+  ],
+  "answer": 2,
+  "difficulty": 3,
+  "solution": "Using the lens formula 1/v - 1/u = 1/f with u = -30 cm and f = +20 cm gives 1/v = 1/20 - 1/30 = 1/60, so v = 60 cm on the other side of the lens.",
+  "source": "JEE Main 2021"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Optics and Modern Physics",
+  "year": 2022,
+  "type": "MCQ",
+  "question": "A radioactive sample has a half-life of 5 days. The fraction of the original sample remaining after 15 days is",
+  "options": [
+   "1/2",
+   "1/4",
+   "1/8",
+   "1/16"
+  ],
+  "answer": 2,
+  "difficulty": 2,
+  "solution": "15 days is 3 half-lives. The remaining fraction is (1/2)^3 = 1/8 of the original sample.",
+  "source": "JEE Main 2022"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Physical Chemistry",
+  "year": 2018,
+  "type": "MCQ",
+  "question": "The mass of one mole of carbon dioxide, CO2, is (atomic masses: C = 12, O = 16)",
+  "options": [
+   "28 g",
+   "32 g",
+   "44 g",
+   "12 g"
+  ],
+  "answer": 2,
+  "difficulty": 1,
+  "solution": "Molar mass of CO2 = 12 + 2 x 16 = 44 g per mole.",
+  "source": "JEE Main 2018"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Physical Chemistry",
+  "year": 2020,
+  "type": "MCQ",
+  "question": "For the free expansion of an ideal gas into a vacuum under adiabatic conditions, which statement is correct?",
+  "options": [
+   "Work done by the gas is positive",
+   "Heat absorbed by the gas is positive",
+   "The internal energy of the gas remains unchanged",
+   "The temperature of the gas increases"
+  ],
+  "answer": 2,
+  "difficulty": 2,
+  "solution": "In free expansion against vacuum, work done is zero, and under adiabatic conditions heat exchange is also zero. By the first law, change in internal energy is zero, so temperature is unchanged.",
+  "source": "JEE Main 2020"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Physical Chemistry",
+  "year": 2021,
+  "type": "MCQ",
+  "question": "The pH of a 0.01 M aqueous solution of HCl at 298 K is",
+  "options": [
+   "1",
+   "2",
+   "7",
+   "12"
+  ],
+  "answer": 1,
+  "difficulty": 2,
+  "solution": "HCl is a strong acid and dissociates completely, so [H+] = 0.01 = 10^-2 M. pH = - log base 10 (10^-2) = 2.",
+  "source": "JEE Main 2021"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Physical Chemistry",
+  "year": 2019,
+  "type": "MCQ",
+  "question": "For the cell Zn(s) | Zn2+ || Cu2+ | Cu(s), given the standard reduction potential of Zn2+/Zn is -0.76 V and of Cu2+/Cu is +0.34 V, the standard cell potential is",
+  "options": [
+   "0.42 V",
+   "-1.10 V",
+   "1.10 V",
+   "-0.42 V"
+  ],
+  "answer": 2,
+  "difficulty": 3,
+  "solution": "E degree cell = E degree cathode - E degree anode = 0.34 - (-0.76) = 1.10 V. Copper is reduced and zinc is oxidised.",
+  "source": "JEE Main 2019"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Organic Chemistry",
+  "year": 2022,
+  "type": "MCQ",
+  "question": "Which of the following compounds is the most acidic?",
+  "options": [
+   "Ethanol",
+   "Phenol",
+   "Diethyl ether",
+   "Ethane"
+  ],
+  "answer": 1,
+  "difficulty": 1,
+  "solution": "Phenol is most acidic because its conjugate base, the phenoxide ion, is resonance stabilised by the benzene ring. Ethanol, ether and ethane have no such stabilisation.",
+  "source": "JEE Main 2022"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Organic Chemistry",
+  "year": 2017,
+  "type": "MCQ",
+  "question": "Ozonolysis of ethene, followed by treatment with zinc and water, gives as the organic product",
+  "options": [
+   "Ethanol",
+   "Acetaldehyde",
+   "Formaldehyde",
+   "Formic acid"
+  ],
+  "answer": 2,
+  "difficulty": 1,
+  "solution": "Reductive ozonolysis cleaves the C=C bond of ethene, CH2=CH2, giving two molecules of formaldehyde, HCHO.",
+  "source": "JEE Main 2017"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Organic Chemistry",
+  "year": 2021,
+  "type": "MCQ",
+  "question": "Acetaldehyde on treatment with dilute sodium hydroxide undergoes aldol condensation. The aldol addition product is",
+  "options": [
+   "2-hydroxypropanal",
+   "3-hydroxybutanal",
+   "Butanoic acid",
+   "Ethanol"
+  ],
+  "answer": 1,
+  "difficulty": 2,
+  "solution": "Two molecules of acetaldehyde combine: the alpha carbon of one adds to the carbonyl carbon of the other, giving CH3-CH(OH)-CH2-CHO, which is 3-hydroxybutanal.",
+  "source": "JEE Main 2021"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Organic Chemistry",
+  "year": 2020,
+  "type": "MCQ",
+  "question": "Which of the following alkyl halides reacts fastest by an SN1 mechanism?",
+  "options": [
+   "(CH3)3C-Br",
+   "CH3-Br",
+   "CH3CH2-Br",
+   "(CH3)2CH-Br"
+  ],
+  "answer": 0,
+  "difficulty": 3,
+  "solution": "SN1 rate depends on carbocation stability. (CH3)3C-Br forms a tertiary carbocation, the most stable, so it reacts fastest.",
+  "source": "JEE Main 2020"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Inorganic Chemistry",
+  "year": 2019,
+  "type": "MCQ",
+  "question": "Which element has the highest electronegativity on the Pauling scale?",
+  "options": [
+   "Chlorine",
+   "Oxygen",
+   "Fluorine",
+   "Nitrogen"
+  ],
+  "answer": 2,
+  "difficulty": 1,
+  "solution": "Fluorine is the most electronegative element, with a Pauling value of about 4.0, as it is the smallest highly electron-attracting halogen.",
+  "source": "JEE Main 2019"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Inorganic Chemistry",
+  "year": 2018,
+  "type": "MCQ",
+  "question": "The hybridization of carbon in methane, CH4, and its molecular shape are",
+  "options": [
+   "sp, linear",
+   "sp2, trigonal planar",
+   "sp3, tetrahedral",
+   "sp3, square planar"
+  ],
+  "answer": 2,
+  "difficulty": 2,
+  "solution": "Carbon in CH4 forms four sigma bonds with no lone pair, so it is sp3 hybridised and the molecule is tetrahedral with bond angle about 109.5 degrees.",
+  "source": "JEE Main 2018"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Inorganic Chemistry",
+  "year": 2021,
+  "type": "MCQ",
+  "question": "The oxidation state of iron in K4[Fe(CN)6] is",
+  "options": [
+   "+3",
+   "+2",
+   "0",
+   "+6"
+  ],
+  "answer": 1,
+  "difficulty": 2,
+  "solution": "Let the oxidation state of Fe be x. Then 4 x (+1) + x + 6 x (-1) = 0, so x = +2.",
+  "source": "JEE Main 2021"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Inorganic Chemistry",
+  "year": 2023,
+  "type": "NAT",
+  "question": "The number of unpaired electrons in a high-spin Fe3+ ion (atomic number of Fe = 26) is",
+  "options": null,
+  "answer": 5,
+  "difficulty": 3,
+  "solution": "Fe3+ has the configuration 3d^5. In a high-spin state all five d electrons remain unpaired, one in each d orbital, by Hund's rule.",
+  "source": "JEE Main 2023"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Algebra",
+  "year": 2019,
+  "type": "MCQ",
+  "question": "If alpha and beta are the roots of x^2 - 5x + 6 = 0, then alpha + beta is equal to",
+  "options": [
+   "6",
+   "-5",
+   "5",
+   "-6"
+  ],
+  "answer": 2,
+  "difficulty": 1,
+  "solution": "For x^2 - 5x + 6 = 0, sum of roots = - (coefficient of x) / (coefficient of x^2) = 5. The roots are 2 and 3, whose sum is indeed 5.",
+  "source": "JEE Main 2019"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Algebra",
+  "year": 2020,
+  "type": "MCQ",
+  "question": "The 10th term of the arithmetic progression 2, 5, 8, 11, ... is",
+  "options": [
+   "26",
+   "29",
+   "32",
+   "20"
+  ],
+  "answer": 1,
+  "difficulty": 1,
+  "solution": "Here a = 2 and common difference d = 3. The 10th term = a + 9d = 2 + 27 = 29.",
+  "source": "JEE Main 2020"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Algebra",
+  "year": 2021,
+  "type": "NAT",
+  "question": "The determinant of the matrix [[1, 2], [3, 4]] is",
+  "options": null,
+  "answer": -2,
+  "difficulty": 2,
+  "solution": "Determinant = 1 x 4 - 2 x 3 = 4 - 6 = -2.",
+  "source": "JEE Main 2021"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Algebra",
+  "year": 2022,
+  "type": "MCQ",
+  "question": "A fair die is rolled once. The probability of getting an even number is",
+  "options": [
+   "1/6",
+   "1/3",
+   "1/2",
+   "2/3"
+  ],
+  "answer": 2,
+  "difficulty": 2,
+  "solution": "The even outcomes are 2, 4 and 6, that is 3 favourable outcomes out of 6, so the probability is 3/6 = 1/2.",
+  "source": "JEE Main 2022"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Calculus",
+  "year": 2018,
+  "type": "MCQ",
+  "question": "The value of limit as x tends to 0 of (sin x) / x is",
+  "options": [
+   "0",
+   "1",
+   "-1",
+   "does not exist"
+  ],
+  "answer": 1,
+  "difficulty": 1,
+  "solution": "This is the standard limit limit as x tends to 0 of (sin x) / x = 1, with x measured in radians.",
+  "source": "JEE Main 2018"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Calculus",
+  "year": 2020,
+  "type": "MCQ",
+  "question": "The value of the integral from 0 to pi/2 of sin x dx is",
+  "options": [
+   "0",
+   "2",
+   "1",
+   "-1"
+  ],
+  "answer": 2,
+  "difficulty": 2,
+  "solution": "Integral of sin x is -cos x. Evaluating from 0 to pi/2 gives -cos (pi/2) + cos 0 = 0 + 1 = 1.",
+  "source": "JEE Main 2020"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Calculus",
+  "year": 2021,
+  "type": "MCQ",
+  "question": "The area under the curve y = x^2 from x = 0 to x = 1, in square units, is",
+  "options": [
+   "1",
+   "1/2",
+   "1/3",
+   "1/4"
+  ],
+  "answer": 2,
+  "difficulty": 3,
+  "solution": "Area = integral from 0 to 1 of x^2 dx = [x^3 / 3] from 0 to 1 = 1/3 square units.",
+  "source": "JEE Main 2021"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Calculus",
+  "year": 2019,
+  "type": "MCQ",
+  "question": "If f(x) = x^3, then f'(2) is equal to",
+  "options": [
+   "6",
+   "8",
+   "12",
+   "3"
+  ],
+  "answer": 2,
+  "difficulty": 1,
+  "solution": "f'(x) = 3 x^2, so f'(2) = 3 x 4 = 12.",
+  "source": "JEE Main 2019"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry and Vectors",
+  "year": 2022,
+  "type": "MCQ",
+  "question": "The slope of a line perpendicular to the line y = 2x + 3 is",
+  "options": [
+   "2",
+   "-2",
+   "1/2",
+   "-1/2"
+  ],
+  "answer": 3,
+  "difficulty": 1,
+  "solution": "The given line has slope 2. Slopes of perpendicular lines multiply to -1, so the required slope is -1/2.",
+  "source": "JEE Main 2022"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry and Vectors",
+  "year": 2017,
+  "type": "MCQ",
+  "question": "The radius of the circle x^2 + y^2 = 25 is",
+  "options": [
+   "25",
+   "10",
+   "5",
+   "sqrt(5)"
+  ],
+  "answer": 2,
+  "difficulty": 1,
+  "solution": "Comparing with x^2 + y^2 = r^2 gives r^2 = 25, so the radius r = 5.",
+  "source": "JEE Main 2017"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry and Vectors",
+  "year": 2020,
+  "type": "MCQ",
+  "question": "The magnitude of the vector 2 i + 3 j + 6 k is",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "49"
+  ],
+  "answer": 2,
+  "difficulty": 2,
+  "solution": "Magnitude = sqrt(2^2 + 3^2 + 6^2) = sqrt(4 + 9 + 36) = sqrt(49) = 7.",
+  "source": "JEE Main 2020"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry and Vectors",
+  "year": 2023,
+  "type": "MCQ",
+  "question": "The distance of the point (1, 2, 2) from the origin is",
+  "options": [
+   "9",
+   "3",
+   "sqrt(5)",
+   "5"
+  ],
+  "answer": 1,
+  "difficulty": 3,
+  "solution": "Distance from origin = sqrt(1^2 + 2^2 + 2^2) = sqrt(1 + 4 + 4) = sqrt(9) = 3.",
+  "source": "JEE Main 2023"
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "NEET",
+  "options": [
+   "The highest point of the circle",
+   "The lowest point of the circle",
+   "A point where the wire is horizontal",
+   "A point where the tension is minimum"
+  ],
+  "question": "A mass m is attached to a thin wire and whirled in a vertical circle. The wire is most likely to break when the mass is at:",
+  "solution": "Tension in the wire is maximum at the lowest point, where both the weight of the mass and the centripetal requirement act to stretch the wire. Hence the wire is most likely to break there.",
+  "source": "NEET 2019",
+  "subject": "Physics",
+  "topic": "Mechanics",
+  "type": "MCQ",
+  "year": 2019
+ },
+ {
+  "answer": 0,
+  "difficulty": 3,
+  "exam": "NEET",
+  "options": [
+   "sqrt(gR (mu_s + tan theta) / (1 - mu_s tan theta))",
+   "sqrt(g/R (mu_s + tan theta) / (1 - mu_s tan theta))",
+   "sqrt(g/R (mu_s + tan theta) / (1 - mu_s tan theta))^2",
+   "sqrt(gR (mu_s - tan theta) / (1 + mu_s tan theta))"
+  ],
+  "question": "A car is negotiating a curved road of radius R. The road is banked at an angle theta. The coefficient of friction between the tyres of the car and the road is mu_s. The maximum safe velocity on this road is:",
+  "solution": "At maximum safe speed friction acts down the slope. Resolving the normal reaction and friction horizontally and vertically gives v_max = sqrt(gR (mu_s + tan theta) / (1 - mu_s tan theta)).",
+  "source": "NEET 2016",
+  "subject": "Physics",
+  "topic": "Mechanics",
+  "type": "MCQ",
+  "year": 2016
+ },
+ {
+  "answer": 3,
+  "difficulty": 1,
+  "exam": "NEET",
+  "options": [
+   "Rotational kinetic energy",
+   "Moment of inertia",
+   "Angular velocity",
+   "Angular momentum"
+  ],
+  "question": "A solid sphere is rotating freely about its symmetry axis in free space. The radius of the sphere is increased keeping its mass same. Which of the following physical quantities would remain same for the sphere?",
+  "solution": "In free space no external torque acts on the sphere, so its angular momentum L = I omega remains constant, even though I increases and omega decreases.",
+  "source": "NEET 2018",
+  "subject": "Physics",
+  "topic": "Mechanics",
+  "type": "MCQ",
+  "year": 2018
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "NEET",
+  "options": [
+   "5 rad/s",
+   "10 rad/s",
+   "15 rad/s",
+   "20 rad/s"
+  ],
+  "question": "A block of mass 10 kg is placed against the inside wall of a hollow cylindrical drum of radius 1 m. The coefficient of friction between the block and the wall is 0.1. The minimum rotational speed of the cylinder which enables the block to stay without slipping is (g = 10 m/s^2):",
+  "solution": "The normal reaction provides the centripetal force, N = m omega^2 R, and friction must balance weight: mu N = mg. So omega = sqrt(g / (mu R)) = sqrt(10 / (0.1 x 1)) = 10 rad/s.",
+  "source": "NEET 2019",
+  "subject": "Physics",
+  "topic": "Mechanics",
+  "type": "MCQ",
+  "year": 2019
+ },
+ {
+  "answer": 2,
+  "difficulty": 2,
+  "exam": "NEET",
+  "options": [
+   "0.5 cm",
+   "1 cm",
+   "2 cm",
+   "4 cm"
+  ],
+  "question": "An electric dipole is placed at an angle of 30 degrees with an electric field of intensity 2 x 10^5 N/C. It experiences a torque equal to 4 N m. The charge on the dipole, if the dipole length is to be calculated, is 2 mC. The length of the dipole is:",
+  "solution": "Torque tau = pE sin theta, so p = 4 / (2 x 10^5 x sin 30) = 4 x 10^-5 C m. Length = p / q = 4 x 10^-5 / 2 x 10^-3 = 0.02 m = 2 cm.",
+  "source": "NEET 2016",
+  "subject": "Physics",
+  "topic": "Electrodynamics and Optics",
+  "type": "MCQ",
+  "year": 2016
+ },
+ {
+  "answer": 2,
+  "difficulty": 2,
+  "exam": "NEET",
+  "options": [
+   "I0 / 2",
+   "I0 / 4",
+   "I0 / 8",
+   "I0 / 16"
+  ],
+  "question": "Two polaroids P1 and P2 are placed with their axes perpendicular to each other. Unpolarised light of intensity I0 is incident on P1. A third polaroid P3 is kept in between P1 and P2 such that its axis makes an angle of 45 degrees with that of P1. The intensity of transmitted light through P2 is:",
+  "solution": "After P1 the intensity is I0/2. By Malus law, after P3 it is (I0/2) cos^2 45 = I0/4, and after P2, whose axis is at 45 degrees to P3, it is (I0/4) cos^2 45 = I0/8.",
+  "source": "NEET 2017",
+  "subject": "Physics",
+  "topic": "Electrodynamics and Optics",
+  "type": "MCQ",
+  "year": 2017
+ },
+ {
+  "answer": 0,
+  "difficulty": 1,
+  "exam": "NEET",
+  "options": [
+   "60 microA and 60 microA",
+   "60 microA and zero",
+   "Zero and 60 microA",
+   "Zero and zero"
+  ],
+  "question": "A parallel plate capacitor of capacitance 20 microF is being charged by a voltage source whose potential is changing at the rate of 3 V/s. The conduction current through the connecting wires and the displacement current through the capacitor, respectively, are:",
+  "solution": "Displacement current = C dV/dt = 20 x 10^-6 x 3 = 60 microA. The conduction current in the wires equals the displacement current between the plates, so both are 60 microA.",
+  "source": "NEET 2019",
+  "subject": "Physics",
+  "topic": "Electrodynamics and Optics",
+  "type": "MCQ",
+  "year": 2019
+ },
+ {
+  "answer": 0,
+  "difficulty": 1,
+  "exam": "NEET",
+  "options": [
+   "Zero",
+   "0.5 N/C",
+   "1 N/C",
+   "5 N/C"
+  ],
+  "question": "In a certain region of space with volume 0.2 m^3, the electric potential is found to be 5 V throughout. The magnitude of the electric field in this region is:",
+  "solution": "Electric field is the negative gradient of potential, E = -dV/dr. Since the potential is constant (5 V) throughout the region, dV/dr = 0 and the electric field is zero.",
+  "source": "NEET 2020",
+  "subject": "Physics",
+  "topic": "Electrodynamics and Optics",
+  "type": "MCQ",
+  "year": 2020
+ },
+ {
+  "answer": 0,
+  "difficulty": 2,
+  "exam": "NEET",
+  "options": [
+   "1 / (sqrt(2) n pi d^2)",
+   "1 / (sqrt(2) n pi d)",
+   "1 / (sqrt(2) n^2 pi d^2)",
+   "1 / (sqrt(2) n^2 pi^2 d^2)"
+  ],
+  "question": "The mean free path for a gas, with molecular diameter d and number density n, can be expressed as:",
+  "solution": "From kinetic theory, the mean free path is lambda = 1 / (sqrt(2) n pi d^2), where the sqrt(2) factor accounts for the relative motion of the molecules.",
+  "source": "NEET 2020",
+  "subject": "Physics",
+  "topic": "Modern Physics and Thermodynamics",
+  "type": "MCQ",
+  "year": 2020
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "NEET",
+  "options": [
+   "h / sqrt(m k_B T)",
+   "h / sqrt(3 m k_B T)",
+   "2h / sqrt(3 m k_B T)",
+   "2h / sqrt(m k_B T)"
+  ],
+  "question": "The de Broglie wavelength of a neutron of mass m in thermal equilibrium with heavy water at a temperature T (and Boltzmann constant k_B) is:",
+  "solution": "In thermal equilibrium the average kinetic energy is (3/2) k_B T, so the momentum is p = sqrt(2m x (3/2) k_B T) = sqrt(3 m k_B T). Hence lambda = h / p = h / sqrt(3 m k_B T).",
+  "source": "NEET 2017",
+  "subject": "Physics",
+  "topic": "Modern Physics and Thermodynamics",
+  "type": "MCQ",
+  "year": 2017
+ },
+ {
+  "answer": 3,
+  "difficulty": 3,
+  "exam": "NEET",
+  "options": [
+   "0.9 MeV",
+   "9.4 MeV",
+   "804 MeV",
+   "216 MeV"
+  ],
+  "question": "A nucleus with mass number 240 breaks into two fragments each of mass number 120. The binding energy per nucleon of the unfragmented nucleus is 7.6 MeV while that of each fragment is 8.5 MeV. The total gain in the binding energy in the process is:",
+  "solution": "Gain in binding energy = total binding energy of fragments - binding energy of parent = 240 x 8.5 - 240 x 7.6 = 240 x 0.9 = 216 MeV.",
+  "source": "NEET 2021",
+  "subject": "Physics",
+  "topic": "Modern Physics and Thermodynamics",
+  "type": "MCQ",
+  "year": 2021
+ },
+ {
+  "answer": 2,
+  "difficulty": 1,
+  "exam": "NEET",
+  "options": [
+   "Positive and positive",
+   "Positive and negative",
+   "Negative and negative",
+   "Negative and positive"
+  ],
+  "question": "For the reaction 2Cl(g) -> Cl2(g), the signs of delta H and delta S respectively are:",
+  "solution": "Bond formation is exothermic, so delta H is negative. Two moles of gas combine into one mole of gas, so disorder decreases and delta S is also negative.",
+  "source": "NEET 2019",
+  "subject": "Chemistry",
+  "topic": "Physical Chemistry",
+  "type": "MCQ",
+  "year": 2019
+ },
+ {
+  "answer": 3,
+  "difficulty": 3,
+  "exam": "NEET",
+  "options": [
+   "4 RT",
+   "15 RT",
+   "9 RT",
+   "11 RT"
+  ],
+  "question": "A gas mixture consists of 2 moles of O2 and 4 moles of Ar at temperature T. Neglecting all vibrational modes, the total internal energy of the system is:",
+  "solution": "O2 is diatomic, contributing (5/2) RT per mole: 2 x (5/2) RT = 5 RT. Ar is monatomic, contributing (3/2) RT per mole: 4 x (3/2) RT = 6 RT. Total internal energy = 5 RT + 6 RT = 11 RT.",
+  "source": "NEET 2017",
+  "subject": "Chemistry",
+  "topic": "Physical Chemistry",
+  "type": "MCQ",
+  "year": 2017
+ },
+ {
+  "answer": 0,
+  "difficulty": 3,
+  "exam": "NEET",
+  "options": [
+   "2 x 10^-13 M",
+   "2 x 10^-15 M",
+   "1 x 10^-13 M",
+   "1 x 10^8 M"
+  ],
+  "question": "The solubility of Ni(OH)2 in 0.1 M NaOH is: [Given: solubility product of Ni(OH)2 is 2 x 10^-15]",
+  "solution": "In 0.1 M NaOH, [OH-] = 0.1 M from the common ion effect. Solubility s = Ksp / [OH-]^2 = 2 x 10^-15 / (0.1)^2 = 2 x 10^-13 M.",
+  "source": "NEET 2020",
+  "subject": "Chemistry",
+  "topic": "Physical Chemistry",
+  "type": "MCQ",
+  "year": 2020
+ },
+ {
+  "answer": 0,
+  "difficulty": 1,
+  "exam": "NEET",
+  "options": [
+   "18 mL of water",
+   "0.00224 L of water vapour at 1 atm and 273 K",
+   "0.18 g of water",
+   "10^-3 mol of water"
+  ],
+  "question": "In which case is the number of molecules of water maximum?",
+  "solution": "18 mL of water has mass 18 g, i.e. 1 mole of water, which is more than 0.00224 L vapour at STP (10^-4 mol), 0.18 g (0.01 mol) and 10^-3 mol. So 18 mL of water has the maximum number of molecules.",
+  "source": "NEET 2018",
+  "subject": "Chemistry",
+  "topic": "Physical Chemistry",
+  "type": "MCQ",
+  "year": 2018
+ },
+ {
+  "answer": 2,
+  "difficulty": 2,
+  "exam": "NEET",
+  "options": [
+   "Isobutyl alcohol",
+   "Isopropyl alcohol",
+   "Tertiary butyl alcohol",
+   "Secondary butyl alcohol"
+  ],
+  "question": "The reaction between acetone and methylmagnesium chloride followed by hydrolysis gives:",
+  "solution": "The Grignard reagent CH3MgCl adds a methyl group to the carbonyl carbon of acetone, and hydrolysis of the adduct gives 2-methylpropan-2-ol, i.e. tertiary butyl alcohol.",
+  "source": "NEET 2020",
+  "subject": "Chemistry",
+  "topic": "Organic Chemistry",
+  "type": "MCQ",
+  "year": 2020
+ },
+ {
+  "answer": 0,
+  "difficulty": 1,
+  "exam": "NEET",
+  "options": [
+   "Phenol and iodomethane",
+   "Iodobenzene and methanol",
+   "Iodobenzene and iodomethane",
+   "Phenol and methanol"
+  ],
+  "question": "Anisole on cleavage with HI gives:",
+  "solution": "In anisole, the bond between oxygen and the methyl group breaks on reaction with HI because the aryl-oxygen bond has partial double bond character. The products are phenol and iodomethane.",
+  "source": "NEET 2020",
+  "subject": "Chemistry",
+  "topic": "Organic Chemistry",
+  "type": "MCQ",
+  "year": 2020
+ },
+ {
+  "answer": 0,
+  "difficulty": 2,
+  "exam": "NEET",
+  "options": [
+   "CH4",
+   "CH2=CH2",
+   "C2H6",
+   "CH3-CH=CH2"
+  ],
+  "question": "Hydrocarbon (A) reacts with bromine by substitution to give an alkyl bromide which by Wurtz reaction gives a gaseous hydrocarbon containing less than four carbon atoms. (A) is:",
+  "solution": "Methane on substitution gives CH3Br, which on Wurtz coupling gives ethane, C2H6, a gaseous hydrocarbon with only two carbon atoms. Hence (A) is CH4.",
+  "source": "NEET 2018",
+  "subject": "Chemistry",
+  "topic": "Organic Chemistry",
+  "type": "MCQ",
+  "year": 2018
+ },
+ {
+  "answer": 2,
+  "difficulty": 1,
+  "exam": "NEET",
+  "options": [
+   "Antibiotic",
+   "Analgesic",
+   "Antiseptic",
+   "Pesticide"
+  ],
+  "question": "A mixture of chloroxylenol and terpineol acts as:",
+  "solution": "A mixture of chloroxylenol and terpineol is Dettol, which is used as an antiseptic applied to living tissue such as wounds and cuts.",
+  "source": "NEET 2017",
+  "subject": "Chemistry",
+  "topic": "Organic Chemistry",
+  "type": "MCQ",
+  "year": 2017
+ },
+ {
+  "answer": 3,
+  "difficulty": 1,
+  "exam": "NEET",
+  "options": [
+   "SnO2",
+   "SiO2",
+   "ZnO",
+   "CO"
+  ],
+  "question": "Which of the following is a neutral oxide?",
+  "solution": "Carbon monoxide, CO, neither shows acidic nor basic character and is therefore a neutral oxide, whereas ZnO is amphoteric and SnO2 and SiO2 are acidic.",
+  "source": "NEET 2017",
+  "subject": "Chemistry",
+  "topic": "Inorganic Chemistry",
+  "type": "MCQ",
+  "year": 2017
+ },
+ {
+  "answer": 2,
+  "difficulty": 3,
+  "exam": "NEET",
+  "options": [
+   "O2",
+   "N2",
+   "C2",
+   "Be2"
+  ],
+  "question": "According to molecular orbital theory, which of the following diatomic molecular species has only pi bonds?",
+  "solution": "In C2 the bond order is 2 and both bonds arise from the filled pi bonding molecular orbitals (pi2px and pi2py), with no sigma bond between the atoms. Hence C2 has only pi bonds.",
+  "source": "NEET 2019",
+  "subject": "Chemistry",
+  "topic": "Inorganic Chemistry",
+  "type": "MCQ",
+  "year": 2019
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "NEET",
+  "options": [
+   "CuCO3.Cu(OH)2",
+   "[Cu(NH3)4]2+",
+   "Cu(OH)2",
+   "Cu(NH3)4SO4"
+  ],
+  "question": "Urea reacts with water to form compound A which decomposes to form B. B, when passed through aqueous Cu2+, forms a deep blue compound C. Compound C is:",
+  "solution": "Urea hydrolyses and decomposes to release ammonia (B). Ammonia with aqueous Cu2+ forms the deep blue tetraamminecopper(II) complex, [Cu(NH3)4]2+.",
+  "source": "NEET 2020",
+  "subject": "Chemistry",
+  "topic": "Inorganic Chemistry",
+  "type": "MCQ",
+  "year": 2020
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "NEET",
+  "options": [
+   "Trinuclear carbonyl",
+   "Mononuclear carbonyl",
+   "Tetranuclear carbonyl",
+   "Dinuclear carbonyl"
+  ],
+  "question": "Iron carbonyl, Fe(CO)5, is a:",
+  "solution": "Fe(CO)5 contains only one metal atom in the complex, so it is classified as a mononuclear carbonyl.",
+  "source": "NEET 2018",
+  "subject": "Chemistry",
+  "topic": "Inorganic Chemistry",
+  "type": "MCQ",
+  "year": 2018
+ },
+ {
+  "answer": 0,
+  "difficulty": 1,
+  "exam": "NEET",
+  "options": [
+   "Calcium",
+   "Magnesium",
+   "Sodium",
+   "Potassium"
+  ],
+  "question": "Name the ion responsible for unmasking of active sites on actin for the myosin head during muscle contraction:",
+  "solution": "Ca2+ ions released from the sarcoplasmic reticulum bind to troponin, which shifts tropomyosin and unmasks the active binding sites on actin for the myosin head.",
+  "source": "NEET 2016",
+  "subject": "Biology",
+  "topic": "Human Physiology",
+  "type": "MCQ",
+  "year": 2016
+ },
+ {
+  "answer": 3,
+  "difficulty": 2,
+  "exam": "NEET",
+  "options": [
+   "Chief cells",
+   "Mucous cells",
+   "Goblet cells",
+   "Parietal cells"
+  ],
+  "question": "Which of the following gastric cells indirectly help in erythropoiesis?",
+  "solution": "Parietal (oxyntic) cells secrete Castle's intrinsic factor, which is essential for the absorption of vitamin B12, and B12 is required for the maturation of RBCs, i.e. erythropoiesis.",
+  "source": "NEET 2018",
+  "subject": "Biology",
+  "topic": "Human Physiology",
+  "type": "MCQ",
+  "year": 2018
+ },
+ {
+  "answer": 2,
+  "difficulty": 1,
+  "exam": "NEET",
+  "options": [
+   "Medulla oblongata",
+   "Cerebellum",
+   "Hypothalamus",
+   "Corpus callosum"
+  ],
+  "question": "Which part of the human brain is concerned with the regulation of body temperature?",
+  "solution": "The hypothalamus contains the thermoregulatory centre and also controls hunger, thirst and body temperature, as stated in NCERT.",
+  "source": "NEET 2019",
+  "subject": "Biology",
+  "topic": "Human Physiology",
+  "type": "MCQ",
+  "year": 2019
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "NEET",
+  "options": [
+   "Sympathetic neural signals",
+   "Parasympathetic neural signals",
+   "Adrenal medullary hormones",
+   "Increase in heart rate"
+  ],
+  "question": "Which of the following is associated with a decrease in cardiac output?",
+  "solution": "Parasympathetic (vagus) neural signals decrease the rate of heartbeat and the speed of conduction of action potentials, thereby decreasing cardiac output. Sympathetic signals and adrenal hormones increase it.",
+  "source": "NEET 2020",
+  "subject": "Biology",
+  "topic": "Human Physiology",
+  "type": "MCQ",
+  "year": 2020
+ },
+ {
+  "answer": 2,
+  "difficulty": 1,
+  "exam": "NEET",
+  "options": [
+   "Arthritis",
+   "Gout",
+   "Myasthenia gravis",
+   "Muscular dystrophy"
+  ],
+  "question": "The chronic autoimmune disorder affecting the neuromuscular junction leading to fatigue, weakening and paralysis of skeletal muscle is called:",
+  "solution": "Myasthenia gravis is an autoimmune disorder in which antibodies attack the neuromuscular junction, causing fatigue, weakening and paralysis of skeletal muscles. Muscular dystrophy, by contrast, is a genetic disorder.",
+  "source": "NEET 2021",
+  "subject": "Biology",
+  "topic": "Human Physiology",
+  "type": "MCQ",
+  "year": 2021
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "NEET",
+  "options": [
+   "7",
+   "14",
+   "21",
+   "28"
+  ],
+  "question": "How many true-breeding pea plant varieties did Mendel select as pairs, which were similar except for one character with contrasting traits?",
+  "solution": "NCERT states that Mendel selected 14 true-breeding pea plant varieties, as pairs which were similar except for one character with contrasting traits, covering 7 characters.",
+  "source": "NEET 2020",
+  "subject": "Biology",
+  "topic": "Genetics and Biotechnology",
+  "type": "MCQ",
+  "year": 2020
+ },
+ {
+  "answer": 2,
+  "difficulty": 1,
+  "exam": "NEET",
+  "options": [
+   "Chilled chloroform",
+   "Methanol at room temperature",
+   "Chilled ethanol",
+   "Isopropanol at room temperature"
+  ],
+  "question": "DNA precipitates out of a mixture of biomolecules. It can be removed by spooling. DNA precipitation out of the mixture can be achieved by treatment with:",
+  "solution": "In the isolation of DNA, addition of chilled ethanol causes the purified DNA to precipitate out, after which it can be removed by spooling, as described in NCERT.",
+  "source": "NEET 2019",
+  "subject": "Biology",
+  "topic": "Genetics and Biotechnology",
+  "type": "MCQ",
+  "year": 2019
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "NEET",
+  "options": [
+   "Incomplete dominance",
+   "Multiple alleles and co-dominance",
+   "Epistasis",
+   "Pleiotropy"
+  ],
+  "question": "The ABO blood grouping in human beings is an example of:",
+  "solution": "The ABO system is controlled by gene I which has three alleles (IA, IB and i), an example of multiple allelism. When IA and IB are present together, both express their own sugars, showing co-dominance.",
+  "source": "NEET 2018",
+  "subject": "Biology",
+  "topic": "Genetics and Biotechnology",
+  "type": "MCQ",
+  "year": 2018
+ },
+ {
+  "answer": 2,
+  "difficulty": 3,
+  "exam": "NEET",
+  "options": [
+   "3 red : 1 white",
+   "1 red : 1 white",
+   "1 red : 2 pink : 1 white",
+   "All pink"
+  ],
+  "question": "In Antirrhinum (snapdragon), a cross between two pink-flowered plants (Rr x Rr) gives the phenotypic ratio:",
+  "solution": "Snapdragon flower colour shows incomplete dominance: RR is red, Rr is pink and rr is white. Rr x Rr gives 1 RR : 2 Rr : 1 rr genotypically, i.e. phenotypically 1 red : 2 pink : 1 white.",
+  "source": "NEET 2016",
+  "subject": "Biology",
+  "topic": "Genetics and Biotechnology",
+  "type": "MCQ",
+  "year": 2016
+ },
+ {
+  "answer": 0,
+  "difficulty": 2,
+  "exam": "NEET",
+  "options": [
+   "5'-GAATTC-3' / 3'-CTTAAG-5'",
+   "5'-GGATCC-3' / 3'-CCTAGG-5'",
+   "5'-AAGCTT-3' / 3'-TTCGAA-5'",
+   "5'-GAATTG-3' / 3'-CTTAAC-5'"
+  ],
+  "question": "The palindromic nucleotide sequence recognised by the restriction enzyme EcoRI is:",
+  "solution": "EcoRI recognises the specific palindromic sequence 5'-GAATTC-3' (read the same on both strands in the 5' to 3' direction) and cuts between G and A, leaving sticky ends.",
+  "source": "NEET 2022",
+  "subject": "Biology",
+  "topic": "Genetics and Biotechnology",
+  "type": "MCQ",
+  "year": 2022
+ },
+ {
+  "answer": 3,
+  "difficulty": 2,
+  "exam": "NEET",
+  "options": [
+   "Magnesium",
+   "Sodium",
+   "Calcium",
+   "Potassium"
+  ],
+  "question": "Which of the following elements is responsible for maintaining turgor in cells?",
+  "solution": "Potassium ions play an important role in stomatal opening and closing and are responsible for maintaining turgor pressure and anion-cation balance in plant cells, as per NCERT.",
+  "source": "NEET 2018",
+  "subject": "Biology",
+  "topic": "Plant Physiology and Ecology",
+  "type": "MCQ",
+  "year": 2018
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "NEET",
+  "options": [
+   "Mosses",
+   "Lichens",
+   "Grasses",
+   "Ferns"
+  ],
+  "question": "The pioneer species on a bare rock in primary succession are usually:",
+  "solution": "In primary succession on bare rocks, lichens are the pioneer species because they can secrete acids to dissolve the rock, helping in weathering and soil formation, after which mosses follow.",
+  "source": "NEET 2016",
+  "subject": "Biology",
+  "topic": "Plant Physiology and Ecology",
+  "type": "MCQ",
+  "year": 2016
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "NEET",
+  "options": [
+   "Photosystem I",
+   "Photosystem II",
+   "The cytochrome complex only",
+   "The stroma reactions"
+  ],
+  "question": "The splitting of water (photolysis of water) during photosynthesis is associated with:",
+  "solution": "The water-splitting complex is associated with Photosystem II, which is located on the inner side of the thylakoid membrane. Photolysis of water releases protons, electrons and oxygen, and the electrons replace those lost by PS II.",
+  "source": "NEET 2017",
+  "subject": "Biology",
+  "topic": "Plant Physiology and Ecology",
+  "type": "MCQ",
+  "year": 2017
+ },
+ {
+  "answer": 2,
+  "difficulty": 3,
+  "exam": "NEET",
+  "options": [
+   "20 million",
+   "50 million",
+   "7 million",
+   "1.5 million"
+  ],
+  "question": "According to Robert May, the global species diversity is about:",
+  "solution": "NCERT cites Robert May's estimate that the global species diversity is about 7 million, even though only about 1.5 million species have been recorded and described so far.",
+  "source": "NEET 2020",
+  "subject": "Biology",
+  "topic": "Plant Physiology and Ecology",
+  "type": "MCQ",
+  "year": 2020
+ }
+]

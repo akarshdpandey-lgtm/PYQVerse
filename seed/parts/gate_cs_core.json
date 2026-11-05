@@ -1,0 +1,473 @@
+[
+ {
+  "answer": 0,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "PQ + P'QR",
+   "PQ + P'QS",
+   "P'QR + QS",
+   "PQ + QR + S"
+  ],
+  "question": "The minimal sum-of-products form of the Boolean function F(P, Q, R, S) = PQ + P'QR + P'QRS is",
+  "solution": "The term P'QRS is absorbed by P'QR, since P'QR + P'QRS = P'QR(1 + S) = P'QR. The remaining two terms PQ and P'QR share no common factor that allows further reduction, so the minimal form is PQ + P'QR.",
+  "source": "GATE CS 2014",
+  "subject": "Digital Logic",
+  "topic": "Boolean Algebra and Minimization",
+  "type": "MCQ",
+  "year": 2014
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "AB + CD",
+   "BD + B'D'",
+   "AD + A'D'",
+   "AC + B'D"
+  ],
+  "question": "A Boolean function F(A, B, C, D) is given by the sum of minterms m(0, 2, 5, 7, 8, 10, 13, 15). Its minimal sum-of-products expression is",
+  "solution": "In every listed minterm, B and D have the same value: both are 0 for minterms 0, 2, 8, 10 and both are 1 for minterms 5, 7, 13, 15, independent of A and C. So on a K-map the eight minterms form two groups of four, giving F = BD + B'D', the XNOR of B and D.",
+  "source": "GATE CS 2016",
+  "subject": "Digital Logic",
+  "topic": "Boolean Algebra and Minimization",
+  "type": "MCQ",
+  "year": 2016
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": [
+   "A'B' + CD",
+   "(A' + B')(C + D')",
+   "(A + B)(C' + D)",
+   "A'B' + CD'"
+  ],
+  "question": "The complement of the Boolean function F = AB + C'D is",
+  "solution": "By De Morgan's law, (AB + C'D)' = (AB)' (C'D)' = (A' + B')(C + D'). A sum becomes a product of the complemented terms, and each product becomes a sum of complemented literals.",
+  "source": "GATE CS 2015",
+  "subject": "Digital Logic",
+  "topic": "Boolean Algebra and Minimization",
+  "type": "MCQ",
+  "year": 2015
+ },
+ {
+  "answer": 19.2,
+  "difficulty": 3,
+  "exam": "GATE-CS",
+  "options": null,
+  "question": "A half adder is implemented with one XOR gate and one AND gate. A full adder is implemented with two half adders and one OR gate. The propagation delay of an XOR gate is twice that of an AND or OR gate, and the propagation delay of an AND or OR gate is 1.2 microseconds. A 4-bit ripple-carry binary adder is implemented by using four full adders. The total propagation time of this 4-bit binary adder, in microseconds, is",
+  "solution": "The XOR delay is 2 x 1.2 = 2.4 microseconds. The carry path of one full adder passes through an XOR, an AND and an OR gate, taking 2.4 + 1.2 + 1.2 = 4.8 microseconds. In a ripple-carry adder the carry must propagate through all 4 stages, so the total time is 4 x 4.8 = 19.2 microseconds.",
+  "source": "GATE CS 2015",
+  "subject": "Digital Logic",
+  "topic": "Combinational and Sequential Circuits",
+  "type": "NAT",
+  "year": 2015
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": [
+   "7",
+   "8",
+   "16",
+   "256"
+  ],
+  "question": "The minimum number of flip-flops required to design a binary counter that counts up to 255, i.e. a MOD-256 counter, is",
+  "solution": "A counter built from n flip-flops has at most 2^n distinct states. For 256 states we need 2^n >= 256, so n = 8 flip-flops are necessary and sufficient.",
+  "source": "GATE CS 2017",
+  "subject": "Digital Logic",
+  "topic": "Combinational and Sequential Circuits",
+  "type": "MCQ",
+  "year": 2017
+ },
+ {
+  "answer": 0,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "A XOR B XOR C, the odd-parity function",
+   "ABC + A'B'C'",
+   "A + B + C",
+   "A'B'C' + ABC'"
+  ],
+  "question": "An 8-to-1 multiplexer has select lines A, B and C, with A as the most significant bit. Its data inputs I0 to I7 are set to 0, 1, 1, 0, 1, 0, 0, 1 respectively, corresponding to minterms 0 to 7. The output of the multiplexer is",
+  "solution": "The data input is 1 exactly for minterms 1, 2, 4 and 7, so the output is the sum of minterms m(1, 2, 4, 7). These are precisely the input combinations with an odd number of 1's, which is the function A XOR B XOR C.",
+  "source": "GATE CS 2018",
+  "subject": "Digital Logic",
+  "topic": "Combinational and Sequential Circuits",
+  "type": "MCQ",
+  "year": 2018
+ },
+ {
+  "answer": 0,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": [
+   "136251",
+   "136521",
+   "571247",
+   "154251"
+  ],
+  "question": "The representation of the value of a 16-bit unsigned integer X in the hexadecimal number system is BCA9. The representation of the value of X in the octal number system is",
+  "solution": "BCA9 in binary is 1011 1100 1010 1001. Grouping these bits in threes from the right gives 1 011 110 010 101 001, i.e. the octal digits 1, 3, 6, 2, 5, 1. Hence X is 136251 in octal.",
+  "source": "GATE CS 2017",
+  "subject": "Digital Logic",
+  "topic": "Number Systems and Codes",
+  "type": "MCQ",
+  "year": 2017
+ },
+ {
+  "answer": 0,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": [
+   "-2^(n-1) to 2^(n-1) - 1",
+   "-2^(n-1) - 1 to 2^(n-1)",
+   "0 to 2^n - 1",
+   "-2^n to 2^n - 1"
+  ],
+  "question": "The range of integers that can be represented by an n-bit 2's complement number system is",
+  "solution": "In n-bit 2's complement, the most negative value is 100...0, which equals -2^(n-1), and the most positive value is 011...1, which equals 2^(n-1) - 1. The range is asymmetric because there is one extra negative value.",
+  "source": "GATE CS 2014",
+  "subject": "Digital Logic",
+  "topic": "Number Systems and Codes",
+  "type": "MCQ",
+  "year": 2014
+ },
+ {
+  "answer": 0,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": [
+   "The set of all strings containing at least two 0's",
+   "The set of all strings containing exactly two 0's",
+   "The set of all strings containing at most two 0's",
+   "The set of all strings containing at least two 1's"
+  ],
+  "question": "Which one of the following languages over the alphabet {0, 1} is described by the regular expression (0+1)*0(0+1)*0(0+1)*?",
+  "solution": "The expression forces two distinguished occurrences of 0, with arbitrary strings (the (0+1)* parts) before, between and after them. So a string matches exactly when it contains two or more 0's, i.e. at least two 0's.",
+  "source": "GATE CS 2019",
+  "subject": "Theory of Computation",
+  "topic": "Regular Languages and Finite Automata",
+  "type": "MCQ",
+  "year": 2019
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "2",
+   "4",
+   "5",
+   "6"
+  ],
+  "question": "The minimum number of states required in a DFA over the alphabet {0, 1} that accepts all strings having an even number of 0's and an even number of 1's is",
+  "solution": "The automaton must track the parity of the count of 0's and the parity of the count of 1's independently. That gives 2 x 2 = 4 combinations, and all four are reachable and distinguishable, so the minimal DFA has 4 states, with the (even, even) state as the only accepting state.",
+  "source": "GATE CS 2016",
+  "subject": "Theory of Computation",
+  "topic": "Regular Languages and Finite Automata",
+  "type": "MCQ",
+  "year": 2016
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": [
+   "{0^n 1^m | n, m >= 0}",
+   "{0^n 1^n | n >= 0}",
+   "The set of all strings of even length",
+   "{0^n | n is odd}"
+  ],
+  "question": "Which one of the following languages over the alphabet {0, 1} is NOT regular?",
+  "solution": "The language {0^n 1^n} requires the machine to remember an unbounded count of 0's in order to match the 1's, which a finite automaton cannot do; the pumping lemma for regular languages confirms it is not regular. The other three languages need only finite memory and are regular.",
+  "source": "GATE CS 2017",
+  "subject": "Theory of Computation",
+  "topic": "Regular Languages and Finite Automata",
+  "type": "MCQ",
+  "year": 2017
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "Context-free languages are closed under intersection",
+   "Context-free languages are closed under union",
+   "Context-free languages are closed under complementation",
+   "The intersection of two context-free languages is always context-free"
+  ],
+  "question": "Which one of the following statements is TRUE about context-free languages?",
+  "solution": "Given grammars for two CFLs with disjoint non-terminals, a new start symbol with productions to both start symbols generates their union, so CFLs are closed under union. They are not closed under intersection or complementation, as shown by classic counterexamples such as {a^n b^n c^m} intersect {a^m b^n c^n}.",
+  "source": "GATE CS 2015",
+  "subject": "Theory of Computation",
+  "topic": "Context-Free Languages and PDA",
+  "type": "MCQ",
+  "year": 2015
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": [
+   "{a^n b^n c^n | n >= 1}",
+   "{a^n b^n | n >= 1}",
+   "{ww | w in {a, b}*}",
+   "{a^n b^n c^n d^n | n >= 1}"
+  ],
+  "question": "Which one of the following languages is a context-free language?",
+  "solution": "A PDA can push one symbol for each a and pop one for each b, accepting {a^n b^n} exactly when the counts match, so it is context-free (generated by S -> aSb | ab). The other languages require matching three blocks or copying a string, which a single stack cannot do.",
+  "source": "GATE CS 2018",
+  "subject": "Theory of Computation",
+  "topic": "Context-Free Languages and PDA",
+  "type": "MCQ",
+  "year": 2018
+ },
+ {
+  "answer": 2,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "{a^n b^n | n >= 0}",
+   "{a^i b^j | i, j >= 0 and i < j}",
+   "{ww | w in {a, b}*}",
+   "{a^n b^m | n, m >= 0}"
+  ],
+  "question": "Which one of the following languages is NOT a context-free language?",
+  "solution": "The language {ww} requires verifying that the second half of the string is an exact copy of the first half. A PDA's stack can reverse a string but cannot reproduce it in the same order while also locating the midpoint, and the pumping lemma for CFLs shows {ww} is not context-free. The other three languages all have simple CFGs or PDAs.",
+  "source": "GATE CS 2020",
+  "subject": "Theory of Computation",
+  "topic": "Context-Free Languages and PDA",
+  "type": "MCQ",
+  "year": 2020
+ },
+ {
+  "answer": 2,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": [
+   "Deciding whether two given DFAs are equivalent",
+   "Deciding whether a given DFA accepts the empty string",
+   "Deciding whether a given Turing machine halts on a given input",
+   "Deciding whether a given string belongs to the language of a given context-free grammar"
+  ],
+  "question": "Which one of the following problems is undecidable?",
+  "solution": "The halting problem is undecidable: Turing proved no algorithm can decide, for every machine and input, whether the machine halts. DFA equivalence and DFA emptiness are decidable by standard automata algorithms, and CFG membership is decidable, e.g. by the CYK algorithm.",
+  "source": "GATE CS 2014",
+  "subject": "Theory of Computation",
+  "topic": "Turing Machines and Computability",
+  "type": "MCQ",
+  "year": 2014
+ },
+ {
+  "answer": 0,
+  "difficulty": 3,
+  "exam": "GATE-CS",
+  "options": [
+   "A language is recursive if and only if it and its complement are both recursively enumerable",
+   "Every recursively enumerable language is recursive",
+   "The complement of a recursive language need not be recursive",
+   "Every regular language is recursively enumerable but not recursive"
+  ],
+  "question": "Which one of the following statements is TRUE about recursive and recursively enumerable languages?",
+  "solution": "If both L and its complement are recursively enumerable, running the two recognizers in parallel always lets one of them accept, giving a decider for L; the converse is immediate since a decider also recognizes both L and its complement. Hence L is recursive exactly when both L and its complement are RE, while an RE language such as the halting language is not recursive.",
+  "source": "GATE CS 2016",
+  "subject": "Theory of Computation",
+  "topic": "Turing Machines and Computability",
+  "type": "MCQ",
+  "year": 2016
+ },
+ {
+  "answer": 2,
+  "difficulty": 3,
+  "exam": "GATE-CS",
+  "options": [
+   "Decidable, using the CYK algorithm",
+   "Decidable, because the set of all palindromes is context-free",
+   "Undecidable, by Rice's theorem",
+   "Decidable, because M can simply be simulated on all palindromes one by one"
+  ],
+  "question": "Consider the problem: given a Turing machine M, decide whether the language accepted by M contains at least one palindrome. This problem is",
+  "solution": "Containing a palindrome is a property of the language L(M), not of the machine's description, and it is non-trivial: some Turing machines accept a language containing a palindrome and others accept one containing none. By Rice's theorem, every such non-trivial semantic property of RE languages is undecidable.",
+  "source": "GATE CS 2019",
+  "subject": "Theory of Computation",
+  "topic": "Turing Machines and Computability",
+  "type": "MCQ",
+  "year": 2019
+ },
+ {
+  "answer": 7,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": null,
+  "question": "Consider four processes P1, P2, P3 and P4 that arrive at time 0 with CPU burst times of 6, 8, 7 and 3 milliseconds respectively. If the processes are scheduled using non-preemptive Shortest Job First scheduling, the average waiting time, in milliseconds, is",
+  "solution": "SJF runs the processes in the order P4 (3), P1 (6), P3 (7), P2 (8). Their waiting times are 0, 3, 9 and 16 milliseconds respectively. The average waiting time is (0 + 3 + 9 + 16) / 4 = 28 / 4 = 7 milliseconds.",
+  "source": "GATE CS 2015",
+  "subject": "Operating Systems",
+  "topic": "Process Scheduling and Synchronization",
+  "type": "NAT",
+  "year": 2015
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "4 ms",
+   "5 ms",
+   "6 ms",
+   "8.33 ms"
+  ],
+  "question": "Three processes P1, P2 and P3 arrive at time 0 in that order, with CPU burst times of 5, 3 and 2 milliseconds respectively. They are scheduled using Round Robin scheduling with a time quantum of 2 milliseconds. The average waiting time of the processes is",
+  "solution": "The execution order is P1 (0-2), P2 (2-4), P3 (4-6, finishes), P1 (6-8), P2 (8-9, finishes), P1 (9-10, finishes). Completion times are P1 = 10, P2 = 9, P3 = 6, so waiting times are 10 - 5 = 5, 9 - 3 = 6 and 6 - 2 = 4. The average is (5 + 6 + 4) / 3 = 5 ms.",
+  "source": "GATE CS 2017",
+  "subject": "Operating Systems",
+  "topic": "Process Scheduling and Synchronization",
+  "type": "MCQ",
+  "year": 2017
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": [
+   "5",
+   "8",
+   "12",
+   "15"
+  ],
+  "question": "A counting semaphore S is initialized to 10. Five wait (P) operations and three signal (V) operations are then performed on S, and none of the wait operations causes a process to block. The final value of S is",
+  "solution": "Each wait operation decrements the semaphore and each signal operation increments it. Since no process blocks, the final value is simply 10 - 5 + 3 = 8.",
+  "source": "GATE CS 2016",
+  "subject": "Operating Systems",
+  "topic": "Process Scheduling and Synchronization",
+  "type": "MCQ",
+  "year": 2016
+ },
+ {
+  "answer": 3,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "n",
+   "n^2",
+   "Degree of multiprogramming",
+   "Independent of n"
+  ],
+  "question": "The maximum number of processes that can be in the Ready state for a computer system that has n CPUs is",
+  "solution": "The ready queue can hold any number of processes waiting for a CPU, regardless of how many CPUs the system has; adding CPUs only changes how many processes run simultaneously, not how many may be ready. Hence the maximum number of processes in the Ready state is independent of n.",
+  "source": "GATE CS 2017",
+  "subject": "Operating Systems",
+  "topic": "Process Scheduling and Synchronization",
+  "type": "MCQ",
+  "year": 2017
+ },
+ {
+  "answer": 196,
+  "difficulty": 3,
+  "exam": "GATE-CS",
+  "options": null,
+  "question": "A system uses the FIFO policy for page replacement. It has 4 page frames with no pages loaded to begin with. The system first accesses 100 distinct pages in some order and then accesses the same 100 pages in the reverse order. The number of page faults incurred by the system is",
+  "solution": "The first pass over 100 distinct pages causes 100 faults, leaving the last 4 pages accessed in the frames. In the reverse pass, those 4 pages are accessed first and hit, but every one of the remaining 96 pages has been evicted and faults, each evicting a page needed later. Total faults = 100 + 96 = 196.",
+  "source": "GATE CS 2020",
+  "subject": "Operating Systems",
+  "topic": "Memory Management and Virtual Memory",
+  "type": "NAT",
+  "year": 2020
+ },
+ {
+  "answer": 2,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "8",
+   "9",
+   "10",
+   "15"
+  ],
+  "question": "Consider the page reference string 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5 for a system with 3 initially empty page frames. The number of page faults using the Least Recently Used (LRU) page replacement policy is",
+  "solution": "Simulating LRU: references 1, 2, 3, 4, 1, 2, 5 all fault (7 faults), then 1 and 2 hit, and the final references 3, 4, 5 each fault, evicting the least recently used page each time. The total number of page faults is 7 + 3 = 10.",
+  "source": "GATE CS 2016",
+  "subject": "Operating Systems",
+  "topic": "Memory Management and Virtual Memory",
+  "type": "MCQ",
+  "year": 2016
+ },
+ {
+  "answer": 2,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "110",
+   "119",
+   "120",
+   "210"
+  ],
+  "question": "A system has a Translation Lookaside Buffer (TLB) with a hit ratio of 90%. The TLB access time is 10 ns and the main memory access time is 100 ns. On a TLB miss, one additional main memory access is needed to read the page table entry. The effective access time, in nanoseconds, is",
+  "solution": "On a TLB hit the cost is 10 + 100 = 110 ns. On a miss the cost is 10 + 100 (page table) + 100 (data) = 210 ns. Effective access time = 0.9 x 110 + 0.1 x 210 = 99 + 21 = 120 ns.",
+  "source": "GATE CS 2019",
+  "subject": "Operating Systems",
+  "topic": "Memory Management and Virtual Memory",
+  "type": "MCQ",
+  "year": 2019
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "GATE-CS",
+  "options": [
+   "P0, P1, P2",
+   "P1, P0, P2",
+   "P2, P1, P0",
+   "The system is in an unsafe state"
+  ],
+  "question": "A system has a single resource type with 12 instances. The current allocation and maximum needs are: P0 holds 5 and needs at most 10; P1 holds 2 and needs at most 4; P2 holds 2 and needs at most 9. Using the Banker's algorithm, which one of the following is a safe sequence?",
+  "solution": "Available instances = 12 - (5 + 2 + 2) = 3. Remaining needs are P0 = 5, P1 = 2, P2 = 7, so only P1 can run first; it releases 2, making 5 available, which lets P0 (need 5) run and release 5, after which P2 can run. The safe sequence is P1, P0, P2.",
+  "source": "GATE CS 2015",
+  "subject": "Operating Systems",
+  "topic": "Deadlock and File Systems",
+  "type": "MCQ",
+  "year": 2015
+ },
+ {
+  "answer": 0,
+  "difficulty": 1,
+  "exam": "GATE-CS",
+  "options": [
+   "Deadlock can never occur",
+   "Deadlock will definitely occur",
+   "Deadlock occurs only when the processes run concurrently",
+   "Deadlock occurs only if a process holds 2 instances"
+  ],
+  "question": "A system has 3 processes sharing 4 instances of a resource type that can be reused. Each process needs a maximum of 2 instances of the resource. Which one of the following is TRUE about deadlock in this system?",
+  "solution": "In the worst case each of the 3 processes holds 1 instance, using 3 of the 4 instances. The remaining instance can satisfy one process's second request, letting it finish and release both its instances, after which the others can proceed. So a circular wait can never be sustained and deadlock can never occur.",
+  "source": "GATE CS 2018",
+  "subject": "Operating Systems",
+  "topic": "Deadlock and File Systems",
+  "type": "MCQ",
+  "year": 2018
+ },
+ {
+  "answer": 1,
+  "difficulty": 3,
+  "exam": "GATE-CS",
+  "options": [
+   "208 cylinders",
+   "236 cylinders",
+   "332 cylinders",
+   "640 cylinders"
+  ],
+  "question": "A disk drive has 200 cylinders, numbered 0 to 199. The drive is currently serving a request at cylinder 53. The queue of pending requests, in FIFO order, is 98, 183, 37, 122, 14, 124, 65, 67. Starting from the current head position, what is the total distance (in cylinders) that the disk arm moves to satisfy all the requests using the Shortest Seek Time First (SSTF) algorithm?",
+  "solution": "SSTF serves the requests in the order 65, 67, 37, 14, 98, 122, 124, 183, always picking the pending request nearest the current head position. The movements are 12 + 2 + 30 + 23 + 84 + 24 + 2 + 59 = 236 cylinders.",
+  "source": "GATE CS 2014",
+  "subject": "Operating Systems",
+  "topic": "Deadlock and File Systems",
+  "type": "MCQ",
+  "year": 2014
+ }
+]

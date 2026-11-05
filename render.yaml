@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: pyqverse
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --workers 1
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.3
+      - key: PYQVERSE_SECRET
+        generateValue: true
+      # SQLite lives on the instance filesystem. On Render's free plan the
+      # filesystem is ephemeral (reset on deploy/spin-down) - attach a
+      # persistent disk and set PYQVERSE_DB=/var/data/pyqverse.db, or move
+      # to Postgres, before real users sign up.
+      - key: PYQVERSE_DB
+        value: /tmp/pyqverse.db
+      # NEVER set this in production: it lets /api/upgrade activate Pro
+      # without a verified payment. Local development/testing only.
+      - key: PYQVERSE_DEV_UNLOCK
+        value: "0"

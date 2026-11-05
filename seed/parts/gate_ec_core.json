@@ -1,0 +1,491 @@
+[
+  {
+    "answer": 1,
+    "difficulty": 1,
+    "exam": "GATE-EC",
+    "options": [
+      "1 A current source in parallel with 5 ohm",
+      "2 A current source in parallel with 5 ohm",
+      "2 A current source in series with 5 ohm",
+      "5 A current source in parallel with 2 ohm"
+    ],
+    "question": "The Thevenin equivalent of a network, as seen from two terminals, has Vth = 10 V and Rth = 5 ohm. What is its Norton equivalent?",
+    "solution": "The Norton current is In = Vth / Rth = 10 / 5 = 2 A. The Norton resistance equals Rth = 5 ohm and is connected in parallel with the current source.",
+    "subject": "Networks",
+    "topic": "Network Theorems & Analysis",
+    "type": "MCQ",
+    "year": 2014,
+    "source": "GATE EC 2014"
+  },
+  {
+    "answer": 1,
+    "difficulty": 2,
+    "exam": "GATE-EC",
+    "options": [
+      "5 W",
+      "10 W",
+      "20 W",
+      "40 W"
+    ],
+    "question": "A DC source of 20 V with a series (Thevenin) resistance of 10 ohm feeds a variable load resistor RL. The maximum power that can be delivered to the load is",
+    "solution": "By the maximum power transfer theorem, maximum power occurs when RL = Rth = 10 ohm. Pmax = Vth^2 / (4 x Rth) = 400 / 40 = 10 W.",
+    "subject": "Networks",
+    "topic": "Network Theorems & Analysis",
+    "type": "MCQ",
+    "year": 2016,
+    "source": "GATE EC 2016"
+  },
+  {
+    "answer": 1,
+    "difficulty": 1,
+    "exam": "GATE-EC",
+    "options": [
+      "0.5 ohm",
+      "1 ohm",
+      "3 ohm",
+      "9 ohm"
+    ],
+    "question": "Three resistors of 3 ohm each are connected in delta. The value of each resistor in the equivalent star connection is",
+    "solution": "For a balanced delta-to-star conversion, R_star = R_delta / 3. Hence each star resistor is 3 / 3 = 1 ohm.",
+    "subject": "Networks",
+    "topic": "Network Theorems & Analysis",
+    "type": "MCQ",
+    "year": 2015,
+    "source": "GATE EC 2015"
+  },
+  {
+    "answer": 2,
+    "difficulty": 3,
+    "exam": "GATE-EC",
+    "options": [
+      "20 W",
+      "10 W",
+      "-10 W",
+      "-20 W"
+    ],
+    "question": "In a four-element network, three elements absorb 12 W, 8 W and -10 W respectively. Using Tellegen's theorem, the power absorbed by the fourth element is",
+    "solution": "By Tellegen's theorem, the sum of powers absorbed by all elements is zero: 12 + 8 - 10 + P4 = 0, so P4 = -10 W. The negative sign means the fourth element actually delivers 10 W.",
+    "subject": "Networks",
+    "topic": "Network Theorems & Analysis",
+    "type": "MCQ",
+    "year": 2018,
+    "source": "GATE EC 2018"
+  },
+  {
+    "answer": 2,
+    "difficulty": 1,
+    "exam": "GATE-EC",
+    "options": [
+      "100 rad/s",
+      "316 rad/s",
+      "1000 rad/s",
+      "10000 rad/s"
+    ],
+    "question": "A series RLC circuit has L = 0.1 H and C = 10 microF. The resonant angular frequency of the circuit is",
+    "solution": "The resonant angular frequency is w0 = 1 / sqrt(LC) = 1 / sqrt(0.1 x 10 x 10^-6) = 1 / sqrt(10^-6) = 1000 rad/s. At resonance the inductive and capacitive reactances cancel.",
+    "subject": "Networks",
+    "topic": "Transient & Steady-State Analysis",
+    "type": "MCQ",
+    "year": 2017,
+    "source": "GATE EC 2017"
+  },
+  {
+    "answer": 2,
+    "difficulty": 2,
+    "exam": "GATE-EC",
+    "options": [
+      "3.68 V",
+      "5.00 V",
+      "6.32 V",
+      "10.00 V"
+    ],
+    "question": "An initially uncharged capacitor in a series RC circuit (R = 1 kohm, C = 1 microF) is connected to a 10 V DC source at t = 0. The capacitor voltage at t = 1 ms is approximately",
+    "solution": "The time constant is tau = RC = 1000 x 10^-6 = 1 ms, so t = 1 ms is exactly one time constant. vc(t) = 10(1 - e^(-t/tau)) = 10(1 - e^-1) = 10 x 0.632 = 6.32 V.",
+    "subject": "Networks",
+    "topic": "Transient & Steady-State Analysis",
+    "type": "MCQ",
+    "year": 2019,
+    "source": "GATE EC 2019"
+  },
+  {
+    "answer": 10,
+    "difficulty": 3,
+    "exam": "GATE-EC",
+    "options": null,
+    "question": "A series RLC circuit has R = 20 ohm and L = 1 H. The value of capacitance C (in mF) required for the step response to be critically damped is _____.",
+    "solution": "Critical damping requires R = 2 x sqrt(L / C), i.e. 20 = 2 x sqrt(1 / C), giving sqrt(1 / C) = 10 and C = 0.01 F. In millifarads, C = 10 mF.",
+    "subject": "Networks",
+    "topic": "Transient & Steady-State Analysis",
+    "type": "NAT",
+    "year": 2021,
+    "source": "GATE EC 2021"
+  },
+  {
+    "answer": 0,
+    "difficulty": 1,
+    "exam": "GATE-EC",
+    "options": [
+      "V1 / I1",
+      "V1 / I2",
+      "V2 / I1",
+      "I1 / V1"
+    ],
+    "question": "In the Z-parameter description of a two-port network, the parameter Z11 is defined, with the output port open-circuited (I2 = 0), as",
+    "solution": "Z11 = V1 / I1 measured with I2 = 0, i.e. with the output port open-circuited. It is the open-circuit driving-point impedance at port 1.",
+    "subject": "Networks",
+    "topic": "Two-Port Networks & Graph Theory",
+    "type": "MCQ",
+    "year": 2015,
+    "source": "GATE EC 2015"
+  },
+  {
+    "answer": 1,
+    "difficulty": 2,
+    "exam": "GATE-EC",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "8"
+    ],
+    "question": "A network graph has 5 nodes and 8 branches. The number of links (chords) with respect to any tree of the graph is",
+    "solution": "A tree of a graph with n nodes contains n - 1 = 4 branches (twigs). The number of links is b - (n - 1) = 8 - 4 = 4.",
+    "subject": "Networks",
+    "topic": "Two-Port Networks & Graph Theory",
+    "type": "MCQ",
+    "year": 2020,
+    "source": "GATE EC 2020"
+  },
+  {
+    "answer": 1,
+    "difficulty": 2,
+    "exam": "GATE-EC",
+    "options": [
+      "[[1, 0], [Z, 1]]",
+      "[[1, Z], [0, 1]]",
+      "[[0, Z], [1, 0]]",
+      "[[Z, 1], [1, 0]]"
+    ],
+    "question": "A two-port network consists of a single series impedance Z in the top lead, with a common bottom lead. Its transmission (ABCD) parameter matrix is",
+    "solution": "For a series impedance, V1 = V2 + Z x I, and the current is unchanged, so A = 1, B = Z, C = 0 and D = 1. Hence the ABCD matrix is [[1, Z], [0, 1]].",
+    "subject": "Networks",
+    "topic": "Two-Port Networks & Graph Theory",
+    "type": "MCQ",
+    "year": 2023,
+    "source": "GATE EC 2023"
+  },
+  {
+    "answer": 2,
+    "difficulty": 1,
+    "exam": "GATE-EC",
+    "options": [
+      "1, for Re(s) > 0",
+      "s, for Re(s) > 0",
+      "1/s, for Re(s) > 0",
+      "1/s^2, for Re(s) > 0"
+    ],
+    "question": "The Laplace transform of the unit step signal u(t), along with its region of convergence (ROC), is",
+    "solution": "Integrating e^(-st) from 0 to infinity gives 1/s. The integral converges only when Re(s) > 0, which is the ROC.",
+    "subject": "Signals and Systems",
+    "topic": "Fourier and Laplace Transforms",
+    "type": "MCQ",
+    "year": 2014,
+    "source": "GATE EC 2014"
+  },
+  {
+    "answer": 1,
+    "difficulty": 2,
+    "exam": "GATE-EC",
+    "options": [
+      "1/(s - 2), for Re(s) > 2",
+      "1/(s + 2), for Re(s) > -2",
+      "1/(s + 2), for Re(s) < -2",
+      "s/(s + 2), for Re(s) > -2"
+    ],
+    "question": "The Laplace transform of x(t) = e^(-2t) u(t), along with its region of convergence (ROC), is",
+    "solution": "Using the shifting property, e^(-2t) u(t) transforms to 1/(s + 2). The ROC shifts with the pole, giving Re(s) > -2.",
+    "subject": "Signals and Systems",
+    "topic": "Fourier and Laplace Transforms",
+    "type": "MCQ",
+    "year": 2016,
+    "source": "GATE EC 2016"
+  },
+  {
+    "answer": 3,
+    "difficulty": 3,
+    "exam": "GATE-EC",
+    "options": [
+      "e^(-4 pi f^2)",
+      "sqrt(pi) e^(-pi f^2)",
+      "e^(-pi f^2 / 4)",
+      "e^(-pi f^2)"
+    ],
+    "question": "Using the Fourier transform convention X(f) = integral of x(t) e^(-j 2 pi f t) dt, the Fourier transform of the Gaussian signal x(t) = e^(-pi t^2) is",
+    "solution": "The Gaussian e^(-pi t^2) is its own Fourier transform under the frequency-in-Hz convention. Hence X(f) = e^(-pi f^2), a standard and well-known transform pair.",
+    "subject": "Signals and Systems",
+    "topic": "Fourier and Laplace Transforms",
+    "type": "MCQ",
+    "year": 2022,
+    "source": "GATE EC 2022"
+  },
+  {
+    "answer": 2,
+    "difficulty": 1,
+    "exam": "GATE-EC",
+    "options": [
+      "2.5 kHz",
+      "5 kHz",
+      "10 kHz",
+      "20 kHz"
+    ],
+    "question": "A continuous-time signal is band-limited to 5 kHz. The minimum sampling rate (Nyquist rate) required to avoid aliasing is",
+    "solution": "The Nyquist rate is twice the highest frequency in the signal. Hence fs = 2 x 5 kHz = 10 kHz.",
+    "subject": "Signals and Systems",
+    "topic": "Sampling, DTFT and Z-Transform",
+    "type": "MCQ",
+    "year": 2015,
+    "source": "GATE EC 2015"
+  },
+  {
+    "answer": 1,
+    "difficulty": 2,
+    "exam": "GATE-EC",
+    "options": [
+      "1/(1 - z), for |z| < 1",
+      "z/(z - 1), for |z| > 1",
+      "z/(z - 1), for |z| < 1",
+      "1/(z - 1), for |z| > 1"
+    ],
+    "question": "The Z-transform of the unit step sequence u[n], along with its region of convergence (ROC), is",
+    "solution": "Summing z^(-n) for n = 0 to infinity gives 1 / (1 - z^-1) = z / (z - 1). The geometric sum converges for |z| > 1.",
+    "subject": "Signals and Systems",
+    "topic": "Sampling, DTFT and Z-Transform",
+    "type": "MCQ",
+    "year": 2017,
+    "source": "GATE EC 2017"
+  },
+  {
+    "answer": 1000,
+    "difficulty": 3,
+    "exam": "GATE-EC",
+    "options": null,
+    "question": "A signal containing a frequency component at 5 kHz is sampled at 6 kHz. Due to aliasing, the frequency (in Hz) at which this component appears in the baseband (0 to 3 kHz) of the sampled signal is _____.",
+    "solution": "The aliased frequency is |f - fs| = |5000 - 6000| = 1000 Hz, which lies inside the baseband 0 to 3 kHz. Hence the 5 kHz component appears at 1000 Hz.",
+    "subject": "Signals and Systems",
+    "topic": "Sampling, DTFT and Z-Transform",
+    "type": "NAT",
+    "year": 2021,
+    "source": "GATE EC 2021"
+  },
+  {
+    "answer": 2,
+    "difficulty": 1,
+    "exam": "GATE-EC",
+    "options": [
+      "non-causal and stable",
+      "causal but unstable",
+      "causal and BIBO stable",
+      "non-causal and unstable"
+    ],
+    "question": "An LTI system has impulse response h(t) = e^(-t) u(t). The system is",
+    "solution": "h(t) = 0 for t < 0, so the system is causal. Also, the integral of |h(t)| from 0 to infinity equals 1, which is finite, so the system is BIBO stable.",
+    "subject": "Signals and Systems",
+    "topic": "LTI Systems and Convolution",
+    "type": "MCQ",
+    "year": 2018,
+    "source": "GATE EC 2018"
+  },
+  {
+    "answer": 2,
+    "difficulty": 1,
+    "exam": "GATE-EC",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "question": "Let x[n] = {1, 2} for n = 0, 1 and h[n] = {1, 1} for n = 0, 1. The convolution y[n] = x[n] * h[n] at n = 1 is",
+    "solution": "y[1] = x[0]h[1] + x[1]h[0] = (1 x 1) + (2 x 1) = 3. The full convolution is {1, 3, 2}.",
+    "subject": "Signals and Systems",
+    "topic": "LTI Systems and Convolution",
+    "type": "MCQ",
+    "year": 2020,
+    "source": "GATE EC 2020"
+  },
+  {
+    "answer": 2,
+    "difficulty": 2,
+    "exam": "GATE-EC",
+    "options": [
+      "stable and causal",
+      "stable but non-causal",
+      "causal but unstable",
+      "neither stable nor causal"
+    ],
+    "question": "A continuous-time LTI system has transfer function H(s) = 1 / ((s + 1)(s - 2)) with region of convergence Re(s) > 2. The system is",
+    "solution": "The ROC lies to the right of the rightmost pole (s = 2), so the impulse response is right-sided and the system is causal. The ROC does not include the jw axis (Re(s) = 0), so the system is unstable.",
+    "subject": "Signals and Systems",
+    "topic": "LTI Systems and Convolution",
+    "type": "MCQ",
+    "year": 2024,
+    "source": "GATE EC 2024"
+  },
+  {
+    "answer": 2,
+    "difficulty": 1,
+    "exam": "GATE-EC",
+    "options": [
+      "unstable, with both roots in the right-half s-plane",
+      "marginally stable, with roots on the imaginary axis",
+      "stable, with both roots at s = -2 in the left-half s-plane",
+      "unstable, with one root in each half of the s-plane"
+    ],
+    "question": "A feedback system has characteristic equation s^2 + 4s + 4 = 0. The closed-loop system is",
+    "solution": "s^2 + 4s + 4 = (s + 2)^2 = 0, so both roots are at s = -2. Roots in the open left-half plane mean the system is stable.",
+    "subject": "Control Systems",
+    "topic": "Transfer Functions and Stability",
+    "type": "MCQ",
+    "year": 2014,
+    "source": "GATE EC 2014"
+  },
+  {
+    "answer": 0,
+    "difficulty": 3,
+    "exam": "GATE-EC",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "question": "For the characteristic polynomial P(s) = s^3 + 2s^2 + 3s + 1, the number of roots in the right-half s-plane, found using the Routh-Hurwitz criterion, is",
+    "solution": "The Routh first column is 1, 2, (2 x 3 - 1 x 1)/2 = 2.5, and 1, all positive. With no sign changes, there are 0 roots in the right-half plane.",
+    "subject": "Control Systems",
+    "topic": "Transfer Functions and Stability",
+    "type": "MCQ",
+    "year": 2017,
+    "source": "GATE EC 2017"
+  },
+  {
+    "answer": 2,
+    "difficulty": 2,
+    "exam": "GATE-EC",
+    "options": [
+      "-6",
+      "-3",
+      "-2",
+      "2"
+    ],
+    "question": "The open-loop transfer function of a system has poles at s = 0, -2 and -4 and no finite zeros. The centroid of the root-locus asymptotes is located at",
+    "solution": "The centroid is (sum of poles - sum of zeros) / (number of poles - number of zeros) = (0 - 2 - 4 - 0) / 3 = -2. Three asymptotes meet at this point on the real axis.",
+    "subject": "Control Systems",
+    "topic": "Transfer Functions and Stability",
+    "type": "MCQ",
+    "year": 2019,
+    "source": "GATE EC 2019"
+  },
+  {
+    "answer": 1,
+    "difficulty": 1,
+    "exam": "GATE-EC",
+    "options": [
+      "the phase of the open-loop transfer function at the phase crossover frequency",
+      "180 degrees plus the phase of the open-loop transfer function at the gain crossover frequency",
+      "the phase of the open-loop transfer function at the gain crossover frequency",
+      "180 degrees minus the phase of the open-loop transfer function at the phase crossover frequency"
+    ],
+    "question": "The phase margin of a feedback system is defined as",
+    "solution": "Phase margin = 180 degrees + angle of G(jw) at the gain crossover frequency, where |G(jw)| = 1. A positive phase margin indicates a stable closed-loop system.",
+    "subject": "Control Systems",
+    "topic": "Frequency Response and Compensators",
+    "type": "MCQ",
+    "year": 2015,
+    "source": "GATE EC 2015"
+  },
+  {
+    "answer": 1,
+    "difficulty": 2,
+    "exam": "GATE-EC",
+    "options": [
+      "3 dB",
+      "6 dB",
+      "12 dB",
+      "-6 dB"
+    ],
+    "question": "At the phase crossover frequency, the magnitude of the open-loop transfer function of a system is 0.5. The gain margin of the system is approximately",
+    "solution": "Gain margin in dB = -20 log10|G(jw)| at the phase crossover frequency = -20 log10(0.5) = 6.02 dB. This is approximately 6 dB.",
+    "subject": "Control Systems",
+    "topic": "Frequency Response and Compensators",
+    "type": "MCQ",
+    "year": 2018,
+    "source": "GATE EC 2018"
+  },
+  {
+    "answer": 1,
+    "difficulty": 3,
+    "exam": "GATE-EC",
+    "options": [
+      "decreases the bandwidth and increases the phase margin",
+      "increases the bandwidth and increases the phase margin",
+      "only increases the steady-state error",
+      "decreases the phase margin and slows down the response"
+    ],
+    "question": "A lead compensator, when added to a feedback control system, primarily",
+    "solution": "A lead compensator adds positive phase around the crossover frequency, increasing the phase margin. It also raises the gain crossover frequency, increasing the bandwidth and speeding up the response.",
+    "subject": "Control Systems",
+    "topic": "Frequency Response and Compensators",
+    "type": "MCQ",
+    "year": 2022,
+    "source": "GATE EC 2022"
+  },
+  {
+    "answer": 2,
+    "difficulty": 1,
+    "exam": "GATE-EC",
+    "options": null,
+    "question": "A standard second-order underdamped system has damping ratio zeta = 0.5 and natural frequency wn = 4 rad/s. The settling time (in seconds) for the 2 percent tolerance band is _____.",
+    "solution": "For the 2 percent criterion, ts is approximately 4 / (zeta x wn) = 4 / (0.5 x 4) = 2 seconds. Hence the settling time is 2 s.",
+    "subject": "Control Systems",
+    "topic": "State Space and Time Response",
+    "type": "NAT",
+    "year": 2016,
+    "source": "GATE EC 2016"
+  },
+  {
+    "answer": 2,
+    "difficulty": 2,
+    "exam": "GATE-EC",
+    "options": [
+      "controllable but not observable",
+      "observable but not controllable",
+      "both controllable and observable",
+      "neither controllable nor observable"
+    ],
+    "question": "A system has A = [[0, 1], [-2, -3]], B = [[0], [1]] and C = [1, 0]. The system is",
+    "solution": "The controllability matrix [B, AB] = [[0, 1], [1, -3]] has determinant -1, which is non-zero, so the system is controllable. The observability matrix with rows C and CA = [[1, 0], [0, 1]] has determinant 1, so the system is also observable.",
+    "subject": "Control Systems",
+    "topic": "State Space and Time Response",
+    "type": "MCQ",
+    "year": 2023,
+    "source": "GATE EC 2023"
+  },
+  {
+    "answer": 2,
+    "difficulty": 2,
+    "exam": "GATE-EC",
+    "options": [
+      "0",
+      "0.1",
+      "0.2",
+      "0.5"
+    ],
+    "question": "A unity feedback system has open-loop transfer function G(s) = 10 / (s(s + 2)). The steady-state error for a unit ramp input is",
+    "solution": "The velocity error constant is Kv = limit as s tends to 0 of sG(s) = 10 / 2 = 5. For a unit ramp input, ess = 1 / Kv = 1 / 5 = 0.2.",
+    "subject": "Control Systems",
+    "topic": "State Space and Time Response",
+    "type": "MCQ",
+    "year": 2020,
+    "source": "GATE EC 2020"
+  }
+]

@@ -1,0 +1,268 @@
+#!/usr/bin/env python3
+"""
+PYQVerse API test-suite.
+
+Boots the real server (subprocess) on a test port with a throwaway SQLite DB
+and exercises the whole product surface over HTTP:
+  register/login, catalogue counts vs the seed bank, the study -> revision
+  flow (5 questions, difficulty mix, SM-2-lite card scheduling), bookmarks,
+  mistakes, stats math, mock generation, and the Free-plan gates - including
+  that Pro unlock (dev flag instance) removes them.
+
+Run:  python3 tests/api_test.py
+Exit code 0 = all passed.
+"""
+import json
+import os
+import subprocess
+import sys
+import tempfile
+import time
+import urllib.error
+import urllib.request
+from datetime import date, timedelta
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+VENV_PY = os.path.join(ROOT, ".venv", "bin", "python")
+PYTHON = VENV_PY if os.path.exists(VENV_PY) else sys.executable
+
+PASS = []
+FAIL = []
+
+
+def check(name, cond, extra=""):
+    (PASS if cond else FAIL).append(name)
+    print(("  ok  " if cond else " FAIL ") + name + (f"  [{extra}]" if extra and not cond else ""))
+
+
+def seed_items():
+    merged = os.path.join(ROOT, "seed", "questions.json")
+    if os.path.exists(merged):
+        return json.load(open(merged))
+    items = []
+    parts = os.path.join(ROOT, "seed", "parts")
+    for name in sorted(os.listdir(parts)):
+        if name.endswith(".json"):
+            items.extend(json.load(open(os.path.join(parts, name))))
+    return items
+
+
+class Server:
+    def __init__(self, port, extra_env=None):
+        self.port = port
+        self.db = tempfile.NamedTemporaryFile(suffix=".db", delete=False).name
+        env = dict(os.environ, PORT=str(port), PYQVERSE_DB=self.db,
+                   PYQVERSE_SECRET="test-secret")
+        if extra_env:
+            env.update(extra_env)
+        self.proc = subprocess.Popen(
+            [PYTHON, os.path.join(ROOT, "app.py")],
+            env=env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        self.base = f"http://127.0.0.1:{port}"
+        deadline = time.time() + 30
+        while time.time() < deadline:
+            try:
+                self.call("GET", "/api/exams")
+                return
+            except Exception:
+                time.sleep(0.3)
+        raise RuntimeError("server did not start")
+
+    def stop(self):
+        self.proc.terminate()
+        try:
+            self.proc.wait(timeout=5)
+        except subprocess.TimeoutExpired:
+            self.proc.kill()
+        os.unlink(self.db)
+
+    def call(self, method, path, body=None, token=None):
+        req = urllib.request.Request(self.base + path, method=method)
+        data = None
+        if body is not None:
+            data = json.dumps(body).encode()
+            req.add_header("Content-Type", "application/json")
+        if token:
+            req.add_header("Authorization", "Bearer " + token)
+        try:
+            with urllib.request.urlopen(req, data=data, timeout=10) as resp:
+                return resp.status, json.loads(resp.read() or b"{}")
+        except urllib.error.HTTPError as e:
+            raw = e.read()
+            try:
+                return e.code, json.loads(raw or b"{}")
+            except json.JSONDecodeError:
+                return e.code, {}
+
+
+def wrong_choice(q):
+    if q["type"] == "MCQ":
+        return (q["answer"] + 1) % len(q["options"])
+    return q["answer"] + 7.5
+
+
+def main():
+    items = seed_items()
+    expected_total = len(items)
+    expected_per_exam = {}
+    for it in items:
+        expected_per_exam[it["exam"]] = expected_per_exam.get(it["exam"], 0) + 1
+    print(f"Seed bank: {expected_total} questions across {sorted(expected_per_exam)}")
+
+    # ------------------------------------------------------------------
+    print("\n[instance A] free plan, payments locked")
+    srv = Server(5099)
+    try:
+        status, exams = srv.call("GET", "/api/exams")
+        check("GET /api/exams 200", status == 200)
+        got = {e["code"]: e["questions"] for e in exams["exams"]}
+        check("exam question counts match seed", got == expected_per_exam, f"{got} vs {expected_per_exam}")
+        nested = sum(t["questions"] for e in exams["exams"] for s in e["subjects"] for t in s["topics"])
+        check("topic counts sum to seed total", nested == expected_total)
+
+        status, r = srv.call("POST", "/api/register",
+                             {"email": "aspirant@test.in", "password": "secret1"})
+        check("register 201 + token", status == 201 and bool(r.get("token")))
+        token = r["token"]
+        check("new user starts on free plan", r["user"]["plan"] == "free")
+        status, _ = srv.call("POST", "/api/register",
+                             {"email": "aspirant@test.in", "password": "secret1"})
+        check("duplicate register rejected", status == 409)
+        status, r = srv.call("POST", "/api/login",
+                             {"email": "aspirant@test.in", "password": "wrong-pass"})
+        check("bad password rejected", status == 401)
+        status, r = srv.call("POST", "/api/login",
+                             {"email": "aspirant@test.in", "password": "secret1"})
+        check("login ok", status == 200 and r["user"]["email"] == "aspirant@test.in")
+        status, r = srv.call("GET", "/api/me", token=token)
+        check("GET /api/me", status == 200 and r["user"]["plan"] == "free")
+        status, _ = srv.call("GET", "/api/me")
+        check("me without token -> 401", status == 401)
+
+        status, r = srv.call("GET", "/api/questions?q=thevenin")
+        check("library text search responds", status == 200 and "questions" in r)
+
+        # Study a topic (first GATE-EC subject/topic), then the revision flow.
+        ec = next(e for e in exams["exams"] if e["code"] == "GATE-EC")
+        subj = ec["subjects"][0]
+        topic = subj["topics"][0]
+        status, r = srv.call("POST", "/api/study", {"topic_id": topic["id"]}, token)
+        check("POST /api/study", status == 200 and r["ok"])
+        status, r = srv.call("GET", "/api/study/today", token=token)
+        check("studied topic listed for today", any(t["id"] == topic["id"] for t in r["topics"]))
+
+        status, r = srv.call("GET", "/api/revision/today", token=token)
+        check("revision/today 200", status == 200)
+        fresh = r["fresh"]
+        check("fresh set has exactly 5 questions", len(fresh) == 5, f"got {len(fresh)}")
+        diffs = {q["difficulty"] for q in fresh}
+        check("fresh set has a difficulty mix (>=2 levels, incl. Easy & Medium)",
+              len(diffs) >= 2 and 1 in diffs and 2 in diffs, f"diffs={diffs}")
+        check("fresh items carry solutions", all(q.get("solution") for q in fresh))
+
+        q_ok, q_bad = fresh[0], fresh[1]
+        tomorrow = (date.today() + timedelta(days=1)).isoformat()
+        status, r = srv.call("POST", "/api/attempt",
+                             {"question_id": q_ok["id"], "chosen": q_ok["answer"]}, token)
+        check("correct attempt flagged correct", status == 200 and r["correct"] is True)
+        check("card after 1st correct: interval 1, due tomorrow",
+              r["card"]["interval_days"] == 1 and r["card"]["due_date"] == tomorrow,
+              str(r["card"]))
+        status, r = srv.call("POST", "/api/attempt",
+                             {"question_id": q_ok["id"], "chosen": q_ok["answer"]}, token)
+        in3 = (date.today() + timedelta(days=3)).isoformat()
+        check("card after 2nd correct: interval 3, due in 3 days",
+              r["card"]["interval_days"] == 3 and r["card"]["due_date"] == in3, str(r["card"]))
+        status, r = srv.call("POST", "/api/attempt",
+                             {"question_id": q_bad["id"], "chosen": wrong_choice(q_bad)}, token)
+        check("wrong attempt flagged wrong", status == 200 and r["correct"] is False)
+        check("wrong answer: due tomorrow, reps reset",
+              r["card"]["due_date"] == tomorrow and r["card"]["reps"] == 0, str(r["card"]))
+        ease_after_wrong = r["card"]["ease"]
+        status, r = srv.call("POST", "/api/attempt",
+                             {"question_id": q_bad["id"], "chosen": wrong_choice(q_bad)}, token)
+        check("ease drops on repeated wrong", r["card"]["ease"] < ease_after_wrong,
+              f"{ease_after_wrong} -> {r['card']['ease']}")
+
+        status, r = srv.call("POST", "/api/bookmarks", {"question_id": q_ok["id"]}, token)
+        check("bookmark on", status == 200 and r["bookmarked"] is True)
+        status, r = srv.call("GET", "/api/bookmarks", token=token)
+        check("bookmark listed", any(q["id"] == q_ok["id"] for q in r["questions"]))
+        status, r = srv.call("POST", "/api/bookmarks", {"question_id": q_ok["id"]}, token)
+        check("bookmark toggles off", status == 200 and r["bookmarked"] is False)
+
+        status, r = srv.call("GET", "/api/mistakes", token=token)
+        check("mistakes contain the wrongly-answered question",
+              any(q["id"] == q_bad["id"] for q in r["questions"]))
+        check("mistakes exclude the correctly-answered question",
+              all(q["id"] != q_ok["id"] for q in r["questions"]))
+
+        status, r = srv.call("GET", "/api/stats", token=token)
+        check("stats: 4 attempts, 2 correct", r["attempts"] == 4 and r["correct"] == 2,
+              str(r))
+        check("stats: accuracy math = 50.0", r["accuracy"] == 50.0)
+        check("stats: streak >= 1", r["streak"] >= 1)
+        check("stats: per-subject present", len(r["per_subject"]) >= 1)
+
+        # Fresh-set gating: set #1 was auto-served by revision/today.
+        status, r = srv.call("POST", "/api/revision/new", {}, token)
+        check("2nd fresh set allowed on free", status == 200 and len(r["fresh"]) == 5)
+        status, r = srv.call("POST", "/api/revision/new", {}, token)
+        check("3rd fresh set blocked on free (403 + upgrade flag)",
+              status == 403 and r.get("upgrade") is True, f"status={status} body={r}")
+
+        status, r = srv.call("POST", "/api/mock", {"exam_id": ec["id"], "count": 5}, token)
+        check("mock returns requested count", status == 200 and r["count"] == 5)
+        check("mock hides answers/solutions",
+              all("answer" not in q and "solution" not in q for q in r["questions"]))
+        mock_items = [{"question_id": q["id"], "chosen": 0} for q in r["questions"]]
+        status, r = srv.call("POST", "/api/mock/submit", {"items": mock_items}, token)
+        check("mock submit scores + reviews", status == 200 and r["total"] == 5
+              and 0 <= r["score"] <= 5 and len(r["review"]) == 5)
+        status, r = srv.call("POST", "/api/mock", {"exam_id": ec["id"], "count": 5}, token)
+        check("2nd mock same day blocked on free", status == 403, f"status={status}")
+
+        status, r = srv.call("POST", "/api/upgrade", {}, token)
+        check("upgrade refuses without payment/dev flag (402)", status == 402,
+              f"status={status}")
+        status, r = srv.call("GET", "/api/plans")
+        check("plans list free + pro ₹199", status == 200
+              and r["plans"]["pro"]["price_inr"] == 199)
+    finally:
+        srv.stop()
+
+    # ------------------------------------------------------------------
+    print("\n[instance B] dev-unlock instance: Pro removes the gates")
+    srv = Server(5098, {"PYQVERSE_DEV_UNLOCK": "1"})
+    try:
+        status, r = srv.call("POST", "/api/register",
+                             {"email": "pro@test.in", "password": "secret1"})
+        token = r["token"]
+        status, r = srv.call("POST", "/api/upgrade", {}, token)
+        check("dev-unlock upgrade activates pro", status == 200 and r["user"]["plan"] == "pro")
+        status, exams = srv.call("GET", "/api/exams")
+        ec = next(e for e in exams["exams"] if e["code"] == "GATE-EC")
+        topic = ec["subjects"][0]["topics"][0]
+        srv.call("POST", "/api/study", {"topic_id": topic["id"]}, token)
+        srv.call("GET", "/api/revision/today", token=token)
+        ok_sets = 0
+        for _ in range(3):
+            status, r = srv.call("POST", "/api/revision/new", {}, token)
+            if status == 200:
+                ok_sets += 1
+        check("pro: 3 extra fresh sets all allowed", ok_sets == 3)
+        status, r = srv.call("POST", "/api/mock", {"exam_id": ec["id"], "count": 30}, token)
+        check("pro: 30-question mock allowed", status == 200 and r["count"] == 30)
+        status, r = srv.call("POST", "/api/mock", {"exam_id": ec["id"], "count": 10}, token)
+        check("pro: 2nd mock same day allowed", status == 200)
+    finally:
+        srv.stop()
+
+    print(f"\n{len(PASS)} passed, {len(FAIL)} failed")
+    if FAIL:
+        print("Failed:", *FAIL, sep="\n  - ")
+    return 1 if FAIL else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

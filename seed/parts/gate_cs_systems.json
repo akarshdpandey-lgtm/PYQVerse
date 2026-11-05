@@ -1,0 +1,486 @@
+[
+  {
+    "answer": 1,
+    "difficulty": 2,
+    "exam": "GATE-CS",
+    "options": [
+      "{E, F}",
+      "{E, F, H}",
+      "{E, F, H, K, L}",
+      "{E}"
+    ],
+    "question": "Consider a relation R = (E, F, G, H, I, J, K, L, M, N) with functional dependencies {E,F} -> {G}, {F} -> {I,J}, {E,H} -> {K,L}, {K} -> {M} and {L} -> {N}. What is the key for R?",
+    "solution": "Closure of {E,F,H} gives G from {E,F}, I and J from F, K and L from {E,H}, then M from K and N from L, so it covers all attributes. No proper subset covers all attributes, so {E,F,H} is the key.",
+    "subject": "DBMS",
+    "topic": "ER Model and Relational Algebra",
+    "type": "MCQ",
+    "year": 2015,
+    "source": "GATE CS 2015"
+  },
+  {
+    "answer": 1,
+    "difficulty": 1,
+    "exam": "GATE-CS",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "question": "An ER diagram has two entity sets Student and Course and a many-to-many relationship set Enrolls between them with a descriptive attribute Grade. What is the minimum number of tables required to represent this ER diagram in the relational model?",
+    "solution": "A many-to-many relationship cannot be merged into either entity table, so it needs its own table. One table each for Student and Course plus one for Enrolls gives 3 tables in total.",
+    "subject": "DBMS",
+    "topic": "ER Model and Relational Algebra",
+    "type": "MCQ",
+    "year": 2017,
+    "source": "GATE CS 2017"
+  },
+  {
+    "answer": 1,
+    "difficulty": 1,
+    "exam": "GATE-CS",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "6"
+    ],
+    "question": "Relation R(A, B) has tuples {(1, 2), (2, 3), (3, 4)} and relation S(B, C) has tuples {(2, 5), (3, 6), (5, 7)}. How many tuples are there in the natural join of R and S?",
+    "solution": "Natural join matches tuples on the common attribute B. Only B values 2 and 3 appear in both relations, giving the joined tuples (1, 2, 5) and (2, 3, 6), i.e. 2 tuples.",
+    "subject": "DBMS",
+    "topic": "ER Model and Relational Algebra",
+    "type": "MCQ",
+    "year": 2016,
+    "source": "GATE CS 2016"
+  },
+  {
+    "answer": 1,
+    "difficulty": 2,
+    "exam": "GATE-CS",
+    "options": [
+      "X is a superkey",
+      "X is not a superkey, but Y is a prime attribute",
+      "X is not a superkey and Y is a non-prime attribute",
+      "Y is a superkey"
+    ],
+    "question": "A relation can be in 3NF but not in BCNF when there exists a non-trivial functional dependency X -> Y such that:",
+    "solution": "BCNF requires every determinant to be a superkey, so X not being a superkey violates BCNF. 3NF still permits the dependency when the right-hand side Y is a prime attribute, so such a relation is in 3NF but not BCNF.",
+    "subject": "DBMS",
+    "topic": "SQL and Normalization",
+    "type": "MCQ",
+    "year": 2015,
+    "source": "GATE CS 2015"
+  },
+  {
+    "answer": 1,
+    "difficulty": 1,
+    "exam": "GATE-CS",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "question": "Table Emp(Eid, Dept, Salary) has rows (1, CSE, 60000), (2, CSE, 40000), (3, ECE, 70000) and (4, CSE, 80000). What is the output of: SELECT COUNT(*) FROM Emp WHERE Dept = 'CSE' AND Salary > 50000;",
+    "solution": "Rows satisfying both conditions are Eid 1 (CSE, 60000) and Eid 4 (CSE, 80000). Row 2 fails the salary condition and row 3 is not in CSE, so COUNT(*) returns 2.",
+    "subject": "DBMS",
+    "topic": "SQL and Normalization",
+    "type": "MCQ",
+    "year": 2018,
+    "source": "GATE CS 2018"
+  },
+  {
+    "answer": 0,
+    "difficulty": 2,
+    "exam": "GATE-CS",
+    "options": [
+      "1NF",
+      "2NF",
+      "3NF",
+      "BCNF"
+    ],
+    "question": "Consider relation R(A, B, C, D) whose only candidate key is {A, B}. The functional dependency B -> C also holds in R. What is the highest normal form satisfied by R?",
+    "solution": "B is a proper part of the candidate key {A, B} and C is a non-prime attribute, so B -> C is a partial dependency. A partial dependency violates 2NF, so R is only in 1NF.",
+    "subject": "DBMS",
+    "topic": "SQL and Normalization",
+    "type": "MCQ",
+    "year": 2020,
+    "source": "GATE CS 2020"
+  },
+  {
+    "answer": 2,
+    "difficulty": 3,
+    "exam": "GATE-CS",
+    "options": [
+      "32",
+      "33",
+      "34",
+      "35"
+    ],
+    "question": "Consider a B+ tree in which each block is 512 bytes, each search key is 9 bytes and each block pointer is 6 bytes. What is the maximum order p of the B+ tree (p is the maximum number of block pointers in an internal node)?",
+    "solution": "An internal node with p pointers holds p - 1 keys, so p*6 + (p - 1)*9 <= 512, i.e. 15p <= 521, giving p <= 34.73. Hence the maximum order is 34.",
+    "subject": "DBMS",
+    "topic": "Transactions and Indexing",
+    "type": "MCQ",
+    "year": 2019,
+    "source": "GATE CS 2019"
+  },
+  {
+    "answer": 3,
+    "difficulty": 2,
+    "exam": "GATE-CS",
+    "options": [
+      "S is equivalent to the serial schedule T1, T2",
+      "S is equivalent to the serial schedule T2, T1",
+      "S is conflict serializable but not view serializable",
+      "S is not conflict serializable"
+    ],
+    "question": "Consider the schedule S: R1(A), R2(A), W1(A), W2(A), where Ri(A) and Wi(A) denote read and write of A by transaction Ti. Which of the following is true about S?",
+    "solution": "R1(A) before W2(A) gives the precedence edge T1 -> T2, while R2(A) before W1(A) gives T2 -> T1. The precedence graph therefore has a cycle, so S is not conflict serializable.",
+    "subject": "DBMS",
+    "topic": "Transactions and Indexing",
+    "type": "MCQ",
+    "year": 2017,
+    "source": "GATE CS 2017"
+  },
+  {
+    "answer": 0,
+    "difficulty": 1,
+    "exam": "GATE-CS",
+    "options": [
+      "2PL ensures conflict serializability but does not guarantee freedom from deadlock",
+      "2PL guarantees freedom from deadlock",
+      "2PL does not ensure conflict serializability",
+      "Under 2PL, a transaction may release a lock and later acquire another lock"
+    ],
+    "question": "Which of the following statements about two-phase locking (2PL) is correct?",
+    "solution": "Two-phase locking guarantees conflict serializability because all lock acquisitions precede all lock releases. Transactions can still wait on each other's locks in a cycle, so deadlock is possible under 2PL.",
+    "subject": "DBMS",
+    "topic": "Transactions and Indexing",
+    "type": "MCQ",
+    "year": 2016,
+    "source": "GATE CS 2016"
+  },
+  {
+    "answer": 1,
+    "difficulty": 1,
+    "exam": "GATE-CS",
+    "options": [
+      "3 bits",
+      "4 bits",
+      "5 bits",
+      "8 bits"
+    ],
+    "question": "A CRC generator polynomial has degree 4 (for example, x^4 + x + 1). What is the maximum length of a burst error that this CRC is guaranteed to detect?",
+    "solution": "A CRC with a generator polynomial of degree r detects all burst errors of length r or less. With r = 4, all burst errors of length up to 4 bits are detected.",
+    "subject": "Computer Networks",
+    "topic": "Data Link and Network Layer",
+    "type": "MCQ",
+    "year": 2018,
+    "source": "GATE CS 2018"
+  },
+  {
+    "answer": 62,
+    "difficulty": 1,
+    "exam": "GATE-CS",
+    "options": null,
+    "question": "A network uses the subnet address 192.168.1.0/26. How many usable host addresses are available in this subnet?",
+    "solution": "A /26 prefix leaves 32 - 26 = 6 host bits, giving 2^6 = 64 addresses. Excluding the network address and the broadcast address leaves 64 - 2 = 62 usable host addresses.",
+    "subject": "Computer Networks",
+    "topic": "Data Link and Network Layer",
+    "type": "NAT",
+    "year": 2019,
+    "source": "GATE CS 2019"
+  },
+  {
+    "answer": 1,
+    "difficulty": 3,
+    "exam": "GATE-CS",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "question": "An IPv4 packet of total length 4000 bytes (including a 20-byte header) arrives at a router and must be forwarded over a link with MTU 1500 bytes. IP headers are 20 bytes. Into how many fragments is the packet divided?",
+    "solution": "The data to be carried is 4000 - 20 = 3980 bytes. Each fragment can carry at most 1500 - 20 = 1480 bytes of data, so the number of fragments is ceil(3980 / 1480) = 3.",
+    "subject": "Computer Networks",
+    "topic": "Data Link and Network Layer",
+    "type": "MCQ",
+    "year": 2020,
+    "source": "GATE CS 2020"
+  },
+  {
+    "answer": 220,
+    "difficulty": 1,
+    "exam": "GATE-CS",
+    "options": null,
+    "question": "A TCP host sends a data segment with sequence number 120 containing 100 bytes of data, and the segment is successfully transmitted. What is the sequence number used in the next data segment sent by this host?",
+    "solution": "In TCP, the sequence number counts bytes of data, not segments. After sending 100 bytes starting at 120, the next unsent byte is 120 + 100 = 220.",
+    "subject": "Computer Networks",
+    "topic": "Transport Layer and TCP",
+    "type": "NAT",
+    "year": 2018,
+    "source": "GATE CS 2018"
+  },
+  {
+    "answer": 2,
+    "difficulty": 2,
+    "exam": "GATE-CS",
+    "options": [
+      "4 MSS",
+      "6 MSS",
+      "8 MSS",
+      "16 MSS"
+    ],
+    "question": "A TCP connection starts in slow start with a congestion window of 1 MSS and no losses occur. What is the congestion window size, in MSS, after 3 round-trip times (RTTs)?",
+    "solution": "In slow start the congestion window doubles every RTT: 1 MSS initially, 2 after 1 RTT, 4 after 2 RTTs and 8 after 3 RTTs. Hence the window is 8 MSS.",
+    "subject": "Computer Networks",
+    "topic": "Transport Layer and TCP",
+    "type": "MCQ",
+    "year": 2020,
+    "source": "GATE CS 2020"
+  },
+  {
+    "answer": 1,
+    "difficulty": 2,
+    "exam": "GATE-CS",
+    "options": [
+      "3",
+      "4",
+      "7",
+      "8"
+    ],
+    "question": "In a Selective Repeat sliding window protocol, 3 bits are used for sequence numbers. What is the maximum size of the sender window?",
+    "solution": "With m sequence-number bits there are 2^m sequence numbers, and for Selective Repeat the window size must be at most half of them to avoid ambiguity. So the maximum window size is 2^3 / 2 = 4.",
+    "subject": "Computer Networks",
+    "topic": "Transport Layer and TCP",
+    "type": "MCQ",
+    "year": 2016,
+    "source": "GATE CS 2016"
+  },
+  {
+    "answer": 1,
+    "difficulty": 1,
+    "exam": "GATE-CS",
+    "options": [
+      "TCP, port 25",
+      "UDP, port 53",
+      "TCP, port 80",
+      "UDP, port 67"
+    ],
+    "question": "Which transport layer protocol and port number are used by DNS for ordinary name-resolution queries?",
+    "solution": "DNS normally uses UDP on port 53 for queries and responses because it is fast and the messages are small. TCP on port 53 is used mainly for zone transfers and oversized responses; port 25 is SMTP, 80 is HTTP and 67 is DHCP.",
+    "subject": "Computer Networks",
+    "topic": "Application Layer and Addressing",
+    "type": "MCQ",
+    "year": 2014,
+    "source": "GATE CS 2014"
+  },
+  {
+    "answer": 2,
+    "difficulty": 2,
+    "exam": "GATE-CS",
+    "options": [
+      "1024",
+      "2048",
+      "4096",
+      "8192"
+    ],
+    "question": "How many addresses are there in a classless (CIDR) address block with prefix length /20?",
+    "solution": "A /20 prefix leaves 32 - 20 = 12 bits for addresses within the block. The block therefore contains 2^12 = 4096 addresses.",
+    "subject": "Computer Networks",
+    "topic": "Application Layer and Addressing",
+    "type": "MCQ",
+    "year": 2021,
+    "source": "GATE CS 2021"
+  },
+  {
+    "answer": 2,
+    "difficulty": 1,
+    "exam": "GATE-CS",
+    "options": [
+      "O(n log n)",
+      "O(n)",
+      "O(n^2)",
+      "O(log n)"
+    ],
+    "question": "What is the worst-case time complexity of QuickSort when the pivot is always the smallest (or largest) element of the subarray being partitioned?",
+    "solution": "Each partition then splits the array into parts of size 0 and n - 1, giving the recurrence T(n) = T(n - 1) + O(n). This solves to O(n^2), as happens for already sorted input with a first-element pivot.",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Sorting, Searching and Hashing",
+    "type": "MCQ",
+    "year": 2014,
+    "source": "GATE CS 2014"
+  },
+  {
+    "answer": 3,
+    "difficulty": 2,
+    "exam": "GATE-CS",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "question": "A hash table of size 10 uses the hash function h(k) = k mod 10 and linear probing to resolve collisions. The keys 12, 22, 42 and 32 are inserted in that order into an initially empty table. At which index is the key 32 stored?",
+    "solution": "Key 12 goes to index 2, key 22 collides and goes to index 3, and key 42 collides twice and goes to index 4. Key 32 hashes to 2 and probes 2, 3 and 4 before finding index 5 free.",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Sorting, Searching and Hashing",
+    "type": "MCQ",
+    "year": 2017,
+    "source": "GATE CS 2017"
+  },
+  {
+    "answer": 0,
+    "difficulty": 2,
+    "exam": "GATE-CS",
+    "options": [
+      "O(n)",
+      "O(n log n)",
+      "O(n^2)",
+      "O(log n)"
+    ],
+    "question": "What is the time complexity of building a binary heap (heapify) from an unsorted array of n elements?",
+    "solution": "Most nodes in a heap are near the leaves and sift down over only a small height. Summing the work over all levels gives a geometric series bounded by O(n), so build-heap takes linear time.",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Sorting, Searching and Hashing",
+    "type": "MCQ",
+    "year": 2019,
+    "source": "GATE CS 2019"
+  },
+  {
+    "answer": 2,
+    "difficulty": 1,
+    "exam": "GATE-CS",
+    "options": [
+      "QuickSort",
+      "HeapSort",
+      "Merge Sort",
+      "Selection Sort"
+    ],
+    "question": "Which of the following standard sorting algorithms is stable?",
+    "solution": "Merge Sort preserves the relative order of equal elements because, during merging, the element from the left half is taken first when the two are equal. Standard QuickSort, HeapSort and Selection Sort are not stable.",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Sorting, Searching and Hashing",
+    "type": "MCQ",
+    "year": 2015,
+    "source": "GATE CS 2015"
+  },
+  {
+    "answer": 1,
+    "difficulty": 1,
+    "exam": "GATE-CS",
+    "options": [
+      "3",
+      "5",
+      "6",
+      "7"
+    ],
+    "question": "How many distinct binary search trees can be formed with 3 distinct keys?",
+    "solution": "The number of BSTs with n distinct keys is the nth Catalan number. For n = 3, C(3) = (1/4) * binom(6, 3) = 20 / 4 = 5.",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Trees, Graphs and Greedy Algorithms",
+    "type": "MCQ",
+    "year": 2016,
+    "source": "GATE CS 2016"
+  },
+  {
+    "answer": 12,
+    "difficulty": 3,
+    "exam": "GATE-CS",
+    "options": null,
+    "question": "What is the minimum number of nodes in an AVL tree of height 4, where the height of a tree containing a single node is defined to be 0?",
+    "solution": "The minimum node counts satisfy N(h) = N(h - 1) + N(h - 2) + 1 with N(0) = 1 and N(1) = 2. Thus N(2) = 4, N(3) = 7 and N(4) = 12.",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Trees, Graphs and Greedy Algorithms",
+    "type": "NAT",
+    "year": 2020,
+    "source": "GATE CS 2020"
+  },
+  {
+    "answer": 1,
+    "difficulty": 2,
+    "exam": "GATE-CS",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "10"
+    ],
+    "question": "An undirected weighted graph has vertices A, B, C, D and edges A-B (weight 1), B-C (weight 2), A-C (weight 4), C-D (weight 3), B-D (weight 5) and A-D (weight 10). What is the total weight of its minimum spanning tree?",
+    "solution": "Kruskal's algorithm picks the cheapest edges that form no cycle: A-B (1), B-C (2) and C-D (3). All four vertices are connected with total weight 1 + 2 + 3 = 6.",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Trees, Graphs and Greedy Algorithms",
+    "type": "MCQ",
+    "year": 2018,
+    "source": "GATE CS 2018"
+  },
+  {
+    "answer": 0,
+    "difficulty": 3,
+    "exam": "GATE-CS",
+    "options": [
+      "A, B, D, C, E",
+      "A, C, D, B, E",
+      "A, B, C, D, E",
+      "A, C, B, D, E"
+    ],
+    "question": "An undirected graph has edges A-B, A-C, B-D, C-D and D-E. A recursive depth-first search starts at A and always visits neighbours in alphabetical order. What is the order in which the vertices are first visited?",
+    "solution": "DFS goes A -> B -> D; from D the unvisited neighbours in alphabetical order are C then E, so C is visited next, and after backtracking to D, E is visited. The visit order is A, B, D, C, E.",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Trees, Graphs and Greedy Algorithms",
+    "type": "MCQ",
+    "year": 2021,
+    "source": "GATE CS 2021"
+  },
+  {
+    "answer": 1,
+    "difficulty": 1,
+    "exam": "GATE-CS",
+    "options": [
+      "O(n)",
+      "O(n log n)",
+      "O(n^2)",
+      "O(2^n)"
+    ],
+    "question": "Using the Master theorem, what is the solution of the recurrence T(n) = 2T(n/2) + n?",
+    "solution": "Here a = 2 and b = 2, so n^(log_b a) = n^1 = n, which equals the driving term n. This is the balanced case of the Master theorem, giving T(n) = O(n log n).",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Complexity and Recurrences",
+    "type": "MCQ",
+    "year": 2014,
+    "source": "GATE CS 2014"
+  },
+  {
+    "answer": 15,
+    "difficulty": 2,
+    "exam": "GATE-CS",
+    "options": null,
+    "question": "A recurrence is defined by T(1) = 1 and T(n) = 2T(n - 1) + 1 for n > 1. What is the value of T(4)?",
+    "solution": "Unrolling the recurrence: T(2) = 2*1 + 1 = 3, T(3) = 2*3 + 1 = 7 and T(4) = 2*7 + 1 = 15.",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Complexity and Recurrences",
+    "type": "NAT",
+    "year": 2017,
+    "source": "GATE CS 2017"
+  },
+  {
+    "answer": 0,
+    "difficulty": 3,
+    "exam": "GATE-CS",
+    "options": [
+      "O(n^2)",
+      "O(n^(log_2 3))",
+      "O(n^2 log n)",
+      "O(n^3)"
+    ],
+    "question": "Using the Master theorem, what is the solution of the recurrence T(n) = 3T(n/2) + n^2?",
+    "solution": "Here a = 3 and b = 2, so n^(log_b a) = n^(log_2 3), which is about n^1.58. The driving term n^2 is polynomially larger, so by the Master theorem T(n) = O(n^2).",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Complexity and Recurrences",
+    "type": "MCQ",
+    "year": 2019,
+    "source": "GATE CS 2019"
+  }
+]
