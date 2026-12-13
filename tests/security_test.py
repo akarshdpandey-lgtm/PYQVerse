@@ -124,11 +124,15 @@ def main():
               "base-uri 'self'" in csp and "object-src 'none'" in csp
               and "accounts.google.com" not in csp, csp)
 
-        # M2 register enumeration
+        # Founder decision: duplicate register clearly says the
+        # account already exists (UI: Sign in / Forgot password);
+        # still no OTP is issued for an existing account.
         code, r, _ = srv.call("POST", "/api/register",
                               {"name": "Sec", "email": "sec@test.in"})
-        check("M2 duplicate register generic, no OTP issued",
-              code == 200 and r.get("otp_required") and not r.get("dev_otp"))
+        check("duplicate register -> account exists, no OTP issued",
+              code == 409 and r.get("account_exists") is True
+              and r.get("error") == "Account already exists"
+              and not r.get("dev_otp") and not r.get("otp_required"))
 
         # M1/L3 weak password + strict email
         _, r, _ = srv.call("POST", "/api/register",

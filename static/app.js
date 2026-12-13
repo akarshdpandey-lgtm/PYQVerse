@@ -1,7 +1,7 @@
 "use strict";
 /* PYQVerse SPA — framework-free, talks to the Flask JSON API.
    Public landing with real counts + try-a-question,
-   dashboard, revision, library, mock, mistakes, bookmarks, stats, pricing. */
+   dashboard, revision, library, mock, mistakes, bookmarks, stats. */
 const $app = document.getElementById("app");
 const $nav = document.getElementById("mainnav");
 const $bottom = document.getElementById("bottomnav");
@@ -9,9 +9,6 @@ const $userbox = document.getElementById("userbox");
 
 let TOKEN = localStorage.getItem("pyqverse_token") || null;
 let USER = null;
-const PLAN_LABEL = { free: "Free", pro49: "Pro" };
-const planLabel = p => PLAN_LABEL[p] || p;
-const isPaid = () => USER && USER.plan !== "free";
 const earlyAccess = () => !!(USER && USER.early_access);
 let EXAMS = null;
 let EXAM_CATEGORIES = null;  // category -> exams tree from the API (incl. coming-soon)
@@ -60,8 +57,7 @@ const I18N_HI = {
   "Revision": "दोहराव", "Library": "लाइब्रेरी", "Tests": "टेस्ट",
   "Flashcards": "फ्लैशकार्ड", "Notes": "नोट्स", "Papers": "पेपर",
   "Planner": "प्लानर", "Notebooks": "नोटबुक", "Mistakes": "गलतियाँ",
-  "Leaderboard": "लीडरबोर्ड", "Stats": "आंकड़े", "Pricing": "कीमत",
-  "Admin": "एडमिन", "More": "और", "Log in": "लॉग इन",
+  "Leaderboard": "लीडरबोर्ड", "Stats": "आंकड़े","More": "और", "Log in": "लॉग इन",
   "Log out": "लॉग आउट", "Sign up free": "मुफ़्त साइन अप करें",
   "Free": "मुफ़्त", "Pro": "प्रो", "Light mode": "लाइट मोड",
   "Dark mode": "डार्क मोड", "Switch to light mode": "लाइट मोड पर जाएँ",
@@ -74,7 +70,6 @@ const I18N_HI = {
   "Practice": "अभ्यास", "Daily challenge": "रोज़ की चुनौती",
   "Mock tests": "मॉक टेस्ट", "Full papers": "पूरे पेपर",
   "Revise": "दोहराएँ", "Question library": "प्रश्न लाइब्रेरी",
-  "Pricing — everything free": "कीमत — सब कुछ मुफ़्त",
   "Create free account": "मुफ़्त खाता बनाएँ",
   "Privacy Policy": "गोपनीयता नीति",
   "Previous-year questions with solutions for 65 Indian exams — GATE, JEE, NEET, UPSC, SSC, Banking, State PSC and more — revised with spaced repetition, not random scrolling.":
@@ -154,7 +149,8 @@ const I18N_HI = {
   "real PYQs with solutions": "हल सहित असली PYQ",
   "Indian exams covered": "भारतीय परीक्षाएँ शामिल",
   "paper years in the bank": "बैंक में पेपर के वर्ष",
-  "to start — no card needed": "शुरू करने के लिए — कार्ड की ज़रूरत नहीं",
+  "main paper years (50+ questions each)": "मुख्य पेपर वर्ष (प्रत्येक में 50+ प्रश्न)",
+  "for every aspirant": "हर अभ्यर्थी के लिए",
   "Everything in one place": "सब कुछ एक ही जगह",
   "Built for the full routine, not just practice":
     "पूरी दिनचर्या के लिए बना है, सिर्फ़ अभ्यास के लिए नहीं",
@@ -204,23 +200,7 @@ const I18N_HI = {
   "Try a shorter name — MPPSC, SSC, NEET, Banking…":
     "छोटा नाम आज़माएँ — MPPSC, SSC, NEET, Banking…",
   "questions": "प्रश्न", "subjects ·": "विषय ·", "topics": "विषय-वस्तु",
-  "Everything is free.": "सब कुछ मुफ़्त है।",
-  "No paid plans, no card, no catch — the full library and every feature are unlocked for early users.":
-    "कोई सशुल्क योजना नहीं, कोई कार्ड नहीं, कोई छिपी शर्त नहीं — पूरी लाइब्रेरी और हर सुविधा शुरुआती उपयोगकर्ताओं के लिए खुली है।",
-  "Early access": "शुरुआती पहुँच", "right now": "अभी",
-  "Full PYQ library — solution after every attempt":
-    "पूरी PYQ लाइब्रेरी — हर प्रयास के बाद हल",
-  "Unlimited revision sets, mocks & custom tests (up to 100 questions)":
-    "असीमित दोहराव सेट, मॉक और कस्टम टेस्ट (100 प्रश्नों तक)",
-  "Full-paper mode — the complete year paper": "पूरे पेपर का मोड — पूरे वर्ष का पेपर",
-  "All formula flashcards & short notes": "सभी सूत्र फ्लैशकार्ड और संक्षिप्त नोट्स",
-  "Daily challenge, goal & streak": "रोज़ की चुनौती, लक्ष्य और लड़ी",
-  "Complete mistakes notebook, planner & full score analysis":
-    "पूरी गलतियों की नोटबुक, प्लानर और पूरा स्कोर विश्लेषण",
   "Questions": "प्रश्न", "Before you ask": "पूछने से पहले",
-  "Is PYQVerse really free?": "क्या PYQVerse सच में मुफ़्त है?",
-  "Yes — everything is free right now. The full question library, unlimited revision sets, mocks and custom tests, full-paper mode, flashcards and short notes are all unlocked for early users, with no card required.":
-    "हाँ — अभी सब कुछ मुफ़्त है। पूरी प्रश्न लाइब्रेरी, असीमित दोहराव सेट, मॉक और कस्टम टेस्ट, पूरे पेपर का मोड, फ्लैशकार्ड और संक्षिप्त नोट्स शुरुआती उपयोगकर्ताओं के लिए खुले हैं, बिना कार्ड के।",
   "Are these real previous-year questions?":
     "क्या ये असली पिछले वर्षों के प्रश्न हैं?",
   "Yes — questions come from real exam papers, organised exam-wise, subject-wise and chapter-wise, with the paper year shown on every question. Counts on this page come from the live bank; we do not inflate them.":
@@ -238,16 +218,12 @@ const I18N_HI = {
     "आपके प्रयास, बुकमार्क, गलतियाँ और लड़ी आपके खाते में सुरक्षित रहते हैं ताकि दोहराव कार्यक्रम सभी उपकरणों पर काम करे। हम आपका डेटा नहीं बेचते और विज्ञापन नहीं दिखाते। विवरण इसमें है:",
   "Your next revision set is": "आपका अगला दोहराव सेट",
   "five questions away.": "पाँच प्रश्न दूर है।",
-  "Free account. No card. Today's topic in, real PYQs out — and they come back right before you'd forget them.":
-    "मुफ़्त खाता। कोई कार्ड नहीं। आज का विषय डालें, असली PYQ पाएँ — और वे ठीक तब वापस आते हैं जब आप उन्हें भूलने वाले होते हैं।",
+  "Today's topic in, real PYQs out — and they come back right before you'd forget them.":
+    "आज का विषय डालें, असली PYQ पाएँ — और वे ठीक तब वापस आते हैं जब आप उन्हें भूलने वाले होते हैं।",
   "Browse": "देखें",
   /* Dashboard */
   "Good morning": "सुप्रभात", "Good afternoon": "नमस्कार",
   "Good evening": "शुभ संध्या", ", aspirant": ", अभ्यर्थी",
-  "Early access: everything is free right now":
-    "शुरुआती पहुँच: अभी सब कुछ मुफ़्त है",
-  "— unlimited tests, full papers, all notes & flashcards.":
-    "— असीमित टेस्ट, पूरे पेपर, सभी नोट्स और फ्लैशकार्ड।",
   "day streak — keep it alive": "दिन की लड़ी — इसे बनाए रखें",
   "revision questions due now": "दोहराव प्रश्न अभी देय हैं",
   "accuracy over": "सटीकता, कुल", "attempts": "प्रयासों पर",
@@ -267,10 +243,10 @@ const I18N_HI = {
   "due + a fresh set from today's topics.":
     "देय + आज के विषयों से नया सेट।",
   "Timed mock": "समयबद्ध मॉक",
-  "Unlimited mocks, up to 100 questions — free right now.":
-    "असीमित मॉक, 100 प्रश्नों तक — अभी मुफ़्त।",
-  "1 free mock today, up to 15 questions.":
-    "आज 1 मुफ़्त मॉक, 15 प्रश्नों तक।",
+  "Unlimited mocks, up to 100 questions.":
+    "असीमित मॉक, 100 प्रश्नों तक।",
+  "1 mock today, up to 15 questions.":
+    "आज 1 मॉक, 15 प्रश्नों तक।",
   "Chapter-wise practice": "अध्याय अनुसार अभ्यास",
   "Pick a chapter, solve its PYQs one by one, track progress.":
     "अध्याय चुनें, उसके PYQ एक-एक करके हल करें, प्रगति देखें।",
@@ -287,8 +263,8 @@ const I18N_HI = {
   "Revision": "दोहराव", "Spaced repetition": "अंतराल-दोहराव",
   "due review(s) ·": "देय दोहराव ·", "fresh question(s).": "नए प्रश्न।",
   "Due reviews are always unlimited": "देय दोहराव हमेशा असीमित हैं",
-  "; free plan includes 2 fresh sets a day":
-    "; मुफ़्त योजना में दिन के 2 नए सेट शामिल हैं",
+  "; includes 2 fresh sets a day":
+    "; दिन के 2 नए सेट शामिल हैं",
   "Fresh sets used up for today.": "आज के नए सेट समाप्त हो गए।",
   "Due reviews still work — come back tomorrow for a fresh set.":
     "देय दोहराव फिर भी चलता है — नए सेट के लिए कल वापस आएँ।",
@@ -331,10 +307,10 @@ const I18N_HI = {
     "समयबद्ध टेस्ट हर प्रयास को आपके दोहराव कार्यक्रम और गलतियों की नोटबुक में सुरक्षित करते हैं।",
   "A timed set drawn across topics — 2 minutes per question.":
     "विषयों में से लिया गया समयबद्ध सेट — प्रति प्रश्न 2 मिनट।",
-  "Unlimited mocks, up to 100 questions, full-paper mode — all free right now.":
+  "Unlimited mocks, up to 100 questions, full-paper mode.":
     "असीमित मॉक, 100 प्रश्नों तक, पूरे पेपर का मोड — अभी सब मुफ़्त।",
-  "Free plan: 1 mock a day, up to 15 questions.":
-    "मुफ़्त योजना: दिन में 1 मॉक, 15 प्रश्नों तक।",
+  "1 mock a day, up to 15 questions.":
+    "दिन में 1 मॉक, 15 प्रश्नों तक।",
   "Subject (optional)": "विषय (वैकल्पिक)", "Questions": "प्रश्न",
   "Start mock": "मॉक शुरू करें",
   "No questions in that selection yet — try all subjects.":
@@ -362,10 +338,10 @@ const I18N_HI = {
   "By difficulty": "कठिनाई अनुसार",
   "Your test, your rules — pick chapters, difficulty, question count and time.":
     "आपका टेस्ट, आपके नियम — अध्याय, कठिनाई, प्रश्न संख्या और समय चुनें।",
-  "Unlimited custom tests, up to 100 questions — all free right now.":
+  "Unlimited custom tests, up to 100 questions.":
     "असीमित कस्टम टेस्ट, 100 प्रश्नों तक — अभी सब मुफ़्त।",
-  "Free plan: 2 custom tests a day, up to 15 questions.":
-    "मुफ़्त योजना: दिन में 2 कस्टम टेस्ट, 15 प्रश्नों तक।",
+  "2 custom tests a day, up to 15 questions.":
+    "दिन में 2 कस्टम टेस्ट, 15 प्रश्नों तक।",
   "Time (minutes)": "समय (मिनट)", "Auto (2 min/Q)": "स्वचालित (2 मिनट/प्रश्न)",
   "Mixed": "मिला-जुला", "Easy only": "केवल आसान",
   "Medium only": "केवल मध्यम", "Hard only": "केवल कठिन",
@@ -588,56 +564,12 @@ const I18N_HI = {
   "Recent tests": "हाल के टेस्ट",
   "Average time per question across tests:":
     "टेस्टों में प्रति प्रश्न औसत समय:",
-  "Plan & today's usage": "योजना और आज का उपयोग",
-  "Plan:": "योजना:", "· Fresh revision sets used today:":
-    "· आज उपयोग किए नए दोहराव सेट:",
+  "Today's usage": "आज का उपयोग",
+  "Fresh revision sets used today:": "आज उपयोग किए नए दोहराव सेट:",
   "· Mocks used today:": "· आज उपयोग किए मॉक:",
   "· Topics studied so far:": "· अब तक पढ़े विषय:",
-  "Everything is free right now": "अभी सब कुछ मुफ़्त है",
-  /* Pricing */
-  "Everything is free 🎉": "सब कुछ मुफ़्त है 🎉",
-  "PYQVerse is completely free right now — every feature unlocked, no payment, no card.":
-    "PYQVerse अभी पूरी तरह मुफ़्त है — हर सुविधा खुली है, कोई भुगतान नहीं, कोई कार्ड नहीं।",
-  "You are here": "आप यहाँ हैं",
-  "Unlimited revision sets, mocks and custom tests up to 100 questions, full-paper mode, all flashcards and short notes, complete mistakes notebook, full score analysis, unlimited planner.":
-    "असीमित दोहराव सेट, 100 प्रश्नों तक मॉक और कस्टम टेस्ट, पूरे पेपर का मोड, सभी फ्लैशकार्ड और संक्षिप्त नोट्स, पूरी गलतियों की नोटबुक, पूरा स्कोर विश्लेषण, असीमित प्लानर।",
-  "Everything is unlocked on your account.":
-    "आपके खाते पर सब कुछ खुला है।",
-  "Feature": "सुविधा", "Right now": "अभी",
-  "PYQ library, solution after you attempt": "PYQ लाइब्रेरी, प्रयास के बाद हल",
-  "Full access — free": "पूरी पहुँच — मुफ़्त",
-  "Revision sets, mocks, custom tests": "दोहराव सेट, मॉक, कस्टम टेस्ट",
-  "Unlimited, up to 100 Qs — free": "असीमित, 100 प्रश्नों तक — मुफ़्त",
-  "Full-paper mode": "पूरे पेपर का मोड",
-  "✓ Complete paper — free": "✓ पूरा पेपर — मुफ़्त",
-  "Flashcards & short notes": "फ्लैशकार्ड और संक्षिप्त नोट्स",
-  "All — free": "सभी — मुफ़्त",
-  "Full: weak chapters, time/Q — free":
-    "पूरा: कमज़ोर अध्याय, समय/प्रश्न — मुफ़्त",
-  "Notebooks, bookmarks, planner, stats": "नोटबुक, बुकमार्क, प्लानर, आंकड़े",
-  "✓ Unlimited — free": "✓ असीमित — मुफ़्त",
-  /* Admin */
-  "Admin only": "केवल एडमिन",
-  "This page is for the PYQVerse admin account.":
-    "यह पृष्ठ PYQVerse एडमिन खाते के लिए है।",
-  "Back to home": "होम पर वापस", "Payment approvals": "भुगतान अनुमोदन",
-  "Check the UTR against your UPI/bank statement, then approve. Approval activates the plan for 30 days.":
-    "UTR को अपने UPI/बैंक विवरण से मिलाएँ, फिर अनुमोदन करें। अनुमोदन से योजना 30 दिन के लिए सक्रिय होती है।",
-  "registered users": "पंजीकृत उपयोगकर्ता",
-  "payments awaiting verification": "सत्यापन की प्रतीक्षा में भुगतान",
-  "payments": "भुगतान", "enabled": "सक्रिय",
-  "dormant — everything free": "निष्क्रिय — सब कुछ मुफ़्त",
-  "Pending": "लंबित", "Approved": "अनुमोदित", "Rejected": "अस्वीकृत",
-  "UTR:": "UTR:", "· Status:": "· स्थिति:",
-  "Approve": "अनुमोदित करें", "Reject": "अस्वीकार करें",
-  "No": "कोई नहीं", "orders.": "आदेश।",
-  "Approve this payment and activate the plan for 30 days?":
-    "यह भुगतान अनुमोदित करके योजना 30 दिन के लिए सक्रिय करें?",
-  "Reject this payment? The user will see it as rejected.":
-    "यह भुगतान अस्वीकार करें? उपयोगकर्ता को यह अस्वीकृत दिखेगा।",
-  "Approved — plan activated ✓": "अनुमोदित — योजना सक्रिय ✓",
   /* Auth: login / signup / OTP / forgot / reset */
-  "Sign up": "साइन अप करें", "Sign in / Login": "साइन इन / लॉग इन",
+  "Sign up": "साइन अप करें", "Sign in": "साइन इन करें", "Sign in / Login": "साइन इन / लॉग इन",
   "Welcome back": "वापसी पर स्वागत है",
   "Enter your email and password to log in directly.":
     "सीधे लॉग इन करने के लिए अपना ईमेल और पासवर्ड डालें।",
@@ -721,10 +653,8 @@ const I18N_HI = {
   "Full paper, real timing": "पूरा पेपर, असली समय",
   "Pick an exam and year — every question from that paper in our bank, 2 minutes per question, solutions only after you submit.":
     "परीक्षा और वर्ष चुनें — हमारे बैंक में उस पेपर का हर प्रश्न, प्रति प्रश्न 2 मिनट, हल केवल जमा करने के बाद।",
-  "Early access:": "शुरुआती पहुँच:",
-  "the complete paper is free right now.": "पूरा पेपर अभी मुफ़्त है।",
-  "Your plan:": "आपकी योजना:",
-  "first 15 questions of the paper.": "पेपर के पहले 15 प्रश्न।",
+  "The complete paper, start to finish.": "पूरा पेपर, शुरू से अंत तक।",
+  "First 15 questions of the paper.": "पेपर के पहले 15 प्रश्न।",
   "Start paper": "पेपर शुरू करें", "Paper": "पेपर",
   "Topic weightage — where questions come from":
     "विषय भार — प्रश्न कहाँ से आते हैं",
@@ -774,7 +704,8 @@ const I18N_HI = {
   /* Common server-style messages, if returned verbatim */
   "Invalid email or password": "अमान्य ईमेल या पासवर्ड",
   "Invalid email or password.": "अमान्य ईमेल या पासवर्ड।",
-  "Email already registered": "ईमेल पहले से पंजीकृत है",
+  "Account already exists": "खाता पहले से मौजूद है",
+  "Forgot password / Reset password": "पासवर्ड भूल गए / पासवर्ड रीसेट करें",
   "Incorrect OTP": "ग़लत OTP", "Invalid OTP": "अमान्य OTP",
   "OTP expired": "OTP समाप्त हो गया",
   "Password must be at least 8 characters":
@@ -787,6 +718,8 @@ const I18N_HI = {
 /* Anchored patterns for UI sentences that carry numbers or a name.
    They only match whole UI phrases, never question/note content. */
 const I18N_PATTERNS = [
+  [/^Plus ([\d,]+) older questions from (\d{4})–(\d{4}) papers\.$/,
+    "साथ में $2–$3 के पेपरों से $1 पुराने प्रश्न भी हैं।"],
   [/^Question (\d+) of (\d+) · (.+)$/, (m) =>
     "प्रश्न " + m[1] + " / " + m[2] + " · " + (I18N_HI[m[3]] || m[3])],
   [/^Question (\d+) of (\d+)$/, "प्रश्न $1 / $2"],
@@ -812,8 +745,8 @@ const I18N_PATTERNS = [
       "अब अपने ईमेल और पासवर्ड से लॉग इन करें।"],
   [/^Leaderboard joined as (.+)$/, "लीडरबोर्ड से $1 के रूप में जुड़े"],
   [/^Dev mode OTP: (.+)$/, "डेव मोड OTP: $1"],
-  [/^Your plan: first (\d+) of (\d+) questions\.$/,
-    "आपकी योजना: $2 प्रश्नों में से पहले $1।"],
+  [/^First (\d+) of (\d+) questions\.$/,
+    "$2 प्रश्नों में से पहले $1।"],
   [/^(\d+) question\(s\) unanswered\. Submit anyway\?$/,
     "$1 प्रश्न अनुत्तरित हैं। फिर भी जमा करें?"],
   [/^Week of (.+): (\d+)\/(\d+) correct$/,
@@ -841,9 +774,9 @@ const I18N_PATTERNS = [
     (I18N_HI[m[3]] || m[3].replace(/^daily challenge: (\d+)\/(\d+) done$/,
       "रोज़ की चुनौती: $1/$2 पूरे"))],
   [/^accuracy over (\d+) attempts$/, "$1 प्रयासों पर सटीकता"],
-  [/^(\d+) due review\(s\) · (\d+) fresh question\(s\)\. Due reviews are always unlimited(; free plan includes 2 fresh sets a day)?\.$/,
+  [/^(\d+) due review\(s\) · (\d+) fresh question\(s\)\. Due reviews are always unlimited(; includes 2 fresh sets a day)?\.$/,
     (m) => m[1] + " देय दोहराव · " + m[2] + " नए प्रश्न। देय दोहराव हमेशा असीमित हैं" +
-      (m[3] ? "; मुफ़्त योजना में दिन के 2 नए सेट शामिल हैं" : "") + "।"],
+      (m[3] ? "; दिन के 2 नए सेट शामिल हैं" : "") + "।"],
   [/^· (\d+)\/(\d+) answered$/, "· $1/$2 उत्तर दिए"],
   [/^(\d+) chapters · (\d+) PYQs(?: · (\d+) attempted)?$/,
     (m) => m[1] + " अध्याय · " + m[2] + " PYQ" +
@@ -1212,14 +1145,13 @@ const NAV = [
   ["/notebooks", "Notebooks", "notebook"],
   ["/mistakes", "Mistakes", "alert"], ["/leaderboard", "Leaderboard", "trophy"],
   ["/stats", "Stats", "chart"],
-  ["/pricing", "Pricing", "target"],
 ];
 /* Nav labels stay in English in the markup; the i18n layer above
    translates them (and everything else) when Hindi is chosen. */
 function navLabel(label) { return label; }
 function renderChrome() {
   const route = location.hash.replace(/^#/, "") || "/";
-  const navItems = (USER && USER.is_admin) ? NAV.concat([["/admin", "Admin", "target"]]) : NAV;
+  const navItems = NAV;
   $nav.innerHTML = navItems.map(([p, label]) =>
     `<a href="#${p}" class="${route === p || (p !== "/" && route.startsWith(p)) ? "active" : ""}">${navLabel(label)}</a>`).join("")
 ;
@@ -1233,7 +1165,7 @@ function renderChrome() {
     if (sheet) { sheet.remove(); return; }
     sheet = document.createElement("div");
     sheet.id = "moreSheet"; sheet.className = "more-sheet";
-    sheet.innerHTML = ((USER && USER.is_admin) ? NAV.concat([["/admin", "Admin", "target"]]) : NAV).map(([p, label, ico]) =>
+    sheet.innerHTML = NAV.map(([p, label, ico]) =>
       `<a href="#${p}">${ICONS[ico]}<span>${navLabel(label)}</span></a>`).join("")
 ;
     document.body.appendChild(sheet);
@@ -1245,7 +1177,6 @@ function renderChrome() {
     $userbox.innerHTML =
       `<span class="avatar" title="${esc(USER.email)}">${esc(initial)}</span>` +
       `<span class="who" data-no-i18n>${esc(firstName)}</span>` +
-      `<span class="planbadge ${USER.plan !== "free" ? "pro" : ""}">${esc(planLabel(USER.plan))}</span>` +
       langToggleHtml() + themeBtnHtml() +
       `<button class="btn secondary small" id="logoutBtn">Log out</button>`;
     wireTheme();
@@ -1449,7 +1380,8 @@ async function viewHome() {
   if (USER) return viewDashboard();
   $app.innerHTML = `<div class="skel" style="min-height:340px"></div>`;
   const ov = await loadOverview();
-  const years = ov.year_min && ov.year_max ? `${ov.year_min}–${ov.year_max}` : "recent years";
+  const years = ov.coverage_year_min && ov.coverage_year_max ? `${ov.coverage_year_min}–${ov.coverage_year_max}` : "recent years";
+  const olderNote = ov.older_questions ? `Plus ${fmt(ov.older_questions)} older questions from ${ov.older_year_min}–${ov.older_year_max} papers.` : "";
   const examCount = ov.exams.filter(e => e.available).length;
   let html = `<section class="hero">
     <div>
@@ -1479,9 +1411,10 @@ async function viewHome() {
   <section class="proof-strip" aria-label="PYQVerse in numbers">
     <div class="ps"><b data-count="${ov.total_questions}">${fmt(ov.total_questions)}</b><span>real PYQs with solutions</span></div>
     <div class="ps"><b>${examCount}</b><span>Indian exams covered</span></div>
-    <div class="ps"><b>${esc(years)}</b><span>paper years in the bank</span></div>
-    <div class="ps"><b>₹0</b><span>to start — no card needed</span></div>
+    <div class="ps"><b>${esc(years)}</b><span>main paper years (50+ questions each)</span></div>
+    <div class="ps"><b>Free</b><span>for every aspirant</span></div>
   </section>
+  ${olderNote ? `<p class="lp-sub center" style="margin-top:10px">${esc(olderNote)}</p>` : ""}
   <section class="lp-sec">
     <p class="eyebrow center">Everything in one place</p>
     <h2 class="lp-h">Built for the full routine, not just practice</h2>
@@ -1566,34 +1499,10 @@ async function viewHome() {
     html += `</div>`;
   });
   html += `</section>
-  <section class="lp-sec" id="lpPricing">
-    <p class="eyebrow center">Pricing</p>
-    <h2 class="lp-h">Everything is free.</h2>
-    <p class="lp-sub">No paid plans, no card, no catch — the full library and every
-    feature are unlocked for early users.</p>
-    <div class="card price-card pro" style="max-width:560px;margin:0 auto">
-      <span class="pop">Early access</span>
-      <h3>Free</h3>
-      <div class="stat-num">₹0<span class="small muted"> right now</span></div>
-      <ul class="tick-list">
-        <li>Full PYQ library — solution after every attempt</li>
-        <li>Unlimited revision sets, mocks &amp; custom tests (up to 100 questions)</li>
-        <li>Full-paper mode — the complete year paper</li>
-        <li>All formula flashcards &amp; short notes</li>
-        <li>Daily challenge, goal &amp; streak</li>
-        <li>Complete mistakes notebook, planner &amp; full score analysis</li>
-      </ul>
-      <a class="btn big" href="#/register">Create free account</a>
-    </div>
-  </section>
   <section class="lp-sec faq-sec">
     <p class="eyebrow center">Questions</p>
     <h2 class="lp-h">Before you ask</h2>
     <div class="faq">
-      <details><summary>Is PYQVerse really free?</summary>
-        <p>Yes — everything is free right now. The full question library, unlimited revision
-        sets, mocks and custom tests, full-paper mode, flashcards and short notes are all
-        unlocked for early users, with no card required.</p></details>
       <details><summary>Are these real previous-year questions?</summary>
         <p>Yes — questions come from real exam papers, organised exam-wise, subject-wise and
         chapter-wise, with the paper year shown on every question. Counts on this page come from
@@ -1616,7 +1525,7 @@ async function viewHome() {
   </section>
   <section class="final-cta">
     <h2>Your next revision set is<br>five questions away.</h2>
-    <p>Free account. No card. Today's topic in, real PYQs out — and they come back
+    <p>Today's topic in, real PYQs out — and they come back
     right before you'd forget them.</p>
     <div class="hero-cta" style="justify-content:center;margin-bottom:0">
       <a class="btn big light" href="#/register">Start revising — free</a>
@@ -1695,7 +1604,6 @@ async function viewDashboard() {
   const greet = hour < 12 ? "Good morning" : hour < 17 ? "Good afternoon" : "Good evening";
   let html = `<p class="eyebrow">${new Date().toLocaleDateString(currentLang === "hi" ? "hi-IN" : "en-IN", { weekday: "long", day: "numeric", month: "long" })}</p>
     <h1>${greet}${USER.name ? ", " + esc(USER.name.split(" ")[0]) : ", aspirant"}.</h1>
-    ${earlyAccess() ? `<div class="notice" style="margin-bottom:1rem">🎉 <b>Early access: everything is free right now</b> — unlimited tests, full papers, all notes & flashcards.</div>` : ""}
     <div class="grid cols4">
       <div class="card"><div class="stat-ico amber">${ICONS.flame}</div>
         <div class="stat-num">${stats.streak}</div><div class="stat-label">day streak — keep it alive</div></div>
@@ -1737,7 +1645,7 @@ async function viewDashboard() {
       <a class="card hoverable" href="#/revision"><div class="stat-ico">${ICONS.refresh}</div>
         <h3>Today's revision</h3><p>${stats.due_count} due + a fresh set from today's topics.</p></a>
       <a class="card hoverable" href="#/mock"><div class="stat-ico">${ICONS.clock}</div>
-        <h3>Timed mock</h3><p>${earlyAccess() || USER.plan !== "free" ? "Unlimited mocks, up to 100 questions — free right now." : "1 free mock today, up to 15 questions."}</p></a>
+        <h3>Timed mock</h3><p>${earlyAccess() || USER.plan !== "free" ? "Unlimited mocks, up to 100 questions." : "1 mock today, up to 15 questions."}</p></a>
       <a class="card hoverable" href="#/chapters"><div class="stat-ico">${ICONS.layers}</div>
         <h3>Chapter-wise practice</h3><p>Pick a chapter, solve its PYQs one by one, track progress.</p></a>
       <a class="card hoverable" href="#/flashcards"><div class="stat-ico">${ICONS.cards}</div>
@@ -1785,7 +1693,7 @@ async function viewRevision() {
   data.fresh.forEach(q => REV.queue.push(Object.assign({}, q, { _kind: "Fresh · from today's topics" })));
   let html = `<p class="eyebrow">Spaced repetition</p><h1>Today's revision</h1>
     <p class="muted">${data.due.length} due review(s) · ${data.fresh.length} fresh question(s).
-    Due reviews are always unlimited${USER.plan === "free" ? "; free plan includes 2 fresh sets a day" : ""}.</p>`;
+    Due reviews are always unlimited${USER.plan === "free" ? "; includes 2 fresh sets a day" : ""}.</p>`;
   if (data.fresh_blocked) {
     html += `<div class="notice"><b>Fresh sets used up for today.</b> Due reviews still work — come back tomorrow for a fresh set.</div>`;
   }
@@ -1965,7 +1873,7 @@ async function viewTests(tab) {
   if (tab === "custom") return renderCustomBuilder(exams);
   document.getElementById("testBody").innerHTML = `
     <p class="muted">A timed set drawn across topics — 2 minutes per question.
-    ${earlyAccess() || USER.plan !== "free" ? "Unlimited mocks, up to 100 questions, full-paper mode — all free right now." : "Free plan: 1 mock a day, up to 15 questions."}</p>
+    ${earlyAccess() || USER.plan !== "free" ? "Unlimited mocks, up to 100 questions, full-paper mode." : "1 mock a day, up to 15 questions."}</p>
     <div class="card"><div class="toolbar">
       <div><label class="flabel">Exam</label><select id="mkExam">${examOptionsHtml()}</select></div>
       <div><label class="flabel">Subject (optional)</label><select id="mkSubject"><option value="">All subjects</option></select></div>
@@ -2153,7 +2061,7 @@ function renderCustomBuilder(exams) {
   const body = document.getElementById("testBody");
   body.innerHTML = `
     <p class="muted">Your test, your rules — pick chapters, difficulty, question count and time.
-    ${earlyAccess() || USER.plan !== "free" ? "Unlimited custom tests, up to 100 questions — all free right now." : "Free plan: 2 custom tests a day, up to 15 questions."}</p>
+    ${earlyAccess() || USER.plan !== "free" ? "Unlimited custom tests, up to 100 questions." : "2 custom tests a day, up to 15 questions."}</p>
     <div class="card">
       <div class="toolbar">
         <div><label class="flabel">Exam</label><select id="ctExam">${examOptionsHtml()}</select></div>
@@ -2956,102 +2864,10 @@ async function viewStats() {
         ? `<p class="small muted" style="margin:.7rem 0 0">Average time per question across tests: <b>${an.avg_seconds_per_question}s</b></p>` : "") +
       `</div>`;
   }
-  html += `<h2>Plan &amp; today's usage</h2><div class="card">
-    Plan: <b>${esc(planLabel(s.plan))}</b> · Fresh revision sets used today: <b>${s.usage.fresh_sets}</b>
-    · Mocks used today: <b>${s.usage.mocks}</b> · Topics studied so far: <b>${s.topics_studied}</b>
-    · <a href="#/pricing">Everything is free right now</a></div>`;
+  html += `<h2>Today's usage</h2><div class="card">
+    Fresh revision sets used today: <b>${s.usage.fresh_sets}</b>
+    · Mocks used today: <b>${s.usage.mocks}</b> · Topics studied so far: <b>${s.topics_studied}</b></div>`;
   $app.innerHTML = html;
-}
-
-/* ---------------- Pricing: everything free ---------------- */
-function fmtDate(iso) {
-  return iso ? new Date(iso).toLocaleDateString(currentLang === "hi" ? "hi-IN" : "en-IN",
-    { day: "numeric", month: "long", year: "numeric" }) : "";
-}
-async function viewPricing() {
-  const feat = (label, now) =>
-    `<tr><td>${label}</td><td class="yes">${now}</td></tr>`;
-  $app.innerHTML = `<p class="eyebrow">Early access</p><h1>Everything is free 🎉</h1>
-    <p class="muted">PYQVerse is completely free right now — every feature unlocked,
-    no payment, no card.</p>
-    <div class="card price-card pro" style="max-width:560px">
-      <span class="pop">You are here</span>
-      <h3>Free</h3>
-      <div class="stat-num">₹0<span class="small muted"> right now</span></div>
-      <p class="muted">Unlimited revision sets, mocks and custom tests up to 100 questions,
-      full-paper mode, all flashcards and short notes, complete mistakes notebook,
-      full score analysis, unlimited planner.</p>
-      ${USER ? `<p class="feedback ok">Everything is unlocked on your account.</p>`
-             : `<a class="btn big" href="#/register">Create free account</a>`}
-    </div>
-    <div class="card" style="margin-top:1rem;overflow-x:auto"><table class="price">
-      <tr><th>Feature</th><th>Right now</th></tr>
-      ${feat("PYQ library, solution after you attempt", "Full access — free")}
-      ${feat("Revision sets, mocks, custom tests", "Unlimited, up to 100 Qs — free")}
-      ${feat("Full-paper mode", "✓ Complete paper — free")}
-      ${feat("Flashcards & short notes", "All — free")}
-      ${feat("Score analysis", "Full: weak chapters, time/Q — free")}
-      ${feat("Notebooks, bookmarks, planner, stats", "✓ Unlimited — free")}
-    </table></div>`;
-}
-
-/* ---------------- Admin: UPI payment approvals ---------------- */
-async function viewAdmin() {
-  if (!USER) { location.hash = "#/login"; return; }
-  if (!USER.is_admin) {
-    $app.innerHTML = emptyState("alert", "Admin only",
-      "This page is for the PYQVerse admin account.", "#/", "Back to home");
-    return;
-  }
-  $app.innerHTML = `<p class="eyebrow">Admin</p><h1>Payment approvals</h1>
-    <div id="adminStats"></div>
-    <p class="muted">Check the UTR against your UPI/bank statement, then approve.
-    Approval activates the plan for 30 days.</p><div id="adminBox"><div class="skel"></div></div>`;
-  api("/api/admin/stats").then(st => {
-    document.getElementById("adminStats").innerHTML =
-      `<div class="grid cols3" style="margin-bottom:1rem">
-        <div class="card"><div class="stat-num">${st.total_users}</div>
-          <div class="stat-label">registered users</div></div>
-        <div class="card"><div class="stat-num">${st.pending_orders}</div>
-          <div class="stat-label">payments awaiting verification</div></div>
-        <div class="card"><div class="stat-num">${st.payments_enabled ? "ON" : "OFF"}</div>
-          <div class="stat-label">payments ${st.payments_enabled ? "enabled" : "dormant — everything free"}</div></div>
-      </div>`;
-  }).catch(() => {});
-  const box = document.getElementById("adminBox");
-  async function load(status) {
-    const r = await api("/api/admin/payment-orders?status=" + status);
-    const tabs = ["pending", "approved", "rejected", "all"].map(t =>
-      `<button class="chip ${t === status ? "sel" : ""}" data-tab="${t}">${t[0].toUpperCase() + t.slice(1)}${r.counts[t] ? " (" + r.counts[t] + ")" : ""}</button>`).join(" ");
-    box.innerHTML = `<div style="margin:.6rem 0 1rem">${tabs}</div>` +
-      (r.orders.length ? r.orders.map(o => `<div class="card pay-order-card">
-          <div style="flex:1"><b>${esc(o.plan_name)} ₹${o.amount}</b>
-            <span class="muted small">· ${esc(o.ref)} · ${fmtDate(o.created_at)}</span>
-            <div class="small">${esc(o.user_name || "")} ${esc(o.user_email || "")}</div>
-            <div class="small">UTR: <b>${esc(o.utr || "—")}</b> · Status: <b>${esc(o.status)}</b></div></div>
-          ${o.status === "pending" ? `<div class="pay-actions">
-            <button class="btn" data-approve="${o.id}">Approve</button>
-            <button class="btn secondary" data-reject="${o.id}">Reject</button></div>` : ""}
-        </div>`).join("")
-        : `<div class="card"><p class="muted" style="margin:0">No ${status} orders.</p></div>`);
-    box.querySelectorAll("[data-tab]").forEach(b => b.onclick = () => load(b.dataset.tab));
-    box.querySelectorAll("[data-approve],[data-reject]").forEach(b => {
-      b.onclick = async () => {
-        const decision = b.dataset.approve ? "approve" : "reject";
-        const id = b.dataset.approve || b.dataset.reject;
-        if (!confirm(trText(decision === "approve"
-          ? "Approve this payment and activate the plan for 30 days?"
-          : "Reject this payment? The user will see it as rejected."))) return;
-        b.disabled = true;
-        try {
-          await api(`/api/admin/payment-orders/${id}/${decision}`, { method: "POST", body: "{}" });
-          toast(decision === "approve" ? "Approved — plan activated ✓" : "Rejected");
-          load(status);
-        } catch (e) { toast(e.message); b.disabled = false; }
-      };
-    });
-  }
-  await load("pending");
 }
 
 /* ---------------- Auth ----------------
@@ -3153,6 +2969,13 @@ function viewRegister() {
     <div class="email-row">
       <input type="email" id="suEmail" autocomplete="email" placeholder="you@example.com">
       <button type="button" class="btn secondary" id="suVerifyBtn" disabled>Verify</button>
+    </div>
+    <div id="suExists" class="notice" hidden style="margin:.6rem 0 0">
+      <b>Account already exists</b>
+      <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.55rem">
+        <button type="button" class="btn small" id="suExistsLogin">Sign in</button>
+        <button type="button" class="btn secondary small" id="suExistsForgot">Forgot password / Reset password</button>
+      </div>
     </div>
     <div id="suVerified" class="verified-badge" hidden>✓ Email verified</div>
     <div id="suOtpBox" hidden>
@@ -3277,11 +3100,25 @@ function viewRegister() {
       startCooldown();
       otpEl.focus();
     } catch (e) {
-      err.textContent = e.message;
+      if (e.data && e.data.account_exists) {
+        otpBox.hidden = true;
+        $("suExists").hidden = false;
+        err.textContent = "";
+      } else {
+        err.textContent = e.message;
+      }
     }
     refresh();
   };
   verifyBtn.onclick = () => sendOtp(false);
+  $("suExistsLogin").onclick = () => {
+    AUTH_PREFILL_EMAIL = emailEl.value.trim().toLowerCase();
+    location.hash = "#/login";
+  };
+  $("suExistsForgot").onclick = () => {
+    AUTH_PREFILL_EMAIL = emailEl.value.trim().toLowerCase();
+    location.hash = "#/forgot";
+  };
   $("suResend").onclick = () => sendOtp(true);
 
   const verifyOtp = async () => {
@@ -3315,6 +3152,7 @@ function viewRegister() {
   [nameEl, emailEl, p1El, p2El, captchaAns].forEach(el =>
     el.addEventListener("input", refresh));
   emailEl.addEventListener("input", () => {
+    $("suExists").hidden = true;
     // Email changed after the OTP was sent: the old OTP is
     // useless, so reset.
     if (otpSentFor && emailEl.value.trim().toLowerCase() !== otpSentFor
@@ -3474,11 +3312,12 @@ async function initGoogleButton() {
 }
 
 function viewForgot() {
+  const prefill = AUTH_PREFILL_EMAIL; AUTH_PREFILL_EMAIL = "";
   $app.innerHTML = `<div class="auth-wrap"><div class="card">
     <h1 style="font-size:1.7rem">Forgot your password?</h1>
     <p class="muted">Enter your account email and we'll send a reset link (valid 1 hour).</p>
     <label class="flabel" for="fgEmail">Email</label>
-    <input type="email" id="fgEmail" autocomplete="email" placeholder="you@example.com">
+    <input type="email" id="fgEmail" autocomplete="email" placeholder="you@example.com" value="${esc(prefill)}">
     <div id="fgMsg" style="margin:.7rem 0"></div>
     <button class="btn big" id="fgBtn" style="width:100%;justify-content:center">Send reset link</button>
     <p class="small muted" style="text-align:center;margin-top:1rem">
@@ -3634,7 +3473,7 @@ async function viewPapers() {
   $app.innerHTML = `<p class="eyebrow">Full paper, real timing</p><h1>Previous-Year Papers</h1>
     <p class="muted">Pick an exam and year — every question from that paper in our bank,
     2 minutes per question, solutions only after you submit.
-    ${earlyAccess() || USER.plan !== "free" ? "<b>Early access:</b> the complete paper is free right now." : "<b>Your plan:</b> first 15 questions of the paper."}</p>
+    ${earlyAccess() || USER.plan !== "free" ? "The complete paper, start to finish." : "First 15 questions of the paper."}</p>
     <div class="card"><div class="toolbar">
       <div><label class="flabel">Exam</label><select id="ppExam">${examOptionsHtml()}</select></div>
       <div><label class="flabel">Year</label><select id="ppYear"></select></div>
@@ -3657,7 +3496,7 @@ async function viewPapers() {
         body: JSON.stringify({ exam_id: parseInt(exSel.value, 10),
                                year: parseInt(yrSel.value, 10) }) });
       const ex = exams.find(e => e.id == exSel.value);
-      if (r.truncated) toast(`Your plan: first ${r.count} of ${r.full_total} questions.`);
+      if (r.truncated) toast(`First ${r.count} of ${r.full_total} questions.`);
       startTest(r.questions, r.questions.length * (r.seconds_per_question || 120),
                 "paper", `${ex ? ex.code : "Paper"} ${r.year} paper`, r.session_id);
     } catch (e) {
@@ -3761,7 +3600,7 @@ const ROUTES = {
   "/papers": viewPapers, "/planner": viewPlanner,
   "/notebooks": viewNotebooks, "/bookmarks": viewNotebooks,
   "/mistakes": viewMistakes, "/leaderboard": viewLeaderboard,
-  "/stats": viewStats, "/pricing": viewPricing, "/admin": viewAdmin,
+  "/stats": viewStats,
   "/login": () => viewAuth("login"), "/register": () => viewAuth("register"),
   "/forgot": viewForgot,
 };

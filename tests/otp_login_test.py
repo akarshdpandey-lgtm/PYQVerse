@@ -52,7 +52,8 @@ class Server:
         self.db = tempfile.NamedTemporaryFile(suffix=".db", delete=False).name
         env = dict(os.environ, PORT=str(port), PYQVERSE_DB=self.db,
                    PYQVERSE_SECRET="test-secret")
-        for k in ("DATABASE_URL", "SMTP_HOST", "GOOGLE_CLIENT_ID",
+        for k in ("DATABASE_URL", "SMTP_HOST", "BREVO_API_KEY",
+                  "BREVO_API_URL", "GOOGLE_CLIENT_ID",
                   "GOOGLE_LOGIN_ENABLED", "PYQVERSE_DEV_UNLOCK"):
             env.pop(k, None)
         if extra_env:
@@ -201,9 +202,16 @@ def main():
         check("signup token cannot create a second account (single-use)", status in (401, 409))
         status, r = srv.call("POST", "/api/register",
                              {"name": "OTP Tester", "email": "otp@test.in"})
-        check("duplicate register generic (no enumeration)",
-              status == 200 and r.get("otp_required") is True
-              and not r.get("dev_otp"))
+        check("duplicate register -> Account already exists, no OTP",
+              status == 409 and r.get("account_exists") is True
+              and r.get("error") == "Account already exists"
+              and not r.get("dev_otp") and not r.get("otp_required"), str(r))
+        status, r = srv.call("POST", "/api/register",
+                             {"name": "OTP Tester", "email": "otp@test.in",
+                              "lang": "hi"})
+        check("duplicate register Hindi me khata pehle se maujood",
+              status == 409 and r.get("account_exists") is True
+              and r.get("error") == "खाता पहले से मौजूद है", str(r))
 
         # --- login: direct, NO OTP ---
         status, r = srv.call("POST", "/api/login",
@@ -403,6 +411,88 @@ def main():
         listener.close()
 
 
+
+    # --- Brevo HTTPS API instance (Render free blocks SMTP ports) ---
+    print("\n[mock Brevo API] OTP + welcome + reset via HTTPS API")
+    from http.server import BaseHTTPRequestHandler, HTTPServer
+    brevo_calls = []
+
+    class FakeBrevo(BaseHTTPRequestHandler):
+        def do_POST(self):
+            body = self.rfile.read(int(self.headers.get("Content-Length", 0)))
+            brevo_calls.append({
+                "path": self.path,
+                "api_key": self.headers.get("api-key"),
+                "payload": json.loads(body or b"{}")})
+            self.send_response(201)
+            self.send_header("Content-Type", "application/json")
+            self.end_headers()
+            self.wfile.write(b'{"messageId":"mock-1"}')
+
+        def log_message(self, *a):
+            pass
+
+    brevo_srv = HTTPServer(("127.0.0.1", 0), FakeBrevo)
+    threading.Thread(target=brevo_srv.serve_forever, daemon=True).start()
+    srv = Server(5084, {
+        "BREVO_API_KEY": "mock-brevo-key",
+        "BREVO_API_URL": f"http://127.0.0.1:{brevo_srv.server_port}/v3/smtp/email",
+        "SMTP_FROM": "PYQVerse <akarshdpandey@gmail.com>",
+        "APP_BASE_URL": "https://pyqverse.example"})
+    try:
+        status, r = srv.call("POST", "/api/register",
+                             {"name": "Brevo User",
+                              "email": "brevo@test.in"})
+        check("Brevo register -> OTP sent, no dev_otp leak",
+              status == 200 and r.get("otp_required") is True
+              and not r.get("dev_otp"), str(r))
+        check("Brevo API called with api-key + sender/to/subject",
+              len(brevo_calls) == 1
+              and brevo_calls[0]["api_key"] == "mock-brevo-key"
+              and brevo_calls[0]["payload"]["sender"] ==
+                  {"name": "PYQVerse", "email": "akarshdpandey@gmail.com"}
+              and brevo_calls[0]["payload"]["to"] ==
+                  [{"email": "brevo@test.in"}]
+              and brevo_calls[0]["payload"]["subject"] ==
+                  "Your PYQVerse verification code"
+              and bool(brevo_calls[0]["payload"].get("htmlContent")),
+              str(brevo_calls[:1]))
+        import re as _re2
+        m = _re2.search(r"verification code is: (\d{6})",
+                        brevo_calls[0]["payload"]["textContent"])
+        check("OTP in Brevo textContent", bool(m))
+        status, r = srv.call("POST", "/api/register/verify-otp",
+                             {"email": "brevo@test.in", "otp": m.group(1)})
+        cap_id, cap_ans = solve_captcha(srv)
+        status, r = srv.call("POST", "/api/register/set-password",
+                             {"signup_token": r["signup_token"],
+                              "password": "secret123",
+                              "confirm_password": "secret123",
+                              "captcha_id": cap_id,
+                              "captcha_answer": cap_ans})
+        check("Brevo welcome email sent",
+              status == 201 and r.get("welcome_email_sent") is True
+              and any(c["payload"]["subject"] ==
+                      "Your PYQVerse account is ready"
+                      for c in brevo_calls), str(r))
+        status, r = srv.call("POST", "/api/forgot-password",
+                             {"email": "brevo@test.in"})
+        for _ in range(30):
+            if any("Reset your PYQVerse password" ==
+                   c["payload"]["subject"] for c in brevo_calls):
+                break
+            time.sleep(0.2)
+        reset = next((c for c in brevo_calls
+                      if c["payload"]["subject"] ==
+                      "Reset your PYQVerse password"), None)
+        check("Brevo reset email sent with link",
+              status == 200 and reset is not None
+              and "https://pyqverse.example/#/reset?token=" in
+              reset["payload"]["textContent"], str(brevo_calls))
+    finally:
+        srv.stop()
+        brevo_srv.shutdown()
+
     # --- Single-screen signup frontend (static checks on app.js) ---
     js = open(os.path.join(ROOT, "static", "app.js")).read()
     reg = js[js.index("function viewRegister()"):js.index("/* OTP screen")]
@@ -429,6 +519,15 @@ def main():
           and "Step 2" not in js and "Step 3" not in js)
     check("sign up / sign in tabs dono hain",
           "Sign up" in js and "Sign in / Login" in js)
+    check("existing account par Sign in + Forgot password options",
+          "Account already exists" in reg and 'id="suExistsLogin"' in reg
+          and 'id="suExistsForgot"' in reg
+          and "Forgot password / Reset password" in reg
+          and "खाता पहले से मौजूद है" in js)
+    check("paise wala UI gayab (no pricing/rupee/upgrade)",
+          "pricing" not in js.lower() and "₹" not in js
+          and "upgrade" not in js.lower()
+          and "viewPricing" not in js and "planbadge" not in js)
 
     # --- Language EN/HI (no Hinglish) ---
     check("language toggle EN/Hindi in frontend",

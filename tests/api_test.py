@@ -36,15 +36,18 @@ def check(name, cond, extra=""):
 
 
 def seed_items():
-    merged = os.path.join(ROOT, "seed", "questions.json")
-    if os.path.exists(merged):
-        return json.load(open(merged))
+    # Mirror app.load_seed_items: parts are the source of truth,
+    # merged questions.json only as fallback.
     items = []
     parts = os.path.join(ROOT, "seed", "parts")
-    for name in sorted(os.listdir(parts)):
-        if name.endswith(".json"):
-            items.extend(json.load(open(os.path.join(parts, name))))
-    return items
+    if os.path.isdir(parts):
+        for name in sorted(os.listdir(parts)):
+            if name.endswith(".json"):
+                items.extend(json.load(open(os.path.join(parts, name))))
+    if items:
+        return items
+    merged = os.path.join(ROOT, "seed", "questions.json")
+    return json.load(open(merged)) if os.path.exists(merged) else []
 
 
 class Server:
@@ -163,9 +166,12 @@ def main():
         check("register OTP step, token after verify+password", status == 200 and bool(r.get("token")))
         token = r["token"]
         check("new user starts on free plan", r["user"]["plan"] == "free")
-        status, _ = srv.call("POST", "/api/register",
+        status, r = srv.call("POST", "/api/register",
                              {"email": "aspirant@test.in", "password": "secret123", "name": "Aspirant"})
-        check("duplicate register generic (no enumeration)", status == 200)
+        check("duplicate register -> Account already exists, no OTP",
+              status == 409 and r.get("account_exists") is True
+              and r.get("error") == "Account already exists"
+              and not r.get("dev_otp"))
         status, r = srv.call("POST", "/api/login",
                              {"email": "aspirant@test.in", "password": "wrong-pass"})
         check("bad password rejected", status == 401)

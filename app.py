@@ -45,6 +45,7 @@ import smtplib
 import threading
 import sqlite3
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
@@ -156,8 +157,8 @@ MESSAGES = {
                       "hi": "कृपया अपना नाम दर्ज करें।"},
     "valid_email": {"en": "Enter a valid email address.",
                     "hi": "मान्य ईमेल पता दर्ज करें।"},
-    "email_registered": {"en": "Email already registered - log in instead.",
-                         "hi": "यह ईमेल पहले से पंजीकृत है — लॉगिन करें।"},
+    "email_registered": {"en": "Account already exists",
+                         "hi": "खाता पहले से मौजूद है"},
     "signup_start_first": {
         "en": "Please start signup by entering your name and email first.",
         "hi": "कृपया पहले अपना नाम और ईमेल दर्ज करके पंजीकरण शुरू करें।"},
@@ -1505,37 +1506,96 @@ OTP_TTL_MINUTES = 10
 OTP_MAX_ATTEMPTS = 5
 
 
-def _smtp_configured():
-    return bool(os.environ.get("SMTP_HOST", "").strip())
+def _brevo_api_key():
+    return os.environ.get("BREVO_API_KEY", "").strip()
+
+
+def _email_configured():
+    """Email can be sent: Brevo HTTPS API (preferred - Render free
+    blocks outbound SMTP ports) or plain SMTP fallback."""
+    return bool(_brevo_api_key()
+                or os.environ.get("SMTP_HOST", "").strip())
+
+
+# Back-compat name used across the auth flows.
+_smtp_configured = _email_configured
+
+
+def _sender_email():
+    sender = os.environ.get("SMTP_FROM", "").strip() or "no-reply@pyqverse.app"
+    if "<" in sender and ">" in sender:
+        sender = sender[sender.index("<") + 1:sender.index(">")].strip() \
+            or "no-reply@pyqverse.app"
+    return sender
+
+
+def _send_email_brevo(api_key, email, subject, text, html=None):
+    """POST https://api.brevo.com/v3/smtp/email (HTTPS, works where
+    SMTP ports are blocked). Raises with a clear log line on failure."""
+    payload = {
+        "sender": {"name": "PYQVerse", "email": _sender_email()},
+        "to": [{"email": email}],
+        "subject": subject,
+        "textContent": text,
+    }
+    if html:
+        payload["htmlContent"] = html
+    # Env override exists only so tests can point at a mock server.
+    url = (os.environ.get("BREVO_API_URL", "").strip()
+           or "https://api.brevo.com/v3/smtp/email")
+    req = urllib.request.Request(
+        url, data=json.dumps(payload).encode("utf-8"), method="POST",
+        headers={"api-key": api_key, "accept": "application/json",
+                 "content-type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            body = resp.read().decode("utf-8", "replace")
+            if resp.status not in (200, 201):
+                raise RuntimeError(
+                    f"Brevo API HTTP {resp.status}: {body[:300]}")
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", "replace")
+        app.logger.error("Brevo API email to %s failed: HTTP %s %s",
+                         email, e.code, body[:300])
+        raise RuntimeError(f"Brevo API HTTP {e.code}: {body[:300]}") from e
+    except Exception as e:
+        app.logger.error("Brevo API email to %s failed: %s", email, e)
+        raise
+    app.logger.info("Brevo API email sent to %s (%s)", email, subject)
+    return True
 
 
 def _send_email(email, subject, text, html=None):
-    """Send via SMTP env vars. Returns True when sent, False when SMTP is
-    not configured at all. Raises on a configured-but-failing server so
-    callers can answer honestly instead of faking success."""
+    """Send email: Brevo HTTPS API when BREVO_API_KEY is set, else
+    SMTP env vars. Returns True when sent, False when no email
+    service is configured at all. Raises on a configured-but-failing
+    service so callers can answer honestly instead of faking success.
+    OTP, welcome and reset emails all go through here."""
+    api_key = _brevo_api_key()
+    if api_key:
+        return _send_email_brevo(api_key, email, subject, text, html)
     host = os.environ.get("SMTP_HOST", "").strip()
     if not host:
         return False
     msg = EmailMessage()
     msg["Subject"] = subject
-    sender = os.environ.get("SMTP_FROM", "").strip() or "no-reply@pyqverse.app"
-    if "<" in sender and ">" in sender:
-        sender = sender[sender.index("<") + 1:sender.index(">")].strip() \
-            or "no-reply@pyqverse.app"
-    sender = f"PYQVerse <{sender}>"
-    msg["From"] = sender
+    msg["From"] = f"PYQVerse <{_sender_email()}>"
     msg["To"] = email
     msg.set_content(text)
     if html:
         msg.add_alternative(html, subtype="html")
     port = int(os.environ.get("SMTP_PORT", "587"))
-    with smtplib.SMTP(host, port, timeout=15) as smtp:
-        if os.environ.get("SMTP_TLS", "1") == "1":
-            smtp.starttls()
-        user = os.environ.get("SMTP_USER", "")
-        if user:
-            smtp.login(user, os.environ.get("SMTP_PASS", ""))
-        smtp.send_message(msg)
+    try:
+        with smtplib.SMTP(host, port, timeout=15) as smtp:
+            if os.environ.get("SMTP_TLS", "1") == "1":
+                smtp.starttls()
+            user = os.environ.get("SMTP_USER", "")
+            if user:
+                smtp.login(user, os.environ.get("SMTP_PASS", ""))
+            smtp.send_message(msg)
+    except Exception as e:
+        app.logger.error("SMTP email to %s failed: %s", email, e)
+        raise
     return True
 
 
@@ -1850,11 +1910,11 @@ def register():
         return too_many()
     db = get_db()
     if db.execute("SELECT id FROM users WHERE email=?", (email,)).fetchone():
-        # Generic response (M2): do not reveal the account exists.
-        # No OTP is issued; the real owner can simply log in.
-        return jsonify({"otp_required": True, "email": email,
-                        "detail": msg("otp_sent", lang, email=email,
-                                      minutes=OTP_TTL_MINUTES)})
+        # Founder decision (13 Dec 2026): tell the user clearly that
+        # the account already exists (UI offers Sign in / Forgot
+        # password). No OTP is issued for an existing account.
+        return jsonify({"error": msg("email_registered", lang),
+                        "account_exists": True, "email": email}), 409
     resp, status = _issue_signup_otp(db, email, name, lang)
     return jsonify(resp), status
 
@@ -1982,7 +2042,8 @@ def register_set_password():
             db.commit()
     except Exception:
         db.rollback()
-        return jsonify({"error": msg("email_registered")}), 409
+        return jsonify({"error": msg("email_registered"),
+                        "account_exists": True, "email": email}), 409
     # Welcome / account-created notification. A mail failure must not
     # undo the account; report honestly whether it was sent.
     welcome_sent = False
@@ -2211,6 +2272,15 @@ def overview():
     years = db.execute(
         "SELECT MIN(year) AS lo, MAX(year) AS hi FROM questions WHERE year IS NOT NULL"
     ).fetchone()
+    # Honest year coverage: a lone old question must not turn the landing
+    # claim into "1988-2026". Coverage = years with 50+ questions; older
+    # questions are counted and reported separately.
+    year_counts = {str(r["year"]): r["n"] for r in db.execute(
+        "SELECT year, COUNT(*) AS n FROM questions WHERE year IS NOT NULL "
+        "GROUP BY year ORDER BY year")}
+    covered = [int(y) for y, n in year_counts.items() if n >= 50]
+    older = {y: n for y, n in year_counts.items()
+             if covered and int(y) < min(covered)}
     difficulty = {str(r["difficulty"]): r["n"] for r in db.execute(
         "SELECT difficulty, COUNT(*) AS n FROM questions GROUP BY difficulty")}
     types = {r["type"]: r["n"] for r in db.execute(
@@ -2239,6 +2309,12 @@ def overview():
         "total_questions": total,
         "with_solutions": with_solutions,
         "year_min": years["lo"], "year_max": years["hi"],
+        "year_counts": year_counts,
+        "coverage_year_min": min(covered) if covered else years["lo"],
+        "coverage_year_max": max(covered) if covered else years["hi"],
+        "older_questions": sum(older.values()),
+        "older_year_min": min((int(y) for y in older), default=None),
+        "older_year_max": max((int(y) for y in older), default=None),
         "difficulty": difficulty, "types": types,
         "exams": exams,
         "categories": categories_payload(db),
@@ -4305,7 +4381,7 @@ def auth_config():
         "google_enabled": bool(GOOGLE_LOGIN_ENABLED and GOOGLE_CLIENT_ID),
         "google_client_id": (GOOGLE_CLIENT_ID or None)
                             if GOOGLE_LOGIN_ENABLED else None,
-        "email_enabled": bool(os.environ.get("SMTP_HOST", "").strip()),
+        "email_enabled": _email_configured(),
     })
 
 

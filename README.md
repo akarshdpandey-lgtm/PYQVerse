@@ -174,6 +174,11 @@ start: gunicorn). Two honest caveats:
     `SMTP_FROM=PYQVerse <gmail address>`.
   - Or a free transactional SMTP (Resend/Brevo): verify a sender/domain
     there, then use their SMTP host/port/user/pass in the same vars.
+  - **Preferred on Render free (SMTP ports blocked): Brevo HTTPS API.**
+    Set `BREVO_API_KEY` (Brevo > SMTP & API > API keys) and keep
+    `SMTP_FROM=PYQVerse <verified sender>`. OTP, welcome and reset
+    emails then go via `https://api.brevo.com/v3/smtp/email`; SMTP
+    vars remain only as fallback when no API key is set.
   Google Sign-In code exists but is hidden: `GOOGLE_LOGIN_ENABLED=0`
   (default). Set it to `1` plus `GOOGLE_CLIENT_ID` to bring it back.
 

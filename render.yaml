@@ -45,6 +45,10 @@ services:
       # SMTP_HOST=smtp.gmail.com SMTP_PORT=587 SMTP_USER=<gmail>
       # SMTP_PASS=<app password> SMTP_FROM=PYQVerse <gmail>.
       # Or Resend/Brevo free SMTP with their host/user/pass.
+      # Preferred email route: Brevo HTTPS API (Render free blocks
+      # outbound SMTP ports). Set BREVO_API_KEY + SMTP_FROM sender.
+      - key: BREVO_API_KEY
+        sync: false
       - key: SMTP_HOST
         sync: false
       - key: SMTP_PORT

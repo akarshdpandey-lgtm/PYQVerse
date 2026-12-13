@@ -42,7 +42,7 @@
 - **Exploit (verified):** Ek hi IP se 15 alag emails par 1-1 common password → sab 401, koi 429 nahi. `123456789` accept hua aur account ban gaya; `qwertyui`, `abcd1234` bhi chalenge.
 - **Fix:** Per-IP global login cap (jaise 50/min sab emails milakar), badi common-password blocklist (top-10k), kuch failed attempts ke baad captcha.
 
-### M2. Account enumeration (register / resend / forgot) — **FIXED**
+### M2. Account enumeration (register / resend / forgot) — **FIXED** (register par founder decision 13 Dec 2026: existing email par saaf "Account already exists" + Sign in/Forgot password dikhega, OTP nahi jayega; resend/forgot generic hi rahe)
 - **Where:** `app.py:1701-1702` register par existing email → 409 "Email already registered" (verified). `app.py:1719-1720` resend-otp par pending signup na ho → alag error. `app.py:4144-4145` forgot-password generic rakhne ki koshish hai, lekin SMTP unset/fail ho to existing email par detail badal jata hai (verified: existing → "Password-reset email is not configured…", non-existing → "If that email has an account…"). SMTP chalne par bhi synchronous email-send se timing difference rahega. Login enumeration nahi hai (unknown email aur wrong password ek hi error + dummy PBKDF2 burn, timing barabar verified).
 - **Fix:** Register par generic response, forgot me hamesha ek hi detail + email async bhejo. Ya tradeoff consciously accept karo (bahut si badi sites register par ye batati hain).
 

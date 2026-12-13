@@ -52,15 +52,18 @@ def revealed(q):
 
 
 def seed_items():
-    merged = os.path.join(ROOT, "seed", "questions.json")
-    if os.path.exists(merged):
-        return json.load(open(merged))
+    # Mirror app.load_seed_items: parts are the source of truth,
+    # merged questions.json only as fallback.
     items = []
     parts = os.path.join(ROOT, "seed", "parts")
-    for name in sorted(os.listdir(parts)):
-        if name.endswith(".json"):
-            items.extend(json.load(open(os.path.join(parts, name))))
-    return items
+    if os.path.isdir(parts):
+        for name in sorted(os.listdir(parts)):
+            if name.endswith(".json"):
+                items.extend(json.load(open(os.path.join(parts, name))))
+    if items:
+        return items
+    merged = os.path.join(ROOT, "seed", "questions.json")
+    return json.load(open(merged)) if os.path.exists(merged) else []
 
 
 class Server:
