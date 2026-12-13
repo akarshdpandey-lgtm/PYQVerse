@@ -940,7 +940,8 @@ CREATE TABLE IF NOT EXISTS questions (
     topic_id INTEGER NOT NULL REFERENCES topics(id),
     year INTEGER, type TEXT NOT NULL DEFAULT 'MCQ',
     text TEXT NOT NULL, options TEXT, answer TEXT NOT NULL,
-    solution TEXT, difficulty INTEGER NOT NULL DEFAULT 2, source TEXT);
+    solution TEXT, difficulty INTEGER NOT NULL DEFAULT 2, source TEXT,
+    text_hi TEXT, options_hi TEXT, solution_hi TEXT);
 CREATE TABLE IF NOT EXISTS users (
     id {pk}, email TEXT UNIQUE NOT NULL, passhash TEXT,
     name TEXT, google_sub TEXT,
@@ -1238,6 +1239,10 @@ def _migrate(db):
                      ("email_verified", "INTEGER NOT NULL DEFAULT 0")):
         if col not in cols:
             db.execute(f"ALTER TABLE users ADD COLUMN {col} {ddl}")
+    qcols = _columns(db, "questions")
+    for col in ("text_hi", "options_hi", "solution_hi"):
+        if col not in qcols:
+            db.execute(f"ALTER TABLE questions ADD COLUMN {col} TEXT")
     if "lang" not in _columns(db, "pending_signups"):
         db.execute("ALTER TABLE pending_signups ADD COLUMN lang "
                    "TEXT NOT NULL DEFAULT 'en'")
@@ -1295,15 +1300,43 @@ def init_db():
             options = it.get("options")
             db.execute(
                 """INSERT INTO questions(exam_id, subject_id, topic_id, year, type, text,
-                   options, answer, solution, difficulty, source)
-                   VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
+                   options, answer, solution, difficulty, source,
+                   text_hi, options_hi, solution_hi)
+                   VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
                 (exam_id, subject_id, topic_ids[tkey], it.get("year"),
                  it.get("type", "MCQ"), it["question"],
                  json.dumps(options) if options is not None else None,
                  str(it["answer"]), it.get("solution", ""),
-                 int(it.get("difficulty", 2)), it.get("source", "")))
+                 int(it.get("difficulty", 2)), it.get("source", ""),
+                 it.get("question_hi") or None,
+                 json.dumps(it["options_hi"], ensure_ascii=False)
+                 if it.get("options_hi") else None,
+                 it.get("solution_hi") or None))
         db.commit()
         app.logger.info("Seeded %d new questions", len(items))
+    # Backfill Hindi translations into already-seeded rows (deploying
+    # translated seed parts must reach the existing production DB).
+    hi_map = {(it["exam"], it["question"]): it for it in load_seed_items()
+              if it.get("question_hi")}
+    if hi_map:
+        updated = 0
+        for r in db.execute(
+                "SELECT q.id AS id, e.code AS code, q.text AS text, "
+                "q.text_hi AS text_hi FROM questions q "
+                "JOIN exams e ON e.id = q.exam_id"):
+            it = hi_map.get((r["code"], r["text"]))
+            if it and r["text_hi"] != it["question_hi"]:
+                db.execute(
+                    "UPDATE questions SET text_hi=?, options_hi=?, "
+                    "solution_hi=? WHERE id=?",
+                    (it["question_hi"],
+                     json.dumps(it["options_hi"], ensure_ascii=False)
+                     if it.get("options_hi") else None,
+                     it.get("solution_hi") or None, r["id"]))
+                updated += 1
+        if updated:
+            db.commit()
+            app.logger.info("Backfilled Hindi for %d questions", updated)
     # Keep exam display names in sync with the catalogue.
     for code, name in EXAM_NAMES.items():
         db.execute("UPDATE exams SET name=? WHERE code=?", (name, code))
@@ -1465,11 +1498,23 @@ def question_dict(row, include_answer=False, bookmarked_ids=None):
     after the user has submitted an attempt (attempt / guest-attempt /
     mock-submit review) or for the mistakes notebook (already attempted).
     Every question-fetch endpoint must use the default False."""
+    def _col(name):
+        try:
+            return row[name]
+        except Exception:
+            return None
+    # Both languages travel together: every question card has its own
+    # EN | हिंदी toggle, defaulting to the app language. English fields
+    # keep their original names; Hindi rides alongside (None until the
+    # question is translated, UI then shows English only).
     q = {
         "id": row["id"], "exam_id": row["exam_id"], "subject_id": row["subject_id"],
         "topic_id": row["topic_id"], "year": row["year"], "type": row["type"],
         "question": row["text"],
         "options": json.loads(row["options"]) if row["options"] else None,
+        "question_hi": _col("text_hi") or None,
+        "options_hi": (json.loads(_col("options_hi"))
+                       if _col("options_hi") else None),
         "difficulty": row["difficulty"], "source": row["source"],
         "exam": row["exam_code"], "subject": row["subject_name"],
         "topic": row["topic_name"],
@@ -1483,6 +1528,7 @@ def question_dict(row, include_answer=False, bookmarked_ids=None):
         q["answer"] = (int(row["answer"]) if row["type"] == "MCQ"
                        else float(row["answer"]))
         q["solution"] = row["solution"]
+        q["solution_hi"] = _col("solution_hi") or None
     return q
 
 

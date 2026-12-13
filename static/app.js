@@ -973,6 +973,9 @@ function setLang(lang) {
   document.documentElement.lang = lang;
   if (typeof renderChrome === "function") renderChrome();
   applyI18n(document.body);
+  /* Questions/options/solutions come from the API in the chosen
+     language, so refetch the current screen in the new language. */
+  if (typeof route_ === "function") route_();
 }
 document.addEventListener("click", (e) => {
   const btn = e.target.closest && e.target.closest("[data-lang]");
@@ -1050,6 +1053,7 @@ async function api(path, opts) {
   opts = opts || {};
   const headers = Object.assign({ "Content-Type": "application/json" }, opts.headers || {});
   if (TOKEN) headers["Authorization"] = "Bearer " + TOKEN;
+  headers["X-Lang"] = currentLang;
   const res = await fetch(path, Object.assign({}, opts, { headers }));
   let data = null;
   try { data = await res.json(); } catch (e) { /* empty body */ }
@@ -1245,6 +1249,41 @@ function emptyState(icon, title, body, ctaHref, ctaLabel) {
     ${ctaHref ? `<a class="btn" href="${ctaHref}">${esc(ctaLabel)}</a>` : ""}</div>`;
 }
 
+/* Per-question language: every card carries EN + Hindi together and has
+   its own EN | हिंदी toggle. Default follows the app language; the
+   toggle flips only that question (options + solution included).
+   Maths/numbers/formulas are identical in both versions by construction. */
+function qLang(q) {
+  if (!q.question_hi) return "en";
+  return q._lang || (currentLang === "hi" ? "hi" : "en");
+}
+function qText(q) { return qLang(q) === "hi" ? q.question_hi : q.question; }
+function qOptions(q) {
+  return (qLang(q) === "hi" && q.options_hi) ? q.options_hi : q.options;
+}
+function qSolution(q) {
+  return (qLang(q) === "hi" && q.solution_hi) ? q.solution_hi : (q.solution || "");
+}
+function qLangToggleHtml(q) {
+  if (!q.question_hi) return "";
+  const lang = qLang(q);
+  return `<span class="q-lang-toggle" role="group" data-no-i18n ` +
+    `aria-label="Question language / प्रश्न की भाषा">` +
+    `<button type="button" data-qlang="en" class="${lang === "en" ? "on" : ""}">EN</button>` +
+    `<span class="lang-sep">|</span>` +
+    `<button type="button" data-qlang="hi" class="${lang === "hi" ? "on" : ""}">हिंदी</button></span>`;
+}
+function wireQLangToggle(el, q, rerender) {
+  el.querySelectorAll("[data-qlang]").forEach(btn => {
+    btn.onclick = (e) => {
+      e.stopPropagation();
+      if (q._lang === btn.dataset.qlang) return;
+      q._lang = btn.dataset.qlang;
+      rerender();
+    };
+  });
+}
+
 function tags(q) {
   return `<div class="qmeta"><span class="tag exam">${esc(q.exam)}</span>` +
     `<span class="tag">${esc(q.subject)}</span><span class="tag">${esc(q.topic)}</span>` +
@@ -1253,7 +1292,8 @@ function tags(q) {
     `<span class="tag">${esc(q.type)}</span></div>`;
 }
 function answerLabel(q) {
-  if (q.type === "MCQ" && q.options) return "ABCD"[q.answer] + ". " + q.options[q.answer];
+  const opts = qOptions(q);
+  if (q.type === "MCQ" && opts) return "ABCD"[q.answer] + ". " + opts[q.answer];
   return String(q.answer);
 }
 
@@ -1271,9 +1311,9 @@ function practiceCard(q, opts) {
     (opts.showBookmark
       ? `<button class="iconbtn ${q.bookmarked ? "on" : ""}" data-act="bm" title="Bookmark" aria-label="Bookmark">${q.bookmarked ? "★" : "☆"}</button>`
       : "") +
-    `<div class="qtext">${esc(q.question)}</div>` + diagramHtml(q);
+    `<div class="qtext">${esc(qText(q))}</div>` + diagramHtml(q);
   if (q.type === "MCQ") {
-    inner += q.options.map((o, i) =>
+    inner += qOptions(q).map((o, i) =>
       `<button class="opt" data-opt="${i}"><span class="letter">${"ABCD"[i]}</span><span>${esc(o)}</span></button>`).join("");
   } else {
     inner += `<input type="number" step="any" class="nat-input" placeholder="Your numeric answer" aria-label="Numeric answer">`;
@@ -1285,6 +1325,25 @@ function practiceCard(q, opts) {
       ${USER && !opts.demo ? `<span class="nb-wrap"><button class="btn ghost small" data-act="notebook">+ Notebook</button><span class="nb-menu" hidden></span></span>` : ""}
     </div><div class="slot"></div>`;
   el.innerHTML = inner;
+  // per-question EN | हिंदी toggle sits in the meta row
+  const qmeta = el.querySelector(".qmeta");
+  if (q.question_hi && qmeta) {
+    const wrap = document.createElement("span");
+    wrap.innerHTML = qLangToggleHtml(q);
+    qmeta.appendChild(wrap.firstChild);
+    wireQLangToggle(el, q, () => {
+      el.querySelector(".qtext").textContent = qText(q);
+      const opts = qOptions(q) || [];
+      el.querySelectorAll("[data-opt]").forEach((b, i) => {
+        b.querySelector("span:last-child").textContent = opts[i] || "";
+      });
+      el.querySelectorAll("[data-qlang]").forEach(b =>
+        b.classList.toggle("on", b.dataset.qlang === qLang(q)));
+      const sol = el.querySelector(".solution");
+      if (sol) sol.innerHTML =
+        `<b class="ans">Answer: ${esc(answerLabel(q))}</b>\n${esc(qSolution(q))}`;
+    });
+  }
   // move bookmark into meta row
   const bm0 = el.querySelector('[data-act="bm"]');
   if (bm0) el.querySelector(".qmeta").appendChild(bm0);
@@ -1302,7 +1361,7 @@ function practiceCard(q, opts) {
     if (!slot.querySelector(".solution")) {
       const d = document.createElement("div");
       d.className = "solution";
-      d.innerHTML = `<b class="ans">Answer: ${esc(answerLabel(q))}</b>\n${esc(q.solution || "")}`;
+      d.innerHTML = `<b class="ans">Answer: ${esc(answerLabel(q))}</b>\n${esc(qSolution(q))}`;
       slot.appendChild(d);
     }
   }
@@ -1964,9 +2023,9 @@ function renderMockRun() {
     <div class="palette">${MOCK.qs.map((_, i) =>
       `<button data-pal="${i}" class="${MOCK.answers[i] != null && MOCK.answers[i] !== "" ? "answered" : ""} ${i === MOCK.idx ? "current" : ""}">${i + 1}</button>`).join("")}</div>
     <p class="muted small" style="font-weight:650">Question ${MOCK.idx + 1} of ${MOCK.qs.length}</p>
-    ${tags(q)}<div class="qtext">${esc(q.question)}</div>${diagramHtml(q)}`;
+    ${tags(q)}<div class="qtext">${esc(qText(q))}</div>${diagramHtml(q)}`;
   if (q.type === "MCQ") {
-    html += q.options.map((o, i) =>
+    html += qOptions(q).map((o, i) =>
       `<button class="opt ${MOCK.answers[MOCK.idx] === i ? "sel" : ""}" data-mopt="${i}"><span class="letter">${"ABCD"[i]}</span><span>${esc(o)}</span></button>`).join("");
   } else {
     html += `<input type="number" step="any" id="mkNat" placeholder="Numeric answer" value="${MOCK.answers[MOCK.idx] != null ? esc(MOCK.answers[MOCK.idx]) : ""}">`;
@@ -1976,6 +2035,13 @@ function renderMockRun() {
       <button class="btn secondary" id="mkNext" ${MOCK.idx === MOCK.qs.length - 1 ? "disabled" : ""}>Next →</button>
       <button class="btn" id="mkSubmit" style="margin-left:auto">Submit test</button></div></div>`;
   slot.innerHTML = html;
+  const qmeta = slot.querySelector(".qmeta");
+  if (q.question_hi && qmeta) {
+    const wrap = document.createElement("span");
+    wrap.innerHTML = qLangToggleHtml(q);
+    qmeta.appendChild(wrap.firstChild);
+    wireQLangToggle(slot, q, () => { saveMockAnswer(); renderMockRun(); });
+  }
   slot.querySelectorAll("[data-pal]").forEach(b => b.onclick = () => {
     saveMockAnswer(); stampQuestionTime(); MOCK.idx = parseInt(b.dataset.pal, 10); renderMockRun();
   });

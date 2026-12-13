@@ -957,3 +957,14 @@ button.chip.fc-chip.sel .fc-dot{background:#fff;box-shadow:none}
   .fc-mark .btn{min-height:62px}
   .fc-meta{justify-content:center}
 }
+
+/* per-question EN | हिंदी toggle */
+.q-lang-toggle{display:inline-flex;align-items:center;gap:.1rem;margin-left:auto;
+  border:1px solid var(--line);border-radius:9px;background:var(--surface);
+  padding:.12rem .22rem}
+.q-lang-toggle button{border:none;background:none;cursor:pointer;font:inherit;
+  font-size:.76rem;font-weight:650;color:var(--ink-soft);padding:.18rem .38rem;
+  border-radius:6px;line-height:1.2}
+.q-lang-toggle button:hover{color:var(--ink)}
+.q-lang-toggle button.on{background:var(--accent);color:#fff}
+.q-lang-toggle .lang-sep{color:var(--ink-faint);font-size:.72rem}
