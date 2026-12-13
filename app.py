@@ -1087,15 +1087,15 @@ def today_str():
 
 def load_seed_items():
     """Read the merged bank, falling back to per-chunk part files."""
-    if os.path.exists(SEED_PATH):
-        with open(SEED_PATH, encoding="utf-8") as fh:
-            return json.load(fh)
     items = []
     if os.path.isdir(SEED_PARTS_DIR):
         for name in sorted(os.listdir(SEED_PARTS_DIR)):
             if name.endswith(".json"):
                 with open(os.path.join(SEED_PARTS_DIR, name), encoding="utf-8") as fh:
                     items.extend(json.load(fh))
+    if not items and os.path.exists(SEED_PATH):
+        with open(SEED_PATH, encoding="utf-8") as fh:
+            return json.load(fh)
     return items
 
 
