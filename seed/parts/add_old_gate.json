@@ -1,0 +1,902 @@
+[
+  {
+    "exam": "GATE-CS",
+    "year": 1991,
+    "source": "GATE CSE 1991 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1991",
+    "subject": "Data Structures",
+    "topic": "Stacks",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "The following sequence of operations is performed on a stack: PUSH(10), PUSH(20), POP, PUSH(10), PUSH(20), POP, POP, POP, PUSH(20), POP. The sequence of values popped out is:",
+    "options": [
+      "20, 10, 20, 10, 20",
+      "20, 20, 10, 10, 20",
+      "10, 20, 20, 10, 20",
+      "20, 20, 10, 20, 10"
+    ],
+    "answer": 1,
+    "solution": "A stack is LIFO. The POPs remove, in order, 20, 20, 10, 10 and 20."
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 1991,
+    "source": "GATE CSE 1991 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1991",
+    "subject": "Operating Systems",
+    "topic": "Linking and Loading",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "A 'link editor' is a program that:",
+    "options": [
+      "Matches the parameters of the macro definition with locations of the parameters of the macro call",
+      "Matches external names of one program with their location in other programs",
+      "Matches the parameters of subroutine definition with the location of parameters of subroutine call",
+      "Acts as a link between compiler and user program"
+    ],
+    "answer": 1,
+    "solution": "A link editor (linker) combines separately compiled object modules and resolves external references by finding where each external name is defined in another module."
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 1992,
+    "source": "GATE CSE 1992 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1992",
+    "subject": "Algorithms",
+    "topic": "NP-completeness",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "Which of the following problems is not NP-hard?",
+    "options": [
+      "Hamiltonian circuit problem",
+      "The 0/1 Knapsack problem",
+      "Finding bi-connected components of a graph",
+      "The graph coloring problem"
+    ],
+    "answer": 2,
+    "solution": "Biconnected components can be found in linear time using DFS lowlink values, whereas Hamiltonian circuit, 0/1 knapsack and graph coloring are NP-hard."
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 1992,
+    "source": "GATE CSE 1992 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1992",
+    "subject": "Computer Organization",
+    "topic": "Serial Communication",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "Start and stop bits do not contain 'information' but these are used in serial communication for",
+    "options": [
+      "Error detection",
+      "Error correction",
+      "Synchronization",
+      "Slowing down the communication"
+    ],
+    "answer": 2,
+    "solution": "In asynchronous serial transmission the start bit tells the receiver a character is beginning so it can align its bit timing; the stop bit returns the line to idle. They provide synchronization."
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 1992,
+    "source": "GATE CSE 1992 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1992",
+    "subject": "Operating Systems",
+    "topic": "I/O and Spooling",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "Which of the following is an example of a spooled device?",
+    "options": [
+      "The terminal used to input data for a program being executed",
+      "The secondary memory device in a virtual memory system",
+      "A line printer used to print the output of a number of jobs",
+      "None of the above"
+    ],
+    "answer": 2,
+    "solution": "Spooling buffers output from many jobs on disk for a device that serves one job at a time, such as a line printer printing output of several jobs."
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 1992,
+    "source": "GATE CSE 1992 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1992",
+    "subject": "Operating Systems",
+    "topic": "Semaphores",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "At a particular time of computation the value of a counting semaphore is 7. Then 20 P operations and 15 V operations were completed on this semaphore. The resulting value of the semaphore is:",
+    "options": [
+      "42",
+      "2",
+      "7",
+      "12"
+    ],
+    "answer": 1,
+    "solution": "Each P decreases the semaphore by 1 and each V increases it by 1: 7 - 20 + 15 = 2."
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 1992,
+    "source": "GATE CSE 1992 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1992",
+    "subject": "Operating Systems",
+    "topic": "Page Replacement",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "Which page replacement policy sometimes leads to more page faults when size of memory is increased?",
+    "options": [
+      "Optimal",
+      "LRU",
+      "FIFO",
+      "None of these"
+    ],
+    "answer": 2,
+    "solution": "This is Belady's anomaly, which FIFO can exhibit. Optimal and LRU are stack algorithms, so their fault count never increases with more frames."
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 1992,
+    "source": "GATE CSE 1992 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1992",
+    "subject": "Operating Systems",
+    "topic": "Deadlocks",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "A computer system has 6 tape drives, with n processes competing for them. Each process may need 3 tape drives. The maximum value of n for which the system is guaranteed to be deadlock free is:",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "answer": 0,
+    "solution": "Worst case each process holds 2 drives and waits for a third. With n=2 at most 4 drives are held, leaving drives free; with n=3 all 6 can be held while every process waits, a deadlock."
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 1994,
+    "source": "GATE CSE 1994 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1994",
+    "subject": "Data Structures",
+    "topic": "Stacks",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "Which of the following permutations can be obtained in the output (in the same order) using a stack assuming that the input is the sequence 1, 2, 3, 4, 5 in that order?",
+    "options": [
+      "3, 4, 5, 1, 2",
+      "3, 4, 5, 2, 1",
+      "1, 5, 2, 3, 4",
+      "5, 4, 3, 1, 2"
+    ],
+    "answer": 1,
+    "solution": "Push 1,2,3 and pop 3; push 4 and pop 4; push 5 and pop 5; then pop 2 and 1, giving 3,4,5,2,1. The other orders violate LIFO order."
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 1994,
+    "source": "GATE CSE 1994 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1994",
+    "subject": "Data Structures",
+    "topic": "Linked Lists",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "Linked lists are not suitable data structures for which one of the following problems?",
+    "options": [
+      "Insertion sort",
+      "Binary search",
+      "Radix sort",
+      "Polynomial manipulation"
+    ],
+    "answer": 1,
+    "solution": "Binary search needs O(1) access to the middle element; a linked list allows only sequential access, so reaching the middle takes O(n) steps."
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 1994,
+    "source": "GATE CSE 1994 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1994",
+    "subject": "Discrete Mathematics",
+    "topic": "Graph Theory",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "The number of distinct simple graphs with up to three nodes is",
+    "options": [
+      "15",
+      "10",
+      "7",
+      "9"
+    ],
+    "answer": 2,
+    "solution": "Counting unlabelled simple graphs: 1 node gives 1, 2 nodes give 2, and 3 nodes give 4 (0,1,2 or 3 edges), totalling 7."
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 1994,
+    "source": "GATE CSE 1994 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1994",
+    "subject": "Programming Languages",
+    "topic": "Structured Programming",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "An unrestricted use of the \"goto\" statement is harmful because",
+    "options": [
+      "it makes it more difficult to verify programs",
+      "it increases the running time of the programs",
+      "it increases the memory required for the programs",
+      "it results in the compiler generating longer machine code"
+    ],
+    "answer": 0,
+    "solution": "Unrestricted goto creates tangled 'spaghetti' control flow, making programs hard to understand, maintain and verify."
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 1994,
+    "source": "GATE CSE 1994 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1994",
+    "subject": "Programming Languages",
+    "topic": "Parameter Passing",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "In which one of the following cases is it possible to obtain different results for call-by-reference and call-by-name parameter passing methods?",
+    "options": [
+      "Passing a constant value as a parameter",
+      "Passing the address of an array as a parameter",
+      "Passing an array element as a parameter",
+      "Passing an array"
+    ],
+    "answer": 2,
+    "solution": "Call by reference fixes the address once, while call by name re-evaluates the expression at each use. For an array element a[i], if i changes during the call the two methods refer to different elements."
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 1995,
+    "source": "GATE CSE 1995 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1995",
+    "subject": "Computer Organization",
+    "topic": "Interrupts",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "In a vectored interrupt",
+    "options": [
+      "The branch address is assigned to a fixed location in memory",
+      "The interrupting source supplies the branch information to the processor through an interrupt vector",
+      "The branch address is obtained from a register in the processor",
+      "None of these"
+    ],
+    "answer": 1,
+    "solution": "In a vectored interrupt the interrupting device supplies an interrupt vector that identifies the service routine / branch information to the processor."
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 1997,
+    "source": "GATE CSE 1997 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1997",
+    "subject": "Programming Languages",
+    "topic": "Memory Allocation",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "Heap allocation is required for languages",
+    "options": [
+      "that support recursion",
+      "that support dynamic data structures",
+      "that use dynamic scope rules",
+      "None of the above"
+    ],
+    "answer": 1,
+    "solution": "Dynamic data structures grow and shrink at run time with lifetimes not fixed by call nesting, so they need heap allocation; recursion alone is handled by a stack."
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 1995,
+    "source": "GATE CSE 1995 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1995",
+    "subject": "Data Structures",
+    "topic": "Expression Conversion",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "The postfix expression for the infix expression A + B * (C + D) / F + D * E is:",
+    "options": [
+      "AB+CD+*F/D+E*",
+      "ABCD+*F/+DE*+",
+      "A*B+CD/F*DE++",
+      "A+*BCD/F*DE++"
+    ],
+    "answer": 1,
+    "solution": "Fully parenthesised it is (A + ((B*(C+D))/F)) + (D*E), whose postfix form is ABCD+*F/+DE*+."
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 1995,
+    "source": "GATE CSE 1995 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1995",
+    "subject": "Data Structures",
+    "topic": "Binary Trees",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "A binary tree T has n leaf nodes. The number of nodes of degree 2 in T is:",
+    "options": [
+      "log2 n",
+      "n - 1",
+      "n",
+      "2n"
+    ],
+    "answer": 1,
+    "solution": "If n0, n1, n2 are nodes with 0, 1, 2 children, counting edges gives n0 = n2 + 1, so with n leaves, n2 = n - 1."
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 1995,
+    "source": "GATE CSE 1995 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1995",
+    "subject": "Digital Logic",
+    "topic": "Number Systems",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "The number of 1's in the binary representation of (3*4096 + 15*256 + 5*16 + 3) is",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "12"
+    ],
+    "answer": 2,
+    "solution": "The number is 0x3F53 = 0011 1111 0101 0011 in binary, which contains 2+4+2+2 = 10 ones."
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 1995,
+    "source": "GATE CSE 1995 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1995",
+    "subject": "Discrete Mathematics",
+    "topic": "Algebraic Structures",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "Let A be the set of all nonsingular matrices over real numbers and let * be the matrix multiplication operator. Then",
+    "options": [
+      "A is closed under * but is not a semigroup",
+      "A is a semigroup but not a monoid",
+      "A is a monoid but not a group",
+      "A is a group but not an abelian group"
+    ],
+    "answer": 3,
+    "solution": "Products of nonsingular matrices are nonsingular, multiplication is associative, the identity matrix is in A, and every element has an inverse; but matrix multiplication is not commutative."
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 1997,
+    "source": "GATE CSE 1997 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1997",
+    "subject": "Data Structures",
+    "topic": "Linked Lists",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "The concatenation of two lists is to be performed in O(1) time. Which of the following implementations of a list should be used?",
+    "options": [
+      "Singly linked list",
+      "Doubly linked list",
+      "Circular doubly linked list",
+      "Array implementation of list"
+    ],
+    "answer": 2,
+    "solution": "With a circular doubly linked list the tail is reachable from the head in O(1), so two lists can be spliced together with a constant number of pointer changes."
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 1997,
+    "source": "GATE CSE 1997 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1997",
+    "subject": "Data Structures",
+    "topic": "Expression Conversion",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "Which of the following is essential for converting an infix expression to the postfix form efficiently?",
+    "options": [
+      "An operator stack",
+      "An operand stack",
+      "An operand stack and an operator stack",
+      "A parse tree"
+    ],
+    "answer": 0,
+    "solution": "Operands go straight to the output; operators and '(' are held on an operator stack until precedence or ')' forces them out."
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 1997,
+    "source": "GATE CSE 1997 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1997",
+    "subject": "Data Structures",
+    "topic": "Binary Search Trees",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "A binary search tree contains the values 1, 2, 3, 4, 5, 6, 7, 8. The tree is traversed in pre-order and the values are printed out. Which of the following sequences is a valid output?",
+    "options": [
+      "5 3 1 2 4 7 8 6",
+      "5 3 1 2 6 4 8 7",
+      "5 3 2 4 1 6 7 8",
+      "5 3 1 2 4 7 6 8"
+    ],
+    "answer": 3,
+    "solution": "In BST preorder, root is followed by all smaller keys (left subtree) then all larger keys (right subtree), recursively. Only 5 3 1 2 4 7 6 8 satisfies this at every node."
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 1997,
+    "source": "GATE CSE 1997 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1997",
+    "subject": "Discrete Mathematics",
+    "topic": "Probability",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "The probability that it will rain today is 0.5. The probability that it will rain tomorrow is 0.6. The probability that it will rain either today or tomorrow is 0.7. What is the probability that it will rain today and tomorrow?",
+    "options": [
+      "0.3",
+      "0.25",
+      "0.35",
+      "0.4"
+    ],
+    "answer": 3,
+    "solution": "P(A and B) = P(A) + P(B) - P(A or B) = 0.5 + 0.6 - 0.7 = 0.4."
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 1997,
+    "source": "GATE CSE 1997 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1997",
+    "subject": "Operating Systems",
+    "topic": "Virtual Memory",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "Locality of reference implies that the page reference being made by a process",
+    "options": [
+      "Will always be to the page used in the previous page reference",
+      "Is likely to be to one of the pages used in the last few page references",
+      "Will always be to one of the pages existing in memory",
+      "Will always lead to a page fault"
+    ],
+    "answer": 1,
+    "solution": "Locality is a statistical tendency: recently referenced pages are likely to be referenced again soon, but it guarantees nothing with certainty."
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 1997,
+    "source": "GATE CSE 1997 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1997",
+    "subject": "Operating Systems",
+    "topic": "Virtual Memory",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "Dirty bit for a page in a page table",
+    "options": [
+      "Helps avoid unnecessary writes on a paging device",
+      "Helps maintain LRU information",
+      "Allows only read on a page",
+      "None of the above"
+    ],
+    "answer": 0,
+    "solution": "The dirty (modified) bit is set when a page is written; on replacement only dirty pages need to be written back to the paging device."
+  },
+  {
+    "exam": "GATE-EC",
+    "year": 1991,
+    "source": "GATE ECE 1991 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1991",
+    "subject": "Control Systems",
+    "topic": "Root Locus",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "The characteristic equation of a feedback control system is given by s^3 + 5s^2 + (K + 6)s + K = 0, where K > 0 is a scalar variable parameter. In the root locus diagram of the system, the asymptotes of the root locus for large values of K meet at a point in the s-plane whose coordinates are",
+    "options": [
+      "(-3, 0)",
+      "(-2, 0)",
+      "(-1, 0)",
+      "(2, 0)"
+    ],
+    "answer": 1,
+    "solution": "In standard form the open-loop poles are at 0, -2, -3 and the zero is at -1. The centroid is ((0-2-3) - (-1))/(3-1) = -2, so asymptotes meet at (-2, 0)."
+  },
+  {
+    "exam": "GATE-EC",
+    "year": 1991,
+    "source": "GATE ECE 1991 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1991",
+    "subject": "Control Systems",
+    "topic": "Frequency Response",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "The open-loop transfer function of a feedback control system is G(s) = 1/(s + 1)^3. The gain margin of the system is",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "16"
+    ],
+    "answer": 2,
+    "solution": "Phase crossover occurs where 3*tan^-1(w) = 180 degrees, i.e. w = sqrt(3). There |G(jw)| = 1/(1+3)^(3/2) = 1/8, so gain margin = 8."
+  },
+  {
+    "exam": "GATE-EC",
+    "year": 1991,
+    "source": "GATE ECE 1991 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1991",
+    "subject": "Electromagnetics",
+    "topic": "Transmission Lines",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "The input impedance of a short-circuited lossless transmission line quarter wave long is",
+    "options": [
+      "purely reactive",
+      "purely resistive",
+      "infinite",
+      "dependent on the characteristic impedance of the line"
+    ],
+    "answer": 2,
+    "solution": "Zin = j Z0 tan(beta l); for l = lambda/4, beta l = pi/2 and tan tends to infinity, so the short circuit appears as an open circuit."
+  },
+  {
+    "exam": "GATE-EC",
+    "year": 1991,
+    "source": "GATE ECE 1991 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1991",
+    "subject": "Electromagnetics",
+    "topic": "Antennas",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "In a broadside array of 20 isotropic radiators, equally spaced at a distance of lambda/2, the beam width between first nulls is",
+    "options": [
+      "51.3 degrees",
+      "11.46 degrees",
+      "22.9 degrees",
+      "102.6 degrees"
+    ],
+    "answer": 1,
+    "solution": "First null when N*psi/2 = pi with psi = pi sin(theta), giving sin(theta) = 2/20 = 0.1, theta = 5.74 degrees; beamwidth between first nulls is twice that, about 11.46 degrees."
+  },
+  {
+    "exam": "GATE-EC",
+    "year": 1991,
+    "source": "GATE ECE 1991 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1991",
+    "subject": "Electronic Devices",
+    "topic": "Semiconductor Doping",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "A silicon sample is uniformly doped with 10^16 phosphorus atoms/cm3 and 2 x 10^16 boron atoms/cm3. If all the dopants are fully ionized, the material is",
+    "options": [
+      "n-type with carrier concentration of 10^16/cm3",
+      "p-type with carrier concentration of 10^16/cm3",
+      "p-type with carrier concentration of 2 x 10^16/cm3",
+      "n-type with carrier concentration of 2 x 10^16/cm3"
+    ],
+    "answer": 1,
+    "solution": "Acceptors exceed donors by 2x10^16 - 10^16 = 10^16/cm3, so the sample is p-type with hole concentration about 10^16/cm3."
+  },
+  {
+    "exam": "GATE-EC",
+    "year": 1991,
+    "source": "GATE ECE 1991 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1991",
+    "subject": "Electronic Devices",
+    "topic": "PN Junction Capacitance",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "The small signal capacitance of an abrupt P+-N junction is 1 nF at zero bias. If the built-in voltage is 1 volt, the capacitance at a reverse bias voltage of 99 volts is equal to",
+    "options": [
+      "100 nF",
+      "0.1 nF",
+      "0.01 nF",
+      "10 nF"
+    ],
+    "answer": 1,
+    "solution": "For an abrupt junction C is proportional to 1/sqrt(Vbi + Vr). Going from 1 V to 100 V total reduces C by sqrt(100) = 10, giving 0.1 nF."
+  },
+  {
+    "exam": "GATE-EC",
+    "year": 1991,
+    "source": "GATE ECE 1991 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1991",
+    "subject": "Network Theory",
+    "topic": "Resonance",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "In a series RLC high Q circuit, the current peaks at a frequency",
+    "options": [
+      "equal to the resonant frequency",
+      "greater than the resonant frequency",
+      "less than the resonant frequency",
+      "none of the above"
+    ],
+    "answer": 0,
+    "solution": "In a series RLC circuit impedance is minimum (purely R) at resonance, so current is maximum at the resonant frequency."
+  },
+  {
+    "exam": "GATE-EC",
+    "year": 1991,
+    "source": "GATE ECE 1991 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1991",
+    "subject": "Network Theory",
+    "topic": "Two-Port Networks",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "Two two-port networks are connected in cascade. The combination is to be represented as a single two-port network. The parameters of the network are obtained by multiplying the individual",
+    "options": [
+      "z-parameter matrix",
+      "h-parameter matrix",
+      "y-parameter matrix",
+      "ABCD parameter matrix"
+    ],
+    "answer": 3,
+    "solution": "ABCD (transmission) parameters relate input to output variables, so for cascaded two-ports the overall ABCD matrix is the product of the individual ABCD matrices."
+  },
+  {
+    "exam": "GATE-EC",
+    "year": 1991,
+    "source": "GATE ECE 1991 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1991",
+    "subject": "Network Theory",
+    "topic": "Network Synthesis",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "The necessary and sufficient condition for a rational function of s, T(s), to be the driving point impedance of an RC network is that all poles and zeros should be",
+    "options": [
+      "simple and lie on the negative real axis in the s-plane",
+      "complex and lie in the left half of the s-plane",
+      "complex and lie in the right half of the s-plane",
+      "simple and lie on the positive real axis of the s-plane"
+    ],
+    "answer": 0,
+    "solution": "RC driving-point impedances have only simple poles and zeros, interlaced on the negative real axis."
+  },
+  {
+    "exam": "GATE-EC",
+    "year": 1991,
+    "source": "GATE ECE 1991 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1991",
+    "subject": "Signals and Systems",
+    "topic": "System Properties",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "An excitation is applied to a system at t = T and its response is zero for -infinity < t < T. Such a system is a",
+    "options": [
+      "non-causal system",
+      "stable system",
+      "causal system",
+      "unstable system"
+    ],
+    "answer": 2,
+    "solution": "The response does not begin before the excitation is applied, which is the definition of a causal system."
+  },
+  {
+    "exam": "GATE-EC",
+    "year": 1993,
+    "source": "GATE ECE 1993 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1993",
+    "subject": "Analog Circuits",
+    "topic": "Amplifiers",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "In a multi-stage RC-coupled amplifier, the coupling capacitor",
+    "options": [
+      "limits the low frequency response",
+      "limits the high frequency response",
+      "does not affect the frequency response",
+      "blocks the d.c. components without affecting the frequency response"
+    ],
+    "answer": 0,
+    "solution": "The coupling capacitor's reactance rises at low frequencies, forming a high-pass network that limits the low-frequency response (it also blocks DC, but it does affect frequency response)."
+  },
+  {
+    "exam": "GATE-EC",
+    "year": 1993,
+    "source": "GATE ECE 1993 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1993",
+    "subject": "Analog Circuits",
+    "topic": "Feedback Amplifiers",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "Negative feedback in amplifiers",
+    "options": [
+      "improves the signal to noise ratio at the input",
+      "improves the signal to noise ratio at the output",
+      "does not affect the signal to noise ratio at the output",
+      "reduces distortion"
+    ],
+    "answer": 3,
+    "solution": "Negative feedback trades gain for reduced distortion (and wider bandwidth, more stable gain); it does not improve the input signal-to-noise ratio."
+  },
+  {
+    "exam": "GATE-EC",
+    "year": 1993,
+    "source": "GATE ECE 1993 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1993",
+    "subject": "Analog Circuits",
+    "topic": "Power Amplifiers",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "In a transistor push-pull amplifier",
+    "options": [
+      "there is no d.c. present in the output",
+      "there is no distortion in the output",
+      "there is no even harmonics in the output",
+      "there is no odd harmonics in the output"
+    ],
+    "answer": 2,
+    "solution": "The two halves conduct on alternate half-cycles symmetrically, so even-order harmonic components cancel in the output."
+  },
+  {
+    "exam": "GATE-EC",
+    "year": 1993,
+    "source": "GATE ECE 1993 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1993",
+    "subject": "Microprocessors",
+    "topic": "8085 Architecture",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "In a microcomputer, wait states are used to",
+    "options": [
+      "make the processor wait during a DMA operation",
+      "make the processor wait during an interrupt processing",
+      "make the processor wait during a power shutdown",
+      "interface slow peripherals to the processor"
+    ],
+    "answer": 3,
+    "solution": "Wait states stretch the bus cycle so that slow memory or peripheral devices get enough time to respond."
+  },
+  {
+    "exam": "GATE-EC",
+    "year": 1993,
+    "source": "GATE ECE 1993 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1993",
+    "subject": "Microprocessors",
+    "topic": "8085 Architecture",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "In a microprocessor, the register which holds the address of the next instruction to be fetched is",
+    "options": [
+      "Accumulator",
+      "Program Counter",
+      "Stack Pointer",
+      "Instruction Register"
+    ],
+    "answer": 1,
+    "solution": "The program counter holds the address of the next instruction to be fetched."
+  },
+  {
+    "exam": "GATE-EC",
+    "year": 1993,
+    "source": "GATE ECE 1993 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1993",
+    "subject": "Network Theory",
+    "topic": "Network Elements",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "A network contains linear resistors and ideal voltage sources. If values of all the resistors are doubled, then the voltage across each resistor is",
+    "options": [
+      "halved",
+      "doubled",
+      "increased by four times",
+      "not changed"
+    ],
+    "answer": 3,
+    "solution": "Doubling every resistance halves every current while the source voltages stay fixed, so each resistor voltage I*R is unchanged."
+  },
+  {
+    "exam": "GATE-EC",
+    "year": 1995,
+    "source": "GATE ECE 1995 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1995",
+    "subject": "Analog Circuits",
+    "topic": "BJT Operation",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "A BJT is said to be operating in the saturation region if",
+    "options": [
+      "both the junctions are reverse biased",
+      "base-emitter junction is reverse biased and base-collector junction is forward biased",
+      "base-emitter junction is forward biased and base-collector junction is reverse biased",
+      "both the junctions are forward biased"
+    ],
+    "answer": 3,
+    "solution": "In saturation both the base-emitter and base-collector junctions are forward biased; active mode has BE forward and BC reverse."
+  },
+  {
+    "exam": "GATE-EC",
+    "year": 1995,
+    "source": "GATE ECE 1995 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1995",
+    "subject": "Communications",
+    "topic": "PCM",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "If the number of bits per sample in a PCM system is increased from n to n+1, the improvement in signal-to-quantization noise ratio will be",
+    "options": [
+      "3 dB",
+      "6 dB",
+      "2n dB",
+      "n dB"
+    ],
+    "answer": 1,
+    "solution": "Each extra bit halves the quantization step, reducing quantization noise power by a factor of 4, i.e. about 6 dB improvement."
+  },
+  {
+    "exam": "GATE-EC",
+    "year": 1995,
+    "source": "GATE ECE 1995 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1995",
+    "subject": "Communications",
+    "topic": "Random Processes",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "For a narrow band noise with Gaussian quadrature and in-phase components, the probability density function of its envelope will be",
+    "options": [
+      "uniform",
+      "Gaussian",
+      "exponential",
+      "Rayleigh"
+    ],
+    "answer": 3,
+    "solution": "The envelope of narrowband Gaussian noise (sqrt of sum of squares of two independent Gaussian components) follows a Rayleigh distribution."
+  },
+  {
+    "exam": "GATE-EC",
+    "year": 1995,
+    "source": "GATE ECE 1995 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1995",
+    "subject": "Control Systems",
+    "topic": "Transfer Function",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "The transfer function of a linear system is the",
+    "options": [
+      "Ratio of the output, V0(t), and input Vi(t)",
+      "Ratio of the derivatives of the output and the input",
+      "Ratio of the Laplace transform of the output and that of the input with all initial conditions zero",
+      "none of these"
+    ],
+    "answer": 2,
+    "solution": "Transfer function is defined as Laplace transform of output divided by Laplace transform of input, with all initial conditions zero."
+  },
+  {
+    "exam": "GATE-EC",
+    "year": 1995,
+    "source": "GATE ECE 1995 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1995",
+    "subject": "Control Systems",
+    "topic": "Signal Flow Graph",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "Signal flow graph is used to find",
+    "options": [
+      "stability of the system",
+      "controllability of the system",
+      "transfer function of the system",
+      "poles of the system"
+    ],
+    "answer": 2,
+    "solution": "Using Mason's gain formula on a signal flow graph gives the overall input-output transfer function."
+  },
+  {
+    "exam": "GATE-EC",
+    "year": 1995,
+    "source": "GATE ECE 1995 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1995",
+    "subject": "Control Systems",
+    "topic": "Second Order Systems",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "For a second order system, damping ratio zeta is 0 < zeta < 1, then the roots of the characteristic polynomial are",
+    "options": [
+      "Real but not equal",
+      "Real and equal",
+      "Complex conjugate",
+      "Imaginary"
+    ],
+    "answer": 2,
+    "solution": "For 0 < zeta < 1 the discriminant is negative, giving a complex-conjugate pair of roots (underdamped response)."
+  },
+  {
+    "exam": "GATE-EC",
+    "year": 1995,
+    "source": "GATE ECE 1995 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1995",
+    "subject": "Signals and Systems",
+    "topic": "Laplace Transform",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "The final value theorem is used to find the",
+    "options": [
+      "steady state value of the system output",
+      "initial value of the system output",
+      "transient behaviour of the system output",
+      "none of these"
+    ],
+    "answer": 0,
+    "solution": "The final value theorem gives the steady-state (t to infinity) value from the Laplace transform, provided the poles lie in the left half-plane."
+  },
+  {
+    "exam": "GATE-EC",
+    "year": 1995,
+    "source": "GATE ECE 1995 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1995",
+    "subject": "Digital Circuits",
+    "topic": "Sequential Circuits",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "An R-S latch is a",
+    "options": [
+      "Combinational circuit",
+      "Synchronous sequential circuit",
+      "One bit memory element",
+      "One clock delay element"
+    ],
+    "answer": 2,
+    "solution": "An SR latch stores one bit of information; it is the basic one-bit memory element."
+  },
+  {
+    "exam": "GATE-EC",
+    "year": 1995,
+    "source": "GATE ECE 1995 question paper (ExamSIDE year-wise PYQ archive) https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1995",
+    "subject": "Electronic Devices",
+    "topic": "Memory Cells",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "The minimum number of MOS transistors required to make a dynamic RAM cell is",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 0,
+    "solution": "A DRAM cell needs a single access transistor plus a storage capacitor (1T1C cell)."
+  }
+]
