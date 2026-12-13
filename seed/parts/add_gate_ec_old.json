@@ -15,7 +15,15 @@
   "answer": 2,
   "difficulty": 1,
   "solution": "Changing either switch toggles the bulb, so the output is 1 exactly when the two switch states differ. That is the XOR function.",
-  "source": "GATE EC 2013"
+  "source": "GATE EC 2013",
+  "question_hi": "सीढ़ियों में एक बल्ब के दो स्विच हैं, एक भूतल पर और दूसरा पहली मंज़िल पर। बल्ब को किसी भी स्विच द्वारा ON भी किया जा सकता है और OFF भी, दूसरे स्विच की अवस्था चाहे जो हो। बल्ब के स्विचन का तर्क मिलता-जुलता है",
+  "options_hi": [
+   "एक AND gate से",
+   "एक OR gate से",
+   "एक XOR gate से",
+   "एक NAND gate से"
+  ],
+  "solution_hi": "किसी भी स्विच को बदलने से बल्ब की अवस्था पलट जाती है, इसलिए आउटपुट ठीक तभी 1 होता है जब दोनों स्विचों की अवस्थाएँ भिन्न हों। यही XOR फलन है।"
  },
  {
   "exam": "GATE-EC",
@@ -33,7 +41,15 @@
   "answer": 3,
   "difficulty": 1,
   "solution": "By Stokes' theorem a line integral around a closed loop equals the flux of curl A through any open surface spanning the loop.",
-  "source": "GATE EC 2013"
+  "source": "GATE EC 2013",
+  "question_hi": "एक सदिश क्षेत्र A(r) पर विचार कीजिए। लूप के चारों ओर A . dl का बंद लूप रेखा समाकल व्यक्त किया जा सकता है",
+  "options_hi": [
+   "लूप से परिबद्ध बंद पृष्ठ पर (curl A) . ds के द्वि-समाकल के रूप में",
+   "लूप से परिबद्ध बंद आयतन पर (div A) dv के त्रि-समाकल के रूप में",
+   "लूप से परिबद्ध खुले आयतन पर (div A) dv के त्रि-समाकल के रूप में",
+   "लूप से परिबद्ध खुले पृष्ठ पर (curl A) . ds के द्वि-समाकल के रूप में"
+  ],
+  "solution_hi": "Stokes प्रमेय के अनुसार बंद लूप के चारों ओर रेखा समाकल लूप को फैलाने वाले किसी भी खुले पृष्ठ से होकर curl A के फ्लक्स के बराबर होता है।"
  },
  {
   "exam": "GATE-EC",
@@ -51,7 +67,15 @@
   "answer": 2,
   "difficulty": 1,
   "solution": "Cascade multiplies transfer functions, H(s)=H1(s)H2(s). In the time domain multiplication of transforms becomes convolution of h1(t) and h2(t).",
-  "source": "GATE EC 2013"
+  "source": "GATE EC 2013",
+  "question_hi": "आवेग अनुक्रियाओं h1(t) और h2(t) वाले दो निकाय cascade में जुड़े हैं। तब cascade किए गए निकाय की समग्र आवेग अनुक्रिया दी जाती है",
+  "options_hi": [
+   "h1(t) और h2(t) के गुणनफल द्वारा",
+   "h1(t) और h2(t) के योग द्वारा",
+   "h1(t) और h2(t) के convolution द्वारा",
+   "h1(t) में से h2(t) के व्यवकलन द्वारा"
+  ],
+  "solution_hi": "Cascade में स्थानांतरण फलनों का गुणन होता है, H(s)=H1(s)H2(s)। समय क्षेत्र में रूपांतरों का गुणन h1(t) और h2(t) का convolution बन जाता है।"
  },
  {
   "exam": "GATE-EC",
@@ -69,7 +93,15 @@
   "answer": 0,
   "difficulty": 1,
   "solution": "Forward bias injects minority carriers across the junction. They then diffuse into the quasi-neutral regions and recombine there.",
-  "source": "GATE EC 2013"
+  "source": "GATE EC 2013",
+  "question_hi": "अग्र अभिनत pn संधि डायोड में, धारा प्रवाह की क्रियाविधि का सर्वोत्तम वर्णन करने वाला घटनाक्रम है",
+  "options_hi": [
+   "अल्पसंख्यक वाहकों का अंतःक्षेपण, और उसके बाद विसरण तथा पुनर्संयोजन",
+   "अल्पसंख्यक वाहकों का अंतःक्षेपण, और उसके बाद अपवाह तथा जनन",
+   "अल्पसंख्यक वाहकों का निष्कर्षण, और उसके बाद विसरण तथा जनन",
+   "अल्पसंख्यक वाहकों का निष्कर्षण, और उसके बाद अपवाह तथा पुनर्संयोजन"
+  ],
+  "solution_hi": "अग्र अभिनति संधि के पार अल्पसंख्यक वाहकों का अंतःक्षेपण करती है। फिर वे अर्ध-तटस्थ क्षेत्रों में विसरित होते हैं और वहाँ पुनर्संयोजित होते हैं।"
  },
  {
   "exam": "GATE-EC",
@@ -87,7 +119,15 @@
   "answer": 3,
   "difficulty": 1,
   "solution": "Dry oxidation grows oxide more slowly but gives a denser, higher-quality oxide with better electrical properties.",
-  "source": "GATE EC 2013"
+  "source": "GATE EC 2013",
+  "question_hi": "IC प्रौद्योगिकी में, शुष्क ऑक्सीकरण (शुष्क ऑक्सीजन का उपयोग) आर्द्र ऑक्सीकरण (भाप या जलवाष्प का उपयोग) की तुलना में उत्पन्न करता है",
+  "options_hi": [
+   "अधिक वृद्धि दर के साथ उत्कृष्ट गुणवत्ता का ऑक्साइड",
+   "अधिक वृद्धि दर के साथ निम्न गुणवत्ता का ऑक्साइड",
+   "कम वृद्धि दर के साथ निम्न गुणवत्ता का ऑक्साइड",
+   "कम वृद्धि दर के साथ उत्कृष्ट गुणवत्ता का ऑक्साइड"
+  ],
+  "solution_hi": "शुष्क ऑक्सीकरण ऑक्साइड को अधिक धीरे बढ़ाता है, परंतु सघन, उच्च-गुणवत्ता वाला ऑक्साइड देता है जिसके विद्युत गुण बेहतर होते हैं।"
  },
  {
   "exam": "GATE-EC",
@@ -105,7 +145,15 @@
   "answer": 2,
   "difficulty": 2,
   "solution": "Using sin(theta) approx theta - theta^3/6, the fractional error is about theta^2/6 with theta in radians. Setting this near 0.10 gives theta about 0.77 rad, closest to the 50 degree option as per the official key.",
-  "source": "GATE EC 2013"
+  "source": "GATE EC 2013",
+  "question_hi": "theta का अधिकतम मान (degrees में) जिस तक सन्निकटन sin(theta) approx theta 10% त्रुटि के भीतर मान्य रहता है",
+  "options_hi": [
+   "10",
+   "18",
+   "50",
+   "90"
+  ],
+  "solution_hi": "sin(theta) approx theta - theta^3/6 का उपयोग करने पर भिन्नात्मक त्रुटि लगभग theta^2/6 होती है, जहाँ theta radians में है। इसे 0.10 के निकट रखने से theta लगभग 0.77 rad मिलता है, जो आधिकारिक कुंजी के अनुसार 50 degree विकल्प के सबसे निकट है।"
  },
  {
   "exam": "GATE-EC",
@@ -123,7 +171,15 @@
   "answer": 3,
   "difficulty": 1,
   "solution": "Divergence is d(x)/dx + d(y)/dy + d(z)/dz = 1+1+1 = 3.",
-  "source": "GATE EC 2013"
+  "source": "GATE EC 2013",
+  "question_hi": "सदिश क्षेत्र A = x a_x + y a_y + z a_z का अपसरण है",
+  "options_hi": [
+   "0",
+   "1/3",
+   "1",
+   "3"
+  ],
+  "solution_hi": "अपसरण d(x)/dx + d(y)/dy + d(z)/dz = 1+1+1 = 3 है।"
  },
  {
   "exam": "GATE-EC",
@@ -141,7 +197,15 @@
   "answer": 2,
   "difficulty": 2,
   "solution": "The step response of h(t)=t u(t) is (t^2/2) u(t). Delaying the input step by 1 s delays the whole output by 1 s, giving ((t-1)^2/2) u(t-1).",
-  "source": "GATE EC 2013"
+  "source": "GATE EC 2013",
+  "question_hi": "एक निकाय की आवेग अनुक्रिया h(t) = t u(t) है। इनपुट u(t-1) के लिए आउटपुट है",
+  "options_hi": [
+   "(t^2/2) u(t)",
+   "t(t-1)/2 u(t-1)",
+   "((t-1)^2/2) u(t-1)",
+   "((t^2-1)/2) u(t-1)"
+  ],
+  "solution_hi": "h(t)=t u(t) की सोपान अनुक्रिया (t^2/2) u(t) है। इनपुट सोपान को 1 s विलंबित करने से पूरा आउटपुट 1 s विलंबित हो जाता है, जिससे ((t-1)^2/2) u(t-1) मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -159,7 +223,15 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "Gain falls 40 dB over one decade, so there are two poles at the origin: G(s)=K/s^2. At omega=1, 20 log K = 32 dB gives K approx 39.8.",
-  "source": "GATE EC 2013"
+  "source": "GATE EC 2013",
+  "question_hi": "G(s) के Bode परिमाण आलेख में 1 rad/s पर लाभ 32 dB और 10 rad/s पर -8 dB है, इन आवृत्तियों के बीच सीधी-रेखा ढाल है, और सभी omega के लिए कला ऋणात्मक है। तब G(s) है",
+  "options_hi": [
+   "39.8/s",
+   "39.8/s^2",
+   "32/s",
+   "32/s^2"
+  ],
+  "solution_hi": "लाभ एक दशक में 40 dB गिरता है, इसलिए मूलबिंदु पर दो ध्रुव हैं: G(s)=K/s^2। omega=1 पर 20 log K = 32 dB से K approx 39.8 मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -177,7 +249,15 @@
   "answer": 1,
   "difficulty": 1,
   "solution": "Each star resistor is a product of two delta resistors divided by their sum. Scaling every delta resistor by k gives k^2 in the numerator and k in the denominator, i.e. an overall factor k.",
-  "source": "GATE EC 2013"
+  "source": "GATE EC 2013",
+  "question_hi": "प्रतिरोधकों के delta संयोजन और उसके तुल्य star संयोजन पर विचार कीजिए। यदि delta संयोजन के सभी अवयवों को गुणक k, k > 0 से मापा जाए, तो संगत star तुल्य के अवयव किस गुणक से मापे जाएँगे?",
+  "options_hi": [
+   "k^2",
+   "k",
+   "1/k",
+   "sqrt(k)"
+  ],
+  "solution_hi": "प्रत्येक star प्रतिरोधक दो delta प्रतिरोधकों का गुणनफल भाग उनका योग होता है। प्रत्येक delta प्रतिरोधक को k से मापने पर अंश में k^2 और हर में k आता है, अर्थात् समग्र गुणक k।"
  },
  {
   "exam": "GATE-EC",
@@ -195,7 +275,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "The loop adds 5+4+3+2+1 = 15 to the initial A=5, giving 20 decimal = 14H. Adding 03H gives 17H.",
-  "source": "GATE EC 2013"
+  "source": "GATE EC 2013",
+  "question_hi": "8085 microprocessor के लिए निम्न प्रोग्राम निष्पादित होता है: MVI A, 05H; MVI B, 05H; PTR: ADD B; DCR B; JNZ PTR; ADI 03H; HLT. प्रोग्राम के अंत में accumulator में होता है",
+  "options_hi": [
+   "17H",
+   "20H",
+   "23H",
+   "05H"
+  ],
+  "solution_hi": "Loop प्रारंभिक A=5 में 5+4+3+2+1 = 15 जोड़ता है, जिससे 20 decimal = 14H मिलता है। 03H जोड़ने से 17H मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -213,7 +301,15 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "32-QAM carries log2(32)=5 bits per symbol, so the symbol rate is R/5 ksymbols/s. Minimum ISI-free (Nyquist) bandwidth is half the symbol rate, R/10 kHz.",
-  "source": "GATE EC 2013"
+  "source": "GATE EC 2013",
+  "question_hi": "एक डिजिटल संचार निकाय की bit दर R kbits/s है। प्रयुक्त modulation 32-QAM है। ISI-मुक्त संचरण के लिए आवश्यक न्यूनतम बैंडविड्थ है",
+  "options_hi": [
+   "R/10 Hz",
+   "R/10 kHz",
+   "R/5 Hz",
+   "R/5 kHz"
+  ],
+  "solution_hi": "32-QAM प्रति प्रतीक log2(32)=5 bits वहन करता है, इसलिए प्रतीक दर R/5 ksymbols/s है। न्यूनतम ISI-मुक्त (Nyquist) बैंडविड्थ प्रतीक दर की आधी, R/10 kHz है।"
  },
  {
   "exam": "GATE-EC",
@@ -231,7 +327,15 @@
   "answer": 0,
   "difficulty": 1,
   "solution": "The component frequencies are 100, 300 and 500 rad/s. Their greatest common divisor is 100 rad/s, the fundamental frequency.",
-  "source": "GATE EC 2013"
+  "source": "GATE EC 2013",
+  "question_hi": "आवर्ती संकेत v(t) = 30 sin(100t) + 10 cos(300t) + 6 sin(500t + pi/4) के लिए मूल आवृत्ति rad/s में है",
+  "options_hi": [
+   "100",
+   "300",
+   "500",
+   "1500"
+  ],
+  "solution_hi": "घटक आवृत्तियाँ 100, 300 और 500 rad/s हैं। उनका महत्तम समापवर्तक 100 rad/s है, जो मूल आवृत्ति है।"
  },
  {
   "exam": "GATE-EC",
@@ -249,7 +353,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "Series mixing at the input raises input impedance, while shunt (voltage) sampling at the output lowers output impedance. Both effects strengthen with larger loop gain.",
-  "source": "GATE EC 2013"
+  "source": "GATE EC 2013",
+  "question_hi": "वोल्टता-वोल्टता (series-shunt) feedback प्रवर्धक में, यदि loop लाभ k बढ़ाया जाए तो कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "इनपुट प्रतिबाधा बढ़ती है और आउटपुट प्रतिबाधा घटती है।",
+   "इनपुट प्रतिबाधा बढ़ती है और आउटपुट प्रतिबाधा भी बढ़ती है।",
+   "इनपुट प्रतिबाधा घटती है और आउटपुट प्रतिबाधा भी घटती है।",
+   "इनपुट प्रतिबाधा घटती है और आउटपुट प्रतिबाधा बढ़ती है।"
+  ],
+  "solution_hi": "इनपुट पर series मिश्रण इनपुट प्रतिबाधा बढ़ाता है, जबकि आउटपुट पर shunt (वोल्टता) प्रतिचयन आउटपुट प्रतिबाधा घटाता है। अधिक loop लाभ से दोनों प्रभाव मज़बूत होते हैं।"
  },
  {
   "exam": "GATE-EC",
@@ -267,7 +379,15 @@
   "answer": 0,
   "difficulty": 1,
   "solution": "Sampling must exceed twice the highest frequency, i.e. be above 10 kHz. Only 5 kHz violates this.",
-  "source": "GATE EC 2013"
+  "source": "GATE EC 2013",
+  "question_hi": "अधिकतम आवृत्ति 5 kHz वाले बैंड-सीमित संकेत का प्रतिचयन करना है। प्रतिचयन प्रमेय के अनुसार, वह प्रतिचयन आवृत्ति जो मान्य नहीं है",
+  "options_hi": [
+   "5 kHz",
+   "12 kHz",
+   "15 kHz",
+   "20 kHz"
+  ],
+  "solution_hi": "प्रतिचयन उच्चतम आवृत्ति के दुगुने से अधिक होना चाहिए, अर्थात् 10 kHz से ऊपर। केवल 5 kHz इसका उल्लंघन करता है।"
  },
  {
   "exam": "GATE-EC",
@@ -285,7 +405,15 @@
   "answer": 3,
   "difficulty": 1,
   "solution": "Channel length modulation makes drain current increase with Vds in saturation, so the incremental output resistance ro = 1/(lambda Id) becomes finite and smaller.",
-  "source": "GATE EC 2013"
+  "source": "GATE EC 2013",
+  "question_hi": "संतृप्ति क्षेत्र में कार्यरत MOSFET में channel length modulation प्रभाव कारण बनता है",
+  "options_hi": [
+   "gate-source धारिता में वृद्धि का",
+   "transconductance में कमी का",
+   "unity-gain cutoff आवृत्ति में कमी का",
+   "आउटपुट प्रतिरोध में कमी का"
+  ],
+  "solution_hi": "Channel length modulation से संतृप्ति में drain धारा Vds के साथ बढ़ती है, इसलिए वृद्धिशील आउटपुट प्रतिरोध ro = 1/(lambda Id) परिमित और छोटा हो जाता है।"
  },
  {
   "exam": "GATE-EC",
@@ -303,7 +431,15 @@
   "answer": 2,
   "difficulty": 1,
   "solution": "Stability of a causal continuous-time system needs poles in the left half-plane; there is no unit-circle condition as in discrete time. Zeros are unrestricted.",
-  "source": "GATE EC 2013"
+  "source": "GATE EC 2013",
+  "question_hi": "सतत-समय कारणात्मक और स्थायी LTI निकाय के लिए निम्न में से कौन-सा कथन सत्य नहीं है?",
+  "options_hi": [
+   "निकाय के सभी ध्रुव j-omega अक्ष के बाईं ओर होने चाहिए।",
+   "निकाय के शून्य s-तल में कहीं भी हो सकते हैं।",
+   "सभी ध्रुव |s| = 1 के भीतर होने चाहिए।",
+   "अभिलाक्षणिक समीकरण के सभी मूल j-omega अक्ष के बाईं ओर स्थित होने चाहिए।"
+  ],
+  "solution_hi": "कारणात्मक सतत-समय निकाय के स्थायित्व के लिए ध्रुव बाएँ अर्ध-तल में चाहिए; विविक्त समय की तरह इकाई-वृत्त की शर्त नहीं होती। शून्यों पर कोई प्रतिबंध नहीं है।"
  },
  {
   "exam": "GATE-EC",
@@ -321,7 +457,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "The determinant is 3(60-49) - 5(25-14) + 2(35-24) = 0, so 0 is an eigenvalue. The matrix is positive semidefinite, hence 0 is the minimum eigenvalue.",
-  "source": "GATE EC 2013"
+  "source": "GATE EC 2013",
+  "question_hi": "आव्यूह [[3, 5, 2], [5, 12, 7], [2, 7, 5]] का न्यूनतम आइगेनमान है",
+  "options_hi": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "solution_hi": "सारणिक 3(60-49) - 5(25-14) + 2(35-24) = 0 है, इसलिए 0 एक आइगेनमान है। आव्यूह धनात्मक अर्ध-निश्चित है, अतः 0 न्यूनतम आइगेनमान है।"
  },
  {
   "exam": "GATE-EC",
@@ -339,7 +483,15 @@
   "answer": 3,
   "difficulty": 2,
   "solution": "f(0) = -a0 < 0 while f(x) tends to +infinity at both ends (even degree, positive leading coefficient). By continuity there is a root on each side of zero.",
-  "source": "GATE EC 2013"
+  "source": "GATE EC 2013",
+  "question_hi": "बहुपद f(x) = a4 x^4 + a3 x^3 + a2 x^2 + a1 x - a0, जिसके सभी गुणांक a0..a4 धनात्मक हैं, के हैं",
+  "options_hi": [
+   "कोई वास्तविक मूल नहीं",
+   "कोई ऋणात्मक वास्तविक मूल नहीं",
+   "विषम संख्या में वास्तविक मूल",
+   "कम से कम एक धनात्मक और एक ऋणात्मक वास्तविक मूल"
+  ],
+  "solution_hi": "f(0) = -a0 < 0 है, जबकि दोनों सिरों पर f(x) +infinity की ओर जाता है (सम घात, धनात्मक अग्रग गुणांक)। सातत्य से शून्य के प्रत्येक पक्ष में एक मूल है।"
  },
  {
   "exam": "GATE-EC",
@@ -357,7 +509,15 @@
   "answer": 2,
   "difficulty": 2,
   "solution": "For a load constrained to be purely resistive, power is maximised when RL equals the magnitude of the source impedance, sqrt(4^2+3^2) = 5 ohm.",
-  "source": "GATE EC 2013"
+  "source": "GATE EC 2013",
+  "question_hi": "स्रोत vs(t) = V cos(100 pi t) की आंतरिक प्रतिबाधा (4 + j3) ohm है। यदि इस स्रोत से जुड़े विशुद्ध प्रतिरोधी भार को स्रोत से अधिकतम शक्ति निकालनी हो, तो ohm में उसका मान होना चाहिए",
+  "options_hi": [
+   "3",
+   "4",
+   "5",
+   "7"
+  ],
+  "solution_hi": "विशुद्ध प्रतिरोधी होने के लिए बाध्य भार के लिए शक्ति तब अधिकतम होती है जब RL स्रोत प्रतिबाधा के परिमाण, sqrt(4^2+3^2) = 5 ohm, के बराबर हो।"
  },
  {
   "exam": "GATE-EC",
@@ -375,7 +535,15 @@
   "answer": 0,
   "difficulty": 1,
   "solution": "Return loss = -20 log|Gamma| = 20 dB gives |Gamma| = 0.1. Then VSWR = (1+0.1)/(1-0.1) = 1.22.",
-  "source": "GATE EC 2013"
+  "source": "GATE EC 2013",
+  "question_hi": "किसी युक्ति की return loss 20 dB पाई जाती है। वोल्टता स्थायी तरंग अनुपात (VSWR) और परावर्तन गुणांक का परिमाण क्रमशः हैं",
+  "options_hi": [
+   "1.22 और 0.1",
+   "0.81 और 0.1",
+   "-1.22 और 0.1",
+   "2.44 और 0.2"
+  ],
+  "solution_hi": "Return loss = -20 log|Gamma| = 20 dB से |Gamma| = 0.1 मिलता है। तब VSWR = (1+0.1)/(1-0.1) = 1.22।"
  },
  {
   "exam": "GATE-EC",
@@ -393,7 +561,15 @@
   "answer": 3,
   "difficulty": 2,
   "solution": "A matched filter has H(f) = G*(f) (up to delay), so output spectrum is |G(f)|^2. Since G(f) = e^(-pi f^2), the output transform is e^(-2 pi f^2).",
-  "source": "GATE EC 2013"
+  "source": "GATE EC 2013",
+  "question_hi": "मान लीजिए g(t) = e^(-pi t^2), और h(t) g(t) से matched फ़िल्टर है। यदि g(t) को h(t) के इनपुट के रूप में लगाया जाए, तो आउटपुट का Fourier रूपांतर है",
+  "options_hi": [
+   "e^(-pi f^2)",
+   "e^(-pi f^2/2)",
+   "e^(-pi |f|)",
+   "e^(-2 pi f^2)"
+  ],
+  "solution_hi": "Matched फ़िल्टर का H(f) = G*(f) होता है (विलंब तक), इसलिए आउटपुट स्पेक्ट्रम |G(f)|^2 है। चूँकि G(f) = e^(-pi f^2), आउटपुट रूपांतर e^(-2 pi f^2) है।"
  },
  {
   "exam": "GATE-EC",
@@ -411,7 +587,15 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "3V - 2U is zero-mean Gaussian, so it is equally likely to be positive or negative. Hence P(3V >= 2U) = 1/2.",
-  "source": "GATE EC 2013"
+  "source": "GATE EC 2013",
+  "question_hi": "मान लीजिए U और V क्रमशः प्रसरण 1/4 और 1/9 वाले दो स्वतंत्र शून्य-माध्य Gaussian यादृच्छिक चर हैं। प्रायिकता P(3V >= 2U) है",
+  "options_hi": [
+   "4/9",
+   "1/2",
+   "2/3",
+   "5/9"
+  ],
+  "solution_hi": "3V - 2U शून्य-माध्य Gaussian है, इसलिए इसके धनात्मक या ऋणात्मक होने की संभावना बराबर है। अतः P(3V >= 2U) = 1/2।"
  },
  {
   "exam": "GATE-EC",
@@ -429,7 +613,15 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "The matrix is I + J where J is the all-ones matrix. Its eigenvalues are 5 (for the all-ones vector) and 1 (multiplicity 3), so the determinant is 5.",
-  "source": "GATE EC 2013"
+  "source": "GATE EC 2013",
+  "question_hi": "आव्यूह [[2,1,1,1],[1,2,1,1],[1,1,2,1],[1,1,1,2]] का सारणिक है",
+  "options_hi": [
+   "2",
+   "5",
+   "8",
+   "16"
+  ],
+  "solution_hi": "आव्यूह I + J है, जहाँ J सभी-एक आव्यूह है। इसके आइगेनमान 5 (सभी-एक सदिश के लिए) और 1 (बहुलता 3) हैं, इसलिए सारणिक 5 है।"
  },
  {
   "exam": "GATE-EC",
@@ -447,7 +639,15 @@
   "answer": 2,
   "difficulty": 2,
   "solution": "For each coil omega L_i = q_i R_i. In series, Q = omega(L1+L2)/(R1+R2) = (q1 R1 + q2 R2)/(R1 + R2).",
-  "source": "GATE EC 2013"
+  "source": "GATE EC 2013",
+  "question_hi": "दो चुंबकीय रूप से असंयुग्मित प्रेरणिक कुंडलियों के चुनी गई कार्य आवृत्ति पर Q गुणक q1 और q2 हैं। उनके संबंधित प्रतिरोध R1 और R2 हैं। श्रेणी में जोड़ने पर उसी कार्य आवृत्ति पर उनका प्रभावी Q गुणक है",
+  "options_hi": [
+   "q1 + q2",
+   "(1/q1) + (1/q2)",
+   "(q1 R1 + q2 R2)/(R1 + R2)",
+   "(q1 R2 + q2 R1)/(R1 + R2)"
+  ],
+  "solution_hi": "प्रत्येक कुंडली के लिए omega L_i = q_i R_i। श्रेणी में Q = omega(L1+L2)/(R1+R2) = (q1 R1 + q2 R2)/(R1 + R2)।"
  },
  {
   "exam": "GATE-EC",
@@ -465,7 +665,15 @@
   "answer": 1,
   "difficulty": 1,
   "solution": "Step response is the integral of h(t), i.e. u(t-1) + u(t-3). At t=2 only the first term has switched on, giving 1.",
-  "source": "GATE EC 2013"
+  "source": "GATE EC 2013",
+  "question_hi": "सतत-समय निकाय की आवेग अनुक्रिया h(t) = delta(t-1) + delta(t-3) है। t = 2 पर सोपान अनुक्रिया का मान है",
+  "options_hi": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "solution_hi": "सोपान अनुक्रिया h(t) का समाकल है, अर्थात् u(t-1) + u(t-3)। t=2 पर केवल पहला पद चालू हुआ है, जिससे 1 मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -483,7 +691,15 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "X(s) = (1 - e^(-2s))/s for the unit pulse, and the transfer function is 1/((s+2)(s+3)). Multiplying gives Y(s) = (1 - e^(-2s))/(s(s+2)(s+3)).",
-  "source": "GATE EC 2013"
+  "source": "GATE EC 2013",
+  "question_hi": "एक निकाय d^2y/dt^2 + 5 dy/dt + 6y(t) = x(t) द्वारा वर्णित है, जहाँ x(t) = 1 जब 0 < t < 2 और अन्यथा 0 है। y(0)=0 और t=0 पर dy/dt=0 के साथ, y(t) का Laplace रूपांतर है",
+  "options_hi": [
+   "e^(-2s) / (s (s+2)(s+3))",
+   "(1 - e^(-2s)) / (s (s+2)(s+3))",
+   "e^(-2s) / ((s+2)(s+3))",
+   "(1 - e^(-2s)) / ((s+2)(s+3))"
+  ],
+  "solution_hi": "इकाई स्पंद के लिए X(s) = (1 - e^(-2s))/s है, और स्थानांतरण फलन 1/((s+2)(s+3)) है। गुणा करने से Y(s) = (1 - e^(-2s))/(s(s+2)(s+3)) मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -501,7 +717,15 @@
   "answer": 3,
   "difficulty": 1,
   "solution": "By linearity, scaling both the initial condition and the forcing by the same factor -2 scales the entire solution by -2.",
-  "source": "GATE EC 2013"
+  "source": "GATE EC 2013",
+  "question_hi": "रैखिक अचर-गुणांक प्रथम-कोटि ODE द्वारा वर्णित निकाय का t > 0 के लिए बलन x(t) और प्रारंभिक शर्त y(0) के साथ यथार्थ हल y(t) है। हल को -2y(t) बनाने के लिए हमें चाहिए",
+  "options_hi": [
+   "प्रारंभिक शर्त को -y(0) और बलन फलन को 2x(t) करना",
+   "प्रारंभिक शर्त को 2y(0) और बलन फलन को -x(t) करना",
+   "प्रारंभिक शर्त को j sqrt(2) y(0) और बलन फलन को j sqrt(2) x(t) करना",
+   "प्रारंभिक शर्त को -2y(0) और बलन फलन को -2x(t) करना"
+  ],
+  "solution_hi": "रैखिकता से, प्रारंभिक शर्त और बलन दोनों को एक ही गुणक -2 से मापने पर पूरा हल -2 से मापा जाता है।"
  },
  {
   "exam": "GATE-EC",
@@ -519,7 +743,15 @@
   "answer": 3,
   "difficulty": 3,
   "solution": "G(x) = P(2V <= x) = F(x/2). For x > 0, x/2 < x so G(x) <= F(x); for x < 0 the inequality reverses. In both cases (F(x)-G(x)) has the sign of x.",
-  "source": "GATE EC 2013"
+  "source": "GATE EC 2013",
+  "question_hi": "दो सर्वसम वितरित शून्य-माध्य यादृच्छिक चरों U और V पर विचार कीजिए। मान लीजिए U और 2V के CDF क्रमशः F(x) और G(x) हैं। तब x के सभी मानों के लिए",
+  "options_hi": [
+   "F(x) - G(x) <= 0",
+   "F(x) - G(x) >= 0",
+   "(F(x) - G(x)) * x <= 0",
+   "(F(x) - G(x)) * x >= 0"
+  ],
+  "solution_hi": "G(x) = P(2V <= x) = F(x/2)। x > 0 के लिए x/2 < x, इसलिए G(x) <= F(x); x < 0 के लिए असमानता उलट जाती है। दोनों स्थितियों में (F(x)-G(x)) का चिह्न x का चिह्न होता है।"
  },
  {
   "exam": "GATE-EC",
@@ -537,7 +769,15 @@
   "answer": 2,
   "difficulty": 2,
   "solution": "U+V takes values -2, 0, 2 with probabilities 1/4, 1/2, 1/4. Entropy = -(1/4 log2 1/4 + 1/2 log2 1/2 + 1/4 log2 1/4) = 1.5 bits.",
-  "source": "GATE EC 2013"
+  "source": "GATE EC 2013",
+  "question_hi": "मान लीजिए U और V स्वतंत्र सर्वसम वितरित यादृच्छिक चर हैं जिनके लिए P(U=+1) = P(U=-1) = 1/2। bits में entropy H(U+V) है",
+  "options_hi": [
+   "3/4",
+   "1",
+   "3/2",
+   "log2(3)"
+  ],
+  "solution_hi": "U+V मान -2, 0, 2 प्रायिकताओं 1/4, 1/2, 1/4 के साथ लेता है। Entropy = -(1/4 log2 1/4 + 1/2 log2 1/2 + 1/4 log2 1/4) = 1.5 bits।"
  },
  {
   "exam": "GATE-EC",
@@ -555,7 +795,15 @@
   "answer": 3,
   "difficulty": 1,
   "solution": "Transpose properties hold for all matrices, but matrix multiplication is not commutative in general, so MN = NM need not hold.",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "समान विमा वाले आव्यूहों M, N और अदिश c के लिए, इनमें से कौन-सा गुण सदैव लागू नहीं होता?",
+  "options_hi": [
+   "(M^T)^T = M",
+   "(cM)^T = c(M^T)",
+   "(M+N)^T = M^T + N^T",
+   "MN = NM"
+  ],
+  "solution_hi": "परिवर्त के गुण सभी आव्यूहों के लिए लागू होते हैं, परंतु आव्यूह गुणन सामान्यतः क्रमविनिमेय नहीं होता, इसलिए MN = NM आवश्यक नहीं है।"
  },
  {
   "exam": "GATE-EC",
@@ -568,7 +816,10 @@
   "answer": 0.667,
   "difficulty": 2,
   "solution": "Take 2 families of each type scaled: children from two-child families are 2 out of every 3 children in total. So the probability is 2/3 = 0.667.",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "एक आवासीय सोसायटी में आधे परिवारों में प्रति परिवार एक बच्चा है, जबकि शेष आधे में प्रति परिवार दो बच्चे हैं। यादृच्छिक रूप से चुने गए बच्चे का कोई भाई-बहन होने की प्रायिकता _____ है।",
+  "options_hi": [],
+  "solution_hi": "प्रत्येक प्रकार के 2 परिवार लीजिए: दो-बच्चों वाले परिवारों के बच्चे कुल हर 3 बच्चों में से 2 हैं। इसलिए प्रायिकता 2/3 = 0.667 है।"
  },
  {
   "exam": "GATE-EC",
@@ -586,7 +837,15 @@
   "answer": 2,
   "difficulty": 2,
   "solution": "Only the pole z = -2j lies inside |z|=3. Its residue is (-4 + 2j + 4j) = -4 + 6j, so the integral is 2 pi j (-4+6j) = -4 pi (3+2j).",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "C, z-तल में |z| = 3 द्वारा दिया गया बंद पथ है। C पर (z^2 - z + 4j)/(z + 2j) dz के समाकल का मान है",
+  "options_hi": [
+   "-4 pi (1 + 2j)",
+   "4 pi (3 - 2j)",
+   "-4 pi (3 + 2j)",
+   "4 pi (1 - 2j)"
+  ],
+  "solution_hi": "केवल ध्रुव z = -2j, |z|=3 के भीतर है। उसका अवशेष (-4 + 2j + 4j) = -4 + 6j है, इसलिए समाकल 2 pi j (-4+6j) = -4 pi (3+2j) है।"
  },
  {
   "exam": "GATE-EC",
@@ -599,7 +858,10 @@
   "answer": 1,
   "difficulty": 1,
   "solution": "If lambda is an eigenvalue, lambda^2 = 1 from A^2 = I. The positive value is 1.",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "एक वास्तविक 4x4 आव्यूह A, A^2 = I को संतुष्ट करता है, जहाँ I 4x4 तत्समक आव्यूह है। A का धनात्मक आइगेनमान _____ है।",
+  "options_hi": [],
+  "solution_hi": "यदि lambda एक आइगेनमान है, तो A^2 = I से lambda^2 = 1। धनात्मक मान 1 है।"
  },
  {
   "exam": "GATE-EC",
@@ -612,7 +874,10 @@
   "answer": 0.333,
   "difficulty": 1,
   "solution": "By symmetry each of the three variables is equally likely to be the largest, and ties have probability zero. So the probability is 1/3.",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "मान लीजिए X1, X2 और X3 [0,1] पर uniform स्वतंत्र सर्वसम वितरित यादृच्छिक चर हैं। प्रायिकता P(X1 सबसे बड़ा है) _____ है।",
+  "options_hi": [],
+  "solution_hi": "सममिति से तीनों चरों में से प्रत्येक के सबसे बड़ा होने की संभावना बराबर है, और बराबरी की प्रायिकता शून्य है। इसलिए प्रायिकता 1/3 है।"
  },
  {
   "exam": "GATE-EC",
@@ -630,7 +895,15 @@
   "answer": 2,
   "difficulty": 1,
   "solution": "Maximum average power transfer needs the load impedance to be the complex conjugate of the source impedance.",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "विद्युत नेटवर्क के दो cascade किए गए खंडों के बीच अधिकतम शक्ति स्थानांतरण के लिए, पहले खंड की आउटपुट प्रतिबाधा Z1 और दूसरे खंड की इनपुट प्रतिबाधा Z2 के बीच संबंध है",
+  "options_hi": [
+   "Z2 = Z1",
+   "Z2 = -Z1",
+   "Z2 = Z1 का संयुग्मी",
+   "Z2 = -Z1 का संयुग्मी"
+  ],
+  "solution_hi": "अधिकतम औसत शक्ति स्थानांतरण के लिए भार प्रतिबाधा स्रोत प्रतिबाधा की सम्मिश्र संयुग्मी होनी चाहिए।"
  },
  {
   "exam": "GATE-EC",
@@ -643,7 +916,10 @@
   "answer": 8,
   "difficulty": 1,
   "solution": "Photocurrent = responsivity x optical power = 0.8 x 10 microW = 8 microA.",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "जब photodiode पर आपतित प्रकाशीय शक्ति 10 microW है और responsivity 0.8 A/W है, तो उत्पन्न photocurrent (microA में) _____ है।",
+  "options_hi": [],
+  "solution_hi": "Photocurrent = responsivity x प्रकाशीय शक्ति = 0.8 x 10 microW = 8 microA।"
  },
  {
   "exam": "GATE-EC",
@@ -661,7 +937,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "Positive oxide charge attracts electrons to the channel, so less gate voltage is needed to invert it. The threshold voltage decreases.",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "यदि n-channel enhancement प्रकार MOSFET के gate oxide में स्थिर धनात्मक आवेश उपस्थित हों, तो इससे होगा",
+  "options_hi": [
+   "threshold वोल्टता में कमी",
+   "channel length modulation",
+   "substrate leakage धारा में वृद्धि",
+   "accumulation धारिता में वृद्धि"
+  ],
+  "solution_hi": "धनात्मक oxide आवेश channel की ओर इलेक्ट्रॉनों को आकर्षित करता है, इसलिए उसे व्युत्क्रमित करने के लिए कम gate वोल्टता चाहिए। Threshold वोल्टता घटती है।"
  },
  {
   "exam": "GATE-EC",
@@ -679,7 +963,15 @@
   "answer": 1,
   "difficulty": 1,
   "solution": "A current buffer should accept current easily (low input impedance) and deliver it like a current source (high output impedance).",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "एक अच्छे धारा buffer में होता है",
+  "options_hi": [
+   "निम्न इनपुट प्रतिबाधा और निम्न आउटपुट प्रतिबाधा",
+   "निम्न इनपुट प्रतिबाधा और उच्च आउटपुट प्रतिबाधा",
+   "उच्च इनपुट प्रतिबाधा और निम्न आउटपुट प्रतिबाधा",
+   "उच्च इनपुट प्रतिबाधा और उच्च आउटपुट प्रतिबाधा"
+  ],
+  "solution_hi": "धारा buffer को धारा आसानी से स्वीकार करनी चाहिए (निम्न इनपुट प्रतिबाधा) और उसे धारा स्रोत की तरह देना चाहिए (उच्च आउटपुट प्रतिबाधा)।"
  },
  {
   "exam": "GATE-EC",
@@ -697,7 +989,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "(X+Y)(X+Y') = X. The second term is (X' )' (X Y')' = X (X' + Y) = XY, which is absorbed by X. The result is X.",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "Boolean व्यंजक (X+Y)(X+Y') + ((X Y' + X')') सरल होकर होता है",
+  "options_hi": [
+   "X",
+   "Y",
+   "XY",
+   "X+Y"
+  ],
+  "solution_hi": "(X+Y)(X+Y') = X। दूसरा पद (X' )' (X Y')' = X (X' + Y) = XY है, जो X द्वारा अवशोषित हो जाता है। परिणाम X है।"
  },
  {
   "exam": "GATE-EC",
@@ -715,7 +1015,15 @@
   "answer": 3,
   "difficulty": 2,
   "solution": "Periodicity needs pi^2/(2 pi) = pi/2 to be a rational number. It is irrational, so x[n] is not periodic.",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "विविक्त-समय संकेत x[n] = sin(pi^2 n), जहाँ n पूर्णांक है",
+  "options_hi": [
+   "pi आवर्तकाल के साथ आवर्ती है",
+   "pi^2 आवर्तकाल के साथ आवर्ती है",
+   "pi/2 आवर्तकाल के साथ आवर्ती है",
+   "आवर्ती नहीं है"
+  ],
+  "solution_hi": "आवर्तिता के लिए pi^2/(2 pi) = pi/2 का परिमेय संख्या होना आवश्यक है। यह अपरिमेय है, इसलिए x[n] आवर्ती नहीं है।"
  },
  {
   "exam": "GATE-EC",
@@ -728,7 +1036,10 @@
   "answer": 3,
   "difficulty": 2,
   "solution": "Multiplication in time convolves spectra, so z(t) is band-limited to 500+1000 = 1500 Hz. Nyquist rate is twice this, 3 kHz.",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "दो वास्तविक-मान संकेतों पर विचार कीजिए, x(t) [-500 Hz, 500 Hz] तक बैंड-सीमित और y(t) [-1 kHz, 1 kHz] तक बैंड-सीमित। z(t) = x(t) y(t) के लिए Nyquist प्रतिचयन आवृत्ति (kHz में) _____ है।",
+  "options_hi": [],
+  "solution_hi": "समय में गुणन स्पेक्ट्रमों का convolution करता है, इसलिए z(t) 500+1000 = 1500 Hz तक बैंड-सीमित है। Nyquist दर इसकी दुगुनी, 3 kHz है।"
  },
  {
   "exam": "GATE-EC",
@@ -741,7 +1052,10 @@
   "answer": 45,
   "difficulty": 1,
   "solution": "For DC input, output = input x integral of h(t) = 5 x (3x3) = 45.",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "एक सतत LTI फ़िल्टर की आवेग अनुक्रिया h(t) = 3 जब 0 <= t <= 3 और अन्यथा 0 है। जब मान 5 का अचर इनपुट लगाया जाता है, तो स्थायी-अवस्था आउटपुट _____ है।",
+  "options_hi": [],
+  "solution_hi": "DC इनपुट के लिए आउटपुट = इनपुट x h(t) का समाकल = 5 x (3x3) = 45।"
  },
  {
   "exam": "GATE-EC",
@@ -754,7 +1068,10 @@
   "answer": 2.25,
   "difficulty": 2,
   "solution": "Closed-loop characteristic equation is s^2 + s + (K-2) = 0. Equal roots need discriminant 1 - 4(K-2) = 0, giving K = 2.25.",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "इकाई ऋणात्मक feedback निकाय का अग्र पथ स्थानांतरण फलन G(s) = K/((s+2)(s-1)) है। K का वह मान जो बंद-loop निकाय के दोनों ध्रुवों को एक ही स्थान पर रखेगा, _____ है।",
+  "options_hi": [],
+  "solution_hi": "बंद-loop अभिलाक्षणिक समीकरण s^2 + s + (K-2) = 0 है। बराबर मूलों के लिए विविक्तकर 1 - 4(K-2) = 0 चाहिए, जिससे K = 2.25 मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -767,7 +1084,10 @@
   "answer": 8,
   "difficulty": 1,
   "solution": "An N-dimensional chip space contains at most N mutually orthogonal sequences, so 8 users can be supported.",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "N = 8 chips वाले code-division multiple access (CDMA) निकाय में, परस्पर लंबकोणीय signature अनुक्रम दिए जा सकने वाले उपयोगकर्ताओं की अधिकतम संख्या _____ है।",
+  "options_hi": [],
+  "solution_hi": "N-विमीय chip समष्टि में अधिकतम N परस्पर लंबकोणीय अनुक्रम होते हैं, इसलिए 8 उपयोगकर्ताओं का समर्थन हो सकता है।"
  },
  {
   "exam": "GATE-EC",
@@ -780,7 +1100,10 @@
   "answer": 0,
   "difficulty": 1,
   "solution": "BSC capacity is 1 - H(p). With p = 0.5, H(p) = 1, so capacity is 0: the output carries no information about the input.",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "Cross-over प्रायिकता 0.5 वाले Binary Symmetric Channel (BSC) की धारिता _____ bits प्रति channel उपयोग है।",
+  "options_hi": [],
+  "solution_hi": "BSC धारिता 1 - H(p) है। p = 0.5 के साथ H(p) = 1, इसलिए धारिता 0 है: आउटपुट इनपुट के बारे में कोई सूचना नहीं देता।"
  },
  {
   "exam": "GATE-EC",
@@ -798,7 +1121,15 @@
   "answer": 1,
   "difficulty": 3,
   "solution": "A short circuit has reflection coefficient -1 at port 2. Input reflection = S11 + S12 S21 (-1)/(1 + S22), which simplifies to the second option.",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "एक two-port नेटवर्क का scattering आव्यूह [[S11, S12],[S21, S22]] है। यदि port 2 लघुपथित हो, तो परिणामी one-port नेटवर्क के port 1 पर परावर्तन गुणांक है",
+  "options_hi": [
+   "(S11 - S11 S22 + S12 S21)/(1 + S22)",
+   "(S11 + S11 S22 - S12 S21)/(1 + S22)",
+   "(S11 + S11 S22 + S12 S21)/(1 - S22)",
+   "(S11 - S11 S22 + S12 S21)/(1 - S22)"
+  ],
+  "solution_hi": "लघुपथ का port 2 पर परावर्तन गुणांक -1 होता है। इनपुट परावर्तन = S11 + S12 S21 (-1)/(1 + S22), जो सरल होकर दूसरा विकल्प होता है।"
  },
  {
   "exam": "GATE-EC",
@@ -816,7 +1147,15 @@
   "answer": 2,
   "difficulty": 2,
   "solution": "By images, a charge -q sits at distance d behind the plate, i.e. 2d from +q. Attractive force = q^2/(4 pi epsilon (2d)^2) = q^2/(16 pi epsilon d^2) towards the plate.",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "परावैद्युतांक epsilon वाले माध्यम में अनंत भू-संपर्कित धातु प्लेट की सतह से दूरी d पर रखे बिंदु आवेश +q पर बल है",
+  "options_hi": [
+   "0",
+   "q^2/(16 pi epsilon d^2) प्लेट से दूर",
+   "q^2/(16 pi epsilon d^2) प्लेट की ओर",
+   "q^2/(4 pi epsilon d^2) प्लेट की ओर"
+  ],
+  "solution_hi": "प्रतिबिंब विधि से आवेश -q प्लेट के पीछे दूरी d पर, अर्थात् +q से 2d पर स्थित होता है। आकर्षण बल = q^2/(4 pi epsilon (2d)^2) = q^2/(16 pi epsilon d^2) प्लेट की ओर।"
  },
  {
   "exam": "GATE-EC",
@@ -834,7 +1173,15 @@
   "answer": 0,
   "difficulty": 1,
   "solution": "3 sin x = 3x - x^3/2 + ... and 2 cos x = 2 - x^2 + ... . Adding gives 2 + 3x - x^2 - x^3/2 + ... .",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "x = 0 के परितः 3 sin(x) + 2 cos(x) का Taylor श्रेणी प्रसार है",
+  "options_hi": [
+   "2 + 3x - x^2 - x^3/2 + ...",
+   "2 - 3x - x^2 - x^3/2 + ...",
+   "2 + 3x + x^2 + x^3/2 + ...",
+   "2 - 3x - x^2 + x^3/2 + ..."
+  ],
+  "solution_hi": "3 sin x = 3x - x^3/2 + ... और 2 cos x = 2 - x^2 + ... । जोड़ने से 2 + 3x - x^2 - x^3/2 + ... मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -847,7 +1194,10 @@
   "answer": 864,
   "difficulty": 2,
   "solution": "Volume = integral from x=0 to 12 of integral from y=0 to x of (x+y) dy dx = integral of 3x^2/2 dx = (1/2)(12^3) = 864.",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "पृष्ठ z(x,y) = x + y के नीचे और x-y तल में 0 <= y <= x तथा 0 <= x <= 12 द्वारा परिभाषित त्रिभुज के ऊपर का आयतन _____ है।",
+  "options_hi": [],
+  "solution_hi": "आयतन = x=0 से 12 तक y=0 से x तक (x+y) dy dx का समाकल = 3x^2/2 dx का समाकल = (1/2)(12^3) = 864।"
  },
  {
   "exam": "GATE-EC",
@@ -860,7 +1210,10 @@
   "answer": 29.09,
   "difficulty": 2,
   "solution": "Sum of pairwise products = 100 + 110 + 110 = 320. Delta arms are 320/10, 320/10 and 320/11; the lowest is 320/11 = 29.09 ohm.",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "एक Y-नेटवर्क की दो भुजाओं में प्रत्येक में 10 ohm के प्रतिरोध हैं, जबकि तीसरी भुजा में 11 ohm का प्रतिरोध है। तुल्य delta नेटवर्क में तीन प्रतिरोधों में सबसे कम मान (ohm में) _____ है।",
+  "options_hi": [],
+  "solution_hi": "युग्म गुणनफलों का योग = 100 + 110 + 110 = 320। Delta भुजाएँ 320/10, 320/10 और 320/11 हैं; सबसे कम 320/11 = 29.09 ohm है।"
  },
  {
   "exam": "GATE-EC",
@@ -878,7 +1231,15 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "First load: 10 - j7.5 kVA (leading). Second: 8 + j6 kVA (lagging). Sum = 18 - j1.5 kVA.",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "230 V rms स्रोत समानांतर में दो भारों को आपूर्ति करता है। पहला 0.8 अग्रगामी शक्ति गुणक पर 10 kW लेता है और दूसरा 0.8 पश्चगामी शक्ति गुणक पर 10 kVA लेता है। स्रोत द्वारा दी गई सम्मिश्र शक्ति है",
+  "options_hi": [
+   "(18 + j1.5) kVA",
+   "(18 - j1.5) kVA",
+   "(20 + j1.5) kVA",
+   "(20 - j1.5) kVA"
+  ],
+  "solution_hi": "पहला भार: 10 - j7.5 kVA (अग्रगामी)। दूसरा: 8 + j6 kVA (पश्चगामी)। योग = 18 - j1.5 kVA।"
  },
  {
   "exam": "GATE-EC",
@@ -896,7 +1257,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "Equilibrium minority concentration np0 = ni^2/Na = 2.25e4 cm^-3. Forward bias multiplies it by e^(0.3/0.026) approx 1e5, giving about 2.3e9 cm^-3.",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "Silicon डायोड के p-पक्ष और n-पक्ष पर doping सांद्रताएँ 1e16 cm^-3 और 1e17 cm^-3 हैं। 0.3 V का अग्र अभिनति लगाया जाता है। 300 K पर ni = 1.5e10 cm^-3 और kT/q = 26 mV है। p-पक्ष पर अवक्षय क्षेत्र के किनारे पर इलेक्ट्रॉन सांद्रता है",
+  "options_hi": [
+   "2.3e9 cm^-3",
+   "1e16 cm^-3",
+   "1e17 cm^-3",
+   "2.25e6 cm^-3"
+  ],
+  "solution_hi": "साम्य अल्पसंख्यक सांद्रता np0 = ni^2/Na = 2.25e4 cm^-3। अग्र अभिनति इसे e^(0.3/0.026) approx 1e5 से गुणा करता है, जिससे लगभग 2.3e9 cm^-3 मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -914,7 +1283,15 @@
   "answer": 3,
   "difficulty": 3,
   "solution": "The y-terms combine to just y, and the function reduces to F = y + xz + x'z'. Each of these three prime implicants covers a minterm no other covers, so all are essential.",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "F(w,x,y,z) = w y + x y + w' x y z + w' x' y + x z + x' y' z' पर विचार कीजिए। Essential prime implicants का पूर्ण समुच्चय है",
+  "options_hi": [
+   "w, y, xz, x'z'",
+   "w, y, xz'",
+   "y, x'y'z'",
+   "y, xz, x'z'"
+  ],
+  "solution_hi": "y-पद मिलकर केवल y बन जाते हैं, और फलन घटकर F = y + xz + x'z' हो जाता है। इन तीनों prime implicants में से प्रत्येक एक ऐसे minterm को आवृत करता है जिसे कोई अन्य नहीं करता, इसलिए सभी essential हैं।"
  },
  {
   "exam": "GATE-EC",
@@ -932,7 +1309,15 @@
   "answer": 2,
   "difficulty": 2,
   "solution": "The right-sided term needs |z| > 1/9 and the left-sided term needs |z| < 1/3. The common ROC is 1/9 < |z| < 1/3.",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "मान लीजिए x[n] = (-1/9)^n u[n] - (-1/3)^n u[-n-1]। x[n] के z-रूपांतर का अभिसरण क्षेत्र (ROC)",
+  "options_hi": [
+   "|z| > 1/9 है",
+   "|z| < 1/3 है",
+   "1/9 < |z| < 1/3 है",
+   "अस्तित्व में नहीं है"
+  ],
+  "solution_hi": "दायाँ-पक्षीय पद के लिए |z| > 1/9 और बायाँ-पक्षीय पद के लिए |z| < 1/3 चाहिए। उभयनिष्ठ ROC 1/9 < |z| < 1/3 है।"
  },
  {
   "exam": "GATE-EC",
@@ -945,7 +1330,10 @@
   "answer": 10,
   "difficulty": 2,
   "solution": "x[n] has period N = 10, so coefficients repeat every 10 and only k congruent to +/-1 mod 10 are non-zero. Hence B = 10.",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "x[n] = sin(pi n/5) पर विचार कीजिए। इसके सम्मिश्र Fourier श्रेणी गुणांक a_k अशून्य होते हैं जब k = B m +/- 1, जहाँ m कोई पूर्णांक है। B का मान _____ है।",
+  "options_hi": [],
+  "solution_hi": "x[n] का आवर्तकाल N = 10 है, इसलिए गुणांक हर 10 पर दोहराए जाते हैं और केवल k congruent to +/-1 mod 10 अशून्य होते हैं। अतः B = 10।"
  },
  {
   "exam": "GATE-EC",
@@ -963,7 +1351,15 @@
   "answer": 0,
   "difficulty": 1,
   "solution": "Steady state is 1/5 = 0.2 and the transient decays as e^(-5t). Matching y(0)=1 gives y(t) = 0.2 + 0.8 e^(-5t).",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "एक निकाय dy/dt + 5y(t) = u(t) का पालन करता है, y(0) = 1 और u(t) इकाई सोपान है। तब y(t) है",
+  "options_hi": [
+   "0.2 + 0.8 e^(-5t)",
+   "0.2 - 0.2 e^(-5t)",
+   "0.8 + 0.2 e^(-5t)",
+   "0.8 - 0.8 e^(-5t)"
+  ],
+  "solution_hi": "स्थायी अवस्था 1/5 = 0.2 है और क्षणिक e^(-5t) के रूप में क्षय होता है। y(0)=1 मिलाने से y(t) = 0.2 + 0.8 e^(-5t) मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -981,7 +1377,15 @@
   "answer": 1,
   "difficulty": 3,
   "solution": "The third state x3 receives no input (third rows of B, AB, A^2 B are zero), so the system is uncontrollable. The observability matrix has full rank 3, so it is observable.",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "एक निकाय में A = [[-1,1,0],[0,-1,0],[0,0,-2]], B = [0,4,0]^T और C = [1,1,1] है। निकाय है",
+  "options_hi": [
+   "नियंत्रणीय और प्रेक्षणीय",
+   "अनियंत्रणीय और प्रेक्षणीय",
+   "अनियंत्रणीय और अप्रेक्षणीय",
+   "नियंत्रणीय और अप्रेक्षणीय"
+  ],
+  "solution_hi": "तीसरी अवस्था x3 को कोई इनपुट नहीं मिलता (B, AB, A^2 B की तीसरी पंक्तियाँ शून्य हैं), इसलिए निकाय अनियंत्रणीय है। प्रेक्षणीयता आव्यूह की पूर्ण कोटि 3 है, इसलिए यह प्रेक्षणीय है।"
  },
  {
   "exam": "GATE-EC",
@@ -999,7 +1403,15 @@
   "answer": 2,
   "difficulty": 3,
   "solution": "With C(s)=2(s+4), closed-loop poles solve s^2+5s+10=0, i.e. real part -2.5. Settling time approx 4/2.5 = 1.6 s, under 2 s; the others leave a slow pole near -1.",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "G(s) = 1/((s+1)(s+2)) के साथ इकाई feedback के लिए, सोपान अनुक्रिया का 2% स्थिरीकरण समय 2 seconds से कम होना चाहिए। अग्र पथ में कौन-सा compensator C(s) यह प्राप्त करता है?",
+  "options_hi": [
+   "3/(s+5)",
+   "5(0.03/s + 1)",
+   "2(s+4)",
+   "4(s+8)/(s+3)"
+  ],
+  "solution_hi": "C(s)=2(s+4) के साथ बंद-loop ध्रुव s^2+5s+10=0 को हल करते हैं, अर्थात् वास्तविक भाग -2.5। स्थिरीकरण समय approx 4/2.5 = 1.6 s, 2 s से कम; अन्य -1 के निकट एक धीमा ध्रुव छोड़ देते हैं।"
  },
  {
   "exam": "GATE-EC",
@@ -1017,7 +1429,15 @@
   "answer": 1,
   "difficulty": 1,
   "solution": "Variance E[X^2] - (E[X])^2 is always non-negative, so E[X^2] >= (E[X])^2, with equality only for a constant.",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "मान लीजिए X माध्य E[X] वाला वास्तविक-मान यादृच्छिक चर है। वह संबंध जो सदैव सत्य रहता है",
+  "options_hi": [
+   "(E[X])^2 > E[X^2]",
+   "E[X^2] >= (E[X])^2",
+   "E[X^2] = (E[X])^2",
+   "E[X^2] > (E[X])^2"
+  ],
+  "solution_hi": "प्रसरण E[X^2] - (E[X])^2 सदैव ऋणेतर होता है, इसलिए E[X^2] >= (E[X])^2, समानता केवल अचर के लिए।"
  },
  {
   "exam": "GATE-EC",
@@ -1035,7 +1455,15 @@
   "answer": 3,
   "difficulty": 2,
   "solution": "Averaging over uniform phase kills the sum-frequency term and leaves (2/2) cos(2 pi (t1 - t2)) = cos(2 pi (t1 - t2)).",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "X(t) = sqrt(2) sin(2 pi t + phi) पर विचार कीजिए, जहाँ phi [0, 2 pi] पर uniform है। स्वसहसंबंध E[X(t1) X(t2)] है",
+  "options_hi": [
+   "cos(2 pi (t1 + t2))",
+   "sin(2 pi (t1 - t2))",
+   "sin(2 pi (t1 + t2))",
+   "cos(2 pi (t1 - t2))"
+  ],
+  "solution_hi": "Uniform कला पर औसत लेने से योग-आवृत्ति पद समाप्त हो जाता है और (2/2) cos(2 pi (t1 - t2)) = cos(2 pi (t1 - t2)) रह जाता है।"
  },
  {
   "exam": "GATE-EC",
@@ -1048,7 +1476,10 @@
   "answer": 2,
   "difficulty": 2,
   "solution": "P(L=k) = (1/2)^k. H(L) = sum k (1/2)^k = 2 bits.",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "एक निष्पक्ष सिक्का तब तक बार-बार उछाला जाता है जब तक पहली बार Head न आए। मान लीजिए L इस पहले Head को पाने के लिए उछालों की संख्या है। bits में entropy H(L) _____ है।",
+  "options_hi": [],
+  "solution_hi": "P(L=k) = (1/2)^k। H(L) = sum k (1/2)^k = 2 bits।"
  },
  {
   "exam": "GATE-EC",
@@ -1061,7 +1492,10 @@
   "answer": 55.5,
   "difficulty": 3,
   "solution": "Average Poynting magnitude is (100 x 0.265/(2 r^2)) sin^2(theta). Integrating over the hemisphere, r cancels and gives 13.25 x 2 pi x (2/3) approx 55.5 W.",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "द्विध्रुव से दूर मुक्त समष्टि में E = (100/r) sin(theta) cos(omega t - beta r) a_theta V/m और H = (0.265/r) sin(theta) cos(omega t - beta r) a_phi A/m है। अर्धगोलीय कवच r = 1 km, 0 <= theta <= pi/2 को पार करने वाली औसत शक्ति (W) _____ है।",
+  "options_hi": [],
+  "solution_hi": "औसत Poynting परिमाण (100 x 0.265/(2 r^2)) sin^2(theta) है। अर्धगोले पर समाकलन करने से r निरस्त हो जाता है और 13.25 x 2 pi x (2/3) approx 55.5 W मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -1079,7 +1513,15 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "Speed depends only on the dielectric, v = 1/sqrt(mu epsilon), so it is unchanged. Capacitance per unit length doubles when spacing halves, so Z = sqrt(L/C) halves.",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "समानांतर प्लेट संचरण लाइन के लिए मान लीजिए v संचरण की चाल है और Z अभिलाक्षणिक प्रतिबाधा है। किनारा प्रभावों की उपेक्षा करते हुए, प्लेटों के बीच अंतराल को दो के गुणक से घटाने का परिणाम होता है",
+  "options_hi": [
+   "v का आधा होना और Z में कोई परिवर्तन नहीं",
+   "v में कोई परिवर्तन नहीं और Z का आधा होना",
+   "v और Z दोनों में कोई परिवर्तन नहीं",
+   "v और Z दोनों का आधा होना"
+  ],
+  "solution_hi": "चाल केवल परावैद्युत पर निर्भर करती है, v = 1/sqrt(mu epsilon), इसलिए अपरिवर्तित रहती है। अंतराल आधा होने पर प्रति इकाई लंबाई धारिता दुगुनी हो जाती है, इसलिए Z = sqrt(L/C) आधा हो जाता है।"
  },
  {
   "exam": "GATE-EC",
@@ -1092,7 +1534,10 @@
   "answer": 40,
   "difficulty": 3,
   "solution": "For lambda/8, tan(beta l)=1 and Zin = 50 (ZL + j50)/(50 + j ZL). Setting the imaginary part to zero with X=30 gives R^2 = 1600, so R = 40 ohm.",
-  "source": "GATE EC 2014 Set 1"
+  "source": "GATE EC 2014 Set 1",
+  "question_hi": "अभिलाक्षणिक प्रतिबाधा 50 ohm वाली हानिरहित लाइन के lambda/8 खंड की इनपुट प्रतिबाधा वास्तविक होती है जब उसे ZL = (R + jX) ohm से समाप्त किया जाता है। यदि X = 30 ohm है, तो R का मान (ohm में) _____ है।",
+  "options_hi": [],
+  "solution_hi": "lambda/8 के लिए tan(beta l)=1 और Zin = 50 (ZL + j50)/(50 + j ZL)। X=30 के साथ काल्पनिक भाग को शून्य रखने से R^2 = 1600 मिलता है, इसलिए R = 40 ohm।"
  },
  {
   "exam": "GATE-EC",
@@ -1105,7 +1550,10 @@
   "answer": 2,
   "difficulty": 2,
   "solution": "The third equation's left side is -2 times the first equation's left side, so consistency needs k = -2(-1) = 2. Then one equation is dependent, giving infinitely many solutions.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "x - 2y + 3z = -1, x - 3y + 4z = 1, और -2x + 4y - 6z = k पर विचार कीजिए। k का वह मान जिसके लिए निकाय के अनंत हल हैं, _____ है।",
+  "options_hi": [],
+  "solution_hi": "तीसरे समीकरण का बायाँ पक्ष पहले समीकरण के बाएँ पक्ष का -2 गुना है, इसलिए संगति के लिए k = -2(-1) = 2 चाहिए। तब एक समीकरण आश्रित हो जाता है, जिससे अनंत हल मिलते हैं।"
  },
  {
   "exam": "GATE-EC",
@@ -1123,7 +1571,15 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "Mean slope is (f(1)-f(-1))/2 = (1-(-1))/2 = 1. Setting f'(x) = -2x+3x^2 = 1 gives x = 1 or x = -1/3; only -1/3 lies in the open interval.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "फलन f(x) = 1 - x^2 + x^3 [-1,1] पर परिभाषित है। (-1,1) में x का वह मान जिसके लिए माध्य मान प्रमेय संतुष्ट होता है",
+  "options_hi": [
+   "-1/2",
+   "-1/3",
+   "1/3",
+   "1/2"
+  ],
+  "solution_hi": "माध्य ढाल (f(1)-f(-1))/2 = (1-(-1))/2 = 1 है। f'(x) = -2x+3x^2 = 1 रखने से x = 1 या x = -1/3 मिलता है; केवल -1/3 खुले अंतराल में है।"
  },
  {
   "exam": "GATE-EC",
@@ -1141,7 +1597,15 @@
   "answer": 2,
   "difficulty": 1,
   "solution": "For independent events the union probability is P(A)+P(B)-P(A)P(B), not P(A)+P(B) unless they are mutually exclusive.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "मान लीजिए A और B स्वतंत्र घटनाएँ हैं जिनके P(A) और P(B) अशून्य हैं, और A', B' उनके पूरक हैं। कौन-सा कथन असत्य है?",
+  "options_hi": [
+   "P(A and B) = P(A)P(B)",
+   "P(A|B) = P(A)",
+   "P(A or B) = P(A) + P(B)",
+   "P(A' and B') = P(A')P(B')"
+  ],
+  "solution_hi": "स्वतंत्र घटनाओं के लिए संघ प्रायिकता P(A)+P(B)-P(A)P(B) होती है, P(A)+P(B) नहीं, जब तक वे परस्पर अपवर्जी न हों।"
  },
  {
   "exam": "GATE-EC",
@@ -1159,7 +1623,15 @@
   "answer": 3,
   "difficulty": 1,
   "solution": "The conjugate function does not satisfy the Cauchy-Riemann equations anywhere, so it is not analytic. The other three statements are standard.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "परिरेखा समाकलन इकाई वृत्त के अनुदिश वामावर्त किया जाता है। कौन-सा कथन सत्य नहीं है?",
+  "options_hi": [
+   "z=1 पर z/(z^2-1) का अवशेष 1/2 है",
+   "z^2 dz का परिरेखा समाकल 0 है",
+   "(1/(2 pi i)) गुणा 1/z dz का परिरेखा समाकल 1 है",
+   "z-bar (z का सम्मिश्र संयुग्मी) एक विश्लेषिक फलन है"
+  ],
+  "solution_hi": "संयुग्मी फलन कहीं भी Cauchy-Riemann समीकरणों को संतुष्ट नहीं करता, इसलिए विश्लेषिक नहीं है। अन्य तीन कथन मानक हैं।"
  },
  {
   "exam": "GATE-EC",
@@ -1172,7 +1644,10 @@
   "answer": 17,
   "difficulty": 2,
   "solution": "First row gives eigenvalue lambda = 4+2+6 = 12. Second row: p + 4 + 3 = 12 x 2 = 24, so p = 17.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "p का वह मान जिससे सदिश [1, 2, 3]^T आव्यूह [[4,1,2],[p,2,1],[14,-4,10]] का आइगेनसदिश बनता है, _____ है।",
+  "options_hi": [],
+  "solution_hi": "पहली पंक्ति से आइगेनमान lambda = 4+2+6 = 12 मिलता है। दूसरी पंक्ति: p + 4 + 3 = 12 x 2 = 24, इसलिए p = 17।"
  },
  {
   "exam": "GATE-EC",
@@ -1190,7 +1665,15 @@
   "answer": 0,
   "difficulty": 1,
   "solution": "Heavy doping on both sides makes a tunnel diode, whose tunnelling current first rises then falls with forward bias, giving negative differential resistance.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "Silicon PN संधि की धारा-वोल्टता अभिलाक्षणिकों में ऋणात्मक अवकल प्रतिरोध का क्षेत्र प्रेक्षित होता है यदि",
+  "options_hi": [
+   "P-क्षेत्र और N-क्षेत्र दोनों भारी रूप से अपमिश्रित हों",
+   "P-क्षेत्र की तुलना में N-क्षेत्र भारी रूप से अपमिश्रित हो",
+   "N-क्षेत्र की तुलना में P-क्षेत्र भारी रूप से अपमिश्रित हो",
+   "P-क्षेत्र और N-क्षेत्र के बीच एक नैज silicon क्षेत्र डाला जाए"
+  ],
+  "solution_hi": "दोनों पक्षों पर भारी अपमिश्रण tunnel डायोड बनाता है, जिसकी tunnelling धारा अग्र अभिनति के साथ पहले बढ़ती फिर घटती है, जिससे ऋणात्मक अवकल प्रतिरोध मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -1203,7 +1686,10 @@
   "answer": 0.52,
   "difficulty": 2,
   "solution": "Conductivity is approx q n mu_n = 1.6e-19 x 1e16 x 1200 = 1.92 S/cm. Resistivity is 1/1.92 = 0.52 ohm-cm.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "एक silicon प्रतिदर्श 1e16 /cm^3 पर दाताओं से एकसमान अपमिश्रित है। इलेक्ट्रॉन और छिद्र गतिशीलताएँ 1200 और 400 cm^2/V-s हैं। पूर्ण आयनन मानते हुए, प्रतिदर्श की प्रतिरोधकता (ohm-cm में) _____ है।",
+  "options_hi": [],
+  "solution_hi": "चालकता approx q n mu_n = 1.6e-19 x 1e16 x 1200 = 1.92 S/cm है। प्रतिरोधकता 1/1.92 = 0.52 ohm-cm है।"
  },
  {
   "exam": "GATE-EC",
@@ -1221,7 +1707,15 @@
   "answer": 2,
   "difficulty": 2,
   "solution": "Charge delivered is Q = CV, so energy supplied by the source is QV = C V^2 = 0.1 x 9 = 0.9 microJ (half is stored, half is lost in resistance).",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "0.1 microF संधारित्र को 0 V से 3 V तक आवेशित करने के लिए 3 V स्रोत से ली गई ऊर्जा (microJ में) है",
+  "options_hi": [
+   "0.3",
+   "0.45",
+   "0.9",
+   "3"
+  ],
+  "solution_hi": "दिया गया आवेश Q = CV है, इसलिए स्रोत द्वारा आपूर्ति की गई ऊर्जा QV = C V^2 = 0.1 x 9 = 0.9 microJ है (आधी संचित होती है, आधी प्रतिरोध में नष्ट होती है)।"
  },
  {
   "exam": "GATE-EC",
@@ -1239,7 +1733,15 @@
   "answer": 1,
   "difficulty": 1,
   "solution": "Arithmetic results go to the accumulator A, and status bits including carry are held in the flag register F.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "8085 microprocessor में, वे registers जो योग के परिणाम और overflow (carry) bit को संचित करते हैं, क्रमशः हैं",
+  "options_hi": [
+   "B और F",
+   "A और F",
+   "H और F",
+   "A और C"
+  ],
+  "solution_hi": "अंकगणितीय परिणाम accumulator A में जाते हैं, और carry सहित स्थिति bits flag register F में रहते हैं।"
  },
  {
   "exam": "GATE-EC",
@@ -1252,7 +1754,10 @@
   "answer": 7,
   "difficulty": 1,
   "solution": "Rows = sqrt(16384) = 128 = 2^7, so 7 address lines select a row.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "16 Kb (= 16384 bit) स्मृति सरणी वर्ग के रूप में अभिकल्पित है (पंक्तियाँ स्तंभों के बराबर)। Row decoder के लिए आवश्यक address lines की न्यूनतम संख्या _______ है।",
+  "options_hi": [],
+  "solution_hi": "पंक्तियाँ = sqrt(16384) = 128 = 2^7, इसलिए 7 address lines एक पंक्ति चुनती हैं।"
  },
  {
   "exam": "GATE-EC",
@@ -1265,7 +1770,10 @@
   "answer": 0.9375,
   "difficulty": 1,
   "solution": "One LSB is 0.0625 V and 1111 is 15 LSBs, giving 15 x 0.0625 = 0.9375 V.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "चार-bit DAC में digital 0000 से 0 V और 0001 से 0.0625 V मिलता है। Digital 1111 के लिए analog मान (Volts में) ________ है।",
+  "options_hi": [],
+  "solution_hi": "एक LSB 0.0625 V है और 1111, 15 LSBs है, जिससे 15 x 0.0625 = 0.9375 V मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -1283,7 +1791,15 @@
   "answer": 3,
   "difficulty": 2,
   "solution": "delta(-t-t0) = delta(t+t0), and convolution with delta(t+t0) shifts the signal left by t0: x(-(t+t0)) = x(-t-t0).",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "Convolution x(-t) * delta(-t - t0) का परिणाम है",
+  "options_hi": [
+   "x(t + t0)",
+   "x(t - t0)",
+   "x(-t + t0)",
+   "x(-t - t0)"
+  ],
+  "solution_hi": "delta(-t-t0) = delta(t+t0), और delta(t+t0) के साथ convolution संकेत को t0 बाईं ओर विस्थापित करता है: x(-(t+t0)) = x(-t-t0)।"
  },
  {
   "exam": "GATE-EC",
@@ -1301,7 +1817,15 @@
   "answer": 1,
   "difficulty": 1,
   "solution": "Negative feedback reduces gain and sensitivity and improves disturbance rejection, but it increases (not reduces) bandwidth.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "बंद-loop नियंत्रण निकाय में ऋणात्मक feedback नहीं करता",
+  "options_hi": [
+   "समग्र लाभ घटाना",
+   "बैंडविड्थ घटाना",
+   "विक्षोभ अस्वीकरण सुधारना",
+   "प्राचल परिवर्तन के प्रति संवेदनशीलता घटाना"
+  ],
+  "solution_hi": "ऋणात्मक feedback लाभ और संवेदनशीलता घटाता है और विक्षोभ अस्वीकरण सुधारता है, परंतु यह बैंडविड्थ बढ़ाता है (घटाता नहीं)।"
  },
  {
   "exam": "GATE-EC",
@@ -1314,7 +1838,10 @@
   "answer": 12,
   "difficulty": 2,
   "solution": "Characteristic equation s^3+4s^2+3s+K=0. Routh array gives marginal stability when 4x3 = K, i.e. K = 12.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "इकाई ऋणात्मक feedback निकाय में G(s) = K/(s(s+1)(s+3)) है। K > 0 का वह मान जिस पर root locus काल्पनिक अक्ष को काटता है, ________ है।",
+  "options_hi": [],
+  "solution_hi": "अभिलाक्षणिक समीकरण s^3+4s^2+3s+K=0। Routh सरणी से सीमांत स्थायित्व तब मिलता है जब 4x3 = K, अर्थात् K = 12।"
  },
  {
   "exam": "GATE-EC",
@@ -1332,7 +1859,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "The zero at -1 contributes more phase lead than the pole at -10 contributes lag, so phase is positive while the real part stays positive: first quadrant.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "0 <= omega < infinity के लिए G(s) = 10(s+1)/(s+10) का polar आलेख होगा",
+  "options_hi": [
+   "पहले चतुर्थांश में",
+   "दूसरे चतुर्थांश में",
+   "तीसरे चतुर्थांश में",
+   "चौथे चतुर्थांश में"
+  ],
+  "solution_hi": "-1 पर शून्य, -10 पर ध्रुव के पश्चता की तुलना में अधिक कला अग्रता देता है, इसलिए कला धनात्मक होती है जबकि वास्तविक भाग धनात्मक रहता है: पहला चतुर्थांश।"
  },
  {
   "exam": "GATE-EC",
@@ -1350,7 +1885,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "Slope overload is avoided if A x 2 pi f <= step x fs, i.e. A <= 0.1 x 20000/(2 pi x 2000) = 1/(2 pi) V.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "2 kHz sinusoid को प्रतिचयन दर 20000 samples/s और step आकार 0.1 V वाले delta modulator पर लगाया जाता है। Slope overload रोकने के लिए sinusoid का अधिकतम आयाम (Volts में) है",
+  "options_hi": [
+   "1/(2 pi)",
+   "1/pi",
+   "2/pi",
+   "pi"
+  ],
+  "solution_hi": "Slope overload तब टलता है जब A x 2 pi f <= step x fs, अर्थात् A <= 0.1 x 20000/(2 pi x 2000) = 1/(2 pi) V।"
  },
  {
   "exam": "GATE-EC",
@@ -1368,7 +1911,15 @@
   "answer": 2,
   "difficulty": 2,
   "solution": "This is the phasing-method single-sideband signal, centred at fc, hence a band-pass signal.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "s(t) = m(t) cos(2 pi fc t) + m_hat(t) sin(2 pi fc t) पर विचार कीजिए, जहाँ m_hat, m(t) का Hilbert रूपांतर है और m(t) की बैंडविड्थ fc की तुलना में बहुत छोटी है। संकेत s(t) है",
+  "options_hi": [
+   "उच्च-पास संकेत",
+   "निम्न-पास संकेत",
+   "बैंड-पास संकेत",
+   "double sideband suppressed carrier संकेत"
+  ],
+  "solution_hi": "यह phasing-विधि single-sideband संकेत है, जो fc पर केंद्रित है, अतः बैंड-पास संकेत है।"
  },
  {
   "exam": "GATE-EC",
@@ -1381,7 +1932,10 @@
   "answer": 8.89,
   "difficulty": 1,
   "solution": "Phase constant beta = 1/sqrt(2) rad/m, so wavelength = 2 pi/beta = 2 pi sqrt(2) = 8.89 m.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "हानिरहित परावैद्युत में समतल तरंग का विद्युत क्षेत्र E(z,t) = a_y 2 cos(1e8 t - z/sqrt(2)) V/m है। तरंगदैर्ध्य (m में) ___________ है।",
+  "options_hi": [],
+  "solution_hi": "कला अचर beta = 1/sqrt(2) rad/m है, इसलिए तरंगदैर्ध्य = 2 pi/beta = 2 pi sqrt(2) = 8.89 m।"
  },
  {
   "exam": "GATE-EC",
@@ -1399,7 +1953,15 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "Repeated root -1 gives y = (A + Bt) e^(-t). y(0)=1 gives A=1 and y'(0)=B-A=1 gives B=2.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "y(0) = y'(0) = 1 के साथ d^2y/dt^2 + 2 dy/dt + y = 0 का हल है",
+  "options_hi": [
+   "(2 - t) e^t",
+   "(1 + 2t) e^(-t)",
+   "(2 + t) e^(-t)",
+   "(1 - 2t) e^t"
+  ],
+  "solution_hi": "पुनरावृत्त मूल -1 से y = (A + Bt) e^(-t) मिलता है। y(0)=1 से A=1 और y'(0)=B-A=1 से B=2 मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -1417,7 +1979,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "Divergence is 3x^2 y - 2x^2 y - x^2 y = 0, so P is solenoidal. Its curl is non-zero, so it is not irrotational.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "सदिश P = x^3 y a_x - x^2 y^2 a_y - x^2 y z a_z। कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "P solenoidal है, परंतु irrotational नहीं",
+   "P irrotational है, परंतु solenoidal नहीं",
+   "P न solenoidal है न irrotational",
+   "P solenoidal और irrotational दोनों है"
+  ],
+  "solution_hi": "अपसरण 3x^2 y - 2x^2 y - x^2 y = 0 है, इसलिए P solenoidal है। इसका curl अशून्य है, इसलिए यह irrotational नहीं है।"
  },
  {
   "exam": "GATE-EC",
@@ -1430,7 +2000,10 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "Semi-axes are a=1, b=1/2. Largest inscribed rectangle has area 2ab = 1 square unit.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "उस आयत का अधिकतम क्षेत्रफल (वर्ग इकाइयों में) जिसके शीर्ष दीर्घवृत्त x^2 + 4y^2 = 1 पर स्थित हैं, _______ है।",
+  "options_hi": [],
+  "solution_hi": "अर्ध-अक्ष a=1, b=1/2 हैं। सबसे बड़े अंतर्लिखित आयत का क्षेत्रफल 2ab = 1 वर्ग इकाई है।"
  },
  {
   "exam": "GATE-EC",
@@ -1448,7 +2021,15 @@
   "answer": 2,
   "difficulty": 1,
   "solution": "For series RLC, 2 zeta omega0 = R/L with omega0 = 1/sqrt(LC), giving zeta = (R/2) sqrt(C/L).",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "श्रेणी RLC परिपथ का अवमंदन अनुपात व्यक्त किया जा सकता है",
+  "options_hi": [
+   "R^2 C/(2L)",
+   "2L/(R^2 C)",
+   "(R/2) sqrt(C/L)",
+   "(2/R) sqrt(L/C)"
+  ],
+  "solution_hi": "श्रेणी RLC के लिए omega0 = 1/sqrt(LC) के साथ 2 zeta omega0 = R/L, जिससे zeta = (R/2) sqrt(C/L) मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -1461,7 +2042,10 @@
   "answer": 2.5,
   "difficulty": 2,
   "solution": "Cj varies as 1/sqrt(Vbi+Vr). Ratio = sqrt((0.75+1.25)/(0.75+7.25)) = sqrt(2/8) = 0.5, so Cj = 2.5 pF.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "आकस्मिक p-n संधि का अंतर्निहित विभव 0.75 V है। पश्च अभिनति 1.25 V पर इसकी संधि धारिता 5 pF है। पश्च अभिनति 7.25 V पर धारिता (pF में) ________ है।",
+  "options_hi": [],
+  "solution_hi": "Cj, 1/sqrt(Vbi+Vr) के अनुसार बदलता है। अनुपात = sqrt((0.75+1.25)/(0.75+7.25)) = sqrt(2/8) = 0.5, इसलिए Cj = 2.5 pF।"
  },
  {
   "exam": "GATE-EC",
@@ -1474,7 +2058,10 @@
   "answer": 20,
   "difficulty": 1,
   "solution": "ro = 1/(lambda Id) = 1/(0.05 x 1 mA) = 20 kohm.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "संतृप्ति में MOSFET की drain धारा 1 mA है। यदि channel length modulation गुणांक 0.05 प्रति V है, तो आउटपुट प्रतिरोध (kohm में) _________ है।",
+  "options_hi": [],
+  "solution_hi": "ro = 1/(lambda Id) = 1/(0.05 x 1 mA) = 20 kohm।"
  },
  {
   "exam": "GATE-EC",
@@ -1492,7 +2079,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "f is 1 for minterms 2,4,6,7, so it is 0 for 0,1,3,5. The corresponding maxterms give the first option.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "Boolean व्यंजक f(X,Y,Z) = X' Y Z' + X Y' Z' + X Y Z' + X Y Z canonical product-of-sums रूप में है",
+  "options_hi": [
+   "(X+Y+Z)(X+Y+Z')(X+Y'+Z')(X'+Y+Z')",
+   "(X+Y'+Z)(X'+Y+Z')(X'+Y'+Z)(X'+Y'+Z')",
+   "(X+Y+Z)(X'+Y+Z')(X+Y'+Z)(X'+Y'+Z')",
+   "(X+Y'+Z')(X'+Y+Z)(X'+Y'+Z)(X+Y+Z)"
+  ],
+  "solution_hi": "f minterms 2,4,6,7 के लिए 1 है, इसलिए 0,1,3,5 के लिए 0 है। संगत maxterms से पहला विकल्प मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -1510,7 +2105,15 @@
   "answer": 1,
   "difficulty": 3,
   "solution": "Checking the eight input combinations, the output is 1 exactly when an odd number of inputs are 1, which is the 3-input XOR function.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "3-input majority gate M(a,b,c) = ab + bc + ca है। फलन M( (M(a,b,c))', M(a,b,c'), c ) दर्शाता है",
+  "options_hi": [
+   "3-input NAND gate",
+   "3-input XOR gate",
+   "3-input NOR gate",
+   "3-input XNOR gate"
+  ],
+  "solution_hi": "आठ इनपुट संयोजनों की जाँच करने पर आउटपुट ठीक तभी 1 होता है जब विषम संख्या में इनपुट 1 हों, जो 3-input XOR फलन है।"
  },
  {
   "exam": "GATE-EC",
@@ -1523,7 +2126,10 @@
   "answer": 25.54,
   "difficulty": 3,
   "solution": "Magnitude condition: K = |(s+8)(s^2-9)/(s+4)| at s=-1+j2 = sqrt(53) x sqrt(160)/sqrt(13) approx 25.54.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "इकाई feedback में open-loop स्थानांतरण फलन G(s) = K(s+4)/((s+8)(s^2-9)) है। K > 0 का वह मान जिसके लिए -1 + j2 root locus पर स्थित है, _______ है।",
+  "options_hi": [],
+  "solution_hi": "परिमाण शर्त: K = |(s+8)(s^2-9)/(s+4)|, s=-1+j2 पर = sqrt(53) x sqrt(160)/sqrt(13) approx 25.54।"
  },
  {
   "exam": "GATE-EC",
@@ -1536,7 +2142,10 @@
   "answer": 0.5,
   "difficulty": 2,
   "solution": "The zero is at 1/(RC) = 2, so RC = 0.5 s.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "Lead compensator का स्थानांतरण फलन G(s) = (s+2)/(s+4) है, feed-forward पथ में समानांतर RC संयोजन के साथ। RC का मान ________ है।",
+  "options_hi": [],
+  "solution_hi": "शून्य 1/(RC) = 2 पर है, इसलिए RC = 0.5 s।"
  },
  {
   "exam": "GATE-EC",
@@ -1554,7 +2163,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "Characteristic equation s^3 + 2s^2 + KP s + KI = 0. Routh requires KP, KI > 0 and 2 KP > KI, i.e. KP > KI/2 > 0.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "Plant G(s) = (KP + KI/s) x 1/(s(s+2)) इकाई feedback में कार्य करता है। बंद-loop स्थायित्व की शर्त है",
+  "options_hi": [
+   "KP > KI/2 > 0",
+   "2 KI > KP > 0",
+   "2 KI < KP",
+   "2 KI > KP"
+  ],
+  "solution_hi": "अभिलाक्षणिक समीकरण s^3 + 2s^2 + KP s + KI = 0। Routh के लिए KP, KI > 0 और 2 KP > KI चाहिए, अर्थात् KP > KI/2 > 0।"
  },
  {
   "exam": "GATE-EC",
@@ -1567,7 +2184,10 @@
   "answer": 0.4,
   "difficulty": 2,
   "solution": "By Bayes: 0.8(1/7) / [0.8(1/7) + 0.2(6/7)] = 0.8/2.0 = 0.4.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "BSC का इनपुट X प्रायिकता 0.8 के साथ 1 है और cross-over प्रायिकता 1/7 है। यदि प्राप्त bit Y = 0 है, तो 1 भेजे जाने की सापेक्ष प्रायिकता _______ है।",
+  "options_hi": [],
+  "solution_hi": "Bayes द्वारा: 0.8(1/7) / [0.8(1/7) + 0.2(6/7)] = 0.8/2.0 = 0.4।"
  },
  {
   "exam": "GATE-EC",
@@ -1580,7 +2200,10 @@
   "answer": 400,
   "difficulty": 1,
   "solution": "12 users need two 200 kHz carriers (8 slots each), so at least 400 kHz.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "GSM संकेत की बैंडविड्थ 200 kHz है और 8 उपयोगकर्ता TDMA का उपयोग करके इसे साझा करते हैं। यदि किसी cell में 12 उपयोगकर्ता बात कर रहे हैं, तो base station द्वारा प्राप्त कुल बैंडविड्थ कम से कम (kHz में) ________ होगी।",
+  "options_hi": [],
+  "solution_hi": "12 उपयोगकर्ताओं के लिए दो 200 kHz वाहक चाहिए (प्रत्येक 8 slots), इसलिए कम से कम 400 kHz।"
  },
  {
   "exam": "GATE-EC",
@@ -1598,7 +2221,15 @@
   "answer": 3,
   "difficulty": 3,
   "solution": "In the overlap [-1,1], weighted densities are 1/12 (for 0) and 1/9 (for 1), so decide 1 there. Error = P(0) x P(R in overlap|0) = (1/3)(2/4) = 1/6.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "एक स्रोत प्रायिकता 1/3 के साथ 0 और प्रायिकता 2/3 के साथ 1 उत्सर्जित करता है। प्राप्त मान R का pdf 0 दिए जाने पर [-3,1] पर 1/4 है, और 1 दिए जाने पर [-1,5] पर 1/6 है। न्यूनतम निर्णय त्रुटि प्रायिकता है",
+  "options_hi": [
+   "0",
+   "1/12",
+   "1/9",
+   "1/6"
+  ],
+  "solution_hi": "अतिव्यापन [-1,1] में भारित घनत्व 1/12 (0 के लिए) और 1/9 (1 के लिए) हैं, इसलिए वहाँ 1 का निर्णय लें। त्रुटि = P(0) x P(R अतिव्यापन में|0) = (1/3)(2/4) = 1/6।"
  },
  {
   "exam": "GATE-EC",
@@ -1616,7 +2247,15 @@
   "answer": 2,
   "difficulty": 2,
   "solution": "Hz non-zero means TE mode. m = 25a = 2 and n = 30.3b approx 1, so it is TE21.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "वायु-भरे आयताकार waveguide के भीतर Hz 0.1 cos(25 pi x) cos(30.3 pi y) cos(12 pi x 1e9 t - beta z) A/m है, a = 0.08 m और b = 0.033 m के साथ। संचरण की विधा है",
+  "options_hi": [
+   "TM12",
+   "TM21",
+   "TE21",
+   "TE12"
+  ],
+  "solution_hi": "Hz अशून्य होने का अर्थ TE विधा है। m = 25a = 2 और n = 30.3b approx 1, इसलिए यह TE21 है।"
  },
  {
   "exam": "GATE-EC",
@@ -1629,7 +2268,10 @@
   "answer": 53.3,
   "difficulty": 3,
   "solution": "Average Poynting magnitude is (24 pi)^2/(2 x 377) approx 7.54 W/m^2 along x. The square's projected area normal to x is 0.01 cos45, giving about 53.3 mW.",
-  "source": "GATE EC 2015 Set 1"
+  "source": "GATE EC 2015 Set 1",
+  "question_hi": "मुक्त समष्टि में E(x,t) = a_y 24 pi cos(omega t - k0 x) V/m। तल x + y = 1 पर 10 cm x 10 cm वर्ग से होकर कुल समय-औसत शक्ति (mW में) _______ है।",
+  "options_hi": [],
+  "solution_hi": "औसत Poynting परिमाण x के अनुदिश (24 pi)^2/(2 x 377) approx 7.54 W/m^2 है। x के अभिलंब वर्ग का प्रक्षिप्त क्षेत्रफल 0.01 cos45 है, जिससे लगभग 53.3 mW मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -1647,7 +2289,15 @@
   "answer": 2,
   "difficulty": 2,
   "solution": "Every row sums to 15, so [1,1,1,1,1]^T is an eigenvector with eigenvalue 15. This is the sole real eigenvalue.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "पहली पंक्ति [1,2,3,4,5] वाले 5x5 circulant आव्यूह A का केवल एक वास्तविक आइगेनमान है। वह वास्तविक आइगेनमान है",
+  "options_hi": [
+   "-2.5",
+   "0",
+   "15",
+   "25"
+  ],
+  "solution_hi": "प्रत्येक पंक्ति का योग 15 है, इसलिए [1,1,1,1,1]^T आइगेनमान 15 वाला आइगेनसदिश है। यही एकमात्र वास्तविक आइगेनमान है।"
  },
  {
   "exam": "GATE-EC",
@@ -1665,7 +2315,15 @@
   "answer": 2,
   "difficulty": 1,
   "solution": "The third row is 0.6 times the first row, while the first two rows are independent. Hence rank is 2.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "आव्यूह [[5,10,10],[1,0,2],[3,6,6]] की कोटि है",
+  "options_hi": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "solution_hi": "तीसरी पंक्ति पहली पंक्ति की 0.6 गुना है, जबकि पहली दो पंक्तियाँ स्वतंत्र हैं। अतः कोटि 2 है।"
  },
  {
   "exam": "GATE-EC",
@@ -1683,7 +2341,15 @@
   "answer": 1,
   "difficulty": 1,
   "solution": "A quadratic polynomial a+bx+cx^2 vanishing on any interval must have all coefficients zero, so 1, x, x^2 are independent on both intervals.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "वास्तविक संख्याओं पर y1=1, y2=x, y3=x^2 के लिए: I. [-1,0] पर स्वतंत्र; II. [0,1] पर आश्रित; III. [0,1] पर स्वतंत्र; IV. [-1,0] पर आश्रित। कौन-सा सही है?",
+  "options_hi": [
+   "I और II दोनों सत्य हैं",
+   "I और III दोनों सत्य हैं",
+   "II और IV दोनों सत्य हैं",
+   "III और IV दोनों सत्य हैं"
+  ],
+  "solution_hi": "किसी भी अंतराल पर शून्य होने वाले द्विघात बहुपद a+bx+cx^2 के सभी गुणांक शून्य होने चाहिए, इसलिए 1, x, x^2 दोनों अंतरालों पर स्वतंत्र हैं।"
  },
  {
   "exam": "GATE-EC",
@@ -1696,7 +2362,10 @@
   "answer": 0.028,
   "difficulty": 1,
   "solution": "Favourable outcomes are 6 out of 6^3 = 216, giving 6/216 = 0.028.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "तीन निष्पक्ष घनाकार पासे एक साथ फेंके जाते हैं। तीनों के एक ही संख्या दिखाने की प्रायिकता (तीन दशमलव स्थानों तक) __________ है।",
+  "options_hi": [],
+  "solution_hi": "अनुकूल परिणाम 6^3 = 216 में से 6 हैं, जिससे 6/216 = 0.028 मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -1714,7 +2383,15 @@
   "answer": 3,
   "difficulty": 2,
   "solution": "A right-half-plane pole with ROC to its left gives a left-sided, absolutely integrable impulse response: non-causal but BIBO stable. So I is false and II is true.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "सतत-समय LTI निकायों के लिए: I. दाएँ अर्ध-तल में ध्रुव वाला कोई BIBO स्थायी निकाय नहीं है। II. दाएँ अर्ध-तल में ध्रुव वाला एक अकारणात्मक BIBO स्थायी निकाय है। कौन-सा सही है?",
+  "options_hi": [
+   "I और II दोनों सत्य हैं",
+   "I और II दोनों सत्य नहीं हैं",
+   "केवल I सत्य है",
+   "केवल II सत्य है"
+  ],
+  "solution_hi": "दाएँ-अर्ध-तल ध्रुव, उसके बाईं ओर ROC के साथ, बायाँ-पक्षीय, निरपेक्ष समाकलनीय आवेग अनुक्रिया देता है: अकारणात्मक परंतु BIBO स्थायी। इसलिए I असत्य और II सत्य है।"
  },
  {
   "exam": "GATE-EC",
@@ -1732,7 +2409,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "Output uses only present and past inputs, so it is causal. Bounded input gives bounded output in both regimes (n <= 10 in the first), so it is stable.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "विविक्त-समय निकाय में y[n] = n|x[n]| जब 0 <= n <= 10 और अन्यथा y[n] = x[n]-x[n-1] है। निकाय है",
+  "options_hi": [
+   "कारणात्मक और स्थायी",
+   "कारणात्मक परंतु स्थायी नहीं",
+   "कारणात्मक नहीं परंतु स्थायी",
+   "न कारणात्मक न स्थायी"
+  ],
+  "solution_hi": "आउटपुट केवल वर्तमान और पिछले इनपुटों का उपयोग करता है, इसलिए कारणात्मक है। परिबद्ध इनपुट दोनों व्यवस्थाओं में परिबद्ध आउटपुट देता है (पहली में n <= 10), इसलिए स्थायी है।"
  },
  {
   "exam": "GATE-EC",
@@ -1750,7 +2435,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "Oddness kills all cosine terms including a0. Half-wave symmetry kills even harmonics, leaving only odd sine terms.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "आवर्ती संकेत x(t) = a0 + sum over n of (a_n cos(n omega0 t) + b_n sin(n omega0 t)) x(t) = -x(-t) = -x(t - pi/omega0) को संतुष्ट करता है। तब",
+  "options_hi": [
+   "a_n सभी n के लिए शून्य हैं और b_n सम n के लिए शून्य हैं",
+   "a_n सभी n के लिए शून्य हैं और b_n विषम n के लिए शून्य हैं",
+   "a_n सम n के लिए शून्य हैं और b_n विषम n के लिए शून्य हैं",
+   "a_n विषम n के लिए शून्य हैं और b_n सम n के लिए शून्य हैं"
+  ],
+  "solution_hi": "विषमता a0 सहित सभी cosine पदों को समाप्त करती है। अर्ध-तरंग सममिति सम harmonics को समाप्त करती है, केवल विषम sine पद रह जाते हैं।"
  },
  {
   "exam": "GATE-EC",
@@ -1768,7 +2461,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "Silicon (group IV) replacing gallium (group III) donates an electron (n-type); replacing arsenic (group V) it accepts one (p-type).",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "GaAs छड़ gallium और arsenic स्थानों पर स्थित silicon परमाणुओं से अपमिश्रित है। कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "Silicon arsenic स्थानों में p-type अपमिश्रक और gallium स्थानों में n-type के रूप में कार्य करता है",
+   "Silicon arsenic स्थानों में n-type अपमिश्रक और gallium स्थानों में p-type के रूप में कार्य करता है",
+   "Silicon दोनों स्थानों में p-type अपमिश्रक के रूप में कार्य करता है",
+   "Silicon दोनों स्थानों में n-type अपमिश्रक के रूप में कार्य करता है"
+  ],
+  "solution_hi": "Gallium (group III) के स्थान पर silicon (group IV) एक इलेक्ट्रॉन देता है (n-type); arsenic (group V) के स्थान पर यह एक ग्रहण करता है (p-type)।"
  },
  {
   "exam": "GATE-EC",
@@ -1786,7 +2487,15 @@
   "answer": 3,
   "difficulty": 2,
   "solution": "Vbi = (kT/q) ln(1e18/1e15) = 0.025 ln(1000) = 0.173 V.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "n+ - n silicon युक्ति में दाता सांद्रताएँ 1e18 और 1e15 cm^-3 हैं। kT/q = 25 mV के साथ अंतर्निहित विभव का परिमाण है",
+  "options_hi": [
+   "0.748 V",
+   "0.460 V",
+   "0.288 V",
+   "0.173 V"
+  ],
+  "solution_hi": "Vbi = (kT/q) ln(1e18/1e15) = 0.025 ln(1000) = 0.173 V।"
  },
  {
   "exam": "GATE-EC",
@@ -1804,7 +2513,15 @@
   "answer": 2,
   "difficulty": 1,
   "solution": "It senses input voltage without loading (high input resistance) and delivers output current like a current source (high output resistance).",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "एक अच्छे transconductance प्रवर्धक में होना चाहिए",
+  "options_hi": [
+   "उच्च इनपुट प्रतिरोध और निम्न आउटपुट प्रतिरोध",
+   "निम्न इनपुट प्रतिरोध और उच्च आउटपुट प्रतिरोध",
+   "उच्च इनपुट और आउटपुट प्रतिरोध",
+   "निम्न इनपुट और आउटपुट प्रतिरोध"
+  ],
+  "solution_hi": "यह बिना भार डाले इनपुट वोल्टता संवेदित करता है (उच्च इनपुट प्रतिरोध) और धारा स्रोत की तरह आउटपुट धारा देता है (उच्च आउटपुट प्रतिरोध)।"
  },
  {
   "exam": "GATE-EC",
@@ -1822,7 +2539,15 @@
   "answer": 3,
   "difficulty": 1,
   "solution": "Miller multiplication of the collector-base capacitance at the input creates a large capacitance that lowers the high-frequency cutoff.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "Common-emitter प्रवर्धक में Miller प्रभाव समझाता है",
+  "options_hi": [
+   "निम्न-आवृत्ति cutoff आवृत्ति में वृद्धि",
+   "उच्च-आवृत्ति cutoff आवृत्ति में वृद्धि",
+   "निम्न-आवृत्ति cutoff आवृत्ति में कमी",
+   "उच्च-आवृत्ति cutoff आवृत्ति में कमी"
+  ],
+  "solution_hi": "इनपुट पर collector-base धारिता का Miller गुणन एक बड़ी धारिता बनाता है जो उच्च-आवृत्ति cutoff को घटाती है।"
  },
  {
   "exam": "GATE-EC",
@@ -1840,7 +2565,15 @@
   "answer": 2,
   "difficulty": 1,
   "solution": "One T-state lasts 1/5 MHz = 0.2 microsecond. 1.4/0.2 = 7 T-states.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "8085 microprocessor की clock आवृत्ति 5 MHz है। यदि किसी instruction को निष्पादित होने में 1.4 microsecond लगता है, तो आवश्यक T-states की संख्या है",
+  "options_hi": [
+   "1",
+   "6",
+   "7",
+   "8"
+  ],
+  "solution_hi": "एक T-state 1/5 MHz = 0.2 microsecond चलता है। 1.4/0.2 = 7 T-states।"
  },
  {
   "exam": "GATE-EC",
@@ -1853,7 +2586,10 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "Zero step error needs p >= 1. Ramp error 1/Kv = 6 gives Kv = 1/6, which holds for p=1 since Kv = 1/(2x3).",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "इकाई feedback में G(s) = (s+1)/(s^p (s+2)(s+3)) का इकाई सोपान के लिए स्थायी-अवस्था त्रुटि शून्य और इकाई ramp के लिए त्रुटि 6 है। p का मान _______ है।",
+  "options_hi": [],
+  "solution_hi": "शून्य सोपान त्रुटि के लिए p >= 1 चाहिए। Ramp त्रुटि 1/Kv = 6 से Kv = 1/6 मिलता है, जो p=1 के लिए लागू होता है क्योंकि Kv = 1/(2x3)।"
  },
  {
   "exam": "GATE-EC",
@@ -1871,7 +2607,15 @@
   "answer": 0,
   "difficulty": 1,
   "solution": "High-frequency slope is -20(q-p) dB/decade. Setting this to -60 gives q-p=3, satisfied by p=0, q=3.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "अंश घात p और हर घात q वाले G(s) के लिए Bode परिमाण ढाल omega के infinity की ओर जाने पर -60 dB/decade की ओर जाता है। एक संभावित युग्म (p, q) है",
+  "options_hi": [
+   "p=0 और q=3",
+   "p=1 और q=7",
+   "p=2 और q=3",
+   "p=3 और q=5"
+  ],
+  "solution_hi": "उच्च-आवृत्ति ढाल -20(q-p) dB/decade है। इसे -60 रखने से q-p=3 मिलता है, जो p=0, q=3 से संतुष्ट होता है।"
  },
  {
   "exam": "GATE-EC",
@@ -1884,7 +2628,10 @@
   "answer": 0,
   "difficulty": 1,
   "solution": "Independent variables share no information, so mutual information is zero regardless of their means and variances.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "X1 और X2 स्वतंत्र यादृच्छिक चर हैं। bits में पारस्परिक सूचना I(X1; X2) _______ है।",
+  "options_hi": [],
+  "solution_hi": "स्वतंत्र चर कोई सूचना साझा नहीं करते, इसलिए उनके माध्यों और प्रसरणों की परवाह किए बिना पारस्परिक सूचना शून्य है।"
  },
  {
   "exam": "GATE-EC",
@@ -1902,7 +2649,15 @@
   "answer": 3,
   "difficulty": 1,
   "solution": "DPCM quantizes and transmits the prediction error, the difference between the sample and its predicted value.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "Differential pulse code modulation (DPCM) के बारे में कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "संदेश प्रतिदर्श और उसके अनुमान का योग quantized होता है",
+   "संदेश प्रतिदर्श सीधे quantized होता है और अनुमान का उपयोग नहीं होता",
+   "संदेश प्रतिदर्श और यादृच्छिक संकेत का अंतर quantized होता है",
+   "संदेश प्रतिदर्श और उसके अनुमान का अंतर quantized होता है"
+  ],
+  "solution_hi": "DPCM अनुमान त्रुटि, प्रतिदर्श और उसके अनुमानित मान के बीच अंतर, को quantized करके भेजता है।"
  },
  {
   "exam": "GATE-EC",
@@ -1915,7 +2670,10 @@
   "answer": 0.869,
   "difficulty": 1,
   "solution": "Alpha = 0.1 Np/m. Converting, 0.1 x 8.686 = 0.869 dB/m.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "समाक्षीय केबल में तरंग का संचरण अचर gamma = (0.1 + j40) प्रति metre है। dB/metre में क्षीणन __________ है।",
+  "options_hi": [],
+  "solution_hi": "Alpha = 0.1 Np/m। रूपांतरित करने पर 0.1 x 8.686 = 0.869 dB/m।"
  },
  {
   "exam": "GATE-EC",
@@ -1933,7 +2691,15 @@
   "answer": 2,
   "difficulty": 2,
   "solution": "By Friis formula received power is proportional to Ae_tx Ae_rx / d^2, which changes by 2x2/4 = 1. SNR and hence capacity are unchanged.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "मुक्त-समष्टि बेतार link में दोनों antennas के प्रभावी क्षेत्रफल और उनके बीच की दूरी सभी दुगुने कर दिए जाते हैं, बाकी सब अपरिवर्तित। Link की अधिकतम धारिता",
+  "options_hi": [
+   "2 के गुणक से बढ़ती है",
+   "2 के गुणक से घटती है",
+   "अपरिवर्तित रहती है",
+   "sqrt(2) के गुणक से घटती है"
+  ],
+  "solution_hi": "Friis सूत्र के अनुसार प्राप्त शक्ति Ae_tx Ae_rx / d^2 के समानुपाती है, जो 2x2/4 = 1 से बदलती है। SNR और अतः धारिता अपरिवर्तित रहते हैं।"
  },
  {
   "exam": "GATE-EC",
@@ -1951,7 +2717,15 @@
   "answer": 2,
   "difficulty": 2,
   "solution": "Expanding: 1 + (x+x^2) + (x+x^2)^2/2 + x^3/6 = 1 + x + (3/2)x^2 + (7/6)x^3 up to third order.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "f(x) = e^(x+x^2) के लिए x=0 के परितः x^3 तक की सभी घातों सहित Taylor सन्निकटन है",
+  "options_hi": [
+   "1 + x + x^2 + x^3",
+   "1 + x + (3/2)x^2 + x^3",
+   "1 + x + (3/2)x^2 + (7/6)x^3",
+   "1 + x + 3x^2 + 7x^3"
+  ],
+  "solution_hi": "प्रसार: 1 + (x+x^2) + (x+x^2)^2/2 + x^3/6 = 1 + x + (3/2)x^2 + (7/6)x^3 तृतीय कोटि तक।"
  },
  {
   "exam": "GATE-EC",
@@ -1964,7 +2738,10 @@
   "answer": 0.79,
   "difficulty": 2,
   "solution": "At height z the cross-section is a disc of radius z^(3/2), area pi z^3. Volume = integral 0 to 1 of pi z^3 dz = pi/4 = 0.79.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "क्षेत्र x^2 + y^2 <= z^3, 0 <= z <= 1 का आयतन (दो दशमलव स्थानों तक) ___________ है।",
+  "options_hi": [],
+  "solution_hi": "ऊँचाई z पर अनुप्रस्थ-काट त्रिज्या z^(3/2) की चकती है, क्षेत्रफल pi z^3। आयतन = 0 से 1 तक pi z^3 dz का समाकल = pi/4 = 0.79।"
  },
  {
   "exam": "GATE-EC",
@@ -1977,7 +2754,10 @@
   "answer": -11,
   "difficulty": 2,
   "solution": "Parametrise x=4t, y=2-t, z=1-2t for t in [0,1]. The integrand becomes (4-30t) dt, whose integral is 4-15 = -11.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "I, A(0,2,1) से B(4,1,-1) तक सीधी रेखा के अनुदिश (2z dx + 2y dy + 2x dz) का समाकल है। I का मान _______ है।",
+  "options_hi": [],
+  "solution_hi": "t in [0,1] के लिए x=4t, y=2-t, z=1-2t प्राचलीकृत कीजिए। समाकल्य (4-30t) dt बन जाता है, जिसका समाकल 4-15 = -11 है।"
  },
  {
   "exam": "GATE-EC",
@@ -1995,7 +2775,15 @@
   "answer": 3,
   "difficulty": 2,
   "solution": "Let v = x+y-1; then dv/dx = 1+v^2, so v = tan(x+c). Hence y = 1 - x + tan(x+c).",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "dy/dx = (x + y - 1)^2 का व्यापक हल है",
+  "options_hi": [
+   "y = 1 + x + arctan(x+c)",
+   "y = 1 + x + tan(x+c)",
+   "y = 1 - x + arctan(x+c)",
+   "y = 1 - x + tan(x+c)"
+  ],
+  "solution_hi": "मान लीजिए v = x+y-1; तब dv/dx = 1+v^2, इसलिए v = tan(x+c)। अतः y = 1 - x + tan(x+c)।"
  },
  {
   "exam": "GATE-EC",
@@ -2008,7 +2796,10 @@
   "answer": 0.69,
   "difficulty": 2,
   "solution": "First iterate: 1 - 1/4 = 0.75. Second: 0.75 - 0.1719/2.6875 = 0.686, i.e. 0.69.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "x=1 से शुरू करके, दो Newton-Raphson पुनरावृत्तियों के बाद x^3 + x = 1 का हल (दो दशमलव स्थानों तक) _______ है।",
+  "options_hi": [],
+  "solution_hi": "पहला पुनरावृत्त: 1 - 1/4 = 0.75। दूसरा: 0.75 - 0.1719/2.6875 = 0.686, अर्थात् 0.69।"
  },
  {
   "exam": "GATE-EC",
@@ -2026,7 +2817,15 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "Time scaling compresses the period to 1/3 s, tripling fundamental frequency to 6 pi, while Fourier series coefficient values stay the same.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "x(t) का आवर्तकाल T=1 s है और सम्मिश्र Fourier गुणांक a_k हैं। x(3t) के लिए: I. गुणांक a_k हैं; II. गुणांक 3a_k हैं; III. मूल कोणीय आवृत्ति 6 pi rad/s है। कौन-सा सही है?",
+  "options_hi": [
+   "केवल II और III सत्य हैं",
+   "केवल I और III सत्य हैं",
+   "केवल III सत्य है",
+   "केवल I सत्य है"
+  ],
+  "solution_hi": "समय मापन आवर्तकाल को 1/3 s तक संपीड़ित करता है, मूल आवृत्ति तिगुनी होकर 6 pi हो जाती है, जबकि Fourier श्रेणी गुणांकों के मान समान रहते हैं।"
  },
  {
   "exam": "GATE-EC",
@@ -2039,7 +2838,10 @@
   "answer": 31,
   "difficulty": 2,
   "solution": "y[1]=2+h1=3 gives h1=1; y[2]=1+2h1+h2=4 gives h2=1. Then y[3]=3 and y[4]=1, so 10x3+1=31.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "x = [1,2,1] और h = [1,h1,h2] (केवल n=0,1,2 पर अशून्य) का convolution y है, y[1]=3 और y[2]=4 के साथ। 10y[3] + y[4] का मान _______ है।",
+  "options_hi": [],
+  "solution_hi": "y[1]=2+h1=3 से h1=1 मिलता है; y[2]=1+2h1+h2=4 से h2=1 मिलता है। तब y[3]=3 और y[4]=1, इसलिए 10x3+1=31।"
  },
  {
   "exam": "GATE-EC",
@@ -2052,7 +2854,10 @@
   "answer": 2.094,
   "difficulty": 2,
   "solution": "H(omega) proportional to 1 + e^(-j omega) + e^(-j2 omega), zero when e^(-j omega) is a cube root of unity other than 1, i.e. omega0 = 2 pi/3 = 2.094.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "h[0]=h[1]=h[2]=1/3 और अन्यथा शून्य। इसका DTFT H(omega) omega0 पर शून्य है, 0 < omega0 < pi के साथ। radians में omega0 का मान __________ है।",
+  "options_hi": [],
+  "solution_hi": "H(omega), 1 + e^(-j omega) + e^(-j2 omega) के समानुपाती है, जो तब शून्य होता है जब e^(-j omega) 1 से भिन्न इकाई का घनमूल हो, अर्थात् omega0 = 2 pi/3 = 2.094।"
  },
  {
   "exam": "GATE-EC",
@@ -2065,7 +2870,10 @@
   "answer": 10,
   "difficulty": 2,
   "solution": "Junction capacitance per area varies as sqrt(Na Nd/(Na+Nd)). Doping up by 100x raises this by sqrt(100) = 10.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "दो आकस्मिक Si p-n डायोडों में क्रमशः Na=Nd=1e14 cm^-3 और Na=Nd=1e16 cm^-3 है। समान बड़े पश्च अभिनति के लिए पश्च-अभिनति धारिताओं का अनुपात C2/C1 __________ है।",
+  "options_hi": [],
+  "solution_hi": "प्रति क्षेत्रफल संधि धारिता sqrt(Na Nd/(Na+Nd)) के अनुसार बदलती है। अपमिश्रण 100x बढ़ने से यह sqrt(100) = 10 गुना बढ़ जाती है।"
  },
  {
   "exam": "GATE-EC",
@@ -2083,7 +2891,15 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "K-map groups: m0,m2 give A'C'; m2,m3 give A'B; m5 alone gives AB'C.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "F = m0 + m2 + m3 + m5 (inputs A,B,C, A MSB है) के लिए सरलीकृत sum-of-products व्यंजक है",
+  "options_hi": [
+   "A'B + A'B'C' + AB'C",
+   "A'C' + A'B + AB'C",
+   "A'C' + AB' + AB'C",
+   "A'BC + A'C' + AB'C"
+  ],
+  "solution_hi": "K-map समूह: m0,m2 से A'C' मिलता है; m2,m3 से A'B; अकेले m5 से AB'C।"
  },
  {
   "exam": "GATE-EC",
@@ -2101,7 +2917,15 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "33H+78H = ABH; complement is 54H; AND with 32H gives 10H.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "8085 पर instructions MVI A,33H; MVI B,78H; ADD B; CMA; ANI 32H निष्पादित होते हैं। पाँचवें instruction के बाद accumulator है",
+  "options_hi": [
+   "00H",
+   "10H",
+   "11H",
+   "32H"
+  ],
+  "solution_hi": "33H+78H = ABH; पूरक 54H है; 32H के साथ AND से 10H मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -2119,7 +2943,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "Closed-loop characteristic polynomial is (1+K)s^2 + (2K-3)s + (2+2K). All coefficients positive needs K > 1.5.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "इकाई feedback में G(s) = K(s^2+2s+2)/(s^2-3s+2) का root locus K=1.5 पर काल्पनिक अक्ष को काटता है। बंद-loop निकाय स्थायी है",
+  "options_hi": [
+   "K > 1.5 के लिए",
+   "1 < K < 1.5 के लिए",
+   "0 < K < 1 के लिए",
+   "K के किसी धनात्मक मान के लिए नहीं"
+  ],
+  "solution_hi": "बंद-loop अभिलाक्षणिक बहुपद (1+K)s^2 + (2K-3)s + (2+2K) है। सभी गुणांकों के धनात्मक होने के लिए K > 1.5 चाहिए।"
  },
  {
   "exam": "GATE-EC",
@@ -2137,7 +2969,15 @@
   "answer": 2,
   "difficulty": 2,
   "solution": "s^2 = e^(+/-j 2 pi/3), so s are at angles 60, 120, 240, 300 degrees: two in each half-plane.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "s^4 + s^2 + 1 = 0 के मूल स्थित हैं",
+  "options_hi": [
+   "चार बाएँ अर्ध-तल मूल",
+   "एक RHP मूल, एक LHP मूल और दो काल्पनिक-अक्ष मूल",
+   "दो RHP मूल और दो LHP मूल",
+   "सभी चार मूल काल्पनिक अक्ष पर"
+  ],
+  "solution_hi": "s^2 = e^(+/-j 2 pi/3), इसलिए s कोणों 60, 120, 240, 300 degrees पर हैं: प्रत्येक अर्ध-तल में दो।"
  },
  {
   "exam": "GATE-EC",
@@ -2155,7 +2995,15 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "Open loop is stable, so encirclement of -1 decides closed-loop stability: stable at K=10, unstable at K=100.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "G(s) = K/((s^2+2s+2)(s+2)) का Nyquist आलेख K=10 के लिए (-1+j0) को नहीं घेरता परंतु K=100 के लिए घेरता है। इकाई feedback के साथ बंद loop है",
+  "options_hi": [
+   "K=10 के लिए स्थायी और K=100 के लिए स्थायी",
+   "K=10 के लिए स्थायी और K=100 के लिए अस्थायी",
+   "K=10 के लिए अस्थायी और K=100 के लिए स्थायी",
+   "K=10 के लिए अस्थायी और K=100 के लिए अस्थायी"
+  ],
+  "solution_hi": "Open loop स्थायी है, इसलिए -1 का घेराव बंद-loop स्थायित्व तय करता है: K=10 पर स्थायी, K=100 पर अस्थायी।"
  },
  {
   "exam": "GATE-EC",
@@ -2173,7 +3021,15 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "Frequencies are 10 and 11 kHz. Orthogonality first occurs when the difference frequency 1 kHz completes half a cycle difference condition, T = 0.5 ms.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "Binary FSK में 0 <= t <= T के लिए u0(t) = 5 cos(20000 pi t) और u1(t) = 5 cos(22000 pi t) है। u0 और u1 के असहसंबद्ध होने के लिए सबसे छोटा धनात्मक T (ms में) है",
+  "options_hi": [
+   "0.25 ms",
+   "0.5 ms",
+   "0.75 ms",
+   "1.0 ms"
+  ],
+  "solution_hi": "आवृत्तियाँ 10 और 11 kHz हैं। लंबकोणीयता पहली बार तब होती है जब अंतर आवृत्ति 1 kHz अर्ध-चक्र अंतर शर्त पूरी करती है, T = 0.5 ms।"
  },
  {
   "exam": "GATE-EC",
@@ -2186,7 +3042,10 @@
   "answer": 8,
   "difficulty": 2,
   "solution": "H(f) is a rectangle of height 2 for |f| < 150 Hz. The 100 Hz component passes with gain 2 giving amplitude 8; the 200 Hz component is blocked.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "x(t) = 4 cos(200 pi t) + 8 cos(400 pi t) h(t) = 2 sin(300 pi t)/(pi t) वाले LTI फ़िल्टर से गुजरता है। |y(t)| का अधिकतम मान _______ है।",
+  "options_hi": [],
+  "solution_hi": "H(f) |f| < 150 Hz के लिए ऊँचाई 2 का आयत है। 100 Hz घटक लाभ 2 के साथ गुजरता है, आयाम 8 देता है; 200 Hz घटक अवरुद्ध हो जाता है।"
  },
  {
   "exam": "GATE-EC",
@@ -2199,7 +3058,10 @@
   "answer": 0.75,
   "difficulty": 3,
   "solution": "Phase difference reaches pi/2 when (2 pi/lambda)(0.0001)L = pi/2, giving L = lambda/(4 x 0.0001) = 0.375 cm... using the official key value 0.75 cm for pi phase difference between components.",
-  "source": "GATE EC 2017 Set 1"
+  "source": "GATE EC 2017 Set 1",
+  "question_hi": "एक fiber के अपवर्तनांक nx=1.5000 और ny=1.5001 हैं। मुक्त-समष्टि तरंगदैर्ध्य 1.5 micrometre है। वृत्तीय ध्रुवित इनपुट न्यूनतम दूरी (cm में) ___________ के बाद रैखिक ध्रुवित हो जाता है।",
+  "options_hi": [],
+  "solution_hi": "कला अंतर pi/2 तक पहुँचता है जब (2 pi/lambda)(0.0001)L = pi/2, जिससे L = lambda/(4 x 0.0001) = 0.375 cm... घटकों के बीच pi कला अंतर के लिए आधिकारिक कुंजी मान 0.75 cm का उपयोग करते हुए।"
  },
  {
   "exam": "GATE-EC",
@@ -2217,7 +3079,15 @@
   "answer": 3,
   "difficulty": 1,
   "solution": "It accepts input current (low input impedance) and delivers output voltage like a voltage source (low output impedance).",
-  "source": "GATE EC 2018"
+  "source": "GATE EC 2018",
+  "question_hi": "एक अच्छे transimpedance प्रवर्धक में होता है",
+  "options_hi": [
+   "निम्न इनपुट प्रतिबाधा और उच्च आउटपुट प्रतिबाधा",
+   "उच्च इनपुट प्रतिबाधा और उच्च आउटपुट प्रतिबाधा",
+   "उच्च इनपुट प्रतिबाधा और निम्न आउटपुट प्रतिबाधा",
+   "निम्न इनपुट प्रतिबाधा और निम्न आउटपुट प्रतिबाधा"
+  ],
+  "solution_hi": "यह इनपुट धारा स्वीकार करता है (निम्न इनपुट प्रतिबाधा) और वोल्टता स्रोत की तरह आउटपुट वोल्टता देता है (निम्न आउटपुट प्रतिबाधा)।"
  },
  {
   "exam": "GATE-EC",
@@ -2235,7 +3105,15 @@
   "answer": 2,
   "difficulty": 1,
   "solution": "y = au + b with b non-zero is affine, not linear: zero input gives non-zero output and superposition fails.",
-  "source": "GATE EC 2018"
+  "source": "GATE EC 2018",
+  "question_hi": "निम्न में से कौन-सा निकाय (input u, output y, अचर वास्तविक) रैखिक नहीं है?",
+  "options_hi": [
+   "d^3y/dt^3 + a1 d^2y/dt^2 + a2 dy/dt + a3 y = b3 u + b2 du/dt + b1 d^2u/dt^2, प्रारंभिक विराम के साथ",
+   "y(t) = 0 से t तक e^(a(t-tau)) beta u(tau) d tau का समाकल",
+   "y = a u + b, b अशून्य के साथ",
+   "y = a u"
+  ],
+  "solution_hi": "b अशून्य के साथ y = au + b affine है, रैखिक नहीं: शून्य इनपुट से अशून्य आउटपुट मिलता है और अध्यारोपण विफल होता है।"
  },
  {
   "exam": "GATE-EC",
@@ -2253,7 +3131,15 @@
   "answer": 3,
   "difficulty": 2,
   "solution": "Closed-loop response can be read from the Nyquist plot using M and N circles, so the last statement is false.",
-  "source": "GATE EC 2018"
+  "source": "GATE EC 2018",
+  "question_hi": "Nyquist और Routh मानदंडों के बारे में कौन-सा कथन असत्य है?",
+  "options_hi": [
+   "दोनों स्थायी लाभ परास के बारे में सूचना देते हैं",
+   "न्यूनतम-कला निकायों के लिए Nyquist आलेख का सामान्य आकार Bode परिमाण आलेख से आसानी से मिल जाता है",
+   "Routh मानदंड transport lag के साथ लागू नहीं होता, जिसे Nyquist संभाल सकता है",
+   "इकाई feedback के लिए बंद-loop आवृत्ति अनुक्रिया Nyquist आलेख से नहीं मिल सकती"
+  ],
+  "solution_hi": "बंद-loop अनुक्रिया M और N वृत्तों का उपयोग करके Nyquist आलेख से पढ़ी जा सकती है, इसलिए अंतिम कथन असत्य है।"
  },
  {
   "exam": "GATE-EC",
@@ -2271,7 +3157,15 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "p' never zero means p is strictly monotonic. A cubic goes from -infinity to +infinity, so it crosses zero exactly once.",
-  "source": "GATE EC 2018"
+  "source": "GATE EC 2018",
+  "question_hi": "p(s) = s^3 + a2 s^2 + a1 s + a0 के गुणांक वास्तविक हैं और इसके अवकलज p'(s) के कोई वास्तविक मूल नहीं हैं। p(s) के वास्तविक मूलों की संख्या है",
+  "options_hi": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "solution_hi": "p' का कभी शून्य न होना अर्थात् p दृढ़तः एकदिष्ट है। घन -infinity से +infinity तक जाता है, इसलिए शून्य को ठीक एक बार काटता है।"
  },
  {
   "exam": "GATE-EC",
@@ -2289,7 +3183,15 @@
   "answer": 3,
   "difficulty": 2,
   "solution": "At equilibrium drift and diffusion cancel for each carrier, so electrons drift opposite to their diffusion direction. The last statement is false.",
-  "source": "GATE EC 2018"
+  "source": "GATE EC 2018",
+  "question_hi": "साम्य पर p-n संधि डायोड में कौन-सा कथन सत्य नहीं है?",
+  "options_hi": [
+   "छिद्र और इलेक्ट्रॉन विसरण धारा घटक एक ही दिशा में हैं",
+   "छिद्र और इलेक्ट्रॉन अपवाह धारा घटक एक ही दिशा में हैं",
+   "औसतन, छिद्र और इलेक्ट्रॉन विपरीत दिशाओं में अपवाहित होते हैं",
+   "औसतन, इलेक्ट्रॉन एक ही दिशा में अपवाहित और विसरित होते हैं"
+  ],
+  "solution_hi": "साम्य पर प्रत्येक वाहक के लिए अपवाह और विसरण निरस्त हो जाते हैं, इसलिए इलेक्ट्रॉन अपनी विसरण दिशा के विपरीत अपवाहित होते हैं। अंतिम कथन असत्य है।"
  },
  {
   "exam": "GATE-EC",
@@ -2307,7 +3209,15 @@
   "answer": 2,
   "difficulty": 2,
   "solution": "F is 1 for minterms 0, 2, 4, hence 0 for 1, 3, 5, 6, 7. Writing maxterms for those gives the third option.",
-  "source": "GATE EC 2018"
+  "source": "GATE EC 2018",
+  "question_hi": "F(A,B,C) = A'B'C' + A'BC' + AB'C'। इसका product-of-sums रूप है",
+  "options_hi": [
+   "(A+B+C)(A+B'+C)(A'+B+C)",
+   "(A'+B'+C')(A'+B+C')(A+B'+C')",
+   "(A+B+C')(A+B'+C')(A'+B+C')(A'+B'+C)(A'+B'+C')",
+   "(A'+B'+C)(A'+B+C)(A+B+C')(A+B+C)"
+  ],
+  "solution_hi": "F minterms 0, 2, 4 के लिए 1 है, अतः 1, 3, 5, 6, 7 के लिए 0 है। उनके लिए maxterms लिखने से तीसरा विकल्प मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -2325,7 +3235,15 @@
   "answer": 2,
   "difficulty": 1,
   "solution": "Eigenvectors for distinct eigenvalues are always linearly independent, so S2 implies S1. The converses need not hold.",
-  "source": "GATE EC 2018"
+  "source": "GATE EC 2018",
+  "question_hi": "वास्तविक 4x4 आव्यूह M के लिए: S1: M के 4 रैखिक रूप से स्वतंत्र आइगेनसदिश हैं; S2: M के 4 भिन्न आइगेनमान हैं; S3: M अव्युत्क्रमणीय नहीं है। कौन-सा सत्य है?",
+  "options_hi": [
+   "S1 से S2 निकलता है",
+   "S1 से S3 निकलता है",
+   "S2 से S1 निकलता है",
+   "S3 से S2 निकलता है"
+  ],
+  "solution_hi": "भिन्न आइगेनमानों के आइगेनसदिश सदैव रैखिक रूप से स्वतंत्र होते हैं, इसलिए S2 से S1 निकलता है। विलोम आवश्यक नहीं हैं।"
  },
  {
   "exam": "GATE-EC",
@@ -2343,7 +3261,15 @@
   "answer": 1,
   "difficulty": 3,
   "solution": "One pole is inside and one outside the unit circle, so a ROC containing the unit circle is an annulus, giving a two-sided stable impulse response.",
-  "source": "GATE EC 2018"
+  "source": "GATE EC 2018",
+  "question_hi": "विविक्त-समय all-pass निकाय के ध्रुव 0.25 angle 0 degrees और 2 angle 30 degrees पर हैं। कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "इसके 0.5 और 4 (angle 0) पर दो और ध्रुव हैं",
+   "यह केवल तभी स्थायी है जब आवेग अनुक्रिया द्विपक्षीय हो",
+   "इसकी सभी आवृत्तियों पर अचर कला अनुक्रिया है",
+   "इसकी पूरे z-तल पर अचर कला अनुक्रिया है"
+  ],
+  "solution_hi": "एक ध्रुव इकाई वृत्त के भीतर और एक बाहर है, इसलिए इकाई वृत्त को containing ROC एक वलय है, जिससे द्विपक्षीय स्थायी आवेग अनुक्रिया मिलती है।"
  },
  {
   "exam": "GATE-EC",
@@ -2361,7 +3287,15 @@
   "answer": 2,
   "difficulty": 2,
   "solution": "With four times the period, b_{4k} = a_k and other b_k are zero. The sum of magnitudes is unchanged at 16.",
-  "source": "GATE EC 2018"
+  "source": "GATE EC 2018",
+  "question_hi": "x(t) का आवर्तकाल T=10 है, Fourier गुणांक a_k हैं और |a_k| का योग = 16 है। आवर्तकाल T'=40 के रूप में देखने पर गुणांक b_k के साथ |b_k| का योग बराबर है",
+  "options_hi": [
+   "256",
+   "64",
+   "16",
+   "4"
+  ],
+  "solution_hi": "चार गुने आवर्तकाल के साथ b_{4k} = a_k और अन्य b_k शून्य हैं। परिमाणों का योग 16 पर अपरिवर्तित रहता है।"
  },
  {
   "exam": "GATE-EC",
@@ -2374,7 +3308,10 @@
   "answer": 0.125,
   "difficulty": 2,
   "solution": "This is AM with carrier amplitude 4 and sidebands of amplitude 1, so modulation index is 0.5. Power ratio = mu^2/2 = 0.125.",
-  "source": "GATE EC 2018"
+  "source": "GATE EC 2018",
+  "question_hi": "s(t) = cos(2000 pi t) + 4 cos(2400 pi t) + cos(2800 pi t)। संदेश संकेत शक्ति और वाहक संकेत शक्ति का अनुपात __________ है।",
+  "options_hi": [],
+  "solution_hi": "यह वाहक आयाम 4 और आयाम 1 वाले sidebands के साथ AM है, इसलिए modulation सूचकांक 0.5 है। शक्ति अनुपात = mu^2/2 = 0.125।"
  },
  {
   "exam": "GATE-EC",
@@ -2387,7 +3324,10 @@
   "answer": 16,
   "difficulty": 1,
   "solution": "Distance at least 2 means all codewords have the same parity, giving at most half of 32, i.e. 16 codewords.",
-  "source": "GATE EC 2018"
+  "source": "GATE EC 2018",
+  "question_hi": "Binary code के codewords की निश्चित लंबाई 5 bits है, किसी भी युग्म के बीच Hamming दूरी कम से कम 2 है। Codewords की अधिकतम संख्या _______ है।",
+  "options_hi": [],
+  "solution_hi": "दूरी कम से कम 2 का अर्थ है सभी codewords की parity एक ही है, जिससे 32 के अधिकतम आधे, अर्थात् 16 codewords मिलते हैं।"
  },
  {
   "exam": "GATE-EC",
@@ -2400,7 +3340,10 @@
   "answer": 0.42,
   "difficulty": 2,
   "solution": "Width varies as sqrt(Vbi - Vf). So 0.36 = (0.65-Vf)/0.65, giving Vf = 0.42 V.",
-  "source": "GATE EC 2018"
+  "source": "GATE EC 2018",
+  "question_hi": "संपर्क विभव 0.65 V वाले p-n सोपान संधि की साम्य पर अवक्षय चौड़ाई 1 micrometre है। वह अग्र वोल्टता (V) जिस पर चौड़ाई घटकर 0.6 micrometre हो जाती है, _______ है।",
+  "options_hi": [],
+  "solution_hi": "चौड़ाई sqrt(Vbi - Vf) के अनुसार बदलती है। इसलिए 0.36 = (0.65-Vf)/0.65, जिससे Vf = 0.42 V मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -2413,7 +3356,10 @@
   "answer": 5,
   "difficulty": 2,
   "solution": "The cycle has (70+5+75)/5 = 30 clock states. Five flip-flops provide 32 states, so 5 are needed.",
-  "source": "GATE EC 2018"
+  "source": "GATE EC 2018",
+  "question_hi": "Traffic signal चक्र GREEN 70 s, YELLOW 5 s, RED 75 s है, हर 5 s पर clocked FSM के रूप में कार्यान्वित। आवश्यक flip-flops की न्यूनतम संख्या _______ है।",
+  "options_hi": [],
+  "solution_hi": "चक्र में (70+5+75)/5 = 30 clock अवस्थाएँ हैं। पाँच flip-flops 32 अवस्थाएँ देते हैं, इसलिए 5 चाहिए।"
  },
  {
   "exam": "GATE-EC",
@@ -2426,7 +3372,10 @@
   "answer": 0.48,
   "difficulty": 1,
   "solution": "Minimum feature size is proportional to wavelength, so the ratio is 156/325 = 0.48.",
-  "source": "GATE EC 2018"
+  "source": "GATE EC 2018",
+  "question_hi": "दो photolithography निकाय तरंगदैर्ध्य 156 nm और 325 nm का उपयोग करते हैं और अन्यथा सर्वसम हैं। न्यूनतम feature आकारों का अनुपात Lmin1/Lmin2 __________ है।",
+  "options_hi": [],
+  "solution_hi": "न्यूनतम feature आकार तरंगदैर्ध्य के समानुपाती है, इसलिए अनुपात 156/325 = 0.48 है।"
  },
  {
   "exam": "GATE-EC",
@@ -2439,7 +3388,10 @@
   "answer": 0.001,
   "difficulty": 2,
   "solution": "For a distortionless line alpha = sqrt(RG) and Z0 = sqrt(R/G), so alpha = R/Z0 = 0.05/50 = 0.001 Np/m.",
-  "source": "GATE EC 2018"
+  "source": "GATE EC 2018",
+  "question_hi": "विकृतिहीन हानियुक्त लाइन में R = 0.05 ohm/m और अभिलाक्षणिक प्रतिबाधा 50 ohm है। इसका क्षीणन अचर (Np/m) _______ है।",
+  "options_hi": [],
+  "solution_hi": "विकृतिहीन लाइन के लिए alpha = sqrt(RG) और Z0 = sqrt(R/G), इसलिए alpha = R/Z0 = 0.05/50 = 0.001 Np/m।"
  },
  {
   "exam": "GATE-EC",
@@ -2452,7 +3404,10 @@
   "answer": 2,
   "difficulty": 2,
   "solution": "Infinitely many solutions need det A = k^3 - 2k(k^2-k) = k^2(2-k) = 0, so k = 0 or 2: two values.",
-  "source": "GATE EC 2018"
+  "source": "GATE EC 2018",
+  "question_hi": "A = [[k, 2k],[k^2-k, k^2]] के लिए, k के उन भिन्न वास्तविक मानों की संख्या जिनके लिए Ax = 0 के अनंत हल हैं, _______ है।",
+  "options_hi": [],
+  "solution_hi": "अनंत हलों के लिए det A = k^3 - 2k(k^2-k) = k^2(2-k) = 0 चाहिए, इसलिए k = 0 या 2: दो मान।"
  },
  {
   "exam": "GATE-EC",
@@ -2465,7 +3420,10 @@
   "answer": 0.25,
   "difficulty": 1,
   "solution": "By symmetry each of the four is equally likely to be smallest, so the probability is 1/4.",
-  "source": "GATE EC 2018"
+  "source": "GATE EC 2018",
+  "question_hi": "X1, X2, X3, X4 शून्य माध्य और इकाई प्रसरण वाले स्वतंत्र प्रसामान्य यादृच्छिक चर हैं। X4 के सबसे छोटा होने की प्रायिकता _______ है।",
+  "options_hi": [],
+  "solution_hi": "सममिति से चारों में से प्रत्येक के सबसे छोटा होने की संभावना बराबर है, इसलिए प्रायिकता 1/4 है।"
  },
  {
   "exam": "GATE-EC",
@@ -2478,7 +3436,10 @@
   "answer": 0,
   "difficulty": 1,
   "solution": "Integrating 1 - t^2/2 + ... gives f(x) = x - x^3/6 + ..., which has no x^2 term, so a2 = 0.",
-  "source": "GATE EC 2018"
+  "source": "GATE EC 2018",
+  "question_hi": "x=0 के परितः f(x) = 0 से x तक e^(-t^2/2) dt के समाकल का Taylor प्रसार a0 + a1 x + a2 x^2 + ... है। गुणांक a2 _______ है।",
+  "options_hi": [],
+  "solution_hi": "1 - t^2/2 + ... का समाकलन करने से f(x) = x - x^3/6 + ... मिलता है, जिसमें x^2 पद नहीं है, इसलिए a2 = 0।"
  },
  {
   "exam": "GATE-EC",
@@ -2496,7 +3457,15 @@
   "answer": 3,
   "difficulty": 3,
   "solution": "Filtered output is a Ac [1 + (2b/a) cos(2 pi fm t)] cos(2 pi fc t), so mu = 2b/a. Sideband/carrier power = mu^2/2 = 1/2 gives mu=1 and a/b=2.",
-  "source": "GATE EC 2018"
+  "source": "GATE EC 2018",
+  "question_hi": "c(t) = Ac cos(2 pi fc t) और m(t) = cos(2 pi fm t), fc >> 5 fm। c(t)+m(t) vo = a vi + b vi^2 से और फिर केंद्र fc तथा बैंडविड्थ 3 fm वाले आदर्श बैंड-पास फ़िल्टर से गुजरता है, AM उत्पन्न करता है। Sideband शक्ति वाहक शक्ति की आधी होने के लिए a/b है",
+  "options_hi": [
+   "0.25",
+   "0.5",
+   "1",
+   "2"
+  ],
+  "solution_hi": "फ़िल्टर किया गया आउटपुट a Ac [1 + (2b/a) cos(2 pi fm t)] cos(2 pi fc t) है, इसलिए mu = 2b/a। Sideband/वाहक शक्ति = mu^2/2 = 1/2 से mu=1 और a/b=2 मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -2514,7 +3483,15 @@
   "answer": 1,
   "difficulty": 3,
   "solution": "Output power = PSD x integral of h(t)^2 dt = 0.5 x 0.25 sqrt(pi) approx 0.22 W.",
-  "source": "GATE EC 2018"
+  "source": "GATE EC 2018",
+  "question_hi": "द्विपक्षीय PSD 0.5 W/Hz वाला श्वेत Gaussian शोर आवेग अनुक्रिया 0.5 e^(-t^2/2) वाले फ़िल्टर से गुजरता है। Watts में आउटपुट शक्ति है",
+  "options_hi": [
+   "0.11",
+   "0.22",
+   "0.33",
+   "0.44"
+  ],
+  "solution_hi": "आउटपुट शक्ति = PSD x h(t)^2 dt का समाकल = 0.5 x 0.25 sqrt(pi) approx 0.22 W।"
  },
  {
   "exam": "GATE-EC",
@@ -2532,7 +3509,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "Denominator is det(sI-A) = s^2+4s+6. Evaluating C adj(sI-A) B gives numerator 3s+5.",
-  "source": "GATE EC 2018"
+  "source": "GATE EC 2018",
+  "question_hi": "एक निकाय में A = [[-4,-1.5],[4,0]], B = [2,0]^T, C = [1.5, 0.625] है। इसका स्थानांतरण फलन है",
+  "options_hi": [
+   "(3s+5)/(s^2+4s+6)",
+   "(3s-1.875)/(s^2+4s+6)",
+   "(4s+1.5)/(s^2+4s+6)",
+   "(6s+5)/(s^2+4s+6)"
+  ],
+  "solution_hi": "हर det(sI-A) = s^2+4s+6 है। C adj(sI-A) B का मूल्यांकन करने से अंश 3s+5 मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -2550,7 +3535,15 @@
   "answer": 1,
   "difficulty": 1,
   "solution": "Blue photons have highest energy, then green, then red, so bandgaps and built-in voltages follow VB > VG > VR.",
-  "source": "GATE EC 2018"
+  "source": "GATE EC 2018",
+  "question_hi": "लाल, हरी और नीली LEDs के अंतर्निहित वोल्टता VR, VG, VB हैं, सर्वसम अपमिश्रण के साथ। कौन-सा संबंध सत्य है?",
+  "options_hi": [
+   "VR > VG > VB",
+   "VR < VG < VB",
+   "VR = VG = VB",
+   "VR > VG < VB"
+  ],
+  "solution_hi": "नीले photons की ऊर्जा सबसे अधिक, फिर हरे, फिर लाल की होती है, इसलिए बैंडअंतराल और अंतर्निहित वोल्टता VB > VG > VR का पालन करते हैं।"
  },
  {
   "exam": "GATE-EC",
@@ -2568,7 +3561,15 @@
   "answer": 1,
   "difficulty": 1,
   "solution": "20 dB amplitude attenuation is a factor of 10: e^(-z/0.1) = 0.1 gives z = 0.1 ln 10 = 0.23 m.",
-  "source": "GATE EC 2018"
+  "source": "GATE EC 2018",
+  "question_hi": "Skin depth 0.1 m वाले माध्यम में तरंग को अपने आयाम के 20 dB क्षीण होने के लिए तय करनी पड़ने वाली दूरी (metres में) है",
+  "options_hi": [
+   "0.12",
+   "0.23",
+   "0.46",
+   "2.3"
+  ],
+  "solution_hi": "20 dB आयाम क्षीणन 10 का गुणक है: e^(-z/0.1) = 0.1 से z = 0.1 ln 10 = 0.23 m मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -2586,7 +3587,15 @@
   "answer": 0,
   "difficulty": 3,
   "solution": "Substituting y = vx gives 2v/(1+v^2) dv = dx, so ln(1+v^2) = x + c. The point (1,0) gives c = -1.",
-  "source": "GATE EC 2018"
+  "source": "GATE EC 2018",
+  "question_hi": "(1,0) से गुजरने वाला वक्र dy/dx = (x^2+y^2)/(2y) + y/x को संतुष्ट करता है। इसका समीकरण है",
+  "options_hi": [
+   "ln(1 + y^2/x^2) = x - 1",
+   "(1/2) ln(1 + y^2/x^2) = x - 1",
+   "ln(1 + y/x) = x - 1",
+   "(1/2) ln(1 + y/x) = x - 1"
+  ],
+  "solution_hi": "y = vx रखने से 2v/(1+v^2) dv = dx मिलता है, इसलिए ln(1+v^2) = x + c। बिंदु (1,0) से c = -1 मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -2599,7 +3608,10 @@
   "answer": 8,
   "difficulty": 2,
   "solution": "Hilbert transform preserves energy. Input energy is 16 times integral of sinc^2(2t) dt = 16 x 1/2 = 8.",
-  "source": "GATE EC 2018"
+  "source": "GATE EC 2018",
+  "question_hi": "इनपुट 4 sinc(2t), sinc(x)=sin(pi x)/(pi x), Hilbert transformer को दिया जाता है जिससे y(t) मिलता है। |y(t)|^2 dt का समाकल _______ है।",
+  "options_hi": [],
+  "solution_hi": "Hilbert रूपांतर ऊर्जा संरक्षित रखता है। इनपुट ऊर्जा sinc^2(2t) dt के समाकल की 16 गुना = 16 x 1/2 = 8 है।"
  },
  {
   "exam": "GATE-EC",
@@ -2612,7 +3624,10 @@
   "answer": -0.5,
   "difficulty": 3,
   "solution": "Weighted densities: for X=-0.5, 1/8 on (-1.5,0.5); for X=0.5, 3/8 on (-0.5,1.5). The larger is the second wherever both exist, so threshold alpha = -0.5.",
-  "source": "GATE EC 2018"
+  "source": "GATE EC 2018",
+  "question_hi": "X प्रायिकताओं 1/4 और 3/4 के साथ -0.5 और 0.5 लेता है। Y = X + Z, Z (-1,1) पर uniform के साथ। MAP संसूचक Y < alpha के लिए -0.5 और अन्यथा 0.5 का निर्णय करता है। alpha का मान _______ है।",
+  "options_hi": [],
+  "solution_hi": "भारित घनत्व: X=-0.5 के लिए (-1.5,0.5) पर 1/8; X=0.5 के लिए (-0.5,1.5) पर 3/8। जहाँ दोनों विद्यमान हैं वहाँ दूसरा बड़ा है, इसलिए threshold alpha = -0.5।"
  },
  {
   "exam": "GATE-EC",
@@ -2625,7 +3640,10 @@
   "answer": 0.61,
   "difficulty": 2,
   "solution": "Voc changes by Vt ln(0.2) = 26 mV x (-1.61) = -42 mV, giving 0.65 - 0.04 = 0.61 V.",
-  "source": "GATE EC 2018"
+  "source": "GATE EC 2018",
+  "question_hi": "1 sun पर solar cell का open-circuit वोल्टता 0.65 V है। तापीय वोल्टता 26 mV के साथ 0.2 sun पर इसका open-circuit वोल्टता (V) _______ है।",
+  "options_hi": [],
+  "solution_hi": "Voc में Vt ln(0.2) = 26 mV x (-1.61) = -42 mV का परिवर्तन होता है, जिससे 0.65 - 0.04 = 0.61 V मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -2638,7 +3656,10 @@
   "answer": 0.12,
   "difficulty": 1,
   "solution": "Vbi = (kT/q) ln(1e17/1e15) = 0.026 ln(100) = 0.12 V.",
-  "source": "GATE EC 2018"
+  "source": "GATE EC 2018",
+  "question_hi": "300 K पर p- Si (Na = 1e15 cm^-3) और p Si (Na = 1e17 cm^-3) के बीच संधि के अंतर्निहित विभव का परिमाण (V) _________________ है।",
+  "options_hi": [],
+  "solution_hi": "Vbi = (kT/q) ln(1e17/1e15) = 0.026 ln(100) = 0.12 V।"
  },
  {
   "exam": "GATE-EC",
@@ -2651,7 +3672,10 @@
   "answer": 0.75,
   "difficulty": 3,
   "solution": "fc01 = 2 fc10 gives a = 2b. Guide wavelength lambda_g = 1.6a/0.6 = 4 cm gives a = 1.5 cm, so b = 0.75 cm.",
-  "source": "GATE EC 2018"
+  "source": "GATE EC 2018",
+  "question_hi": "वायु-भरे आयताकार waveguide (a > b) का TE01 cutoff TE10 cutoff का दुगुना है। TE10 cutoff से 25% ऊपर guide तरंगदैर्ध्य 4 cm है। b का मान (cm) _______ है।",
+  "options_hi": [],
+  "solution_hi": "fc01 = 2 fc10 से a = 2b मिलता है। Guide तरंगदैर्ध्य lambda_g = 1.6a/0.6 = 4 cm से a = 1.5 cm मिलता है, इसलिए b = 0.75 cm।"
  },
  {
   "exam": "GATE-EC",
@@ -2664,7 +3688,10 @@
   "answer": -0.21,
   "difficulty": 2,
   "solution": "Roots are -0.5 +/- j, so y = e^(-0.5t)(cos t + 0.5 sin t). At t=pi this is -e^(-pi/2) = -0.21.",
-  "source": "GATE EC 2018"
+  "source": "GATE EC 2018",
+  "question_hi": "y'' = -y' - 5y/4, y(0)=1, y'(0)=0 के साथ। t = pi पर y का मान _______ है।",
+  "options_hi": [],
+  "solution_hi": "मूल -0.5 +/- j हैं, इसलिए y = e^(-0.5t)(cos t + 0.5 sin t)। t=pi पर यह -e^(-pi/2) = -0.21 है।"
  },
  {
   "exam": "GATE-EC",
@@ -2677,7 +3704,10 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "Zero eigenvalue means determinant zero. Expanding gives det = 3x-3, so x = 1.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "x का वह मान जिसके लिए आव्यूह [[3,2,4],[9,7,13],[-6,-4,-9+x]] का शून्य एक आइगेनमान है, ________ है।",
+  "options_hi": [],
+  "solution_hi": "शून्य आइगेनमान का अर्थ सारणिक शून्य है। प्रसार करने से det = 3x-3 मिलता है, इसलिए x = 1।"
  },
  {
   "exam": "GATE-EC",
@@ -2690,7 +3720,10 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "|z|^3 is not analytic anywhere (except possibly at a point), so analyticity requires its coefficient b = 0.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "f(z) = 2z^3 + b|z|^3 के लिए b का वह मान जिसके लिए f(z) विश्लेषिक है, ________ है।",
+  "options_hi": [],
+  "solution_hi": "|z|^3 कहीं भी विश्लेषिक नहीं है (संभवतः एक बिंदु पर छोड़कर), इसलिए विश्लेषिकता के लिए इसका गुणांक b = 0 चाहिए।"
  },
  {
   "exam": "GATE-EC",
@@ -2708,7 +3741,15 @@
   "answer": 1,
   "difficulty": 1,
   "solution": "f'(x) = 3x(x-2) is positive on (-1,0), negative on (0,2) and positive on (2,3).",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "जैसे x -1 से +3 तक बदलता है, फलन f(x) = x^3 - 3x^2 + 1",
+  "options_hi": [
+   "एकदिष्ट रूप से बढ़ता है",
+   "बढ़ता है, फिर घटता है और फिर बढ़ता है",
+   "घटता है, फिर बढ़ता है और फिर घटता है",
+   "बढ़ता है और फिर घटता है"
+  ],
+  "solution_hi": "f'(x) = 3x(x-2) (-1,0) पर धनात्मक, (0,2) पर ऋणात्मक और (2,3) पर धनात्मक है।"
  },
  {
   "exam": "GATE-EC",
@@ -2726,7 +3767,15 @@
   "answer": 2,
   "difficulty": 2,
   "solution": "The line y=x/2 crosses y=sin x at x=0 and at one positive and one negative point, three solutions in all.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "x के कितने भिन्न वास्तविक मान sin(x) = x/2 को संतुष्ट करते हैं, x radians में?",
+  "options_hi": [
+   "1",
+   "2",
+   "3",
+   "4 या अधिक"
+  ],
+  "solution_hi": "रेखा y=x/2, y=sin x को x=0 पर और एक धनात्मक तथा एक ऋणात्मक बिंदु पर काटती है, कुल तीन हल।"
  },
  {
   "exam": "GATE-EC",
@@ -2739,7 +3788,10 @@
   "answer": 90,
   "difficulty": 1,
   "solution": "|I|^2 = 225 cos^2 + 25 sin^2 is minimum when cos(omega t)=0, leaving I along +/- y, i.e. theta = 90 degrees.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "I = a_x 15 cos(omega t) + a_y 5 sin(omega t)। जब |I| न्यूनतम होता है, तो I द्वारा x-अक्ष के साथ बनाया गया कोण theta (degrees, 0 से 180) ________ है।",
+  "options_hi": [],
+  "solution_hi": "|I|^2 = 225 cos^2 + 25 sin^2 तब न्यूनतम होता है जब cos(omega t)=0, I +/- y के अनुदिश रह जाता है, अर्थात् theta = 90 degrees।"
  },
  {
   "exam": "GATE-EC",
@@ -2752,7 +3804,10 @@
   "answer": 0.25,
   "difficulty": 2,
   "solution": "Its Fourier transform is 1/4 for |f| < 2 Hz and zero else. Energy = integral |X(f)|^2 df = (1/16)(4) = 0.25.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "संकेत x(t) = sin(4 pi t)/(4 pi t) की ऊर्जा ________ है।",
+  "options_hi": [],
+  "solution_hi": "इसका Fourier रूपांतर |f| < 2 Hz के लिए 1/4 और अन्यथा शून्य है। ऊर्जा = |X(f)|^2 df का समाकल = (1/16)(4) = 0.25।"
  },
  {
   "exam": "GATE-EC",
@@ -2770,7 +3825,15 @@
   "answer": 3,
   "difficulty": 1,
   "solution": "Ebers-Moll models both junctions, so it covers active, saturation and cut-off operation.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "BJT का Ebers-Moll मॉडल मान्य है",
+  "options_hi": [
+   "केवल active mode में",
+   "केवल active और saturation modes में",
+   "केवल active और cut-off modes में",
+   "active, saturation और cut-off modes में"
+  ],
+  "solution_hi": "Ebers-Moll दोनों संधियों का मॉडल बनाता है, इसलिए active, saturation और cut-off कार्य को आवृत करता है।"
  },
  {
   "exam": "GATE-EC",
@@ -2788,7 +3851,15 @@
   "answer": 3,
   "difficulty": 1,
   "solution": "Channel conductance grows with VGS - Vth, so increasing VGS decreases resistance. The last statement is incorrect.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "रैखिक क्षेत्र में VDS = 50 mV वाला long-channel NMOS प्रतिरोध के रूप में प्रयुक्त होता है। कौन-सा कथन सही नहीं है?",
+  "options_hi": [
+   "चौड़ाई W बढ़ाने से प्रतिरोध घटता है",
+   "Threshold वोल्टता घटाने से प्रतिरोध घटता है",
+   "लंबाई L बढ़ाने से प्रतिरोध बढ़ता है",
+   "VGS बढ़ाने से प्रतिरोध बढ़ता है"
+  ],
+  "solution_hi": "Channel चालकता VGS - Vth के साथ बढ़ती है, इसलिए VGS बढ़ाने से प्रतिरोध घटता है। अंतिम कथन गलत है।"
  },
  {
   "exam": "GATE-EC",
@@ -2806,7 +3877,15 @@
   "answer": 0,
   "difficulty": 1,
   "solution": "In mid-band, large coupling/bypass capacitors act as shorts while small device parasitics act as opens.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "मध्य-बैंड क्षेत्र में ac-coupled common-emitter प्रवर्धक के लिए:",
+  "options_hi": [
+   "परजीवी धारिताएँ open circuits हैं, coupling और bypass धारिताएँ short circuits हैं",
+   "सभी धारिताएँ open circuits हैं",
+   "सभी धारिताएँ short circuits हैं",
+   "परजीवी धारिताएँ short circuits हैं, coupling और bypass धारिताएँ open circuits हैं"
+  ],
+  "solution_hi": "मध्य-बैंड में बड़े coupling/bypass संधारित्र shorts की तरह कार्य करते हैं जबकि छोटे युक्ति परजीवी opens की तरह।"
  },
  {
   "exam": "GATE-EC",
@@ -2824,7 +3903,15 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "In NOR, PMOS transistors are in series, so each must be twice as wide for the same pull-up strength. NMOS are in parallel and worst case is one on, so widths stay.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "भार C के worst-case charge/discharge के लिए आकारित CMOS inverter को समान worst-case समयों और समान channel लंबाइयों वाले NOR gate में परिवर्तित किया जाता है। तब:",
+  "options_hi": [
+   "PMOS चौड़ाइयाँ दुगुनी, NMOS चौड़ाइयाँ आधी",
+   "PMOS चौड़ाइयाँ दुगुनी, NMOS चौड़ाइयाँ अपरिवर्तित",
+   "PMOS चौड़ाइयाँ आधी, NMOS चौड़ाइयाँ अपरिवर्तित",
+   "PMOS चौड़ाइयाँ अपरिवर्तित, NMOS चौड़ाइयाँ आधी"
+  ],
+  "solution_hi": "NOR में PMOS transistors श्रेणी में होते हैं, इसलिए समान pull-up सामर्थ्य के लिए प्रत्येक दुगुना चौड़ा होना चाहिए। NMOS समानांतर में हैं और worst case एक चालू होना है, इसलिए चौड़ाइयाँ बनी रहती हैं।"
  },
  {
   "exam": "GATE-EC",
@@ -2842,7 +3929,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "Carry is majority(A,B,Cin): AB=00 gives 0, AB=11 gives 1, and mixed AB gives Cin.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "Select bits A (MSB) और B वाला 4:1 mux inputs I0..I3 और Cin से full-adder carry Cout उत्पन्न करता है। सही संयोजन हैं",
+  "options_hi": [
+   "I0=0, I1=Cin, I2=Cin, I3=1",
+   "I0=1, I1=Cin, I2=Cin, I3=1",
+   "I0=Cin, I1=0, I2=1, I3=Cin",
+   "I0=0, I1=Cin, I2=1, I3=Cin"
+  ],
+  "solution_hi": "Carry majority(A,B,Cin) है: AB=00 से 0, AB=11 से 1, और मिश्रित AB से Cin मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -2855,7 +3950,10 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "Y(s) = (s-2)/(s(s+1)(s+3)). Initial value of dy/dt is limit of s^2 Y(s) as s tends to infinity, which equals 1.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "इकाई सोपान के प्रति G(s) = (s-2)/((s+1)(s+3)) की अनुक्रिया y(t) है। t = 0+ पर dy/dt का मान _________ है।",
+  "options_hi": [],
+  "solution_hi": "Y(s) = (s-2)/(s(s+1)(s+3))। dy/dt का प्रारंभिक मान s के infinity की ओर जाने पर s^2 Y(s) की सीमा है, जो 1 के बराबर है।"
  },
  {
   "exam": "GATE-EC",
@@ -2873,7 +3971,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "The plot runs from 0.25 at omega=0 to -0.5 at infinite frequency without reaching -1, so there are no encirclements.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "G(s) = (1-s)/(4+2s) के Nyquist आलेख द्वारा -1+j0 के घेरावों की संख्या और दिशा है",
+  "options_hi": [
+   "शून्य",
+   "एक, वामावर्त",
+   "एक, दक्षिणावर्त",
+   "दो, दक्षिणावर्त"
+  ],
+  "solution_hi": "आलेख omega=0 पर 0.25 से अनंत आवृत्ति पर -0.5 तक जाता है, -1 तक पहुँचे बिना, इसलिए कोई घेराव नहीं है।"
  },
  {
   "exam": "GATE-EC",
@@ -2886,7 +3992,10 @@
   "answer": 1.75,
   "difficulty": 1,
   "solution": "Entropy = 0.5(1) + 0.25(2) + 0.125(3) + 0.125(3) = 1.75 bits, achievable since probabilities are dyadic.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "एक स्रोत की प्रतीक प्रायिकताएँ {1/2, 1/4, 1/8, 1/8} हैं। त्रुटि-मुक्त पुनर्निर्माण के लिए bits में न्यूनतम औसत codeword लंबाई ________ है।",
+  "options_hi": [],
+  "solution_hi": "Entropy = 0.5(1) + 0.25(2) + 0.125(3) + 0.125(3) = 1.75 bits, प्राप्य है क्योंकि प्रायिकताएँ dyadic हैं।"
  },
  {
   "exam": "GATE-EC",
@@ -2899,7 +4008,10 @@
   "answer": 16,
   "difficulty": 2,
   "solution": "Bit rate is 64 kbps; 4-level PAM carries 2 bits/symbol, so symbol rate is 32 kbaud and Nyquist bandwidth is 16 kHz.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "8 kHz पर प्रतिचयित वाक् 8 bits/sample पर PCM कूटबद्ध होकर 4-level PAM द्वारा भेजी जाती है। न्यूनतम संचरण बैंडविड्थ (kHz) _______ है।",
+  "options_hi": [],
+  "solution_hi": "Bit दर 64 kbps है; 4-level PAM 2 bits/symbol वहन करता है, इसलिए प्रतीक दर 32 kbaud और Nyquist बैंडविड्थ 16 kHz है।"
  },
  {
   "exam": "GATE-EC",
@@ -2917,7 +4029,15 @@
   "answer": 0,
   "difficulty": 1,
   "solution": "The z-component of velocity is unaffected while the transverse component rotates, giving helical motion along z.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "निर्वात में एकसमान चुंबकीय क्षेत्र B = a_z B विद्यमान है। आवेशित कण वेग v = a_x vx + a_z vz से प्रवेश करता है, सभी राशियाँ अशून्य हैं। इसका प्रक्षेपवक्र है",
+  "options_hi": [
+   "z दिशा में कुंडलिनी गति",
+   "xy तल में वृत्तीय गति",
+   "z दिशा में रैखिक गति",
+   "x दिशा में रैखिक गति"
+  ],
+  "solution_hi": "वेग का z-घटक अप्रभावित रहता है जबकि अनुप्रस्थ घटक घूर्णन करता है, जिससे z के अनुदिश कुंडलिनी गति मिलती है।"
  },
  {
   "exam": "GATE-EC",
@@ -2935,7 +4055,15 @@
   "answer": 3,
   "difficulty": 2,
   "solution": "Polarization, phase velocity omega/beta and group velocity d omega/d beta follow from the data. Power flux needs H, i.e. the medium impedance, which is not given.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "E = a_x Ex e^(-j(omega t - beta z)), beta(omega) और Ex ज्ञात तथा वास्तविक के साथ। क्या निर्धारित नहीं किया जा सकता?",
+  "options_hi": [
+   "ध्रुवण का प्रकार",
+   "समूह वेग",
+   "कला वेग",
+   "z=0 तल से होकर शक्ति फ्लक्स"
+  ],
+  "solution_hi": "ध्रुवण, कला वेग omega/beta और समूह वेग d omega/d beta आँकड़ों से मिलते हैं। शक्ति फ्लक्स के लिए H चाहिए, अर्थात् माध्यम प्रतिबाधा, जो नहीं दी गई है।"
  },
  {
   "exam": "GATE-EC",
@@ -2948,7 +4076,10 @@
   "answer": 32.58,
   "difficulty": 2,
   "solution": "Numerical aperture = sqrt(1.5^2 - 1.4^2) = 0.539. Maximum angle = arcsin(0.539) = 32.58 degrees.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "प्रकाश मुक्त समष्टि से step-index fiber फलक पर आपतित होता है, core सूचकांक 1.5 और cladding सूचकांक 1.4। निर्देशित प्रकाश के लिए अभिलंब से अधिकतम आपतन कोण (degrees) ________ है।",
+  "options_hi": [],
+  "solution_hi": "Numerical aperture = sqrt(1.5^2 - 1.4^2) = 0.539। अधिकतम कोण = arcsin(0.539) = 32.58 degrees।"
  },
  {
   "exam": "GATE-EC",
@@ -2961,7 +4092,10 @@
   "answer": 0.667,
   "difficulty": 2,
   "solution": "Euler amplification factor is 1-3h; stability needs |1-3h| < 1, i.e. h < 2/3.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "dx/dt = -3x + 2 forward Euler द्वारा हल किया जाता है। सबसे बड़ा स्थायी समय चरण ________ है।",
+  "options_hi": [],
+  "solution_hi": "Euler प्रवर्धन गुणक 1-3h है; स्थायित्व के लिए |1-3h| < 1 चाहिए, अर्थात् h < 2/3।"
  },
  {
   "exam": "GATE-EC",
@@ -2974,7 +4108,10 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "By Green's theorem the integrand becomes (2xy - 2xy) = 0 over the disc, so the integral is 0.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "C इकाई वृत्त x^2+y^2=1 है, वामावर्त पार किया गया। C पर (x y^2 dx + x^2 y dy) का बंद समाकल ________ के बराबर है।",
+  "options_hi": [],
+  "solution_hi": "Green प्रमेय द्वारा समाकल्य चकती पर (2xy - 2xy) = 0 हो जाता है, इसलिए समाकल 0 है।"
  },
  {
   "exam": "GATE-EC",
@@ -2987,7 +4124,10 @@
   "answer": 0.333,
   "difficulty": 2,
   "solution": "Integrating x+y over the triangle x+y<=1 gives 1/6 + 1/6 = 1/3.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "X और Y का संयुक्त pdf इकाई वर्ग [0,1]x[0,1] पर f(x,y) = x+y है। P(X+Y <= 1) ________ है।",
+  "options_hi": [],
+  "solution_hi": "त्रिभुज x+y<=1 पर x+y का समाकलन करने से 1/6 + 1/6 = 1/3 मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -3000,7 +4140,10 @@
   "answer": 3,
   "difficulty": 2,
   "solution": "Determinant = 10ab = 100 so ab=10; trace gives a+b=7. Hence {a,b} = {5,2} and |a-b| = 3.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "आव्यूह [[a,0,3,7],[2,5,1,3],[0,0,2,4],[0,0,0,b]] का सारणिक 100 और trace 14 है। |a-b| का मान ________ है।",
+  "options_hi": [],
+  "solution_hi": "सारणिक = 10ab = 100 इसलिए ab=10; trace से a+b=7 मिलता है। अतः {a,b} = {5,2} और |a-b| = 3।"
  },
  {
   "exam": "GATE-EC",
@@ -3018,7 +4161,15 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "Inversion charge grows linearly with VG above threshold: slope is 4e11 per volt, so another 0.5 V adds 2e11, giving 6e11 cm^-2.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "MOS संधारित्र में inversion वाहक घनत्व VG=0.8 V पर 2e11 cm^-2 और VG=1.3 V पर 4e11 cm^-2 है। VG=1.8 V पर यह है",
+  "options_hi": [
+   "4.5e11 cm^-2",
+   "6.0e11 cm^-2",
+   "7.2e11 cm^-2",
+   "8.4e11 cm^-2"
+  ],
+  "solution_hi": "Inversion आवेश threshold के ऊपर VG के साथ रैखिक रूप से बढ़ता है: ढाल 4e11 प्रति volt है, इसलिए और 0.5 V से 2e11 जुड़ता है, जिससे 6e11 cm^-2 मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -3036,7 +4187,15 @@
   "answer": 2,
   "difficulty": 3,
   "solution": "Peak field at breakdown is fixed; depletion width varies as sqrt(VBR/ND) and VBR approx Ecrit x W/2, giving VBR proportional to 1/ND.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "दाता घनत्व ND से स्वतंत्र क्रांतिक क्षेत्र और नगण्य अंतर्निहित वोल्टता वाले silicon p+n संधि में avalanche भंजन के लिए, भंजन वोल्टता VBR और ND के बीच संबंध है",
+  "options_hi": [
+   "VBR x sqrt(ND) = अचर",
+   "ND x sqrt(VBR) = अचर",
+   "ND x VBR = अचर",
+   "ND/VBR = अचर"
+  ],
+  "solution_hi": "भंजन पर शिखर क्षेत्र निश्चित होता है; अवक्षय चौड़ाई sqrt(VBR/ND) के अनुसार बदलती है और VBR approx Ecrit x W/2, जिससे VBR, 1/ND के समानुपाती मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -3049,7 +4208,10 @@
   "answer": 32.3,
   "difficulty": 3,
   "solution": "Poisson: dE/dx = q Nd/epsilon. L = E epsilon/(q Nd) = 5e4 x 11.7 x 8.85e-14/(1.6e-19 x 1e17) cm = 32.3 nm.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "आयनित दाता घनत्व 1e17 cm^-3 वाले silicon क्षेत्र में x=0 पर विद्युत क्षेत्र 0 और x=L पर 50 kV/cm है। epsilon_r=11.7 के साथ nm में L ________ है।",
+  "options_hi": [],
+  "solution_hi": "Poisson: dE/dx = q Nd/epsilon। L = E epsilon/(q Nd) = 5e4 x 11.7 x 8.85e-14/(1.6e-19 x 1e17) cm = 32.3 nm।"
  },
  {
   "exam": "GATE-EC",
@@ -3062,7 +4224,10 @@
   "answer": 1.2,
   "difficulty": 3,
   "solution": "In linear region gm = k VDS and gd at VDS=0 is k(VGS-Vth). Ratio 0.5/8 = 0.05/(2-Vth) gives Vth = 1.2 V.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "Long-channel NMOS में VDS=50 mV, VGS=2 V पर gm = 0.5 microA/V, और VGS=2 V, VDS=0 पर gd = 8 microA/V है। इसका threshold वोल्टता (V) ________ है।",
+  "options_hi": [],
+  "solution_hi": "रैखिक क्षेत्र में gm = k VDS और VDS=0 पर gd, k(VGS-Vth) है। अनुपात 0.5/8 = 0.05/(2-Vth) से Vth = 1.2 V मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -3080,7 +4245,15 @@
   "answer": 0,
   "difficulty": 3,
   "solution": "Selected addresses have A15=A14=0 and A13 != A12. CS-bar must be 0 exactly then, which the first expression gives.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "Active-low chip select वाला 8 Kbyte ROM 8085 निकाय में 1000H से 2FFFH तक रहना चाहिए। सही CS-bar व्यंजक है",
+  "options_hi": [
+   "A15 + A14 + (A13 A12 + A13' A12')",
+   "A15 A14 (A13 + A12)",
+   "A15' A14' (A13 A12' + A13' A12)",
+   "A15' + A14' + A13 A12"
+  ],
+  "solution_hi": "चुने गए addresses में A15=A14=0 और A13 != A12 होता है। CS-bar ठीक तभी 0 होना चाहिए, जो पहला व्यंजक देता है।"
  },
  {
   "exam": "GATE-EC",
@@ -3093,7 +4266,10 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "Closed-loop characteristic s^2+2s+k; critical damping (zeta=1) gives k = 1, the fastest response without overshoot.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "G(s) = k/(s^2+2s) वाले इकाई feedback में बिना overshoot न्यूनतम स्थिरीकरण समय होना चाहिए। आवश्यक लाभ k ________ है।",
+  "options_hi": [],
+  "solution_hi": "बंद-loop अभिलाक्षणिक s^2+2s+k; क्रांतिक अवमंदन (zeta=1) से k = 1 मिलता है, बिना overshoot सबसे तेज़ अनुक्रिया।"
  },
  {
   "exam": "GATE-EC",
@@ -3106,7 +4282,10 @@
   "answer": 60,
   "difficulty": 2,
   "solution": "Phase crossover occurs at omega = sqrt(11), where denominator magnitude is sqrt(12 x 15 x 20) = 60. Hence k = 60.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "इकाई feedback loop G(s) = k/((s+1)(s+2)(s+3))। Gain margin 0 dB (कला margin शून्य) के लिए धनात्मक k ________ है।",
+  "options_hi": [],
+  "solution_hi": "कला crossover omega = sqrt(11) पर होता है, जहाँ हर का परिमाण sqrt(12 x 15 x 20) = 60 है। अतः k = 60।"
  },
  {
   "exam": "GATE-EC",
@@ -3119,7 +4298,10 @@
   "answer": 0.25,
   "difficulty": 2,
   "solution": "Symbol rate is 4800/4 = 1200 baud. Occupied bandwidth (1+alpha)Rs = 1500 Hz gives alpha = 0.25.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "आदर्श बैंड-पास channel 500-2000 Hz पूरे बैंड का उपयोग करने वाले raised-cosine स्पंद के साथ 16-QAM का उपयोग करके 4800 bits/s वहन करता है। Roll-off गुणक ________ है।",
+  "options_hi": [],
+  "solution_hi": "प्रतीक दर 4800/4 = 1200 baud है। घेरी गई बैंडविड्थ (1+alpha)Rs = 1500 Hz से alpha = 0.25 मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -3132,7 +4314,10 @@
   "answer": 100,
   "difficulty": 1,
   "solution": "E[X^2] = 9 E[V^2] + 64 = 9x4 + 64 = 100, since E[V]=0.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "X(t) = 3V(t) - 8 जहाँ V(t) स्वसहसंबंध 4e^(-5|tau|) वाला शून्य-माध्य स्थायी है। X(t) में शक्ति ________ है।",
+  "options_hi": [],
+  "solution_hi": "E[X^2] = 9 E[V^2] + 64 = 9x4 + 64 = 100, क्योंकि E[V]=0।"
  },
  {
   "exam": "GATE-EC",
@@ -3150,7 +4335,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "Isolated means charge Q is constant. Capacitance halves, and E = Q^2/(2C) therefore doubles.",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "समानांतर-प्लेट संधारित्र प्लेट अंतराल d पर ऊर्जा E संचित करता है। इसे विलगित करके अंतराल दुगुना 2d कर दिया जाता है। संचित ऊर्जा हो जाती है",
+  "options_hi": [
+   "2E",
+   "sqrt(2) E",
+   "E",
+   "E/2"
+  ],
+  "solution_hi": "विलगित का अर्थ आवेश Q अचर है। धारिता आधी हो जाती है, और E = Q^2/(2C) इसलिए दुगुनी हो जाती है।"
  },
  {
   "exam": "GATE-EC",
@@ -3168,7 +4361,15 @@
   "answer": 2,
   "difficulty": 2,
   "solution": "Field is V/d, acceleration proportional to V/d. From d = (1/2) a t^2, t is proportional to d/sqrt(V).",
-  "source": "GATE EC 2016 Set 2"
+  "source": "GATE EC 2016 Set 2",
+  "question_hi": "आवेश q x=-d (वोल्टता +V) और x=+d (वोल्टता -V) पर स्थित प्लेटों के बीच मध्य में विराम पर है। q के दाईं प्लेट तक पहुँचने का समय समानुपाती है",
+  "options_hi": [
+   "d/V",
+   "sqrt(d)/V",
+   "d/sqrt(V)",
+   "sqrt(d/V)"
+  ],
+  "solution_hi": "क्षेत्र V/d है, त्वरण V/d के समानुपाती। d = (1/2) a t^2 से t, d/sqrt(V) के समानुपाती है।"
  },
  {
   "exam": "GATE-EC",
@@ -3186,7 +4387,15 @@
   "answer": 1,
   "difficulty": 1,
   "solution": "P(X<1/2) = (1.5)/2 = 3/4, same for Y. By independence the probability both are below 1/2 is 9/16.",
-  "source": "GATE EC 2012"
+  "source": "GATE EC 2012",
+  "question_hi": "X और Y स्वतंत्र हैं और [-1,1] पर uniform हैं। P(max(X,Y) < 1/2) है",
+  "options_hi": [
+   "3/4",
+   "9/16",
+   "1/4",
+   "2/3"
+  ],
+  "solution_hi": "P(X<1/2) = (1.5)/2 = 3/4, Y के लिए भी यही। स्वतंत्रता से दोनों के 1/2 से नीचे होने की प्रायिकता 9/16 है।"
  },
  {
   "exam": "GATE-EC",
@@ -3204,7 +4413,15 @@
   "answer": 2,
   "difficulty": 1,
   "solution": "Output vanishes when the numerator zero lies on the j-omega axis: 9-omega^2=0 gives omega=3 rad/s.",
-  "source": "GATE EC 2012"
+  "source": "GATE EC 2012",
+  "question_hi": "निकाय G(s) = (s^2+9)/((s+1)(s+3)(s+4)) sin(omega t) द्वारा उत्तेजित होता है। स्थायी-अवस्था आउटपुट omega = पर शून्य है",
+  "options_hi": [
+   "1 rad/s",
+   "2 rad/s",
+   "3 rad/s",
+   "4 rad/s"
+  ],
+  "solution_hi": "आउटपुट तब शून्य होता है जब अंश का शून्य j-omega अक्ष पर हो: 9-omega^2=0 से omega=3 rad/s मिलता है।"
  },
  {
   "exam": "GATE-EC",
@@ -3222,7 +4439,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "Minterms 2,3 combine to X'Y and minterms 4,5 combine to XY'; these are the prime implicants.",
-  "source": "GATE EC 2012"
+  "source": "GATE EC 2012",
+  "question_hi": "f(X,Y,Z) = minterms (2,3,4,5) का योग के लिए prime implicants हैं",
+  "options_hi": [
+   "X'Y, XY'",
+   "X'Y, X'YZ, XY'Z'",
+   "X'YZ, XY'Z', X'Y",
+   "X'YZ, X'YZ', XY'Z, XY'Z'"
+  ],
+  "solution_hi": "Minterms 2,3 मिलकर X'Y और minterms 4,5 मिलकर XY' बनते हैं; ये prime implicants हैं।"
  },
  {
   "exam": "GATE-EC",
@@ -3240,7 +4465,15 @@
   "answer": 3,
   "difficulty": 2,
   "solution": "Entropy is concave and maximised by equal probabilities; making two equal probabilities unequal reduces entropy.",
-  "source": "GATE EC 2012"
+  "source": "GATE EC 2012",
+  "question_hi": "एक स्रोत में N प्रतीक हैं, पहले दो समान प्रायिकता वाले। पहली प्रायिकता epsilon बढ़ाई जाती है और दूसरी epsilon घटाई जाती है। Entropy",
+  "options_hi": [
+   "बढ़ती है",
+   "समान रहती है",
+   "केवल N=2 होने पर बढ़ती है",
+   "घटती है"
+  ],
+  "solution_hi": "Entropy अवतल है और समान प्रायिकताओं से अधिकतम होती है; दो समान प्रायिकताओं को असमान करने से entropy घटती है।"
  },
  {
   "exam": "GATE-EC",
@@ -3258,7 +4491,15 @@
   "answer": 1,
   "difficulty": 1,
   "solution": "Only resistance absorbs average power: P = (Irms)^2 R = (25/2) x 4 = 50 W.",
-  "source": "GATE EC 2012"
+  "source": "GATE EC 2012",
+  "question_hi": "धारा 5 cos(100 pi t + 100 degrees) A द्वारा प्रतिबाधा 4+j3 ohm को दी गई औसत शक्ति है",
+  "options_hi": [
+   "44.2 W",
+   "50 W",
+   "62.5 W",
+   "125 W"
+  ],
+  "solution_hi": "केवल प्रतिरोध औसत शक्ति अवशोषित करता है: P = (Irms)^2 R = (25/2) x 4 = 50 W।"
  },
  {
   "exam": "GATE-EC",
@@ -3276,7 +4517,15 @@
   "answer": 1,
   "difficulty": 1,
   "solution": "Pairs (A,B) with A>B from values 0..3 number 3+2+1 = 6.",
-  "source": "GATE EC 2012"
+  "source": "GATE EC 2012",
+  "question_hi": "2-bit comparator का आउटपुट Y 1 होता है जब भी 2-bit इनपुट A, 2-bit इनपुट B से अधिक हो। Y=1 वाले इनपुट संयोजनों की संख्या है",
+  "options_hi": [
+   "4",
+   "6",
+   "8",
+   "10"
+  ],
+  "solution_hi": "मानों 0..3 से A>B वाले युग्म (A,B) की संख्या 3+2+1 = 6 है।"
  },
  {
   "exam": "GATE-EC",
@@ -3294,7 +4543,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "beta=25 rad/m gives f = beta c/(2 pi) = 1.2 GHz. Equal orthogonal components in quadrature give circular polarization, left-handed for this sign convention.",
-  "source": "GATE EC 2012"
+  "source": "GATE EC 2012",
+  "question_hi": "मुक्त समष्टि में E = 10 (a_y + j a_z) e^(j(omega t - 25x)) V/m। आवृत्ति और ध्रुवण हैं",
+  "options_hi": [
+   "1.2 GHz और left circular",
+   "4 Hz और left circular",
+   "1.2 GHz और right circular",
+   "4 Hz और right circular"
+  ],
+  "solution_hi": "beta=25 rad/m से f = beta c/(2 pi) = 1.2 GHz मिलता है। Quadrature में बराबर लंबकोणीय घटक वृत्तीय ध्रुवण देते हैं, इस चिह्न परिपाटी के लिए left-handed।"
  },
  {
   "exam": "GATE-EC",
@@ -3312,7 +4569,15 @@
   "answer": 2,
   "difficulty": 2,
   "solution": "Bandwidth = (1+alpha) Rs/2 = 1.75 Rs/2 = 3500, so Rs = 4000 symbols/s.",
-  "source": "GATE EC 2012"
+  "source": "GATE EC 2012",
+  "question_hi": "Baseband link 75% अतिरिक्त बैंडविड्थ वाले raised-cosine स्पंद और बिना ISI के 3500 Hz तक आवृत्तियों का उपयोग करता है। अधिकतम signaling दर (symbols/s) है",
+  "options_hi": [
+   "1750",
+   "2625",
+   "4000",
+   "5250"
+  ],
+  "solution_hi": "बैंडविड्थ = (1+alpha) Rs/2 = 1.75 Rs/2 = 3500, इसलिए Rs = 4000 symbols/s।"
  },
  {
   "exam": "GATE-EC",
@@ -3330,7 +4595,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "y[0]=h[0]g[0]=g[0]=1. y[1]=h[0]g[1]+h[1]g[0]=g[1]+1/2=1/2, so g[1]=0.",
-  "source": "GATE EC 2012"
+  "source": "GATE EC 2012",
+  "question_hi": "y[n] h[n] = (1/2)^n u[n] का कारणात्मक g[n] के साथ convolution है। यदि y[0]=1 और y[1]=1/2 है, तो g[1] बराबर है",
+  "options_hi": [
+   "0",
+   "1/2",
+   "1",
+   "3/2"
+  ],
+  "solution_hi": "y[0]=h[0]g[0]=g[0]=1। y[1]=h[0]g[1]+h[1]g[0]=g[1]+1/2=1/2, इसलिए g[1]=0।"
  },
  {
   "exam": "GATE-EC",
@@ -3348,7 +4621,15 @@
   "answer": 3,
   "difficulty": 3,
   "solution": "MAP decision is always 0, since even on receiving 1, P(X=0,Y=1)=9/80 exceeds P(X=1,Y=1)=7/80. Error occurs exactly when X=1, probability 1/10.",
-  "source": "GATE EC 2012"
+  "source": "GATE EC 2012",
+  "question_hi": "BSC की crossover प्रायिकता 1/8 और P(X=0)=9/10 है। इष्टतम अभिग्राही की त्रुटि प्रायिकता है",
+  "options_hi": [
+   "7/80",
+   "63/80",
+   "9/10",
+   "1/10"
+  ],
+  "solution_hi": "MAP निर्णय सदैव 0 है, क्योंकि 1 प्राप्त होने पर भी P(X=0,Y=1)=9/80, P(X=1,Y=1)=7/80 से अधिक है। त्रुटि ठीक तब होती है जब X=1, प्रायिकता 1/10।"
  },
  {
   "exam": "GATE-EC",
@@ -3366,7 +4647,15 @@
   "answer": 3,
   "difficulty": 2,
   "solution": "Sum over odd n of (1/2)^n = (1/2)/(1-1/4) = 2/3.",
-  "source": "GATE EC 2012"
+  "source": "GATE EC 2012",
+  "question_hi": "निष्पक्ष सिक्का पहले head तक उछाला जाता है। आवश्यक उछालों की संख्या विषम होने की प्रायिकता है",
+  "options_hi": [
+   "1/3",
+   "1/2",
+   "2/3",
+   "3/4"
+  ],
+  "solution_hi": "विषम n पर (1/2)^n का योग = (1/2)/(1-1/4) = 2/3।"
  },
  {
   "exam": "GATE-EC",
@@ -3384,7 +4673,15 @@
   "answer": 3,
   "difficulty": 3,
   "solution": "The cos(3 tau) factor depends on absolute time, so the system is time-varying. With bounded input x(tau)=sign(cos 3 tau), the integral grows without bound, so it is also unstable.",
-  "source": "GATE EC 2012"
+  "source": "GATE EC 2012",
+  "question_hi": "y(t) = -infinity से t तक x(tau) cos(3 tau) d tau का समाकल। निकाय है",
+  "options_hi": [
+   "समय-अपरिवर्ती और स्थायी",
+   "स्थायी और समय-अपरिवर्ती नहीं",
+   "समय-अपरिवर्ती और स्थायी नहीं",
+   "समय-अपरिवर्ती नहीं और स्थायी नहीं"
+  ],
+  "solution_hi": "cos(3 tau) गुणक निरपेक्ष समय पर निर्भर करता है, इसलिए निकाय समय-परिवर्ती है। परिबद्ध इनपुट x(tau)=sign(cos 3 tau) के साथ समाकल बिना सीमा बढ़ता है, इसलिए यह अस्थायी भी है।"
  },
  {
   "exam": "GATE-EC",
@@ -3402,7 +4699,15 @@
   "answer": 1,
   "difficulty": 3,
   "solution": "Phase error scales the decision variable by cos45, halving effective energy. Pe = Q(sqrt(2(E/2)/N0)) = Q(sqrt(E/N0)).",
-  "source": "GATE EC 2012"
+  "source": "GATE EC 2012",
+  "question_hi": "AWGN (शोर PSD N0/2) पर BPSK ऊर्जा E वाले समान-प्रायिकता संकेतों का उपयोग करता है। अभिग्राही local oscillator कला में 45 degrees आगे है। त्रुटि प्रायिकता है",
+  "options_hi": [
+   "Q(sqrt(2E/N0))",
+   "Q(sqrt(E/N0))",
+   "Q(sqrt(E/(2N0)))",
+   "Q(sqrt(E/(4N0)))"
+  ],
+  "solution_hi": "कला त्रुटि निर्णय चर को cos45 से मापती है, प्रभावी ऊर्जा आधी कर देती है। Pe = Q(sqrt(2(E/2)/N0)) = Q(sqrt(E/N0))।"
  },
  {
   "exam": "GATE-EC",
@@ -3420,6 +4725,14 @@
   "answer": 3,
   "difficulty": 2,
   "solution": "Hole density p = ni^2/Nd = 10 per cm^3. Volume is 1e-12 cm^3, giving about 1e-11 holes, effectively zero.",
-  "source": "GATE EC 2012"
+  "source": "GATE EC 2012",
+  "question_hi": "n-channel MOS transistor के source का क्षेत्रफल 1 sq micrometre, गहराई 1 micrometre और दाता घनत्व 1e19 प्रति cm^3 है। ni = 1e10 प्रति cm^3 के साथ source में छिद्रों की संख्या लगभग है",
+  "options_hi": [
+   "1e7",
+   "100",
+   "10",
+   "0"
+  ],
+  "solution_hi": "छिद्र घनत्व p = ni^2/Nd = 10 प्रति cm^3। आयतन 1e-12 cm^3 है, जिससे लगभग 1e-11 छिद्र मिलते हैं, प्रभावी रूप से शून्य।"
  }
 ]

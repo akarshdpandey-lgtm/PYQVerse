@@ -15,7 +15,15 @@
   "answer": 1,
   "difficulty": 1,
   "solution": "The front-end handles source-language analysis and is machine independent. The back-end generates code for a particular target machine, so it is target dependent but not source-language specific. Hence only S1 and S2 hold.",
-  "source": "GATE CS 2023"
+  "source": "GATE CS 2023",
+  "question_hi": "Compiler के front-end और back-end के संबंध में निम्नलिखित कथनों पर विचार करें। S1: Front-end में वे phases शामिल हैं जो target hardware से स्वतंत्र हैं। S2: Back-end में वे phases शामिल हैं जो target hardware के लिए specific हैं। S3: Back-end में वे phases शामिल हैं जो source code में उपयोग की गई programming language के लिए specific हैं। सही option पहचानिए।",
+  "options_hi": [
+   "केवल S1 सत्य है।",
+   "केवल S1 और S2 सत्य हैं।",
+   "S1, S2, और S3 सभी सत्य हैं।",
+   "केवल S1 और S3 सत्य हैं।"
+  ],
+  "solution_hi": "Front-end source-language analysis संभालता है और machine independent है। Back-end विशेष target machine के लिए code generate करता है, अतः वह target dependent है परंतु source-language specific नहीं। अतः केवल S1 और S2 सत्य हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -33,7 +41,15 @@
   "answer": 1,
   "difficulty": 1,
   "solution": "In a max-heap every parent must be at least as large as its children at positions 2i and 2i+1. Checking all parent-child pairs, only the second sequence satisfies this everywhere; the others each have a child larger than its parent.",
-  "source": "GATE CS 2023"
+  "source": "GATE CS 2023",
+  "question_hi": "निम्नलिखित sequences में से कौन-सा array में locations A[1..10] पर संग्रहीत होने पर max-heap बनाता है?",
+  "options_hi": [
+   "23, 17, 10, 6, 13, 14, 1, 5, 7, 12",
+   "23, 17, 14, 7, 13, 10, 1, 5, 6, 12",
+   "23, 17, 14, 6, 13, 10, 1, 5, 7, 15",
+   "23, 14, 17, 1, 10, 13, 16, 12, 7, 5"
+  ],
+  "solution_hi": "Max-heap में प्रत्येक parent positions 2i और 2i+1 पर अपने children से कम से कम उतना बड़ा होना चाहिए। सभी parent-child pairs जाँचने पर, केवल दूसरा sequence हर जगह इसे संतुष्ट करता है; अन्य प्रत्येक में parent से बड़ा child है।"
  },
  {
   "exam": "GATE-CS",
@@ -51,7 +67,15 @@
   "answer": 3,
   "difficulty": 1,
   "solution": "Deleting a node requires updating its predecessor's next pointer. A singly-linked node has no back pointer, so the predecessor may have to be found by scanning from the head, taking O(n) time. In a doubly-linked list the prev pointer gives the predecessor directly, so deletion is O(1).",
-  "source": "GATE CS 2023"
+  "source": "GATE CS 2023",
+  "question_hi": "माना SLLdel वह function है जो singly-linked list में node का pointer और list के head का pointer दिए जाने पर node delete करता है। इसी प्रकार, माना DLLdel दूसरा function है जो doubly-linked list में node का pointer और list के head का pointer दिए जाने पर node delete करता है। माना n प्रत्येक linked list में nodes की संख्या दर्शाता है। SLLdel और DLLdel की worst-case time complexity के बारे में निम्नलिखित choices में से कौन-सा सत्य है?",
+  "options_hi": [
+   "SLLdel O(1) है और DLLdel O(n) है",
+   "SLLdel और DLLdel दोनों O(log n) हैं",
+   "SLLdel और DLLdel दोनों O(1) हैं",
+   "SLLdel O(n) है और DLLdel O(1) है"
+  ],
+  "solution_hi": "Node delete करने के लिए उसके predecessor के next pointer को update करना पड़ता है। Singly-linked node में back pointer नहीं होता, अतः predecessor को head से scan करके खोजना पड़ सकता है, जिसमें O(n) समय लगता है। Doubly-linked list में prev pointer predecessor को सीधे देता है, अतः deletion O(1) है।"
  },
  {
   "exam": "GATE-CS",
@@ -69,7 +93,15 @@
   "answer": 0,
   "difficulty": 1,
   "solution": "The degree of a relation is defined by its schema, not by its current contents. It equals the count of attributes (columns) in the relation schema.",
-  "source": "GATE CS 2023"
+  "source": "GATE CS 2023",
+  "question_hi": "नीचे दिए गए options में से कौन-सा relational database systems में relation की degree (या arity) को दर्शाता है?",
+  "options_hi": [
+   "उसके relation schema के attributes की संख्या।",
+   "Relation में संग्रहीत tuples की संख्या।",
+   "Relation में entries की संख्या।",
+   "उसके relation schema के distinct domains की संख्या।"
+  ],
+  "solution_hi": "Relation की degree उसके schema द्वारा परिभाषित होती है, उसकी वर्तमान contents द्वारा नहीं। वह relation schema में attributes (columns) की संख्या के बराबर होती है।"
  },
  {
   "exam": "GATE-CS",
@@ -87,7 +119,15 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "Stop-and-wait utilization falls as propagation delay grows relative to transmission time. A longer link raises propagation delay, while a higher rate shortens transmission time, making the sender idle for a larger fraction of each cycle. That combination gives the lowest utilization.",
-  "source": "GATE CS 2023"
+  "source": "GATE CS 2023",
+  "question_hi": "मान लें दो hosts point-to-point link से जुड़े हैं और विश्वसनीय data transfer के लिए Stop-and-Wait protocol का उपयोग करने के लिए configured हैं। पहचानिए कि निम्नलिखित scenarios में से किसमें link का utilization सबसे कम है।",
+  "options_hi": [
+   "अधिक लंबी link length और कम transmission rate",
+   "अधिक लंबी link length और अधिक transmission rate",
+   "कम link length और कम transmission rate",
+   "कम link length और अधिक transmission rate"
+  ],
+  "solution_hi": "Transmission time के सापेक्ष propagation delay बढ़ने पर stop-and-wait utilization गिरता है। अधिक लंबा link propagation delay बढ़ाता है, जबकि अधिक rate transmission time छोटा करता है, जिससे sender प्रत्येक cycle के बड़े भाग के लिए idle रहता है। वह संयोजन सबसे कम utilization देता है।"
  },
  {
   "exam": "GATE-CS",
@@ -105,7 +145,15 @@
   "answer": 2,
   "difficulty": 2,
   "solution": "Any fixed hash function known in advance lets the adversary choose keys that all collide in one slot. Universal hashing picks the function at random from a family at run time, so the adversary cannot predict collisions and the expected number stays low.",
-  "source": "GATE CS 2023"
+  "source": "GATE CS 2023",
+  "question_hi": "Algorithm को adversary द्वारा generate की गई कई keys hash table में संग्रहीत करनी हैं। Adversary malicious है जो collisions की संख्या अधिकतम करने का प्रयास करता है। माना k keys की संख्या है, m hash table में slots की संख्या है, और k > m। Adversary का मुकाबला करने के लिए निम्नलिखित में से कौन-सी सर्वोत्तम hashing strategy है?",
+  "options_hi": [
+   "Division method, अर्थात् hash function h(k) = k mod m का उपयोग करें।",
+   "Multiplication method, अर्थात् hash function h(k) = floor(m(kA - floor(kA))) का उपयोग करें, जहाँ A सावधानीपूर्वक चुना गया constant है।",
+   "Universal hashing method।",
+   "यदि k prime number है, तो Division method का उपयोग करें। अन्यथा, Multiplication method का उपयोग करें।"
+  ],
+  "solution_hi": "पहले से ज्ञात कोई भी निश्चित hash function adversary को ऐसी keys चुनने देता है जो सभी एक slot में collide करें। Universal hashing run time पर family से function randomly चुनता है, अतः adversary collisions की भविष्यवाणी नहीं कर सकता और expected संख्या कम रहती है।"
  },
  {
   "exam": "GATE-CS",
@@ -118,7 +166,10 @@
   "answer": 110,
   "difficulty": 1,
   "solution": "In decimal, 132 in base 4 is 1x16 + 3x4 + 2 = 30. Writing 30 in base 5 gives 1x25 + 1x5 + 0, i.e. 110.",
-  "source": "GATE CS 2023"
+  "source": "GATE CS 2023",
+  "question_hi": "विशेष संख्या radix-4 representation में 132 लिखी गई है। वही संख्या radix-5 representation में ________ है।",
+  "options_hi": [],
+  "solution_hi": "Decimal में, base 4 में 132, 1x16 + 3x4 + 2 = 30 है। 30 को base 5 में लिखने पर 1x25 + 1x5 + 0 मिलता है, अर्थात् 110।"
  },
  {
   "exam": "GATE-CS",
@@ -131,7 +182,10 @@
   "answer": 2040,
   "difficulty": 2,
   "solution": "The clock period is set by the slowest stage, 20 ns. The first instruction needs 3 cycles and each of the remaining 99 adds one cycle, so 102 cycles in total. Hence the time is 102 x 20 = 2040 ns.",
-  "source": "GATE CS 2023"
+  "source": "GATE CS 2023",
+  "question_hi": "3-stage pipelined processor पर विचार करें जिसमें पहले, दूसरे, और तीसरे stages के लिए क्रमशः 10 ns, 20 ns, और 14 ns delay है। मान लें कोई अन्य delay नहीं है और processor को कोई pipeline hazards नहीं होते। यह भी मान लें कि प्रत्येक cycle में एक instruction fetch किया जाता है। इस processor पर 100 instructions execute करने का कुल execution time ______ ns है।",
+  "options_hi": [],
+  "solution_hi": "Clock period सबसे धीमे stage, 20 ns द्वारा निर्धारित होता है। पहले instruction को 3 cycles चाहिए और शेष 99 में से प्रत्येक एक cycle जोड़ता है, अतः कुल 102 cycles। अतः समय 102 x 20 = 2040 ns है।"
  },
  {
   "exam": "GATE-CS",
@@ -144,7 +198,10 @@
   "answer": 10.2,
   "difficulty": 2,
   "solution": "Polling happens 100 times per second, costing 100 x 100 microseconds = 10 ms, plus 0.2 ms for the one keystroke, so X = 0.0102. Interrupts cost 1 ms once per second, so Y = 0.001. The ratio is 0.0102/0.001 = 10.2.",
-  "source": "GATE CS 2023"
+  "source": "GATE CS 2023",
+  "question_hi": "Keyboard का उपयोग 1 keystroke per second की दर से किया जाता है। Computer प्रत्येक 10 ms में keyboard को poll करता है और प्रत्येक poll के लिए 100 microseconds खर्च करता है। यदि key दबाई गई है, तो उसे process करने के लिए अतिरिक्त 200 microseconds खर्च करता है। माना X polling और processing में बिताए गए second के fraction को दर्शाता है। Interrupt-based implementation में, interrupt service करने और keystroke process करने में कुल 1 ms लगता है; माना Y इसमें बिताए गए second के fraction को दर्शाता है। Ratio X/Y ______ है (एक decimal place तक rounded)।",
+  "options_hi": [],
+  "solution_hi": "Polling प्रति second 100 बार होता है, जिसमें 100 x 100 microseconds = 10 ms लगते हैं, जमा एक keystroke के लिए 0.2 ms, अतः X = 0.0102। Interrupts में प्रति second एक बार 1 ms लगता है, अतः Y = 0.001। Ratio 0.0102/0.001 = 10.2 है।"
  },
  {
   "exam": "GATE-CS",
@@ -157,7 +214,10 @@
   "answer": 7,
   "difficulty": 1,
   "solution": "The static variable keeps its value between calls. The first call makes it 2, so x = 2; the second call makes it 3, so y = 3 + 2 = 5. The printed sum is 2 + 5 = 7.",
-  "source": "GATE CS 2023"
+  "source": "GATE CS 2023",
+  "question_hi": "नीचे दिए गए ANSI-C program द्वारा print किया गया integer value ______ है। int funcp(){ static int x = 1; x++; return x; } int main(){ int x, y; x = funcp(); y = funcp() + x; printf(\"%d\", (x + y)); return 0; }",
+  "options_hi": [],
+  "solution_hi": "Static variable calls के बीच अपना value बनाए रखता है। पहला call उसे 2 बनाता है, अतः x = 2; दूसरा call उसे 3 बनाता है, अतः y = 3 + 2 = 5। Print किया गया योग 2 + 5 = 7 है।"
  },
  {
   "exam": "GATE-CS",
@@ -175,7 +235,15 @@
   "answer": 2,
   "difficulty": 3,
   "solution": "With a binary semaphore every update is atomic, so X ends at 10 + 5 - 3 = 12. With two permits, two threads can interleave their read-modify-write steps and lose updates; arranging the decrements to overwrite increments can drive the result down to 7, and no lower.",
-  "source": "GATE CS 2023"
+  "source": "GATE CS 2023",
+  "question_hi": "दो functions incr और decr पर विचार करें: incr(){ wait(s); X = X+1; signal(s); } और decr(){ wait(s); X = X-1; signal(s); }। 5 threads हैं प्रत्येक एक बार incr invoke करता है, और 3 threads हैं प्रत्येक एक बार decr invoke करता है, समान shared variable X पर, प्रारंभ में 10। I-1: s, 1 से initialized binary semaphore है। I-2: s, 2 से initialized counting semaphore है। माना V1, V2 क्रमशः I-1, I-2 के अंतर्गत X के final values हैं। कौन-सा choice क्रमशः V1, V2 के न्यूनतम संभव values के संगत है?",
+  "options_hi": [
+   "15, 7",
+   "7, 7",
+   "12, 7",
+   "12, 8"
+  ],
+  "solution_hi": "Binary semaphore के साथ प्रत्येक update atomic है, अतः X, 10 + 5 - 3 = 12 पर समाप्त होता है। दो permits के साथ, दो threads अपने read-modify-write steps को interleave करके updates खो सकते हैं; decrements को increments overwrite करने के लिए व्यवस्थित करने से result 7 तक जा सकता है, और उससे नीचे नहीं।"
  },
  {
   "exam": "GATE-CS",
@@ -193,7 +261,15 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "Multiplying by 8 is a left shift by 3, so U1 = 3. Each int occupies 4 bytes, so both pointers advance by 4. The loop must jump back to the test at L01, giving (3, 4, 4, L01).",
-  "source": "GATE CS 2023"
+  "source": "GATE CS 2023",
+  "question_hi": "C code पर विचार करें: int a[10], b[10], i; for (i=0; i<10; i++) a[i] = b[i] * 8; int 32-bit के साथ। Assembly (r1=0, r2=10, r3/r4 = a/b के base addresses): L01: jeq r1, r2, end; L02: lw r5, 0(r4); L03: shl r5, r5, U1; L04: sw r5, 0(r3); L05: add r3, r3, U2; L06: add r4, r4, U3; L07: add r1, r1, 1; L08: jmp U4; L09: end। (U1, U2, U3, U4) के लिए सही replacement कौन-सा option है?",
+  "options_hi": [
+   "(8, 4, 1, L02)",
+   "(3, 4, 4, L01)",
+   "(8, 1, 1, L02)",
+   "(3, 1, 1, L01)"
+  ],
+  "solution_hi": "8 से multiply करना 3 से left shift है, अतः U1 = 3। प्रत्येक int 4 bytes घेरता है, अतः दोनों pointers 4 आगे बढ़ते हैं। Loop को L01 पर test पर वापस jump करना चाहिए, जिससे (3, 4, 4, L01) मिलता है।"
  },
  {
   "exam": "GATE-CS",
@@ -211,7 +287,15 @@
   "answer": 2,
   "difficulty": 3,
   "solution": "P has sign 1, exponent field for 2^4 and mantissa 1.0, so P = -16. Multiplying Q by 16 only adds 4 to its exponent and flips the sign, leaving the mantissa bits unchanged. This gives 0xC15C2EF4.",
-  "source": "GATE CS 2023"
+  "source": "GATE CS 2023",
+  "question_hi": "IEEE-754 single precision floating point numbers P = 0xC1800000 और Q = 0x3F5C2EF4 पर विचार करें। निम्नलिखित में से कौन-सा product P x Q के संगत है, IEEE-754 single precision format में दर्शाया गया?",
+  "options_hi": [
+   "0x404C2EF4",
+   "0x405C2EF4",
+   "0xC15C2EF4",
+   "0xC14C2EF4"
+  ],
+  "solution_hi": "P का sign 1 है, 2^4 के लिए exponent field और mantissa 1.0 है, अतः P = -16। Q को 16 से multiply करने पर केवल उसके exponent में 4 जुड़ता है और sign बदलता है, mantissa bits अपरिवर्तित रहते हैं। इससे 0xC15C2EF4 मिलता है।"
  },
  {
   "exam": "GATE-CS",
@@ -229,7 +313,15 @@
   "answer": 1,
   "difficulty": 1,
   "solution": "Insertion may sift the new key up the height of the heap, and extraction moves the last element to the root and sifts it down. Both paths have length O(log n) in a binary heap, so both operations are O(log n) in the worst case.",
-  "source": "GATE CS 2023"
+  "source": "GATE CS 2023",
+  "question_hi": "माना A max-heap का उपयोग करके implement की गई priority queue है। EXTRACT-MAX(A) maximum element को extract और delete करता है; INSERT(A, key) नया element insert करता है। प्रत्येक operation के अंत में max-heap property बनी रहती है। जब A में n elements हैं, तो इन दो operations के worst-case running time के बारे में कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "EXTRACT-MAX(A) और INSERT(A, key) दोनों O(1) में चलते हैं।",
+   "EXTRACT-MAX(A) और INSERT(A, key) दोनों O(log n) में चलते हैं।",
+   "EXTRACT-MAX(A) O(1) में चलता है जबकि INSERT(A, key) O(n) में चलता है।",
+   "EXTRACT-MAX(A) O(1) में चलता है जबकि INSERT(A, key) O(log n) में चलता है।"
+  ],
+  "solution_hi": "Insertion नई key को heap की height तक ऊपर sift कर सकता है, और extraction अंतिम element को root पर ले जाकर नीचे sift करता है। Binary heap में दोनों paths की लंबाई O(log n) है, अतः दोनों operations worst case में O(log n) हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -242,7 +334,10 @@
   "answer": 4096,
   "difficulty": 3,
   "solution": "Each page holds 512 elements, i.e. 4 complete rows, so the array occupies 32 pages. For a fixed column i, the inner loop touches these 32 pages in cyclic order, with 4 consecutive accesses to each page. Since only 30 frames are available, LRU evicts each page before the next column reuses it, so the first access to each page in every column faults: 32 faults per column x 128 columns = 4096.",
-  "source": "GATE CS 2023"
+  "source": "GATE CS 2023",
+  "question_hi": "C में int D[128][128] पर विचार करें, row-major order में संग्रहीत। Demand paging उपयोग किया जाता है और प्रत्येक physical page frame में D के 512 elements होते हैं। LRU page replacement उपयोग किया जाता है, और process को 30 physical page frames allocate किए जाते हैं जो execute करता है: for (i=0; i<128; i++) for (j=0; j<128; j++) D[j][i] *= 10; Generate हुए page faults की संख्या ______ है।",
+  "options_hi": [],
+  "solution_hi": "प्रत्येक page में 512 elements होते हैं, अर्थात् 4 पूर्ण rows, अतः array 32 pages घेरता है। निश्चित column i के लिए, inner loop इन 32 pages को cyclic order में छूता है, प्रत्येक page तक 4 consecutive accesses के साथ। चूँकि केवल 30 frames उपलब्ध हैं, LRU प्रत्येक page को अगले column द्वारा पुनः उपयोग से पहले evict कर देता है, अतः प्रत्येक column में प्रत्येक page तक पहला access fault करता है: प्रति column 32 faults x 128 columns = 4096।"
  },
  {
   "exam": "GATE-CS",
@@ -255,7 +350,10 @@
   "answer": 5,
   "difficulty": 2,
   "solution": "A 4 KB page needs a 12-bit offset, leaving 45 bits for page numbers. One page table page holds 4096/8 = 512 entries, needing 9 index bits per level. Hence L = 45/9 = 5 levels.",
-  "source": "GATE CS 2023"
+  "source": "GATE CS 2023",
+  "question_hi": "L levels वाली multi-level tree-structured page tables का उपयोग करके 57-bit virtual addressing वाले computer system पर विचार करें। Page size 4 KB (1 KB = 1024 B) है और किसी भी level पर page table entry 8 bytes घेरती है। L का value ______ है।",
+  "options_hi": [],
+  "solution_hi": "4 KB page को 12-bit offset चाहिए, जिससे page numbers के लिए 45 bits बचते हैं। एक page table page में 4096/8 = 512 entries होती हैं, प्रति level 9 index bits चाहिए। अतः L = 45/9 = 5 levels।"
  },
  {
   "exam": "GATE-CS",
@@ -268,7 +366,10 @@
   "answer": 2.375,
   "difficulty": 2,
   "solution": "The integer part 10 in binary is 2. For the fraction 011, evaluating from the rightmost digit: 1/2, then (1+1/2)/2 = 0.75, then (0+0.75)/2 = 0.375. Adding gives 2.375.",
-  "source": "GATE CS 2023"
+  "source": "GATE CS 2023",
+  "question_hi": "Syntax directed translation में rules हैं: N -> I # F, N.val = I.val + F.val के साथ; I -> I1 B, I.val = 2*I1.val + B.val के साथ; I -> B, I.val = B.val के साथ; F -> B F1, F.val = (1/2)(B.val + F1.val) के साथ; F -> B, F.val = (1/2)B.val के साथ; B -> 0 or 1, B.val digit के बराबर के साथ। Input string 10#011 के लिए निकाला गया value ______ है (तीन decimal places तक rounded)।",
+  "options_hi": [],
+  "solution_hi": "Integer part 10 binary में 2 है। Fraction 011 के लिए, सबसे दाएँ digit से निकालते हुए: 1/2, फिर (1+1/2)/2 = 0.75, फिर (0+0.75)/2 = 0.375। जोड़ने पर 2.375 मिलता है।"
  },
  {
   "exam": "GATE-CS",
@@ -281,7 +382,10 @@
   "answer": 19,
   "difficulty": 2,
   "solution": "Let the block size be 2^b bytes, so the offset needs b bits. The cache has 2^16/2^b blocks and, at 8-way associativity, 2^(13-b) sets, needing 13-b index bits. Index plus offset is always 13 bits, so the tag has 32-13 = 19 bits regardless of block size.",
-  "source": "GATE CS 2023"
+  "source": "GATE CS 2023",
+  "question_hi": "64 KB (1 KB = 1024 bytes) आकार की 8-way set associative cache 32-bit address वाले system में उपयोग की जाती है। Address को TAG, INDEX, और BLOCK OFFSET में विभाजित किया गया है। TAG में bits की संख्या ______ है।",
+  "options_hi": [],
+  "solution_hi": "माना block size 2^b bytes है, अतः offset को b bits चाहिए। Cache में 2^16/2^b blocks हैं और, 8-way associativity पर, 2^(13-b) sets हैं, जिन्हें 13-b index bits चाहिए। Index जमा offset सदैव 13 bits है, अतः tag में block size चाहे जो हो 32-13 = 19 bits हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -299,7 +403,15 @@
   "answer": 2,
   "difficulty": 1,
   "solution": "Daisy chaining gives priority by position in the chain, and polling means the CPU repeatedly checks status bits, so I and III are true. A vectored interrupt supplies the source identity, so no polling is needed, and only one bus master can control the bus at a time.",
-  "source": "GATE CS 2020"
+  "source": "GATE CS 2020",
+  "question_hi": "निम्नलिखित कथनों पर विचार करें। I. Daisy chaining का उपयोग interrupts attend करने में priorities assign करने के लिए किया जाता है। II. जब device vectored interrupt उठाता है, तो CPU interrupt के source की पहचान करने के लिए polling करता है। III. Polling में, CPU समय-समय पर status bits जाँचता है यह जानने के लिए कि क्या किसी device को उसका ध्यान चाहिए। IV. DMA के दौरान, CPU और DMA controller दोनों एक ही समय पर bus masters हो सकते हैं। उपरोक्त कथनों में से कौन-सा/कौन-से सत्य है/हैं?",
+  "options_hi": [
+   "केवल I और II",
+   "केवल I और IV",
+   "केवल I और III",
+   "केवल III"
+  ],
+  "solution_hi": "Daisy chaining chain में स्थिति द्वारा priority देता है, और polling का अर्थ है CPU बार-बार status bits जाँचता है, अतः I और III सत्य हैं। Vectored interrupt source की पहचान देता है, अतः polling की आवश्यकता नहीं है, और एक समय पर केवल एक bus master bus को control कर सकता है।"
  },
  {
   "exam": "GATE-CS",
@@ -317,7 +429,15 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "The root is 15; smaller keys 10, 12, 11 form the left subtree and larger keys 20, 18, 16, 19 the right. Reconstructing each subtree from preorder plus the BST property and then listing left, right, root gives 11, 12, 10, 16, 19, 18, 20, 15.",
-  "source": "GATE CS 2020"
+  "source": "GATE CS 2020",
+  "question_hi": "Binary search tree का preorder traversal 15, 10, 12, 11, 20, 18, 16, 19 है। निम्नलिखित में से कौन-सा tree का postorder traversal है?",
+  "options_hi": [
+   "10, 11, 12, 15, 16, 18, 19, 20",
+   "11, 12, 10, 16, 19, 18, 20, 15",
+   "20, 19, 18, 16, 15, 12, 11, 10",
+   "19, 16, 18, 20, 11, 12, 10, 15"
+  ],
+  "solution_hi": "Root 15 है; छोटी keys 10, 12, 11 left subtree बनाती हैं और बड़ी keys 20, 18, 16, 19 right बनाती हैं। Preorder जमा BST property से प्रत्येक subtree का पुनर्निर्माण करके फिर left, right, root सूचीबद्ध करने पर 11, 12, 10, 16, 19, 18, 20, 15 मिलता है।"
  },
  {
   "exam": "GATE-CS",
@@ -335,7 +455,15 @@
   "answer": 2,
   "difficulty": 2,
   "solution": "An AVL tree with up to n + n^2 elements has height Theta(log n), so each insertion costs Theta(log n) in the worst case. For n^2 insertions the total is Theta(n^2 log n).",
-  "source": "GATE CS 2020"
+  "source": "GATE CS 2020",
+  "question_hi": "प्रारंभ में n elements वाले AVL-tree में n^2 elements insert करने की worst case time complexity क्या है?",
+  "options_hi": [
+   "Theta(n^4)",
+   "Theta(n^2)",
+   "Theta(n^2 log n)",
+   "Theta(n^3)"
+  ],
+  "solution_hi": "n + n^2 तक elements वाले AVL tree की height Theta(log n) होती है, अतः प्रत्येक insertion में worst case में Theta(log n) लगता है। n^2 insertions के लिए कुल Theta(n^2 log n) है।"
  },
  {
   "exam": "GATE-CS",
@@ -353,7 +481,15 @@
   "answer": 3,
   "difficulty": 2,
   "solution": "The symbol table is also used in semantic analysis and code generation, recursion is handled with a run-time stack rather than necessarily a heap, and use-before-declaration is a semantic error. So none of the three statements is true.",
-  "source": "GATE CS 2020"
+  "source": "GATE CS 2020",
+  "question_hi": "निम्नलिखित कथनों पर विचार करें। I. Symbol table केवल lexical analysis और syntax analysis के दौरान access की जाती है। II. Recursion का समर्थन करने वाली programming languages के compilers को run-time environment में memory allocation के लिए अनिवार्य रूप से heap storage चाहिए। III. शर्त 'any variable must be declared before its use' का उल्लंघन करने वाली errors syntax analysis के दौरान detect की जाती हैं। उपरोक्त कथनों में से कौन-सा/कौन-से सत्य है/हैं?",
+  "options_hi": [
+   "केवल I",
+   "केवल I और III",
+   "केवल II",
+   "I, II, और III में से कोई नहीं"
+  ],
+  "solution_hi": "Symbol table semantic analysis और code generation में भी उपयोग होती है, recursion heap के बजाय run-time stack से संभाला जाता है, और use-before-declaration semantic error है। अतः तीनों कथनों में से कोई सत्य नहीं है।"
  },
  {
   "exam": "GATE-CS",
@@ -371,7 +507,15 @@
   "answer": 2,
   "difficulty": 2,
   "solution": "Best fit chooses the smallest hole that can hold the process, while first fit chooses the first adequate hole, which is at least as large. Subtracting the same process size, the leftover hole from best fit is never larger than that from first fit.",
-  "source": "GATE CS 2020"
+  "source": "GATE CS 2020",
+  "question_hi": "नए process को memory allocation पर विचार करें। मान लें मौजूदा holes में से कोई भी process की memory requirement में exactly fit नहीं होगा, अतः किसी मौजूदा hole में allocation करने पर छोटे आकार का नया hole बनेगा। निम्नलिखित कथनों में से कौन-सा सत्य है?",
+  "options_hi": [
+   "First fit द्वारा बनाया गया hole सदैव next fit द्वारा बनाए गए hole से बड़ा होता है।",
+   "Worst fit द्वारा बनाया गया hole सदैव first fit द्वारा बनाए गए hole से बड़ा होता है।",
+   "Best fit द्वारा बनाया गया hole कभी first fit द्वारा बनाए गए hole से बड़ा नहीं होता।",
+   "Next fit द्वारा बनाया गया hole कभी best fit द्वारा बनाए गए hole से बड़ा नहीं होता।"
+  ],
+  "solution_hi": "Best fit process को रखने वाला सबसे छोटा hole चुनता है, जबकि first fit पहला पर्याप्त hole चुनता है, जो कम से कम उतना बड़ा होता है। समान process size घटाने पर, best fit से बचा hole कभी first fit से बचे hole से बड़ा नहीं होता।"
  },
  {
   "exam": "GATE-CS",
@@ -389,7 +533,15 @@
   "answer": 2,
   "difficulty": 1,
   "solution": "Preemption moves a running process to ready, dispatch moves a ready process to running, and completion of the awaited event moves a blocked process to ready. A blocked process cannot go directly to running; it must pass through ready first.",
-  "source": "GATE CS 2020"
+  "source": "GATE CS 2020",
+  "question_hi": "Preemptive scheduling का उपयोग करने वाले system के लिए process state transitions के बारे में निम्नलिखित कथनों पर विचार करें। I. Running process ready state में जा सकता है। II. Ready process running state में जा सकता है। III. Blocked process running state में जा सकता है। IV. Blocked process ready state में जा सकता है। उपरोक्त कथनों में से कौन-से सत्य हैं?",
+  "options_hi": [
+   "केवल I, II, और III",
+   "केवल II और III",
+   "केवल I, II, और IV",
+   "I, II, III, और IV"
+  ],
+  "solution_hi": "Preemption running process को ready में ले जाता है, dispatch ready process को running में ले जाता है, और प्रतीक्षित event की completion blocked process को ready में ले जाती है। Blocked process सीधे running में नहीं जा सकता; उसे पहले ready से गुजरना होगा।"
  },
  {
   "exam": "GATE-CS",
@@ -407,7 +559,15 @@
   "answer": 0,
   "difficulty": 1,
   "solution": "In ER diagrams a weak entity set is drawn as a double-bordered rectangle, and its identifying (supporting) relationship with the owner entity set is drawn as a double-bordered diamond.",
-  "source": "GATE CS 2020"
+  "source": "GATE CS 2020",
+  "question_hi": "Entity-relationship diagram में weak entity set के supporting many-one relationships को दर्शाने के लिए निम्नलिखित में से कौन-सा उपयोग किया जाता है?",
+  "options_hi": [
+   "Double/bold border वाले Diamonds",
+   "Double/bold border वाले Rectangles",
+   "Double/bold border वाले Ovals",
+   "Underlined identifiers रखने वाले Ovals"
+  ],
+  "solution_hi": "ER diagrams में weak entity set को double-bordered rectangle के रूप में बनाया जाता है, और owner entity set के साथ उसके identifying (supporting) relationship को double-bordered diamond के रूप में बनाया जाता है।"
  },
  {
   "exam": "GATE-CS",
@@ -425,7 +585,15 @@
   "answer": 3,
   "difficulty": 2,
   "solution": "A router does modify packets, for example decrementing TTL and recomputing the header checksum, and reassembly is done only at the destination host. But routes can be configured statically, so implementing a routing protocol is not mandatory; only II is true.",
-  "source": "GATE CS 2020"
+  "source": "GATE CS 2020",
+  "question_hi": "IP based router की functionality के बारे में निम्नलिखित कथनों पर विचार करें। I. Router forwarding के दौरान IP packets को modify नहीं करता। II. Router के लिए कोई routing protocol implement करना आवश्यक नहीं है। III. Router को IP fragments reassemble करने चाहिए यदि outgoing link का MTU incoming IP packet के आकार से बड़ा है। उपरोक्त कथनों में से कौन-सा/कौन-से सत्य है/हैं?",
+  "options_hi": [
+   "केवल I और II",
+   "केवल I",
+   "केवल II और III",
+   "केवल II"
+  ],
+  "solution_hi": "Router packets modify करता है, उदाहरण के लिए TTL घटाकर और header checksum पुनः निकालकर, और reassembly केवल destination host पर किया जाता है। परंतु routes statically configure किए जा सकते हैं, अतः routing protocol implement करना अनिवार्य नहीं है; केवल II सत्य है।"
  },
  {
   "exam": "GATE-CS",
@@ -443,7 +611,15 @@
   "answer": 2,
   "difficulty": 1,
   "solution": "Finding the insertion position in a linked list requires a linear scan from the head. In the worst case the k-th insertion scans k-1 nodes, and summing 0+1+...+(n-1) gives Theta(n^2).",
-  "source": "GATE CS 2020"
+  "source": "GATE CS 2020",
+  "question_hi": "Empty linked list में n elements insert करने की worst case time complexity क्या है, यदि linked list को sorted order में बनाए रखना है?",
+  "options_hi": [
+   "Theta(n)",
+   "Theta(n log n)",
+   "Theta(n^2)",
+   "Theta(1)"
+  ],
+  "solution_hi": "Linked list में insertion position खोजने के लिए head से linear scan चाहिए। Worst case में k-th insertion k-1 nodes scan करता है, और 0+1+...+(n-1) का योग Theta(n^2) देता है।"
  },
  {
   "exam": "GATE-CS",
@@ -456,7 +632,10 @@
   "answer": 0.125,
   "difficulty": 1,
   "solution": "There are 2^9 relations in total. Reflexivity forces the 3 diagonal pairs to be present, leaving 6 pairs free, giving 2^6 reflexive relations. The probability is 2^6/2^9 = 1/8 = 0.125.",
-  "source": "GATE CS 2020"
+  "source": "GATE CS 2020",
+  "question_hi": "माना R, 3 elements वाले set पर सभी binary relations का set है। मान लें R से randomly relation चुना जाता है। Probability कि चुना गया relation reflexive है (3 decimal places तक round off) ______ है।",
+  "options_hi": [],
+  "solution_hi": "कुल 2^9 relations हैं। Reflexivity 3 diagonal pairs को मौजूद होने के लिए बाध्य करती है, 6 pairs free छोड़ते हुए, जिससे 2^6 reflexive relations मिलते हैं। Probability 2^6/2^9 = 1/8 = 0.125 है।"
  },
  {
   "exam": "GATE-CS",
@@ -469,7 +648,10 @@
   "answer": 7,
   "difficulty": 1,
   "solution": "By Lagrange's theorem the order of a subgroup must divide 35, whose divisors are 1, 5, 7 and 35. Excluding G itself, the largest possible subgroup size is 7.",
-  "source": "GATE CS 2020"
+  "source": "GATE CS 2020",
+  "question_hi": "माना G, 35 elements का group है। तब G स्वयं के अलावा G के subgroup का सबसे बड़ा संभव आकार ______ है।",
+  "options_hi": [],
+  "solution_hi": "Lagrange's theorem द्वारा subgroup का order 35 को divide करना चाहिए, जिसके divisors 1, 5, 7 और 35 हैं। G स्वयं को छोड़कर, सबसे बड़ा संभव subgroup आकार 7 है।"
  },
  {
   "exam": "GATE-CS",
@@ -482,7 +664,10 @@
   "answer": 5,
   "difficulty": 1,
   "solution": "The multiplexer must choose one of 32 inputs. With s select lines it can distinguish 2^s inputs, so 2^s >= 32 gives s = 5.",
-  "source": "GATE CS 2020"
+  "source": "GATE CS 2020",
+  "question_hi": "Multiplexer को 32 registers के group और accumulator के बीच रखा गया है ताकि data movement इस प्रकार regulate हो कि किसी भी समय केवल एक register की content accumulator में जाए। Multiplexer के लिए आवश्यक select lines की न्यूनतम संख्या ______ है।",
+  "options_hi": [],
+  "solution_hi": "Multiplexer को 32 inputs में से एक चुनना है। s select lines के साथ वह 2^s inputs में अंतर कर सकता है, अतः 2^s >= 32 से s = 5 मिलता है।"
  },
  {
   "exam": "GATE-CS",
@@ -495,7 +680,10 @@
   "answer": 1034,
   "difficulty": 2,
   "solution": "Addressing 1 KB needs 1024 distinct selections, so the decoder needs n = 1024 output lines. Selecting among them needs m = 10 input lines since 2^10 = 1024. Hence m + n = 1034.",
-  "source": "GATE CS 2020"
+  "source": "GATE CS 2020",
+  "question_hi": "यदि byte addressable 1 KB RAM को uniquely address करने के लिए उपयोग किए गए decoder के लिए m input lines और n output lines हैं, तो m + n का न्यूनतम value ____ है।",
+  "options_hi": [],
+  "solution_hi": "1 KB address करने के लिए 1024 भिन्न selections चाहिए, अतः decoder को n = 1024 output lines चाहिए। उनमें से चुनने के लिए m = 10 input lines चाहिए क्योंकि 2^10 = 1024। अतः m + n = 1034।"
  },
  {
   "exam": "GATE-CS",
@@ -508,7 +696,10 @@
   "answer": 19,
   "difficulty": 2,
   "solution": "Here **a is a[0][0] = 1, so a + **a + 2 points to row index 3. Adding 3 selects column index 3 of that row, which is a[3][3] = 19.",
-  "source": "GATE CS 2020"
+  "source": "GATE CS 2020",
+  "question_hi": "C program पर विचार करें: int a[4][5] = {{1,2,3,4,5},{6,7,8,9,10},{11,12,13,14,15},{16,17,18,19,20}}; printf(\"%d\", *(*(a + **a + 2) + 3)); Program का output ____________ है।",
+  "options_hi": [],
+  "solution_hi": "यहाँ **a, a[0][0] = 1 है, अतः a + **a + 2 row index 3 की ओर point करता है। 3 जोड़ने से उस row का column index 3 चुनता है, जो a[3][3] = 19 है।"
  },
  {
   "exam": "GATE-CS",
@@ -521,7 +712,10 @@
   "answer": 6,
   "difficulty": 1,
   "solution": "With non-persistent HTTP each object needs its own TCP connection. The page has one base HTML object plus five images, so 6 connections are required.",
-  "source": "GATE CS 2020"
+  "source": "GATE CS 2020",
+  "question_hi": "मान लें आपने अपने web browser के माध्यम से web server को web page का अनुरोध किया है। प्रारंभ में browser cache empty है। इसके अलावा, browser non-persistent mode में HTTP requests भेजने के लिए configured है। Web page में text और पाँच बहुत छोटी images हैं। आपके browser में web page को पूर्णतः display करने के लिए आवश्यक TCP connections की न्यूनतम संख्या ________ है।",
+  "options_hi": [],
+  "solution_hi": "Non-persistent HTTP के साथ प्रत्येक object को अपना TCP connection चाहिए। Page में एक base HTML object जमा पाँच images हैं, अतः 6 connections आवश्यक हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -539,7 +733,15 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "In Rule 1 each inherited attribute depends only on the parent's inherited attribute or on left siblings, so it is L-attributed. In Rule 2, X.i depends on Y.s, a right sibling, which violates the L-attributed condition.",
-  "source": "GATE CS 2020"
+  "source": "GATE CS 2020",
+  "question_hi": "Productions A -> PQ और A -> XY पर विचार करें। पाँच non-terminals A, P, Q, X, और Y में से प्रत्येक के दो attributes हैं: s synthesized attribute है, और i inherited attribute है। Rule 1: P.i = A.i + 2, Q.i = P.i + A.i, और A.s = P.s + Q.s। Rule 2: X.i = A.i + Y.s और Y.i = X.s + A.i। निम्नलिखित में से कौन-सा सत्य है?",
+  "options_hi": [
+   "Rule 1 और Rule 2 दोनों L-attributed हैं।",
+   "केवल Rule 1 L-attributed है।",
+   "केवल Rule 2 L-attributed है।",
+   "न Rule 1 न Rule 2 L-attributed है।"
+  ],
+  "solution_hi": "Rule 1 में प्रत्येक inherited attribute केवल parent के inherited attribute या left siblings पर निर्भर करता है, अतः वह L-attributed है। Rule 2 में, X.i, Y.s पर निर्भर करता है, जो right sibling है, जो L-attributed शर्त का उल्लंघन करता है।"
  },
  {
   "exam": "GATE-CS",
@@ -557,7 +759,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "Semaphore a protects the counter, and only the last process to finish section P signals b. Earlier processes block on wait(b), and the signal(b) after each wait lets the next one through, forming a barrier before section Q.",
-  "source": "GATE CS 2020"
+  "source": "GATE CS 2020",
+  "question_hi": "n processes के set में से प्रत्येक क्रमशः 1 और 0 से initialized दो semaphores a और b का उपयोग करके निम्नलिखित code execute करता है; count 0 से initialized shared variable है और CODE SECTION P में उपयोग नहीं होता। Code: CODE SECTION P; wait(a); count = count + 1; if (count == n) signal(b); signal(a); wait(b); signal(b); CODE SECTION Q। Code क्या प्राप्त करता है?",
+  "options_hi": [
+   "यह सुनिश्चित करता है कि कोई process CODE SECTION Q तब तक execute न करे जब तक प्रत्येक process ने CODE SECTION P समाप्त न कर लिया हो।",
+   "यह सुनिश्चित करता है कि किसी भी समय अधिकतम दो processes CODE SECTION Q में हों।",
+   "यह सुनिश्चित करता है कि सभी processes CODE SECTION P mutually exclusively execute करें।",
+   "यह सुनिश्चित करता है कि किसी भी समय अधिकतम n processes CODE SECTION P में हों।"
+  ],
+  "solution_hi": "Semaphore a counter की रक्षा करता है, और केवल section P समाप्त करने वाला अंतिम process b को signal करता है। पहले के processes wait(b) पर block होते हैं, और प्रत्येक wait के बाद signal(b) अगले को जाने देता है, section Q से पहले barrier बनाते हुए।"
  },
  {
   "exam": "GATE-CS",
@@ -575,7 +785,15 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "SSTF from 100 picks R (110), then T (115), then Q (85), then S (30), then P (155). So Q is serviced before S, making the statement that Q comes after S false.",
-  "source": "GATE CS 2020"
+  "source": "GATE CS 2020",
+  "question_hi": "पाँच disk access requests (request id, cylinder number) पर विचार करें: (P, 155), (Q, 85), (R, 110), (S, 30), (T, 115)। Head cylinder 100 पर है और scheduler Shortest Seek Time First का अनुसरण करता है। निम्नलिखित कथनों में से कौन-सा असत्य है?",
+  "options_hi": [
+   "T, P से पहले serviced होता है।",
+   "Q, S के बाद, परंतु T से पहले serviced होता है।",
+   "Head Q और P की servicing के बीच अपनी movement की दिशा reverse करता है।",
+   "R, P से पहले serviced होता है।"
+  ],
+  "solution_hi": "100 से SSTF R (110), फिर T (115), फिर Q (85), फिर S (30), फिर P (155) चुनता है। अतः Q, S से पहले serviced होता है, जिससे कथन कि Q, S के बाद आता है असत्य हो जाता है।"
  },
  {
   "exam": "GATE-CS",
@@ -593,7 +811,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "Not being in BCNF means some nontrivial dependency has a determinant that is not a superkey. Since R is still in 3NF, every such dependency must have a prime attribute on the right-hand side, which is exactly the first statement.",
-  "source": "GATE CS 2020"
+  "source": "GATE CS 2020",
+  "question_hi": "Relational table R पर विचार करें जो 3NF में है, परंतु BCNF में नहीं। निम्नलिखित कथनों में से कौन-सा सत्य है?",
+  "options_hi": [
+   "R में nontrivial functional dependency X -> A है, जहाँ X superkey नहीं है और A prime attribute है।",
+   "R में nontrivial functional dependency X -> A है, जहाँ X superkey नहीं है और A non-prime attribute है तथा X किसी key का proper subset नहीं है।",
+   "R में nontrivial functional dependency X -> A है, जहाँ X superkey नहीं है और A non-prime attribute है तथा X किसी key का proper subset है।",
+   "R में cell atomic value के बजाय set रखता है।"
+  ],
+  "solution_hi": "BCNF में न होने का अर्थ है किसी nontrivial dependency का determinant superkey नहीं है। चूँकि R फिर भी 3NF में है, ऐसी प्रत्येक dependency के दाईं ओर prime attribute होना चाहिए, जो ठीक पहला कथन है।"
  },
  {
   "exam": "GATE-CS",
@@ -611,7 +837,15 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "1500 hosts need 11 host bits, so a /21 block is assigned, and its third octet must be a multiple of 8 within the /17 range 0 to 127. Only 104 and 64 satisfy both conditions, so II and III are the candidates.",
-  "source": "GATE CS 2020"
+  "source": "GATE CS 2020",
+  "question_hi": "Organization को अपने 1500 computers के लिए IP addresses चाहिए। ISP CIDR का उपयोग करता है और 202.61.0.0/17 से requests serve करता है, route aggregation का उपयोग करके routing entries न्यूनतम करने वाला address space assign करते हुए। निम्नलिखित में से कौन-से potential candidates हैं? I. 202.61.84.0/21  II. 202.61.104.0/21  III. 202.61.64.0/21  IV. 202.61.144.0/21",
+  "options_hi": [
+   "केवल I और II",
+   "केवल II और III",
+   "केवल III और IV",
+   "केवल I और IV"
+  ],
+  "solution_hi": "1500 hosts को 11 host bits चाहिए, अतः /21 block assign किया जाता है, और उसका third octet /17 range 0 से 127 के भीतर 8 का गुणज होना चाहिए। केवल 104 और 64 दोनों शर्तें पूरी करते हैं, अतः II और III candidates हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -624,7 +858,10 @@
   "answer": 12,
   "difficulty": 3,
   "solution": "Count arrangements of the multiset {L, L, I, A, C} with no letter in its original place, treating the L positions (1 and 3) as forbidden for L, position 2 forbidden for I, 4 for A and 5 for C. Inclusion-exclusion over the forbidden placements gives 12 valid permutations.",
-  "source": "GATE CS 2020"
+  "source": "GATE CS 2020",
+  "question_hi": "LILAC के characters के permutations की संख्या जैसे कि कोई character अपनी original position में न आए, यदि दो L's indistinguishable हैं, ______ है।",
+  "options_hi": [],
+  "solution_hi": "Multiset {L, L, I, A, C} की arrangements गिनें जिनमें कोई letter अपने original स्थान पर न हो, L positions (1 और 3) को L के लिए forbidden, position 2 को I के लिए, 4 को A के लिए और 5 को C के लिए मानते हुए। Forbidden placements पर inclusion-exclusion से 12 valid permutations मिलते हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -637,7 +874,10 @@
   "answer": 2.16,
   "difficulty": 3,
   "solution": "The non-pipelined time per instruction is 5/2.5 = 2 ns. The pipelined CPI is 1 + 0.30x0.05x50 + 0.10x0.50x2 = 1.85 cycles, i.e. 1.85/2 = 0.925 ns per instruction. The speedup is 2/0.925, about 2.16.",
-  "source": "GATE CS 2020"
+  "source": "GATE CS 2020",
+  "question_hi": "2.5 GHz पर चलने वाले non-pipelined processor पर विचार करें जो प्रति instruction 5 clock cycles लेता है। 5-stage pipelined version 2 GHz पर चलता है। Program में, 30% memory instructions हैं, 60% ALU और शेष branch हैं। 5% memory instructions प्रत्येक 50 cycles के stalls करती हैं और 50% branch instructions प्रत्येक 2 cycles के stalls करती हैं; ALU instructions कोई stalls नहीं करतीं। Pipelined processor का speedup (2 decimal places तक round off) ____ है।",
+  "options_hi": [],
+  "solution_hi": "Non-pipelined समय प्रति instruction 5/2.5 = 2 ns है। Pipelined CPI 1 + 0.30x0.05x50 + 0.10x0.50x2 = 1.85 cycles है, अर्थात् प्रति instruction 1.85/2 = 0.925 ns। Speedup 2/0.925, लगभग 2.16 है।"
  },
  {
   "exam": "GATE-CS",
@@ -650,7 +890,10 @@
   "answer": 14,
   "difficulty": 2,
   "solution": "A register name needs 6 bits. Each I-type opcode therefore occupies 2^(6+4) = 1024 encodings, and 8 of them use 8192 of the 65536 possible 16-bit patterns. The remaining 57344 patterns, divided by 2^12 patterns per R-type opcode, give 14 R-type opcodes.",
-  "source": "GATE CS 2020"
+  "source": "GATE CS 2020",
+  "question_hi": "Processor में 64 registers हैं और 16-bit instruction format का उपयोग करता है। इसमें I-type और R-type instructions हैं। प्रत्येक I-type instruction में opcode, register name, और 4-bit immediate value होता है। प्रत्येक R-type instruction में opcode और दो register names होते हैं। यदि 8 भिन्न I-type opcodes हैं, तो भिन्न R-type opcodes की अधिकतम संख्या ____ है।",
+  "options_hi": [],
+  "solution_hi": "Register name को 6 bits चाहिए। अतः प्रत्येक I-type opcode 2^(6+4) = 1024 encodings घेरता है, और उनमें से 8, 65536 संभव 16-bit patterns में से 8192 उपयोग करते हैं। शेष 57344 patterns को, प्रति R-type opcode 2^12 patterns से भाग देने पर, 14 R-type opcodes मिलते हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -663,7 +906,10 @@
   "answer": 55,
   "difficulty": 3,
   "solution": "The static i in fun1 keeps growing across calls: fun1(5), fun1(4), fun1(3), fun1(2), fun1(1) return 5, 9, 12, 14, 15 respectively. fun2 accumulates these in its own static variable, giving 5+9+12+14+15 = 55.",
-  "source": "GATE CS 2020"
+  "source": "GATE CS 2020",
+  "question_hi": "C functions पर विचार करें: int fun1(int n){ static int i = 0; if (n > 0){ ++i; fun1(n-1); } return i; } int fun2(int n){ static int i = 0; if (n > 0){ i = i + fun1(n); fun2(n-1); } return i; } fun2(5) का return value ______ है।",
+  "options_hi": [],
+  "solution_hi": "fun1 में static i calls के बीच बढ़ता रहता है: fun1(5), fun1(4), fun1(3), fun1(2), fun1(1) क्रमशः 5, 9, 12, 14, 15 return करते हैं। fun2 इन्हें अपने static variable में जमा करता है, जिससे 5+9+12+14+15 = 55 मिलता है।"
  },
  {
   "exam": "GATE-CS",
@@ -676,7 +922,10 @@
   "answer": 511,
   "difficulty": 2,
   "solution": "In a min-heap the maximum must be at a leaf. A heap of 1023 elements is a complete tree of height 9 with 512 leaves, and finding the largest among 512 candidates needs 511 comparisons.",
-  "source": "GATE CS 2020"
+  "source": "GATE CS 2020",
+  "question_hi": "1023 elements रखने वाले binary min-heap के array representation पर विचार करें। Heap में maximum खोजने के लिए आवश्यक comparisons की न्यूनतम संख्या ____ है।",
+  "options_hi": [],
+  "solution_hi": "Min-heap में maximum leaf पर होना चाहिए। 1023 elements वाला heap height 9 वाला complete tree है जिसमें 512 leaves हैं, और 512 candidates में सबसे बड़ा खोजने के लिए 511 comparisons चाहिए।"
  },
  {
   "exam": "GATE-CS",
@@ -689,7 +938,10 @@
   "answer": 81,
   "difficulty": 1,
   "solution": "This is exponentiation by squaring: it computes a^b. So pp(3, 4) = 3^4 = 81.",
-  "source": "GATE CS 2020"
+  "source": "GATE CS 2020",
+  "question_hi": "Function tob(b, arr) b के binary digits को arr में संग्रहीत करता है (least significant पहले) और digits की संख्या return करता है। Function pp(a, b) tot = 1, ex = a, len = tob(b, arr) निकालता है, फिर i = 0 से len-1 तक: यदि arr[i] == 1, tot = tot * ex; ex = ex * ex; और tot return करता है। pp(3, 4) द्वारा return किया गया value ________ है।",
+  "options_hi": [],
+  "solution_hi": "यह squaring द्वारा exponentiation है: वह a^b निकालता है। अतः pp(3, 4) = 3^4 = 81।"
  },
  {
   "exam": "GATE-CS",
@@ -702,7 +954,10 @@
   "answer": 155.0,
   "difficulty": 3,
   "solution": "A TLB hit costs 20+100 = 120 ns and a miss without fault costs 20+100+100 = 220 ns, giving 0.95x120 + 0.05x220 = 125 ns. Page faults occur on 10% of TLB misses, i.e. 0.5% of accesses, each adding 5000 ns plus a 20% chance of a 5000 ns write-back, contributing 0.005x6000 = 30 ns. The total is about 155 ns.",
-  "source": "GATE CS 2020"
+  "source": "GATE CS 2020",
+  "question_hi": "Paging system पर विचार करें जो main memory में 1-level page table और TLB का उपयोग करता है। प्रत्येक main memory access में 100 ns लगते हैं और TLB lookup में 20 ns लगते हैं। Disk से/तक प्रत्येक page transfer में 5000 ns लगते हैं। TLB hit ratio 95% है और page fault rate 10% है; 20% page faults के लिए आवश्यक page पढ़ने से पहले dirty page वापस लिखना पड़ता है। TLB update time negligible है। Average memory access time ns में (1 decimal place तक round off) ______ है।",
+  "options_hi": [],
+  "solution_hi": "TLB hit की लागत 20+100 = 120 ns है और fault के बिना miss की लागत 20+100+100 = 220 ns है, जिससे 0.95x120 + 0.05x220 = 125 ns मिलता है। Page faults TLB misses के 10% पर होते हैं, अर्थात् accesses के 0.5% पर, प्रत्येक 5000 ns जमा 5000 ns write-back की 20% संभावना जोड़ते हुए, 0.005x6000 = 30 ns योगदान देते हैं। कुल लगभग 155 ns है।"
  },
  {
   "exam": "GATE-CS",
@@ -715,7 +970,10 @@
   "answer": 4,
   "difficulty": 3,
   "solution": "Each internal node holds about (4096+8)/(12+8), i.e. roughly 205 pointers, so one million records need about 5000 leaf nodes, about 25 nodes above them, and one root: three index levels. Accessing the three index blocks plus the data block gives 4 disk accesses.",
-  "source": "GATE CS 2020"
+  "source": "GATE CS 2020",
+  "question_hi": "Block size 4 KB वाली disk पर file indexing के लिए B+ tree का उपयोग करने वाले database पर विचार करें। Search key 12 bytes है और tree/disk pointer 8 bytes है। Database में one million records हैं, प्रारंभ में कोई node या record main memory में नहीं है, और प्रत्येक record एक disk block में fit होता है। किसी record को retrieve करने के लिए आवश्यक disk accesses की न्यूनतम संख्या ______ है।",
+  "options_hi": [],
+  "solution_hi": "प्रत्येक internal node में लगभग (4096+8)/(12+8), अर्थात् लगभग 205 pointers होते हैं, अतः one million records को लगभग 5000 leaf nodes, उनके ऊपर लगभग 25 nodes, और एक root चाहिए: तीन index levels। तीन index blocks जमा data block access करने से 4 disk accesses मिलते हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -728,7 +986,10 @@
   "answer": 44,
   "difficulty": 3,
   "solution": "The window starts at 1 MSS = 2 KB and doubles each RTT in slow start: 4, 8, 16, 32 KB after four RTTs, reaching the threshold. It then grows by 1 MSS (2 KB) per RTT in congestion avoidance for the remaining six RTTs, reaching 32 + 6x2 = 44 KB, below the receiver window.",
-  "source": "GATE CS 2020"
+  "source": "GATE CS 2020",
+  "question_hi": "Round trip time 6 ms, receiver advertised window 50 KB, slow-start threshold 32 KB, और maximum segment size 2 KB वाले TCP connection पर विचार करें। Connection समय t = 0 पर स्थापित होता है, बिना timeouts या errors के। सभी acknowledgements process होने के बाद समय t + 60 ms पर congestion window का आकार (KB में) ______ है।",
+  "options_hi": [],
+  "solution_hi": "Window 1 MSS = 2 KB से प्रारंभ होता है और slow start में प्रत्येक RTT में दोगुना होता है: चार RTTs के बाद 4, 8, 16, 32 KB, threshold तक पहुँचते हुए। फिर वह शेष छह RTTs के लिए congestion avoidance में प्रति RTT 1 MSS (2 KB) बढ़ता है, 32 + 6x2 = 44 KB तक पहुँचते हुए, receiver window से नीचे।"
  },
  {
   "exam": "GATE-CS",
@@ -746,7 +1007,15 @@
   "answer": 3,
   "difficulty": 2,
   "solution": "Every deterministic context-free language has an LR(1) grammar, so LR(1) parsing suffices for them. The symbol table is used in several phases, data-flow analysis is an optimization activity, and augmenting a grammar does not remove reduce-reduce conflicts in that way.",
-  "source": "GATE CS 2022"
+  "source": "GATE CS 2022",
+  "question_hi": "LR parsing और compiler phases के बारे में निम्नलिखित कथनों में से कौन-सा सत्य है?",
+  "options_hi": [
+   "Grammar G के parser में reduce-reduce conflict नहीं हो सकता यदि G' के parser में reduce-reduce conflict नहीं है, जहाँ G' G को augment करके प्राप्त किया जाता है।",
+   "Symbol table केवल lexical analysis phase के दौरान access की जाती है।",
+   "Data flow analysis run-time memory management के लिए आवश्यक है।",
+   "LR(1) parsing deterministic context-free languages के लिए पर्याप्त है।"
+  ],
+  "solution_hi": "प्रत्येक deterministic context-free language में LR(1) grammar होता है, अतः LR(1) parsing उनके लिए पर्याप्त है। Symbol table कई phases में उपयोग होती है, data-flow analysis optimization activity है, और grammar augment करने से reduce-reduce conflicts उस प्रकार नहीं हटते।"
  },
  {
   "exam": "GATE-CS",
@@ -764,7 +1033,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "With only two attributes, any nontrivial functional dependency has a single-attribute determinant that determines the other attribute, hence is a superkey. So every binary relation is in BCNF; the other statements have standard counterexamples.",
-  "source": "GATE CS 2022"
+  "source": "GATE CS 2022",
+  "question_hi": "Relational data model में, निम्नलिखित कथनों में से कौन-सा सत्य है?",
+  "options_hi": [
+   "केवल दो attributes वाला relation सदैव BCNF में होता है।",
+   "यदि relation के सभी attributes prime attributes हैं, तो relation BCNF में होता है।",
+   "प्रत्येक relation में कम से कम एक non-prime attribute होता है।",
+   "BCNF decompositions functional dependencies बनाए रखते हैं।"
+  ],
+  "solution_hi": "केवल दो attributes के साथ, किसी भी nontrivial functional dependency का single-attribute determinant होता है जो दूसरे attribute को determine करता है, अतः superkey है। अतः प्रत्येक binary relation BCNF में होता है; अन्य कथनों के मानक counterexamples हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -782,7 +1059,15 @@
   "answer": 0,
   "difficulty": 1,
   "solution": "DMA transfers a whole block between disk and memory without involving the CPU for each word. Polling, programmed I/O and per-word interrupts all waste CPU cycles, so DMA gives the highest throughput for bulk data.",
-  "source": "GATE CS 2022"
+  "source": "GATE CS 2022",
+  "question_hi": "Hard disk से main memory में bulk data के transfer को सबसे अधिक throughput के साथ निम्नलिखित में से कौन-सा सुगम बनाता है?",
+  "options_hi": [
+   "DMA based I/O transfer",
+   "Interrupt driven I/O transfer",
+   "Polling based I/O transfer",
+   "Programmed I/O transfer"
+  ],
+  "solution_hi": "DMA प्रत्येक word के लिए CPU को शामिल किए बिना disk और memory के बीच पूरा block transfer करता है। Polling, programmed I/O और प्रति-word interrupts सभी CPU cycles व्यर्थ करते हैं, अतः DMA bulk data के लिए सबसे अधिक throughput देता है।"
  },
  {
   "exam": "GATE-CS",
@@ -800,7 +1085,15 @@
   "answer": 1,
   "difficulty": 1,
   "solution": "Overflow in 2's complement addition occurs when two numbers of the same sign give a result of the opposite sign. Here 1100 = -4 and 1010 = -6 sum to -10, outside the 4-bit range -8 to 7, and the raw sum 0110 is positive, confirming overflow.",
-  "source": "GATE CS 2022"
+  "source": "GATE CS 2022",
+  "question_hi": "माना R1 और R2 दो 4-bit registers हैं जो 2's complement form में numbers संग्रहीत करते हैं। Operation R1 + R2 के लिए, R1 और R2 के निम्नलिखित values में से कौन-सा arithmetic overflow देता है?",
+  "options_hi": [
+   "R1 = 1011 and R2 = 1110",
+   "R1 = 1100 and R2 = 1010",
+   "R1 = 0011 and R2 = 0100",
+   "R1 = 1001 and R2 = 1111"
+  ],
+  "solution_hi": "2's complement addition में overflow तब होता है जब समान sign की दो संख्याएँ विपरीत sign का result दें। यहाँ 1100 = -4 और 1010 = -6 का योग -10 है, 4-bit range -8 से 7 के बाहर, और raw sum 0110 positive है, overflow की पुष्टि करते हुए।"
  },
  {
   "exam": "GATE-CS",
@@ -818,7 +1111,15 @@
   "answer": 3,
   "difficulty": 1,
   "solution": "The pointer first writes 10 into x. Then &z[0]+1 points to z[1], so adding 3 makes z[1] = 14, while z[0] stays 10. The output is 10, 10, 14.",
-  "source": "GATE CS 2022"
+  "source": "GATE CS 2022",
+  "question_hi": "ANSI C program द्वारा क्या print किया जाता है: int x = 1, z[2] = {10, 11}; int *p = NULL; p = &x; *p = 10; p = &z[1]; *(&z[0] + 1) += 3; printf(\"%d, %d, %d\", x, z[0], z[1]);",
+  "options_hi": [
+   "1, 10, 11",
+   "1, 10, 14",
+   "10, 14, 11",
+   "10, 10, 14"
+  ],
+  "solution_hi": "Pointer पहले x में 10 लिखता है। फिर &z[0]+1, z[1] की ओर point करता है, अतः 3 जोड़ने से z[1] = 14 हो जाता है, जबकि z[0], 10 रहता है। Output 10, 10, 14 है।"
  },
  {
   "exam": "GATE-CS",
@@ -831,7 +1132,10 @@
   "answer": 509,
   "difficulty": 3,
   "solution": "In a complete tree of 1000 nodes the last level holds nodes at indices 511 to 999, and inorder position determines rank. The largest element is the rightmost node; counting back through the inorder sequence, the third largest sits at index 509.",
-  "source": "GATE CS 2022"
+  "source": "GATE CS 2022",
+  "question_hi": "मान लें 1000 distinct elements वाला binary search tree complete binary tree भी है। Tree को binary heap trees के array representation का उपयोग करके संग्रहीत किया गया है। Array indices 0 से प्रारंभ मानते हुए, tree का 3rd largest element index ____ पर संग्रहीत है।",
+  "options_hi": [],
+  "solution_hi": "1000 nodes वाले complete tree में अंतिम level में indices 511 से 999 पर nodes होते हैं, और inorder position rank निर्धारित करती है। सबसे बड़ा element सबसे दायाँ node है; inorder sequence में पीछे गिनने पर, तीसरा सबसे बड़ा index 509 पर स्थित है।"
  },
  {
   "exam": "GATE-CS",
@@ -844,7 +1148,10 @@
   "answer": 36,
   "difficulty": 1,
   "solution": "To maximize edges while staying disconnected, put as many vertices as possible in one clique and isolate one vertex. A clique on 9 vertices has 9x8/2 = 36 edges.",
-  "source": "GATE CS 2022"
+  "source": "GATE CS 2022",
+  "question_hi": "10 vertices वाले simple undirected graph पर विचार करें। यदि graph disconnected है, तो उसके edges की अधिकतम संख्या ____________ हो सकती है।",
+  "options_hi": [],
+  "solution_hi": "Disconnected रहते हुए edges अधिकतम करने के लिए, जितने संभव हो उतने vertices एक clique में रखें और एक vertex isolate करें। 9 vertices पर clique में 9x8/2 = 36 edges होती हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -857,7 +1164,10 @@
   "answer": 7,
   "difficulty": 2,
   "solution": "With identical bins only the sorted occupancy pattern matters. The partitions of 6 into at most 3 parts are 6, 5+1, 4+2, 4+1+1, 3+3, 3+2+1 and 2+2+2, giving 7 arrangements.",
-  "source": "GATE CS 2022"
+  "source": "GATE CS 2022",
+  "question_hi": "तीन identical bins में छह identical balls की arrangements की संख्या ______ है।",
+  "options_hi": [],
+  "solution_hi": "Identical bins के साथ केवल sorted occupancy pattern मायने रखता है। 6 के अधिकतम 3 भागों में partitions 6, 5+1, 4+2, 4+1+1, 3+3, 3+2+1 और 2+2+2 हैं, जिससे 7 arrangements मिलती हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -870,7 +1180,10 @@
   "answer": 0.85,
   "difficulty": 2,
   "solution": "The original average access time is 10 + 0.2x100 = 30 ns. After optimization it is 15 + (1-h)x100, which must be at most 30, so 1-h <= 0.15 and h >= 0.85.",
-  "source": "GATE CS 2022"
+  "source": "GATE CS 2022",
+  "question_hi": "0.8 hit rate वाली cache memory की access latency 10 ns और miss penalty 100 ns है। Optimization miss rate घटाता है परंतु access latency बढ़ाकर 15 ns कर देता है, miss penalty अपरिवर्तित रहते हुए। Optimization के बाद आवश्यक न्यूनतम hit rate (दो decimal places तक rounded) ताकि average memory access time न बढ़े ____ है।",
+  "options_hi": [],
+  "solution_hi": "मूल average access time 10 + 0.2x100 = 30 ns है। Optimization के बाद वह 15 + (1-h)x100 है, जो अधिकतम 30 होना चाहिए, अतः 1-h <= 0.15 और h >= 0.85।"
  },
  {
   "exam": "GATE-CS",
@@ -883,7 +1196,10 @@
   "answer": 4,
   "difficulty": 2,
   "solution": "With iterative queries and nothing cached, the resolver contacts the root server, the .in server, the org.in server and finally the gate.org.in authoritative server. That is 4 query-response pairs.",
-  "source": "GATE CS 2022"
+  "source": "GATE CS 2022",
+  "question_hi": "DNS resolver द्वारा domain name www.gate.org.in के resolution पर विचार करें। मान लें DNS servers में कहीं कोई resource records cached नहीं हैं और iterative query mechanism उपयोग किया जाता है। Domain name को पूर्णतः resolve करने में शामिल DNS query-response pairs की संख्या ______ है।",
+  "options_hi": [],
+  "solution_hi": "Iterative queries और कुछ भी cached न होने के साथ, resolver root server, .in server, org.in server और अंत में gate.org.in authoritative server से संपर्क करता है। यह 4 query-response pairs हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -901,7 +1217,15 @@
   "answer": 3,
   "difficulty": 2,
   "solution": "The diagonal entry (A^3)[i][i] counts closed walks of length 3 at vertex i, and each triangle is counted once from each of its 3 vertices in each of 2 directions. So the number of triangles is trace(A^3)/6.",
-  "source": "GATE CS 2022"
+  "source": "GATE CS 2022",
+  "question_hi": "कम से कम तीन vertices वाले simple undirected unweighted graph G पर विचार करें। यदि A, G की adjacency matrix है, तो G में 3-cycles की संख्या दी जाती है",
+  "options_hi": [
+   "trace(A^3)",
+   "trace(A^3) divided by 2",
+   "trace(A^3) divided by 3",
+   "trace(A^3) divided by 6"
+  ],
+  "solution_hi": "Diagonal entry (A^3)[i][i] vertex i पर लंबाई 3 के closed walks गिनती है, और प्रत्येक triangle उसके 3 vertices में से प्रत्येक से 2 दिशाओं में एक बार गिना जाता है। अतः triangles की संख्या trace(A^3)/6 है।"
  },
  {
   "exam": "GATE-CS",
@@ -919,7 +1243,15 @@
   "answer": 2,
   "difficulty": 2,
   "solution": "An inverted page table is searched by hashing, and different addresses can need different numbers of probes, so access time is not the same for all addresses. The other statements describe standard TLB, cache and hashed page table behaviour.",
-  "source": "GATE CS 2022"
+  "source": "GATE CS 2022",
+  "question_hi": "TLB और page tables के बारे में निम्नलिखित कथनों में से कौन-सा असत्य है?",
+  "options_hi": [
+   "TLB incoming virtual address के page number का उपयोग करके अपनी सभी valid entries पर parallel में associative search करता है।",
+   "यदि CPU द्वारा दिए गए word के virtual address में TLB hit है, परंतु word के लिए subsequent search में cache miss होता है, तो word सदैव main memory में मौजूद होगा।",
+   "दी गई inverted page table का उपयोग करके memory access time सभी incoming virtual addresses के लिए सदैव समान होता है।",
+   "Hashed page tables का उपयोग करने वाले system में, यदि दो भिन्न virtual addresses V1 और V2 hashing करते समय समान value से map होते हैं, तो इन addresses का memory access time समान नहीं होगा।"
+  ],
+  "solution_hi": "Inverted page table hashing द्वारा खोजी जाती है, और भिन्न addresses को probes की भिन्न संख्या चाहिए हो सकती है, अतः access time सभी addresses के लिए समान नहीं होता। अन्य कथन मानक TLB, cache और hashed page table व्यवहार का वर्णन करते हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -937,7 +1269,15 @@
   "answer": 3,
   "difficulty": 3,
   "solution": "Simulating round robin for each option and counting the specified switches, the first three burst combinations produce exactly the stated switch counts. The last combination, P=3, Q=7, R=7, S=3, gives a different pattern of Q-to-R and R-to-Q switches, so it is not possible.",
-  "source": "GATE CS 2022"
+  "source": "GATE CS 2022",
+  "question_hi": "Time quantum 4 units के साथ round robin द्वारा scheduled चार processes P, Q, R, और S पर विचार करें, P, Q, R, S क्रम में आते हुए, सभी समय t = 0 पर। S से Q तक ठीक एक context switch है, R से Q तक ठीक एक, और Q से R तक ठीक दो हैं। S से P तक कोई context switch नहीं है। Termination के बाद switching भी context switch गिना जाता है। निम्नलिखित में से कौन-सा CPU burst times के रूप में संभव नहीं है?",
+  "options_hi": [
+   "P = 4, Q = 10, R = 6, S = 2",
+   "P = 2, Q = 9, R = 5, S = 1",
+   "P = 4, Q = 12, R = 5, S = 4",
+   "P = 3, Q = 7, R = 7, S = 3"
+  ],
+  "solution_hi": "प्रत्येक option के लिए round robin का simulation करके निर्दिष्ट switches गिनने पर, पहले तीन burst संयोजन ठीक बताए गए switch counts उत्पन्न करते हैं। अंतिम संयोजन, P=3, Q=7, R=7, S=3, Q-to-R और R-to-Q switches का भिन्न pattern देता है, अतः वह संभव नहीं है।"
  },
  {
   "exam": "GATE-CS",
@@ -955,7 +1295,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "The initializer fills the 3D array in row-major order, so a[i][0][0..2] are the first three values of the i-th block of nine: 1 2 3, then 10 11 12, then 19 20 21.",
-  "source": "GATE CS 2022"
+  "source": "GATE CS 2022",
+  "question_hi": "ANSI C program द्वारा क्या print किया जाता है: int a[3][3][3] = {{1,2,3,4,5,6,7,8,9},{10,11,12,13,14,15,16,17,18},{19,20,21,22,23,24,25,26,27}}; int i=0, j=0, k=0; for(i=0;i<3;i++){ for(k=0;k<3;k++) printf(\"%d \", a[i][j][k]); printf(\"\\n\"); }",
+  "options_hi": [
+   "1 2 3 / 10 11 12 / 19 20 21",
+   "1 4 7 / 10 13 16 / 19 22 25",
+   "1 2 3 / 4 5 6 / 7 8 9",
+   "1 2 3 / 13 14 15 / 25 26 27"
+  ],
+  "solution_hi": "Initializer 3D array को row-major order में भरता है, अतः a[i][0][0..2] नौ के i-th block के पहले तीन values हैं: 1 2 3, फिर 10 11 12, फिर 19 20 21।"
  },
  {
   "exam": "GATE-CS",
@@ -973,7 +1321,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "'P' is 80 and 'x' is 120. Their AND is 80, plus 42 gives 122 = 'z'; their OR is 120, minus 45 gives 75 = 'K'; their XOR is 40, plus 43 gives 83 = 'S'.",
-  "source": "GATE CS 2022"
+  "source": "GATE CS 2022",
+  "question_hi": "ANSI C program द्वारा क्या print किया जाता है: char a = 'P'; char b = 'x'; char c = (a & b) + '*'; char d = (a | b) - '-'; char e = (a ^ b) + '+'; printf(\"%c %c %c\", c, d, e); ASCII: A=65,...,Z=90; a=97,...,z=122; *=42, +=43, -=45।",
+  "options_hi": [
+   "z K S",
+   "122 75 83",
+   "- - +",
+   "P x +"
+  ],
+  "solution_hi": "'P' 80 है और 'x' 120 है। उनका AND 80 है, जमा 42 से 122 = 'z' मिलता है; उनका OR 120 है, घटा 45 से 75 = 'K' मिलता है; उनका XOR 40 है, जमा 43 से 83 = 'S' मिलता है।"
  },
  {
   "exam": "GATE-CS",
@@ -986,7 +1342,10 @@
   "answer": 2,
   "difficulty": 2,
   "solution": "The query finds students registered for all courses of department D01, namely C11 and C12. Only S01 and S04 are registered for both, so 2 rows are returned.",
-  "source": "GATE CS 2022"
+  "source": "GATE CS 2022",
+  "question_hi": "Schemas: Student(sNo, sName, dNo), Dept(dNo, dName), Course(cNo, cName, dNo), Register(sNo, cNo)। Student: (S01,James,D01),(S02,Rocky,D01),(S03,Jackson,D02),(S04,Jane,D01),(S05,Milli,D02)। Course: (C11,DS,D01),(C12,OS,D01),(C21,DE,D02),(C22,PT,D02),(C23,CV,D03)। Register: (S01,C11),(S01,C12),(S02,C11),(S03,C21),(S03,C22),(S03,C23),(S04,C11),(S04,C12),(S05,C11),(S05,C21)। Query: SELECT * FROM Student AS S WHERE NOT EXISTS (SELECT cNo FROM Course WHERE dNo = 'D01' EXCEPT SELECT cNo FROM Register WHERE sNo = S.sNo)। Return की गई rows की संख्या ______ है।",
+  "options_hi": [],
+  "solution_hi": "Query उन students को खोजती है जो department D01 के सभी courses, अर्थात् C11 और C12, के लिए registered हैं। केवल S01 और S04 दोनों के लिए registered हैं, अतः 2 rows return होती हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -999,7 +1358,10 @@
   "answer": 7.08,
   "difficulty": 2,
   "solution": "Propagation delay is 2100x10^3 / (3x10^8) = 7 ms. Transmission delay is 8000 bits / 100 Mbps = 0.08 ms. The total time until the last bit arrives is 7.08 ms.",
-  "source": "GATE CS 2022"
+  "source": "GATE CS 2022",
+  "question_hi": "Earth station (sender) और 2100 km altitude पर satellite (receiver) के बीच 100 Mbps link पर विचार करें। Signal 3 x 10^8 m/s पर propagate करता है। Sender द्वारा transmit किए गए 1000 bytes के packet को receiver द्वारा पूर्णतः receive करने में लगा समय (milliseconds में, दो decimal places तक rounded) ______ है।",
+  "options_hi": [],
+  "solution_hi": "Propagation delay 2100x10^3 / (3x10^8) = 7 ms है। Transmission delay 8000 bits / 100 Mbps = 0.08 ms है। अंतिम bit आने तक कुल समय 7.08 ms है।"
  },
  {
   "exam": "GATE-CS",
@@ -1012,7 +1374,10 @@
   "answer": 33,
   "difficulty": 2,
   "solution": "In 60 seconds at 1 Gbps, up to 60x10^9 bits = 7.5x10^9 bytes can be sent, and each byte needs a distinct sequence number. Since 2^32 is about 4.29x10^9 and 2^33 is about 8.59x10^9, 33 bits are needed.",
-  "source": "GATE CS 2022"
+  "source": "GATE CS 2022",
+  "question_hi": "1 Gbps link पर TCP का उपयोग करके data transfer पर विचार करें। Maximum segment lifetime (MSL) 60 seconds मानते हुए, MSL के दौरान sequence number space को wrap around होने से रोकने के लिए TCP header के sequence number field के लिए आवश्यक bits की न्यूनतम संख्या ______ है।",
+  "options_hi": [],
+  "solution_hi": "1 Gbps पर 60 seconds में, 60x10^9 bits = 7.5x10^9 bytes तक भेजे जा सकते हैं, और प्रत्येक byte को भिन्न sequence number चाहिए। चूँकि 2^32 लगभग 4.29x10^9 है और 2^33 लगभग 8.59x10^9 है, 33 bits चाहिए।"
  },
  {
   "exam": "GATE-CS",
@@ -1025,7 +1390,10 @@
   "answer": 1.43,
   "difficulty": 2,
   "solution": "X1 has CPI = 1 + 0.30x2 = 1.6. On X2 only 20% of branches still stall, so CPI = 1 + 0.30x0.20x2 = 1.12. At the same clock rate the speedup is 1.6/1.12, about 1.43.",
-  "source": "GATE CS 2022"
+  "source": "GATE CS 2022",
+  "question_hi": "2 GHz पर Processor X1 में hazards के बिना base CPI 1 वाली 5-stage RISC pipeline है। Program में 30% branch instructions हैं, और control hazards प्रति branch 2 stall cycles लगाते हैं। Processor X2, समान frequency पर, branch predictor जोड़ता है जो correctly predicted branches के लिए stalls समाप्त करता है, wrong predictions के लिए कोई परिवर्तन नहीं; कोई अन्य hazards नहीं हैं। यदि prediction accuracy 80% है, तो X1 पर X2 का speedup (दो decimal places तक rounded) ____ है।",
+  "options_hi": [],
+  "solution_hi": "X1 का CPI = 1 + 0.30x2 = 1.6 है। X2 पर केवल 20% branches अब भी stall होती हैं, अतः CPI = 1 + 0.30x0.20x2 = 1.12। समान clock rate पर speedup 1.6/1.12, लगभग 1.43 है।"
  },
  {
   "exam": "GATE-CS",
@@ -1038,7 +1406,10 @@
   "answer": 153,
   "difficulty": 3,
   "solution": "In contiguous allocation, blocks 51 to 100 must shift right: 50 reads and 50 writes, plus 1 write for the new block, so X = 101. In linked allocation, reaching the 50th block takes 50 reads and splicing in the new block takes 2 writes, so Y = 52. Hence X + Y = 153.",
-  "source": "GATE CS 2022"
+  "source": "GATE CS 2022",
+  "question_hi": "दो file systems F1 और F2 क्रमशः contiguous allocation और linked allocation का उपयोग करते हैं। 100 blocks की file दोनों में संग्रहीत है। नया block file के मध्य में, 50th और 51st blocks के बीच insert किया जाता है, उसका data पहले से memory में है; अंत में पर्याप्त free blocks हैं और file control blocks memory में हैं। यदि F1 और F2 में आवश्यक disk accesses क्रमशः X और Y हैं, तो X + Y ______ है।",
+  "options_hi": [],
+  "solution_hi": "Contiguous allocation में, blocks 51 से 100 को दाईं ओर shift होना पड़ता है: 50 reads और 50 writes, जमा नए block के लिए 1 write, अतः X = 101। Linked allocation में, 50th block तक पहुँचने में 50 reads लगते हैं और नया block splice करने में 2 writes लगते हैं, अतः Y = 52। अतः X + Y = 153।"
  },
  {
   "exam": "GATE-CS",
@@ -1051,7 +1422,10 @@
   "answer": 0.6,
   "difficulty": 2,
   "solution": "Simulating LRU with 4 frames over the 15 references gives faults on 7, 2, 3, 5, 4, 6, 7, 1 and 5, i.e. 9 faults. The fault rate is 9/15 = 0.6.",
-  "source": "GATE CS 2022"
+  "source": "GATE CS 2022",
+  "question_hi": "चार page frames (प्रारंभ में empty) और LRU page replacement वाले demand paging system पर विचार करें। Page reference string 7, 2, 7, 3, 2, 5, 3, 4, 6, 7, 7, 1, 5, 6, 1 के लिए, page fault rate, page faults की संख्या और memory accesses की संख्या के अनुपात के रूप में परिभाषित (एक decimal place तक rounded), ______ है।",
+  "options_hi": [],
+  "solution_hi": "15 references पर 4 frames के साथ LRU का simulation करने पर 7, 2, 3, 5, 4, 6, 7, 1 और 5 पर faults मिलते हैं, अर्थात् 9 faults। Fault rate 9/15 = 0.6 है।"
  },
  {
   "exam": "GATE-CS",
@@ -1069,7 +1443,15 @@
   "answer": 1,
   "difficulty": 1,
   "solution": "A = 10 and B = -6, and the 5-bit range is -16 to 15. A - B = 10 - (-6) = 16, which exceeds the maximum 15, so it overflows; the other results stay in range.",
-  "source": "GATE CS 2024 Set 1"
+  "source": "GATE CS 2024 Set 1",
+  "question_hi": "System पर विचार करें जो 2's complement format में signed integers दर्शाने के लिए 5 bits का उपयोग करता है। दो integers A और B, A = 01010 और B = 11010 के रूप में दर्शाए गए हैं। निम्नलिखित operations में से कौन-सा arithmetic overflow या arithmetic underflow देगा?",
+  "options_hi": [
+   "A + B",
+   "A - B",
+   "B - A",
+   "2 * B"
+  ],
+  "solution_hi": "A = 10 और B = -6 है, और 5-bit range -16 से 15 है। A - B = 10 - (-6) = 16 है, जो maximum 15 से अधिक है, अतः वह overflow करता है; अन्य results range में रहते हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -1087,7 +1469,15 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "Each event has probability 1/2 by symmetry. The relative order of {1,2} is independent of the relative order of {3,4}, so both occur together with probability 1/4 = (1/2)(1/2), proving independence.",
-  "source": "GATE CS 2024 Set 1"
+  "source": "GATE CS 2024 Set 1",
+  "question_hi": "किसी n >= 4 के लिए {1, 2, ..., n} के सभी permutations के set से uniformly at random sampled permutation पर विचार करें। माना E1 वह event है कि permutation में 1, 2 से पहले आता है, और E2 वह event है कि 3, 4 से पहले आता है। निम्नलिखित कथनों में से कौन-सा सत्य है?",
+  "options_hi": [
+   "Events E1 और E2 mutually exclusive हैं",
+   "Events E1 और E2 independent हैं",
+   "या तो event E1 या E2 अवश्य होगा",
+   "Event E1, event E2 से अधिक संभावित है"
+  ],
+  "solution_hi": "Symmetry द्वारा प्रत्येक event की probability 1/2 है। {1,2} का relative order {3,4} के relative order से independent है, अतः दोनों एक साथ probability 1/4 = (1/2)(1/2) के साथ होते हैं, independence सिद्ध करते हुए।"
  },
  {
   "exam": "GATE-CS",
@@ -1105,7 +1495,15 @@
   "answer": 2,
   "difficulty": 1,
   "solution": "In programmed I/O the CPU busy-waits polling the device, wasting cycles, whereas interrupt-driven I/O lets it do other work until the device is ready. So programmed I/O has worse, not better, CPU utilization.",
-  "source": "GATE CS 2024 Set 1"
+  "source": "GATE CS 2024 Set 1",
+  "question_hi": "DMA और I/O mechanisms के बारे में निम्नलिखित कथनों में से कौन-सा असत्य है?",
+  "options_hi": [
+   "DMA के cycle stealing mode में, stolen cycle में I/O device और main memory के बीच data का एक word transfer होता है",
+   "Bulk data transfer के लिए, DMA के burst mode का throughput cycle stealing mode से अधिक होता है",
+   "Programmed I/O mechanism का CPU utilization interrupt driven I/O mechanism से बेहतर होता है",
+   "CPU vectored interrupts के साथ non-vectored interrupts की तुलना में तेज़ी से interrupt service routine execute करना प्रारंभ कर सकता है"
+  ],
+  "solution_hi": "Programmed I/O में CPU device को polling करते हुए busy-wait करता है, cycles व्यर्थ करते हुए, जबकि interrupt-driven I/O उसे device तैयार होने तक अन्य कार्य करने देता है। अतः programmed I/O का CPU utilization बेहतर नहीं, बदतर होता है।"
  },
  {
   "exam": "GATE-CS",
@@ -1123,7 +1521,15 @@
   "answer": 2,
   "difficulty": 1,
   "solution": "The server's IP address must be resolved first, then the TCP connection is opened with a SYN, then the index page is requested, and only after parsing it are image objects requested. Hence (ii), (iv), (i), (iii).",
-  "source": "GATE CS 2024 Set 1"
+  "source": "GATE CS 2024 Set 1",
+  "question_hi": "User remote server पर webpage browse करता है; browser पूरी webpage fetch करने के लिए एक TCP connection खोलता है, जिसमें embedded images वाला index page है। सभी caches प्रारंभ में empty हैं। User के computer से निकलने वाले packets में शामिल हैं: (i) Index page के लिए HTTP GET, (ii) Server का नाम resolve करने के लिए DNS request, (iii) Image object के लिए HTTP GET, (iv) Connection खोलने के लिए TCP SYN। सही chronological order क्या है?",
+  "options_hi": [
+   "(iv), (ii), (iii), (i)",
+   "(ii), (iv), (iii), (i)",
+   "(ii), (iv), (i), (iii)",
+   "(iv), (ii), (i), (iii)"
+  ],
+  "solution_hi": "Server का IP address पहले resolve होना चाहिए, फिर SYN के साथ TCP connection खुलता है, फिर index page का अनुरोध होता है, और उसे parse करने के बाद ही image objects का अनुरोध होता है। अतः (ii), (iv), (i), (iii)।"
  },
  {
   "exam": "GATE-CS",
@@ -1141,7 +1547,15 @@
   "answer": 0,
   "difficulty": 1,
   "solution": "A single pass makes n-1 adjacent comparisons in the worst case, which is Theta(n). Theta(n) means the complexity is both O(n) and Omega(n).",
-  "source": "GATE CS 2024 Set 1"
+  "source": "GATE CS 2024 Set 1",
+  "question_hi": "आकार n का integer array दिया गया है, हम जाँचना चाहते हैं कि array sorted है (या तो ascending या descending order में)। Algorithm array से एक pass करके और प्रत्येक element की केवल उसके adjacent elements से तुलना करके इसे हल करता है। इस algorithm की worst-case time complexity है",
+  "options_hi": [
+   "O(n) और Omega(n) दोनों",
+   "O(n) परंतु Omega(n) नहीं",
+   "Omega(n) परंतु O(n) नहीं",
+   "न O(n) न Omega(n)"
+  ],
+  "solution_hi": "एक pass worst case में n-1 adjacent comparisons करता है, जो Theta(n) है। Theta(n) का अर्थ है complexity O(n) और Omega(n) दोनों है।"
  },
  {
   "exam": "GATE-CS",
@@ -1159,7 +1573,15 @@
   "answer": 2,
   "difficulty": 1,
   "solution": "Integer division gives a/12 = 0 for a = 6, so a becomes 1, and adding b = 0 leaves it at 1. Next iteration a = 1/12 + 1 = 1 again, so a never reaches 10 and the loop never ends.",
-  "source": "GATE CS 2024 Set 1"
+  "source": "GATE CS 2024 Set 1",
+  "question_hi": "C program पर विचार करें: int a = 6; int b = 0; while(a < 10) { a = a / 12 + 1; a += b; } printf(\"%d\", a); निम्नलिखित कथनों में से कौन-सा सही है?",
+  "options_hi": [
+   "Program output के रूप में 9 print करता है",
+   "Program output के रूप में 10 print करता है",
+   "Program infinite loop में फँस जाता है",
+   "Program output के रूप में 6 print करता है"
+  ],
+  "solution_hi": "Integer division a = 6 के लिए a/12 = 0 देता है, अतः a, 1 हो जाता है, और b = 0 जोड़ने से वह 1 रहता है। अगले iteration में a = 1/12 + 1 = 1 फिर से, अतः a कभी 10 तक नहीं पहुँचता और loop कभी समाप्त नहीं होता।"
  },
  {
   "exam": "GATE-CS",
@@ -1177,7 +1599,15 @@
   "answer": 2,
   "difficulty": 1,
   "solution": "Each recursive call reads one character before recursing, and prints its character only after the recursive call returns. The characters are therefore printed in reverse order of reading: 4321.",
-  "source": "GATE CS 2024 Set 1"
+  "source": "GATE CS 2024 Set 1",
+  "question_hi": "C function पर विचार करें: void fX(){ char a; if((a = getchar()) != '\\n') fX(); if(a != '\\n') putchar(a); } main से called। Input 1234 के बाद newline है। कौन-सा कथन सही है?",
+  "options_hi": [
+   "Program terminate नहीं होगा",
+   "Program बिना output के terminate होगा",
+   "Program 4321 output के साथ terminate होगा",
+   "Program 1234 output के साथ terminate होगा"
+  ],
+  "solution_hi": "प्रत्येक recursive call recurse करने से पहले एक character पढ़ता है, और अपना character केवल recursive call return होने के बाद print करता है। अतः characters पढ़ने के विपरीत क्रम में print होते हैं: 4321।"
  },
  {
   "exam": "GATE-CS",
@@ -1195,7 +1625,15 @@
   "answer": 0,
   "difficulty": 1,
   "solution": "Every node except the root must be at least half full to keep the tree balanced and space-efficient. The root is exempt because it may contain as few as one key (or one pointer) after deletions.",
-  "source": "GATE CS 2024 Set 1"
+  "source": "GATE CS 2024 Set 1",
+  "question_hi": "B+ tree में, कम से कम half-full (50%) node occupancy की requirement निम्नलिखित में से किस स्थिति के लिए शिथिल की जाती है?",
+  "options_hi": [
+   "केवल root node",
+   "सभी leaf nodes",
+   "सभी internal nodes",
+   "केवल सबसे बायाँ leaf node"
+  ],
+  "solution_hi": "Root के अलावा प्रत्येक node कम से कम half full होना चाहिए ताकि tree balanced और space-efficient रहे। Root छूट प्राप्त है क्योंकि deletions के बाद उसमें एक key (या एक pointer) जितना कम हो सकता है।"
  },
  {
   "exam": "GATE-CS",
@@ -1208,7 +1646,10 @@
   "answer": 16,
   "difficulty": 1,
   "solution": "By Cayley's formula, a complete graph on n labelled vertices has n^(n-2) spanning trees. For n = 4 this is 4^2 = 16.",
-  "source": "GATE CS 2024 Set 1"
+  "source": "GATE CS 2024 Set 1",
+  "question_hi": "A, B, C, और D labelled 4 vertices वाले complete graph में spanning trees की संख्या _________ है",
+  "options_hi": [],
+  "solution_hi": "Cayley's formula द्वारा, n labelled vertices पर complete graph में n^(n-2) spanning trees होते हैं। n = 4 के लिए यह 4^2 = 16 है।"
  },
  {
   "exam": "GATE-CS",
@@ -1226,7 +1667,15 @@
   "answer": 3,
   "difficulty": 3,
   "solution": "Leaders are L1, L3, L4, L10, L11, L13 and L15, giving 7 basic blocks. The block starting at L4 runs through L9, which is 6 instructions, the largest block.",
-  "source": "GATE CS 2024 Set 1"
+  "source": "GATE CS 2024 Set 1",
+  "question_hi": "Jumps द्वारा निर्धारित leaders वाले pseudo-code पर विचार करें: L1: t1=-1; L2: t2=0; L3: t3=0; L4: t4=4*t3; L5: t5=4*t2; L6: t6=t5*M; L7: t7=t4+t6; L8: t8=a[t7]; L9: if t8<=max goto L11; L10: t1=t8; L11: t3=t3+1; L12: if t3<M goto L4; L13: t2=t2+1; L14: if t2<N goto L3; L15: max=t1। कौन-सा option क्रमशः basic blocks की संख्या और सबसे बड़े basic block में instructions की संख्या सही specify करता है?",
+  "options_hi": [
+   "6 and 6",
+   "6 and 7",
+   "7 and 7",
+   "7 and 6"
+  ],
+  "solution_hi": "Leaders L1, L3, L4, L10, L11, L13 और L15 हैं, जिससे 7 basic blocks मिलते हैं। L4 से प्रारंभ होने वाला block L9 तक चलता है, जो 6 instructions हैं, सबसे बड़ा block।"
  },
  {
   "exam": "GATE-CS",
@@ -1244,7 +1693,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "Enumerating interleavings: if T1 runs first, a and b become 2,2 and then double to 4,4. If T2 runs first, a and b double to 2,2 and then increment to 3,3. Interleaving a=a+1, b=2b, b=b+1, a=2a gives a=4, b=3, and no other outcome is possible.",
-  "source": "GATE CS 2024 Set 1"
+  "source": "GATE CS 2024 Set 1",
+  "question_hi": "दो threads T1 और T2 shared variables a और b update करते हैं, प्रारंभ में a = b = 1; प्रत्येक statement atomically execute होता है। T1: a = a + 1; b = b + 1;  T2: b = 2 * b; a = 2 * a; कौन-सा option दोनों के समाप्त होने के बाद (a, b) के सभी संभव संयोजन सूचीबद्ध करता है?",
+  "options_hi": [
+   "(a=4, b=4); (a=3, b=3); (a=4, b=3)",
+   "(a=3, b=4); (a=4, b=3); (a=3, b=3)",
+   "(a=4, b=4); (a=4, b=3); (a=3, b=4)",
+   "(a=2, b=2); (a=2, b=3); (a=3, b=4)"
+  ],
+  "solution_hi": "Interleavings गिनते हुए: यदि T1 पहले चलता है, तो a और b, 2,2 हो जाते हैं और फिर दोगुने होकर 4,4 हो जाते हैं। यदि T2 पहले चलता है, तो a और b दोगुने होकर 2,2 हो जाते हैं और फिर बढ़कर 3,3 हो जाते हैं। a=a+1, b=2b, b=b+1, a=2a को interleave करने से a=4, b=3 मिलता है, और कोई अन्य outcome संभव नहीं है।"
  },
  {
   "exam": "GATE-CS",
@@ -1262,7 +1719,15 @@
   "answer": 3,
   "difficulty": 2,
   "solution": "Heapifying places the maximum, 131, at the root. Sifting down during build-heap leaves 111 and 90 as its children, so the first three elements are 131, 111, 90.",
-  "source": "GATE CS 2024 Set 1"
+  "source": "GATE CS 2024 Set 1",
+  "question_hi": "Array [82, 101, 90, 11, 111, 75, 33, 131, 44, 93] को max-heap में heapified किया जाता है। निम्नलिखित options में से कौन-सा heapified array में पहले तीन elements को दर्शाता है?",
+  "options_hi": [
+   "82, 90, 101",
+   "82, 11, 93",
+   "131, 11, 93",
+   "131, 111, 90"
+  ],
+  "solution_hi": "Heapifying maximum, 131, को root पर रखता है। Build-heap के दौरान sifting down से 111 और 90 उसके children रह जाते हैं, अतः पहले तीन elements 131, 111, 90 हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -1280,7 +1745,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "The maximum of a min-heap must be at a leaf. A heap of 105 elements has leaves at indices 53 to 105, which is 53 positions, and the maximum can be at any of them.",
-  "source": "GATE CS 2024 Set 1"
+  "source": "GATE CS 2024 Set 1",
+  "question_hi": "105 distinct elements रखने वाले binary min-heap पर विचार करें। माना p heap में संग्रहीत maximum element का index है (underlying array में, 1 से प्रारंभ)। p के संभव values की संख्या है",
+  "options_hi": [
+   "53",
+   "52",
+   "27",
+   "1"
+  ],
+  "solution_hi": "Min-heap का maximum leaf पर होना चाहिए। 105 elements वाले heap में indices 53 से 105 पर leaves होती हैं, जो 53 positions हैं, और maximum उनमें से किसी पर भी हो सकता है।"
  },
  {
   "exam": "GATE-CS",
@@ -1293,7 +1766,10 @@
   "answer": 4096,
   "difficulty": 2,
   "solution": "One cylinder holds 32 surfaces x 4096 sectors x 1024 bytes = 2^27 bytes. The disk capacity is 512 x 2^30 = 2^39 bytes, so the number of cylinders is 2^39 / 2^27 = 4096.",
-  "source": "GATE CS 2024 Set 1"
+  "source": "GATE CS 2024 Set 1",
+  "question_hi": "32 storage surfaces वाली 512 GB hard disk पर विचार करें। प्रति track 4096 sectors हैं और प्रत्येक sector में 1024 bytes data होता है। Hard disk में cylinders की संख्या ______ है (1 GB = 2^30 bytes)।",
+  "options_hi": [],
+  "solution_hi": "एक cylinder में 32 surfaces x 4096 sectors x 1024 bytes = 2^27 bytes होते हैं। Disk capacity 512 x 2^30 = 2^39 bytes है, अतः cylinders की संख्या 2^39 / 2^27 = 4096 है।"
  },
  {
   "exam": "GATE-CS",
@@ -1306,7 +1782,10 @@
   "answer": 3.0,
   "difficulty": 2,
   "solution": "Stall cycles per instruction are 0.02x100 for instruction misses plus 0.25x0.08x100 for data misses, i.e. 2 + 2 = 4. So CPI with cache is 2 + 4 = 6, versus 2 with a perfect cache, giving a speedup of 3.00.",
-  "source": "GATE CS 2024 Set 1"
+  "source": "GATE CS 2024 Set 1",
+  "question_hi": "दिए गए program में 25% load/store instructions हैं। Memory stalls के बिना ideal CPI 2 है। Program instruction cache पर 2% miss rate और data cache पर 8% miss rate प्रदर्शित करता है, miss penalty 100 cycles के साथ। Perfect cache (कोई misses नहीं) के साथ प्राप्त speedup (दो decimal places तक rounded) _______ है",
+  "options_hi": [],
+  "solution_hi": "प्रति instruction stall cycles instruction misses के लिए 0.02x100 जमा data misses के लिए 0.25x0.08x100 हैं, अर्थात् 2 + 2 = 4। अतः cache के साथ CPI 2 + 4 = 6 है, perfect cache के साथ 2 के विरुद्ध, जिससे speedup 3.00 मिलता है।"
  },
  {
   "exam": "GATE-CS",
@@ -1319,7 +1798,10 @@
   "answer": 14,
   "difficulty": 3,
   "solution": "Each iteration forks, and both parent and child print and continue looping with x decremented after wait. Counting the process tree over the three iterations, printf runs 2 + 4 + 8 = 14 times in total.",
-  "source": "GATE CS 2024 Set 1"
+  "source": "GATE CS 2024 Set 1",
+  "question_hi": "Code पर विचार करें: int x = 3; while(x > 0) { fork(); printf(\"hello\"); wait(NULL); x--; } मान लें वह सही compile और run होता है और system calls सफल होते हैं। Printf statement के execute होने की कुल संख्या _______ है",
+  "options_hi": [],
+  "solution_hi": "प्रत्येक iteration fork करता है, और parent तथा child दोनों print करते हैं और wait के बाद x घटाकर loop जारी रखते हैं। तीन iterations पर process tree गिनने पर, printf कुल 2 + 4 + 8 = 14 बार चलता है।"
  },
  {
   "exam": "GATE-CS",
@@ -1332,7 +1814,10 @@
   "answer": 60,
   "difficulty": 1,
   "solution": "A DFS forest has one tree per connected component, and a tree on k vertices has k-1 edges. Summing over components, edges = vertices - components, so components = 100 - 40 = 60.",
-  "source": "GATE CS 2024 Set 1"
+  "source": "GATE CS 2024 Set 1",
+  "question_hi": "100 vertices वाले undirected graph G के DFS traversal द्वारा generate किए गए forest में मौजूद edges की संख्या 40 है। G में connected components की संख्या ____ है",
+  "options_hi": [],
+  "solution_hi": "DFS forest में प्रति connected component एक tree होता है, और k vertices वाले tree में k-1 edges होती हैं। Components पर योग करने पर, edges = vertices - components, अतः components = 100 - 40 = 60।"
  },
  {
   "exam": "GATE-CS",
@@ -1345,7 +1830,10 @@
   "answer": 6596,
   "difficulty": 1,
   "solution": "Page size is 2048 bytes, so virtual address 2500 is page 1 with offset 452. Page 1 is in frame 3, so the physical address is 3x2048 + 452 = 6596.",
-  "source": "GATE CS 2024 Set 1"
+  "source": "GATE CS 2024 Set 1",
+  "question_hi": "Memory management system पर विचार करें जो 2 KB page size का उपयोग करता है। Physical और virtual दोनों addresses 0 से प्रारंभ होते हैं। Pages 0, 1, 2, और 3 क्रमशः page frames 1, 3, 2, और 0 में संग्रहीत हैं। Virtual address 2500 के संगत physical address (decimal में) __________ है",
+  "options_hi": [],
+  "solution_hi": "Page size 2048 bytes है, अतः virtual address 2500 offset 452 के साथ page 1 है। Page 1 frame 3 में है, अतः physical address 3x2048 + 452 = 6596 है।"
  },
  {
   "exam": "GATE-CS",
@@ -1358,7 +1846,10 @@
   "answer": 0.375,
   "difficulty": 1,
   "solution": "Given the first ball is red, 9 red and 15 blue balls remain. The probability the second is also red is 9/24 = 0.375.",
-  "source": "GATE CS 2024 Set 1"
+  "source": "GATE CS 2024 Set 1",
+  "question_hi": "Bag में 10 red balls और 15 blue balls हैं। दो balls बिना replacement के randomly निकाली जाती हैं। यह दिए जाने पर कि निकाली गई पहली ball red है, probability (3 decimal places तक rounded) कि निकाली गई दोनों balls red हैं __________ है",
+  "options_hi": [],
+  "solution_hi": "पहली ball red दिए जाने पर, 9 red और 15 blue balls बचती हैं। Probability कि दूसरी भी red है 9/24 = 0.375 है।"
  },
  {
   "exam": "GATE-CS",
@@ -1371,7 +1862,10 @@
   "answer": 6,
   "difficulty": 3,
   "solution": "The data is 1400 bytes. On the first link each fragment carries at most 520 bytes of data (multiple of 8 within 542-20), giving fragments of 520, 520 and 360 bytes. On the second link each carries at most 336 bytes, so the first two split into two each and the 360-byte piece also splits into two, giving 6 fragments at the receiver.",
-  "source": "GATE CS 2024 Set 1"
+  "source": "GATE CS 2024 Set 1",
+  "question_hi": "Sender से receiver तक बीच में router के साथ दो links पर 1420 bytes आकार का IP datagram (20 bytes IP header सहित) भेजने पर विचार करें। पहले link का MTU 542 bytes है और दूसरे link का MTU 360 bytes है। Receiver पर deliver किए जाने वाले fragments की संख्या ______ होगी",
+  "options_hi": [],
+  "solution_hi": "Data 1400 bytes है। पहले link पर प्रत्येक fragment अधिकतम 520 bytes data ले जाता है (542-20 के भीतर 8 का गुणज), जिससे 520, 520 और 360 bytes के fragments मिलते हैं। दूसरे link पर प्रत्येक अधिकतम 336 bytes ले जाता है, अतः पहले दो प्रत्येक दो में विभाजित होते हैं और 360-byte टुकड़ा भी दो में विभाजित होता है, जिससे receiver पर 6 fragments मिलते हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -1389,7 +1883,15 @@
   "answer": 2,
   "difficulty": 1,
   "solution": "One percent of 4 million cycles per second is 40,000 cycles per second used for DMA. Each transfers 8 bytes = 64 bits, giving 40,000 x 64 = 2,560,000 bits per second.",
-  "source": "GATE CS 2024 Set 2"
+  "source": "GATE CS 2024 Set 2",
+  "question_hi": "4 MHz processor वाले computer पर विचार करें। उसका DMA controller नियमित अंतराल पर cycle stealing के माध्यम से device से main memory में 1 cycle में 8 bytes transfer कर सकता है। निम्नलिखित में से कौन-सी DMA controller की data transfer rate (bits per second में) है यदि processor cycles का 1% DMA के लिए उपयोग किया जाता है?",
+  "options_hi": [
+   "2,56,000",
+   "3,200",
+   "25,60,000",
+   "32,000"
+  ],
+  "solution_hi": "प्रति second 4 million cycles का एक percent प्रति second 40,000 cycles है जो DMA के लिए उपयोग होते हैं। प्रत्येक 8 bytes = 64 bits transfer करता है, जिससे 40,000 x 64 = 2,560,000 bits per second मिलते हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -1407,7 +1909,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "Right-to-left evaluation calls h(20) first, printing 20, then g(10), printing 10, before f is entered. Inside f, g(x) prints 10 and h(y) prints 20. The full output is 20101020.",
-  "source": "GATE CS 2024 Set 2"
+  "source": "GATE CS 2024 Set 2",
+  "question_hi": "C program पर विचार करें: int g(int p){ printf(\"%d\", p); return p; } int h(int q){ printf(\"%d\", q); return q; } void f(int x, int y){ g(x); h(y); } int main(){ f(g(10), h(20)); } मान लें function के parameters right से left evaluate किए जाते हैं। Output क्या है?",
+  "options_hi": [
+   "20101020",
+   "10202010",
+   "20102010",
+   "10201020"
+  ],
+  "solution_hi": "Right-to-left evaluation पहले h(20) call करता है, 20 print करते हुए, फिर g(10), 10 print करते हुए, f में प्रवेश करने से पहले। f के अंदर, g(x) 10 print करता है और h(y) 20 print करता है। पूरा output 20101020 है।"
  },
  {
   "exam": "GATE-CS",
@@ -1425,7 +1935,15 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "An exponent field of all ones denotes infinity or NaN, not a finite number, so the third option is not a finite float. Among finite values the largest exponent field is 11111110 with the largest mantissa, which is the second option.",
-  "source": "GATE CS 2024 Set 2"
+  "source": "GATE CS 2024 Set 2",
+  "question_hi": "IEEE 754 के अनुसार single-precision floating-point number का format है: Sign (1 bit), Exponent (8 bits), Mantissa (23 bits)। निम्नलिखित (Sign, Exponent, Mantissa) में से सबसे बड़ा floating-point number चुनिए।",
+  "options_hi": [
+   "0, 01111111, 11111111111111111111111",
+   "0, 11111110, 11111111111111111111111",
+   "0, 11111111, 11111111111111111111111",
+   "0, 01111111, 00000000000000000000000"
+  ],
+  "solution_hi": "सभी ones वाला exponent field infinity या NaN दर्शाता है, finite number नहीं, अतः तीसरा option finite float नहीं है। Finite values में सबसे बड़ा exponent field सबसे बड़ी mantissa के साथ 11111110 है, जो दूसरा option है।"
  },
  {
   "exam": "GATE-CS",
@@ -1443,7 +1961,15 @@
   "answer": 1,
   "difficulty": 3,
   "solution": "A being its own inverse means A^2 = I. The diagonal of A^2 gives each vertex's degree, so every vertex has degree 1, and the off-diagonal condition rules out longer paths. Hence G is a perfect matching.",
-  "source": "GATE CS 2024 Set 2"
+  "source": "GATE CS 2024 Set 2",
+  "question_hi": "माना A simple undirected graph G की adjacency matrix है। मान लें A स्वयं अपना inverse है। निम्नलिखित कथनों में से कौन-सा सदैव सत्य है?",
+  "options_hi": [
+   "G cycle है",
+   "G perfect matching है",
+   "G complete graph है",
+   "ऐसा कोई graph नहीं है"
+  ],
+  "solution_hi": "A के स्वयं अपना inverse होने का अर्थ A^2 = I है। A^2 का diagonal प्रत्येक vertex की degree देता है, अतः प्रत्येक vertex की degree 1 है, और off-diagonal शर्त लंबे paths को रोकती है। अतः G perfect matching है।"
  },
  {
   "exam": "GATE-CS",
@@ -1461,7 +1987,15 @@
   "answer": 0,
   "difficulty": 1,
   "solution": "Durability is the ACID property guaranteeing that the effects of a committed transaction survive subsequent system failures.",
-  "source": "GATE CS 2024 Set 2"
+  "source": "GATE CS 2024 Set 2",
+  "question_hi": "एक बार DBMS user को सूचित कर दे कि transaction सफलतापूर्वक पूरा हो गया है, तो उसका प्रभाव बना रहना चाहिए भले ही system crash हो जाए इससे पहले कि उसके सभी changes disk पर reflected हों। इस property को कहा जाता है",
+  "options_hi": [
+   "durability",
+   "atomicity",
+   "consistency",
+   "isolation"
+  ],
+  "solution_hi": "Durability वह ACID property है जो guarantee देती है कि committed transaction के प्रभाव बाद की system failures से बचते हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -1479,7 +2013,15 @@
   "answer": 0,
   "difficulty": 1,
   "solution": "A weak entity cannot exist without its owner, so every weak entity must participate in the identifying relationship. An owner entity, however, need not own any weak entity, so its participation is partial.",
-  "source": "GATE CS 2024 Set 2"
+  "source": "GATE CS 2024 Set 2",
+  "question_hi": "ER data model में owner और weak entity sets के संदर्भ में, निम्नलिखित कथनों में से कौन-सा सत्य है?",
+  "options_hi": [
+   "Weak entity set की identifying relationship में total participation अवश्य होनी चाहिए",
+   "Owner entity set की identifying relationship में total participation अवश्य होनी चाहिए",
+   "Weak और owner दोनों entity sets की identifying relationship में total participation अवश्य होनी चाहिए",
+   "न weak entity set न owner entity set की identifying relationship में total participation अवश्य होनी चाहिए"
+  ],
+  "solution_hi": "Weak entity अपने owner के बिना मौजूद नहीं रह सकती, अतः प्रत्येक weak entity को identifying relationship में भाग लेना चाहिए। परंतु owner entity के लिए कोई weak entity own करना आवश्यक नहीं है, अतः उसकी participation partial है।"
  },
  {
   "exam": "GATE-CS",
@@ -1497,7 +2039,15 @@
   "answer": 1,
   "difficulty": 1,
   "solution": "The lexical analyzer produces tokens, the syntax analyzer produces a parse tree, intermediate code generation works from an abstract syntax tree, and constant folding is a code optimization. This gives P-2, Q-3, R-1, S-4.",
-  "source": "GATE CS 2024 Set 2"
+  "source": "GATE CS 2024 Set 2",
+  "question_hi": "Set X का Set Y से मिलान कीजिए। Set X: P. Lexical Analyzer; Q. Syntax Analyzer; R. Intermediate Code Generator; S. Code Optimizer। Set Y: 1. Abstract Syntax Tree; 2. Token; 3. Parse Tree; 4. Constant Folding।",
+  "options_hi": [
+   "P-4; Q-1; R-3; S-2",
+   "P-2; Q-3; R-1; S-4",
+   "P-2; Q-1; R-3; S-4",
+   "P-4; Q-3; R-2; S-1"
+  ],
+  "solution_hi": "Lexical analyzer tokens उत्पन्न करता है, syntax analyzer parse tree उत्पन्न करता है, intermediate code generation abstract syntax tree से कार्य करता है, और constant folding code optimization है। इससे P-2, Q-3, R-1, S-4 मिलता है।"
  },
  {
   "exam": "GATE-CS",
@@ -1515,7 +2065,15 @@
   "answer": 1,
   "difficulty": 1,
   "solution": "Pointer subtraction gives the number of elements between the pointers, which is 1, not the byte difference. The values differ by 25.0 - 20.0 = 5, so the output is 1,5.",
-  "source": "GATE CS 2024 Set 2"
+  "source": "GATE CS 2024 Set 2",
+  "question_hi": "C program का output क्या है: double a[2] = {20.0, 25.0}, *p, *q; p = a; q = p + 1; printf(\"%d,%d\", (int)(q - p), (int)(*q - *p));",
+  "options_hi": [
+   "4,8",
+   "1,5",
+   "8,5",
+   "1,8"
+  ],
+  "solution_hi": "Pointer subtraction pointers के बीच elements की संख्या देता है, जो 1 है, byte difference नहीं। Values में 25.0 - 20.0 = 5 का अंतर है, अतः output 1,5 है।"
  },
  {
   "exam": "GATE-CS",
@@ -1533,7 +2091,15 @@
   "answer": 1,
   "difficulty": 3,
   "solution": "Under SRTF the schedule is A, B, C, B, D, A giving waiting times that average 6. Under NP-SJF, A runs first to completion, then C, B, D in burst order, and the waiting times average 7.5.",
-  "source": "GATE CS 2024 Set 2"
+  "source": "GATE CS 2024 Set 2",
+  "question_hi": "(arrival time, CPU burst time) वाले चार processes पर विचार करें: A (0, 10), B (2, 6), C (4, 3), D (6, 7)। कौन-सा option preemptive Shortest Remaining Time First (SRTF) और Non-Preemptive Shortest Job First (NP-SJF) के अंतर्गत average waiting times देता है?",
+  "options_hi": [
+   "SRTF = 6, NP-SJF = 7",
+   "SRTF = 6, NP-SJF = 7.5",
+   "SRTF = 7, NP-SJF = 7.5",
+   "SRTF = 7, NP-SJF = 8.5"
+  ],
+  "solution_hi": "SRTF के अंतर्गत schedule A, B, C, B, D, A है जिससे waiting times का औसत 6 होता है। NP-SJF के अंतर्गत, A पहले completion तक चलता है, फिर burst order में C, B, D, और waiting times का औसत 7.5 होता है।"
  },
  {
   "exam": "GATE-CS",
@@ -1551,7 +2117,15 @@
   "answer": 0,
   "difficulty": 1,
   "solution": "The range contains 512 addresses, needing 9 host bits, so the prefix length is 23. It starts at 10.12.2.0, which is aligned on a /23 boundary, so 10.12.2.0/23 represents it exactly.",
-  "source": "GATE CS 2024 Set 2"
+  "source": "GATE CS 2024 Set 2",
+  "question_hi": "निम्नलिखित CIDR prefixes में से कौन-सा IP addresses की range 10.12.2.0 से 10.12.3.255 को exactly दर्शाता है?",
+  "options_hi": [
+   "10.12.2.0/23",
+   "10.12.2.0/24",
+   "10.12.0.0/22",
+   "10.12.2.0/22"
+  ],
+  "solution_hi": "Range में 512 addresses हैं, जिन्हें 9 host bits चाहिए, अतः prefix length 23 है। वह 10.12.2.0 से प्रारंभ होती है, जो /23 boundary पर aligned है, अतः 10.12.2.0/23 उसे exactly दर्शाता है।"
  },
  {
   "exam": "GATE-CS",
@@ -1569,7 +2143,15 @@
   "answer": 0,
   "difficulty": 1,
   "solution": "The inorder traversal of a BST always lists the keys in sorted order, which is determined by the set alone. The root, and hence preorder and postorder traversals, depend on the insertion order, which is unknown.",
-  "source": "GATE CS 2024 Set 2"
+  "source": "GATE CS 2024 Set 2",
+  "question_hi": "आपको distinct integers का set S दिया गया है। Binary search tree T, S के सभी elements को एक-एक करके insert करके बनाया जाता है, empty tree से प्रारंभ करके, छोटे values left subtree में। आप insertion sequence नहीं जानते और T तक पहुँच नहीं है। निम्नलिखित कथनों में से कौन-सा सत्य है?",
+  "options_hi": [
+   "T का inorder traversal S से निर्धारित किया जा सकता है",
+   "T का root node S से निर्धारित किया जा सकता है",
+   "T का preorder traversal S से निर्धारित किया जा सकता है",
+   "T का postorder traversal S से निर्धारित किया जा सकता है"
+  ],
+  "solution_hi": "BST का inorder traversal सदैव keys को sorted order में सूचीबद्ध करता है, जो केवल set द्वारा निर्धारित होता है। Root, और अतः preorder तथा postorder traversals, insertion order पर निर्भर करते हैं, जो अज्ञात है।"
  },
  {
   "exam": "GATE-CS",
@@ -1587,7 +2169,15 @@
   "answer": 1,
   "difficulty": 3,
   "solution": "When X[i] equals second but not first, the all-equal run ending at i has length 1, so P = 1. When a third distinct value appears, the best two-distinct subarray ending at i consists of the previous all-equal run plus X[i], so Q = len1 + 1.",
-  "source": "GATE CS 2024 Set 2"
+  "source": "GATE CS 2024 Set 2",
+  "question_hi": "C code X के सबसे लंबे subarray की लंबाई निकालता है जिसमें अधिकतम दो distinct integers हैं, len1 (X[i] पर समाप्त होने वाला सबसे लंबा all-equal subarray) और len2 (X[i] पर समाप्त होने वाला अधिकतम दो distinct values वाला सबसे लंबा subarray) track करते हुए, first = X[i-1] और second पिछले distinct value के साथ। Branch X[i] == second में, len2++ और len1 = (P); उस branch में जहाँ X[i] नया तीसरा distinct value है, len2 = (Q) और len1 = 1। कौन-सा option सही missing expressions देता है?",
+  "options_hi": [
+   "(P) len1+1 (Q) len2+1",
+   "(P) 1 (Q) len1+1",
+   "(P) 1 (Q) len2+1",
+   "(P) len2+1 (Q) len1+1"
+  ],
+  "solution_hi": "जब X[i], second के बराबर है परंतु first के नहीं, तो i पर समाप्त होने वाले all-equal run की लंबाई 1 है, अतः P = 1। जब तीसरा distinct value आता है, तो i पर समाप्त होने वाला सर्वोत्तम two-distinct subarray पिछले all-equal run जमा X[i] से बना है, अतः Q = len1 + 1।"
  },
  {
   "exam": "GATE-CS",
@@ -1605,7 +2195,15 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "Finding cities with at least 3 residents requires comparing three copies of Person with the same city and distinct pids. Combining three copies needs two cross products, and one cross product can only compare two persons, so the minimum is 2.",
-  "source": "GATE CS 2024 Set 2"
+  "source": "GATE CS 2024 Set 2",
+  "question_hi": "Schema Person(pid, city) pid (key) द्वारा uniquely पहचाने गए प्रत्येक person के निवास का city वर्णन करता है। उपलब्ध operators: selection, projection, cross product, और rename। उन cities की सूची खोजने के लिए जहाँ कम से कम 3 persons रहते हैं, उपयोग किए जाने वाले cross product operations की न्यूनतम संख्या है",
+  "options_hi": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "solution_hi": "कम से कम 3 निवासियों वाली cities खोजने के लिए समान city और भिन्न pids के साथ Person की तीन copies की तुलना करनी पड़ती है। तीन copies को संयोजित करने के लिए दो cross products चाहिए, और एक cross product केवल दो persons की तुलना कर सकता है, अतः न्यूनतम 2 है।"
  },
  {
   "exam": "GATE-CS",
@@ -1618,7 +2216,10 @@
   "answer": 30.06,
   "difficulty": 2,
   "solution": "Each random sector costs seek 5 ms plus average rotational latency of half a revolution: at 6000 RPM a revolution takes 10 ms, so latency is 5 ms, plus about 0.02 ms transfer. That is roughly 10.02 ms per sector, and for 3000 sectors about 30.06 seconds.",
-  "source": "GATE CS 2024 Set 2"
+  "source": "GATE CS 2024 Set 2",
+  "question_hi": "Rotation speed 6000 RPM, average seek time 5 milliseconds, 500 sectors/track, 512-byte sectors वाली disk पर विचार करें। File disk पर randomly स्थित 3000 sectors में संग्रहीत है। Average rotational latency मानते हुए, पूरी file पढ़ने का कुल समय (seconds में, 2 decimal places तक rounded) ________ है",
+  "options_hi": [],
+  "solution_hi": "प्रत्येक random sector की लागत seek 5 ms जमा आधी revolution की average rotational latency है: 6000 RPM पर revolution में 10 ms लगते हैं, अतः latency 5 ms है, जमा लगभग 0.02 ms transfer। यह प्रति sector लगभग 10.02 ms है, और 3000 sectors के लिए लगभग 30.06 seconds।"
  },
  {
   "exam": "GATE-CS",
@@ -1631,7 +2232,10 @@
   "answer": 4,
   "difficulty": 2,
   "solution": "On timeout the threshold is set to half the window, 6 MSS, and the window restarts at 1 MSS in slow start. It doubles each RTT: 1, then 2, then 4 MSS during the third RTT.",
-  "source": "GATE CS 2024 Set 2"
+  "source": "GATE CS 2024 Set 2",
+  "question_hi": "Congestion window आकार 12 MSS वाले TCP connection पर विचार करें, जब packet loss के कारण timeout होता है। अगले दो RTTs में transmit किए गए सभी segments सही acknowledge होते मानते हुए, तीसरे RTT के दौरान congestion window आकार (MSS में) ______ होगा",
+  "options_hi": [],
+  "solution_hi": "Timeout पर threshold window के आधे, 6 MSS, पर set होता है, और window slow start में 1 MSS से पुनः प्रारंभ होता है। वह प्रत्येक RTT में दोगुना होता है: 1, फिर 2, फिर तीसरे RTT के दौरान 4 MSS।"
  },
  {
   "exam": "GATE-CS",
@@ -1644,7 +2248,10 @@
   "answer": 50,
   "difficulty": 2,
   "solution": "Each attribute can be in X only, in Y only, or in neither: 3^4 = 81 assignments. Subtract those with X empty (2^4) and Y empty (2^4), then add back the one with both empty: 81 - 16 - 16 + 1 = 50.",
-  "source": "GATE CS 2024 Set 2"
+  "source": "GATE CS 2024 Set 2",
+  "question_hi": "Functional dependency X -> Y useful कहलाती है यदि X non-empty है, Y non-empty है, और X तथा Y disjoint हैं। 4 attributes वाले relation के लिए, संभव useful functional dependencies की कुल संख्या ________ है",
+  "options_hi": [],
+  "solution_hi": "प्रत्येक attribute केवल X में, केवल Y में, या किसी में नहीं हो सकता: 3^4 = 81 assignments। X empty (2^4) और Y empty (2^4) वाले घटाएँ, फिर दोनों empty वाला एक वापस जोड़ें: 81 - 16 - 16 + 1 = 50।"
  },
  {
   "exam": "GATE-CS",
@@ -1657,7 +2264,10 @@
   "answer": 32,
   "difficulty": 1,
   "solution": "The addressing mode needs 3 bits and each register field needs 4 bits, using 3 + 4 + 4 + 16 = 27 bits. The remaining 5 bits give 2^5 = 32 opcodes.",
-  "source": "GATE CS 2024 Set 2"
+  "source": "GATE CS 2024 Set 2",
+  "question_hi": "16 general purpose registers वाला processor 32-bit instruction format का उपयोग करता है जिसमें opcode field, addressing mode field, दो register operand fields, और 16-bit scalar field है। यदि 8 addressing modes का समर्थन करना है, तो प्रत्येक addressing mode के लिए संभव unique opcodes की अधिकतम संख्या ____ है",
+  "options_hi": [],
+  "solution_hi": "Addressing mode को 3 bits चाहिए और प्रत्येक register field को 4 bits चाहिए, 3 + 4 + 4 + 16 = 27 bits उपयोग करते हुए। शेष 5 bits 2^5 = 32 opcodes देते हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -1670,7 +2280,10 @@
   "answer": 3.0,
   "difficulty": 2,
   "solution": "The pipelined CPI is 1 + 0.2x2 + 0.2x3 = 2 cycles per instruction, versus 6 cycles non-pipelined at the same clock rate. The speedup is 6/2 = 3.0.",
-  "source": "GATE CS 2024 Set 2"
+  "source": "GATE CS 2024 Set 2",
+  "question_hi": "2 GHz पर non-pipelined unit प्रति instruction औसत 6 cycles लेता है। उसे 2 GHz पर 5-stage pipeline के रूप में redesign किया जाता है, ideal throughput प्रति cycle 1 instruction के साथ। Program में, 20% instructions में data hazards से औसत 2 stall cycles लगते हैं और 20% में control hazards से औसत 3 stall cycles लगते हैं। Pipelined design का speedup (एक decimal place तक rounded) ____________ है",
+  "options_hi": [],
+  "solution_hi": "Pipelined CPI 1 + 0.2x2 + 0.2x3 = प्रति instruction 2 cycles है, समान clock rate पर non-pipelined 6 cycles के विरुद्ध। Speedup 6/2 = 3.0 है।"
  },
  {
   "exam": "GATE-CS",
@@ -1683,7 +2296,10 @@
   "answer": 9,
   "difficulty": 3,
   "solution": "Kruskal's algorithm first takes all four weight-1 edges, forming components {a,b,f}, {c,d,e} and {g}. Connecting these three components needs two weight-2 edges through g, with 3 choices on each side (a-g, b-g, f-g and c-g, d-g, e-g). Hence there are 3 x 3 = 9 minimum spanning trees.",
-  "source": "GATE CS 2024 Set 2"
+  "source": "GATE CS 2024 Set 2",
+  "question_hi": "Vertices a,b,c,d,e,f,g और edges a-b:1, a-f:1, a-g:2, b-c:3, b-g:2, c-g:2, c-d:1, g-f:2, g-e:2, g-d:2, f-e:3, e-d:1 वाले graph के भिन्न minimum-weight spanning trees की संख्या ____ है।",
+  "options_hi": [],
+  "solution_hi": "Kruskal's algorithm पहले सभी चार weight-1 edges लेता है, components {a,b,f}, {c,d,e} और {g} बनाते हुए। इन तीन components को जोड़ने के लिए g के माध्यम से दो weight-2 edges चाहिए, प्रत्येक ओर 3 choices के साथ (a-g, b-g, f-g और c-g, d-g, e-g)। अतः 3 x 3 = 9 minimum spanning trees हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -1701,7 +2317,15 @@
   "answer": 0,
   "difficulty": 1,
   "solution": "The processor first completes the current instruction, then saves the program counter so execution can resume later, and finally loads the PC with the ISR start address. The order is (iii), (i), (ii).",
-  "source": "GATE CS 2025 Set 1"
+  "source": "GATE CS 2025 Set 1",
+  "question_hi": "मान लें program non-pipelined single processor computer system पर चल रहा है जो external device से जुड़ा है जो processor को asynchronously interrupt कर सकता है। Processor को interrupt service routine (ISR) execute करना है। Interrupt आने पर निम्नलिखित steps (आवश्यक रूप से क्रम में नहीं) लिए जाते हैं: (i) Processor program counter की content save करता है। (ii) Program counter में ISR का start address load किया जाता है। (iii) Processor present instruction समाप्त करता है। निम्नलिखित में से कौन-सा steps का सही क्रम है?",
+  "options_hi": [
+   "(iii), (i), (ii)",
+   "(i), (iii), (ii)",
+   "(i), (ii), (iii)",
+   "(iii), (ii), (i)"
+  ],
+  "solution_hi": "Processor पहले current instruction पूरा करता है, फिर program counter save करता है ताकि execution बाद में resume हो सके, और अंत में PC में ISR start address load करता है। क्रम (iii), (i), (ii) है।"
  },
  {
   "exam": "GATE-CS",
@@ -1719,7 +2343,15 @@
   "answer": 2,
   "difficulty": 1,
   "solution": "The symbol table is used well beyond parsing, for semantic analysis and code generation, so claiming it is not required after parsing is false. The other statements are correct.",
-  "source": "GATE CS 2025 Set 1"
+  "source": "GATE CS 2025 Set 1",
+  "question_hi": "Symbol table के संबंध में निम्नलिखित कथनों में से कौन-सा एक असत्य है?",
+  "options_hi": [
+   "Symbol table variables के scope का track रखने के लिए जिम्मेदार है।",
+   "Symbol table को binary search tree का उपयोग करके implement किया जा सकता है।",
+   "Parsing phase के बाद symbol table आवश्यक नहीं है।",
+   "Symbol table lexical analysis phase के दौरान बनाई जाती है।"
+  ],
+  "solution_hi": "Symbol table parsing से बहुत आगे, semantic analysis और code generation के लिए उपयोग होती है, अतः यह दावा कि parsing के बाद वह आवश्यक नहीं है असत्य है। अन्य कथन सही हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -1737,7 +2369,15 @@
   "answer": 1,
   "difficulty": 1,
   "solution": "Register allocation needs to know which variables are live at each point so that registers are not reused for values still needed. Hence register assignment uses live variable analysis.",
-  "source": "GATE CS 2025 Set 1"
+  "source": "GATE CS 2025 Set 1",
+  "question_hi": "Compiler code optimization में उपयोग की गई निम्नलिखित techniques में से कौन-सी एक live variable analysis का उपयोग करती है?",
+  "options_hi": [
+   "Run-time function call management",
+   "Variables को register assignment",
+   "Strength reduction",
+   "Constant folding"
+  ],
+  "solution_hi": "Register allocation को जानना पड़ता है कि प्रत्येक बिंदु पर कौन-से variables live हैं ताकि registers उन values के लिए पुनः उपयोग न हों जिनकी अभी आवश्यकता है। अतः register assignment live variable analysis का उपयोग करता है।"
  },
  {
   "exam": "GATE-CS",
@@ -1750,7 +2390,10 @@
   "answer": 21,
   "difficulty": 1,
   "solution": "Each I/O operation causes the process to leave and later re-enter the ready queue once. There is 1 scanf and 20 printf calls, giving 21 I/O operations and hence 21 entries into the ready queue.",
-  "source": "GATE CS 2025 Set 1"
+  "source": "GATE CS 2025 Set 1",
+  "question_hi": "Multiprogramming environment में, निम्नलिखित C program execute किया जाता है। Process I/O queue में जाता है जब भी I/O operation किया जाता है, और सदैव context switch होता है जब भी process I/O का अनुरोध करता है और जब भी वह I/O से return होता है। Program: int x=0,i=0; scanf(\"%d\",&x); for(i=0;i<20;i++){ x=x+20; printf(\"%d\\n\",x); } Process अपने lifetime के दौरान ready queue में प्रवेश करने की संख्या (प्रारंभिक entry न गिनते हुए) ________ है।",
+  "options_hi": [],
+  "solution_hi": "प्रत्येक I/O operation process को ready queue छोड़ने और बाद में एक बार पुनः प्रवेश करने का कारण बनता है। 1 scanf और 20 printf calls हैं, जिससे 21 I/O operations और अतः ready queue में 21 entries मिलती हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -1763,7 +2406,10 @@
   "answer": 195,
   "difficulty": 2,
   "solution": "There are 3^5 = 243 strings in total. Strings with no two consecutive symbols equal number 3 x 2^4 = 48, since each new symbol must differ from the previous one. The required count is 243 - 48 = 195.",
-  "source": "GATE CS 2025 Set 1"
+  "source": "GATE CS 2025 Set 1",
+  "question_hi": "Alphabet {a, b, c} पर लंबाई 5 की सभी strings पर विचार करें जिनमें दो consecutive equal symbols की कम से कम एक occurrence है, अर्थात् \"aa\", \"bb\" या \"cc\"। ऐसी strings की संख्या ____ है।",
+  "options_hi": [],
+  "solution_hi": "कुल 3^5 = 243 strings हैं। दो consecutive symbols equal न होने वाली strings की संख्या 3 x 2^4 = 48 है, क्योंकि प्रत्येक नया symbol पिछले से भिन्न होना चाहिए। आवश्यक संख्या 243 - 48 = 195 है।"
  },
  {
   "exam": "GATE-CS",
@@ -1776,7 +2422,10 @@
   "answer": 435,
   "difficulty": 1,
   "solution": "With the array in descending order every comparison causes a swap. The number of comparisons is 29 + 28 + ... + 1 = 30x29/2 = 435, so 435 swaps are performed.",
-  "source": "GATE CS 2025 Set 1"
+  "source": "GATE CS 2025 Set 1",
+  "question_hi": "Pseudocode fun(A[0..n-1]) bubble sort चलाता है: i=0 से n-2 तक, j=0 से n-i-2 तक, यदि A[j] > A[j+1] तो A[j] और A[j+1] swap करें। यदि A में descending order में 30 distinct integers हैं, तो किए गए swap operations की संख्या ________ है।",
+  "options_hi": [],
+  "solution_hi": "Array descending order में होने पर प्रत्येक comparison swap करता है। Comparisons की संख्या 29 + 28 + ... + 1 = 30x29/2 = 435 है, अतः 435 swaps किए जाते हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -1789,7 +2438,10 @@
   "answer": 25,
   "difficulty": 1,
   "solution": "The pointer z holds the address of a, so foo writes the value of b, which is 25, into a through the pointer. The program therefore prints 25.",
-  "source": "GATE CS 2025 Set 1"
+  "source": "GATE CS 2025 Set 1",
+  "question_hi": "C program का output क्या है: void foo(int *p, int x){ *p = x; } int main(){ int *z; int a = 20, b = 25; z = &a; foo(z, b); printf(\"%d\", a); }",
+  "options_hi": [],
+  "solution_hi": "Pointer z में a का address है, अतः foo pointer के माध्यम से b का value, जो 25 है, a में लिखता है। अतः program 25 print करता है।"
  },
  {
   "exam": "GATE-CS",
@@ -1802,7 +2454,10 @@
   "answer": 5,
   "difficulty": 1,
   "solution": "A complete binary tree with 32 nodes has levels 0 to 5, since levels 0 to 4 hold at most 31 nodes and the 32nd node starts level 5. Hence the height is 5 edges.",
-  "source": "GATE CS 2025 Set 1"
+  "source": "GATE CS 2025 Set 1",
+  "question_hi": "Rooted tree की height root से किसी leaf तक path में edges की अधिकतम संख्या है। मान लें min-heap 32 keys संग्रहीत करता है। Heap की height ____________ है।",
+  "options_hi": [],
+  "solution_hi": "32 nodes वाले complete binary tree में levels 0 से 5 होते हैं, क्योंकि levels 0 से 4 में अधिकतम 31 nodes होते हैं और 32nd node level 5 प्रारंभ करता है। अतः height 5 edges है।"
  },
  {
   "exam": "GATE-CS",
@@ -1820,7 +2475,15 @@
   "answer": 1,
   "difficulty": 1,
   "solution": "Encoding 50 instruction types needs 6 bits and selecting one of 64 registers needs 6 bits. That leaves 32 - 6 - 6 = 20 bits for the immediate operand.",
-  "source": "GATE CS 2025 Set 1"
+  "source": "GATE CS 2025 Set 1",
+  "question_hi": "Processor में 64 general-purpose registers और 50 distinct instruction types हैं। Instruction 32 bits में encoded है। Instruction ADD R1, #25 (R1 = R1 + 25) के लिए, immediate operand संग्रहीत करने के लिए उपयोग किए जा सकने वाले bits की अधिकतम संख्या क्या है?",
+  "options_hi": [
+   "16",
+   "20",
+   "22",
+   "24"
+  ],
+  "solution_hi": "50 instruction types encode करने के लिए 6 bits चाहिए और 64 registers में से एक चुनने के लिए 6 bits चाहिए। इससे immediate operand के लिए 32 - 6 - 6 = 20 bits बचते हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -1838,7 +2501,15 @@
   "answer": 2,
   "difficulty": 3,
   "solution": "Take two vertices at distance 30. In any BFS tree rooted at r, at least one of them is at distance at least 15 from r, by the triangle inequality, so the height is at least 15. It need not be exactly 15 or 30.",
-  "source": "GATE CS 2025 Set 1"
+  "source": "GATE CS 2025 Set 1",
+  "question_hi": "माना G, 100 vertices वाला undirected और unweighted graph है। G में vertices के किसी pair के बीच अधिकतम shortest-path distance (edges में) 30 है। माना T, G का कोई breadth-first-search tree है। निम्नलिखित options में से कौन-सा एक ऐसे प्रत्येक graph के लिए सही है?",
+  "options_hi": [
+   "T की height ठीक 15 है।",
+   "T की height ठीक 30 है।",
+   "T की height कम से कम 15 है।",
+   "T की height कम से कम 30 है।"
+  ],
+  "solution_hi": "Distance 30 पर दो vertices लें। r पर rooted किसी BFS tree में, उनमें से कम से कम एक triangle inequality द्वारा r से कम से कम 15 distance पर है, अतः height कम से कम 15 है। उसका ठीक 15 या 30 होना आवश्यक नहीं है।"
  },
  {
   "exam": "GATE-CS",
@@ -1851,7 +2522,10 @@
   "answer": 65468,
   "difficulty": 2,
   "solution": "Each block holds 65536 - 4 = 65532 data bytes. Sixteen blocks hold 1048512 bytes, leaving 64 bytes for a seventeenth block. The waste in the last block is 65536 - 64 - 4 = 65468 bytes.",
-  "source": "GATE CS 2025 Set 1"
+  "source": "GATE CS 2025 Set 1",
+  "question_hi": "Disk को 64K bytes के blocks में विभाजित किया गया है। File linked allocation का उपयोग करके संग्रहीत है, जहाँ प्रत्येक data block अगले block के pointer के लिए 4 bytes reserve करता है (अंतिम block 4 bytes का NULL pointer संग्रहीत करता है)। 1M bytes की file संग्रहीत करनी है (1K = 2^10, 1M = 2^20)। Internal fragmentation के कारण व्यर्थ space की मात्रा bytes में ______ है।",
+  "options_hi": [],
+  "solution_hi": "प्रत्येक block में 65536 - 4 = 65532 data bytes होते हैं। सोलह blocks में 1048512 bytes होते हैं, सत्रहवें block के लिए 64 bytes छोड़ते हुए। अंतिम block में व्यर्थ 65536 - 64 - 4 = 65468 bytes है।"
  },
  {
   "exam": "GATE-CS",
@@ -1864,7 +2538,10 @@
   "answer": 6,
   "difficulty": 2,
   "solution": "Leaders are the first instruction 1001, jump targets 1002, 1003 and 1013, and instructions after jumps, 1010 and 1012. That gives 6 leaders, hence 6 basic blocks.",
-  "source": "GATE CS 2025 Set 1"
+  "source": "GATE CS 2025 Set 1",
+  "question_hi": "3-address code sequence है: 1001: i=1; 1002: j=1; 1003: t1=10*i; 1004: t2=t1+j; 1005: t3=8*t2; 1006: t4=t3-88; 1007: a[t4]=0.0; 1008: j=j+1; 1009: if j<=10 goto 1003; 1010: i=i+1; 1011: if i<=10 goto 1002; 1012: i=1; 1013: t5=i-1; 1014: t6=88*t5; 1015: a[t6]=1.0; 1016: i=i+1; 1017: if i<=10 goto 1013। Basic blocks की संख्या ________ है।",
+  "options_hi": [],
+  "solution_hi": "Leaders पहला instruction 1001, jump targets 1002, 1003 और 1013, तथा jumps के बाद के instructions, 1010 और 1012 हैं। इससे 6 leaders मिलते हैं, अतः 6 basic blocks।"
  },
  {
   "exam": "GATE-CS",
@@ -1877,7 +2554,10 @@
   "answer": 6,
   "difficulty": 3,
   "solution": "Simulating with a 4-reference lookahead: faults occur on 1, 3, 2, then 4 evicts the page whose next use is farthest within the lookahead window, and later faults occur on 1 and 4. In total there are 6 page faults.",
-  "source": "GATE CS 2025 Set 1"
+  "source": "GATE CS 2025 Set 1",
+  "question_hi": "Optimal page replacement में, सभी future page references के बारे में जानकारी उपलब्ध है। Modification इस प्रकार है: OS page को frame allocate करते समय केवल अगले 4 page references (current page सहित) तक सही predict करता है। Process pages को क्रम 1, 3, 2, 4, 2, 3, 1, 2, 4, 3, 1, 4 में access करता है। यदि system में तीन memory frames हैं जो प्रारंभ में empty हैं, तो page faults की संख्या ________ है।",
+  "options_hi": [],
+  "solution_hi": "4-reference lookahead के साथ simulation करने पर: 1, 3, 2 पर faults होते हैं, फिर 4 उस page को evict करता है जिसका अगला उपयोग lookahead window के भीतर सबसे दूर है, और बाद में 1 तथा 4 पर faults होते हैं। कुल 6 page faults हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -1890,7 +2570,10 @@
   "answer": 26,
   "difficulty": 2,
   "solution": "Coach Mark has cid 102 and coaches team 10, whose members are players 1 and 3, aged 31 and 26. The minimum age among them is 26.",
-  "source": "GATE CS 2025 Set 1"
+  "source": "GATE CS 2025 Set 1",
+  "question_hi": "Tables: player(pid,pname,age) rows (1,Jasprit,31),(2,Atharva,24),(3,Ishan,26),(4,Axar,30) के साथ; coach(cid,cname) (101,Ricky),(102,Mark),(103,Trevor) के साथ; team(tid,tname,city,cid) (10,MI,Mumbai,102),(20,DC,Delhi,101),(30,PK,Mohali,103) के साथ; members(pid,tid) (1,10),(2,30),(3,10),(4,20) के साथ। Query SELECT MIN(P.age) FROM player P WHERE P.pid IN (SELECT M.pid FROM team T, coach C, members M WHERE C.cname='Mark' AND T.cid=C.cid AND M.tid=T.tid) ______ return करती है।",
+  "options_hi": [],
+  "solution_hi": "Coach Mark का cid 102 है और वह team 10 को coach करता है, जिसके members players 1 और 3 हैं, आयु 31 और 26। उनमें न्यूनतम आयु 26 है।"
  },
  {
   "exam": "GATE-CS",
@@ -1903,7 +2586,10 @@
   "answer": 0.951,
   "difficulty": 1,
   "solution": "The message is error-free only if none of the 5 bits flips, with probability 0.99^5 = 0.95099, which rounds to 0.951.",
-  "source": "GATE CS 2025 Set 1"
+  "source": "GATE CS 2025 Set 1",
+  "question_hi": "5-bit message noisy channel के माध्यम से transmit किया जाता है। Probability कि bit transmission के दौरान flip हो जाता है 0.01 है, प्रत्येक bit के लिए स्वतंत्र रूप से। Probability कि message error-free deliver होता है ______ है (तीन decimal places तक rounded)।",
+  "options_hi": [],
+  "solution_hi": "Message error-free केवल तभी है यदि 5 bits में से कोई flip न हो, probability 0.99^5 = 0.95099 के साथ, जो 0.951 तक round होता है।"
  },
  {
   "exam": "GATE-CS",
@@ -1916,7 +2602,10 @@
   "answer": 5,
   "difficulty": 2,
   "solution": "The function counts the number of runs of equal consecutive values. The array has runs 0, 1, 222, 00, 11, which is 5 runs, so it prints 5.",
-  "source": "GATE CS 2025 Set 1"
+  "source": "GATE CS 2025 Set 1",
+  "question_hi": "C program क्या print करता है? int foo(int S[], int size){ if(size==0) return 0; if(size==1) return 1; if(S[0]!=S[1]) return 1+foo(S+1,size-1); return foo(S+1,size-1); } int main(){ int A[]={0,1,2,2,2,0,0,1,1}; printf(\"%d\",foo(A,9)); }",
+  "options_hi": [],
+  "solution_hi": "Function equal consecutive values के runs की संख्या गिनता है। Array में runs 0, 1, 222, 00, 11 हैं, जो 5 runs हैं, अतः वह 5 print करता है।"
  },
  {
   "exam": "GATE-CS",
@@ -1929,7 +2618,10 @@
   "answer": 46,
   "difficulty": 2,
   "solution": "The digits of 14362 are 1,4,3,6,2. The turn flag skips the 1st, 3rd and 5th digits and keeps 4 and 6, forming 46.",
-  "source": "GATE CS 2025 Set 1"
+  "source": "GATE CS 2025 Set 1",
+  "question_hi": "C function gate(n) n के decimal digits को most significant से least तक निकालता है, दूसरे digit से प्रारंभ करके प्रत्येक दूसरा digit रखते हुए, और रखे गए digits से संख्या बनाता है। printf(\"%d\", gate(14362)) क्या print करता है?",
+  "options_hi": [],
+  "solution_hi": "14362 के digits 1,4,3,6,2 हैं। Turn flag 1st, 3rd और 5th digits को skip करता है और 4 तथा 6 रखता है, 46 बनाते हुए।"
  },
  {
   "exam": "GATE-CS",
@@ -1942,7 +2634,10 @@
   "answer": 5,
   "difficulty": 3,
   "solution": "Every MST must include the weight-1 edge B-D and weight-3 edge A-C, leaving components {B,D} and {A,C} to connect. The connecting edges weigh 7, 6, 8 and x, so B-C is in every MST only if x < 6, giving a maximum integer x of 5.",
-  "source": "GATE CS 2025 Set 1"
+  "source": "GATE CS 2025 Set 1",
+  "question_hi": "Graph में vertices A, B, C, D हैं, edge weights A-B:7, A-D:6, D-C:8, B-D:1, A-C:3, और B-C:x के साथ जहाँ x positive integer है। x का अधिकतम value जैसे कि B और C के बीच edge प्रत्येक minimum spanning tree में शामिल हो ________ है।",
+  "options_hi": [],
+  "solution_hi": "प्रत्येक MST में weight-1 edge B-D और weight-3 edge A-C शामिल होनी चाहिए, components {B,D} और {A,C} को जोड़ने के लिए छोड़ते हुए। जोड़ने वाली edges का weight 7, 6, 8 और x है, अतः B-C प्रत्येक MST में केवल तभी है यदि x < 6 हो, जिससे अधिकतम integer x, 5 मिलता है।"
  },
  {
   "exam": "GATE-CS",
@@ -1960,7 +2655,15 @@
   "answer": 1,
   "difficulty": 1,
   "solution": "ARP indeed maps IP addresses to link-layer addresses. But TCP allows piggybacking: one segment can carry data in one direction and an acknowledgement for data received in the other, so statement (ii) is false.",
-  "source": "GATE CS 2025 Set 2"
+  "source": "GATE CS 2025 Set 2",
+  "question_hi": "कथनों पर विचार करें: (i) Address Resolution Protocol (ARP) IP address से संगत hardware (link-layer) address तक mapping प्रदान करता है। (ii) Sender S से receiver R तक एक TCP segment S से R तक data और R से S तक segment के लिए acknowledgement दोनों नहीं ले जा सकता। निम्नलिखित में से कौन-सा एक सही है?",
+  "options_hi": [
+   "(i) और (ii) दोनों सत्य हैं",
+   "(i) सत्य है और (ii) असत्य है",
+   "(i) असत्य है और (ii) सत्य है",
+   "(i) और (ii) दोनों असत्य हैं"
+  ],
+  "solution_hi": "ARP वास्तव में IP addresses को link-layer addresses से map करता है। परंतु TCP piggybacking की अनुमति देता है: एक segment एक दिशा में data और दूसरी दिशा में प्राप्त data के लिए acknowledgement ले जा सकता है, अतः कथन (ii) असत्य है।"
  },
  {
   "exam": "GATE-CS",
@@ -1978,7 +2681,15 @@
   "answer": 3,
   "difficulty": 2,
   "solution": "ICMP, IGMP and OSPF run directly over IP and have their own IP protocol numbers. RIP, however, runs over UDP, so it never appears in the IP protocol field.",
-  "source": "GATE CS 2025 Set 2"
+  "source": "GATE CS 2025 Set 2",
+  "question_hi": "Machine IPv4 datagram receive करती है। IPv4 header के protocol field में protocol X का protocol number है। निम्नलिखित में से कौन-सा एक X के लिए संभव candidate नहीं है?",
+  "options_hi": [
+   "Internet Control Message Protocol (ICMP)",
+   "Internet Group Management Protocol (IGMP)",
+   "Open Shortest Path First (OSPF)",
+   "Routing Information Protocol (RIP)"
+  ],
+  "solution_hi": "ICMP, IGMP और OSPF सीधे IP पर चलते हैं और उनके अपने IP protocol numbers हैं। परंतु RIP, UDP पर चलता है, अतः वह IP protocol field में कभी नहीं आता।"
  },
  {
   "exam": "GATE-CS",
@@ -1996,7 +2707,15 @@
   "answer": 3,
   "difficulty": 2,
   "solution": "The copy shifts \"Hello World!\" two positions left but never writes a terminating null character. The last two characters of the original string, \"d!\", therefore remain after the copied text, giving \"Hello World!d!\".",
-  "source": "GATE CS 2025 Set 2"
+  "source": "GATE CS 2025 Set 2",
+  "question_hi": "C program पर विचार करें: int main(){ char a[30] = \"@#Hello World!\"; stringcopy(a, a+2); printf(\"%s\", a); } जहाँ stringcopy(char *s, char *t){ while(*t) *s++ = *t++; }। निम्नलिखित में से कौन-सा एक output होगा?",
+  "options_hi": [
+   "@#Hello World!",
+   "Hello World!",
+   "ello World!",
+   "Hello World!d!"
+  ],
+  "solution_hi": "Copy \"Hello World!\" को दो positions बाईं ओर shift करता है परंतु कभी terminating null character नहीं लिखता। अतः original string के अंतिम दो characters, \"d!\", copied text के बाद रह जाते हैं, जिससे \"Hello World!d!\" मिलता है।"
  },
  {
   "exam": "GATE-CS",
@@ -2014,7 +2733,15 @@
   "answer": 2,
   "difficulty": 1,
   "solution": "Backpatching leaves jump targets blank and fills them in later, which allows one-pass generation of code both for Boolean expressions and for flow-of-control statements. Both statements are correct.",
-  "source": "GATE CS 2025 Set 2"
+  "source": "GATE CS 2025 Set 2",
+  "question_hi": "Intermediate code generation के लिए compiler में backpatching के बारे में कथनों पर विचार करें: (I) Backpatching का उपयोग एक pass में Boolean expressions के लिए code generate करने के लिए किया जा सकता है। (II) Backpatching का उपयोग एक pass में flow-of-control statements के लिए code generate करने के लिए किया जा सकता है। निम्नलिखित options में से कौन-सा एक सही है?",
+  "options_hi": [
+   "केवल (I) सही है।",
+   "केवल (II) सही है।",
+   "(I) और (II) दोनों सही हैं।",
+   "न (I) न (II) सही है।"
+  ],
+  "solution_hi": "Backpatching jump targets को blank छोड़कर बाद में भरता है, जो Boolean expressions और flow-of-control statements दोनों के लिए one-pass code generation की अनुमति देता है। दोनों कथन सही हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -2032,7 +2759,15 @@
   "answer": 3,
   "difficulty": 3,
   "solution": "The IP datagram carries 7488 + 8 = 7496 bytes of data. Each fragment can carry at most 1480 bytes of data (1500 minus the 20-byte header), and fragment data except the last must be a multiple of 8, so 1480 bytes each. Five fragments carry 7400 bytes, leaving 96 bytes, so there are 6 fragments and the last is 96 + 20 = 116 bytes.",
-  "source": "GATE CS 2025 Set 2"
+  "source": "GATE CS 2025 Set 2",
+  "question_hi": "Ethernet और IPv4 का उपयोग करने वाले network पर विचार करें, IPv4 headers में कोई options नहीं हैं। प्रत्येक Ethernet frame अपने data field में अधिकतम 1500 bytes ले जा सकता है। 7488 bytes payload (data) वाला UDP segment transmit किया जाता है। निम्नलिखित choices में से किसमें transmit किए गए fragments की कुल संख्या और IPv4 header सहित अंतिम fragment का आकार सही है?",
+  "options_hi": [
+   "5 fragments, 1488 bytes",
+   "6 fragments, 88 bytes",
+   "6 fragments, 108 bytes",
+   "6 fragments, 116 bytes"
+  ],
+  "solution_hi": "IP datagram 7488 + 8 = 7496 bytes data ले जाता है। प्रत्येक fragment अधिकतम 1480 bytes data ले जा सकता है (1500 घटा 20-byte header), और अंतिम के अलावा fragment data 8 का गुणज होना चाहिए, अतः प्रत्येक 1480 bytes। पाँच fragments 7400 bytes ले जाते हैं, 96 bytes छोड़ते हुए, अतः 6 fragments हैं और अंतिम 96 + 20 = 116 bytes है।"
  },
  {
   "exam": "GATE-CS",
@@ -2050,7 +2785,15 @@
   "answer": 0,
   "difficulty": 1,
   "solution": "Every regular language is accepted by a DFA, which is a special case of a deterministic PDA that ignores its stack. Not all context-free languages are deterministic context-free, so the other options fail.",
-  "source": "GATE CS 2025 Set 2"
+  "source": "GATE CS 2025 Set 2",
+  "question_hi": "निम्नलिखित languages में से कौन-सी एक deterministic pushdown automaton द्वारा accept की जाती है?",
+  "options_hi": [
+   "कोई भी regular language।",
+   "कोई भी context-free language।",
+   "Non-deterministic pushdown automaton द्वारा accept की गई कोई भी language।",
+   "कोई भी decidable language।"
+  ],
+  "solution_hi": "प्रत्येक regular language DFA द्वारा accept की जाती है, जो deterministic PDA का विशेष case है जो अपने stack को ignore करता है। सभी context-free languages deterministic context-free नहीं होतीं, अतः अन्य options असफल होते हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -2068,7 +2811,15 @@
   "answer": 3,
   "difficulty": 3,
   "solution": "Simulating SRTF, the processes complete at times that give turnaround times summing to 76 ms. The average turnaround time is 76/4 = 19 ms.",
-  "source": "GATE CS 2025 Set 2"
+  "source": "GATE CS 2025 Set 2",
+  "question_hi": "चार processes क्रमशः 0, 1, 2, और 8 milliseconds पर आते हैं, और उनके execution times क्रमशः 10, 13, 6, और 9 milliseconds हैं। Shortest Remaining Time First (SRTF) उपयोग किया जाता है, context-switch times ignore करते हुए। चार processes का average turnaround time milliseconds में क्या है?",
+  "options_hi": [
+   "22",
+   "15",
+   "37",
+   "19"
+  ],
+  "solution_hi": "SRTF का simulation करने पर, processes उन समयों पर पूरे होते हैं जिनसे turnaround times का योग 76 ms होता है। Average turnaround time 76/4 = 19 ms है।"
  },
  {
   "exam": "GATE-CS",
@@ -2081,7 +2832,10 @@
   "answer": 13,
   "difficulty": 2,
   "solution": "Booth's algorithm performs an addition or subtraction at each transition between consecutive bits of the multiplier, including the implicit 0 appended at the right. Counting the transitions in Q = 1010010010101010 gives 13 such operations.",
-  "source": "GATE CS 2025 Set 2"
+  "source": "GATE CS 2025 Set 2",
+  "question_hi": "Signed 2's complement numbers M: 1100 1101 1110 1101 (multiplicand) और Q: 1010 0100 1010 1010 (multiplier) को Booth's algorithm का उपयोग करके multiply किया जाता है। किए गए addition और subtraction operations की कुल संख्या ___________ है।",
+  "options_hi": [],
+  "solution_hi": "Booth's algorithm multiplier के consecutive bits के बीच प्रत्येक transition पर addition या subtraction करता है, दाईं ओर जोड़े गए implicit 0 सहित। Q = 1010010010101010 में transitions गिनने पर ऐसे 13 operations मिलते हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -2094,7 +2848,10 @@
   "answer": 21,
   "difficulty": 1,
   "solution": "The loop repeatedly subtracts the smaller number from the larger, which is Euclid's algorithm by subtraction. It ends when both equal gcd(126,105) = 21, so 21 is printed.",
-  "source": "GATE CS 2025 Set 2"
+  "source": "GATE CS 2025 Set 2",
+  "question_hi": "C code segment का output क्या है: int x=126, y=105; do { if(x>y) x=x-y; else y=y-x; } while(x!=y); printf(\"%d\", x);",
+  "options_hi": [],
+  "solution_hi": "Loop बार-बार बड़ी संख्या से छोटी संख्या घटाता है, जो subtraction द्वारा Euclid's algorithm है। वह तब समाप्त होता है जब दोनों gcd(126,105) = 21 के बराबर हों, अतः 21 print होता है।"
  },
  {
   "exam": "GATE-CS",
@@ -2107,7 +2864,10 @@
   "answer": 250,
   "difficulty": 1,
   "solution": "The last flip-flop of a 4-bit ripple counter divides the clock frequency by 16, so its period is 16 clock periods. The clock period is 64/16 = 4 microseconds, giving a frequency of 250 kHz.",
-  "source": "GATE CS 2025 Set 2"
+  "source": "GATE CS 2025 Set 2",
+  "question_hi": "4-bit ripple counter में, यदि अंतिम flip-flop पर waveform का period 64 microseconds है, तो ripple counter की frequency kHz में ________ है।",
+  "options_hi": [],
+  "solution_hi": "4-bit ripple counter का अंतिम flip-flop clock frequency को 16 से divide करता है, अतः उसका period 16 clock periods है। Clock period 64/16 = 4 microseconds है, जिससे frequency 250 kHz मिलती है।"
  },
  {
   "exam": "GATE-CS",
@@ -2125,7 +2885,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "Transmission time is 3000/2000 = 1.5 s and the round-trip propagation delay is 0.2 s, so each frame takes 1.7 s in total. Utilization is 1.5/1.7 = 88.23 percent.",
-  "source": "GATE CS 2025 Set 2"
+  "source": "GATE CS 2025 Set 2",
+  "question_hi": "Frames दो nodes के बीच Stop-and-Wait protocol का उपयोग करके transmit किए जाते हैं। Frame size 3000 bits है, channel transmission rate 2000 bps है, और nodes के बीच propagation delay 100 milliseconds है। Processing times और acknowledgement size negligible हैं। निम्नलिखित में से कौन-सा एक channel utilization percentage में सबसे सटीक देता है?",
+  "options_hi": [
+   "88.23",
+   "93.75",
+   "85.44",
+   "66.67"
+  ],
+  "solution_hi": "Transmission time 3000/2000 = 1.5 s है और round-trip propagation delay 0.2 s है, अतः प्रत्येक frame में कुल 1.7 s लगते हैं। Utilization 1.5/1.7 = 88.23 percent है।"
  },
  {
   "exam": "GATE-CS",
@@ -2143,7 +2911,15 @@
   "answer": 2,
   "difficulty": 2,
   "solution": "Every spanning tree has the same number of edges, so adding a constant to each edge adds the same total to every spanning tree and MSTs are preserved. Paths have different numbers of edges, so their relative order can change and shortest paths need not be preserved.",
-  "source": "GATE CS 2025 Set 2"
+  "source": "GATE CS 2025 Set 2",
+  "question_hi": "माना G positive edge weights वाला edge-weighted undirected graph है। मान लें प्रत्येक edge के weight में positive constant जोड़ा जाता है। Update से पहले और बाद में minimum spanning trees (MSTs) और shortest paths (SPs) के बारे में निम्नलिखित कथनों में से कौन-सा एक सत्य है?",
+  "options_hi": [
+   "प्रत्येक MST, MST रहता है, और प्रत्येक SP, SP रहता है।",
+   "MSTs का MST रहना आवश्यक नहीं है, और प्रत्येक SP, SP रहता है।",
+   "प्रत्येक MST, MST रहता है, और SPs का SP रहना आवश्यक नहीं है।",
+   "MSTs का MST रहना आवश्यक नहीं है, और SPs का SP रहना आवश्यक नहीं है।"
+  ],
+  "solution_hi": "प्रत्येक spanning tree में edges की संख्या समान होती है, अतः प्रत्येक edge में constant जोड़ने से प्रत्येक spanning tree में समान कुल जुड़ता है और MSTs बने रहते हैं। Paths में edges की संख्या भिन्न होती है, अतः उनका relative order बदल सकता है और shortest paths का बना रहना आवश्यक नहीं है।"
  },
  {
   "exam": "GATE-CS",
@@ -2161,7 +2937,15 @@
   "answer": 0,
   "difficulty": 1,
   "solution": "With 1-byte blocks there is no offset field, so addresses are 4 + 12 = 16 bits and main memory is 64 KB. The cache has 2^12 blocks of 1 byte each, so it is 4 KB.",
-  "source": "GATE CS 2025 Set 2"
+  "source": "GATE CS 2025 Set 2",
+  "question_hi": "Direct-mapped cache के लिए, tag field के लिए 4 bits उपयोग किए जाते हैं और cache block में index करने के लिए 12 bits उपयोग किए जाते हैं। प्रत्येक cache block का आकार एक byte है, और प्रति block कोई अन्य जानकारी संग्रहीत नहीं है। Main memory और cache memory (byte addressable) के आकारों के लिए क्रमशः सही option निम्नलिखित में से कौन-सा एक है?",
+  "options_hi": [
+   "64 KB and 4 KB",
+   "128 KB and 16 KB",
+   "64 KB and 8 KB",
+   "128 KB and 6 KB"
+  ],
+  "solution_hi": "1-byte blocks के साथ कोई offset field नहीं है, अतः addresses 4 + 12 = 16 bits हैं और main memory 64 KB है। Cache में प्रत्येक 1 byte के 2^12 blocks हैं, अतः वह 4 KB है।"
  },
  {
   "exam": "GATE-CS",
@@ -2174,7 +2958,10 @@
   "answer": 4.0,
   "difficulty": 2,
   "solution": "AMAT = 1 + 0.10 x (10 + 0.20 x 100) = 1 + 0.10 x 30 = 4.0 ns.",
-  "source": "GATE CS 2025 Set 2"
+  "source": "GATE CS 2025 Set 2",
+  "question_hi": "System में cache के दो levels (L1 और L2) और main memory है। L1 access time 90% hit rate के साथ 1 ns है। L2 की 80% hit rate है, L2 से L1 में data transfer करने के लिए miss penalty 10 ns है, और main memory से L2 में data transfer करने के लिए miss penalty 100 ns है। Average memory access time nanoseconds में __________ है (एक decimal place तक rounded)।",
+  "options_hi": [],
+  "solution_hi": "AMAT = 1 + 0.10 x (10 + 0.20 x 100) = 1 + 0.10 x 30 = 4.0 ns।"
  },
  {
   "exam": "GATE-CS",
@@ -2187,7 +2974,10 @@
   "answer": 261.04,
   "difficulty": 2,
   "solution": "The clock period is set by the slowest stage plus the latch: 250 + 10 = 260 ns. Processing 1000 instructions takes 5 + 999 = 1004 cycles, which is 1004 x 260 ns = 261.04 microseconds.",
-  "source": "GATE CS 2025 Set 2"
+  "source": "GATE CS 2025 Set 2",
+  "question_hi": "5-stage instruction pipeline में stage delays क्रमशः 180, 250, 150, 170, और 250 nanoseconds हैं। Inter-stage latch का delay 10 nanoseconds है। कोई pipeline stalls न होने पर, 1000 instructions process करने में लगा समय microseconds में __________ है (दो decimal places तक rounded)।",
+  "options_hi": [],
+  "solution_hi": "Clock period सबसे धीमे stage जमा latch द्वारा निर्धारित होता है: 250 + 10 = 260 ns। 1000 instructions process करने में 5 + 999 = 1004 cycles लगते हैं, जो 1004 x 260 ns = 261.04 microseconds है।"
  },
  {
   "exam": "GATE-CS",
@@ -2200,7 +2990,10 @@
   "answer": 111,
   "difficulty": 1,
   "solution": "ptr first points to arr[1] = 50, so a = 50 and arr[1] becomes 51. Then ptr moves to arr[2] = 10. The sum printed is 50 + 10 + 51 = 111.",
-  "source": "GATE CS 2025 Set 2"
+  "source": "GATE CS 2025 Set 2",
+  "question_hi": "C program का output क्या है: int main(){ int a; int arr[5] = {30,50,10}; int *ptr; ptr = &arr[0] + 1; a = *ptr; (*ptr)++; ptr++; printf(\"%d\", a + (*ptr) + arr[1]); }",
+  "options_hi": [],
+  "solution_hi": "ptr पहले arr[1] = 50 की ओर point करता है, अतः a = 50 और arr[1], 51 हो जाता है। फिर ptr arr[2] = 10 पर जाता है। Print किया गया योग 50 + 10 + 51 = 111 है।"
  },
  {
   "exam": "GATE-CS",
@@ -2213,7 +3006,10 @@
   "answer": 46,
   "difficulty": 1,
   "solution": "For n=1, f(1) = g(2) = 12 and g(12) = 22. For n=2, f(2) = g(4) = 14 and g(14) = 24. The sum is 22 + 24 = 46.",
-  "source": "GATE CS 2025 Set 2"
+  "source": "GATE CS 2025 Set 2",
+  "question_hi": "C program का output क्या है: int g(int n){ return n+10; } int f(int n){ return g(n*2); } int main(){ int sum=0, n; for(n=1; n<3; n++) sum += g(f(n)); printf(\"%d\", sum); }",
+  "options_hi": [],
+  "solution_hi": "n=1 के लिए, f(1) = g(2) = 12 और g(12) = 22। n=2 के लिए, f(2) = g(4) = 14 और g(14) = 24। योग 22 + 24 = 46 है।"
  },
  {
   "exam": "GATE-CS",
@@ -2231,7 +3027,15 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "After the first step the urn has 2 balls of the picked color and 1 of the other. Equality after two steps requires picking the minority color next, which happens with probability 1/3.",
-  "source": "GATE CS 2026 Set 1"
+  "source": "GATE CS 2026 Set 1",
+  "question_hi": "Urn में एक red ball और एक blue ball है। प्रत्येक step पर, urn से uniformly at random ball निकाली जाती है, और इस ball को समान color की दूसरी ball के साथ urn में वापस रखा जाता है। Probability कि दो steps के बाद red और blue balls की संख्या समान है",
+  "options_hi": [
+   "1/4",
+   "1/3",
+   "1/2",
+   "2/3"
+  ],
+  "solution_hi": "पहले step के बाद urn में चुने गए color की 2 balls और दूसरे की 1 होती है। दो steps के बाद equality के लिए अगली बार minority color निकालना आवश्यक है, जो probability 1/3 के साथ होता है।"
  },
  {
   "exam": "GATE-CS",
@@ -2249,7 +3053,15 @@
   "answer": 1,
   "difficulty": 1,
   "solution": "Immediate addressing embeds a constant, indirect addressing follows a pointer, base-with-index suits array elements, and base-with-displacement suits record fields at fixed offsets. This gives P-4, Q-2, R-1, S-3.",
-  "source": "GATE CS 2026 Set 1"
+  "source": "GATE CS 2026 Set 1",
+  "question_hi": "List I में प्रत्येक addressing mode का List II में data element या data structure के element (high-level language में) से मिलान कीजिए: P. Immediate; Q. Indirect; R. Base with index; S. Base with offset/displacement। List II: 1. Array का element; 2. Pointer; 3. Record का element; 4. Constant।",
+  "options_hi": [
+   "P-4, Q-3, R-1, S-2",
+   "P-4, Q-2, R-1, S-3",
+   "P-1, Q-4, R-3, S-2",
+   "P-2, Q-3, R-1, S-4"
+  ],
+  "solution_hi": "Immediate addressing constant embed करता है, indirect addressing pointer का अनुसरण करता है, base-with-index array elements के लिए उपयुक्त है, और base-with-displacement निश्चित offsets पर record fields के लिए उपयुक्त है। इससे P-4, Q-2, R-1, S-3 मिलता है।"
  },
  {
   "exam": "GATE-CS",
@@ -2267,7 +3079,15 @@
   "answer": 3,
   "difficulty": 1,
   "solution": "In a load-store architecture arithmetic instructions operate only on registers, so both X and Y must first be loaded, added in a register, and the result stored back to Z.",
-  "source": "GATE CS 2026 Set 1"
+  "source": "GATE CS 2026 Set 1",
+  "question_hi": "Processor पर विचार करें जिसकी instruction set architecture load-store है, जहाँ किसी instruction का पहला operand destination है। X, Y, Z memory operands हैं और R0, R1, R2 registers हैं। Instructions का कौन-सा sequence कथन Z = X + Y के संगत है?",
+  "options_hi": [
+   "ADD Z, X, Y",
+   "LOAD R0, X; ADD Z, R0, Y",
+   "ADD R0, X, Y; STORE Z, R0",
+   "LOAD R0, X; LOAD R1, Y; ADD R2, R0, R1; STORE Z, R2"
+  ],
+  "solution_hi": "Load-store architecture में arithmetic instructions केवल registers पर operate करती हैं, अतः X और Y दोनों को पहले load करना होगा, register में जोड़ना होगा, और result को Z में वापस store करना होगा।"
  },
  {
   "exam": "GATE-CS",
@@ -2285,7 +3105,15 @@
   "answer": 1,
   "difficulty": 1,
   "solution": "A read-after-write dependency is a true data dependency: the second instruction needs the value produced by the first, so it can stall in a pipeline. The other orders do not require a value produced earlier.",
-  "source": "GATE CS 2026 Set 1"
+  "source": "GATE CS 2026 Set 1",
+  "question_hi": "भिन्न instructions के register operands के बीच निम्नलिखित dependencies में से कौन-सी pipelined processor में data hazard कर सकती है?",
+  "options_hi": [
+   "Read-after-read",
+   "Read-after-write",
+   "Write-after-read",
+   "Write-after-write"
+  ],
+  "solution_hi": "Read-after-write dependency true data dependency है: दूसरे instruction को पहले द्वारा उत्पन्न value चाहिए, अतः वह pipeline में stall कर सकता है। अन्य orders को पहले उत्पन्न value की आवश्यकता नहीं होती।"
  },
  {
   "exam": "GATE-CS",
@@ -2303,7 +3131,15 @@
   "answer": 3,
   "difficulty": 1,
   "solution": "TCP uses a three-way handshake and is full-duplex. Either side may initiate closing, and both may do so simultaneously, so the last statement is true.",
-  "source": "GATE CS 2026 Set 1"
+  "source": "GATE CS 2026 Set 1",
+  "question_hi": "Client और server के बीच TCP connection के संबंध में, निम्नलिखित कथनों में से कौन-सा सत्य है?",
+  "options_hi": [
+   "Client और server data transmission प्रारंभ होने से पहले two-way handshake mechanism का उपयोग करते हैं",
+   "Server client के closing प्रारंभ करने से पहले connection बंद करना प्रारंभ नहीं कर सकता",
+   "TCP connection half-duplex है",
+   "Client और server एक ही समय पर connection बंद करना प्रारंभ कर सकते हैं"
+  ],
+  "solution_hi": "TCP three-way handshake का उपयोग करता है और full-duplex है। कोई भी पक्ष closing प्रारंभ कर सकता है, और दोनों एक साथ ऐसा कर सकते हैं, अतः अंतिम कथन सत्य है।"
  },
  {
   "exam": "GATE-CS",
@@ -2316,7 +3152,10 @@
   "answer": 11,
   "difficulty": 2,
   "solution": "A full binary tree of height h has at least 2h + 1 nodes, achieved by a chain of internal nodes each with one leaf child. With 23 nodes, 2h + 1 = 23 gives h = 11.",
-  "source": "GATE CS 2026 Set 1"
+  "source": "GATE CS 2026 Set 1",
+  "question_hi": "Binary tree की height root से leaf तक सबसे लंबे path में edges की संख्या है। 23 nodes वाले full binary tree की अधिकतम संभव height __________ है।",
+  "options_hi": [],
+  "solution_hi": "Height h वाले full binary tree में कम से कम 2h + 1 nodes होते हैं, जो internal nodes की chain द्वारा प्राप्त होता है जिनमें से प्रत्येक का एक leaf child है। 23 nodes के साथ, 2h + 1 = 23 से h = 11 मिलता है।"
  },
  {
   "exam": "GATE-CS",
@@ -2329,7 +3168,10 @@
   "answer": 9,
   "difficulty": 2,
   "solution": "The inner declaration int i = 0 shadows the parameter i only inside the if block. The printf outside the block sees the parameter i, which is 9.",
-  "source": "GATE CS 2026 Set 1"
+  "source": "GATE CS 2026 Set 1",
+  "question_hi": "C program का output क्या है: void func(int i, int j){ if(i < j){ int i = 0; while(i < 10){ j += 2; i++; } } printf(\"%d\", i); } int main(){ int i = 9, j = 10; func(i, j); }",
+  "options_hi": [],
+  "solution_hi": "आंतरिक declaration int i = 0 केवल if block के अंदर parameter i को shadow करता है। Block के बाहर printf parameter i को देखता है, जो 9 है।"
  },
  {
   "exam": "GATE-CS",
@@ -2342,7 +3184,10 @@
   "answer": 6,
   "difficulty": 2,
   "solution": "Deadlock needs every process holding one instance and waiting for a second, which uses 5 instances with none free. With 6 instances at least one process can always obtain its second instance and finish, so the minimum is 6.",
-  "source": "GATE CS 2026 Set 1"
+  "source": "GATE CS 2026 Set 1",
+  "question_hi": "Resource R के n instances से बने system पर विचार करें, जो 5 processes द्वारा shared हैं। प्रत्येक process को R के अधिकतम दो instances चाहिए, वह एक समय पर केवल एक instance request या release कर सकता है, और दूसरा instance केवल पहला प्राप्त करने के बाद request कर सकता है। System के deadlock-free होने के लिए n का न्यूनतम value ________ है।",
+  "options_hi": [],
+  "solution_hi": "Deadlock के लिए आवश्यक है कि प्रत्येक process एक instance धारण करे और दूसरे की प्रतीक्षा करे, जिसमें कोई free न रहते हुए 5 instances उपयोग होते हैं। 6 instances के साथ कम से कम एक process सदैव अपना दूसरा instance प्राप्त करके समाप्त कर सकता है, अतः न्यूनतम 6 है।"
  },
  {
   "exam": "GATE-CS",
@@ -2360,7 +3205,15 @@
   "answer": 2,
   "difficulty": 3,
   "solution": "Decoding, X = 1.5 x 2^-20 and Y = 1.25 x 2^-21 = 0.625 x 2^-20. Their sum is 2.125 x 2^-20 = 1.0625 x 2^-19, which encodes as 35E80000.",
-  "source": "GATE CS 2026 Set 1"
+  "source": "GATE CS 2026 Set 1",
+  "question_hi": "X और Y IEEE 754 single-precision floating-point numbers हैं, hexadecimal representations X: 35C00000 और Y: 34A00000 के साथ। यदि Z = X + Y है, तो निम्नलिखित में से कौन-सा Z का hexadecimal representation है?",
+  "options_hi": [
+   "35C80000",
+   "35CC0000",
+   "35E80000",
+   "35EC0000"
+  ],
+  "solution_hi": "Decode करने पर, X = 1.5 x 2^-20 और Y = 1.25 x 2^-21 = 0.625 x 2^-20 है। उनका योग 2.125 x 2^-20 = 1.0625 x 2^-19 है, जो 35E80000 के रूप में encode होता है।"
  },
  {
   "exam": "GATE-CS",
@@ -2378,7 +3231,15 @@
   "answer": 1,
   "difficulty": 1,
   "solution": "Since the list is non-empty, the base case is a single node, detected by head->next == NULL. Otherwise the size is 1 plus the size of the rest of the list.",
-  "source": "GATE CS 2026 Set 1"
+  "source": "GATE CS 2026 Set 1",
+  "question_hi": "C function head द्वारा pointed non-empty singly linked list में nodes की संख्या निकालता है: int getListSize(struct node *head){ if(E1) return 1; return E2; } कौन-सा option E1 और E2 के लिए सही replacements देता है?",
+  "options_hi": [
+   "E1: head == NULL; E2: 1 + getListSize(head)",
+   "E1: head->next == NULL; E2: 1 + getListSize(head->next)",
+   "E1: head == NULL; E2: 1 + getListSize(head->next)",
+   "E1: head->next == NULL; E2: 1 + getListSize(head)"
+  ],
+  "solution_hi": "चूँकि list non-empty है, base case एक node है, जो head->next == NULL द्वारा detect होता है। अन्यथा आकार 1 जमा शेष list का आकार है।"
  },
  {
   "exam": "GATE-CS",
@@ -2396,7 +3257,15 @@
   "answer": 3,
   "difficulty": 3,
   "solution": "A complete BST of 15 nodes is perfect, so the root must be 8 and the second inserted element must be 4 or 12. The third element is then one of the remaining level-1 or level-2 nodes such as 2, 4, 6, 10, 12 or 14, but never 5, which sits deeper in the tree.",
-  "source": "GATE CS 2026 Set 1"
+  "source": "GATE CS 2026 Set 1",
+  "question_hi": "Binary search tree में integers 1 से 15 के insertion के किसी क्रम पर विचार करें जो complete binary tree बनाता है। निम्नलिखित elements में से कौन-सा एक कभी तीसरा insert किया गया element नहीं हो सकता?",
+  "options_hi": [
+   "4",
+   "2",
+   "10",
+   "5"
+  ],
+  "solution_hi": "15 nodes वाला complete BST perfect होता है, अतः root 8 होना चाहिए और दूसरा insert किया गया element 4 या 12 होना चाहिए। तब तीसरा element शेष level-1 या level-2 nodes में से एक होता है जैसे 2, 4, 6, 10, 12 या 14, परंतु कभी 5 नहीं, जो tree में अधिक गहरा स्थित है।"
  },
  {
   "exam": "GATE-CS",
@@ -2414,7 +3283,15 @@
   "answer": 1,
   "difficulty": 3,
   "solution": "In slow start the window doubles each RTT, so by time 10 ms a total of 1 + 2 + ... + 512 = 1023 segments have been sent. Segment 2000 falls in the next window of 1024 segments, so it starts between 10 and 11 ms.",
-  "source": "GATE CS 2026 Set 1"
+  "source": "GATE CS 2026 Set 1",
+  "question_hi": "TCP sender connection स्थापित करके segments transmit करना प्रारंभ करता है। Slow-start threshold 10000 segments है, round-trip time 1 millisecond पर निश्चित है, sender के पास सदैव data है, segments 1 से numbered हैं, और कोई segment lost नहीं होता। यदि t वह समय (milliseconds में) है जिस पर segment number 2000 का transmission प्रारंभ होता है, तो कौन-सा option सही है?",
+  "options_hi": [
+   "9 <= t < 10",
+   "10 <= t < 11",
+   "11 <= t < 12",
+   "12 <= t < 13"
+  ],
+  "solution_hi": "Slow start में window प्रत्येक RTT में दोगुना होता है, अतः समय 10 ms तक कुल 1 + 2 + ... + 512 = 1023 segments भेजे जा चुके होते हैं। Segment 2000 अगले 1024 segments के window में आता है, अतः वह 10 और 11 ms के बीच प्रारंभ होता है।"
  },
  {
   "exam": "GATE-CS",
@@ -2432,7 +3309,15 @@
   "answer": 1,
   "difficulty": 2,
   "solution": "Transmission time per frame is 1000/100000 = 10 ms, while the round-trip propagation delay is 200 ms. The window must cover 1 + 200/10 = 21 frames to keep the link busy.",
-  "source": "GATE CS 2026 Set 1"
+  "source": "GATE CS 2026 Set 1",
+  "question_hi": "Sliding window protocol window size W frames के साथ lossless link पर चलता है, प्रत्येक frame header सहित 1000 bits है। Link bandwidth 100 kbps (1k = 1000) है और one-way propagation delay 100 milliseconds है। Processing और acknowledgement transmission times zero हैं। 100% link utilization के लिए आवश्यक न्यूनतम W (frames में) क्या है?",
+  "options_hi": [
+   "10",
+   "21",
+   "20",
+   "11"
+  ],
+  "solution_hi": "प्रति frame transmission time 1000/100000 = 10 ms है, जबकि round-trip propagation delay 200 ms है। Link को व्यस्त रखने के लिए window को 1 + 200/10 = 21 frames cover करने होंगे।"
  },
  {
   "exam": "GATE-CS",
@@ -2445,7 +3330,10 @@
   "answer": 34,
   "difficulty": 2,
   "solution": "The number of matchings in a path on n vertices follows the Fibonacci recurrence, since the first vertex is either unmatched or matched to its neighbour. For n = 8 this gives 34 matchings including the empty one.",
-  "source": "GATE CS 2026 Set 1"
+  "source": "GATE CS 2026 Set 1",
+  "question_hi": "माना G undirected graph है जो 8 vertices पर path है। G में matchings की संख्या ______ है। (Empty matching गिना जाता है।)",
+  "options_hi": [],
+  "solution_hi": "n vertices पर path में matchings की संख्या Fibonacci recurrence का अनुसरण करती है, क्योंकि पहला vertex या तो unmatched होता है या अपने neighbour से matched होता है। n = 8 के लिए इससे empty सहित 34 matchings मिलती हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -2458,7 +3346,10 @@
   "answer": 77.3,
   "difficulty": 3,
   "solution": "Seek time is 5 + 7 + 5 = 17 ms. Each revolution takes 4 ms, so average rotational latency is 2 ms and transferring one of 400 sectors takes 0.01 ms. For 30 sectors this is 30 x 2.01 = 60.3 ms, giving a total of 77.3 ms.",
-  "source": "GATE CS 2026 Set 1"
+  "source": "GATE CS 2026 Set 1",
+  "question_hi": "Hard disk की rotational speed 15000 rpm है, adjacent tracks के बीच head movement time 1 millisecond है, प्रति track 400 sectors हैं, और sector size 1024 bytes है। प्रारंभ में head track 0 पर है। Tracks 5, 12 और 7 में से प्रत्येक में 10 randomly located sectors से data transfer करना है, उस क्रम में। कुल data transfer time milliseconds में (एक decimal place तक rounded) _________ है।",
+  "options_hi": [],
+  "solution_hi": "Seek time 5 + 7 + 5 = 17 ms है। प्रत्येक revolution में 4 ms लगते हैं, अतः average rotational latency 2 ms है और 400 sectors में से एक transfer करने में 0.01 ms लगता है। 30 sectors के लिए यह 30 x 2.01 = 60.3 ms है, जिससे कुल 77.3 ms मिलता है।"
  },
  {
   "exam": "GATE-CS",
@@ -2471,7 +3362,10 @@
   "answer": 95,
   "difficulty": 3,
   "solution": "An instruction occupying EX for t ns stalls the pipeline for ceil(t) - 1 extra cycles. Summing over types: 15x1 + 10x1 + 5x2 + 10x1 + 5x1 + 15x2 + 5x3 = 95 stall cycles.",
-  "source": "GATE CS 2026 Set 1"
+  "source": "GATE CS 2026 Set 1",
+  "question_hi": "Pipelined processor का EX stage LOAD के लिए memory reads और arithmetic/logic instructions के लिए operations करता है। 100 instructions के sequence में: LOAD में 1.8 ns लगते हैं (15 instructions), IMUL 1.5 ns (10), IDIV 2.5 ns (5), FADD 1.7 ns (10), FSUB 1.7 ns (5), FMUL 2.8 ns (15), FDIV 3.2 ns (5), और सभी अन्य instructions में 1.0 ns से कम लगते हैं (35)। Pipeline clock cycle 1 ns है और latch time negligible है। EX stage में structural hazards के कारण pipeline के stalled रहने वाले clock cycles की संख्या ______ है।",
+  "options_hi": [],
+  "solution_hi": "EX को t ns घेरने वाला instruction pipeline को ceil(t) - 1 अतिरिक्त cycles stall करता है। Types पर योग करने पर: 15x1 + 10x1 + 5x2 + 10x1 + 5x1 + 15x2 + 5x3 = 95 stall cycles।"
  },
  {
   "exam": "GATE-CS",
@@ -2484,7 +3378,10 @@
   "answer": 65536,
   "difficulty": 3,
   "solution": "bar(n) computes floor(log2 n), and foo counts how many times this can be iterated before reaching 1, plus one. Getting foo(n) = 5 first requires bar(n) = 16, so n must be at least 2^16 = 65536.",
-  "source": "GATE CS 2026 Set 1"
+  "source": "GATE CS 2026 Set 1",
+  "question_hi": "विचार करें: int bar(int n){ if(n == 1) return 0; else return 1 + bar(n/2); } int foo(int n){ if(n == 1) return 1; else return 1 + foo(bar(n)); } सबसे छोटा positive integer n जिसके लिए foo(n), 5 return करता है ______ है।",
+  "options_hi": [],
+  "solution_hi": "bar(n), floor(log2 n) निकालता है, और foo गिनता है कि 1 तक पहुँचने से पहले इसे कितनी बार iterate किया जा सकता है, जमा एक। foo(n) = 5 पहले पाने के लिए bar(n) = 16 आवश्यक है, अतः n कम से कम 2^16 = 65536 होना चाहिए।"
  },
  {
   "exam": "GATE-CS",
@@ -2497,7 +3394,10 @@
   "answer": 4,
   "difficulty": 2,
   "solution": "Each parent breaks out of the loop and prints once, while each child continues to the next iteration. There are 3 parents across the iterations plus the final child that completes the loop, so printf runs 4 times.",
-  "source": "GATE CS 2026 Set 1"
+  "source": "GATE CS 2026 Set 1",
+  "question_hi": "C program में printf कितनी बार execute होता है: int main(){ int i; for(i = 0; i < 3; i++){ if(fork() == 0){ continue; } break; } printf(\"Hello!\"); } मान लें fork सदैव सफल होता है।",
+  "options_hi": [],
+  "solution_hi": "प्रत्येक parent loop से break करके एक बार print करता है, जबकि प्रत्येक child अगले iteration में जारी रहता है। Iterations में 3 parents जमा loop पूरा करने वाला अंतिम child है, अतः printf 4 बार चलता है।"
  },
  {
   "exam": "GATE-CS",
@@ -2515,7 +3415,15 @@
   "answer": 0,
   "difficulty": 1,
   "solution": "Inorder visits left subtree, node, then right subtree; preorder visits the node first; postorder visits the node last. Hence I-L, II-M, III-N.",
-  "source": "GATE CS 2026 Set 2"
+  "source": "GATE CS 2026 Set 2",
+  "question_hi": "Set T में traversals का set S में nodes visit करने के क्रम से मिलान कीजिए। T: I. Inorder, II. Preorder, III. Postorder। S: L. left subtree, node, right subtree; M. node, left subtree, right subtree; N. left subtree, right subtree, node।",
+  "options_hi": [
+   "I-L, II-M, III-N",
+   "I-M, II-L, III-N",
+   "I-N, II-M, III-L",
+   "I-L, II-N, III-M"
+  ],
+  "solution_hi": "Inorder left subtree, node, फिर right subtree visit करता है; preorder node को पहले visit करता है; postorder node को अंत में visit करता है। अतः I-L, II-M, III-N।"
  },
  {
   "exam": "GATE-CS",
@@ -2533,7 +3441,15 @@
   "answer": 3,
   "difficulty": 1,
   "solution": "Deciding a language means halting on every input, accepting exactly the strings in the language and rejecting all others.",
-  "source": "GATE CS 2026 Set 2"
+  "source": "GATE CS 2026 Set 2",
+  "question_hi": "निम्नलिखित कथनों में से कौन-सा एक assertion के समतुल्य है: Turing machine language L को decide करती है?",
+  "options_hi": [
+   "Turing machine L में सभी input strings पर halt होती है",
+   "Turing machine L में सभी input strings accept करती है",
+   "Turing machine L में सभी input strings reject करती है",
+   "Turing machine L में सभी input strings accept करती है और L में न होने वाली सभी input strings reject करती है"
+  ],
+  "solution_hi": "Language decide करने का अर्थ है प्रत्येक input पर halt होना, ठीक language में strings accept करना और अन्य सभी reject करना।"
  },
  {
   "exam": "GATE-CS",
@@ -2551,7 +3467,15 @@
   "answer": 2,
   "difficulty": 1,
   "solution": "Memory obtained through malloc is allocated on the heap. Local arrays and return addresses live on the stack, and static variables live in the data segment.",
-  "source": "GATE CS 2026 Set 2"
+  "source": "GATE CS 2026 Set 2",
+  "question_hi": "C runtime environment में, निम्नलिखित में से कौन-सा एक heap में संग्रहीत होता है?",
+  "options_hi": [
+   "Function के अंदर declared static variable",
+   "Function के अंदर declared integers की array",
+   "malloc() का उपयोग करके बनाई गई dynamically allocated integers की array",
+   "Function का return address"
+  ],
+  "solution_hi": "malloc के माध्यम से प्राप्त memory heap पर allocate होती है। Local arrays और return addresses stack पर रहते हैं, और static variables data segment में रहते हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -2569,7 +3493,15 @@
   "answer": 2,
   "difficulty": 2,
   "solution": "Vectored interrupts supply the ISR address directly, so they start faster than non-vectored ones, making S1 true. In daisy chaining the interrupt-acknowledge signal propagates through devices in priority order rather than the CPU polling each device, so S2 is false.",
-  "source": "GATE CS 2026 Set 2"
+  "source": "GATE CS 2026 Set 2",
+  "question_hi": "CPU में interrupt handling के बारे में दो कथनों पर विचार करें। S1: Non-vectored interrupt mechanism में, Interrupt Service Routine (ISR) प्रारंभ करने में सामान्यतः vectored interrupt mechanism की तुलना में अधिक समय लगता है। S2: Daisy-chain interrupt mechanism में, CPU interrupt के source को निर्धारित करने के लिए सभी input devices को individually poll करता है। कौन-सा option सही है?",
+  "options_hi": [
+   "S1 और S2 दोनों सत्य हैं",
+   "S1 और S2 दोनों असत्य हैं",
+   "S1 सत्य है और S2 असत्य है",
+   "S1 असत्य है और S2 सत्य है"
+  ],
+  "solution_hi": "Vectored interrupts ISR address सीधे देते हैं, अतः वे non-vectored की तुलना में तेज़ी से प्रारंभ होते हैं, जिससे S1 सत्य होता है। Daisy chaining में interrupt-acknowledge signal CPU द्वारा प्रत्येक device poll करने के बजाय priority order में devices के माध्यम से propagate होता है, अतः S2 असत्य है।"
  },
  {
   "exam": "GATE-CS",
@@ -2587,7 +3519,15 @@
   "answer": 0,
   "difficulty": 1,
   "solution": "A local variable may shadow a global one, so P1 is legal. Redeclaring the same name in the same scope, as in P2 and P3, is a compile-time error regardless of type.",
-  "source": "GATE CS 2026 Set 2"
+  "source": "GATE CS 2026 Set 2",
+  "question_hi": "तीन C programs: P1 int a=5 globally और int a=7 main के अंदर declare करता है। P2 int a=5 और फिर int a=7 declare करता है, दोनों main के अंदर। P3 int a=5 और फिर float a=7 declare करता है, दोनों main के अंदर। कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "केवल P1 बिना किसी error के compile होगा",
+   "केवल P2 बिना किसी error के compile होगा",
+   "केवल P3 बिना किसी error के compile होगा",
+   "तीनों programs P1, P2, और P3 बिना किसी error के compile होंगे"
+  ],
+  "solution_hi": "Local variable global को shadow कर सकता है, अतः P1 legal है। समान scope में समान नाम पुनः declare करना, जैसे P2 और P3 में, type चाहे जो हो compile-time error है।"
  },
  {
   "exam": "GATE-CS",
@@ -2605,7 +3545,15 @@
   "answer": 0,
   "difficulty": 1,
   "solution": "Two operations on the same data item conflict if at least one of them is a write. So the transactions cannot conflict on X only when both merely read it.",
-  "source": "GATE CS 2026 Set 2"
+  "source": "GATE CS 2026 Set 2",
+  "question_hi": "DBMS में दो transactions T1 और T2 के concurrent execution पर विचार करें, दोनों data object X access करते हुए। दो transactions के X पर conflict न करने के लिए, निम्नलिखित कथनों में से कौन-सा एक सत्य होना चाहिए?",
+  "options_hi": [
+   "T1 और T2 दोनों केवल X पढ़ते हैं",
+   "T1, X पढ़ता है और T2, X लिखता है",
+   "T1, X लिखता है और T2, X पढ़ता है",
+   "T1 और T2 दोनों X लिखते हैं"
+  ],
+  "solution_hi": "समान data item पर दो operations conflict करते हैं यदि उनमें से कम से कम एक write है। अतः transactions X पर केवल तभी conflict नहीं कर सकते जब दोनों उसे केवल पढ़ें।"
  },
  {
   "exam": "GATE-CS",
@@ -2623,7 +3571,15 @@
   "answer": 1,
   "difficulty": 1,
   "solution": "The bottleneck link limits throughput to 500 kbps. The file is 32 million bits, so transfer takes 32 x 10^6 / 500 x 10^3 = 64 seconds.",
-  "source": "GATE CS 2026 Set 2"
+  "source": "GATE CS 2026 Set 2",
+  "question_hi": "4 million bytes आकार की file दो hosts के बीच तीन consecutive links के path से transfer की जाती है, bandwidths 2 Mbps, 500 kbps, और 1 Mbps के साथ। Processing और propagation delays negligible हैं, कोई अन्य traffic नहीं है और कोई overhead नहीं है (1M = 10^6, 1k = 10^3)। File transfer करने का कुल समय seconds में क्या है?",
+  "options_hi": [
+   "731",
+   "64",
+   "8",
+   "16"
+  ],
+  "solution_hi": "Bottleneck link throughput को 500 kbps तक सीमित करता है। File 32 million bits है, अतः transfer में 32 x 10^6 / 500 x 10^3 = 64 seconds लगते हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -2641,7 +3597,15 @@
   "answer": 2,
   "difficulty": 1,
   "solution": "A DHCP client initially has no IP address and does not know the server's address, so it broadcasts its discovery message. SMTP, FTP and HTTP use unicast connections.",
-  "source": "GATE CS 2026 Set 2"
+  "source": "GATE CS 2026 Set 2",
+  "question_hi": "निम्नलिखित protocols में से कौन-सा एक अपने कुछ messages broadcast करने की आवश्यकता रख सकता है?",
+  "options_hi": [
+   "SMTP",
+   "FTP",
+   "DHCP",
+   "HTTP"
+  ],
+  "solution_hi": "DHCP client के पास प्रारंभ में कोई IP address नहीं होता और वह server का address नहीं जानता, अतः वह अपना discovery message broadcast करता है। SMTP, FTP और HTTP unicast connections का उपयोग करते हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -2659,7 +3623,15 @@
   "answer": 1,
   "difficulty": 1,
   "solution": "FCFS runs each process to completion in arrival order, so it is inherently non-preemptive. SRTF, Round Robin and Priority scheduling all have preemptive forms.",
-  "source": "GATE CS 2026 Set 2"
+  "source": "GATE CS 2026 Set 2",
+  "question_hi": "निम्नलिखित CPU scheduling algorithms में से कौन-सा एक preemptive नहीं हो सकता?",
+  "options_hi": [
+   "Shortest Remaining Time First (SRTF) Scheduling",
+   "First Come First Serve (FCFS) Scheduling",
+   "Round Robin Scheduling",
+   "Priority Scheduling"
+  ],
+  "solution_hi": "FCFS प्रत्येक process को arrival order में completion तक चलाता है, अतः वह स्वभावतः non-preemptive है। SRTF, Round Robin और Priority scheduling सभी के preemptive forms हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -2672,7 +3644,10 @@
   "answer": 4094,
   "difficulty": 1,
   "solution": "The mask 255.255.240.0 is a /20 prefix, leaving 12 host bits and 2^12 = 4096 addresses. Excluding the network and broadcast addresses leaves 4094 assignable addresses.",
-  "source": "GATE CS 2026 Set 2"
+  "source": "GATE CS 2026 Set 2",
+  "question_hi": "यदि IP network subnet mask 255.255.240.0 का उपयोग करता है, तो network interfaces को assign किए जा सकने वाले IP addresses की अधिकतम संख्या ______ है।",
+  "options_hi": [],
+  "solution_hi": "Mask 255.255.240.0, /20 prefix है, जिससे 12 host bits और 2^12 = 4096 addresses बचते हैं। Network और broadcast addresses को छोड़ने पर 4094 assignable addresses बचते हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -2685,7 +3660,10 @@
   "answer": -60.25,
   "difficulty": 2,
   "solution": "The sign bit is 1, the exponent field gives 2^5, and the mantissa is 1.8828125. The value is -1.8828125 x 32 = -60.25.",
-  "source": "GATE CS 2026 Set 2"
+  "source": "GATE CS 2026 Set 2",
+  "question_hi": "संख्या का 32-bit IEEE 754 single-precision representation 0xC2710000 है। Decimal representation में संख्या ________ है (दो decimal places तक rounded)।",
+  "options_hi": [],
+  "solution_hi": "Sign bit 1 है, exponent field 2^5 देता है, और mantissa 1.8828125 है। Value -1.8828125 x 32 = -60.25 है।"
  },
  {
   "exam": "GATE-CS",
@@ -2703,7 +3681,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "Each entry depends on the entry above and the entry to the left. Row-major order computes both before they are needed, and so does increasing order of i+j, since both dependencies have a smaller sum. Both algorithms are correct.",
-  "source": "GATE CS 2026 Set 2"
+  "source": "GATE CS 2026 Set 2",
+  "question_hi": "DP table T[i][j] = 2T[i-1][j] + 3T[i][j-1], i, j >= 1 के लिए, boundary entries 1 से initialized के साथ। Algorithm 1 table को i के 1 से n तक और, अंदर, j के 1 से n तक भरता है। Algorithm 2 s = i+j को 2 से 2n तक iterate करता है और i+j = s वाली सभी entries निकालता है। कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "दोनों algorithms सही हैं",
+   "Algorithm 1 सही है, परंतु algorithm 2 गलत है",
+   "Algorithm 2 सही है, परंतु algorithm 1 गलत है",
+   "दोनों algorithms गलत हैं"
+  ],
+  "solution_hi": "प्रत्येक entry ऊपर वाली entry और बाईं ओर वाली entry पर निर्भर करती है। Row-major order दोनों को आवश्यकता से पहले निकालता है, और i+j का बढ़ता क्रम भी, क्योंकि दोनों dependencies का योग छोटा होता है। दोनों algorithms सही हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -2721,7 +3707,15 @@
   "answer": 3,
   "difficulty": 3,
   "solution": "Augmenting X -> Y by X gives X -> XY, and augmenting X -> Z by Y gives XY -> YZ; transitivity then yields X -> YZ. Reflexivity is not needed, and neither augmentation nor transitivity alone suffices.",
-  "source": "GATE CS 2026 Set 2"
+  "source": "GATE CS 2026 Set 2",
+  "question_hi": "Armstrong's axioms हैं Reflexivity (यदि Y, X का subset है तो X -> Y), Augmentation (यदि X -> Y तो XZ -> YZ), और Transitivity (यदि X -> Y और Y -> Z तो X -> Z)। Union rule कहता है: यदि X -> Y और X -> Z तो X -> YZ। Armstrong's rules का कौन-सा संयोजन Union rule सिद्ध करने के लिए आवश्यक और पर्याप्त दोनों है?",
+  "options_hi": [
+   "Reflexivity, Augmentation, और Transitivity",
+   "Reflexivity और Augmentation",
+   "Transitivity",
+   "Augmentation और Transitivity"
+  ],
+  "solution_hi": "X -> Y को X द्वारा augment करने से X -> XY मिलता है, और X -> Z को Y द्वारा augment करने से XY -> YZ मिलता है; तब transitivity से X -> YZ मिलता है। Reflexivity की आवश्यकता नहीं है, और न augmentation न transitivity अकेले पर्याप्त है।"
  },
  {
   "exam": "GATE-CS",
@@ -2739,7 +3733,15 @@
   "answer": 3,
   "difficulty": 2,
   "solution": "Appending three zero bits and dividing 110001011000 by the generator 1001 using modulo-2 division leaves remainder 100, which is appended to the data.",
-  "source": "GATE CS 2026 Set 2"
+  "source": "GATE CS 2026 Set 2",
+  "question_hi": "Data bits 110001011 generator bit pattern 1001 के साथ Cyclic Redundancy Check (CRC) का उपयोग करके link पर transmit किए जाते हैं। कौन-सा option transmission से पहले data bits में जोड़ा गया remainder bit pattern दर्शाता है?",
+  "options_hi": [
+   "011",
+   "101",
+   "000",
+   "100"
+  ],
+  "solution_hi": "तीन zero bits जोड़कर 110001011000 को generator 1001 से modulo-2 division द्वारा भाग देने पर remainder 100 बचता है, जो data में जोड़ा जाता है।"
  },
  {
   "exam": "GATE-CS",
@@ -2757,7 +3759,15 @@
   "answer": 1,
   "difficulty": 3,
   "solution": "Counting the encoding space: M-type uses 2+4+4+6 = 16 bits with 2 opcodes, and R-type uses 4+12 = 16 bits with 7 opcodes. Applying the Kraft-style accounting for variable-length opcodes leaves room for at most 4 C-type opcodes, each using 2+4+6 = 12 bits of operand space plus opcode prefix.",
-  "source": "GATE CS 2026 Set 2"
+  "source": "GATE CS 2026 Set 2",
+  "question_hi": "Processor में 16 general-purpose registers हैं और variable-sized opcodes के साथ 2-byte instruction format का उपयोग करता है। M-type instructions में 2 register operands और 6-bit immediate है; R-type में 3 register operands हैं; C-type में 1 register operand और 6-bit offset है। यदि 2 unique M-type opcodes और 7 unique R-type opcodes हैं, तो unique C-type opcodes की अधिकतम संख्या क्या है?",
+  "options_hi": [
+   "8",
+   "4",
+   "64",
+   "16"
+  ],
+  "solution_hi": "Encoding space गिनते हुए: M-type 2+4+4+6 = 16 bits का उपयोग 2 opcodes के साथ करता है, और R-type 4+12 = 16 bits का उपयोग 7 opcodes के साथ करता है। Variable-length opcodes के लिए Kraft-style accounting लगाने पर अधिकतम 4 C-type opcodes के लिए स्थान बचता है, प्रत्येक opcode prefix जमा 2+4+6 = 12 bits operand space का उपयोग करते हुए।"
  },
  {
   "exam": "GATE-CS",
@@ -2775,7 +3785,15 @@
   "answer": 0,
   "difficulty": 2,
   "solution": "Hashing needs an entry for every key to locate it directly, so a hash index is dense. A tree index over a sorted file can store only some keys and scan from the nearest entry, so it can be sparse.",
-  "source": "GATE CS 2026 Set 2"
+  "source": "GATE CS 2026 Set 2",
+  "question_hi": "Index dense है यदि indexed file में प्रत्येक search-key value के लिए index entry आता है, और अन्यथा sparse है। S1: Hash index dense index अवश्य होना चाहिए। S2: Tree index sparse index हो सकता है। कौन-सा option सही है?",
+  "options_hi": [
+   "S1 और S2 दोनों सत्य हैं",
+   "S1 और S2 दोनों असत्य हैं",
+   "S1 सत्य है और S2 असत्य है",
+   "S1 असत्य है और S2 सत्य है"
+  ],
+  "solution_hi": "Hashing को प्रत्येक key के लिए entry चाहिए ताकि उसे सीधे खोजा जा सके, अतः hash index dense होता है। Sorted file पर tree index केवल कुछ keys संग्रहीत करके निकटतम entry से scan कर सकता है, अतः वह sparse हो सकता है।"
  },
  {
   "exam": "GATE-CS",
@@ -2788,7 +3806,10 @@
   "answer": 16417,
   "difficulty": 3,
   "solution": "The disk has 2^34 / 2^11 = 2^23 = 8388608 blocks. Each list block can store (2048 - 4)/4 = 511 block numbers, so ceil(8388608/511) = 16417 blocks are required.",
-  "source": "GATE CS 2026 Set 2"
+  "source": "GATE CS 2026 Set 2",
+  "question_hi": "Free disk blocks linked list से track किए जाते हैं। Disk size 16 GB है, block size 2 KB है, block numbers 32-bit हैं, और list का प्रत्येक block अगले block के लिए एक 4-byte pointer का उपयोग करता है (1K = 2^10, 1G = 2^30)। Free disk block numbers रखने के लिए आवश्यक blocks की संख्या ____________ है।",
+  "options_hi": [],
+  "solution_hi": "Disk में 2^34 / 2^11 = 2^23 = 8388608 blocks हैं। प्रत्येक list block (2048 - 4)/4 = 511 block numbers संग्रहीत कर सकता है, अतः ceil(8388608/511) = 16417 blocks आवश्यक हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -2801,7 +3822,10 @@
   "answer": 1536,
   "difficulty": 3,
   "solution": "The TLB holds 1 MB / 4 KB = 256 entries. Each entry has 4 + 24 (virtual page number) + 18 (frame number) + 2 = 48 bits = 6 bytes, so the TLB size is 256 x 6 = 1536 bytes.",
-  "source": "GATE CS 2026 Set 2"
+  "source": "GATE CS 2026 Set 2",
+  "question_hi": "TLB की reach 1 MB है, pages 4 KB हैं, virtual address space 64 GB है और physical address space 1 GB है। प्रत्येक TLB entry 4-bit process id, page number, frame number, और 2-bit control field संग्रहीत करती है (1K = 2^10, 1M = 2^20, 1G = 2^30)। TLB का आकार bytes में ___________ है।",
+  "options_hi": [],
+  "solution_hi": "TLB में 1 MB / 4 KB = 256 entries होती हैं। प्रत्येक entry में 4 + 24 (virtual page number) + 18 (frame number) + 2 = 48 bits = 6 bytes होते हैं, अतः TLB आकार 256 x 6 = 1536 bytes है।"
  },
  {
   "exam": "GATE-CS",
@@ -2814,7 +3838,10 @@
   "answer": 3,
   "difficulty": 2,
   "solution": "Best-fit puts P1 (16 KB) in the 18 KB hole, leaving a 2 KB hole, and P2 (9 KB) exactly in the 9 KB hole. The holes smaller than 8 KB are then 4 KB, 7 KB and 2 KB, which is 3 holes.",
-  "source": "GATE CS 2026 Set 2"
+  "source": "GATE CS 2026 Set 2",
+  "question_hi": "Variable partitioning के साथ, आकार 20 KB, 4 KB, 25 KB, 18 KB, 7 KB, 9 KB, 15 KB, और 12 KB के 8 holes हैं, कोई दो adjacent नहीं हैं। Processes P1 16 KB का और P2 9 KB का उस क्रम में आते हैं और best-fit का उपयोग करके allocate किए जाते हैं। Allocation के बाद, 8 KB से कम आकार के holes की संख्या ____________ है।",
+  "options_hi": [],
+  "solution_hi": "Best-fit P1 (16 KB) को 18 KB hole में रखता है, 2 KB hole छोड़ते हुए, और P2 (9 KB) को ठीक 9 KB hole में रखता है। तब 8 KB से छोटे holes 4 KB, 7 KB और 2 KB हैं, जो 3 holes हैं।"
  },
  {
   "exam": "GATE-CS",
@@ -2827,7 +3854,10 @@
   "answer": 2.34,
   "difficulty": 2,
   "solution": "Non-pipelined time per instruction is 5/1.6 = 3.125 ns. Pipelined CPI is 1 + 0.3x2 = 1.6, giving 1.6/1.2 = 1.333 ns per instruction. The speedup is 3.125/1.333 = 2.34.",
-  "source": "GATE CS 2026 Set 2"
+  "source": "GATE CS 2026 Set 2",
+  "question_hi": "1.6 GHz पर non-pipelined unit प्रति instruction औसत 5 clock cycles लेता है। Pipelined version प्रति cycle एक instruction का लक्ष्य रखता है परंतु 1.2 GHz पर चलता है, और 30% instructions hazards के कारण 2 cycles stall होती हैं। Pipelined design का speedup ____________ है (दो decimal places तक rounded)।",
+  "options_hi": [],
+  "solution_hi": "प्रति instruction non-pipelined समय 5/1.6 = 3.125 ns है। Pipelined CPI 1 + 0.3x2 = 1.6 है, जिससे प्रति instruction 1.6/1.2 = 1.333 ns मिलता है। Speedup 3.125/1.333 = 2.34 है।"
  },
  {
   "exam": "GATE-CS",
@@ -2840,7 +3870,10 @@
   "answer": 4,
   "difficulty": 2,
   "solution": "The congestion window starts at 1 MSS (2 KB) and doubles each round in slow start: 2, 4, 8, 16 KB. It reaches the 16 KB threshold after 4 rounds, entering congestion avoidance.",
-  "source": "GATE CS 2026 Set 2"
+  "source": "GATE CS 2026 Set 2",
+  "question_hi": "नए TCP connection में, receiver advertised window 48 KB पर constant है, MSS 2 KB है, और slow-start threshold 16 KB है। कोई timeouts या duplicate acknowledgements न होने पर, TCP को congestion avoidance phase तक पहुँचने के लिए आवश्यक transmission rounds की संख्या ________ है।",
+  "options_hi": [],
+  "solution_hi": "Congestion window 1 MSS (2 KB) से प्रारंभ होता है और slow start में प्रत्येक round में दोगुना होता है: 2, 4, 8, 16 KB। वह 4 rounds के बाद 16 KB threshold तक पहुँचता है, congestion avoidance में प्रवेश करते हुए।"
  },
  {
   "exam": "GATE-CS",
@@ -2853,7 +3886,10 @@
   "answer": 9,
   "difficulty": 1,
   "solution": "First a becomes 20 through the pointer, then a is set to the value of b, which is 11. Since ptr points to c = 20, c becomes 20 - 11 = 9, which is printed.",
-  "source": "GATE CS 2026 Set 2"
+  "source": "GATE CS 2026 Set 2",
+  "question_hi": "C program का output क्या है: int main(){ int *ptr, a, b, c; a=5; b=11; c=20; ptr=&a; *ptr=c; ptr=&c; a=*(&b); c=*ptr-a; printf(\"%d\", c); }",
+  "options_hi": [],
+  "solution_hi": "पहले a pointer के माध्यम से 20 हो जाता है, फिर a को b का value set किया जाता है, जो 11 है। चूँकि ptr, c = 20 की ओर point करता है, c, 20 - 11 = 9 हो जाता है, जो print होता है।"
  },
  {
   "exam": "GATE-CS",
@@ -2866,6 +3902,9 @@
   "answer": 1,
   "difficulty": 3,
   "solution": "Each recursive call reduces the length, and the +1 branch is taken only when length % 3 == 1, after which the length becomes divisible by 3 and subsequent calls only shrink it further without another +1 until it reaches 0. So the return value is at most 1.",
-  "source": "GATE CS 2026 Set 2"
+  "source": "GATE CS 2026 Set 2",
+  "question_hi": "C function पर विचार करें: int func(int start, int end){ int length = end+1-start; if(length<1 || start<0 || end<0) return 0; if(length%3==0) return func(start+1, end); else if(length%3==1) return 1 + func(start, end-1); else return func(start+2, end); } इस function द्वारा return किया गया अधिकतम संभव value ____ है।",
+  "options_hi": [],
+  "solution_hi": "प्रत्येक recursive call length घटाता है, और +1 branch केवल तब लिया जाता है जब length % 3 == 1 हो, जिसके बाद length 3 से divisible हो जाती है और बाद के calls उसे 0 तक पहुँचने तक बिना दूसरे +1 के केवल और छोटा करते हैं। अतः return value अधिकतम 1 है।"
  }
 ]
