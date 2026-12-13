@@ -1756,14 +1756,25 @@ def _send_email(email, subject, text, html=None):
     configured-but-failing service so callers can answer honestly
     instead of faking success. OTP, welcome and reset emails all go
     through here."""
+    errors = []
     api_key = _resend_api_key()
     if api_key:
-        return _send_email_resend(api_key, email, subject, text, html)
+        try:
+            return _send_email_resend(api_key, email, subject, text, html)
+        except Exception as e:  # fall through to Brevo/SMTP below
+            errors.append(e)
+            app.logger.error("Resend failed, trying next email route: %s", e)
     api_key = _brevo_api_key()
     if api_key:
-        return _send_email_brevo(api_key, email, subject, text, html)
+        try:
+            return _send_email_brevo(api_key, email, subject, text, html)
+        except Exception as e:
+            errors.append(e)
+            app.logger.error("Brevo failed, trying next email route: %s", e)
     host = os.environ.get("SMTP_HOST", "").strip()
     if not host:
+        if errors:
+            raise errors[-1]
         return False
     msg = EmailMessage()
     msg["Subject"] = subject
