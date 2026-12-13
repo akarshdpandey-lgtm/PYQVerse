@@ -111,6 +111,30 @@ ADMIN_EMAIL = os.environ.get("ADMIN_EMAIL", "").strip().lower()
 # While disabled, logged-in users get full unlimited limits (no paywall)
 # and the UPI flow stays dormant. Guest preview caps remain as abuse guard.
 PAYMENTS_ENABLED = os.environ.get("PAYMENTS_ENABLED", "0") == "1"
+# Free services (see FREE-SERVICES-SETUP.md). All optional and env-gated:
+# without keys the app runs exactly as before.
+# - Resend email: RESEND_API_KEY + EMAIL_FROM (read at send time below)
+# - Sentry error monitoring: SENTRY_DSN
+# - PostHog analytics: POSTHOG_KEY (+ POSTHOG_HOST for the EU cloud)
+# - UptimeRobot: no key in code, it pings GET /health
+SENTRY_DSN = os.environ.get("SENTRY_DSN", "").strip()
+POSTHOG_KEY = os.environ.get("POSTHOG_KEY", "").strip()
+if POSTHOG_KEY and not re.fullmatch(r"[A-Za-z0-9_-]{8,128}", POSTHOG_KEY):
+    # The key is injected into index.html; refuse anything that could
+    # break out of the snippet instead of escaping around it.
+    print("WARNING: POSTHOG_KEY has unexpected characters - "
+          "analytics disabled.", file=sys.stderr)
+    POSTHOG_KEY = ""
+POSTHOG_HOST = (os.environ.get("POSTHOG_HOST", "").strip().rstrip("/")
+                or "https://us.i.posthog.com")
+if not re.fullmatch(r"https://[A-Za-z0-9.-]+(?::\d+)?", POSTHOG_HOST):
+    print("WARNING: POSTHOG_HOST is not a plain https origin - "
+          "analytics disabled.", file=sys.stderr)
+    POSTHOG_KEY = ""
+# PostHog serves its JS bundle from an "-assets" sibling of the ingest
+# host (us.i.posthog.com -> us-assets.i.posthog.com). CSP needs both.
+POSTHOG_ASSETS_HOST = POSTHOG_HOST.replace(
+    "://us.i.", "://us-assets.i.").replace("://eu.i.", "://eu-assets.i.")
 
 # --------------------------------------------------------------------------
 # Language: English by default, Hindi (Devanagari) when the user's
@@ -641,7 +665,7 @@ PLANS = {
         "custom_tests_per_day": 2,
         "mistakes_shown": 20,
         "flashcards_shown": 60,
-        "notes_shown": 15,
+        "notes_shown": None,  # notes free for every subject, founder decision
         "planner_tasks": 10,
         "full_paper": False,
         "full_analysis": False,
@@ -691,6 +715,73 @@ app.config["MAX_CONTENT_LENGTH"] = 1024 * 1024  # 1 MB request cap
 # cannot spoof its IP by sending its own X-Forwarded-For header (H1).
 app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_proto=1, x_host=0)
 
+# --- Sentry error monitoring (optional, SENTRY_DSN-gated) ----------------
+# Errors only (no tracing: keeps the free 5k errors/month quota for real
+# bugs). Personal data must never reach Sentry: data_collection is
+# restricted to the minimum (sentry-sdk 3.x defaults collect bodies,
+# headers, cookies, query params and frame variables) and
+# _sentry_before_send scrubs anything password/token/otp/email-shaped
+# that still slips through before an event leaves.
+_SENTRY_SCRUB_KEYS = ("password", "passwd", "passhash", "token", "otp",
+                      "secret", "authorization", "cookie", "api_key",
+                      "api-key", "email", "utr", "upi")
+
+
+def _sentry_scrub(value, depth=0):
+    if depth > 6:
+        return "[scrubbed]"
+    if isinstance(value, dict):
+        return {k: ("[scrubbed]" if any(s in str(k).lower()
+                                         for s in _SENTRY_SCRUB_KEYS)
+                    else _sentry_scrub(v, depth + 1))
+                for k, v in value.items()}
+    if isinstance(value, (list, tuple)):
+        return [_sentry_scrub(v, depth + 1) for v in value]
+    return value
+
+
+def _sentry_before_send(event, hint):
+    try:
+        req = event.get("request") or {}
+        for field in ("data", "cookies", "headers", "query_string"):
+            if field in req:
+                req[field] = "[scrubbed]"
+        if "user" in event:
+            event["user"] = {}
+        for field in ("extra", "contexts", "breadcrumbs"):
+            if field in event:
+                event[field] = _sentry_scrub(event[field])
+    except Exception:
+        return None  # if scrubbing itself fails, drop the event
+    return event
+
+
+SENTRY_ENABLED = False
+if SENTRY_DSN:
+    try:
+        import sentry_sdk
+        from sentry_sdk.integrations.flask import FlaskIntegration
+        sentry_sdk.init(
+            dsn=SENTRY_DSN,
+            integrations=[FlaskIntegration()],
+            data_collection={
+                "user_info": False,
+                "http_bodies": [],
+                "cookies": {"mode": "off"},
+                "http_headers": {"request": {"mode": "off"}},
+                "url_query_params": {"mode": "off"},
+                "stack_frame_variables": False,
+                "database_query_data": False,
+            },
+            max_request_body_size="never",
+            traces_sample_rate=0,
+            before_send=_sentry_before_send,
+            environment="production" if IS_PRODUCTION else "development",
+        )
+        SENTRY_ENABLED = True
+    except Exception as e:  # bad DSN / missing package: app must still run
+        print(f"WARNING: Sentry disabled ({e}).", file=sys.stderr)
+
 
 @app.after_request
 def _security_headers(resp):
@@ -707,14 +798,18 @@ def _security_headers(resp):
             "max-age=31536000; includeSubDomains")
     google = " https://accounts.google.com" if GOOGLE_LOGIN_ENABLED else ""
     gimg = " https://*.googleusercontent.com" if GOOGLE_LOGIN_ENABLED else ""
+    # PostHog analytics hosts, only when a key is configured.
+    ph_script = f" {POSTHOG_ASSETS_HOST}" if POSTHOG_KEY else ""
+    ph_connect = (f" {POSTHOG_HOST} {POSTHOG_ASSETS_HOST}"
+                  if POSTHOG_KEY else "")
     resp.headers.setdefault(
         "Content-Security-Policy",
         "default-src 'self'; "
-        f"script-src 'self'{google}; "
+        f"script-src 'self'{google}{ph_script}; "
         f"style-src 'self' 'unsafe-inline'{google}; "
         f"img-src 'self' data:{gimg}; "
         f"frame-src{google or chr(32) + chr(39) + 'none' + chr(39)}; "
-        f"connect-src 'self'{google}; "
+        f"connect-src 'self'{google}{ph_connect}; "
         "base-uri 'self'; form-action 'self'; frame-ancestors 'self'; "
         "object-src 'none'")
     if request.path.startswith("/api/"):
@@ -747,8 +842,23 @@ def _global_rate_limits():
 @app.errorhandler(413)
 @app.errorhandler(500)
 def _json_errors(err):
+    code = getattr(err, "code", 500) or 500
+    if code >= 500:
+        # Admin alert (dedupe 30 min per problem+endpoint). Detail goes
+        # to the founder's inbox only; the user response stays generic.
+        orig = getattr(err, "original_exception", None) or err
+        is_db = isinstance(orig, sqlite3.Error) or \
+            type(orig).__module__.startswith("psycopg")
+        where = f"{request.method} {request.path}"
+        try:
+            _alert_admin(
+                f"{'database_error' if is_db else 'server_error'}:{where}",
+                "Database error" if is_db else "Server error (500)",
+                f"{type(orig).__name__}: {orig}",
+                where)
+        except Exception:
+            pass  # alerting must never break the error response
     if request.path.startswith("/api/"):
-        code = getattr(err, "code", 500) or 500
         return jsonify({"error": msg("bad_request" if code < 500 else "server_error")}), code
     return err
 
@@ -990,8 +1100,13 @@ def _translate_pg(sql):
     ignore = "INSERT OR IGNORE INTO" in sql
     sql = sql.replace("INSERT OR IGNORE INTO", "INSERT INTO")
     sql = sql.replace(" LIKE ", " ILIKE ")
-    sql = sql.replace("date(datetime(ts, '+5 hours', '30 minutes'))",
-                      "date((ts::timestamp) + interval '5 hours 30 minutes')::text")
+    # IST calendar date of a UTC ts, bare (ts) or table-aliased (a.ts -
+    # the daily leaderboard). The aliased spelling used to slip through
+    # untranslated and 500 on Postgres: datetime() does not exist there.
+    sql = re.sub(
+        r"date\(datetime\(((?:\w+\.)?ts), '\+5 hours', '30 minutes'\)\)",
+        r"date((\1::timestamp) + interval '5 hours 30 minutes')::text",
+        sql)
     sql = sql.replace("%", "%%").replace("?", "%s")
     if ignore:
         sql = sql.rstrip().rstrip(";") + " ON CONFLICT DO NOTHING"
@@ -1453,9 +1568,13 @@ def usage_today(db, user_id, kind):
 
 
 def bump_usage(db, user_id, kind):
+    # RHS must be table-qualified: bare `count` is ambiguous on Postgres
+    # in ON CONFLICT DO UPDATE (target row vs excluded row) and 500s
+    # every test start in production; SQLite accepts both spellings.
     db.execute(
         """INSERT INTO usage_counters(user_id, date, kind, count) VALUES (?, ?, ?, 1)
-           ON CONFLICT(user_id, date, kind) DO UPDATE SET count = count + 1""",
+           ON CONFLICT(user_id, date, kind) DO UPDATE
+             SET count = usage_counters.count + 1""",
         (user_id, today_str(), kind))
 
 
@@ -1506,14 +1625,19 @@ OTP_TTL_MINUTES = 10
 OTP_MAX_ATTEMPTS = 5
 
 
+def _resend_api_key():
+    return os.environ.get("RESEND_API_KEY", "").strip()
+
+
 def _brevo_api_key():
     return os.environ.get("BREVO_API_KEY", "").strip()
 
 
 def _email_configured():
-    """Email can be sent: Brevo HTTPS API (preferred - Render free
-    blocks outbound SMTP ports) or plain SMTP fallback."""
-    return bool(_brevo_api_key()
+    """Email can be sent: Resend HTTPS API (first choice), Brevo HTTPS
+    API, or plain SMTP fallback. HTTPS APIs are preferred because
+    Render free blocks outbound SMTP ports."""
+    return bool(_resend_api_key() or _brevo_api_key()
                 or os.environ.get("SMTP_HOST", "").strip())
 
 
@@ -1522,11 +1646,71 @@ _smtp_configured = _email_configured
 
 
 def _sender_email():
-    sender = os.environ.get("SMTP_FROM", "").strip() or "no-reply@pyqverse.app"
+    sender = (os.environ.get("EMAIL_FROM", "").strip()
+              or os.environ.get("SMTP_FROM", "").strip()
+              or "no-reply@pyqverse.app")
     if "<" in sender and ">" in sender:
         sender = sender[sender.index("<") + 1:sender.index(">")].strip() \
             or "no-reply@pyqverse.app"
     return sender
+
+
+def _email_html_shell(body_html):
+    """Light PYQVerse branding around welcome/reset email bodies.
+    OTP email stays deliberately plain (deliverability)."""
+    return (
+        '<div style="font-family:Arial,Helvetica,sans-serif;'
+        'max-width:520px;margin:0 auto;color:#1c2b26">'
+        '<div style="background:#0b7a5c;color:#ffffff;'
+        'padding:14px 20px;border-radius:10px 10px 0 0;'
+        'font-size:20px;font-weight:bold">PYQVerse</div>'
+        '<div style="border:1px solid #dce6e1;border-top:none;'
+        'border-radius:0 0 10px 10px;padding:20px;line-height:1.55">'
+        f"{body_html}"
+        '<p style="color:#6b7d76;font-size:12px;margin-top:24px">'
+        "PYQVerse — previous-year questions for 65 Indian exams, "
+        "free for early users.</p>"
+        "</div></div>")
+
+
+def _send_email_resend(api_key, email, subject, text, html=None):
+    """POST https://api.resend.com/emails (HTTPS, works where SMTP
+    ports are blocked). Raises with a clear log line on failure.
+    Sender comes from EMAIL_FROM; until a domain is verified in
+    Resend, use onboarding@resend.dev (delivers only to the Resend
+    account owner's own inbox). See FREE-SERVICES-SETUP.md."""
+    payload = {
+        "from": f"PYQVerse <{_sender_email()}>",
+        "to": [email],
+        "subject": subject,
+        "text": text,
+    }
+    if html:
+        payload["html"] = html
+    # Env override exists only so tests can point at a mock server.
+    url = (os.environ.get("RESEND_API_URL", "").strip()
+           or "https://api.resend.com/emails")
+    req = urllib.request.Request(
+        url, data=json.dumps(payload).encode("utf-8"), method="POST",
+        headers={"Authorization": f"Bearer {api_key}",
+                 "accept": "application/json",
+                 "content-type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            body = resp.read().decode("utf-8", "replace")
+            if resp.status not in (200, 201):
+                raise RuntimeError(
+                    f"Resend API HTTP {resp.status}: {body[:300]}")
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", "replace")
+        app.logger.error("Resend API email to %s failed: HTTP %s %s",
+                         email, e.code, body[:300])
+        raise RuntimeError(f"Resend API HTTP {e.code}: {body[:300]}") from e
+    except Exception as e:
+        app.logger.error("Resend API email to %s failed: %s", email, e)
+        raise
+    app.logger.info("Resend API email sent to %s (%s)", email, subject)
+    return True
 
 
 def _send_email_brevo(api_key, email, subject, text, html=None):
@@ -1566,11 +1750,15 @@ def _send_email_brevo(api_key, email, subject, text, html=None):
 
 
 def _send_email(email, subject, text, html=None):
-    """Send email: Brevo HTTPS API when BREVO_API_KEY is set, else
-    SMTP env vars. Returns True when sent, False when no email
-    service is configured at all. Raises on a configured-but-failing
-    service so callers can answer honestly instead of faking success.
-    OTP, welcome and reset emails all go through here."""
+    """Send email: Resend HTTPS API when RESEND_API_KEY is set, else
+    Brevo HTTPS API, else SMTP env vars. Returns True when sent,
+    False when no email service is configured at all. Raises on a
+    configured-but-failing service so callers can answer honestly
+    instead of faking success. OTP, welcome and reset emails all go
+    through here."""
+    api_key = _resend_api_key()
+    if api_key:
+        return _send_email_resend(api_key, email, subject, text, html)
     api_key = _brevo_api_key()
     if api_key:
         return _send_email_brevo(api_key, email, subject, text, html)
@@ -1597,6 +1785,94 @@ def _send_email(email, subject, text, html=None):
         app.logger.error("SMTP email to %s failed: %s", email, e)
         raise
     return True
+
+
+# --------------------------------------------------------------------------
+# Admin alert email: server-side problems (500s, database errors, OTP
+# email failures, login-failure spikes) mail the founder immediately via
+# the same route as OTP email (Brevo HTTPS API, SMTP fallback). Same
+# problem alerts at most once per 30 minutes. Alerting must NEVER crash
+# or slow the request that hit the problem, and alert details are never
+# shown to users (responses stay generic).
+# --------------------------------------------------------------------------
+ALERT_DEDUPE_SECONDS = 30 * 60
+_ALERT_LAST = {}
+_ALERT_LOCK = threading.Lock()
+_LOGIN_FAILS = []  # timestamps of recent failed logins (spike detection)
+LOGIN_FAIL_SPIKE = 10        # failures...
+LOGIN_FAIL_WINDOW = 5 * 60   # ...within 5 minutes = spike
+_IST = timezone(timedelta(hours=5, minutes=30))
+
+
+def _alert_recipient():
+    return (os.environ.get("ADMIN_ALERT_EMAIL", "").strip()
+            or ADMIN_EMAIL or "akarshdpandey@gmail.com")
+
+
+def _alert_admin(kind, problem, detail="", endpoint=""):
+    """Queue an admin alert email for `kind` (dedupe key). Returns True
+    when an alert was queued/sent, False when deduped. Never raises."""
+    try:
+        now = time.time()
+        with _ALERT_LOCK:
+            if now - _ALERT_LAST.get(kind, 0) < ALERT_DEDUPE_SECONDS:
+                return False
+            _ALERT_LAST[kind] = now
+        when = datetime.now(_IST).strftime("%d %b %Y, %I:%M:%S %p IST")
+        subject = f"PYQVerse alert: {problem}"
+        text = (
+            "PYQVerse server problem detected.\n\n"
+            f"Problem: {problem}\n"
+            f"When: {when}\n"
+            f"Where: {endpoint or 'server (no specific endpoint)'}\n"
+            f"Detail: {str(detail)[:500] or '—'}\n\n"
+            "Same problem ka agla alert 30 minute baad hi aayega "
+            "(dedupe), taaki inbox flood na ho.\n"
+            "— PYQVerse automatic alert")
+        def _deliver():
+            try:
+                sent = _send_email(_alert_recipient(), subject, text)
+                if not sent:
+                    app.logger.warning(
+                        "admin alert not sent (no email service "
+                        "configured): %s", subject)
+            except Exception as e:  # alert failure: log only, never crash
+                app.logger.error("admin alert email failed (%s): %s",
+                                 subject, e)
+        if os.environ.get("PYQVERSE_ALERT_SYNC") == "1":
+            _deliver()  # tests: deterministic, still never raises
+        else:
+            threading.Thread(target=_deliver, daemon=True).start()
+        return True
+    except Exception as e:
+        try:
+            app.logger.error("admin alert failed to queue: %s", e)
+        except Exception:
+            pass
+        return False
+
+
+def _note_login_failure():
+    """Count a failed login; alert the admin on a failure spike
+    (possible credential stuffing / broken auth). No email/password
+    of the attempt is ever included in the alert."""
+    try:
+        now = time.time()
+        with _ALERT_LOCK:
+            _LOGIN_FAILS[:] = [t for t in _LOGIN_FAILS
+                               if now - t < LOGIN_FAIL_WINDOW]
+            _LOGIN_FAILS.append(now)
+            count = len(_LOGIN_FAILS)
+        if count >= LOGIN_FAIL_SPIKE:
+            _alert_admin(
+                "login_fail_spike",
+                "Login failure spike",
+                f"{count} failed login attempts in the last "
+                f"{LOGIN_FAIL_WINDOW // 60} minutes. Possible "
+                "credential-stuffing attack or auth breakage.",
+                "POST /api/login")
+    except Exception:
+        pass
 
 
 def _otp_hash(user_id, otp):
@@ -1687,9 +1963,8 @@ def _send_welcome_email(email, name, lang="en"):
                 "<p>Go to PYQVerse and log in from Sign in / Login "
                 "with your email and password.</p>"
                 "<p>If you did not create this account, you can ignore "
-                "this email.</p>"
-                "<p>PYQVerse</p>")
-    return _send_email(email, subject, text, html)
+                "this email.</p>")
+    return _send_email(email, subject, text, _email_html_shell(html))
 
 
 # Free math captcha (server-generated, one-time, 5-minute expiry).
@@ -1784,7 +2059,9 @@ def _issue_signup_otp(db, email, name, lang="en"):
     db.commit()
     try:
         sent = _send_otp_email(email, otp, name, lang)
-    except Exception:
+    except Exception as e:
+        _alert_admin("otp_email_failed", "OTP email failed to send",
+                     f"{type(e).__name__}: {e}", "POST /api/register (signup OTP)")
         db.execute("DELETE FROM pending_signups WHERE email=?", (email,))
         db.commit()
         return ({"error": msg("otp_email_failed", lang)}, 502)
@@ -1847,7 +2124,9 @@ def _issue_otp(db, user, purpose, lang=None):
     try:
         sent = _send_otp_email(user["email"], otp,
                                user.get("name"), lang)
-    except Exception:
+    except Exception as e:
+        _alert_admin("otp_email_failed", "OTP email failed to send",
+                     f"{type(e).__name__}: {e}", "login OTP")
         # Configured SMTP failed: invalidate the OTP, answer honestly.
         db.execute("UPDATE login_otps SET used=1 WHERE user_id=? AND used=0",
                    (user["id"],))
@@ -2073,6 +2352,7 @@ def login():
         return too_many()
     user = _check_credentials(email, password)
     if not user:
+        _note_login_failure()  # admin alert on a failure spike
         return jsonify({"error": msg("invalid_credentials")}), 401
     lang = remember_lang(resolve_lang(data, user=user))
     if _strong_lang(data) and _strong_lang(data) != norm_lang(user.get("lang")):
@@ -4090,7 +4370,7 @@ def flashcards():
         decks[key] = decks.get(key, 0) + 1
     return jsonify({"cards": out, "count": len(out),
                     "total": len(load_flashcards()),
-                    "matching": total_matching,
+                    "matching": len(out),
                     "capped": cap is not None and total_matching > cap,
                     "subjects": [{"exam": e, "subject": s} for e, s in subjects],
                     "decks": [{"exam": e, "subject": s, "topic": t, "cards": n}
@@ -4135,13 +4415,23 @@ def notes():
             [n.get("title", ""), n.get("topic", ""), n.get("subject", "")]
             + n.get("points", [])).lower()]
     exams = sorted({n["exam"] for n in load_notes()})
-    matching = len(load_notes())
-    if cap is not None:
-        matching = len(load_notes())
+    # Subjects for the subject filter: scoped to the chosen exam so the
+    # dropdown never offers a subject with zero notes for that exam.
+    subjects = sorted({n["subject"] for n in load_notes()
+                       if not exam or n["exam"] == exam})
+    # True match count across the full bank (before any preview cap), so
+    # the capped notice and "X of Y" line stay honest when filtering.
+    matching = len([n for n in load_notes()
+                    if (not exam or n["exam"] == exam)
+                    and (not subject or n["subject"] == subject)
+                    and (not q or q in " ".join(
+                        [n.get("title", ""), n.get("topic", ""),
+                         n.get("subject", "")]
+                        + n.get("points", [])).lower())])
     return jsonify({"notes": items, "count": len(items),
                     "total": len(load_notes()), "matching": matching,
-                    "capped": cap is not None and matching > cap,
-                    "exams": exams})
+                    "capped": cap is not None and matching > len(items),
+                    "exams": exams, "subjects": subjects})
 
 
 @app.get("/api/papers")
@@ -4493,9 +4783,8 @@ def _send_reset_email(email, link, lang="en"):
                 f'password:<br><a href="{html_escape(link)}">'
                 f"{html_escape(link)}</a></p>"
                 "<p>If this wasn't you, ignore this email \u2014 your "
-                "password stays unchanged.</p>"
-                "<p>PYQVerse</p>")
-    return _send_email(email, subject, text, html)
+                "password stays unchanged.</p>")
+    return _send_email(email, subject, text, _email_html_shell(html))
 
 
 @app.post("/api/forgot-password")
@@ -4510,7 +4799,7 @@ def forgot_password():
         # H2: never build a reset link from the Host header. Without a
         # configured base URL the endpoint is unavailable for everyone
         # (same answer whether or not the account exists).
-        return jsonify({"error": msg("email_service_unavailable")}), 503
+        return jsonify({"error": msg("reset_not_configured_detail")}), 503
     db = get_db()
     row = db.execute("SELECT * FROM users WHERE email=?", (email,)).fetchone()
     # Requested language wins; otherwise the stored user language.
@@ -4595,9 +4884,78 @@ def reset_password():
 # --------------------------------------------------------------------------
 # Frontend (static SPA)
 # --------------------------------------------------------------------------
+@app.get("/health")
+def health():
+    """UptimeRobot ping target: fast, no auth, real DB check.
+    200 {"status":"ok","db":"ok"} when healthy, 503 otherwise.
+    Also keeps the Render free instance awake. No user data here."""
+    try:
+        get_db().execute("SELECT 1").fetchone()
+        db_status, code = "ok", 200
+    except Exception as e:
+        app.logger.error("health check DB failed: %s", e)
+        db_status, code = "error", 503
+    resp = jsonify({"status": "ok" if code == 200 else "error",
+                    "db": db_status})
+    resp.headers["Cache-Control"] = "no-store"
+    return resp, code
+
+
+_index_html_cache = {}
+
+
+def _index_html():
+    """index.html with the PostHog snippet injected when POSTHOG_KEY
+    is set; byte-identical to the static file when it is not.
+    Analytics is anonymous: no identify(), no email/name in events,
+    autocapture and session recording off (see track() in app.js)."""
+    if "html" not in _index_html_cache:
+        with open(os.path.join(BASE_DIR, "static", "index.html"),
+                  encoding="utf-8") as f:
+            html = f.read()
+        if POSTHOG_KEY:
+            snippet = (
+                "<script>!function(t,e){var o,n,p,r;e.__SV||"
+                "(window.posthog=e,e._i=[],e.init=function(i,s,a){"
+                "function g(t,e){var o=e.split('.');2==o.length&&"
+                "(t=t[o[0]],e=o[1]),t[e]=function(){t.push("
+                "[e].concat(Array.prototype.slice.call(arguments,0)))}}"
+                "(p=t.createElement('script')).type='text/javascript',"
+                "p.async=!0,p.src=s.api_host.replace('.i.posthog.com',"
+                "'-assets.i.posthog.com')+'/static/array.js',"
+                "(r=t.getElementsByTagName('script')[0]).parentNode."
+                "insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:"
+                "a='posthog',u.people=u.people||[],u.toString=function(t)"
+                "{var e='posthog';return'posthog'!==a&&(e+='.'+a),"
+                "t||(e+=' (stub)'),e},u.people.toString=function(){"
+                "return u.toString(1)+'.people (stub)'},o='init capture "
+                "register register_once unregister get_distinct_id "
+                "get_session_id get_property getFeatureFlag "
+                "getFeatureFlagPayload isFeatureEnabled "
+                "reloadFeatureFlags onFeatureFlags onSessionId "
+                "startSessionRecording stopSessionRecording opt_in_capturing "
+                "has_opted_in_capturing has_opted_out_capturing "
+                "opt_out_capturing reset set_config'.split(' '),"
+                "n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},"
+                "e.__SV=1)}(document,window.posthog||[]);"
+                f"posthog.init('{POSTHOG_KEY}',{{api_host:'{POSTHOG_HOST}',"
+                "autocapture:false,capture_pageview:false,"
+                "disable_session_recording:true,"
+                "person_profiles:'identified_only',"
+                "persistence:'localStorage'}});</script>")
+            html = html.replace("</head>", snippet + "</head>", 1)
+        _index_html_cache["html"] = html
+    return _index_html_cache["html"]
+
+
+def _index_response():
+    from flask import Response
+    return Response(_index_html(), mimetype="text/html")
+
+
 @app.get("/")
 def index():
-    return send_from_directory(os.path.join(BASE_DIR, "static"), "index.html")
+    return _index_response()
 
 
 @app.get("/static/<path:name>")
@@ -4671,7 +5029,7 @@ def privacy_page():
 def not_found(_err):
     if request.path.startswith("/api/") or "." in request.path.rsplit("/", 1)[-1]:
         return jsonify({"error": msg("not_found")}), 404
-    return send_from_directory(os.path.join(BASE_DIR, "static"), "index.html")
+    return _index_response()
 
 
 init_db()

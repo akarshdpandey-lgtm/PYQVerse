@@ -45,8 +45,14 @@ services:
       # SMTP_HOST=smtp.gmail.com SMTP_PORT=587 SMTP_USER=<gmail>
       # SMTP_PASS=<app password> SMTP_FROM=PYQVerse <gmail>.
       # Or Resend/Brevo free SMTP with their host/user/pass.
-      # Preferred email route: Brevo HTTPS API (Render free blocks
-      # outbound SMTP ports). Set BREVO_API_KEY + SMTP_FROM sender.
+      # Preferred email route: Resend HTTPS API (Render free blocks
+      # outbound SMTP ports). Set RESEND_API_KEY + EMAIL_FROM sender.
+      # Brevo HTTPS API / plain SMTP remain as fallbacks.
+      # See FREE-SERVICES-SETUP.md.
+      - key: RESEND_API_KEY
+        sync: false
+      - key: EMAIL_FROM
+        sync: false
       - key: BREVO_API_KEY
         sync: false
       - key: SMTP_HOST
@@ -77,5 +83,15 @@ services:
       - key: UPI_NAME
         value: PYQVerse
       - key: ADMIN_EMAIL
+        sync: false
+      # Free services (FREE-SERVICES-SETUP.md), all optional: the app
+      # runs normally without them. Sentry = error alerts (DSN),
+      # PostHog = anonymous analytics (project key; POSTHOG_HOST only
+      # for the EU cloud). UptimeRobot needs no key: it pings /health.
+      - key: SENTRY_DSN
+        sync: false
+      - key: POSTHOG_KEY
+        sync: false
+      - key: POSTHOG_HOST
         sync: false
 

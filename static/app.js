@@ -63,6 +63,13 @@ const I18N_HI = {
   "Dark mode": "डार्क मोड", "Switch to light mode": "लाइट मोड पर जाएँ",
   "Switch to dark mode": "डार्क मोड पर जाएँ",
   "PYQVerse home": "PYQVerse होम", "Primary": "मुख्य",
+  "Your Profile": "आपकी प्रोफ़ाइल", "Your account": "आपका खाता",
+  "Your profile": "आपकी प्रोफ़ाइल", "Change password": "पासवर्ड बदलें",
+  "Current password": "वर्तमान पासवर्ड", "New password": "नया पासवर्ड",
+  "Confirm new password": "नया पासवर्ड फिर से लिखें",
+  "See my stats": "मेरे आंकड़े देखें",
+  "Email verified ✓": "ईमेल सत्यापित ✓",
+  "Full access — free": "पूरा एक्सेस — मुफ़्त",
   "Mobile": "मोबाइल", "More sections": "और सेक्शन",
   "Loading PYQVerse…": "PYQVerse लोड हो रहा है…",
   "PYQVerse — Previous-Year Questions for 65 Indian Exams | GATE · JEE · NEET · UPSC · SSC":
@@ -452,6 +459,14 @@ const I18N_HI = {
   "Tap to flip back": "वापस पलटने के लिए दबाएँ",
   "Shuffle deck": "डेक फेरबदल करें", "✓ I know this": "✓ मुझे यह आता है",
   "Still learning": "अभी सीख रहे हैं",
+  "Know": "आता है", "Don't know": "नहीं आता", "known": "ज्ञात",
+  "Deck progress": "डेक की प्रगति",
+  "Previous card": "पिछला कार्ड", "Next card": "अगला कार्ड",
+  "Filter by exam": "परीक्षा के अनुसार छाँटें",
+  "Filter by subject": "विषय के अनुसार छाँटें",
+  "Space to flip · arrow keys to move":
+    "पलटने के लिए स्पेस दबाएँ · आगे-पीछे जाने के लिए तीर कुंजियाँ दबाएँ",
+  "Swipe or tap the card": "कार्ड खिसकाएँ या दबाएँ",
   "to track which formulas you know.":
     "यह जानने के लिए कि आपको कौन-से सूत्र आते हैं।",
   "No cards in this deck yet": "इस डेक में अभी कोई कार्ड नहीं",
@@ -799,6 +814,7 @@ const I18N_PATTERNS = [
       "। सामने का भाग पढ़ें, सूत्र याद करें, जाँचने के लिए पलटें।"],
   [/^Showing (\d+) of (\d+) cards in this deck\.$/,
     "इस डेक के $2 कार्डों में से $1 दिखाए जा रहे हैं।"],
+  [/^Card (\d+) of (\d+)$/, "कार्ड $1 / $2"],
   [/^(\d+) correct · (\d+) wrong · (\d+) attempted$/,
     "$1 सही · $2 ग़लत · $3 प्रयास किए"],
   [/^(\d+)\/(\d+) correct · (\d+)% accuracy$/,
@@ -1020,6 +1036,16 @@ function toast(msg) {
   clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("show"), 2600);
 }
 
+/* PostHog analytics (optional): the snippet is injected by the server
+   only when POSTHOG_KEY is set, so window.posthog is usually absent
+   and track() is a no-op. Privacy: anonymous ids only - never send
+   email, name, or anything typed by the user in event properties. */
+function track(event, props) {
+  try {
+    if (window.posthog && posthog.capture) posthog.capture(event, props || {});
+  } catch (e) { /* analytics must never break the app */ }
+}
+
 async function api(path, opts) {
   opts = opts || {};
   const headers = Object.assign({ "Content-Type": "application/json" }, opts.headers || {});
@@ -1175,8 +1201,8 @@ function renderChrome() {
     const firstName = (USER.name || USER.email).split(" ")[0];
     const initial = (USER.name || USER.email).trim().charAt(0).toUpperCase();
     $userbox.innerHTML =
-      `<span class="avatar" title="${esc(USER.email)}">${esc(initial)}</span>` +
-      `<span class="who" data-no-i18n>${esc(firstName)}</span>` +
+      `<a href="#/profile" class="avatar" title="Your profile" aria-label="Your profile">${esc(initial)}</a>` +
+      `<a href="#/profile" class="who" data-no-i18n title="Your profile">${esc(firstName)}</a>` +
       langToggleHtml() + themeBtnHtml() +
       `<button class="btn secondary small" id="logoutBtn">Log out</button>`;
     wireTheme();
@@ -1999,6 +2025,8 @@ async function submitMock(auto) {
   try {
     const r = await api("/api/mock/submit", { method: "POST",
       body: JSON.stringify(Object.assign({ items }, meta)) });
+    track("mock_submitted", { kind: meta.kind, total: r.total,
+                              score_pct: r.total ? Math.round(100 * r.score / r.total) : 0 });
     MOCK = null;
     const pct = r.total ? Math.round(100 * r.score / r.total) : 0;
     slot.innerHTML = `<div class="card score-hero">
@@ -2181,6 +2209,8 @@ async function viewChapterPractice(topicId) {
   try { data = await api(`/api/chapters/${topicId}/questions`); }
   catch (e) { $app.innerHTML = `<p class="err">${esc(e.message)}</p>`; return; }
   CHP = { qs: data.questions, idx: 0, done: 0, correct: 0, meta: data.chapter };
+  track("exam_practice_start", { exam: data.chapter.exam,
+                                 subject: data.chapter.subject });
   // Start at the first unattempted question when logged in.
   const first = CHP.qs.findIndex(q => !q.attempted);
   if (first > 0) CHP.idx = first;
@@ -2265,6 +2295,7 @@ async function viewDaily() {
   if (!USER) { needLogin("Daily challenge", "A fresh 10-question challenge every day, a goal you set, and a streak to protect."); return; }
   $app.innerHTML = `<h1>Daily Challenge</h1><div class="skel"></div>`;
   const [d, exams] = await Promise.all([api("/api/daily"), loadExams()]);
+  if (!d.challenge.completed) track("daily_challenge_start");
   const pct = Math.min(100, Math.round(100 * d.done_today / d.goal));
   const remaining = d.challenge.questions.filter(q => !d.challenge.attempted_ids.includes(q.id));
   let html = `<p class="eyebrow">${new Date().toLocaleDateString(currentLang === "hi" ? "hi-IN" : "en-IN", { weekday: "long", day: "numeric", month: "long" })}</p>
@@ -2427,7 +2458,33 @@ async function viewNotebookDetail(id) {
 }
 
 /* ---------------- Flashcards ---------------- */
-let FC = { cards: [], idx: 0, flipped: false, exam: "", subject: "" };
+/* Premium colour deck: every subject gets its own deterministic gradient
+   (stable string hash -> palette), so a subject always wears the same
+   colour in its filter chip, card front, progress bar and shuffle button.
+   Front = rich gradient with the question; back = tinted surface with the
+   answer, readable in light and dark mode. */
+const FC_PALETTE = [
+  ["#0e8a68", "#075c44"], /* emerald */
+  ["#d97706", "#92400e"], /* amber */
+  ["#e11d63", "#9f1239"], /* rose */
+  ["#0e7490", "#164e63"], /* deep teal */
+  ["#a21c5e", "#701a45"], /* berry */
+  ["#4d7c0f", "#365314"], /* olive */
+  ["#c2410c", "#7c2d12"], /* terracotta */
+  ["#0f766e", "#134e4a"], /* teal green */
+  ["#b91c1c", "#7f1d1d"], /* wine */
+  ["#a16207", "#713f12"], /* mustard gold */
+  ["#be185d", "#831843"], /* pink */
+  ["#15803d", "#14532d"], /* green */
+];
+function fcVars(subject) {
+  const s = String(subject || "");
+  let h = 0;
+  for (let i = 0; i < s.length; i++) h = ((h << 5) - h + s.charCodeAt(i)) | 0;
+  const pair = FC_PALETTE[Math.abs(h) % FC_PALETTE.length];
+  return `--fc-a:${pair[0]};--fc-b:${pair[1]}`;
+}
+let FC = { cards: [], idx: 0, flipped: false, exam: "", subject: "", prevPct: 0 };
 async function viewFlashcards() {
   $app.innerHTML = `<h1>Formula Flashcards</h1><div class="skel"></div>`;
   const exams = await loadExams();
@@ -2437,6 +2494,7 @@ async function viewFlashcards() {
   const r = await api("/api/flashcards?" + p.toString());
   FC.cards = r.cards;
   if (FC.idx >= FC.cards.length) FC.idx = 0;
+  FC.prevPct = 0;
   const subjects = FC.exam
     ? r.subjects.filter(s => s.exam === FC.exam).map(s => s.subject)
     : [...new Set(r.subjects.map(s => s.subject))].sort();
@@ -2445,22 +2503,40 @@ async function viewFlashcards() {
     <p class="muted">${r.total || r.count} topic flashcards in the bank · ${r.count} in this deck${USER ? ` · ${knownCount} marked known` : ""}.
     Read the front, recall the formula, flip to check.</p>
     ${r.capped ? `<div class="notice">Showing ${r.count} of ${r.matching} cards in this deck. <a href="#/register">Create a free account</a> to unlock every flashcard.</div>` : ""}
-    <div><div class="cat-row"><span class="cat-label">All</span><button class="chip ${!FC.exam ? "sel" : ""}" data-fcexam="">All exams</button></div>${examChipsHtml({
-      attr: "data-fcexam", value: e => e.code, selected: e => FC.exam === e.code,
-      isAvailable: e => r.subjects.some(s2 => s2.exam === e.code),
-      label: e => esc(e.code) })}</div>
-    <div style="margin:.4rem 0"><button class="chip ${!FC.subject ? "sel" : ""}" data-fcsubj="">All subjects</button>${subjects.map(s =>
-      `<button class="chip ${FC.subject === s ? "sel" : ""}" data-fcsubj="${esc(s)}">${esc(s)}</button>`).join("")}</div>
-    <div id="fcSlot"></div>`;
+    <div class="fc-layout">
+      <aside class="card fc-filters">
+        <h3 class="fc-filter-title">Filter by exam</h3>
+        <div><div class="cat-row"><span class="cat-label">All</span><button class="chip ${!FC.exam ? "sel" : ""}" data-fcexam="">All exams</button></div>${examChipsHtml({
+          attr: "data-fcexam", value: e => e.code, selected: e => FC.exam === e.code,
+          isAvailable: e => r.subjects.some(s2 => s2.exam === e.code),
+          label: e => esc(e.code) })}</div>
+        <h3 class="fc-filter-title">Filter by subject</h3>
+        <div class="fc-subject-row">
+          <button class="chip fc-chip ${!FC.subject ? "sel" : ""}" data-fcsubj=""
+            style="--fc-a:#0e8a68;--fc-b:#075c44"><span class="fc-dot"></span>All subjects</button>${subjects.map(s =>
+          `<button class="chip fc-chip ${FC.subject === s ? "sel" : ""}" data-fcsubj="${esc(s)}"
+            style="${fcVars(s)}"><span class="fc-dot"></span><span data-no-i18n>${esc(s)}</span></button>`).join("")}
+        </div>
+      </aside>
+      <section class="fc-deck"><div id="fcSlot"></div></section>
+    </div>`;
+  const refilter = async () => {
+    await viewFlashcards();
+    /* On mobile the deck sits above the filters; bring it back into view. */
+    if (window.innerWidth < 980) {
+      const slot = document.getElementById("fcSlot");
+      if (slot) slot.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  };
   document.querySelectorAll("[data-fcexam]").forEach(b => b.onclick = () => {
-    FC.exam = b.dataset.fcexam; FC.subject = ""; FC.idx = 0; viewFlashcards();
+    FC.exam = b.dataset.fcexam; FC.subject = ""; FC.idx = 0; refilter();
   });
   document.querySelectorAll("[data-fcsubj]").forEach(b => b.onclick = () => {
-    FC.subject = b.dataset.fcsubj; FC.idx = 0; viewFlashcards();
+    FC.subject = b.dataset.fcsubj; FC.idx = 0; refilter();
   });
   renderFlashcard();
 }
-function renderFlashcard() {
+function renderFlashcard(dir) {
   const slot = document.getElementById("fcSlot");
   if (!slot) return;
   if (!FC.cards.length) {
@@ -2470,59 +2546,164 @@ function renderFlashcard() {
   }
   const c = FC.cards[FC.idx];
   FC.flipped = false;
+  const total = FC.cards.length;
+  const pct = Math.round(((FC.idx + 1) / total) * 100);
+  const knownN = FC.cards.filter(x => x.known === true).length;
+  const learnN = FC.cards.filter(x => x.known === false).length;
+  const status = c.known === true
+    ? `<span class="fc-status is-known">✓ known</span>`
+    : c.known === false ? `<span class="fc-status">still learning</span>` : "";
+  const tags = `<span class="tag fc-tag">${esc(c.exam)}</span>
+    <span class="tag fc-tag">${esc(c.subject)}</span>${c.topic
+      ? `<span class="tag fc-tag">${esc(c.topic)}</span>` : ""}${status}`;
   slot.innerHTML = `
-    <p class="muted small" style="font-weight:650">Card ${FC.idx + 1} of ${FC.cards.length} ·
-      ${esc(c.exam)} · ${esc(c.subject)}${c.topic ? " · " + esc(c.topic) : ""}${c.known ? " · ✓ known" : c.known === false ? " · still learning" : ""}</p>
-    <div class="flashcard" id="fcCard" role="button" tabindex="0" aria-label="Flashcard, activate to flip">
+  <div class="fc-stage${dir ? " fc-in-" + dir : ""}" style="${fcVars(c.subject)}">
+    <div class="fc-meta">
+      <span class="fc-counter">Card ${FC.idx + 1} of ${total}</span>
+      ${(USER || knownN || learnN) ? `<span class="fc-score">
+        <span class="fc-score-know">✓ ${knownN} <span>known</span></span>
+        <span class="fc-score-learn">↻ ${learnN} <span>still learning</span></span>
+      </span>` : ""}
+    </div>
+    <div class="fc-progress" role="progressbar" aria-label="Deck progress"
+      aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${FC.idx + 1}">
+      <div id="fcProgressFill" style="width:${FC.prevPct}%"></div>
+    </div>
+    <div class="flashcard" id="fcCard" role="button" tabindex="0"
+      aria-label="Flashcard, activate to flip" aria-pressed="false">
       <div class="fc-inner">
-        <div class="fc-face fc-front"><span class="tag exam">${esc(c.title)}</span>
+        <div class="fc-face fc-front">
+          <div class="fc-face-top">${tags}</div>
+          <p class="fc-side-label">Question</p>
+          <span class="tag fc-title">${esc(c.title)}</span>
           <div class="fc-text">${esc(c.front)}</div>
-          <span class="muted small">Tap to flip</span></div>
-        <div class="fc-face fc-back"><span class="tag">${esc(c.title)}</span>
+          <span class="fc-hint"><span aria-hidden="true">↻</span> <span>Tap to flip</span></span>
+        </div>
+        <div class="fc-face fc-back">
+          <div class="fc-face-top">${tags}</div>
+          <p class="fc-side-label">Answer</p>
+          <span class="tag fc-title">${esc(c.title)}</span>
           <div class="fc-text back">${esc(c.back)}</div>
-          <span class="muted small">Tap to flip back</span></div>
+          <span class="fc-hint"><span aria-hidden="true">↻</span> <span>Tap to flip back</span></span>
+        </div>
       </div>
     </div>
-    <div class="qactions" style="justify-content:center">
-      <button class="btn secondary" id="fcPrev">← Prev</button>
-      <button class="btn secondary" id="fcShuffle">Shuffle deck</button>
-      <button class="btn secondary" id="fcNext">Next →</button>
+    <div class="fc-controls">
+      <button class="btn secondary fc-nav" id="fcPrev" aria-label="Previous card">← Prev</button>
+      <button class="btn fc-shuffle" id="fcShuffle">${ICONS.refresh}<span>Shuffle deck</span></button>
+      <button class="btn secondary fc-nav" id="fcNext" aria-label="Next card">Next →</button>
     </div>
-    ${USER ? `<div class="qactions" style="justify-content:center">
-      <button class="btn" id="fcKnow">✓ I know this</button>
-      <button class="btn ghost" id="fcLearn">Still learning</button></div>`
-    : `<p class="small muted" style="text-align:center"><a href="#/register">Create a free account</a> to track which formulas you know.</p>`}`;
+    <div class="fc-mark">
+      <button class="btn fc-know" id="fcKnow">✓ <span>Know</span></button>
+      <button class="btn fc-dont" id="fcLearn">✕ <span>Don't know</span></button>
+    </div>
+    ${USER ? "" : `<p class="small muted fc-guest-note"><a href="#/register">Create a free account</a> to track which formulas you know.</p>`}
+    <p class="fc-keys"><span>Swipe or tap the card</span><span class="fc-keys-kbd"> · <span>Space to flip · arrow keys to move</span></span></p>
+  </div>`;
+  FC.prevPct = pct;
+  requestAnimationFrame(() => {
+    const fill = document.getElementById("fcProgressFill");
+    if (fill) fill.style.width = pct + "%";
+  });
   const card = document.getElementById("fcCard");
-  const flip = () => { FC.flipped = !FC.flipped; card.classList.toggle("flipped", FC.flipped); };
-  card.onclick = flip;
-  card.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); flip(); } };
-  document.getElementById("fcPrev").onclick = () => {
-    FC.idx = (FC.idx - 1 + FC.cards.length) % FC.cards.length; renderFlashcard();
+  const flip = () => {
+    FC.flipped = !FC.flipped;
+    card.classList.toggle("flipped", FC.flipped);
+    card.setAttribute("aria-pressed", String(FC.flipped));
   };
-  document.getElementById("fcNext").onclick = () => {
-    FC.idx = (FC.idx + 1) % FC.cards.length; renderFlashcard();
+  const go = step => {
+    FC.idx = (FC.idx + step + FC.cards.length) % FC.cards.length;
+    renderFlashcard(step > 0 ? "next" : "prev");
   };
+  /* Tap flips; a horizontal swipe moves to the next / previous card,
+     with the card following the finger (vertical scroll stays native). */
+  let drag = null, suppressClick = false;
+  card.addEventListener("pointerdown", e => {
+    drag = { x: e.clientX, y: e.clientY, dx: 0 };
+    if (card.setPointerCapture) {
+      try { card.setPointerCapture(e.pointerId); } catch (err) { /* no-op */ }
+    }
+  });
+  card.addEventListener("pointermove", e => {
+    if (!drag) return;
+    const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+    if (Math.abs(dx) > 8 && Math.abs(dx) > Math.abs(dy)) {
+      drag.dx = dx;
+      card.classList.add("fc-dragging");
+      card.style.transform =
+        `translateX(${dx}px) rotate(${Math.max(-7, Math.min(7, dx / 26))}deg)`;
+    }
+  });
+  const endDrag = () => {
+    if (!drag) return;
+    const dx = drag.dx;
+    drag = null;
+    card.classList.remove("fc-dragging");
+    card.style.transform = "";
+    if (Math.abs(dx) > 64) {
+      suppressClick = true;
+      setTimeout(() => { suppressClick = false; }, 350);
+      go(dx < 0 ? 1 : -1);
+    }
+  };
+  card.addEventListener("pointerup", endDrag);
+  card.addEventListener("pointercancel", endDrag);
+  card.onclick = () => { if (!suppressClick) flip(); };
+  card.onkeydown = e => {
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); flip(); }
+  };
+  document.getElementById("fcPrev").onclick = () => go(-1);
+  document.getElementById("fcNext").onclick = () => go(1);
   document.getElementById("fcShuffle").onclick = () => {
     for (let i = FC.cards.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
       [FC.cards[i], FC.cards[j]] = [FC.cards[j], FC.cards[i]];
     }
-    FC.idx = 0; renderFlashcard(); toast("Deck shuffled.");
+    FC.idx = 0; FC.prevPct = 0; renderFlashcard("next"); toast("Deck shuffled.");
   };
-  if (USER) {
-    const mark = async known => {
+  const mark = async known => {
+    const knowBtn = document.getElementById("fcKnow");
+    const learnBtn = document.getElementById("fcLearn");
+    if (USER) {
+      knowBtn.disabled = true; learnBtn.disabled = true;
       try {
         await api("/api/flashcards/review", { method: "POST",
           body: JSON.stringify({ card_id: c.id, known }) });
-        c.known = known;
-        FC.idx = (FC.idx + 1) % FC.cards.length;
-        renderFlashcard();
-      } catch (e) { toast(e.message); }
-    };
-    document.getElementById("fcKnow").onclick = () => mark(true);
-    document.getElementById("fcLearn").onclick = () => mark(false);
-  }
+      } catch (e) {
+        knowBtn.disabled = false; learnBtn.disabled = false;
+        toast(e.message); return;
+      }
+    }
+    /* Guests mark in-session only; the note under the buttons says a
+       free account is what saves this tracking. */
+    c.known = known;
+    go(1);
+  };
+  document.getElementById("fcKnow").onclick = () => mark(true);
+  document.getElementById("fcLearn").onclick = () => mark(false);
 }
+/* Keyboard: space flips, ← / → move — only on the flashcards route and
+   never while typing or when a real button/link has focus (space keeps
+   activating that control, as it should). */
+document.addEventListener("keydown", e => {
+  if (!(location.hash || "").startsWith("#/flashcards")) return;
+  const card = document.getElementById("fcCard");
+  if (!card) return;
+  const t = e.target;
+  if (t && t.closest &&
+      t.closest("input,textarea,select,[contenteditable]")) return;
+  if (e.key === "ArrowRight") {
+    e.preventDefault();
+    const b = document.getElementById("fcNext"); if (b) b.click();
+  } else if (e.key === "ArrowLeft") {
+    e.preventDefault();
+    const b = document.getElementById("fcPrev"); if (b) b.click();
+  } else if (e.key === " ") {
+    if (t && t.closest && t.closest("button,a,#fcCard")) return;
+    e.preventDefault();
+    card.click();
+  }
+});
 
 /* ---------------- Mistake Analysis / Bookmarks ---------------- */
 function improvementChip(imp) {
@@ -2870,6 +3051,69 @@ async function viewStats() {
   $app.innerHTML = html;
 }
 
+/* ---------------- Profile ---------------- */
+async function viewProfile() {
+  if (!USER) { needLogin("Your profile"); return; }
+  $app.innerHTML = `<h1>Your Profile</h1><div class="skel"></div>`;
+  const s = await api("/api/stats").catch(() => null);
+  const initial = (USER.name || USER.email).trim().charAt(0).toUpperCase();
+  $app.innerHTML = `<p class="eyebrow">Your account</p><h1>Your Profile</h1>
+    <div class="card" style="display:flex;gap:1rem;align-items:center;flex-wrap:wrap">
+      <span class="avatar" style="width:56px;height:56px;font-size:1.5rem">${esc(initial)}</span>
+      <div style="flex:1;min-width:200px">
+        <h3 style="margin:0" data-no-i18n>${esc(USER.name || "Aspirant")}</h3>
+        <p class="muted" style="margin:.2rem 0" data-no-i18n>${esc(USER.email)}</p>
+        <span class="tag exam">${USER.email_verified ? "Email verified ✓" : "Email not verified"}</span>
+        <span class="tag">${earlyAccess() || USER.plan !== "free" ? "Full access — free" : "Free plan"}</span>
+        ${USER.leaderboard_opt_in && USER.display_name
+          ? `<span class="tag">Leaderboard: <span data-no-i18n>${esc(USER.display_name)}</span></span>` : ""}
+      </div>
+      <a class="btn secondary" href="#/stats">See my stats</a>
+    </div>
+    ${s ? `<div class="grid cols4" style="margin-top:1rem">
+      <div class="card"><div class="stat-num">${s.streak}</div><div class="stat-label">day streak</div></div>
+      <div class="card"><div class="stat-num">${s.attempts}</div><div class="stat-label">total attempts</div></div>
+      <div class="card"><div class="stat-num">${s.accuracy == null ? "—" : s.accuracy + "%"}</div><div class="stat-label">overall accuracy</div></div>
+      <div class="card"><div class="stat-num">${USER.daily_goal || 20}</div><div class="stat-label">daily goal (questions)</div></div>
+    </div>` : ""}
+    <div class="card" style="margin-top:1rem;max-width:520px">
+      <h3 style="margin-top:0">Change password</h3>
+      <label class="flabel" for="pfCur">Current password</label>
+      <input type="password" id="pfCur" autocomplete="current-password" placeholder="••••••••">
+      <label class="flabel" for="pfNew">New password</label>
+      <input type="password" id="pfNew" autocomplete="new-password" placeholder="8+ characters">
+      <label class="flabel" for="pfNew2">Confirm new password</label>
+      <input type="password" id="pfNew2" autocomplete="new-password" placeholder="••••••••">
+      <div id="pfMsg" style="margin:.6rem 0"></div>
+      <button class="btn" id="pfBtn">Change password</button>
+      <p class="small muted" style="margin:.7rem 0 0">Forgot your current password?
+      <a href="#/forgot">Reset it by email</a> instead.</p>
+    </div>`;
+  document.getElementById("pfBtn").onclick = async () => {
+    const msg = document.getElementById("pfMsg");
+    const cur = document.getElementById("pfCur").value;
+    const nw = document.getElementById("pfNew").value;
+    const nw2 = document.getElementById("pfNew2").value;
+    if (!cur || !nw) {
+      msg.innerHTML = `<div class="feedback no">Enter your current and new password.</div>`; return;
+    }
+    if (nw !== nw2) {
+      msg.innerHTML = `<div class="feedback no">New passwords do not match.</div>`; return;
+    }
+    try {
+      const r = await api("/api/change-password", { method: "POST",
+        body: JSON.stringify({ current_password: cur, new_password: nw }) });
+      if (r.token) { TOKEN = r.token; localStorage.setItem("pyqverse_token", TOKEN); }
+      if (r.user) USER = r.user;
+      msg.innerHTML = `<div class="feedback ok">Password changed. Use the new password next time you log in.</div>`;
+      ["pfCur", "pfNew", "pfNew2"].forEach(id => document.getElementById(id).value = "");
+      toast("Password changed ✓");
+    } catch (e) {
+      msg.innerHTML = `<div class="feedback no">${esc(e.message)}</div>`;
+    }
+  };
+}
+
 /* ---------------- Auth ----------------
    Signup: name + email -> email OTP verification -> password + confirm
    password (live match check) + math captcha -> account is created,
@@ -3177,6 +3421,7 @@ function viewRegister() {
           lang: currentLang,
           captcha_id: captchaId,
           captcha_answer: captchaAns.value.trim() }) });
+      track("signup_completed");
       AUTH_NOTICE = "Your account is created" +
         (nameEl.value.trim() ? ", " + nameEl.value.trim().split(" ")[0] : "") + "! " +
         (r.welcome_email_sent ? "A notification has been sent to your email. " : "") +
@@ -3335,9 +3580,10 @@ function viewForgot() {
     try {
       const r = await api("/api/forgot-password", { method: "POST",
         body: JSON.stringify({ email, lang: currentLang }) });
+      const devHash = r.dev_reset_link ? r.dev_reset_link.split("#")[1] : "";
       document.getElementById("fgMsg").innerHTML =
-        `<div class="feedback ok">${esc(r.detail)}${r.dev_reset_link
-          ? `<br><a href="${esc(r.dev_reset_link.split("/#")[1] ? "#/" + r.dev_reset_link.split("/#")[1] : "#/")}">Open reset link (dev)</a>` : ""}</div>`;
+        `<div class="feedback ok">${esc(r.detail)}${devHash
+          ? `<br><a href="#${esc(devHash)}">Open reset link (dev)</a>` : ""}</div>`;
       btn.textContent = "Send again";
     } catch (e) {
       document.getElementById("fgMsg").innerHTML = `<div class="feedback no">${esc(e.message)}</div>`;
@@ -3421,11 +3667,12 @@ function diagramHtml(q) {
     <figcaption><b>${esc(q.diagram.title)}</b>${q.diagram.caption ? " — " + esc(q.diagram.caption) : ""}</figcaption></figure>`;
 }
 
-let NOTES_STATE = { exam: "", q: "" };
+let NOTES_STATE = { exam: "", subject: "", q: "" };
 async function viewNotes() {
   $app.innerHTML = `<h1>Short Notes</h1><div class="skel"></div>`;
   const p = new URLSearchParams();
   if (NOTES_STATE.exam) p.set("exam", NOTES_STATE.exam);
+  if (NOTES_STATE.subject) p.set("subject", NOTES_STATE.subject);
   if (NOTES_STATE.q) p.set("q", NOTES_STATE.q);
   const r = await api("/api/notes?" + p.toString());
   $app.innerHTML = `<p class="eyebrow">Revise in minutes</p><h1>Short Notes</h1>
@@ -3435,6 +3682,9 @@ async function viewNotes() {
     <div class="toolbar"><div><label class="flabel">Exam</label>
       <select id="ntExam"><option value="">All exams</option>
       ${r.exams.map(e => `<option ${NOTES_STATE.exam === e ? "selected" : ""}>${esc(e)}</option>`).join("")}</select></div>
+      <div><label class="flabel">Subject</label>
+      <select id="ntSubject"><option value="">All subjects</option>
+      ${(r.subjects || []).map(s => `<option ${NOTES_STATE.subject === s ? "selected" : ""}>${esc(s)}</option>`).join("")}</select></div>
       <div><label class="flabel">Search topics</label>
       <input type="search" id="ntQ" placeholder="e.g. thermodynamics, polity…" value="${esc(NOTES_STATE.q)}"></div>
       <div class="shrink"><button class="btn" id="ntGo">Search</button></div></div>
@@ -3451,11 +3701,21 @@ async function viewNotes() {
     ${!NOTES_STATE.all && r.notes.length > 24 ? `<button class="btn secondary" id="ntMore">Show all ${r.notes.length} notes</button>` : ""}`;
   const ntMore = document.getElementById("ntMore");
   if (ntMore) ntMore.onclick = () => { NOTES_STATE.all = true; viewNotes(); };
-  document.getElementById("ntGo").onclick = () => {
+  const applyNotes = (resetSubject) => {
     NOTES_STATE.exam = document.getElementById("ntExam").value;
+    NOTES_STATE.subject = resetSubject ? ""
+      : document.getElementById("ntSubject").value;
     NOTES_STATE.q = document.getElementById("ntQ").value.trim();
+    NOTES_STATE.all = false;
     viewNotes();
   };
+  document.getElementById("ntGo").onclick = () => applyNotes(false);
+  /* Exam/subject apply immediately; changing exam clears the subject
+     (subject list is scoped to the exam, so the old one may not exist). */
+  document.getElementById("ntExam").onchange = () => applyNotes(true);
+  document.getElementById("ntSubject").onchange = () => applyNotes(false);
+  document.getElementById("ntQ").addEventListener("keydown",
+    e => { if (e.key === "Enter") applyNotes(false); });
   document.querySelectorAll("[data-print]").forEach(b => b.onclick = () => {
     const card = b.closest(".note-card");
     const w = window.open("", "_blank");
@@ -3600,7 +3860,7 @@ const ROUTES = {
   "/papers": viewPapers, "/planner": viewPlanner,
   "/notebooks": viewNotebooks, "/bookmarks": viewNotebooks,
   "/mistakes": viewMistakes, "/leaderboard": viewLeaderboard,
-  "/stats": viewStats,
+  "/stats": viewStats, "/profile": viewProfile,
   "/login": () => viewAuth("login"), "/register": () => viewAuth("register"),
   "/forgot": viewForgot,
 };
@@ -3617,7 +3877,8 @@ async function route_() {
   MOCK = null;
   renderChrome();
   const raw = location.hash.replace(/^#/, "") || "/";
-  const path = raw.split("?")[0];
+  const path = raw.split("?")[0].replace(/\/{2,}/g, "/");
+  track("page_view", { path });  // path only: query can hold reset tokens
   let view = ROUTES[path];
   const chapterMatch = path.match(/^\/chapter\/(\d+)$/);
   const notebookMatch = path.match(/^\/notebook\/(\d+)$/);

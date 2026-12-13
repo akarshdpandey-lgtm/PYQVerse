@@ -9,6 +9,9 @@ psycopg[binary]==3.3.10
 # generates icons with it, but there is no reason to ship the old version.
 Pillow==13.0.0
 qrcode==8.2
+# Sentry error monitoring (optional at runtime: only active when
+# SENTRY_DSN is set; see FREE-SERVICES-SETUP.md).
+sentry-sdk==3.1.0
 
 # Transitive dependencies, pinned so a broken/compromised upstream release
 # cannot ride into production on the next deploy (M14). Versions verified
@@ -21,3 +24,6 @@ click==8.5.0
 blinker==1.9.0
 psycopg-binary==3.3.10
 typing_extensions==4.16.0
+# sentry-sdk transitive deps, pinned like the rest.
+urllib3==2.8.0
+certifi==2026.11.20

@@ -45,6 +45,7 @@ lacks Flask, `app.py` re-executes itself inside `.venv`. The SQLite database
 .venv/bin/python tests/gating_categories_test.py  # solution gating + exam categories
 .venv/bin/python tests/competitor_features_test.py  # notes/papers/weightage/planner/diagrams
 .venv/bin/python tests/otp_login_test.py  # email OTP login (raw flow)
+.venv/bin/python tests/admin_alert_test.py  # admin alert email (500/DB/OTP-fail/login-spike, 30-min dedupe)
 node --check static/app.js           # frontend syntax
 ```
 
@@ -179,6 +180,14 @@ start: gunicorn). Two honest caveats:
     `SMTP_FROM=PYQVerse <verified sender>`. OTP, welcome and reset
     emails then go via `https://api.brevo.com/v3/smtp/email`; SMTP
     vars remain only as fallback when no API key is set.
+  - **Admin alert email:** server errors (500), database errors, OTP
+    email failures and login-failure spikes (10 fails / 5 min) mail
+    `akarshdpandey@gmail.com` immediately (override with
+    `ADMIN_ALERT_EMAIL`) via the same Brevo/SMTP route, subject
+    `PYQVerse alert: <problem>`, with IST time, endpoint and short
+    detail. Same problem alerts at most once per 30 minutes; alert
+    delivery failure only logs, never crashes the app, and users never
+    see alert details.
   Google Sign-In code exists but is hidden: `GOOGLE_LOGIN_ENABLED=0`
   (default). Set it to `1` plus `GOOGLE_CLIENT_ID` to bring it back.
 
