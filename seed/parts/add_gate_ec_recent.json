@@ -1,0 +1,3066 @@
+[
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "Consider the matrix A = [[2,3,4,5],[0,6,7,8],[0,0,alpha,beta],[0,0,0,gamma]]. For which combinations of alpha, beta and gamma is the rank of A at least three? (i) alpha = 0 and beta = gamma != 0. (ii) alpha = beta = gamma = 0. (iii) beta = gamma = 0 and alpha != 0. (iv) alpha = beta = gamma != 0.",
+    "options": [
+      "Only (i), (iii), and (iv)",
+      "Only (iv)",
+      "Only (ii)",
+      "Only (i) and (iii)"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "The first two rows are always independent, giving rank at least 2. In (i) the third row is nonzero while the fourth is its multiple, in (iii) the third row is nonzero and the fourth is zero, and in (iv) all diagonal entries are nonzero; each gives rank at least 3. In (ii) the last two rows vanish, so the rank is only 2.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra",
+    "year": 2023,
+    "type": "MCQ",
+    "question": "Let v1 = [1, 2, 0]^T and v2 = [2, 1, 3]^T be two vectors. The value of the coefficient alpha in the expression v1 = alpha*v2 + e, which minimizes the length of the error vector e, is",
+    "options": [
+      "7/2",
+      "-2/7",
+      "2/7",
+      "-7/2"
+    ],
+    "answer": 2,
+    "difficulty": 2,
+    "solution": "The error is shortest when e is perpendicular to v2, i.e. alpha is the projection coefficient. alpha = (v2^T v1)/(v2^T v2) = (2 + 2 + 0)/(4 + 1 + 9) = 4/14 = 2/7.",
+    "source": "GATE EC 2023"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra",
+    "year": 2022,
+    "type": "MCQ",
+    "question": "Consider a system of linear equations Ax = b, where A = [[1, -sqrt(2), 3], [-1, sqrt(2), -3]] and b = [1, 3]^T. This system of equations admits _________.",
+    "options": [
+      "a unique solution for x",
+      "infinitely many solutions for x",
+      "no solutions for x",
+      "exactly two solutions for x"
+    ],
+    "answer": 2,
+    "difficulty": 1,
+    "solution": "The second row of A is the negative of the first, so the left sides are negatives of each other. But the right sides 1 and 3 are not negatives, giving a contradiction. Hence the system is inconsistent and has no solution.",
+    "source": "GATE EC 2022"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra",
+    "year": 2020,
+    "type": "MCQ",
+    "question": "If v1, v2, ..., v6 are six vectors in R^4, which one of the following statements is FALSE?",
+    "options": [
+      "It is not necessary that these vectors span R^4.",
+      "These vectors are not linearly independent.",
+      "Any four of these vectors form a basis for R^4.",
+      "If {v1, v3, v5, v6} spans R^4, then it forms a basis for R^4."
+    ],
+    "answer": 2,
+    "difficulty": 1,
+    "solution": "Six vectors in R^4 must be dependent and need not span it, while four vectors spanning a 4-dimensional space form a basis. But an arbitrary four of them may be dependent, for example if two are equal, so they need not form a basis. That statement is false.",
+    "source": "GATE EC 2020"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra",
+    "year": 2023,
+    "type": "MCQ",
+    "question": "Let the sets of eigenvalues and eigenvectors of a matrix B be {lambda_k | 1 <= k <= n} and {v_k | 1 <= k <= n}, respectively. For any invertible matrix P, the sets of eigenvalues and eigenvectors of the matrix A, where B = P^(-1) A P, respectively, are",
+    "options": [
+      "{lambda_k det(A)} and {P v_k}",
+      "{lambda_k} and {v_k}",
+      "{lambda_k} and {P v_k}",
+      "{lambda_k} and {P^(-1) v_k}"
+    ],
+    "answer": 2,
+    "difficulty": 2,
+    "solution": "Similar matrices share the same eigenvalues, so A has eigenvalues lambda_k. Since A = P B P^(-1), A(P v_k) = P B v_k = lambda_k (P v_k), so the eigenvectors of A are P v_k.",
+    "source": "GATE EC 2023"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra",
+    "year": 2022,
+    "type": "MCQ",
+    "question": "Let alpha, beta be two non-zero real numbers and v1, v2 be two non-zero real vectors of size 3x1. Suppose v1 and v2 satisfy v1^T v2 = 0, v1^T v1 = 1 and v2^T v2 = 1. Let A be the 3x3 matrix given by A = alpha v1 v1^T + beta v2 v2^T. The eigenvalues of A are __________.",
+    "options": [
+      "0, alpha, beta",
+      "0, alpha + beta, alpha - beta",
+      "0, (alpha + beta)/2, sqrt(alpha beta)",
+      "0, 0, sqrt(alpha^2 + beta^2)"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "Applying A to v1 gives alpha v1 and applying it to v2 gives beta v2, using orthonormality. A third vector orthogonal to both is mapped to zero. Hence the eigenvalues are alpha, beta and 0.",
+    "source": "GATE EC 2022"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra",
+    "year": 2020,
+    "type": "MCQ",
+    "question": "Consider the system: x1 + 2x2 = b1; 2x1 + 4x2 = b2; 3x1 + 7x2 = b3; 3x1 + 9x2 = b4. Which one of the following conditions ensures that a solution exists?",
+    "options": [
+      "b2 = 2b1 and 6b1 - 3b3 + b4 = 0",
+      "b3 = 2b1 and 6b1 - 3b3 + b4 = 0",
+      "b2 = 2b1 and 3b1 - 6b3 + b4 = 0",
+      "b3 = 2b1 and 3b1 - 6b3 + b4 = 0"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "solution": "The second equation is twice the first on the left, so b2 = 2b1 is necessary. Writing b as a combination of the two columns and eliminating the coefficients from the remaining equations gives 6b1 - 3b3 + b4 = 0. Together these conditions are also sufficient.",
+    "source": "GATE EC 2020"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra",
+    "year": 2023,
+    "type": "MCQ",
+    "question": "Let x be an n x 1 real column vector with length l = sqrt(x^T x). The trace of the matrix P = x x^T is",
+    "options": [
+      "l^2",
+      "l^2/4",
+      "l",
+      "l^2/2"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "The diagonal entries of x x^T are the squares of the components of x. Their sum is x^T x = l^2, which is the trace.",
+    "source": "GATE EC 2023"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Probability and Statistics",
+    "year": 2026,
+    "type": "MCQ",
+    "question": "Let X, N, Y and Z be random variables. X and N are independent; X is uniform between -1 and 1; N is Normal with zero mean and unit variance; Y = X + N and Z = X^2 + N. Which pair gives E[XY] and E[XZ] (the correlations as defined in the paper)?",
+    "options": [
+      "1/3 and 0",
+      "1/3 and 1/9",
+      "1/3 and 1/3",
+      "1 and 0"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "For X uniform on (-1,1), E[X] = 0, E[X^2] = 1/3 and E[X^3] = 0. By independence E[XY] = E[X^2] = 1/3, while E[XZ] = E[X^3] = 0, the noise terms vanishing since E[N] = 0.",
+    "source": "GATE EC 2026"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Probability and Statistics",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "A pot contains two red balls and two blue balls. Two balls are drawn randomly without replacement. What is the probability that the two balls drawn have different colours?",
+    "options": [
+      "2/3",
+      "1/3",
+      "1/2",
+      "1"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "There are C(4,2) = 6 equally likely pairs. One red and one blue can be chosen in 2 x 2 = 4 ways. The probability is 4/6 = 2/3.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Probability and Statistics",
+    "year": 2021,
+    "type": "MCQ",
+    "question": "Two continuous random variables X and Y are related as Y = 2X + 3. Let sigma_X^2 and sigma_Y^2 denote the variances of X and Y. The variances are related as",
+    "options": [
+      "sigma_Y^2 = 2 sigma_X^2",
+      "sigma_Y^2 = 4 sigma_X^2",
+      "sigma_Y^2 = 5 sigma_X^2",
+      "sigma_Y^2 = 25 sigma_X^2"
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "solution": "Adding a constant does not change variance, and scaling by a multiplies variance by a^2. With a = 2, sigma_Y^2 = 4 sigma_X^2.",
+    "source": "GATE EC 2021"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Probability and Statistics",
+    "year": 2021,
+    "type": "MCQ",
+    "question": "A box contains three coins: I. a fair coin; II. a coin with heads on both faces; III. a coin with tails on both faces. A coin is picked randomly and tossed. From the two remaining coins, one is picked randomly and tossed. If the first toss is a head, the probability of a head in the second toss is",
+    "options": [
+      "2/5",
+      "1/3",
+      "1/2",
+      "2/3"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "solution": "Given a head first, Bayes' rule gives probability 1/3 it was the fair coin and 2/3 it was the double-headed coin. In the first case the second head probability is 1/2, in the second it is 1/4. Overall (1/3)(1/2) + (2/3)(1/4) = 1/3.",
+    "source": "GATE EC 2021"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Networks",
+    "topic": "Transient Analysis",
+    "year": 2026,
+    "type": "MCQ",
+    "question": "The relation between input current I and output voltage V of a circuit is C dV/dt = I(t) - m(t). The circuit is excited by I(t) = q delta(t), q a real constant, and V at t = 0^- is V0. Which is an equivalent representation?",
+    "options": [
+      "C dV/dt = -m(t), with initial voltage V0 + q/C",
+      "C dV/dt = -m(t), with initial voltage V0 + q/C + m(0^-)",
+      "C dV/dt = -m(t), with initial voltage V0 - q/C + m(0^-)",
+      "C dV/dt = -m(t), with initial voltage q/C"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "Integrating across t = 0, the impulse contributes q while the finite m(t) contributes nothing over zero width, so C times the voltage jump equals q. The voltage just after the impulse is V0 + q/C, and afterwards C dV/dt = -m(t).",
+    "source": "GATE EC 2026"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Networks",
+    "topic": "Resonance",
+    "year": 2023,
+    "type": "MCQ",
+    "question": "A series RLC circuit has a quality factor Q of 1000 at a center frequency of 10^6 rad/s. The possible values of R, L and C are",
+    "options": [
+      "R = 1 ohm, L = 1 microH and C = 1 microF",
+      "R = 0.1 ohm, L = 1 microH and C = 1 microF",
+      "R = 0.01 ohm, L = 1 microH and C = 1 microF",
+      "R = 0.001 ohm, L = 1 microH and C = 1 microF"
+    ],
+    "answer": 3,
+    "difficulty": 1,
+    "solution": "With L = C = 10^(-6) in SI units, omega0 = 1/sqrt(LC) = 10^6 rad/s as required. For series RLC, Q = omega0 L / R = 1/R, so Q = 1000 needs R = 0.001 ohm.",
+    "source": "GATE EC 2023"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Networks",
+    "topic": "Capacitor Current",
+    "year": 2022,
+    "type": "MCQ",
+    "question": "In a circuit there is a series connection of an ideal resistor and an ideal capacitor. The conduction current (in amperes) through the resistor is 2 sin(t + pi/2). The displacement current (in amperes) through the capacitor is _________.",
+    "options": [
+      "2 sin(t)",
+      "2 sin(t + pi)",
+      "2 sin(t + pi/2)",
+      "0"
+    ],
+    "answer": 2,
+    "difficulty": 1,
+    "solution": "In a series branch the same total current flows everywhere. The conduction current in the leads continues through the capacitor as displacement current, unchanged in magnitude and phase. So it is 2 sin(t + pi/2) A.",
+    "source": "GATE EC 2022"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Control Systems",
+    "topic": "Stability",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "Consider p(s) = s^5 + 7s^4 + 3s^3 - 33s^2 + 2s - 40. Let L, I, R be the numbers of roots with negative, zero and positive real parts. Which option is correct?",
+    "options": [
+      "L = 2, I = 2, R = 1",
+      "L = 3, I = 2, R = 0",
+      "L = 1, I = 2, R = 2",
+      "L = 0, I = 4, R = 1"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "solution": "The polynomial factors as (s^2 + 1)(s - 2)(s + 4)(s + 5). Its roots are +j, -j, 2, -4 and -5. Hence two roots are in the left half plane, two are imaginary and one is in the right half plane.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Control Systems",
+    "topic": "Frequency Response",
+    "year": 2024,
+    "type": "MCQ",
+    "question": "In the context of Bode magnitude plots, 40 dB/decade is the same as _______.",
+    "options": [
+      "12 dB/octave",
+      "6 dB/octave",
+      "20 dB/octave",
+      "10 dB/octave"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "One octave is log10(2) = 0.301 of a decade. A slope of 40 dB per decade therefore gives 40 x 0.301, about 12 dB per octave.",
+    "source": "GATE EC 2024"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Control Systems",
+    "topic": "State Space",
+    "year": 2026,
+    "type": "MCQ",
+    "question": "A system has x_dot = [[-4, -1.5],[4, 0]] x + [2, 0]^T u and y = [1.5, 0.625] x. With zero initial conditions, the transfer function Y(s)/U(s) is",
+    "options": [
+      "3s/(s^2 + 4s - 6)",
+      "(3s + 5)/(s^2 + 4s - 6)",
+      "(3s + 5)/(s^2 + 4s + 6)",
+      "3s/(s^2 + 4s + 6)"
+    ],
+    "answer": 2,
+    "difficulty": 2,
+    "solution": "Use Y/U = C (sI - A)^(-1) B. Here det(sI - A) = s(s + 4) + 6 = s^2 + 4s + 6, and (sI - A)^(-1) B = [2s, 8]^T/(s^2 + 4s + 6). Multiplying by C gives numerator 1.5(2s) + 0.625(8) = 3s + 5.",
+    "source": "GATE EC 2026"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Control Systems",
+    "topic": "Stability",
+    "year": 2024,
+    "type": "MCQ",
+    "question": "A unity negative feedback system has forward path gain G(s) = K/((s+1)(s+2)(s+3)). The impulse response of the closed-loop system decays faster than e^(-t) if _______.",
+    "options": [
+      "1 <= K <= 5",
+      "7 <= K <= 21",
+      "-4 <= K <= -1",
+      "-24 <= K <= -6"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "solution": "Faster decay than e^(-t) needs all closed-loop poles to have real part below -1. Substituting s = z - 1 in the characteristic equation gives z^3 + 3z^2 + 2z + K = 0, which Routh's test shows is stable for 0 < K < 6. Only the first range lies inside this interval.",
+    "source": "GATE EC 2024"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Control Systems",
+    "topic": "Frequency Response",
+    "year": 2023,
+    "type": "MCQ",
+    "question": "The open loop transfer function of a unity negative feedback system is G(s) = k/(s(1 + sT1)(1 + sT2)), where k, T1, T2 are positive constants. The phase cross-over frequency, in rad/s, is",
+    "options": [
+      "1/sqrt(T1 T2)",
+      "1/(T1 T2)",
+      "1/(T1 sqrt(T2))",
+      "1/(T2 sqrt(T1))"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "The phase is -90 degrees - arctan(omega T1) - arctan(omega T2). Setting it to -180 degrees makes the two arctangents sum to 90 degrees, so their tangents multiply to 1: omega^2 T1 T2 = 1. Hence omega = 1/sqrt(T1 T2).",
+    "source": "GATE EC 2023"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Control Systems",
+    "topic": "State Space",
+    "year": 2023,
+    "type": "MCQ",
+    "question": "The state equation of a second order system is x_dot(t) = A x(t). Suppose lambda1 and lambda2 are distinct eigenvalues of A with eigenvectors v1 and v2. For constants alpha1 and alpha2, the solution x(t) is",
+    "options": [
+      "alpha1 e^(lambda1 t) v1 + alpha2 e^(lambda2 t) v2",
+      "alpha1 e^(2 lambda1 t) v1 + alpha2 e^(2 lambda2 t) v2",
+      "alpha1 e^(3 lambda1 t) v1 + alpha2 e^(3 lambda2 t) v2",
+      "alpha1 e^(4 lambda1 t) v1 + alpha2 e^(4 lambda2 t) v2"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "Each eigenvector mode evolves as e^(lambda t) times the eigenvector, since differentiating gives lambda e^(lambda t) v = A(e^(lambda t) v). The general solution is a combination of the two modes with exponents lambda1 t and lambda2 t.",
+    "source": "GATE EC 2023"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Control Systems",
+    "topic": "Stability",
+    "year": 2022,
+    "type": "MCQ",
+    "question": "Consider an even polynomial p(s) = s^4 + 5s^2 + 4 + K, K an unknown real parameter. The complete range of K for which p(s) has all its roots on the imaginary axis is ________.",
+    "options": [
+      "-4 <= K <= 9/4",
+      "-3 <= K <= 9/2",
+      "-6 <= K <= 5/4",
+      "-5 <= K <= 0"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "solution": "Put w = s^2, giving w^2 + 5w + (4 + K) = 0. Roots on the imaginary axis need both w roots real and non-positive: the discriminant condition gives K <= 9/4, and a non-negative product 4 + K gives K >= -4.",
+    "source": "GATE EC 2022"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Control Systems",
+    "topic": "Root Locus",
+    "year": 2020,
+    "type": "MCQ",
+    "question": "The characteristic equation of a system is s^3 + 3s^2 + (K + 2)s + 3K = 0. In the root locus plot, as K varies from 0 to infinity, the break-away or break-in point(s) lie within",
+    "options": [
+      "(-1, 0)",
+      "(-2, -1)",
+      "(-3, -2)",
+      "(-infinity, -3)"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "solution": "Rewrite the equation as 1 + K(s + 3)/(s(s + 1)(s + 2)) = 0. Setting dK/ds = 0 gives candidate points near -0.47, -1.8 and -3.7, but only points on real-axis locus segments count. The segment (-1, 0) contains the valid break point near -0.47.",
+    "source": "GATE EC 2020"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Signals and Systems",
+    "topic": "Laplace Transform",
+    "year": 2026,
+    "type": "MCQ",
+    "question": "The Laplace transform of the signal x(t) = u(t-2) * (t u(t)) is given by which expression? (* denotes convolution)",
+    "options": [
+      "e^(-2s)/(s^2 (s-2))",
+      "e^(-2(s-2))/s^3",
+      "s e^(-2s)/(s-2)^2",
+      "e^(-2s)/s^3"
+    ],
+    "answer": 3,
+    "difficulty": 1,
+    "solution": "Convolution becomes multiplication in the Laplace domain. u(t-2) transforms to e^(-2s)/s and t u(t) to 1/s^2, so the product is e^(-2s)/s^3.",
+    "source": "GATE EC 2026"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Signals and Systems",
+    "topic": "Fourier Transform",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "Consider a continuous-time real-valued signal f(t) whose Fourier transform F(omega) = integral from -infinity to infinity of f(t) exp(-j omega t) dt exists. Which statement is always TRUE?",
+    "options": [
+      "|F(omega)| <= integral of |f(t)| dt over all t",
+      "|F(omega)| > integral of |f(t)| dt over all t",
+      "|F(omega)| <= integral of f(t) dt over all t",
+      "|F(omega)| >= integral of f(t) dt over all t"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "The modulus of an integral never exceeds the integral of the modulus. Since |exp(-j omega t)| = 1, |F(omega)| <= integral of |f(t)| dt for every omega.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Signals and Systems",
+    "topic": "Signal Energy",
+    "year": 2023,
+    "type": "MCQ",
+    "question": "Let m(t) be a strictly band-limited signal with bandwidth B and energy E. Assuming omega0 = 10B, the energy in the signal m(t) cos(omega0 t) is",
+    "options": [
+      "E/4",
+      "E/2",
+      "E",
+      "2E"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "Modulation creates two shifted copies of the spectrum, each scaled by 1/2, and they do not overlap since omega0 is far above B. Each copy carries E/4 of energy, so the total is E/2.",
+    "source": "GATE EC 2023"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Signals and Systems",
+    "topic": "Fourier Transform",
+    "year": 2022,
+    "type": "MCQ",
+    "question": "The Fourier transform X(j omega) of the signal x(t) = t/(1 + t^2)^2 is _________.",
+    "options": [
+      "(pi/(2j)) omega e^(-|omega|)",
+      "(pi/2) omega e^(-|omega|)",
+      "(pi/(2j)) e^(-|omega|)",
+      "(pi/2) e^(-|omega|)"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "solution": "Start from 1/(1+t^2) transforming to pi e^(-|omega|). Differentiating in time gives -2t/(1+t^2)^2 and multiplies the transform by j omega. Rearranging gives (pi/(2j)) omega e^(-|omega|).",
+    "source": "GATE EC 2022"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Signals and Systems",
+    "topic": "Fourier Series",
+    "year": 2026,
+    "type": "MCQ",
+    "question": "The continuous-time signal x(t) is real, periodic with period T, satisfies the Dirichlet conditions, has Fourier series x(t) = sum over n of a_n e^(j 2 pi n t/T), and satisfies x(t - T/2) = -x(t). For any integer m, which option is correct?",
+    "options": [
+      "a_(2m) = 0",
+      "a_(2m) = 1",
+      "a_(2m) = a_(2m+1)",
+      "a_(2m) = -1"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "Delaying by T/2 multiplies the n-th coefficient by (-1)^n. The condition x(t-T/2) = -x(t) then forces a_n = -a_n for even n, so all even harmonics vanish: a_(2m) = 0.",
+    "source": "GATE EC 2026"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Signals and Systems",
+    "topic": "Fourier Transform",
+    "year": 2023,
+    "type": "MCQ",
+    "question": "The Fourier transform X(omega) of x(t) = e^(-t^2) is (note: integral over all t of e^(-t^2) dt = sqrt(pi))",
+    "options": [
+      "sqrt(pi) e^(omega^2/2)",
+      "e^(-omega^2/4)/(2 sqrt(pi))",
+      "sqrt(pi) e^(-omega^2/4)",
+      "sqrt(pi) e^(-omega^2/2)"
+    ],
+    "answer": 2,
+    "difficulty": 2,
+    "solution": "Completing the square in -t^2 - j omega t gives -(t + j omega/2)^2 - omega^2/4. The remaining Gaussian integral equals sqrt(pi), so X(omega) = sqrt(pi) e^(-omega^2/4).",
+    "source": "GATE EC 2023"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Signals and Systems",
+    "topic": "Signal Energy",
+    "year": 2026,
+    "type": "MCQ",
+    "question": "A real signal x(t) is 0 for t < 0, 2 for 0 <= t < 1, and 0 for t >= 1. With E[x(t)] = integral of [x(t)]^2 dt over all t, the ratio E[x(t)] / E[3x(-3t+5)] is",
+    "options": [
+      "3",
+      "1",
+      "1/3",
+      "1/9"
+    ],
+    "answer": 2,
+    "difficulty": 2,
+    "solution": "x(t) has amplitude 2 for 1 second, so its energy is 4. The transformed signal has amplitude 6 and duration 1/3 second, giving energy 36/3 = 12. The ratio is 4/12 = 1/3.",
+    "source": "GATE EC 2026"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Signals and Systems",
+    "topic": "LTI Systems",
+    "year": 2023,
+    "type": "MCQ",
+    "question": "Let x(t) = 10 cos(10.5 W t) be passed through an LTI system with impulse response h(t) = pi ((sin(Wt))/(pi t))^2 cos(10 W t). The output is",
+    "options": [
+      "(15W/4) cos(10.5 W t)",
+      "(15W/2) cos(10.5 W t)",
+      "(15W/8) cos(10.5 W t)",
+      "(15W) cos(10.5 W t)"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "solution": "The frequency response is a triangular function centred at +/-10W; at omega = 10.5W its value is 3W/8. A sinusoid emerges scaled by the response at its frequency, so the output amplitude is 10 x 3W/8 = 15W/4, with no phase shift.",
+    "source": "GATE EC 2023"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Signals and Systems",
+    "topic": "Signal Energy",
+    "year": 2026,
+    "type": "MCQ",
+    "question": "Consider x(t) = e^(-2t) for t >= 0 (t in seconds). If 99% of the energy of x(t) lies within B Hz, which option is TRUE for B?",
+    "options": [
+      "B > 1 kHz",
+      "63/pi Hz < B < 64/pi Hz",
+      "126/pi Hz < B < 128/pi Hz",
+      "B < 1 Hz"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "solution": "Total energy is 1/4 and the energy within +/-B is (1/(2pi)) arctan(pi B). Setting the fraction to 0.99 gives arctan(pi B) = 0.495 pi, so pi B is about 63.66. Hence B lies between 63/pi and 64/pi Hz.",
+    "source": "GATE EC 2026"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Signals and Systems",
+    "topic": "Z-Transform",
+    "year": 2026,
+    "type": "MCQ",
+    "question": "A discrete-time system obeys y[n] = (5/6) y[n-1] - (1/6) y[n-2] + x[n], with input x[n] = delta[n] - (1/3) delta[n-1]. Which option is TRUE for y[n]?",
+    "options": [
+      "Stable and causal response",
+      "Stable and non-causal response",
+      "Unstable and causal response",
+      "Unstable and non-causal response"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "The transfer function denominator factors as (1 - (1/2)z^(-1))(1 - (1/3)z^(-1)), and the input transform 1 - (1/3)z^(-1) cancels the second factor. Thus Y(z) = 1/(1 - (1/2)z^(-1)), giving y[n] = (1/2)^n u[n], which is causal and decaying, hence stable.",
+    "source": "GATE EC 2026"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Signals and Systems",
+    "topic": "DTFS",
+    "year": 2023,
+    "type": "MCQ",
+    "question": "A discrete-time periodic signal has period N = 5 and DTFS coefficients a0 = 1, a1 = 3j, a2 = 2j, a3 = -2j, a4 = -3j, where x[n] = sum_{k=0}^{4} a_k e^(j 2 pi k n/5). The value of sum_{n=0}^{4} x[n] sin(4 pi n/5) is",
+    "options": [
+      "-10",
+      "10",
+      "-2",
+      "2"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "solution": "Write the sine as a difference of complex exponentials. Orthogonality gives sum x[n] e^(j4pi n/5) = 5 a3 = -10j and sum x[n] e^(-j4pi n/5) = 5 a2 = 10j. Dividing their difference by 2j gives -10.",
+    "source": "GATE EC 2023"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Signals and Systems",
+    "topic": "DFT",
+    "year": 2020,
+    "type": "MCQ",
+    "question": "x[n] is obtained by sampling x(t) = cos(200 pi t) at t = n/400, n = 0,...,7. Its 8-point DFT is X[k] = sum_{n=0}^{7} x[n] e^(-j pi k n/4). Which statement is TRUE?",
+    "options": [
+      "All X[k] are non-zero.",
+      "Only X[4] is non-zero.",
+      "Only X[2] and X[6] are non-zero.",
+      "Only X[3] and X[5] are non-zero."
+    ],
+    "answer": 2,
+    "difficulty": 2,
+    "solution": "The samples are cos(pi n/2), exactly two cycles in 8 samples. This matches DFT bin k = 2 and, for a real signal, its mirror k = 6. All other bins are zero.",
+    "source": "GATE EC 2020"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Signals and Systems",
+    "topic": "DTFT",
+    "year": 2023,
+    "type": "MCQ",
+    "question": "An input with DTFT X(e^(j Omega)) = 1 - e^(-j Omega) + 2 e^(-3j Omega) passes through an LTI system with frequency response H(e^(j Omega)) = 1 - (1/2) e^(-2j Omega). The output y[n] is",
+    "options": [
+      "delta[n] + delta[n-1] - (1/2)delta[n-2] - (5/2)delta[n-3] + delta[n-5]",
+      "delta[n] - delta[n-1] - (1/2)delta[n-2] - (5/2)delta[n-3] + delta[n-5]",
+      "delta[n] - delta[n-1] - (1/2)delta[n-2] + (5/2)delta[n-3] - delta[n-5]",
+      "delta[n] + delta[n-1] + (1/2)delta[n-2] + (5/2)delta[n-3] + delta[n-5]"
+    ],
+    "answer": 2,
+    "difficulty": 2,
+    "solution": "Multiplying the transforms gives 1 - e^(-j Omega) - (1/2)e^(-2j Omega) + (5/2)e^(-3j Omega) - e^(-5j Omega). Reading each exponential as a delayed impulse gives the third option.",
+    "source": "GATE EC 2023"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Signals and Systems",
+    "topic": "Sampling",
+    "year": 2026,
+    "type": "MCQ",
+    "question": "Two analog signals x1(t) = cos(20 pi t) and x2(t) = cos(100 pi t), t >= 0, are sampled at Fs = 40 Hz. Considering the first ten samples from t = 0, which statement is TRUE?",
+    "options": [
+      "All of the first three samples of x1 are greater than the corresponding samples of x2.",
+      "All of the last three samples of x1 are greater than the corresponding samples of x2.",
+      "All samples of x2 are greater than the corresponding samples of x1.",
+      "All of the fourth to seventh samples of x1 are equal to the corresponding samples of x2."
+    ],
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "At t = n/40, x1 samples are cos(pi n/2) and x2 samples are cos(5 pi n/2) = cos(pi n/2 + 2 pi n), the same sequence. So corresponding samples are all equal, including the fourth to seventh.",
+    "source": "GATE EC 2026"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Signals and Systems",
+    "topic": "Sampling",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "A finite-energy signal f(t) has Fourier transform vanishing outside [-omega_c, omega_c]. It is sampled as y(t) = f(t) p(t), where p(t) = sum over n of delta(t - tau - n Ts), tau > 0, and passed through an ideal lowpass filter of cutoff omega_c and passband gain Ts. The filter output is",
+    "options": [
+      "f(t) if Ts < pi/omega_c",
+      "f(t - tau) if Ts < pi/omega_c",
+      "f(t - tau) if Ts < 2pi/omega_c",
+      "Ts f(t) if Ts < 2pi/omega_c"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "solution": "The Nyquist condition is 2pi/Ts >= 2 omega_c, i.e. Ts <= pi/omega_c. When it holds, the spectral copies do not overlap and the filter reconstructs f(t) exactly; shifting the sampling grid by tau does not delay the recovered signal.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Signals and Systems",
+    "topic": "LTI Systems",
+    "year": 2024,
+    "type": "MCQ",
+    "question": "A causal stable LTI system with impulse response h(t) gives output y(t) for input x(t). Input x(0.5t) is applied to another causal stable LTI system with impulse response h(0.5t). The resulting output is _____.",
+    "options": [
+      "2y(0.5t)",
+      "4y(0.5t)",
+      "0.25y(2t)",
+      "0.25y(0.25t)"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "The new output is the convolution of x(0.5 tau) with h(0.5(t - tau)). Substituting u = 0.5 tau introduces a factor 2 and leaves the original convolution evaluated at 0.5t. Hence the output is 2y(0.5t).",
+    "source": "GATE EC 2024"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Signals and Systems",
+    "topic": "System Properties",
+    "year": 2023,
+    "type": "MCQ",
+    "question": "Consider a system with input x(t) and output y(t) = x(e^t). The system is",
+    "options": [
+      "Causal and time invariant",
+      "Non-causal and time varying",
+      "Causal and time varying",
+      "Non-causal and time invariant"
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "solution": "Since e^t > t for all t, the output at time t needs a future input value, so the system is non-causal. Shifting the input does not shift the output by the same amount because e^t - t0 differs from e^(t-t0), so it is also time varying.",
+    "source": "GATE EC 2023"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Signals and Systems",
+    "topic": "Sampling",
+    "year": 2021,
+    "type": "MCQ",
+    "question": "Consider a real-valued base-band signal x(t) band limited to 10 kHz. The Nyquist rate for y(t) = x(t) x(1 + t/2) is",
+    "options": [
+      "15 kHz",
+      "30 kHz",
+      "60 kHz",
+      "20 kHz"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "Time-stretching by 2 halves the bandwidth of the second factor to 5 kHz. Multiplication in time adds bandwidths, giving 15 kHz. The Nyquist rate is twice this, 30 kHz.",
+    "source": "GATE EC 2021"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Signals and Systems",
+    "topic": "System Properties",
+    "year": 2020,
+    "type": "MCQ",
+    "question": "The output of a discrete-time system is y[n] = max over k <= n of |x[k]|. The unit impulse response of the system is",
+    "options": [
+      "0 for all n",
+      "1 for all n",
+      "unit step signal u[n]",
+      "unit impulse signal delta[n]"
+    ],
+    "answer": 2,
+    "difficulty": 1,
+    "solution": "With x[n] = delta[n], the maximum up to n is 0 for n < 0 and 1 once n reaches 0, since the impulse at k = 0 is then included. This is exactly the unit step u[n].",
+    "source": "GATE EC 2020"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Digital Circuits",
+    "topic": "Number Systems",
+    "year": 2026,
+    "type": "MCQ",
+    "question": "What is the 10's complement of (47) base 10?",
+    "options": [
+      "52",
+      "53",
+      "54",
+      "55"
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "solution": "For a two-digit number the 10's complement is 100 minus the number. 100 - 47 = 53.",
+    "source": "GATE EC 2026"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Digital Circuits",
+    "topic": "Boolean Algebra",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "A 3-input majority gate has inputs X, Y, Z; output F is 1 if two or more inputs are 1 and 0 if two or more inputs are 0. A Boolean expression for F is",
+    "options": [
+      "XY + YZ + ZX",
+      "X xor Y xor Z",
+      "X + Y + Z",
+      "XYZ"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "F is 1 exactly when at least one pair of inputs is simultaneously 1. The three pairs give XY, YZ and ZX, whose OR is XY + YZ + ZX.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Digital Circuits",
+    "topic": "Boolean Algebra",
+    "year": 2024,
+    "type": "MCQ",
+    "question": "For F(A,B,C,D) = sum of minterms m(0, 2, 5, 7, 8, 10, 12, 13, 14, 15), the essential prime implicants are _________. (B' denotes NOT B)",
+    "options": [
+      "BD, B'D'",
+      "BD, AB",
+      "AB, B'D'",
+      "BD, B'D', AB"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "On the K-map, B'D' covers 0, 2, 8, 10 and BD covers 5, 7, 13, 15; minterms 0, 2 and 5, 7 are covered by nothing else, making both essential. AB also covers some minterms but each of them has an alternative cover, so AB is not essential.",
+    "source": "GATE EC 2024"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Digital Circuits",
+    "topic": "Number Systems",
+    "year": 2021,
+    "type": "MCQ",
+    "question": "If (1235) base x = (3033) base y, where x and y are the bases, then",
+    "options": [
+      "x = 7 and y = 5",
+      "x = 8 and y = 6",
+      "x = 6 and y = 4",
+      "x = 9 and y = 7"
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "solution": "Testing the options in decimal: (1235) base 8 = 512 + 128 + 24 + 5 = 669, and (3033) base 6 = 648 + 0 + 18 + 3 = 669. They match, and the other pairs do not.",
+    "source": "GATE EC 2021"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Digital Circuits",
+    "topic": "Number Systems",
+    "year": 2020,
+    "type": "MCQ",
+    "question": "P, Q, R are the decimal integers for the 4-bit binary number 1100 in signed magnitude, 1's complement and 2's complement representations respectively. The 6-bit 2's complement representation of (P + Q + R) is",
+    "options": [
+      "110101",
+      "110010",
+      "111101",
+      "111001"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "1100 means -4 in signed magnitude, -3 in 1's complement (invert to 0011) and -4 in 2's complement. The sum is -11, whose 6-bit 2's complement form is 64 - 11 = 53, i.e. 110101.",
+    "source": "GATE EC 2020"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Digital Circuits",
+    "topic": "Combinational Circuits",
+    "year": 2024,
+    "type": "MCQ",
+    "question": "A 4-bit priority encoder has inputs D3, D2, D1, D0 in descending order of priority. The two-bit output AB is 00, 01, 10, 11 corresponding to inputs D3, D2, D1, D0 respectively. The Boolean expression for output bit B is _______ (D' denotes NOT D).",
+    "options": [
+      "D3' D2'",
+      "D3' D2 + D3' D1'",
+      "D3 D2' + D3' D1",
+      "D3' D1'"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "B is 1 for code 01, when D3 is inactive and D2 active, and for code 11, when only D0 is active. Combining these cases and simplifying with don't-cares gives B = D3' D2 + D3' D1'.",
+    "source": "GATE EC 2024"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Digital Circuits",
+    "topic": "Memory",
+    "year": 2026,
+    "type": "MCQ",
+    "question": "The address of the first location of a 256 kilobyte (KB) memory is (2500) in hexadecimal. The address of the last location is",
+    "options": [
+      "(2FFF)H",
+      "(124FF)H",
+      "(424FF)H",
+      "(324FF)H"
+    ],
+    "answer": 2,
+    "difficulty": 1,
+    "solution": "256 KB is 2^18 locations, which is 40000 in hex. The last address is first + size - 1 = 2500H + 40000H - 1 = 424FFH.",
+    "source": "GATE EC 2026"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Digital Circuits",
+    "topic": "Data Converters",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "A 10-bit ADC has sampling frequency 1 MHz and full scale voltage 3.3 V. For an input sinusoid of frequency 500 kHz, the maximum SNR (dB, to two decimal places) and the output data rate (Mbps) are ________ respectively.",
+    "options": [
+      "61.96 and 10",
+      "61.96 and 5",
+      "33.36 and 10",
+      "33.36 and 5"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "For an N-bit ADC the ideal full-scale SNR is 6.02N + 1.76 dB, giving 61.96 dB for N = 10. The data rate is 1 MHz x 10 bits = 10 Mbps.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Digital Circuits",
+    "topic": "Data Converters",
+    "year": 2024,
+    "type": "MCQ",
+    "question": "A full scale sinusoid is applied to a 10-bit ADC. The fundamental component in the output has normalized power 1 W and total noise and distortion power 10 microW. The effective number of bits (nearest integer) is _______.",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "The SINAD is 1/10^(-5) = 10^5, i.e. 50 dB. ENOB = (50 - 1.76)/6.02, which is about 8.01, so the nearest integer is 8.",
+    "source": "GATE EC 2024"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Digital Circuits",
+    "topic": "Memory",
+    "year": 2021,
+    "type": "MCQ",
+    "question": "Addressing of a 32K x 16 memory is realized using a single decoder. The minimum number of AND gates required for the decoder is",
+    "options": [
+      "2^8",
+      "2^32",
+      "2^15",
+      "2^19"
+    ],
+    "answer": 2,
+    "difficulty": 1,
+    "solution": "32K words need 15 address lines. A single 15-input decoder has 2^15 outputs, each from one AND gate; the 16-bit word width does not affect addressing.",
+    "source": "GATE EC 2021"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Digital Circuits",
+    "topic": "Microprocessors",
+    "year": 2021,
+    "type": "MCQ",
+    "question": "Registers contain R1 = 25H, R2 = 30H, R3 = 40H. Instructions PUSH{R1}, PUSH{R2}, PUSH{R3}, POP{R1}, POP{R2}, POP{R3} are executed. Afterwards R1, R2, R3 contain",
+    "options": [
+      "R1 = 40H, R2 = 30H, R3 = 25H",
+      "R1 = 25H, R2 = 30H, R3 = 40H",
+      "R1 = 30H, R2 = 40H, R3 = 25H",
+      "R1 = 40H, R2 = 25H, R3 = 30H"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "A stack is last-in first-out, so the pops return 40H, 30H and 25H in that order. Hence R1 = 40H, R2 = 30H and R3 = 25H.",
+    "source": "GATE EC 2021"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Communications",
+    "topic": "Digital Communication",
+    "year": 2026,
+    "type": "MCQ",
+    "question": "A discrete memoryless source has four symbols. s(t) is a multi-level (-1, 0, +1, +2) signal representing a long sequence of random symbols generated at 10^4 symbols per second. The equivalent Nyquist bandwidth of s(t) is",
+    "options": [
+      "10 kHz",
+      "64 kHz",
+      "5 kHz",
+      "20 kHz"
+    ],
+    "answer": 2,
+    "difficulty": 1,
+    "solution": "Each level carries one symbol, so the symbol rate is 10^4 per second regardless of the number of levels. Minimum Nyquist bandwidth is half the symbol rate, 5 kHz.",
+    "source": "GATE EC 2026"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Communications",
+    "topic": "Digital Communication",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "A source transmits S uniformly from {-2, 0, 2}; the receiver gets Y = S + N with N zero-mean Gaussian, independent of S, and uses maximum likelihood decoding. If the error probability is P_e = alpha P(N > 1), then alpha is",
+    "options": [
+      "1/3",
+      "1",
+      "2/3",
+      "4/3"
+    ],
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "ML thresholds lie midway at -1 and +1. Each outer symbol errs with probability P(N > 1), while the middle symbol errs when |N| > 1, with probability 2P(N > 1). Averaging over three equally likely symbols gives (4/3)P(N > 1).",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Communications",
+    "topic": "Digital Communication",
+    "year": 2024,
+    "type": "MCQ",
+    "question": "A source transmits s from {-4, 0, 4} with equal probability over an AWGN channel; received r = s + w, w zero-mean with variance 4, independent of s. With Q(x) the standard Gaussian tail function, the optimum symbol error probability is _______.",
+    "options": [
+      "(2/3) Q(2)",
+      "(4/3) Q(1)",
+      "(2/3) Q(1)",
+      "(4/3) Q(2)"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "Noise standard deviation is 2 and ML thresholds are at -2 and +2, one standard deviation from each symbol. Outer symbols err with probability Q(1) each and the middle with 2Q(1); averaging gives (4/3)Q(1).",
+    "source": "GATE EC 2024"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Communications",
+    "topic": "Digital Communication",
+    "year": 2020,
+    "type": "MCQ",
+    "question": "A digital system transmits a block of N bits; each bit is decoded wrongly with probability alpha, independently. The block is declared erroneous if at least one bit is wrong. The probability the block is erroneous is",
+    "options": [
+      "N(1 - alpha)",
+      "alpha^N",
+      "1 - alpha^N",
+      "1 - (1 - alpha)^N"
+    ],
+    "answer": 3,
+    "difficulty": 1,
+    "solution": "The block is correct only when every bit is correct, with probability (1 - alpha)^N by independence. The error probability is the complement, 1 - (1 - alpha)^N.",
+    "source": "GATE EC 2020"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Communications",
+    "topic": "Digital Communication",
+    "year": 2026,
+    "type": "MCQ",
+    "question": "A QPSK signal from an AWGN channel is received with Eb/N0 = 8.4 dB at a coherent QPSK demodulator using maximum-likelihood reception. Using erfc(u) approx exp(-u^2)/(u sqrt(pi)), the nearest bit error rate is",
+    "options": [
+      "10^(-3)",
+      "10^(-4)",
+      "10^(-5)",
+      "10^(-6)"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "solution": "For coherent QPSK, Pb = (1/2) erfc(sqrt(Eb/N0)). Eb/N0 = 10^0.84 = 6.92, so u = 2.63 and the approximation gives erfc(u) about 2.1 x 10^(-4). Half of this is about 10^(-4).",
+    "source": "GATE EC 2026"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Communications",
+    "topic": "Analog Communication",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "An FM signal is f(t) = Ac cos(2 pi fc t + 3 sin(2 pi f1 t) + 4 sin(6 pi f1 t)), fc > 100 f1. The peak frequency deviation in Hz is _______.",
+    "options": [
+      "15 f1",
+      "12 f1",
+      "4 f1",
+      "2 f1"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "Instantaneous frequency deviation is (1/(2pi)) times the derivative of the extra phase: 3 f1 cos(2 pi f1 t) + 12 f1 cos(6 pi f1 t). Both cosines are 1 at t = 0, so the peak deviation is 15 f1 Hz.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Communications",
+    "topic": "Random Processes",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "f(t) = sum_{n=1}^{N} a_n p(t - nT), T > 0, where p(t) = 1 for t in [0, 0.5T] and 0 otherwise, and a_n are pairwise independent zero-mean unit-variance variables. Statements: (i) mean of f(t) is independent of t; (ii) autocorrelation E[f(t) f(t+tau)] is independent of t for all tau. Which is correct?",
+    "options": [
+      "(i) TRUE and (ii) FALSE",
+      "Both TRUE",
+      "Both FALSE",
+      "(i) FALSE and (ii) TRUE"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "solution": "The mean is zero at all t since each a_n has zero mean, so (i) holds. But E[f(t)^2] is 1 inside a pulse and 0 between pulses, so the autocorrelation depends on t and (ii) fails.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Communications",
+    "topic": "Information Theory and Coding",
+    "year": 2024,
+    "type": "MCQ",
+    "question": "The bit sequence {1 1 1 0 1 0 1 0 1} is encoded with CRC-4, generator polynomial C(x) = x^4 + x + 1. The encoded sequence is ________.",
+    "options": [
+      "{1 1 1 0 1 0 1 0 1 1 1 0 0}",
+      "{1 1 1 0 1 0 1 0 1 1 1 0 1}",
+      "{1 1 1 0 1 0 1 0 1 1 1 1 0}",
+      "{1 1 1 0 1 0 1 0 1 0 1 0 0}"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "Append four zeros to the message and divide by the generator bits 10011 using modulo-2 division. The remainder is 1100, which is appended to the message to form the transmitted word.",
+    "source": "GATE EC 2024"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Communications",
+    "topic": "Analog Communication",
+    "year": 2023,
+    "type": "MCQ",
+    "question": "An FM signal x(t) = A cos(omega_c t + kf integral of m) with message bandwidth W and FM bandwidth B_T passes through a non-linear system y(t) = 2x(t) + 5(x(t))^2. The minimum omega_c needed to recover x(t) from y(t) is",
+    "options": [
+      "B_T + W",
+      "(3/2) B_T",
+      "2 B_T + W",
+      "(5/2) B_T"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "solution": "Squaring creates a term at carrier 2 omega_c with twice the deviation, occupying 2 omega_c +/- B_T, while the wanted term occupies omega_c +/- B_T/2. Non-overlap needs 2 omega_c - B_T >= omega_c + B_T/2, i.e. omega_c >= (3/2) B_T.",
+    "source": "GATE EC 2023"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Communications",
+    "topic": "Random Processes and Noise",
+    "year": 2024,
+    "type": "MCQ",
+    "question": "White Gaussian noise w(t) with zero mean and PSD N0/2 applied to a first-order RC low pass filter gives output n(t). At a particular time t_k, the variance of n(t_k) is ________.",
+    "options": [
+      "N0/(4RC)",
+      "N0/(2RC)",
+      "N0/(RC)",
+      "2N0/(RC)"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "Output power is (N0/2) times the integral of |H(f)|^2 = 1/(1 + (2 pi f RC)^2) over all f. That integral equals 1/(2RC), giving variance N0/(4RC) since the mean is zero.",
+    "source": "GATE EC 2024"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Communications",
+    "topic": "Information Theory and Coding",
+    "year": 2021,
+    "type": "MCQ",
+    "question": "A (7,4) systematic linear Hamming code has message-codeword pairs (1100; 0101100), (1110; 0011110) and (0110; 1000110). Which of the following is a valid codeword?",
+    "options": [
+      "1101001",
+      "1011010",
+      "0001011",
+      "0110100"
+    ],
+    "answer": 2,
+    "difficulty": 3,
+    "solution": "The last four bits are the message and the first three are parity, a linear function of the message. Using linearity and the Hamming parity patterns, message 1011 requires parity 000, matching 0001011; the other options have inconsistent parity.",
+    "source": "GATE EC 2021"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electromagnetics",
+    "topic": "Transmission Lines",
+    "year": 2026,
+    "type": "MCQ",
+    "question": "A load has reflection coefficient Gamma_L = 0.5 at angle 30 degrees on the Smith chart. A coaxial cable of characteristic impedance 50 ohm is connected and the input impedance moves to the diametrically opposite point on the same |Gamma| circle. The nearest input impedance (ohm) is",
+    "options": [
+      "20.7 - j5.1",
+      "17.7 - j11.8",
+      "97.5 - j65.0",
+      "97.5 + j65.0"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "solution": "The opposite point has Gamma = 0.5 at angle 210 degrees = -0.433 - j0.25. Then Z = 50(1+Gamma)/(1-Gamma) evaluates to about 17.7 - j11.8 ohm.",
+    "source": "GATE EC 2026"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electromagnetics",
+    "topic": "Antennas",
+    "year": 2026,
+    "type": "MCQ",
+    "question": "Friis equation: P_R = P_T G_T G_R lambda^2/(4 pi D)^2. With G_T = G_R = 1.0, lambda = 0.30 m and P_T = +10 dBm, the distance D in km at which P_R = -90 dBm is",
+    "options": [
+      "15/(4 pi)",
+      "15/(2 pi)",
+      "75/(2 pi)",
+      "3/(4 pi)"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "The power ratio is -100 dB = 10^(-10), so lambda/(4 pi D) = 10^(-5). Solving gives D = 0.30 x 10^5/(4 pi) metres = 15/(2 pi) km.",
+    "source": "GATE EC 2026"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electromagnetics",
+    "topic": "Transmission Lines",
+    "year": 2023,
+    "type": "MCQ",
+    "question": "A two-port has S-parameters [S] referred to Z0. Lossless line sections of electrical lengths theta1 and theta2 are added at input and output ports. The new S-parameters [S'] are",
+    "options": [
+      "[[S11 e^(-j2 theta1), S12 e^(-j(theta1+theta2))],[S21 e^(-j(theta1+theta2)), S22 e^(-j2 theta2)]]",
+      "[[S11 e^(j2 theta1), S12 e^(-j(theta1+theta2))],[S21 e^(-j(theta1+theta2)), S22 e^(j2 theta2)]]",
+      "[[S11 e^(j2 theta1), S12 e^(j(theta1+theta2))],[S21 e^(j(theta1+theta2)), S22 e^(j2 theta2)]]",
+      "[[S11 e^(-j2 theta1), S12 e^(j(theta1+theta2))],[S21 e^(j(theta1+theta2)), S22 e^(-j2 theta2)]]"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "A wave traversing an added lossless section picks up phase e^(-j theta). Reflection terms traverse their section twice, giving e^(-j2 theta1) and e^(-j2 theta2), while transmission terms traverse both sections once, giving e^(-j(theta1+theta2)).",
+    "source": "GATE EC 2023"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electromagnetics",
+    "topic": "Smith Chart",
+    "year": 2020,
+    "type": "MCQ",
+    "question": "The impedances Z = jX, for all X in (-infinity, infinity), map to the Smith chart as",
+    "options": [
+      "a circle of radius 1 with centre at (0, 0)",
+      "a point at the centre of the chart",
+      "a line passing through the centre of the chart",
+      "a circle of radius 0.5 with centre at (0.5, 0)"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "Purely reactive impedances have zero resistance, so |Gamma| = 1: all power is reflected. On the Smith chart this is the outer unit circle centred at the origin.",
+    "source": "GATE EC 2020"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electronic Devices",
+    "topic": "Semiconductor Physics",
+    "year": 2020,
+    "type": "MCQ",
+    "question": "A single crystal intrinsic semiconductor at 300 K has effective density of states for holes twice that of electrons. Thermal voltage is 26 mV. The intrinsic Fermi level is shifted from mid-bandgap by",
+    "options": [
+      "18.02 meV",
+      "9.01 meV",
+      "13.45 meV",
+      "26.90 meV"
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "solution": "The intrinsic level shift from midgap is (kT/2) ln(Nv/Nc). With Nv = 2Nc and kT = 26 meV, this is 13 ln 2, about 9.01 meV.",
+    "source": "GATE EC 2020"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electronic Devices",
+    "topic": "PN Junction and Diodes",
+    "year": 2026,
+    "type": "MCQ",
+    "question": "Consider carrier transport in a Zener diode in the breakdown region. The dominant transport mechanism for current flow is",
+    "options": [
+      "Drift",
+      "Diffusion",
+      "Tunneling",
+      "Ballistic transport"
+    ],
+    "answer": 2,
+    "difficulty": 1,
+    "solution": "In a heavily doped Zener diode the depletion region is very thin, so the strong field lets electrons tunnel from the p-side valence band to the n-side conduction band. This band-to-band tunnelling dominates breakdown current.",
+    "source": "GATE EC 2026"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electronic Devices",
+    "topic": "PN Junction and Diodes",
+    "year": 2020,
+    "type": "MCQ",
+    "question": "For recombination via bulk traps in a forward biased pn homojunction, maximum recombination rate is U_max and electron and hole capture cross-sections are equal. Which statement is FALSE?",
+    "options": [
+      "U_max decreases if intrinsic carrier density is reduced, other parameters unchanged.",
+      "U_max occurs at the edges of the depletion region.",
+      "U_max depends exponentially on applied bias.",
+      "U_max increases if carrier thermal velocity increases, other parameters unchanged."
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "Trap-assisted recombination peaks where n = p, which occurs near the middle of the depletion region, not at its edges. There U_max is proportional to n_i, thermal velocity and exp(qV/(2kT)), so the other statements hold.",
+    "source": "GATE EC 2020"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electronic Devices",
+    "topic": "Semiconductor Physics",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "Intrinsic carrier concentration is 2.5 x 10^16 /m^3 at 300 K; electron and hole mobilities are 0.15 and 0.05 m^2/(V s). Intrinsic resistivity (kohm m) at 300 K is ________ (e = 1.6 x 10^-19 C).",
+    "options": [
+      "1.65",
+      "1.25",
+      "0.85",
+      "1.95"
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "solution": "Conductivity sigma = e n_i (mu_n + mu_p) = 1.6e-19 x 2.5e16 x 0.20 = 8e-4 S/m. Resistivity is its reciprocal, 1250 ohm m = 1.25 kohm m.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electronic Devices",
+    "topic": "Semiconductor Physics",
+    "year": 2023,
+    "type": "MCQ",
+    "question": "In a semiconductor, if the Fermi energy level lies in the conduction band, the semiconductor is known as",
+    "options": [
+      "degenerate n-type",
+      "degenerate p-type",
+      "non-degenerate n-type",
+      "non-degenerate p-type"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "A Fermi level inside the conduction band means donor doping is so heavy that band states are filled, the definition of degenerate n-type. Non-degenerate material has its Fermi level in the gap.",
+    "source": "GATE EC 2023"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electronic Devices",
+    "topic": "Semiconductor Physics",
+    "year": 2022,
+    "type": "MCQ",
+    "question": "A long p-type bar has equilibrium hole density 10^17 /cm^3, n_i = 10^10 /cm^3, electron and hole diffusion lengths 2 and 1 micrometre. Excess pairs are generated only at x = 0, where steady-state electron density is 10^14 /cm^3. Ignoring electric field, electron density at x = 2 micrometre is approximately",
+    "options": [
+      "0.37 x 10^14 /cm^3",
+      "0.63 x 10^13 /cm^3",
+      "3.7 x 10^14 /cm^3",
+      "10^3 /cm^3"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "Excess minority electrons decay as exp(-x/L_n) with L_n = 2 micrometre. At x = L_n the factor is e^(-1) = 0.37, and the equilibrium density 10^3 /cm^3 is negligible, giving 0.37 x 10^14 /cm^3.",
+    "source": "GATE EC 2022"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electronic Devices",
+    "topic": "Semiconductor Physics",
+    "year": 2021,
+    "type": "MCQ",
+    "question": "Silicon doped with boron 10^16 /cm^3 (fully ionized) is illuminated generating pairs at 10^20 /cm^3/s; lifetime 100 microseconds, n_i = 10^10 /cm^3. The approximate product of steady-state electron and hole concentrations is",
+    "options": [
+      "10^20 /cm^6",
+      "2 x 10^20 /cm^6",
+      "10^32 /cm^6",
+      "2 x 10^32 /cm^6"
+    ],
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "Excess density is G tau = 10^20 x 10^-4 = 10^16 /cm^3. So n is about 10^16 and p = 10^16 + 10^16 = 2 x 10^16, giving np = 2 x 10^32 /cm^6.",
+    "source": "GATE EC 2021"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electronic Devices",
+    "topic": "Semiconductor Physics",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "Electron mobility in non-degenerate germanium at 300 K is 0.38 m^2/(V s). Electron diffusivity D_n at 300 K (cm^2/s, nearest integer) is _______ (k_B = 1.38 x 10^-23 J/K, e = 1.6 x 10^-19 C).",
+    "options": [
+      "26",
+      "98",
+      "38",
+      "10"
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "solution": "Einstein relation: D_n = mu_n kT/e. kT/e at 300 K is about 0.0259 V, so D_n = 0.38 x 0.0259 = 9.83 x 10^-3 m^2/s = 98 cm^2/s.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electronic Devices",
+    "topic": "Semiconductor Physics",
+    "year": 2023,
+    "type": "MCQ",
+    "question": "For an intrinsic semiconductor at T = 0 K, which statement is true?",
+    "options": [
+      "All valence band states are filled with electrons and all conduction band states are empty.",
+      "All valence band states are empty and all conduction band states are filled with electrons.",
+      "All states in both bands are filled with holes.",
+      "All states in both bands are filled with electrons."
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "At 0 K there is no thermal energy to cross the bandgap. Electrons occupy the lowest states, completely filling the valence band and leaving the conduction band empty.",
+    "source": "GATE EC 2023"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electronic Devices",
+    "topic": "Semiconductor Physics",
+    "year": 2022,
+    "type": "MCQ",
+    "question": "In a non-degenerate semiconductor with n = 10^16 /cm^3, E_C - E_Fn = 200 meV. Thermal voltage 26 meV, n_i = 10^10 /cm^3. For n = 0.5 x 10^16 /cm^3, E_C - E_Fn is approximately",
+    "options": [
+      "226 meV",
+      "174 meV",
+      "218 meV",
+      "182 meV"
+    ],
+    "answer": 2,
+    "difficulty": 2,
+    "solution": "Since n varies as exp(-(E_C - E_Fn)/kT), halving n increases E_C - E_Fn by kT ln 2 = 26 x 0.693, about 18 meV. The new value is about 218 meV.",
+    "source": "GATE EC 2022"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Networks",
+    "topic": "Two-Port Networks",
+    "year": 2023,
+    "type": "NAT",
+    "question": "A two-port network has Y-parameters [Y] = (1/100) [[2, -1], [-1, 4/3]] S. Port 1 is driven by a 120 V source in series with 10 ohm, and load Z_L is connected at port 2. The value of Z_L in ohm for maximum power transfer (nearest integer) is _______.",
+    "options": null,
+    "answer": 80,
+    "difficulty": 2,
+    "solution": "Kill the source: port 1 is terminated by 10 ohm, i.e. Y_S = 0.1 S. Output admittance Y_out = Y22 - Y21 Y12/(Y11 + Y_S) = 0.01333 - 0.0001/0.12 = 0.0125 S. Hence Z_th = 80 ohm, and maximum power transfer needs Z_L = 80 ohm.",
+    "source": "GATE EC 2023"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Vector Calculus",
+    "year": 2023,
+    "type": "MCQ",
+    "question": "The rate of increase of the scalar field f(x,y,z) = xyz in the direction v = (2,1,2) at the point (0,2,1) is",
+    "options": [
+      "2/3",
+      "4/3",
+      "2",
+      "4"
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "solution": "Gradient of f is (yz, xz, xy), which at (0,2,1) is (2,0,0). The unit vector in direction (2,1,2) is (2/3,1/3,2/3). Their dot product is 4/3.",
+    "source": "GATE EC 2023"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Complex Analysis",
+    "year": 2023,
+    "type": "MCQ",
+    "question": "Let w^4 = 16j. Which of the following cannot be a value of w?",
+    "options": [
+      "2 e^(j 2pi/8)",
+      "2 e^(j pi/8)",
+      "2 e^(j 5pi/8)",
+      "2 e^(j 9pi/8)"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "|w|^4 = 16 so |w| = 2, and 4 arg(w) = pi/2 + 2k pi, giving arg(w) = pi/8, 5pi/8, 9pi/8, 13pi/8. The angle 2pi/8 = pi/4 is not among them.",
+    "source": "GATE EC 2023"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Complex Analysis",
+    "year": 2023,
+    "type": "MCQ",
+    "question": "The value of the contour integral of (z+2)/((z^2+2z+2)^3) dz around C = {z: |z + 1 - 2j| = 1}, counter-clockwise, is",
+    "options": [
+      "-pi(1+j)",
+      "pi(1+j)",
+      "pi(1-j)",
+      "-pi(1-j)"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "solution": "Poles are at z = -1 +/- j, each of order 3; only -1+j lies inside the circle centred at -1+2j with radius 1. Evaluating the residue there and multiplying by 2 pi j gives pi(1+j).",
+    "source": "GATE EC 2023"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electromagnetics",
+    "topic": "Plane Waves",
+    "year": 2023,
+    "type": "MCQ",
+    "question": "A narrow band signal propagates in a lossless dielectric (epsilon_r = 4, mu_r = 1) with phase velocity vp and group velocity vg. Which statement is true? (c is speed of light in vacuum)",
+    "options": [
+      "vp > c, vg > c",
+      "vp < c, vg > c",
+      "vp > c, vg < c",
+      "vp < c, vg < c"
+    ],
+    "answer": 3,
+    "difficulty": 1,
+    "solution": "In a non-magnetic dielectric with epsilon_r = 4, the wave speed is c/sqrt(epsilon_r) = c/2. For a lossless non-dispersive medium phase and group velocities are equal, both below c.",
+    "source": "GATE EC 2023"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Digital Circuits",
+    "topic": "Sequential Circuits",
+    "year": 2023,
+    "type": "MCQ",
+    "question": "A synchronous sequential circuit is a pipeline of three D flip-flops in series (input to D0, Q0 to D1, Q1 to D2, output Q2) clocked at 1 GHz. Throughput in Mbits/s and latency in ns respectively are",
+    "options": [
+      "1000, 3",
+      "333.33, 1",
+      "2000, 3",
+      "333.33, 3"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "A new bit enters every clock cycle, so throughput is 1 Gbit/s = 1000 Mbits/s. A bit takes three cycles to reach the output, and each cycle is 1 ns, so latency is 3 ns.",
+    "source": "GATE EC 2023"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Signals and Systems",
+    "topic": "Fourier Analysis",
+    "year": 2023,
+    "type": "MCQ",
+    "question": "Match signal type with spectral characteristics: (i) Continuous, aperiodic; (ii) Continuous, periodic; (iii) Discrete, aperiodic; (iv) Discrete, periodic. Characteristics: (a) Continuous, aperiodic; (b) Continuous, periodic; (c) Discrete, aperiodic; (d) Discrete, periodic.",
+    "options": [
+      "(i)->(a), (ii)->(b), (iii)->(c), (iv)->(d)",
+      "(i)->(a), (ii)->(c), (iii)->(b), (iv)->(d)",
+      "(i)->(d), (ii)->(b), (iii)->(c), (iv)->(a)",
+      "(i)->(a), (ii)->(c), (iii)->(d), (iv)->(b)"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "Periodicity in one domain gives discreteness in the other, and discreteness in one gives periodicity in the other. So continuous aperiodic maps to continuous aperiodic, continuous periodic to discrete aperiodic, discrete aperiodic to continuous periodic, and discrete periodic to discrete periodic.",
+    "source": "GATE EC 2023"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Digital Circuits",
+    "topic": "Data Converters",
+    "year": 2023,
+    "type": "NAT",
+    "question": "The SNR of an ADC with a full-scale sinusoidal input is 61.96 dB. The resolution of the ADC in bits (nearest integer) is _______.",
+    "options": null,
+    "answer": 10,
+    "difficulty": 1,
+    "solution": "Ideal ADC SNR is 6.02N + 1.76 dB. Solving (61.96 - 1.76)/6.02 gives N = 10 bits.",
+    "source": "GATE EC 2023"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Vector Calculus",
+    "year": 2023,
+    "type": "MCQ",
+    "question": "The value of the line integral of (z^2 dx + 3y^2 dy + 2xz dz) along the straight line from P(1,1,2) to Q(2,3,1) is",
+    "options": [
+      "20",
+      "24",
+      "29",
+      "-5"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "Parametrise the line as x = 1+t, y = 1+2t, z = 2-t for t in [0,1], so dx = dt, dy = 2dt, dz = -dt. Substituting and integrating the resulting polynomial from 0 to 1 gives 24.",
+    "source": "GATE EC 2023"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Signals and Systems",
+    "topic": "Sampling",
+    "year": 2023,
+    "type": "MCQ",
+    "question": "x1(t) and x2(t) are band-limited to B = 4 pi x 10^3 rad/s each. y(t) is formed by multiplying x1(t) by cos(4 pi x 10^3 t), multiplying x2(t) by cos(12 pi x 10^3 t), and adding the two products. The Nyquist sampling frequency in rad/s required to sample y(t) is",
+    "options": [
+      "20 pi x 10^3",
+      "40 pi x 10^3",
+      "8 pi x 10^3",
+      "32 pi x 10^3"
+    ],
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "Modulation shifts each spectrum: the first product reaches 4pi x10^3 + 4pi x10^3 = 8pi x10^3 rad/s, the second reaches 12pi x10^3 + 4pi x10^3 = 16pi x10^3 rad/s. Nyquist rate is twice the highest frequency, 32 pi x 10^3 rad/s.",
+    "source": "GATE EC 2023"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electronic Devices",
+    "topic": "Semiconductor Physics",
+    "year": 2023,
+    "type": "NAT",
+    "question": "In an extrinsic semiconductor, hole concentration is 1.5 n_i where n_i = 1 x 10^10 /cm^3. The ratio of electron to hole mobility for equal electron and hole drift currents (to two decimal places) is _______.",
+    "options": null,
+    "answer": 2.25,
+    "difficulty": 2,
+    "solution": "Mass action gives n = n_i^2/p = n_i/1.5. Equal drift currents need n mu_n = p mu_p, so mu_n/mu_p = p/n = 1.5/(1/1.5) = 2.25.",
+    "source": "GATE EC 2023"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Communications",
+    "topic": "Random Processes and Noise",
+    "year": 2023,
+    "type": "NAT",
+    "question": "White Gaussian noise X(t) with PSD 1/2 W/Hz is input to an LTI system with impulse response e^(-t) u(t). Average output power in W (to two decimal places) is _______.",
+    "options": null,
+    "answer": 0.25,
+    "difficulty": 2,
+    "solution": "Output power is (1/2) times the integral of |H(f)|^2, which by Parseval equals the integral of h(t)^2 dt = integral_0^inf e^(-2t) dt = 1/2. Hence output power is (1/2)(1/2) = 0.25 W.",
+    "source": "GATE EC 2023"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Communications",
+    "topic": "Information Theory and Coding",
+    "year": 2023,
+    "type": "NAT",
+    "question": "Eight symbols a-h occur with frequencies 1/2, 1/4, 1/8, 1/16, 1/32, 1/64, 1/128, 1/128. A symbol is determined by yes/no questions answered truthfully. The average number of questions in the most efficient sequence (to two decimal places) is _______.",
+    "options": null,
+    "answer": 1.98,
+    "difficulty": 2,
+    "solution": "The optimal (Huffman) code assigns lengths 1,2,3,4,5,6,7,7 to these dyadic probabilities. Average length is sum p_i l_i = 0.5+0.5+0.375+0.25+0.15625+0.09375+0.0546875+0.0546875, about 1.98 questions.",
+    "source": "GATE EC 2023"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Differential Equations",
+    "year": 2024,
+    "type": "MCQ",
+    "question": "The complementary function of a differential equation is y(t) = (At + B) e^(-2t), A and B real constants. The corresponding differential equation is _____.",
+    "options": [
+      "d2y/dt2 + 4 dy/dt + 4y = f(t)",
+      "d2y/dt2 + 4y = f(t)",
+      "d2y/dt2 + 3 dy/dt + 2y = f(t)",
+      "d2y/dt2 + 5 dy/dt + 6y = f(t)"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "A term (At+B)e^(-2t) indicates a repeated characteristic root at -2. The characteristic polynomial is (m+2)^2 = m^2 + 4m + 4, giving y'' + 4y' + 4y = f(t).",
+    "source": "GATE EC 2024"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Control Systems",
+    "topic": "Time Response",
+    "year": 2024,
+    "type": "MCQ",
+    "question": "Unity feedback system has G(s) = 6/(s(s+1)(s+2)). For unit step input, error e(t) satisfies",
+    "options": [
+      "lim e(t) = 0 as t -> infinity",
+      "lim e(t) = 1/3",
+      "lim e(t) = 1/4",
+      "lim e(t) does not exist; e(t) is oscillatory"
+    ],
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "Closed-loop characteristic equation is s^3 + 3s^2 + 2s + 6 = 0. Routh array first column is 1, 3, 0, 6, indicating imaginary-axis poles, so the error oscillates and has no limit.",
+    "source": "GATE EC 2024"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electromagnetics",
+    "topic": "Transmission Lines",
+    "year": 2024,
+    "type": "MCQ",
+    "question": "A lossless line is short-circuited at the load. Normalized input impedances are measured at distances lambda/8 (z_inA), lambda/4 (z_inB), 3lambda/8 (z_inC) and lambda/2 (z_inD) from the load towards the generator. They are",
+    "options": [
+      "z_inA = +j, z_inB = infinity, z_inC = -j, z_inD = 0",
+      "z_inA = infinity, z_inB = +0.4j, z_inC = 0, z_inD = +0.4j",
+      "z_inA = -j, z_inB = 0, z_inC = +j, z_inD = infinity",
+      "z_inA = +0.4j, z_inB = infinity, z_inC = -0.4j, z_inD = 0"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "For a shorted line, normalized input impedance is j tan(beta l). At lambda/8, lambda/4, 3lambda/8, lambda/2 this gives j, infinity, -j and 0 respectively.",
+    "source": "GATE EC 2024"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electromagnetics",
+    "topic": "Electrostatics",
+    "year": 2024,
+    "type": "MCQ",
+    "question": "Let i, j be unit vectors along x, y and A a positive constant. F1 = A(i y + j x) and F2 = A(i y - j x). Which statement is true?",
+    "options": [
+      "Both F1 and F2 are electrostatic fields.",
+      "Only F1 is an electrostatic field.",
+      "Only F2 is an electrostatic field.",
+      "Neither F1 nor F2 is an electrostatic field."
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "An electrostatic field must be curl-free. Curl of F1 is zero since d(Ax)/dx - d(Ay)/dy = 0 in the z-component calculation gives A - A = 0, while curl of F2 is -2A in z. So only F1 qualifies.",
+    "source": "GATE EC 2024"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Analog Circuits",
+    "topic": "Diode Circuits",
+    "year": 2024,
+    "type": "MCQ",
+    "question": "An n:1 step-down transformer feeds an ideal-diode half-wave rectifier. Input Vs(t) = 10 sin(omega t) V and average load voltage is 2.5/pi V. The value of n is _____.",
+    "options": [
+      "4",
+      "8",
+      "12",
+      "16"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "Secondary peak is 10/n, and half-wave average is peak/pi = 10/(n pi). Setting this equal to 2.5/pi gives n = 4.",
+    "source": "GATE EC 2024"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Digital Circuits",
+    "topic": "Microprocessors",
+    "year": 2024,
+    "type": "NAT",
+    "question": "A 32-bit machine has 1-word instructions, 24 registers and an instruction set of size 40. Each instruction has opcode, two source register fields, one destination register field and an unsigned immediate. Maximum immediate value is _______.",
+    "options": null,
+    "answer": 2047,
+    "difficulty": 2,
+    "solution": "Opcode needs 6 bits (40 <= 64) and each register field needs 5 bits (24 <= 32), using 6 + 15 = 21 bits. The remaining 11 bits give a maximum unsigned value of 2^11 - 1 = 2047.",
+    "source": "GATE EC 2024"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Communications",
+    "topic": "Analog Communication",
+    "year": 2024,
+    "type": "NAT",
+    "question": "AM output s(t) = A cos(400 pi t) + B cos(360 pi t) + B cos(440 pi t) V. Carrier power into 1 ohm is 50 W and total sideband power to total power ratio is 1/9. B in volts (to two decimal places) is _______.",
+    "options": null,
+    "answer": 2.5,
+    "difficulty": 2,
+    "solution": "Carrier power A^2/2 = 50 gives A = 10. Sideband power is B^2 (two sidebands each B^2/2), and B^2/(50 + B^2) = 1/9 gives B^2 = 6.25, so B = 2.5 V.",
+    "source": "GATE EC 2024"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Digital Circuits",
+    "topic": "Number Systems",
+    "year": 2024,
+    "type": "NAT",
+    "question": "In base r, equation x^2 - 12x + 37 = 0 (coefficients written in base r) has x = 8 as one solution. The value of r is _______.",
+    "options": null,
+    "answer": 11,
+    "difficulty": 2,
+    "solution": "Interpret coefficients in base r: 12 means r + 2 and 37 means 3r + 7, while x = 8 is decimal value eight. Substituting: 64 - 8(r+2) + (3r+7) = 0 gives 55 - 5r = 0, so r = 11.",
+    "source": "GATE EC 2024"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra",
+    "year": 2024,
+    "type": "NAT",
+    "question": "The value of alpha for which vectors [2, -3, alpha], [3, -1, 3] and [1, -5, 7] do not form a basis of R^3 is _______.",
+    "options": null,
+    "answer": 5,
+    "difficulty": 1,
+    "solution": "They fail to be a basis when the determinant of the matrix with these rows is zero. Expanding gives a linear equation in alpha whose solution is alpha = 5.",
+    "source": "GATE EC 2024"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Probability and Statistics",
+    "year": 2024,
+    "type": "NAT",
+    "question": "X and Y are independent, identically distributed, uniform on [0,1]. Probability that X >= Y is _______.",
+    "options": null,
+    "answer": 0.5,
+    "difficulty": 1,
+    "solution": "By symmetry between two iid continuous variables, P(X >= Y) = P(Y >= X), and the two sum to 1 since ties have probability zero. Hence the probability is 0.5.",
+    "source": "GATE EC 2024"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Analog Circuits",
+    "topic": "Diode Circuits",
+    "year": 2024,
+    "type": "NAT",
+    "question": "A 10 microF capacitor charged to 10 V is connected through a resistor to an ideal Zener diode with Vz = 5 V at t = 0. Total energy dissipated in the Zener diode after the switch closes, in mJ (to three decimal places), is _______.",
+    "options": null,
+    "answer": 0.25,
+    "difficulty": 2,
+    "solution": "Current flows until capacitor voltage falls to 5 V, transferring charge C(10-5) = 50 microC through the Zener at fixed 5 V. Energy dissipated is 5 x 50 microJ = 0.25 mJ.",
+    "source": "GATE EC 2024"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Calculus",
+    "year": 2024,
+    "type": "MCQ",
+    "question": "Earth is a perfect sphere of radius R. Surface area of the region enclosed by the 60 degrees N latitude circle containing the north pole is _______.",
+    "options": [
+      "(2 - sqrt(3)) pi R^2",
+      "((sqrt(2)-1)/2) pi R^2",
+      "(2/3) pi R^2",
+      "((2+sqrt(3))/8) pi R^2"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "The polar cap above latitude 60 degrees has height R(1 - sin 60) = R(1 - sqrt(3)/2). Cap area is 2 pi R h = 2 pi R^2 (1 - sqrt(3)/2) = (2 - sqrt(3)) pi R^2.",
+    "source": "GATE EC 2024"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Control Systems",
+    "topic": "Compensators",
+    "year": 2024,
+    "type": "MCQ",
+    "question": "Plant G(s) = 1/s^2 is cascaded with compensator C(s) = K(s+alpha)/(s+4), K, alpha positive, in unity feedback. For closed-loop poles at -1 +/- j sqrt(3), alpha must be",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "solution": "Characteristic equation: s^2(s+4) + K(s+alpha) = 0. The desired poles give factor s^2 + 2s + 4; matching the cubic s^3 + 4s^2 + Ks + K alpha with (s + a)(s^2 + 2s + 4) gives a = 2, K = 8 and K alpha = 8, so alpha = 1.",
+    "source": "GATE EC 2024"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electromagnetics",
+    "topic": "Plane Waves",
+    "year": 2024,
+    "type": "MCQ",
+    "question": "A uniform plane wave E(x) = Ay a_y e^(-j 2 pi x/3) V/m travels in air in +x direction and is normally incident on an ideal electric conductor at x = 0 (wave in region x < 0). Position of first null of total magnetic field, measured from x = 0 in metres, is",
+    "options": [
+      "-3/4",
+      "-3/2",
+      "-6",
+      "-3"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "Wavelength is 3 m since beta = 2pi/3. Reflection from a PEC makes total E zero at x = 0 and total H maximum there; H nulls occur a quarter wavelength away, first at x = -3/4 m.",
+    "source": "GATE EC 2024"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Digital Circuits",
+    "topic": "Combinational Circuits",
+    "year": 2024,
+    "type": "MCQ",
+    "question": "A 2x1 MUX has propagation delay 10 ns and inverter delay 0 ns. MUX input I0 = 0, input I1 is the inverted output Y fed back, and select S = 1. Output Y is",
+    "options": [
+      "a square wave of frequency 100 MHz",
+      "a square wave of frequency 50 MHz",
+      "constant at 0",
+      "constant at 1"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "With S = 1 the MUX passes the inverted output, so Y toggles after each 10 ns delay. The period is 20 ns, giving a 50 MHz square wave.",
+    "source": "GATE EC 2024"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Complex Analysis",
+    "year": 2024,
+    "type": "MCQ",
+    "question": "f(z) = sin(pi z)/(z^2 (z-2)) and C is the circle |z| = 3. The contour integral of f(z) around C is",
+    "options": [
+      "pi^2 j",
+      "j pi (1/2 - pi)",
+      "j pi (1/2 + pi)",
+      "-pi^2 j"
+    ],
+    "answer": 3,
+    "difficulty": 3,
+    "solution": "Poles inside |z| = 3 are at z = 0 and z = 2. Summing their residues and multiplying by 2 pi j gives -pi^2 j.",
+    "source": "GATE EC 2024"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Analog Circuits",
+    "topic": "Oscillators",
+    "year": 2024,
+    "type": "MCQ",
+    "question": "A Wien-bridge oscillator uses an ideal op-amp with feedback resistor R1 and a Wien network of equal R and C sections. For sustained oscillations, R1 and oscillation frequency are",
+    "options": [
+      "29R and 1/(2 pi sqrt(6) RC)",
+      "2R and 1/(2 pi RC)",
+      "29R and 1/(2 pi RC)",
+      "2R and 1/(2 pi sqrt(6) RC)"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "The Wien network has zero phase shift at f = 1/(2 pi RC) with attenuation 1/3. The non-inverting gain must therefore be 3, requiring R1 = 2R in the gain-setting divider.",
+    "source": "GATE EC 2024"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "Matrix A has rows [2,3,4,5], [0,6,7,8], [0,0,alpha,beta], [0,0,0,gamma]. For which combinations is rank of A at least three? (i) alpha=0, beta=gamma != 0 (ii) alpha=beta=gamma=0 (iii) beta=gamma=0, alpha != 0 (iv) alpha=beta=gamma != 0",
+    "options": [
+      "Only (i), (iii), and (iv)",
+      "Only (iv)",
+      "Only (ii)",
+      "Only (i) and (iii)"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "First two rows are always independent. Case (i) adds one independent row, (ii) adds none, (iii) adds one, and (iv) makes A full rank 4. So (i), (iii) and (iv) qualify.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Calculus",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "Series: (i) sum_{n=1}^{infinity} 1/sqrt(n) (ii) sum 1/(n(n+1)) (iii) sum 1/n! . Which converge?",
+    "options": [
+      "Only (ii) converges",
+      "Only (ii) and (iii) converge",
+      "Only (iii) converges",
+      "All three converge"
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "solution": "(i) is a p-series with p = 1/2, so it diverges. (ii) telescopes to 1 and (iii) converges by ratio test, so only (ii) and (iii) converge.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Probability and Statistics",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "A pot has two red and two blue balls. Two balls drawn randomly without replacement. Probability they have different colours is",
+    "options": [
+      "2/3",
+      "1/3",
+      "1/2",
+      "1"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "Total pairs = C(4,2) = 6. Mixed pairs = 2 x 2 = 4, so probability = 4/6 = 2/3.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Signals and Systems",
+    "topic": "Fourier Transform",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "Real signal f(t) has Fourier transform F(omega) = integral f(t) e^(-j omega t) dt. Which is always TRUE?",
+    "options": [
+      "|F(omega)| <= integral |f(t)| dt",
+      "|F(omega)| > integral |f(t)| dt",
+      "|F(omega)| <= integral f(t) dt",
+      "|F(omega)| >= integral f(t) dt"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "By triangle inequality for integrals, |integral f(t)e^(-j omega t) dt| <= integral |f(t)| |e^(-j omega t)| dt = integral |f(t)| dt.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Digital Circuits",
+    "topic": "Boolean Algebra and Logic Gates",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "3-input majority gate: output F = 1 if two or more inputs X,Y,Z are 1, else 0. Boolean expression for F is",
+    "options": [
+      "XY + YZ + ZX",
+      "X xor Y xor Z",
+      "X + Y + Z",
+      "XYZ"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "F is 1 for input combinations 011, 101, 110 and 111. Minimising this sum of products gives XY + YZ + ZX.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Communications",
+    "topic": "Information Theory",
+    "year": 2025,
+    "type": "NAT",
+    "question": "Generator matrix of (6,3) binary linear block code has rows [1,0,0,1,0,1], [0,1,0,0,1,1], [0,0,1,1,1,0]. Minimum Hamming distance d_min equals _______.",
+    "options": null,
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "Non-zero codewords are sums of generator rows; the smallest weight among them is 3 (each row itself has weight 3, and no combination has weight 1 or 2). For a linear code d_min equals minimum non-zero weight, so d_min = 3.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Control Systems",
+    "topic": "Controllers",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "Plant G(s) = 1/(10 s^2) with controller M(s) in unity feedback. (i) No integral controller M(s)=KI/s, KI>0, stabilises the loop. (ii) Some PD controller M(s)=KP + s KD, KP,KD>0, stabilises it. Which is correct?",
+    "options": [
+      "(i) TRUE, (ii) FALSE",
+      "(i) FALSE, (ii) TRUE",
+      "Both FALSE",
+      "Both TRUE"
+    ],
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "With integral control the characteristic polynomial is 10 s^3 + KI, missing s^2 and s terms, so it cannot be Hurwitz. With PD control it is 10 s^2 + KD s + KP, Hurwitz for positive gains. Both statements are true.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Control Systems",
+    "topic": "Stability",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "p(s) = s^5 + 7s^4 + 3s^3 - 33s^2 + 2s - 40. L, I, R are numbers of roots with negative, zero, positive real parts. Correct option is",
+    "options": [
+      "L=2, I=2, R=1",
+      "L=3, I=2, R=0",
+      "L=1, I=2, R=2",
+      "L=0, I=4, R=1"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "solution": "Routh array with an auxiliary equation shows one pair of purely imaginary roots, one right-half-plane root and two left-half-plane roots. Hence L = 2, I = 2, R = 1.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Signals and Systems",
+    "topic": "Sampling",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "Bandlimited f(t) with spectrum zero outside [-omega_c, omega_c] is sampled by impulse train p(t) = sum delta(t - tau - n Ts), tau > 0, then passed through ideal lowpass filter with cutoff omega_c and passband gain Ts. Output is",
+    "options": [
+      "f(t) if Ts < pi/omega_c",
+      "f(t - tau) if Ts < pi/omega_c",
+      "f(t - tau) if Ts < 2pi/omega_c",
+      "Ts f(t) if Ts < 2pi/omega_c"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "solution": "Sampling offset tau only changes the phase of spectral replicas, not their magnitudes. If Ts < pi/omega_c there is no aliasing and the filter with gain Ts reconstructs f(t) exactly.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Communications",
+    "topic": "Digital Communication",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "Symbol S uniform on {-2,0,2}, received Y = S + N, N zero-mean Gaussian independent of S, ML decoding. Error probability Pe = alpha P(N > 1). Alpha is",
+    "options": [
+      "1/3",
+      "1",
+      "2/3",
+      "4/3"
+    ],
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "Decision boundaries are at -1 and 1. End symbols err with probability P(N>1) each, middle symbol with 2P(N>1). Averaging with weights 1/3 gives Pe = (4/3) P(N>1), so alpha = 4/3.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Communications",
+    "topic": "Random Processes",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "f(t) = sum_{n=1}^{N} a_n p(t - nT), p(t)=1 on [0,0.5T] else 0, a_n pairwise independent zero-mean unit-variance. (i) Mean of f(t) independent of t. (ii) Autocorrelation E[f(t)f(t+tau)] independent of t for all tau.",
+    "options": [
+      "(i) TRUE, (ii) FALSE",
+      "Both TRUE",
+      "Both FALSE",
+      "(i) FALSE, (ii) TRUE"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "Each a_n has zero mean, so E[f(t)] = 0 for all t. But pulses exist only for finite n = 1..N, so overlap statistics depend on absolute t; autocorrelation is not time-invariant.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Digital Circuits",
+    "topic": "Data Converters",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "10-bit ADC, sampling frequency 1 MHz, full-scale 3.3 V, input sinusoid 500 kHz. Maximum SNR (dB) and output data rate (Mbps) are",
+    "options": [
+      "61.96 and 10",
+      "61.96 and 5",
+      "33.36 and 10",
+      "33.36 and 5"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "Ideal SNR = 6.02N + 1.76 = 6.02x10 + 1.76 = 61.96 dB. Data rate = 10 bits x 1 MHz = 10 Mbps.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electronic Devices",
+    "topic": "Semiconductor Physics",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "Intrinsic carrier concentration 2.5 x 10^16 /m^3 at 300 K, electron mobility 0.15 m^2/Vs, hole mobility 0.05 m^2/Vs, e = 1.6 x 10^-19 C. Intrinsic resistivity in k ohm.m is",
+    "options": [
+      "1.65",
+      "1.25",
+      "0.85",
+      "1.95"
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "solution": "Conductivity sigma = e ni (mu_n + mu_p) = 1.6e-19 x 2.5e16 x 0.20 = 8 x 10^-4 S/m. Resistivity = 1/sigma = 1250 ohm.m = 1.25 k ohm.m.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electronic Devices",
+    "topic": "Semiconductor Physics",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "Electron mobility in non-degenerate germanium at 300 K is 0.38 m^2/Vs. Electron diffusivity Dn in cm^2/s (nearest integer) is (kB = 1.38e-23 J/K, e = 1.6e-19 C)",
+    "options": [
+      "26",
+      "98",
+      "38",
+      "10"
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "solution": "Einstein relation: Dn = mu_n kB T/e = 0.38 x 0.0259 approx 0.0098 m^2/s. Converting, 0.0098 x 10^4 = 98 cm^2/s.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electromagnetics",
+    "topic": "Electrostatics",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "Square sheet 4 m x 4 m in x-y plane, x from -2 to 2, y from -2 to 2, surface charge density rho_s(x,y) = 4|y| microC/m^2. Total charge in microC (nearest integer) is",
+    "options": [
+      "16",
+      "85",
+      "64",
+      "256"
+    ],
+    "answer": 2,
+    "difficulty": 2,
+    "solution": "Integrate over x gives factor 4. Integral of 4|y| from y=-2 to 2 is 16, so total charge = 4 x 16 = 64 microC.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electromagnetics",
+    "topic": "Electromagnetic Theory",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "Electric field 0.01 V/m along length of copper wire, diameter 1 mm, conductivity 5.8 x 10^7 S/m. Current in amperes (two decimal places) is",
+    "options": [
+      "0.46",
+      "1.82",
+      "0.58",
+      "1.12"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "Current density J = sigma E = 5.8 x 10^5 A/m^2. Area = pi (0.5e-3)^2 = 7.85e-7 m^2, so I = J x area approx 0.46 A.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Probability and Statistics",
+    "year": 2025,
+    "type": "NAT",
+    "question": "Two fair dice rolled, X = sum of outcomes. Expectation of X (two decimal places) is _______.",
+    "options": null,
+    "answer": 7,
+    "difficulty": 1,
+    "solution": "Each die has mean 3.5. By linearity of expectation, E[X] = 3.5 + 3.5 = 7.00.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra",
+    "year": 2025,
+    "type": "NAT",
+    "question": "a = [1,1], b = [0, 3 sqrt(2)]. For real x, min over x of ||a x - b||_2 (two decimal places) is _______.",
+    "options": null,
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "Projection of b on a: x = (a.b)/(a.a) = 3sqrt(2)/2. Residual norm squared = ||b||^2 - (a.b)^2/||a||^2 = 18 - 18/2 = 9, so minimum norm is 3.00.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Communications",
+    "topic": "Information Theory",
+    "year": 2025,
+    "type": "NAT",
+    "question": "Bernoulli X,Y in {0,1} with P(0,0)=0.06, P(0,1)=0.14, P(1,0)=0.24, P(1,1)=0.56. Mutual information I(X;Y) in bits (two decimal places) is _______.",
+    "options": null,
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "Marginals: P(X=0)=0.2, P(X=1)=0.8, P(Y=0)=0.3, P(Y=1)=0.7. Each joint probability equals product of marginals, so X and Y are independent and I(X;Y) = 0.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electronic Devices",
+    "topic": "P-N Junction",
+    "year": 2025,
+    "type": "NAT",
+    "question": "Ideal germanium p-n diode, reverse saturation current 10 microA at 300 K. Forward voltage for 100 mA current, in volts (two decimal places), is _______. (kB=1.38e-23, e=1.6e-19)",
+    "options": null,
+    "answer": 0.24,
+    "difficulty": 2,
+    "solution": "I = Is (e^(V/VT) - 1) with VT approx 0.0259 V. V = VT ln(100mA/10microA) = 0.0259 x ln(10000) approx 0.24 V.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electromagnetics",
+    "topic": "Transmission Lines",
+    "year": 2025,
+    "type": "NAT",
+    "question": "50 ohm lossless line terminated in ZL = (50 - j75) ohm. Average incident power 10 mW. Average power delivered to load in mW (one decimal place) is _______.",
+    "options": null,
+    "answer": 6.4,
+    "difficulty": 2,
+    "solution": "Reflection coefficient magnitude: |Gamma| = 75/sqrt(100^2+75^2) = 75/125 = 0.6. Delivered power = incident x (1 - |Gamma|^2) = 10 x 0.64 = 6.4 mW.",
+    "source": "GATE EC 2025"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Differential Equations",
+    "year": 2026,
+    "type": "MCQ",
+    "question": "dw/dt = A w, w(0) = [1,1], solution w(t) = e^t u_x + e^(-2t) u_y. Matrix A is",
+    "options": [
+      "[[1,0],[0,-2]]",
+      "[[-1,0],[0,2]]",
+      "[[0,-2],[1,0]]",
+      "[[0,2],[-1,0]]"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "Each component evolves independently: dw_x/dt = e^t = w_x and dw_y/dt = -2e^(-2t) = -2 w_y. Hence A is diagonal with entries 1 and -2.",
+    "source": "GATE EC 2026"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Vector Calculus",
+    "year": 2026,
+    "type": "MCQ",
+    "question": "Surface z^2 = 2x^2 - y^2, unit normals n and -n at point P = i + sqrt(2) k. Which vector can be n?",
+    "options": [
+      "i - sqrt(2) k",
+      "(2/3)i - (1/3)k",
+      "sqrt(2)i - sqrt(3)k",
+      "(sqrt(2)i - k)/sqrt(3)"
+    ],
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "Write surface as F = 2x^2 - y^2 - z^2 = 0. Gradient at (1,0,sqrt2) is (4, 0, -2sqrt2), direction (sqrt2, 0, -1). Normalising gives (sqrt2 i - k)/sqrt3.",
+    "source": "GATE EC 2026"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electromagnetics",
+    "topic": "Plane Waves",
+    "year": 2026,
+    "type": "MCQ",
+    "question": "E(z,t) = E0 [x_hat cos(omega t - kz) + y_hat sin(omega t - kz)] in right-handed coordinates. Polarization is",
+    "options": [
+      "Right-handed circularly polarized",
+      "Left-handed circularly polarized",
+      "Linearly polarized",
+      "Linearly polarized at -45 degrees to x"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "Equal amplitudes with 90 degree phase difference give circular polarization. Rotation sense relative to +z propagation makes it right-handed.",
+    "source": "GATE EC 2026"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Communications",
+    "topic": "Digital Communication",
+    "year": 2026,
+    "type": "NAT",
+    "question": "16-QAM over AWGN, ML receiver, information bit rate 4 x 10^6 bits/s. Minimum transmission bandwidth in MHz (two decimal places) is _______.",
+    "options": null,
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "16-QAM carries 4 bits per symbol, so symbol rate is 4 Mbps / 4 = 1 Msymbol/s. Minimum (Nyquist) bandwidth equals symbol rate, i.e. 1 MHz.",
+    "source": "GATE EC 2026"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electromagnetics",
+    "topic": "Waveguides",
+    "year": 2026,
+    "type": "NAT",
+    "question": "Cutoff frequency in GHz for dominant TE10 mode of air-filled rectangular waveguide, inner dimension 0.28 inch x 0.14 inch (two decimal places), is _______.",
+    "options": null,
+    "answer": 21.08,
+    "difficulty": 2,
+    "solution": "Broad dimension a = 0.28 inch = 7.112 mm. TE10 cutoff fc = c/(2a) = 3e8/(2 x 7.112e-3) approx 21.08 GHz.",
+    "source": "GATE EC 2026"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electromagnetics",
+    "topic": "Microwave Engineering",
+    "year": 2026,
+    "type": "NAT",
+    "question": "Lossy passive two-port: |S11| and |S21| intersect at -4 dB. Percentage of power dissipated at intersection frequency (two decimal places) is _______.",
+    "options": null,
+    "answer": 20.38,
+    "difficulty": 2,
+    "solution": "At intersection |S11|^2 = |S21|^2 = 10^(-4/10) = 0.398. Reflected plus transmitted fraction is 0.796, so dissipated fraction is 0.204, about 20.38 percent.",
+    "source": "GATE EC 2026"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Digital Circuits",
+    "topic": "Sequential Circuits",
+    "year": 2026,
+    "type": "NAT",
+    "question": "Negative-edge JK flip-flop, J = K = logic high, clock square wave 10 cycles/second. Output Q frequency in cycles/second (two decimal places) is _______.",
+    "options": null,
+    "answer": 5,
+    "difficulty": 1,
+    "solution": "With J = K = 1 the flip-flop toggles on each active clock edge, dividing frequency by 2. Output frequency is 5 Hz.",
+    "source": "GATE EC 2026"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Calculus",
+    "year": 2026,
+    "type": "MCQ",
+    "question": "SA = sum_{n=1}^{infinity} n^2/2^n, SB = 1 + 1/2 + 1/8 + 1/16 + 1/64 + 1/128 + 1/512 + ... Which is correct?",
+    "options": [
+      "Both SA and SB converge.",
+      "Neither converges.",
+      "SA converges but SB does not.",
+      "SB converges but SA does not."
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "SA converges by ratio test since successive ratio tends to 1/2. SB terms are bounded by a convergent geometric series, so SB also converges.",
+    "source": "GATE EC 2026"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Control Systems",
+    "topic": "Compensators",
+    "year": 2026,
+    "type": "MCQ",
+    "question": "Plant G(s)=1/((s+1)(s+2)) cascaded with compensator C(s)=K(s+alpha), K,alpha positive, unity negative feedback. For closed-loop poles at -3 +/- j sqrt(5), (K, alpha) is",
+    "options": [
+      "2, 3",
+      "3, 4",
+      "2, 4",
+      "3, 3"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "Characteristic equation: s^2 + (3+K)s + (2 + K alpha) = 0. Desired poles give s^2 + 6s + 14, so K = 3 and 2 + 3 alpha = 14, giving alpha = 4.",
+    "source": "GATE EC 2026"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Vector Calculus",
+    "year": 2022,
+    "type": "MCQ",
+    "question": "F(x,y) = x i + y j. Closed contour C (two horizontal lines joined by unit-radius semicircular arcs) traversed counter-clockwise. Closed path integral of F . dr is",
+    "options": [
+      "0",
+      "1",
+      "8 + 2 pi",
+      "-1"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "F is gradient of (x^2+y^2)/2, a conservative field. Line integral around any closed curve is therefore zero.",
+    "source": "GATE EC 2022"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Signals and Systems",
+    "topic": "Convolution",
+    "year": 2022,
+    "type": "NAT",
+    "question": "x1(t) = e^(-t) u(t), x2(t) = u(t) - u(t-2), y(t) = convolution of x1 and x2. Limit of y(t) as t -> infinity (one decimal place) is _______.",
+    "options": null,
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "x2 is a finite pulse and x1 decays exponentially. For large t the convolution integral involves e^(-t) times a bounded factor, so y(t) tends to 0.",
+    "source": "GATE EC 2022"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electronic Devices",
+    "topic": "MOS Capacitor",
+    "year": 2022,
+    "type": "NAT",
+    "question": "Ideal MOS capacitor (p-type) in strong inversion at VG = 2 V has inversion charge density 2.2 microC/cm^2, Cox = 1.7 microF/cm^2. At VG = 4 V, Q_IN in microC/cm^2 (one decimal place) is _______.",
+    "options": null,
+    "answer": 5.6,
+    "difficulty": 2,
+    "solution": "In strong inversion extra gate voltage adds inversion charge Cox per volt. Increase of 2 V adds 3.4 microC/cm^2, so Q_IN = 2.2 + 3.4 = 5.6 microC/cm^2.",
+    "source": "GATE EC 2022"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Communications",
+    "topic": "Digital Communication",
+    "year": 2022,
+    "type": "NAT",
+    "question": "Symbol stream alternates QPSK and 16-QAM symbols at 1 mega-symbol/second. Raw data rate in Mbps (one decimal place) is _______.",
+    "options": null,
+    "answer": 3,
+    "difficulty": 1,
+    "solution": "QPSK carries 2 bits/symbol and 16-QAM carries 4 bits/symbol. Alternating average is 3 bits/symbol, at 1 Msymbol/s giving 3 Mbps.",
+    "source": "GATE EC 2022"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Calculus",
+    "year": 2022,
+    "type": "MCQ",
+    "question": "f(x) = 8 ln x - x^2 + 3 attains its minimum over [1, e] at x =",
+    "options": [
+      "2",
+      "1",
+      "e",
+      "(1+e)/2"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "f'(x) = 8/x - 2x = 0 at x = 2, which is a local maximum. Minimum is at an endpoint: f(1) = 2 and f(e) approx 3.61, so minimum at x = 1.",
+    "source": "GATE EC 2022"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Analog Circuits",
+    "topic": "MOSFET Amplifiers",
+    "year": 2022,
+    "type": "MCQ",
+    "question": "Ideal long-channel nMOSFET, L = 10 micrometre, W = 100 micrometre, mu_n Cox = 1 mA/V^2, Vt = 1 V, VGS = [2 - sin(2t)] V, VDS = 1 V. Maximum drain current is",
+    "options": [
+      "40 mA",
+      "20 mA",
+      "15 mA",
+      "5 mA"
+    ],
+    "answer": 2,
+    "difficulty": 2,
+    "solution": "k = mu_n Cox (W/L) = 10 mA/V^2. VGS is maximum 3 V, and VDS = 1 V is below VGS-Vt = 2 V, so linear region: ID = k[(VGS-Vt)VDS - VDS^2/2] = 10[2 - 0.5] = 15 mA.",
+    "source": "GATE EC 2022"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Signals and Systems",
+    "topic": "DFT",
+    "year": 2022,
+    "type": "NAT",
+    "question": "x = [1,0,0,0,2,0,0,0], X = 8-point DFT of x, y = DFT(X). Value of y[0] (one decimal place) is _______.",
+    "options": null,
+    "answer": 8,
+    "difficulty": 2,
+    "solution": "y[0] is sum of all X[k]. Sum of DFT samples equals N times x[0] = 8 x 1 = 8.",
+    "source": "GATE EC 2022"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electronic Devices",
+    "topic": "Semiconductor Physics",
+    "year": 2021,
+    "type": "MCQ",
+    "question": "Energy band diagram of p-type bar length L in equilibrium, valence band sloped due to non-uniform doping, difference between valence band levels at two edges is Delta, electron charge q. Magnitude of electric field inside bar is",
+    "options": [
+      "Delta/(qL)",
+      "2Delta/(qL)",
+      "Delta/(2qL)",
+      "3Delta/(2qL)"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "Band edge energy changes by Delta over length L, corresponding to potential change Delta/q. Electric field magnitude is potential gradient, Delta/(qL).",
+    "source": "GATE EC 2021"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electromagnetics",
+    "topic": "Plane Waves",
+    "year": 2021,
+    "type": "MCQ",
+    "question": "Plane wave in free space (z>=0) incident normally on z=0, region z<0 lossless with epsilon=epsilon0, mu=4mu0. Reflection coefficient is",
+    "options": [
+      "1/3",
+      "3/5",
+      "2/5",
+      "2/3"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "Intrinsic impedance of medium is sqrt(mu/epsilon) = 2 eta0. Gamma = (2eta0 - eta0)/(2eta0 + eta0) = 1/3.",
+    "source": "GATE EC 2021"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Digital Circuits",
+    "topic": "Data Converters",
+    "year": 2021,
+    "type": "NAT",
+    "question": "8-bit unipolar DAC, full-scale 0 to 7.68 V, input code 10010110 (MSB left). Analog output in volts (one decimal place) is _______.",
+    "options": null,
+    "answer": 4.5,
+    "difficulty": 1,
+    "solution": "Code value is 150 and step size is 7.68/256 = 0.03 V. Output = 150 x 0.03 = 4.5 V.",
+    "source": "GATE EC 2021"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Communications",
+    "topic": "Analog Communication",
+    "year": 2021,
+    "type": "NAT",
+    "question": "AM single-tone modulation index 50 percent. Carrier and one sideband suppressed. Percentage power saved (one decimal place) is _______.",
+    "options": null,
+    "answer": 94.4,
+    "difficulty": 2,
+    "solution": "Total AM power = Pc(1 + mu^2/2) = 1.125 Pc. Remaining one sideband power = Pc mu^2/4 = 0.0625 Pc. Saved fraction = (1.125-0.0625)/1.125 = 94.4 percent.",
+    "source": "GATE EC 2021"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Communications",
+    "topic": "Digital Communication",
+    "year": 2021,
+    "type": "NAT",
+    "question": "4 kHz sinusoid amplitude 4 V fed to delta modulator sampling at 32 kHz. Minimum step size to avoid slope overload, in volts (two decimal places), is _______.",
+    "options": null,
+    "answer": 3.14,
+    "difficulty": 2,
+    "solution": "Maximum signal slope is 2 pi fm Am. Step size must satisfy Delta x fs >= that slope, so Delta >= 2 pi x 4000 x 4 / 32000 = pi approx 3.14 V.",
+    "source": "GATE EC 2021"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electromagnetics",
+    "topic": "Optical Fiber",
+    "year": 2021,
+    "type": "NAT",
+    "question": "Optical fiber core index 1.50, cladding 1.48. Critical propagation angle, maximum angle beam makes with fiber axis for total internal reflection, in degrees (two decimal places), is _______.",
+    "options": null,
+    "answer": 9.37,
+    "difficulty": 2,
+    "solution": "Angle with axis satisfies cos(theta) = n_clad/n_core = 1.48/1.50. Theta = arccos(0.9867) approx 9.37 degrees.",
+    "source": "GATE EC 2021"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra",
+    "year": 2021,
+    "type": "NAT",
+    "question": "Real 2x2 non-singular matrix A = [[x, -3],[3, 4]], x positive, repeated eigenvalue. Value of x (one decimal place) is _______.",
+    "options": null,
+    "answer": 10,
+    "difficulty": 2,
+    "solution": "Repeated eigenvalue requires discriminant (x-4)^2 + 4(-9) = 0, i.e. (x-4)^2 = 36. Positive x gives x = 10.",
+    "source": "GATE EC 2021"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Signals and Systems",
+    "topic": "Fourier Series",
+    "year": 2021,
+    "type": "NAT",
+    "question": "Real even periodic x(t), period 6, average value 2, exponential Fourier coefficients a_k = k for 1<=k<=3, 0 for k>3. Average power (one decimal place) is _______.",
+    "options": null,
+    "answer": 32,
+    "difficulty": 2,
+    "solution": "a0 = 2 and evenness gives a_-k = a_k. Parseval: power = |a0|^2 + 2(|a1|^2+|a2|^2+|a3|^2) = 4 + 2(1+4+9) = 32.",
+    "source": "GATE EC 2021"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Communications",
+    "topic": "Analog Communication",
+    "year": 2021,
+    "type": "NAT",
+    "question": "Superheterodyne receiver tuned to 600 kHz, local oscillator 1000 kHz. Image frequency in kHz is _______.",
+    "options": null,
+    "answer": 1400,
+    "difficulty": 1,
+    "solution": "IF = 1000 - 600 = 400 kHz. Image is on other side of LO: 1000 + 400 = 1400 kHz.",
+    "source": "GATE EC 2021"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Digital Circuits",
+    "topic": "Microprocessors",
+    "year": 2020,
+    "type": "NAT",
+    "question": "In an 8085 microprocessor, number of address lines required to access a 16 K byte memory bank is _______.",
+    "options": null,
+    "answer": 14,
+    "difficulty": 1,
+    "solution": "16K = 2^14 locations, so 14 address lines are needed.",
+    "source": "GATE EC 2020"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Digital Circuits",
+    "topic": "Data Converters",
+    "year": 2020,
+    "type": "NAT",
+    "question": "10-bit D/A converter calibrated 0 to 10 V. Input 13A in hex. Output in volts (three decimal places) is _______.",
+    "options": null,
+    "answer": 3.069,
+    "difficulty": 1,
+    "solution": "13A hex = 314 decimal. Output = 314/1023 x 10 approx 3.069 V.",
+    "source": "GATE EC 2020"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Complex Analysis",
+    "year": 2019,
+    "type": "MCQ",
+    "question": "Which function is analytic over entire complex plane?",
+    "options": [
+      "ln(z)",
+      "e^(1/z)",
+      "1/(1-z)",
+      "cos(z)"
+    ],
+    "answer": 3,
+    "difficulty": 1,
+    "solution": "ln z has branch cut, e^(1/z) singular at 0, 1/(1-z) pole at z=1. cos z is entire.",
+    "source": "GATE EC 2019"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Differential Equations",
+    "year": 2019,
+    "type": "MCQ",
+    "question": "Families of curves from dy/dx = -(x/y)^n for n=-1 and n=+1 respectively are",
+    "options": [
+      "Parabolas and Circles",
+      "Circles and Hyperbolas",
+      "Hyperbolas and Circles",
+      "Hyperbolas and Parabolas"
+    ],
+    "answer": 2,
+    "difficulty": 2,
+    "solution": "n=-1: dy/dx = -y/x gives xy = constant, hyperbolas. n=1: x dx + y dy = 0 gives x^2+y^2 = constant, circles.",
+    "source": "GATE EC 2019"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Networks",
+    "topic": "Two-Port Networks",
+    "year": 2019,
+    "type": "MCQ",
+    "question": "Two-port resistive network: 5 V at Port 1, Port 2 shorted, short-circuit current 1 A. If 5 V applied at Port 2 and Port 1 shorted, short-circuit current at Port 1 is",
+    "options": [
+      "0.5 A",
+      "1 A",
+      "2 A",
+      "2.5 A"
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "solution": "Resistive network is reciprocal, so transfer admittance is same both ways. Current remains 1 A.",
+    "source": "GATE EC 2019"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Communications",
+    "topic": "Information Theory",
+    "year": 2019,
+    "type": "MCQ",
+    "question": "Linear Hamming code maps 0001 -> 0000111 and 0011 -> 1100110. Message 0010 maps to",
+    "options": [
+      "0010011",
+      "1100001",
+      "1111000",
+      "1111111"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "Linearity: code(0010) = code(0011) xor code(0001) = 1100110 xor 0000111 = 1100001.",
+    "source": "GATE EC 2019"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electromagnetics",
+    "topic": "Electrostatics",
+    "year": 2019,
+    "type": "MCQ",
+    "question": "Electric flux through quarter-cylinder height H due to infinitely long line charge density Q along cylinder axis is",
+    "options": [
+      "HQ/epsilon0",
+      "HQ/(4 epsilon0)",
+      "H epsilon0/(4Q)",
+      "4H/(Q epsilon0)"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "Total flux per height H through full cylinder is HQ/epsilon0 by Gauss law. Quarter cylinder takes one fourth: HQ/(4 epsilon0).",
+    "source": "GATE EC 2019"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electromagnetics",
+    "topic": "Electromagnetic Theory",
+    "year": 2019,
+    "type": "MCQ",
+    "question": "Match Maxwell equations: 1 div D, 2 curl E, 3 div B, 4 curl H with P 0, Q rho, R -dB/dt, S J + dD/dt",
+    "options": [
+      "1-P,2-R,3-Q,4-S",
+      "1-Q,2-R,3-P,4-S",
+      "1-Q,2-S,3-P,4-R",
+      "1-R,2-Q,3-S,4-P"
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "solution": "Gauss: div D = rho; Faraday: curl E = -dB/dt; div B = 0; Ampere: curl H = J + dD/dt.",
+    "source": "GATE EC 2019"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Digital Circuits",
+    "topic": "CMOS Circuits",
+    "year": 2019,
+    "type": "MCQ",
+    "question": "CMOS inverter equal rise/fall times. Width of pMOS increased. Effect on noise margins NML and NMH?",
+    "options": [
+      "NML increases, NMH decreases",
+      "NML decreases, NMH increases",
+      "Both increase",
+      "No change"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "Stronger pMOS shifts switching threshold up, increasing low noise margin and decreasing high noise margin.",
+    "source": "GATE EC 2019"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Complex Analysis",
+    "year": 2019,
+    "type": "NAT",
+    "question": "Contour integral (1/(2 pi j)) oint (z + 1/z)^2 dz over unit circle |z|=1 is _______.",
+    "options": null,
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "Expand: z^2 + 2 + 1/z^2 has no 1/z term, so residue at 0 is zero and integral is 0.",
+    "source": "GATE EC 2019"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra",
+    "year": 2019,
+    "type": "NAT",
+    "question": "Number of distinct eigenvalues of upper triangular matrix with diagonal entries 2,1,3,2 is _______.",
+    "options": null,
+    "answer": 3,
+    "difficulty": 1,
+    "solution": "Eigenvalues are diagonal entries 2,1,3,2. Distinct values are {1,2,3}, count 3.",
+    "source": "GATE EC 2019"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Probability and Statistics",
+    "year": 2019,
+    "type": "NAT",
+    "question": "E[2X+Y]=0 and E[X+2Y]=33. E[X]+E[Y] = _______.",
+    "options": null,
+    "answer": 11,
+    "difficulty": 1,
+    "solution": "Add equations: 3(E[X]+E[Y]) = 33, so sum is 11.",
+    "source": "GATE EC 2019"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Probability and Statistics",
+    "year": 2019,
+    "type": "NAT",
+    "question": "Z exponential mean 1. Pr(Z>2 | Z>1) rounded to two decimal places is _______.",
+    "options": null,
+    "answer": 0.37,
+    "difficulty": 1,
+    "solution": "Memoryless property: conditional probability equals Pr(Z>1) = e^(-1) approx 0.37.",
+    "source": "GATE EC 2019"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electromagnetics",
+    "topic": "Antennas",
+    "year": 2019,
+    "type": "NAT",
+    "question": "Radiation resistance of small dipole length l at 3 GHz is 3 ohms. Length changed by 1 percent. Percentage change in radiation resistance (two decimal places) is _______ percent.",
+    "options": null,
+    "answer": 2.01,
+    "difficulty": 2,
+    "solution": "Radiation resistance proportional to (l/lambda)^2. 1 percent length increase gives factor 1.01^2 = 1.0201, i.e. 2.01 percent increase.",
+    "source": "GATE EC 2019"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Calculus",
+    "year": 2019,
+    "type": "MCQ",
+    "question": "Differentiable f, f(-1)=0, |f'(x)| <= 2. For x in [-2,2], necessarily true inequality is",
+    "options": [
+      "f(x) <= (1/2)|x+1|",
+      "f(x) <= 2|x+1|",
+      "f(x) <= (1/2)|x|",
+      "f(x) <= 2|x|"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "Mean value theorem: |f(x)-f(-1)| <= 2|x+1|. Hence f(x) <= 2|x+1|.",
+    "source": "GATE EC 2019"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Vector Calculus",
+    "year": 2019,
+    "type": "MCQ",
+    "question": "Line integral oint (x dy - y dx) counterclockwise around region union of 2x3 rectangle and semicircle radius 1 evaluates to",
+    "options": [
+      "6 + pi/2",
+      "8 + pi",
+      "12 + pi",
+      "16 + 2 pi"
+    ],
+    "answer": 2,
+    "difficulty": 2,
+    "solution": "Green theorem: integrand curl factor is 2, so integral = 2 x area. Area = 6 + pi/2, giving 12 + pi.",
+    "source": "GATE EC 2019"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Signals and Systems",
+    "topic": "Digital Filters",
+    "year": 2019,
+    "type": "MCQ",
+    "question": "Three-tap causal filter h[0]=1,h[1]=a,h[2]=b gives zero output for x[n]=c1 exp(-j pi n/2)+c2 exp(j pi n/2). Values a,b are",
+    "options": [
+      "a=1,b=1",
+      "a=0,b=-1",
+      "a=-1,b=1",
+      "a=0,b=1"
+    ],
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "Filter must null frequencies +/- pi/2: 1 + a e^(-j pi/2) + b e^(-j pi) = 1 - ja - b = 0 for both signs, giving a=0, b=1.",
+    "source": "GATE EC 2019"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Control Systems",
+    "topic": "State Space",
+    "year": 2019,
+    "type": "MCQ",
+    "question": "State space x_dot = A x + B u, y = C x, B=[0,0,1]^T. For transfer function 1/(s^3+3s^2+2s+1), A and C are",
+    "options": [
+      "A companion last row [-1,-2,-3], C=[1,0,0]",
+      "A companion last row [-3,-2,-1], C=[1,0,0]",
+      "A companion last row [-1,-2,-3], C=[0,0,1]",
+      "A companion last row [-3,-2,-1], C=[0,0,1]"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "Controllable canonical form has last row as negative denominator coefficients in increasing order: [-1,-2,-3], output picks first state C=[1,0,0].",
+    "source": "GATE EC 2019"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electronic Devices",
+    "topic": "Optoelectronics",
+    "year": 2019,
+    "type": "MCQ",
+    "question": "Quantum efficiency eta and responsivity R at wavelength lambda micrometre in p-i-n photodetector are related by",
+    "options": [
+      "R = eta lambda/1.24",
+      "R = lambda/(eta x 1.24)",
+      "R = 1.24 lambda/eta",
+      "R = 1.24/(eta lambda)"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "R = eta q lambda/(h c). With lambda in micrometres, q/(hc) gives 1/1.24, so R = eta lambda/1.24 A/W.",
+    "source": "GATE EC 2019"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electromagnetics",
+    "topic": "Electromagnetic Theory",
+    "year": 2019,
+    "type": "MCQ",
+    "question": "Parallel wires W1,W2 carry I and 2I opposite directions, separated 4r. Magnetic field magnitude between wires at distance r from W1 is",
+    "options": [
+      "mu0 I/(6 pi r)",
+      "6 mu0 I/(5 pi r)",
+      "5 mu0 I/(6 pi r)",
+      "mu0^2 I^2/(2 pi r^2)"
+    ],
+    "answer": 2,
+    "difficulty": 2,
+    "solution": "Fields add between wires: B = mu0 I/(2 pi r) + mu0 (2I)/(2 pi 3r) = mu0 I/(2 pi r) x 5/3 = 5 mu0 I/(6 pi r).",
+    "source": "GATE EC 2019"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electromagnetics",
+    "topic": "Waveguides",
+    "year": 2019,
+    "type": "MCQ",
+    "question": "Waveguide dispersion k = (1/c) sqrt(omega^2 - omega0^2), c=3e8 m/s. Group velocity 2e8 m/s, phase velocity is",
+    "options": [
+      "1.5e8 m/s",
+      "2e8 m/s",
+      "3e8 m/s",
+      "4.5e8 m/s"
+    ],
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "For this dispersion vp x vg = c^2. vp = 9e16 / 2e8 = 4.5e8 m/s.",
+    "source": "GATE EC 2019"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Analog Circuits",
+    "topic": "Diode Circuits",
+    "year": 2019,
+    "type": "MCQ",
+    "question": "Zener breakdown 20 V, max current 60 mA, R1=200 ohm series, RL=1 kohm load. Range of Vi maintaining Zener on state is",
+    "options": [
+      "22 V to 34 V",
+      "24 V to 36 V",
+      "18 V to 24 V",
+      "20 V to 28 V"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "Load current at 20 V is 20 mA. Vi minimum when Zener current zero: 20 + 200x0.02 = 24 V. Maximum with 60 mA Zener: total 80 mA, Vi = 20 + 200x0.08 = 36 V.",
+    "source": "GATE EC 2019"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Control Systems",
+    "topic": "Stability",
+    "year": 2019,
+    "type": "NAT",
+    "question": "Unity feedback, integral compensator K/s, G(s)=1/(s^2+3s+2), K>0. Positive K for exactly two poles on jw axis (two decimal places) is _______.",
+    "options": null,
+    "answer": 6,
+    "difficulty": 3,
+    "solution": "Characteristic: s^3+3s^2+2s+K=0. Routh marginal condition gives K = 3x2 = 6.",
+    "source": "GATE EC 2019"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Engineering Mathematics",
+    "topic": "Differential Equations",
+    "year": 2019,
+    "type": "NAT",
+    "question": "x^2 y'' - 3x y' + 3y = 0, x>0, y(1)=1, y(2)=14. y(1.5) rounded to two decimal places is _______.",
+    "options": null,
+    "answer": 5.25,
+    "difficulty": 3,
+    "solution": "Euler equation trial x^m gives m=1,3, so y = A x + B x^3. Conditions give A+B=1, 2A+8B=14, so B=2, A=-1. y(1.5) = -1.5 + 2x3.375 = 5.25.",
+    "source": "GATE EC 2019"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Communications",
+    "topic": "Digital Communication",
+    "year": 2019,
+    "type": "NAT",
+    "question": "AM signal fc=600 kHz, message 5-15 kHz, sampled 1.2 times Nyquist, 256-level quantizer. Coded bit rate in Mbps (two decimal places) is _______.",
+    "options": null,
+    "answer": 11.81,
+    "difficulty": 3,
+    "solution": "Highest frequency 615 kHz, Nyquist 1.23 MHz, sampling 1.476 MHz. 256 levels need 8 bits, rate = 1.476x8 = 11.81 Mbps.",
+    "source": "GATE EC 2019"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Communications",
+    "topic": "Digital Communication",
+    "year": 2019,
+    "type": "NAT",
+    "question": "X = -1 prob 0.2, +1 prob 0.8, Y=X+N, N uniform [-2,2], threshold decision minimizing error. Minimum error probability (one decimal place) is _______.",
+    "options": null,
+    "answer": 0.1,
+    "difficulty": 3,
+    "solution": "Optimal threshold shifts toward less likely symbol; evaluating error integrals at optimum gives minimum error probability 0.1.",
+    "source": "GATE EC 2019"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electronic Devices",
+    "topic": "P-N Junction",
+    "year": 2019,
+    "type": "NAT",
+    "question": "Ideal pn junction ideality 1 at 300 K. Magnitude reverse bias to reach 75 percent of reverse saturation current, in mV (two decimal places), is _______.",
+    "options": null,
+    "answer": 35.85,
+    "difficulty": 2,
+    "solution": "Current magnitude Is(1 - e^(-V/VT)) = 0.75 Is gives e^(-V/VT)=0.25, V = VT ln4 approx 25.85x1.386 = 35.85 mV.",
+    "source": "GATE EC 2019"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Analog Circuits",
+    "topic": "MOSFET Amplifiers",
+    "year": 2019,
+    "type": "NAT",
+    "question": "Long-channel MOSFET L=1 micrometre, W=10 micrometre, mu_n=800 cm^2/Vs, Cox=3.45e-7 F/cm^2, VT=0.7 V, gate voltage 5 V. Drain saturation current in mA (two decimal places) is _______.",
+    "options": null,
+    "answer": 25.5,
+    "difficulty": 2,
+    "solution": "IDsat = (1/2) mu_n Cox (W/L)(VGS-VT)^2 = 0.5x800x3.45e-7x10x(4.3)^2 approx 25.5 mA.",
+    "source": "GATE EC 2019"
+  },
+  {
+    "exam": "GATE-EC",
+    "subject": "Electromagnetics",
+    "topic": "Waveguides",
+    "year": 2019,
+    "type": "NAT",
+    "question": "Rectangular waveguide width w height h, TE10 and TE11 cutoff frequencies ratio 1:2. Aspect ratio w/h (two decimal places) is _______.",
+    "options": null,
+    "answer": 1.73,
+    "difficulty": 2,
+    "solution": "fc10 proportional 1/w, fc11 proportional sqrt(1/w^2+1/h^2). Ratio 2 gives 1 + (w/h)^2 = 4, so w/h = sqrt(3) approx 1.73.",
+    "source": "GATE EC 2019"
+  }
+]

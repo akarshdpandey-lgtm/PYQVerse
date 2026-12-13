@@ -98,8 +98,8 @@ it to `"0"`).
 
 ## Growing the question bank
 
-The bank ships as a **curated starter set of 206 verified PYQs** (GATE EC 77,
-GATE CS 55, JEE Main 37, NEET 37) — real previous-year questions with checked
+The bank ships as a **curated set of 1,761 verified PYQs** (GATE EC 471,
+GATE CS 440, JEE Main 421, NEET 429; papers 2012–2026) — real previous-year questions with checked
 answers and short solutions. It is *not* "every question on the internet", and
 the app never claims that. It grows paper-by-paper:
 

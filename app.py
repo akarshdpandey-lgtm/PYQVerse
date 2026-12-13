@@ -448,6 +448,47 @@ def exams():
     return jsonify({"exams": out})
 
 
+@app.get("/api/overview")
+def overview():
+    """Real catalogue numbers for the public landing page - nothing invented."""
+    db = get_db()
+    total = db.execute("SELECT COUNT(*) FROM questions").fetchone()[0]
+    with_solutions = db.execute(
+        "SELECT COUNT(*) FROM questions WHERE solution IS NOT NULL AND solution != ''"
+    ).fetchone()[0]
+    years = db.execute(
+        "SELECT MIN(year) AS lo, MAX(year) AS hi FROM questions WHERE year IS NOT NULL"
+    ).fetchone()
+    difficulty = {str(r["difficulty"]): r["n"] for r in db.execute(
+        "SELECT difficulty, COUNT(*) AS n FROM questions GROUP BY difficulty")}
+    types = {r["type"]: r["n"] for r in db.execute(
+        "SELECT type, COUNT(*) AS n FROM questions GROUP BY type")}
+    exams = []
+    for exam in db.execute("SELECT * FROM exams ORDER BY code").fetchall():
+        n = db.execute("SELECT COUNT(*) FROM questions WHERE exam_id=?",
+                       (exam["id"],)).fetchone()[0]
+        subjects = db.execute(
+            "SELECT COUNT(*) FROM subjects WHERE exam_id=?", (exam["id"],)).fetchone()[0]
+        topics = db.execute(
+            """SELECT COUNT(*) FROM topics t JOIN subjects s ON s.id = t.subject_id
+               WHERE s.exam_id=?""", (exam["id"],)).fetchone()[0]
+        exams.append({"id": exam["id"], "code": exam["code"], "name": exam["name"],
+                      "questions": n, "subjects": subjects, "topics": topics})
+    # One real, medium, solution-backed MCQ as the landing "try a question" demo.
+    demo_row = db.execute(
+        QUESTION_SELECT + """ WHERE q.type='MCQ' AND q.difficulty=2
+           AND q.solution IS NOT NULL AND q.solution != ''
+           ORDER BY q.year DESC, q.id LIMIT 1""").fetchone()
+    return jsonify({
+        "total_questions": total,
+        "with_solutions": with_solutions,
+        "year_min": years["lo"], "year_max": years["hi"],
+        "difficulty": difficulty, "types": types,
+        "exams": exams,
+        "demo_question": question_dict(demo_row, include_answer=True) if demo_row else None,
+    })
+
+
 @app.get("/api/questions")
 def questions_list():
     db = get_db()
@@ -752,7 +793,24 @@ def stats():
     studied = db.execute(
         "SELECT COUNT(DISTINCT topic_id) FROM study_logs WHERE user_id=?", (uid,)).fetchone()[0]
     n, c = totals["n"], totals["c"]
+    activity = []
+    for back in range(6, -1, -1):
+        day = date.today() - timedelta(days=back)
+        row = db.execute(
+            """SELECT COUNT(*) AS n, COALESCE(SUM(correct),0) AS c
+               FROM attempts WHERE user_id=? AND date(ts)=?""",
+            (uid, day.isoformat())).fetchone()
+        activity.append({"date": day.isoformat(), "attempts": row["n"],
+                         "correct": row["c"]})
+    bookmarks_n = db.execute(
+        "SELECT COUNT(*) FROM bookmarks WHERE user_id=?", (uid,)).fetchone()[0]
+    mistakes_n = db.execute(
+        """SELECT COUNT(*) FROM attempts a WHERE a.user_id=? AND a.correct=0
+           AND a.id = (SELECT MAX(a2.id) FROM attempts a2
+                       WHERE a2.user_id=a.user_id AND a2.question_id=a.question_id)""",
+        (uid,)).fetchone()[0]
     return jsonify({
+        "activity_7d": activity, "bookmarks": bookmarks_n, "mistakes": mistakes_n,
         "attempts": n, "correct": c,
         "accuracy": round(100.0 * c / n, 1) if n else None,
         "per_subject": [{"subject": r["subject"], "exam": r["exam"], "attempts": r["n"],

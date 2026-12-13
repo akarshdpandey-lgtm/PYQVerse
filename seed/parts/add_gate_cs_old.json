@@ -1,0 +1,3298 @@
+[
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Networks",
+    "topic": "Network Layers",
+    "year": 2012,
+    "type": "MCQ",
+    "question": "The protocol data unit (PDU) for the application layer in the Internet stack is",
+    "options": [
+      "Segment",
+      "Datagram",
+      "Message",
+      "Frame"
+    ],
+    "answer": 2,
+    "difficulty": 1,
+    "solution": "The application layer hands a message to the transport layer, which makes segments, the network layer makes datagrams, and the link layer makes frames.",
+    "source": "GATE CS 2012"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Networks",
+    "topic": "Transport Layer Protocols",
+    "year": 2012,
+    "type": "MCQ",
+    "question": "Which of the following transport layer protocols is used to support electronic mail?",
+    "options": [
+      "SMTP",
+      "IP",
+      "TCP",
+      "UDP"
+    ],
+    "answer": 2,
+    "difficulty": 1,
+    "solution": "SMTP is the application protocol for mail, IP is a network layer protocol, and mail transfer needs reliable delivery, which TCP provides at the transport layer.",
+    "source": "GATE CS 2012"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Networks",
+    "topic": "IP Addressing",
+    "year": 2012,
+    "type": "MCQ",
+    "question": "In the IPv4 addressing format, the number of networks allowed under Class C addresses is",
+    "options": [
+      "2^14",
+      "2^7",
+      "2^21",
+      "2^24"
+    ],
+    "answer": 2,
+    "difficulty": 1,
+    "solution": "Class C uses the leading bits 110, leaving 21 bits for the network part. Hence there are 2^21 Class C networks.",
+    "source": "GATE CS 2012"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Networks",
+    "topic": "Delay Calculations",
+    "year": 2012,
+    "type": "MCQ",
+    "question": "Consider a source computer (S) transmitting a file of size 10^6 bits to a destination computer (D) over a network of two routers (R1 and R2) and three links (L1, L2, and L3). L1 connects S to R1; L2 connects R1 to R2; and L3 connects R2 to D. Let each link be of length 100 km. Assume signals travel over each link at a speed of 10^8 meters per second. Assume that the link bandwidth on each link is 1 Mbps. Let the file be broken down into 1000 packets each of size 1000 bits. Find the total sum of transmission and propagation delays in transmitting the file from S to D?",
+    "options": [
+      "1005 ms",
+      "1010 ms",
+      "3000 ms",
+      "3003 ms"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "solution": "Each packet takes 1000 bits / 1 Mbps = 1 ms to transmit on a link. The first packet needs 3 ms over three links and the remaining 999 follow pipelined, giving 1002 ms, plus 3 x 1 ms propagation, totalling 1005 ms.",
+    "source": "GATE CS 2012"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Networks",
+    "topic": "CIDR and Subnetting",
+    "year": 2012,
+    "type": "MCQ",
+    "question": "An Internet Service Provider (ISP) has the following chunk of CIDR-based IP addresses available with it: 245.248.128.0/20. The ISP wants to give half of this chunk of addresses to Organization A, and a quarter to Organization B, while retaining the remaining with itself. Which of the following is a valid allocation of addresses to A and B?",
+    "options": [
+      "245.248.136.0/21 and 245.248.128.0/22",
+      "245.248.128.0/21 and 245.248.128.0/22",
+      "245.248.132.0/22 and 245.248.132.0/21",
+      "245.248.136.0/24 and 245.248.132.0/21"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "solution": "Half of a /20 is a /21 and a quarter is a /22, and each block must start at a multiple of its size. Giving A 245.248.136.0/21 and B 245.248.128.0/22 satisfies the sizes, alignment and non-overlap.",
+    "source": "GATE CS 2012"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Organization",
+    "topic": "Floating Point Representation",
+    "year": 2012,
+    "type": "MCQ",
+    "question": "The decimal value 0.5 in IEEE single precision floating point representation has",
+    "options": [
+      "fraction bits of 000...000 and exponent value of 0",
+      "fraction bits of 000...000 and exponent value of -1",
+      "fraction bits of 100...000 and exponent value of 0",
+      "no exact representation"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "Write 0.5 = 1.0 x 2^(-1) in normalized form. The mantissa fraction is all zeros and the (unbiased) exponent is -1.",
+    "source": "GATE CS 2012"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Organization",
+    "topic": "Pipelining",
+    "year": 2012,
+    "type": "MCQ",
+    "question": "Register renaming is done in pipelined processors",
+    "options": [
+      "as an alternative to register allocation at compile time",
+      "for efficient access to function parameters and local variables",
+      "to handle certain kinds of hazards",
+      "as part of address translation"
+    ],
+    "answer": 2,
+    "difficulty": 1,
+    "solution": "Renaming maps architectural registers to a larger pool of physical registers, removing false dependences (WAR and WAW hazards) between instructions.",
+    "source": "GATE CS 2012"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "DBMS",
+    "topic": "Normalization",
+    "year": 2012,
+    "type": "MCQ",
+    "question": "Which of the following is TRUE?",
+    "options": [
+      "Every relation in 3NF is also in BCNF",
+      "A relation R is in 3NF if every non-prime attribute of R is fully functionally dependent on every key of R",
+      "Every relation in BCNF is also in 3NF",
+      "No relation can be in both BCNF and 3NF"
+    ],
+    "answer": 2,
+    "difficulty": 1,
+    "solution": "BCNF requires every determinant of a non-trivial functional dependency to be a superkey, which is stricter than the 3NF condition. Hence every BCNF relation is in 3NF, but not conversely.",
+    "source": "GATE CS 2012"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "DBMS",
+    "topic": "ER and Relational Models",
+    "year": 2012,
+    "type": "MCQ",
+    "question": "Given the basic ER and relational models, which of the following is INCORRECT?",
+    "options": [
+      "An attribute of an entity can have more than one value",
+      "An attribute of an entity can be composite",
+      "In a row of a relational table, an attribute can have more than one value",
+      "In a row of a relational table, an attribute can have exactly one value or a NULL value"
+    ],
+    "answer": 2,
+    "difficulty": 1,
+    "solution": "ER attributes may be multivalued or composite, but a relational tuple stores a single atomic value (or NULL) per attribute. So the third statement is incorrect.",
+    "source": "GATE CS 2012"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "DBMS",
+    "topic": "Referential Integrity",
+    "year": 2012,
+    "type": "MCQ",
+    "question": "Suppose R1(A, B) and R2(C, D) are two relation schemas. Let r1 and r2 be the corresponding relation instances. B is a foreign key that refers to C in R2. If data in r1 and r2 satisfy referential integrity constraints, which of the following is ALWAYS TRUE?",
+    "options": [
+      "Projection_B(r1) - Projection_C(r2) = empty set",
+      "Projection_C(r2) - Projection_B(r1) = empty set",
+      "Projection_B(r1) = Projection_C(r2)",
+      "Projection_B(r1) - Projection_C(r2) != empty set"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "Referential integrity says every non-null B value in r1 must appear as a C value in r2. So the B values form a subset of the C values, and their difference is empty.",
+    "source": "GATE CS 2012"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Binary Search Trees",
+    "year": 2012,
+    "type": "MCQ",
+    "question": "The worst case running time to search for an element in a balanced binary search tree with n*2^n elements is",
+    "options": [
+      "Theta(n log n)",
+      "Theta(n*2^n)",
+      "Theta(n)",
+      "Theta(log n)"
+    ],
+    "answer": 2,
+    "difficulty": 2,
+    "solution": "Search in a balanced BST costs Theta(log N) for N elements. Here log(n*2^n) = log n + n, which is Theta(n).",
+    "source": "GATE CS 2012"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Recurrence Relations",
+    "year": 2012,
+    "type": "MCQ",
+    "question": "The recurrence relation capturing the optimal execution time of the Towers of Hanoi problem with n discs is",
+    "options": [
+      "T(n) = 2T(n-2) + 2",
+      "T(n) = 2T(n-1) + n",
+      "T(n) = 2T(n/2) + 1",
+      "T(n) = 2T(n-1) + 1"
+    ],
+    "answer": 3,
+    "difficulty": 1,
+    "solution": "Move n-1 discs aside, move the largest disc once, then move the n-1 discs back. This gives T(n) = 2T(n-1) + 1.",
+    "source": "GATE CS 2012"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Asymptotic Analysis",
+    "year": 2012,
+    "type": "MCQ",
+    "question": "Let W(n) and A(n) denote respectively, the worst case and average case running time of an algorithm executed on an input of size n. Which of the following is ALWAYS TRUE?",
+    "options": [
+      "A(n) = Omega(W(n))",
+      "A(n) = Theta(W(n))",
+      "A(n) = O(W(n))",
+      "A(n) = o(W(n))"
+    ],
+    "answer": 2,
+    "difficulty": 2,
+    "solution": "The average over inputs can never exceed the maximum over inputs, so A(n) <= W(n) up to constants. Hence A(n) = O(W(n)) always, while the other relations need not hold.",
+    "source": "GATE CS 2012"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Queues",
+    "year": 2012,
+    "type": "MCQ",
+    "question": "Suppose a circular queue of capacity (n-1) elements is implemented with an array of n elements. Assume that the insertion and deletion operations are carried out using REAR and FRONT as array index variables, respectively. Initially, REAR = FRONT = 0. The conditions to detect queue full and queue empty are",
+    "options": [
+      "full: (REAR+1) mod n == FRONT; empty: REAR == FRONT",
+      "full: (REAR+1) mod n == FRONT; empty: (FRONT+1) mod n == REAR",
+      "full: REAR == FRONT; empty: (REAR+1) mod n == FRONT",
+      "full: (FRONT+1) mod n == REAR; empty: REAR == FRONT"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "One slot is kept unused so full and empty can be distinguished. Empty means REAR equals FRONT, and full means advancing REAR would meet FRONT.",
+    "source": "GATE CS 2012"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Digital Logic",
+    "topic": "Boolean Functions",
+    "year": 2012,
+    "type": "MCQ",
+    "question": "The truth table with rows (X,Y,f(X,Y)) = (0,0,0), (0,1,0), (1,0,1), (1,1,1) represents the Boolean function",
+    "options": [
+      "X",
+      "X + Y",
+      "X xor Y",
+      "Y"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "The output is 1 exactly in the rows where X is 1, regardless of Y. So the function is simply f = X.",
+    "source": "GATE CS 2012"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Digital Logic",
+    "topic": "ROM and Combinational Circuits",
+    "year": 2012,
+    "type": "MCQ",
+    "question": "The amount of ROM needed to implement a 4 bit multiplier is",
+    "options": [
+      "64 bits",
+      "128 bits",
+      "1 Kbits",
+      "2 Kbits"
+    ],
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "The ROM is addressed by the two 4-bit operands, giving 2^8 = 256 locations. Each location stores the 8-bit product, so the ROM size is 256 x 8 = 2048 bits = 2 Kbits.",
+    "source": "GATE CS 2012"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Discrete Mathematics",
+    "topic": "Propositional Logic",
+    "year": 2012,
+    "type": "MCQ",
+    "question": "Consider the following logical inferences. I1: If it rains then the cricket match will not be played. The cricket match was played. Inference: There was no rain. I2: If it rains then the cricket match will not be played. It did not rain. Inference: The cricket match was played. Which of the following is TRUE?",
+    "options": [
+      "Both I1 and I2 are correct inferences",
+      "I1 is correct but I2 is not a correct inference",
+      "I1 is not correct but I2 is a correct inference",
+      "Both I1 and I2 are not correct inferences"
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "solution": "I1 is modus tollens: rain implies no match, and the match was played, so it did not rain. I2 denies the antecedent, which does not force the consequent, since the match may be cancelled for other reasons.",
+    "source": "GATE CS 2012"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Discrete Mathematics",
+    "topic": "Predicate Logic",
+    "year": 2012,
+    "type": "MCQ",
+    "question": "What is the correct translation of the following statement into mathematical logic? 'Some real numbers are rational'",
+    "options": [
+      "Exists x (real(x) OR rational(x))",
+      "For all x (real(x) -> rational(x))",
+      "Exists x (real(x) AND rational(x))",
+      "Exists x (rational(x) -> real(x))"
+    ],
+    "answer": 2,
+    "difficulty": 1,
+    "solution": "'Some' is an existential quantifier, and the witness must be both real and rational, so the two predicates are joined by AND inside the existential.",
+    "source": "GATE CS 2012"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Discrete Mathematics",
+    "topic": "Graph Theory",
+    "year": 2012,
+    "type": "MCQ",
+    "question": "Let G be a simple undirected planar graph on 10 vertices with 15 edges. If G is a connected graph, then the number of bounded faces in any embedding of G on the plane is equal to",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "Euler's formula gives V - E + F = 2, so 10 - 15 + F = 2 and F = 7 faces in total. Excluding the unbounded outer face leaves 6 bounded faces.",
+    "source": "GATE CS 2012"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Discrete Mathematics",
+    "topic": "Functions and Counting",
+    "year": 2012,
+    "type": "MCQ",
+    "question": "How many onto (or surjective) functions are there from an n-element (n >= 2) set to a 2-element set?",
+    "options": [
+      "2^n",
+      "2^n - 1",
+      "2^n - 2",
+      "2(2^n - 2)"
+    ],
+    "answer": 2,
+    "difficulty": 1,
+    "solution": "There are 2^n functions in total. The only non-onto ones are the two constant functions, leaving 2^n - 2 onto functions.",
+    "source": "GATE CS 2012"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Engineering Mathematics",
+    "topic": "Eigenvalues",
+    "year": 2012,
+    "type": "MCQ",
+    "question": "Let A be the 2x2 matrix with elements a11 = a12 = a21 = +1 and a22 = -1. Then the eigenvalues of the matrix A^19 are",
+    "options": [
+      "1024 and -1024",
+      "1024*sqrt(2) and -1024*sqrt(2)",
+      "4*sqrt(2) and -4*sqrt(2)",
+      "512*sqrt(2) and -512*sqrt(2)"
+    ],
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "The eigenvalues of A satisfy lambda^2 = 2, so they are sqrt(2) and -sqrt(2). Raising to the 19th power gives (sqrt(2))^19 = 512*sqrt(2) and its negative.",
+    "source": "GATE CS 2012"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Engineering Mathematics",
+    "topic": "Probability Distributions",
+    "year": 2012,
+    "type": "MCQ",
+    "question": "Consider a random variable X that takes values +1 and -1 with probability 0.5 each. The values of the cumulative distribution function F(x) at x = -1 and +1 are",
+    "options": [
+      "0 and 0.5",
+      "0 and 1",
+      "0.5 and 1",
+      "0.25 and 0.75"
+    ],
+    "answer": 2,
+    "difficulty": 1,
+    "solution": "F(-1) = P(X <= -1) = 0.5. F(+1) = P(X <= 1) = 1, since both possible values are at most 1.",
+    "source": "GATE CS 2012"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Engineering Mathematics",
+    "topic": "Probability",
+    "year": 2012,
+    "type": "MCQ",
+    "question": "Suppose a fair six-sided die is rolled once. If the value on the die is 1, 2, or 3, the die is rolled a second time. What is the probability that the sum total of values that turn up is at least 6?",
+    "options": [
+      "10/21",
+      "5/12",
+      "2/3",
+      "1/6"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "A first roll of 6 succeeds with probability 1/6, while 4 and 5 fail. With first roll 1, 2 or 3, exactly 9 of the 18 equally likely pairs reach a sum of at least 6, contributing (1/2)(9/18) = 1/4. The total is 1/6 + 1/4 = 5/12.",
+    "source": "GATE CS 2012"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Operating Systems",
+    "topic": "Processes and Fork",
+    "year": 2012,
+    "type": "MCQ",
+    "question": "A process executes the code: fork(); fork(); fork(); The total number of child processes created is",
+    "options": [
+      "3",
+      "4",
+      "7",
+      "8"
+    ],
+    "answer": 2,
+    "difficulty": 1,
+    "solution": "Each fork doubles the number of processes. Starting from 1, after three forks there are 2^3 = 8 processes, so 7 of them are newly created children.",
+    "source": "GATE CS 2012"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Operating Systems",
+    "topic": "File Systems",
+    "year": 2012,
+    "type": "MCQ",
+    "question": "A file system with 300 GByte disk uses a file descriptor with 8 direct block addresses, 1 indirect block address and 1 doubly indirect block address. The size of each disk block is 128 Bytes and the size of each disk block address is 8 Bytes. The maximum possible file size in this file system is",
+    "options": [
+      "3 KBytes",
+      "35 KBytes",
+      "280 KBytes",
+      "dependent on the size of the disk"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "solution": "Each block holds 128/8 = 16 addresses. Direct blocks give 8x128, the indirect gives 16x128 and the doubly indirect gives 256x128 bytes, totalling 35840 bytes = 35 KBytes.",
+    "source": "GATE CS 2012"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Operating Systems",
+    "topic": "Page Replacement",
+    "year": 2012,
+    "type": "MCQ",
+    "question": "Consider the virtual page reference string 1, 2, 3, 2, 4, 1, 3, 2, 4, 1 on a demand paged virtual memory system running on a computer system that has main memory size of 3 page frames which are initially empty. Let LRU, FIFO and OPTIMAL denote the number of page faults under the corresponding page replacement policy. Then",
+    "options": [
+      "OPTIMAL < LRU < FIFO",
+      "OPTIMAL < FIFO < LRU",
+      "OPTIMAL = LRU",
+      "OPTIMAL = FIFO"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "solution": "Simulating the string with 3 frames gives 5 faults for OPTIMAL, 7 for FIFO and 8 for LRU. Hence OPTIMAL < FIFO < LRU.",
+    "source": "GATE CS 2012"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Theory of Computation",
+    "topic": "Complexity Classes",
+    "year": 2012,
+    "type": "MCQ",
+    "question": "Assuming P != NP, which of the following is TRUE?",
+    "options": [
+      "NP-complete = NP",
+      "NP-complete intersect P = empty set",
+      "NP-hard = NP",
+      "P = NP-complete"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "If an NP-complete problem were in P, every NP problem would reduce to it and also be in P, giving P = NP. Since P != NP is assumed, no NP-complete problem lies in P.",
+    "source": "GATE CS 2012"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Theory of Computation",
+    "topic": "Decidability",
+    "year": 2012,
+    "type": "MCQ",
+    "question": "Which of the following problems are decidable? 1) Does a given program ever produce an output? 2) If L is a context-free language, then, is complement of L also context-free? 3) If L is a regular language, then, is complement of L also regular? 4) If L is a recursive language, then, is complement of L also recursive?",
+    "options": [
+      "1, 2, 3, 4",
+      "1, 2",
+      "2, 3, 4",
+      "3, 4"
+    ],
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "Regular and recursive languages are closed under complement, and the complement can be constructed effectively, so 3 and 4 are decidable. Problems 1 and 2 are undecidable.",
+    "source": "GATE CS 2012"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Theory of Computation",
+    "topic": "Regular Languages",
+    "year": 2012,
+    "type": "MCQ",
+    "question": "Given the language L = {ab, aa, baa}, which of the following strings are in L*? 1) abaabaaabaa 2) aaaabaaaa 3) baaaaabaaaab 4) baaaaabaa",
+    "options": [
+      "1, 2 and 3",
+      "2, 3 and 4",
+      "1, 2 and 4",
+      "1, 3 and 4"
+    ],
+    "answer": 2,
+    "difficulty": 2,
+    "solution": "String 1 splits as ab|aa|baa|ab|aa, string 2 as aa|aa|baa|aa, and string 4 as baa|aa|ab|aa. String 3 cannot be segmented into blocks from L, so 1, 2 and 4 are in L*.",
+    "source": "GATE CS 2012"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Compiler Design",
+    "topic": "Code Optimization",
+    "year": 2014,
+    "type": "MCQ",
+    "question": "Which one of the following is FALSE?",
+    "options": [
+      "A basic block is a sequence of instructions where control enters the sequence at the beginning and exits at the end",
+      "Available expression analysis can be used for common subexpression elimination",
+      "Live variable analysis can be used for dead code elimination",
+      "x = 4 * 5 implies x = 20 is an example of common subexpression elimination"
+    ],
+    "answer": 3,
+    "difficulty": 1,
+    "solution": "Replacing 4 * 5 by 20 is constant folding, not common subexpression elimination. The other three statements are standard facts about basic blocks and data-flow analysis.",
+    "source": "GATE CS 2014 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Networks",
+    "topic": "Routing Protocols",
+    "year": 2014,
+    "type": "MCQ",
+    "question": "Consider the following three statements about link state and distance vector routing protocols, for a large network with 500 network nodes and 4000 links. [S1] The computational overhead in link state protocols is higher than in distance vector protocols. [S2] A distance vector protocol (with split horizon) avoids persistent routing loops, but not a link state protocol. [S3] After a topology change, a link state protocol will converge faster than a distance vector protocol. Which one of the following is correct about S1, S2, and S3?",
+    "options": [
+      "S1, S2, and S3 are all true",
+      "S1, S2, and S3 are all false",
+      "S1 and S2 are true, but S3 is false",
+      "S1 and S3 are true, but S2 is false"
+    ],
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "Link state routers run Dijkstra on the full topology, costing more computation but converging fast after changes, so S1 and S3 hold. Split horizon does not fully prevent loops in distance vector routing, so S2 is false.",
+    "source": "GATE CS 2014 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Networks",
+    "topic": "Application Layer Protocols",
+    "year": 2014,
+    "type": "MCQ",
+    "question": "Identify the correct order in which the following actions take place in an interaction between a web browser and a web server. 1. The web browser requests a webpage using HTTP. 2. The web browser establishes a TCP connection with the web server. 3. The web server sends the requested webpage using HTTP. 4. The web browser resolves the domain name using DNS.",
+    "options": [
+      "4, 2, 1, 3",
+      "1, 2, 3, 4",
+      "4, 1, 2, 3",
+      "2, 4, 1, 3"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "The browser first resolves the name with DNS, then opens a TCP connection, sends the HTTP request, and finally receives the page. The order is 4, 2, 1, 3.",
+    "source": "GATE CS 2014 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Networks",
+    "topic": "TCP Congestion Control",
+    "year": 2014,
+    "type": "NAT",
+    "question": "Let the size of congestion window of a TCP connection be 32 KB when a timeout occurs. The round trip time of the connection is 100 msec and the maximum segment size used is 2 KB. The time taken (in msec) by the TCP connection to get back to 32 KB congestion window is _________.",
+    "options": null,
+    "answer": 1100,
+    "difficulty": 3,
+    "solution": "After timeout the threshold is 16 KB and the window restarts at 2 KB, doubling each round trip to reach 16 KB in 3 RTTs. Congestion avoidance then adds 2 KB per RTT, needing 8 more RTTs, for 11 RTTs or 1100 msec in total.",
+    "source": "GATE CS 2014 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Networks",
+    "topic": "Sliding Window Protocols",
+    "year": 2014,
+    "type": "NAT",
+    "question": "Consider a selective repeat sliding window protocol that uses a frame size of 1 KB to send data on a 1.5 Mbps link with a one-way latency of 50 msec. To achieve a link utilization of 60%, the minimum number of bits required to represent the sequence number field is ________.",
+    "options": null,
+    "answer": 5,
+    "difficulty": 3,
+    "solution": "A frame takes about 5.5 msec to transmit, so keeping the link 60 percent busy over a 100 msec round trip needs roughly 12 frames in flight. Selective repeat needs window at most half the sequence space, so 5 bits (space 32, window up to 16) suffice.",
+    "source": "GATE CS 2014 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Organization",
+    "topic": "Instruction Formats",
+    "year": 2014,
+    "type": "NAT",
+    "question": "A machine has a 32-bit architecture, with 1-word long instructions. It has 64 registers, each of which is 32 bits long. It needs to support 45 instructions, which have an immediate operand in addition to two register operands. Assuming that the immediate operand is an unsigned integer, the maximum value of the immediate operand is ____________.",
+    "options": null,
+    "answer": 16383,
+    "difficulty": 2,
+    "solution": "The opcode needs 6 bits for 45 instructions and each register field needs 6 bits, using 18 bits in total. The remaining 14 bits hold the immediate, whose maximum unsigned value is 2^14 - 1 = 16383.",
+    "source": "GATE CS 2014 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Organization",
+    "topic": "Pipelining",
+    "year": 2014,
+    "type": "NAT",
+    "question": "Consider a 6-stage instruction pipeline, where all stages are perfectly balanced. Assume that there is no cycle-time overhead of pipelining. When an application is executing on this 6-stage pipeline, the speedup achieved with respect to non-pipelined execution if 25% of the instructions incur 2 pipeline stall cycles is ______________________.",
+    "options": null,
+    "answer": 4,
+    "difficulty": 2,
+    "solution": "Average cycles per instruction in the pipeline are 1 + 0.25 x 2 = 1.5, against 6 cycles non-pipelined. The speedup is 6/1.5 = 4.",
+    "source": "GATE CS 2014 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Organization",
+    "topic": "Processor Performance",
+    "year": 2014,
+    "type": "NAT",
+    "question": "Consider two processors P1 and P2 executing the same instruction set. Assume that under identical conditions, for the same input, a program running on P2 takes 25% less time but incurs 20% more CPI (clock cycles per instruction) as compared to the program running on P1. If the clock frequency of P1 is 1 GHz, then the clock frequency of P2 (in GHz) is ______.",
+    "options": null,
+    "answer": 1.6,
+    "difficulty": 2,
+    "solution": "Execution time is proportional to CPI divided by frequency. So 0.75 = 1.2 x (1/f2), giving f2 = 1.2/0.75 = 1.6 GHz.",
+    "source": "GATE CS 2014 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "DBMS",
+    "topic": "Transactions and Serializability",
+    "year": 2014,
+    "type": "MCQ",
+    "question": "Consider the following four schedules due to three transactions (indicated by the subscript) using read and write on a data item x, denoted by r(x) and w(x) respectively. Which one of them is conflict serializable?",
+    "options": [
+      "r1(x); r2(x); w1(x); r3(x); w2(x)",
+      "r2(x); r1(x); w2(x); r3(x); w1(x)",
+      "r3(x); r2(x); r1(x); w2(x); w1(x)",
+      "r2(x); w2(x); r3(x); r1(x); w1(x)"
+    ],
+    "answer": 3,
+    "difficulty": 3,
+    "solution": "In the last schedule the conflict edges go from T2 to T3 and from T3 and T2 to T1, with no cycle. The other schedules each create a cycle in the precedence graph.",
+    "source": "GATE CS 2014 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "DBMS",
+    "topic": "Normalization",
+    "year": 2014,
+    "type": "MCQ",
+    "question": "Given the following two statements: S1: Every table with two single-valued attributes is in 1NF, 2NF, 3NF and BCNF. S2: AB -> C, D -> E, E -> C is a minimal cover for the set of functional dependencies AB -> C, D -> E, AB -> E, E -> C. Which one of the following is CORRECT?",
+    "options": [
+      "S1 is TRUE and S2 is FALSE",
+      "Both S1 and S2 are TRUE",
+      "S1 is FALSE and S2 is TRUE",
+      "Both S1 and S2 are FALSE"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "solution": "A two-attribute table has no partial or transitive dependency possible, so S1 holds. The proposed cover in S2 cannot derive AB -> E, so it is not equivalent to the given set and S2 is false.",
+    "source": "GATE CS 2014 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Graph Theory",
+    "year": 2014,
+    "type": "MCQ",
+    "question": "Let G = (V, E) be a directed graph where V is the set of vertices and E the set of edges. Then which one of the following graphs has the same strongly connected components as G?",
+    "options": [
+      "G1 = (V, E1) where E1 = {(u, v) | (u, v) not in E}",
+      "G2 = (V, E2) where E2 = {(u, v) | (v, u) in E}",
+      "G3 = (V, E3) where E3 = {(u, v) | there is a path of length <= 2 from u to v in E}",
+      "G4 = (V4, E) where V4 is the set of vertices in G which are not isolated"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "Reversing every edge reverses every path, so two vertices reach each other in G exactly when they do in the transpose graph. Hence strongly connected components are unchanged.",
+    "source": "GATE CS 2014 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Graph Traversals",
+    "year": 2014,
+    "type": "MCQ",
+    "question": "Let G be a graph with n vertices and m edges. What is the tightest upper bound on the running time of Depth First Search on G, when G is represented as an adjacency matrix?",
+    "options": [
+      "Theta(n)",
+      "Theta(n + m)",
+      "Theta(n^2)",
+      "Theta(m^2)"
+    ],
+    "answer": 2,
+    "difficulty": 1,
+    "solution": "With an adjacency matrix, finding the neighbours of each visited vertex requires scanning a full row of n entries. Over n vertices this gives Theta(n^2) time.",
+    "source": "GATE CS 2014 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Binary Trees",
+    "year": 2014,
+    "type": "NAT",
+    "question": "Consider a rooted n node binary tree represented using pointers. The best upper bound on the time required to determine the number of subtrees having exactly 4 nodes is O(n^a log^b n). Then the value of a + 10b is __________.",
+    "options": null,
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "A single post-order traversal computes every subtree size in O(n) time, counting those equal to 4. So a = 1 and b = 0, giving a + 10b = 1.",
+    "source": "GATE CS 2014 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Sorting",
+    "year": 2014,
+    "type": "MCQ",
+    "question": "Let P be quicksort program to sort numbers in ascending order using the first element as the pivot. Let t1 and t2 be the number of comparisons made by P for the inputs [1 2 3 4 5] and [4 1 5 3 2] respectively. Which one of the following holds?",
+    "options": [
+      "t1 = 5",
+      "t1 < t2",
+      "t1 > t2",
+      "t1 = t2"
+    ],
+    "answer": 2,
+    "difficulty": 2,
+    "solution": "The sorted input makes the first element the smallest each time, the worst case for quicksort. The second input gives more balanced partitions, so t1 > t2.",
+    "source": "GATE CS 2014 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Searching and Comparisons",
+    "year": 2014,
+    "type": "NAT",
+    "question": "The minimum number of comparisons required to find the minimum and the maximum of 100 numbers is _________________.",
+    "options": null,
+    "answer": 148,
+    "difficulty": 2,
+    "solution": "Pair up the numbers: 50 comparisons within pairs, then 49 to find the minimum among smaller elements and 49 for the maximum among larger ones. The total is 148 comparisons.",
+    "source": "GATE CS 2014 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Hashing",
+    "year": 2014,
+    "type": "MCQ",
+    "question": "Consider a hash table with 9 slots. The hash function is h(k) = k mod 9. The collisions are resolved by chaining. The following 9 keys are inserted in the order: 5, 28, 19, 15, 20, 33, 12, 17, 10. The maximum, minimum, and average chain lengths in the hash table, respectively, are",
+    "options": [
+      "3, 0, and 1",
+      "3, 3, and 3",
+      "4, 0, and 1",
+      "3, 0, and 2"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "The keys hash to slots 5, 1, 1, 6, 2, 6, 3, 8, 1, so slot 1 gets 3 keys and some slots stay empty. With 9 keys in 9 slots the average chain length is 1.",
+    "source": "GATE CS 2014 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Digital Logic",
+    "topic": "Number Systems",
+    "year": 2014,
+    "type": "NAT",
+    "question": "The base (or radix) of the number system such that the following equation holds is ____________. 312/20 = 13.1",
+    "options": null,
+    "answer": 5,
+    "difficulty": 2,
+    "solution": "In base 5, 312 equals 82 and 20 equals 10 in decimal, giving 8.2, and 13.1 in base 5 is also 8.2. So the radix is 5.",
+    "source": "GATE CS 2014 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Discrete Mathematics",
+    "topic": "Predicate Logic",
+    "year": 2014,
+    "type": "MCQ",
+    "question": "Consider the statement 'Not all that glitters is gold'. Predicate glitters(x) is true if x glitters and predicate gold(x) is true if x is gold. Which one of the following logical formulae represents the above statement?",
+    "options": [
+      "For all x: glitters(x) => not gold(x)",
+      "For all x: gold(x) => glitters(x)",
+      "Exists x: gold(x) AND not glitters(x)",
+      "Exists x: glitters(x) AND not gold(x)"
+    ],
+    "answer": 3,
+    "difficulty": 1,
+    "solution": "'Not all that glitters is gold' means some glittering thing is not gold. That is an existential statement: exists x with glitters(x) and not gold(x).",
+    "source": "GATE CS 2014 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Discrete Mathematics",
+    "topic": "Counting",
+    "year": 2014,
+    "type": "NAT",
+    "question": "There are 5 bags labeled 1 to 5. All the coins in a given bag have the same weight. Some bags have coins of weight 10 gm, others have coins of weight 11 gm. I pick 1, 2, 4, 8, 16 coins respectively from bags 1 to 5. Their total weight comes out to 323 gm. Then the product of the labels of the bags having 11 gm coins is ___.",
+    "options": null,
+    "answer": 12,
+    "difficulty": 2,
+    "solution": "If all coins weighed 10 gm the total would be 310 gm, so the extra 13 gm comes from 13 coins of 11 gm. Since 13 = 1 + 4 + 8, bags 1, 3 and 4 have the heavier coins, and their labels multiply to 12.",
+    "source": "GATE CS 2014 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Discrete Mathematics",
+    "topic": "Recurrence Relations",
+    "year": 2014,
+    "type": "NAT",
+    "question": "A pennant is a sequence of numbers, each number being 1 or 2. An n-pennant is a sequence of numbers with sum equal to n. For example, (1, 1, 2) is a 4-pennant. The set of all possible 1-pennants is {(1)}, the set of all possible 2-pennants is {(2), (1, 1)} and the set of all 3-pennants is {(2, 1), (1, 1, 1), (1, 2)}. Note that the pennant (1, 2) is not the same as the pennant (2, 1). The number of 10-pennants is ______________.",
+    "options": null,
+    "answer": 89,
+    "difficulty": 2,
+    "solution": "An n-pennant starts with 1 followed by an (n-1)-pennant, or with 2 followed by an (n-2)-pennant, giving the Fibonacci recurrence. With values 1 and 2 for n = 1, 2, the count for n = 10 is 89.",
+    "source": "GATE CS 2014 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Discrete Mathematics",
+    "topic": "Graph Theory",
+    "year": 2014,
+    "type": "MCQ",
+    "question": "An ordered n-tuple (d1, d2, ..., dn) with d1 >= d2 >= ... >= dn is called graphic if there exists a simple undirected graph with n vertices having degrees d1, d2, ..., dn respectively. Which one of the following 6-tuples is NOT graphic?",
+    "options": [
+      "(1, 1, 1, 1, 1, 1)",
+      "(2, 2, 2, 2, 2, 2)",
+      "(3, 3, 3, 1, 0, 0)",
+      "(3, 2, 1, 1, 1, 0)"
+    ],
+    "answer": 2,
+    "difficulty": 2,
+    "solution": "In (3, 3, 3, 1, 0, 0) the three degree-3 vertices can only connect to each other and to the degree-1 vertex, forcing that vertex to have degree 3. This contradiction shows the sequence is not graphic.",
+    "source": "GATE CS 2014 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Discrete Mathematics",
+    "topic": "Propositional Logic",
+    "year": 2014,
+    "type": "MCQ",
+    "question": "Which one of the following propositional logic formulas is TRUE when exactly two of p, q and r are TRUE?",
+    "options": [
+      "((p <-> q) AND r) OR (p AND q AND not r)",
+      "((not (p <-> q)) AND r) OR (p AND q AND not r)",
+      "((p -> q) AND r) OR (p AND q AND not r)",
+      "((not (p <-> q)) AND r) AND (p AND q AND not r)"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "With exactly two true, either r is true and exactly one of p, q is true, making p <-> q false, or p and q are true with r false. The second formula covers exactly these two cases.",
+    "source": "GATE CS 2014 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Engineering Mathematics",
+    "topic": "Probability",
+    "year": 2014,
+    "type": "NAT",
+    "question": "Suppose you break a stick of unit length at a point chosen uniformly at random. Then the expected length of the shorter stick is ________.",
+    "options": null,
+    "answer": 0.25,
+    "difficulty": 2,
+    "solution": "If the break point is X uniform on [0,1], the shorter piece has length min(X, 1-X). Its expectation is twice the integral of x from 0 to 0.5, which equals 0.25.",
+    "source": "GATE CS 2014 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra",
+    "year": 2014,
+    "type": "NAT",
+    "question": "The value of the dot product of the eigenvectors corresponding to any pair of different eigenvalues of a 4-by-4 symmetric positive definite matrix is _____________________.",
+    "options": null,
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "Eigenvectors of a symmetric matrix belonging to distinct eigenvalues are orthogonal. Their dot product is therefore 0.",
+    "source": "GATE CS 2014 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Engineering Mathematics",
+    "topic": "Calculus",
+    "year": 2014,
+    "type": "NAT",
+    "question": "The function f(x) = x sin x satisfies the following equation: f''(x) + f(x) + t cos x = 0. The value of t is ______.",
+    "options": null,
+    "answer": -2,
+    "difficulty": 2,
+    "solution": "Differentiating twice gives f''(x) = 2 cos x - x sin x. Then f''(x) + f(x) = 2 cos x, so t must be -2 to cancel it.",
+    "source": "GATE CS 2014 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Engineering Mathematics",
+    "topic": "Probability",
+    "year": 2014,
+    "type": "NAT",
+    "question": "Four fair six-sided dice are rolled. The probability that the sum of the results being 22 is X/1296. The value of X is _______",
+    "options": null,
+    "answer": 10,
+    "difficulty": 3,
+    "solution": "Replace each die value v by 7 - v; the sum 22 becomes a sum of 6 across four dice. The number of solutions with each part at least 1 is C(5, 3) = 10, so X = 10.",
+    "source": "GATE CS 2014 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Operating Systems",
+    "topic": "Disk Scheduling",
+    "year": 2014,
+    "type": "NAT",
+    "question": "Suppose a disk has 201 cylinders, numbered from 0 to 200. At some time the disk arm is at cylinder 100, and there is a queue of disk access requests for cylinders 30, 85, 90, 100, 105, 110, 135 and 145. If Shortest-Seek Time First (SSTF) is being used for scheduling the disk access, the request for cylinder 90 is serviced after servicing ____________ number of requests.",
+    "options": null,
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "SSTF from cylinder 100 serves 100, then 105, then 110, since each is the nearest pending request. From 110 the nearest is 90, so it is serviced after 3 requests.",
+    "source": "GATE CS 2014 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Operating Systems",
+    "topic": "Page Replacement",
+    "year": 2014,
+    "type": "NAT",
+    "question": "Assume that there are 3 page frames which are initially empty. If the page reference string is 1, 2, 3, 4, 2, 1, 5, 3, 2, 4, 6, the number of page faults using the optimal replacement policy is __________.",
+    "options": null,
+    "answer": 7,
+    "difficulty": 2,
+    "solution": "Simulating optimal replacement, which evicts the page used farthest in the future, gives faults on references 1, 2, 3, 4, 5, 4 and 6. That is 7 page faults in total.",
+    "source": "GATE CS 2014 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Theory of Computation",
+    "topic": "Regular Languages",
+    "year": 2014,
+    "type": "MCQ",
+    "question": "Which one of the following is TRUE?",
+    "options": [
+      "The language L = {a^n b^n | n >= 0} is regular",
+      "The language L = {a^n | n is prime} is regular",
+      "The language L = {w | w has 3k+1 b's for some k in N with Sigma = {a, b}} is regular",
+      "The language L = {ww | w in Sigma* with Sigma = {0, 1}} is regular"
+    ],
+    "answer": 2,
+    "difficulty": 1,
+    "solution": "Counting b's modulo 3 needs only finitely many states, so the third language is regular. The others require unbounded counting or matching and are not regular.",
+    "source": "GATE CS 2014 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Theory of Computation",
+    "topic": "Recursive and Recursively Enumerable Languages",
+    "year": 2014,
+    "type": "MCQ",
+    "question": "Let L be a language and complement of L be its complement. Which one of the following is NOT a viable possibility?",
+    "options": [
+      "Neither L nor complement of L is recursively enumerable (r.e.)",
+      "One of L and complement of L is r.e. but not recursive; the other is not r.e.",
+      "Both L and complement of L are r.e. but not recursive",
+      "Both L and complement of L are recursive"
+    ],
+    "answer": 2,
+    "difficulty": 2,
+    "solution": "If both a language and its complement are recursively enumerable, the language is recursive. So they cannot both be r.e. but not recursive.",
+    "source": "GATE CS 2014 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Compiler Design",
+    "topic": "Parsing",
+    "year": 2015,
+    "type": "MCQ",
+    "question": "Which one of the following is TRUE at any valid state in shift-reduce parsing?",
+    "options": [
+      "Viable prefixes appear only at the bottom of the stack and not inside",
+      "Viable prefixes appear only at the top of the stack and not inside",
+      "The stack contains only a set of viable prefixes",
+      "The stack never contains viable prefixes"
+    ],
+    "answer": 2,
+    "difficulty": 2,
+    "solution": "A shift-reduce parser maintains on its stack a viable prefix of a right sentential form, and every prefix of the stack contents is also viable. So the stack contains only viable prefixes.",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Networks",
+    "topic": "TCP",
+    "year": 2015,
+    "type": "MCQ",
+    "question": "Suppose two hosts use a TCP connection to transfer a large file. Which of the following statements is/are FALSE with respect to the TCP connection? I. If the sequence number of a segment is m, then the sequence number of the subsequent segment is always m+1. II. If the estimated round trip time at any given point of time is t sec, the value of the retransmission timeout is always set to greater than or equal to t sec. III. The size of the advertised window never changes during the course of the TCP connection. IV. The number of unacknowledged bytes at the sender is always less than or equal to the advertised window.",
+    "options": [
+      "III only",
+      "I and III only",
+      "I and IV only",
+      "II and IV only"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "TCP sequence numbers count bytes, so the next segment starts at m plus the payload length, not m+1, making I false. The advertised window changes with receiver buffer availability, making III false.",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Networks",
+    "topic": "Network Security",
+    "year": 2015,
+    "type": "MCQ",
+    "question": "Suppose that everyone in a group of N people wants to communicate secretly with the N-1 others using symmetric key cryptographic system. The communication between any two persons should not be decodable by the others in the group. The number of keys required in the system as a whole to satisfy the confidentiality requirement is",
+    "options": [
+      "2N",
+      "N(N-1)",
+      "N(N-1)/2",
+      "(N-1)^2"
+    ],
+    "answer": 2,
+    "difficulty": 1,
+    "solution": "Each pair of people needs its own shared key. The number of pairs from N people is N(N-1)/2.",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Networks",
+    "topic": "IP Protocol",
+    "year": 2015,
+    "type": "MCQ",
+    "question": "Which one of the following fields of an IP header is NOT modified by a typical IP router?",
+    "options": [
+      "Checksum",
+      "Source address",
+      "Time to Live (TTL)",
+      "Length"
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "solution": "Routers decrement the TTL and recompute the header checksum, and fragmentation can change the length field. The source address is left unchanged.",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Networks",
+    "topic": "Application Layer Protocols",
+    "year": 2015,
+    "type": "MCQ",
+    "question": "In one of the pairs of protocols given below, both the protocols can use multiple TCP connections between the same client and the server. Which one is that?",
+    "options": [
+      "HTTP, FTP",
+      "HTTP, TELNET",
+      "FTP, SMTP",
+      "HTTP, SMTP"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "HTTP can open parallel connections for different objects, and FTP uses separate control and data connections. TELNET and SMTP use a single connection.",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Organization",
+    "topic": "Instruction Formats",
+    "year": 2015,
+    "type": "MCQ",
+    "question": "For computers based on three-address instruction formats, each address field can be used to specify which of the following: (S1) A memory operand. (S2) A processor register. (S3) An implied accumulator register.",
+    "options": [
+      "Either S1 or S2",
+      "Either S2 or S3",
+      "Only S2 and S3",
+      "All of S1, S2 and S3"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "An address field in a three-address instruction names either a memory location or a register, depending on the addressing mode. An implied accumulator is a feature of one-address formats, not an address field choice.",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Organization",
+    "topic": "Pipelining",
+    "year": 2015,
+    "type": "NAT",
+    "question": "Consider a non-pipelined processor with a clock rate of 2.5 gigahertz and average cycles per instruction of four. The same processor is upgraded to a pipelined processor with five stages; but due to the internal pipeline delay, the clock speed is reduced to 2 gigahertz. Assume that there are no stalls in the pipeline. The speed up achieved in this pipelined processor is _________.",
+    "options": null,
+    "answer": 3.2,
+    "difficulty": 2,
+    "solution": "The non-pipelined processor takes 4/2.5 = 1.6 ns per instruction. The pipelined one completes one instruction per cycle at 2 GHz, taking 0.5 ns, so the speedup is 1.6/0.5 = 3.2.",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "DBMS",
+    "topic": "SQL and Relational Algebra",
+    "year": 2015,
+    "type": "MCQ",
+    "question": "SELECT operation in SQL is equivalent to",
+    "options": [
+      "the selection operation in relational algebra",
+      "the selection operation in relational algebra, except that SELECT in SQL retains duplicates",
+      "the projection operation in relational algebra",
+      "the projection operation in relational algebra, except that SELECT in SQL retains duplicates"
+    ],
+    "answer": 3,
+    "difficulty": 1,
+    "solution": "The SQL SELECT clause chooses which columns to output, like relational algebra projection. Unlike projection, SQL keeps duplicate rows unless DISTINCT is specified.",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "DBMS",
+    "topic": "Indexing",
+    "year": 2015,
+    "type": "MCQ",
+    "question": "A file is organized so that the ordering of data records is the same as or close to the ordering of data entries in some index. Then that index is called",
+    "options": [
+      "Dense",
+      "Sparse",
+      "Clustered",
+      "Unclustered"
+    ],
+    "answer": 2,
+    "difficulty": 1,
+    "solution": "When the physical order of records follows the index order, the index is clustered. Otherwise it is unclustered, regardless of whether it is dense or sparse.",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Algorithm Design Paradigms",
+    "year": 2015,
+    "type": "MCQ",
+    "question": "Match the following: (P) Prim's algorithm for minimum spanning tree, (Q) Floyd-Warshall algorithm for all pairs shortest paths, (R) Mergesort, (S) Hamiltonian circuit, with (i) Backtracking, (ii) Greedy method, (iii) Dynamic programming, (iv) Divide and conquer.",
+    "options": [
+      "P-iii, Q-ii, R-iv, S-i",
+      "P-i, Q-ii, R-iv, S-iii",
+      "P-ii, Q-iii, R-iv, S-i",
+      "P-ii, Q-i, R-iii, S-iv"
+    ],
+    "answer": 2,
+    "difficulty": 1,
+    "solution": "Prim's algorithm is greedy, Floyd-Warshall uses dynamic programming, Mergesort divides and conquers, and Hamiltonian circuit is solved by backtracking.",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Sorting and Recurrences",
+    "year": 2015,
+    "type": "MCQ",
+    "question": "Which one of the following is the recurrence equation for the worst case time complexity of the Quicksort algorithm for sorting n (>= 2) numbers? In the recurrence equations given in the options below, c is a constant.",
+    "options": [
+      "T(n) = 2T(n/2) + cn",
+      "T(n) = T(n-1) + T(1) + cn",
+      "T(n) = 2T(n-1) + cn",
+      "T(n) = T(n/2) + cn"
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "solution": "In the worst case the pivot splits off only one element, leaving subproblems of sizes n-1 and 1 after linear partitioning work. Hence T(n) = T(n-1) + T(1) + cn.",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Binary Trees",
+    "year": 2015,
+    "type": "MCQ",
+    "question": "The height of a tree is the length of the longest root-to-leaf path in it. The maximum and minimum number of nodes in a binary tree of height 5 are",
+    "options": [
+      "63 and 6, respectively",
+      "64 and 5, respectively",
+      "32 and 6, respectively",
+      "31 and 5, respectively"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "A full binary tree of height 5 has 2^6 - 1 = 63 nodes. The sparsest tree of height 5 is a single chain of 6 nodes.",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Binary Search Trees",
+    "year": 2015,
+    "type": "MCQ",
+    "question": "Which of the following is/are correct inorder traversal sequence(s) of binary search tree(s)? I. 3, 5, 7, 8, 15, 19, 25. II. 5, 8, 9, 12, 10, 15, 25. III. 2, 7, 10, 8, 14, 16, 20. IV. 4, 6, 7, 9, 18, 20, 25.",
+    "options": [
+      "I and IV only",
+      "II and III only",
+      "II and IV only",
+      "II only"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "The inorder traversal of a BST visits keys in sorted order. Only sequences I and IV are fully sorted.",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Binary Search Trees",
+    "year": 2015,
+    "type": "MCQ",
+    "question": "What are the worst-case complexities of insertion and deletion of a key in a binary search tree?",
+    "options": [
+      "Theta(log n) for both insertion and deletion",
+      "Theta(n) for both insertion and deletion",
+      "Theta(n) for insertion and Theta(log n) for deletion",
+      "Theta(log n) for insertion and Theta(n) for deletion"
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "solution": "An unbalanced BST can degenerate into a chain of n nodes. Both insertion and deletion may then traverse the whole chain, costing Theta(n).",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Heaps",
+    "year": 2015,
+    "type": "MCQ",
+    "question": "Consider a max heap, represented by the array: 40, 30, 20, 10, 15, 16, 17, 8, 4 (indices 1 to 9). Now consider that a value 35 is inserted into this heap. After insertion, the new heap is",
+    "options": [
+      "40, 30, 20, 10, 15, 16, 17, 8, 4, 35",
+      "40, 35, 20, 10, 30, 16, 17, 8, 4, 15",
+      "40, 30, 20, 10, 35, 16, 17, 8, 4, 15",
+      "40, 35, 20, 10, 15, 16, 17, 8, 4, 30"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "Insert 35 at the end and bubble it up: it swaps with its parent 15, then with 30, but stops below the root 40. The resulting array is 40, 35, 20, 10, 30, 16, 17, 8, 4, 15.",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Graph Traversals",
+    "year": 2015,
+    "type": "MCQ",
+    "question": "Let G = (V, E) be a simple undirected graph, and s be a particular vertex in it called the source. For x in V, let d(x) denote the shortest distance in G from s to x. A breadth first search (BFS) is performed starting at s. Let T be the resultant BFS tree. If (u, v) is an edge of G that is not in T, then which one of the following CANNOT be the value of d(u) - d(v)?",
+    "options": [
+      "-1",
+      "0",
+      "1",
+      "2"
+    ],
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "Adjacent vertices have shortest-path distances from s differing by at most 1, by the triangle inequality. So d(u) - d(v) cannot be 2.",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Data Structures and Complexity",
+    "year": 2015,
+    "type": "MCQ",
+    "question": "An algorithm performs (log N)^(1/2) find operations, N insert operations, (log N)^(1/2) delete operations, and (log N)^(1/2) decrease-key operations on a set of data items with keys drawn from a linearly ordered set. For a delete operation, a pointer is provided to the record that must be deleted. For the decrease-key operation, a pointer is provided to the record that has its key decreased. Which one of the following data structures is the most suited for the algorithm to use, if the goal is to achieve the best total asymptotic complexity considering all the operations?",
+    "options": [
+      "Unsorted array",
+      "Min-heap",
+      "Sorted array",
+      "Sorted doubly linked list"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "solution": "Inserts dominate with N operations, and an unsorted array inserts in O(1) each. The few find, delete and decrease-key operations cost at most O(N) each but there are only about sqrt(log N) of them, so total cost stays lowest.",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Recursion and Complexity",
+    "year": 2015,
+    "type": "MCQ",
+    "question": "Consider the C function fun1(n) which, for i from 1 to n-1, first counts p by halving j from n down to 1 (j = j/2 each step), then increments q for k = 1, 2, 4, ... while k < p. Which one of the following most closely approximates the return value of the function fun1?",
+    "options": [
+      "n^2",
+      "n (log n)^2",
+      "n log n",
+      "n log(log n)"
+    ],
+    "answer": 3,
+    "difficulty": 3,
+    "solution": "The inner halving loop gives p of order log n, and the doubling loop over k then runs about log p = log log n times. Repeating for n values of i gives order n log log n.",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Discrete Mathematics",
+    "topic": "Propositional Logic",
+    "year": 2015,
+    "type": "MCQ",
+    "question": "Which one of the following is NOT equivalent to p <-> q?",
+    "options": [
+      "(not p OR q) AND (p OR not q)",
+      "(not p OR q) AND (q -> p)",
+      "(not p AND q) OR (p AND not q)",
+      "(not p AND not q) OR (p AND q)"
+    ],
+    "answer": 2,
+    "difficulty": 1,
+    "solution": "The biconditional is true when p and q agree, as in the last option. The third option is exclusive-or, true exactly when they differ, so it is not equivalent.",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Discrete Mathematics",
+    "topic": "Set Theory",
+    "year": 2015,
+    "type": "MCQ",
+    "question": "For a set A, the power set of A is denoted by 2^A. If A = {5, {6}, {7}}, which of the following options are TRUE? I. Empty set belongs to 2^A. II. Empty set is a subset of 2^A. III. {5, {6}} belongs to 2^A. IV. {5, {6}} is a subset of 2^A.",
+    "options": [
+      "I and III only",
+      "II and III only",
+      "I, II and III only",
+      "I, II and IV only"
+    ],
+    "answer": 2,
+    "difficulty": 2,
+    "solution": "The power set contains all subsets of A, including the empty set and {5, {6}}, so I and III hold. The empty set is a subset of every set, giving II, but {5, {6}} is not a subset of the power set.",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Discrete Mathematics",
+    "topic": "Propositional Logic",
+    "year": 2015,
+    "type": "MCQ",
+    "question": "The binary operator != is defined by the truth table: (p, q, p != q) = (0, 0, 0), (0, 1, 1), (1, 0, 1), (1, 1, 0). Which one of the following is true about the binary operator !=?",
+    "options": [
+      "Both commutative and associative",
+      "Commutative but not associative",
+      "Not commutative but associative",
+      "Neither commutative nor associative"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "This operator is exclusive-or, which is symmetric in its inputs and associative, since it computes parity. So it is both commutative and associative.",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Discrete Mathematics",
+    "topic": "Graph Theory",
+    "year": 2015,
+    "type": "NAT",
+    "question": "Let G be a connected planar graph with 10 vertices. If the number of edges on each face is three, then the number of edges in G is ___________.",
+    "options": null,
+    "answer": 24,
+    "difficulty": 2,
+    "solution": "Counting edge-face incidences gives 3F = 2E. Euler's formula 10 - E + F = 2 then yields E = 24.",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Engineering Mathematics",
+    "topic": "Functions",
+    "year": 2015,
+    "type": "MCQ",
+    "question": "If g(x) = 1 - x and h(x) = x/(x - 1), then g(h(x))/h(g(x)) is:",
+    "options": [
+      "h(x)/g(x)",
+      "-1/x",
+      "g(x)/h(x)",
+      "x/(1-x)^2"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "Compute g(h(x)) = 1 - x/(x-1) = -1/(x-1) and h(g(x)) = (1-x)/(-x) = (x-1)/x. Their ratio is -x/(x-1)^2, which equals h(x)/g(x).",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Engineering Mathematics",
+    "topic": "Calculus",
+    "year": 2015,
+    "type": "MCQ",
+    "question": "The limit as x tends to infinity of x^(1/x) is",
+    "options": [
+      "infinity",
+      "0",
+      "1",
+      "Not defined"
+    ],
+    "answer": 2,
+    "difficulty": 2,
+    "solution": "Taking logarithms gives (ln x)/x, which tends to 0 as x grows. Hence x^(1/x) tends to e^0 = 1.",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra",
+    "year": 2015,
+    "type": "NAT",
+    "question": "In the LU decomposition of the matrix [[2, 2], [4, 9]], if the diagonal elements of U are both 1, then the lower diagonal entry l22 of L is ________.",
+    "options": null,
+    "answer": 5,
+    "difficulty": 2,
+    "solution": "Write L = [[2, 0], [4, l22]] and U = [[1, 1], [0, 1]] so that the first row and column match. The (2,2) entry of LU is 4 + l22 = 9, giving l22 = 5.",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Engineering Mathematics",
+    "topic": "Series",
+    "year": 2015,
+    "type": "NAT",
+    "question": "The sum of 1/(x(x+1)) for x = 1 to 99 = ____________.",
+    "options": null,
+    "answer": 0.99,
+    "difficulty": 1,
+    "solution": "Write each term as 1/x - 1/(x+1), so the sum telescopes to 1 - 1/100 = 0.99.",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Engineering Mathematics",
+    "topic": "Calculus",
+    "year": 2015,
+    "type": "NAT",
+    "question": "The integral of cos(1/x)/x^2 dx from x = 1/pi to x = 2/pi = __________________.",
+    "options": null,
+    "answer": -1,
+    "difficulty": 2,
+    "solution": "The integrand is the negative derivative of sin(1/x). Evaluating -sin(1/x) between the limits gives -sin(pi/2) + sin(pi) = -1.",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Engineering Mathematics",
+    "topic": "Eigenvalues",
+    "year": 2015,
+    "type": "MCQ",
+    "question": "Consider the following 2x2 matrix A where two elements are unknown and are marked by a and b. The eigenvalues of this matrix are -1 and 7. What are the values of a and b? A = [[1, 4], [b, a]]",
+    "options": [
+      "a = 6, b = 4",
+      "a = 4, b = 6",
+      "a = 3, b = 5",
+      "a = 5, b = 3"
+    ],
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "The trace equals the sum of eigenvalues: 1 + a = 6, so a = 5. The determinant equals their product: 5 - 4b = -7, so b = 3.",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Operating Systems",
+    "topic": "Virtual Memory",
+    "year": 2015,
+    "type": "NAT",
+    "question": "Consider a system with byte-addressable memory, 32-bit logical addresses, 4 kilobyte page size and page table entries of 4 bytes each. The size of the page table in the system in megabytes is ________.",
+    "options": null,
+    "answer": 4,
+    "difficulty": 1,
+    "solution": "There are 2^32 / 2^12 = 2^20 pages. With 4 bytes per entry the page table occupies 4 x 2^20 bytes, which is 4 megabytes.",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Operating Systems",
+    "topic": "Disk Scheduling",
+    "year": 2015,
+    "type": "NAT",
+    "question": "Consider a disk pack with a seek time of 4 milliseconds and rotational speed of 10000 rotations per minute (RPM). It has 600 sectors per track and each sector can store 512 bytes of data. Consider a file stored in the disk. The file contains 2000 sectors. Assume that every sector access necessitates a seek, and the average rotational latency for accessing each sector is half of the time for one complete rotation. The total time (in milliseconds) needed to read the entire file is ____________.",
+    "options": null,
+    "answer": 14020,
+    "difficulty": 3,
+    "solution": "One rotation takes 6 ms, so average rotational latency is 3 ms and transferring one sector takes 6/600 = 0.01 ms. Each sector costs 4 + 3 + 0.01 = 7.01 ms, and 2000 sectors take 14020 ms.",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Operating Systems",
+    "topic": "Page Replacement",
+    "year": 2015,
+    "type": "MCQ",
+    "question": "Consider a main memory with five page frames and the following sequence of page references: 3, 8, 2, 3, 9, 1, 6, 3, 8, 9, 3, 6, 2, 1, 3. Which one of the following is true with respect to page replacement policies First In First Out (FIFO) and Least Recently Used (LRU)?",
+    "options": [
+      "Both incur the same number of page faults",
+      "FIFO incurs 2 more page faults than LRU",
+      "LRU incurs 2 more page faults than FIFO",
+      "FIFO incurs 1 more page faults than LRU"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "solution": "Simulating both policies with five frames over the given reference string gives the same fault count for FIFO and LRU. Hence neither policy faults more than the other here.",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Theory of Computation",
+    "topic": "Recursive and Recursively Enumerable Languages",
+    "year": 2015,
+    "type": "MCQ",
+    "question": "For any two languages L1 and L2 such that L1 is context-free and L2 is recursively enumerable but not recursive, which of the following is/are necessarily true? I. Complement of L1 is recursive. II. Complement of L2 is recursive. III. Complement of L1 is context-free. IV. (Complement of L1) union L2 is recursively enumerable.",
+    "options": [
+      "I only",
+      "III only",
+      "III and IV only",
+      "I and IV only"
+    ],
+    "answer": 3,
+    "difficulty": 3,
+    "solution": "Context-free languages are recursive, and recursive languages are closed under complement, so I holds; union of a recursive and an RE language is RE, giving IV. Complement of L2 is not even RE, and CFLs are not closed under complement.",
+    "source": "GATE CS 2015 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Compiler Design",
+    "topic": "Syntax-Directed Translation",
+    "year": 2016,
+    "type": "MCQ",
+    "question": "Consider the following Syntax Directed Translation Scheme (SDTS), with non-terminals {S, A} and terminals {a, b}. S -> aA {print 1}; S -> a {print 2}; A -> Sb {print 3}. Using the above SDTS, the output printed by a bottom-up parser, for the input aab, is:",
+    "options": [
+      "1 3 2",
+      "2 2 3",
+      "2 3 1",
+      "syntax error"
+    ],
+    "answer": 2,
+    "difficulty": 3,
+    "solution": "Bottom-up parsing reduces the inner S (from the second a) first, printing 2, then reduces A -> Sb printing 3, and finally the outer S -> aA printing 1. The output is 2 3 1.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Networks",
+    "topic": "Network Protocols",
+    "year": 2016,
+    "type": "MCQ",
+    "question": "Which one of the following protocols is NOT used to resolve one form of address to another one?",
+    "options": [
+      "DNS",
+      "ARP",
+      "DHCP",
+      "RARP"
+    ],
+    "answer": 2,
+    "difficulty": 1,
+    "solution": "DNS maps names to IP addresses, ARP maps IP to MAC addresses and RARP does the reverse. DHCP assigns addresses dynamically rather than resolving one form to another.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Networks",
+    "topic": "Application Layer Protocols",
+    "year": 2016,
+    "type": "MCQ",
+    "question": "Which of the following is/are example(s) of stateful application layer protocols? (i) HTTP, (ii) FTP, (iii) TCP, (iv) POP3",
+    "options": [
+      "(i) and (ii) only",
+      "(ii) and (iii) only",
+      "(ii) and (iv) only",
+      "(iv) only"
+    ],
+    "answer": 2,
+    "difficulty": 2,
+    "solution": "FTP and POP3 maintain session state such as login and current directory or mailbox state. HTTP is stateless and TCP is a transport layer protocol, not an application layer one.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Networks",
+    "topic": "Network Security",
+    "year": 2016,
+    "type": "MCQ",
+    "question": "Consider that B wants to send a message m that is digitally signed to A. Let the pair of private and public keys for A and B be denoted by Kx- and Kx+ for x = A, B, respectively. Let Kx(m) represent the operation of encrypting m with a key Kx and H(m) represent the message digest. Which one of the following indicates the CORRECT way of sending the message m along with the digital signature to A?",
+    "options": [
+      "{m, KB+(H(m))}",
+      "{m, KB-(H(m))}",
+      "{m, KA-(H(m))}",
+      "{m, KA+(m)}"
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "solution": "A digital signature is produced by encrypting the message digest with the sender's private key. So B sends m together with KB-(H(m)), which A verifies using B's public key.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Networks",
+    "topic": "IP Fragmentation",
+    "year": 2016,
+    "type": "NAT",
+    "question": "An IP datagram of size 1000 bytes arrives at a router. The router has to forward this packet on a link whose MTU (maximum transmission unit) is 100 bytes. Assume that the size of the IP header is 20 bytes. The number of fragments that the IP datagram will be divided into for transmission is ___________.",
+    "options": null,
+    "answer": 13,
+    "difficulty": 2,
+    "solution": "The datagram carries 980 bytes of data, and each fragment can carry at most 80 bytes of data. Hence ceil(980/80) = 13 fragments are needed.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Networks",
+    "topic": "Congestion Control",
+    "year": 2016,
+    "type": "NAT",
+    "question": "For a host machine that uses the token bucket algorithm for congestion control, the token bucket has a capacity of 1 megabyte and the maximum output rate is 20 megabytes per second. Tokens arrive at a rate to sustain output at a rate of 10 megabytes per second. The token bucket is currently full and the machine needs to send 12 megabytes of data. The minimum time required to transmit the data is ________ seconds.",
+    "options": null,
+    "answer": 1.1,
+    "difficulty": 3,
+    "solution": "Sending 12 megabytes consumes 12 megabytes of tokens, of which 1 is initially available and the rest arrive at 10 megabytes per second. The time needed is (12 - 1)/10 = 1.1 seconds.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Networks",
+    "topic": "Data Link Layer Protocols",
+    "year": 2016,
+    "type": "NAT",
+    "question": "A sender uses the Stop-and-Wait ARQ protocol for reliable transmission of frames. Frames are of size 1000 bytes and the transmission rate at the sender is 80 Kbps (1 Kbps = 1000 bits/second). Size of an acknowledgement is 100 bytes and the transmission rate at the receiver is 8 Kbps. The one-way propagation delay is 100 milliseconds. Assuming no frame is lost, the sender throughput is __________ bytes/second.",
+    "options": null,
+    "answer": 2500,
+    "difficulty": 2,
+    "solution": "One cycle takes 1000x8/80000 = 0.1 s to send the frame, 0.1 s propagation, 100x8/8000 = 0.1 s for the ACK and 0.1 s return propagation, totalling 0.4 s. Throughput is 1000/0.4 = 2500 bytes per second.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Organization",
+    "topic": "Memory Addressing",
+    "year": 2016,
+    "type": "NAT",
+    "question": "A processor can support a maximum memory of 4 GB, where the memory is word-addressable (a word consists of two bytes). The size of the address bus of the processor is at least __________ bits.",
+    "options": null,
+    "answer": 31,
+    "difficulty": 2,
+    "solution": "4 GB with 2-byte words means 2^32/2 = 2^31 addressable words. Addressing them needs at least 31 bits.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Organization",
+    "topic": "DMA and Interrupts",
+    "year": 2016,
+    "type": "NAT",
+    "question": "The size of the data count register of a DMA controller is 16 bits. The processor needs to transfer a file of 29,154 kilobytes from disk to main memory. The memory is byte addressable. The minimum number of times the DMA controller needs to get the control of the system bus from the processor to transfer the file from the disk to main memory is _________.",
+    "options": null,
+    "answer": 456,
+    "difficulty": 2,
+    "solution": "A 16-bit count register can transfer at most 64 kilobytes in one burst. The file needs ceil(29154/64) = 456 bus acquisitions.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Organization",
+    "topic": "Pipelining",
+    "year": 2016,
+    "type": "NAT",
+    "question": "The stage delays in a 4-stage pipeline are 800, 500, 400 and 300 picoseconds. The first stage (with delay 800 picoseconds) is replaced with a functionally equivalent design involving two stages with respective delays 600 and 350 picoseconds. The throughput increase of the pipeline is ________ percent.",
+    "options": null,
+    "answer": 33.33,
+    "difficulty": 2,
+    "solution": "Throughput is set by the slowest stage, which drops from 800 ps to 600 ps. Throughput rises by a factor 800/600, an increase of about 33.33 percent.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "DBMS",
+    "topic": "Keys",
+    "year": 2016,
+    "type": "MCQ",
+    "question": "Which of the following is NOT a superkey in a relational schema with attributes V, W, X, Y, Z and primary key VY?",
+    "options": [
+      "VXYZ",
+      "VWXZ",
+      "VWXY",
+      "VWXYZ"
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "solution": "A superkey must contain the primary key VY. The set VWXZ lacks Y, so it cannot be a superkey, while the others all contain both V and Y.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "DBMS",
+    "topic": "Transactions",
+    "year": 2016,
+    "type": "MCQ",
+    "question": "Which one of the following is NOT a part of the ACID properties of database transactions?",
+    "options": [
+      "Atomicity",
+      "Consistency",
+      "Isolation",
+      "Deadlock-freedom"
+    ],
+    "answer": 3,
+    "difficulty": 1,
+    "solution": "ACID stands for Atomicity, Consistency, Isolation and Durability. Deadlock-freedom is a concurrency control concern, not one of the ACID properties.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "DBMS",
+    "topic": "Normalization",
+    "year": 2016,
+    "type": "MCQ",
+    "question": "A database schema is (VOLUME, NUMBER, STARTPAGE, ENDPAGE, TITLE, YEAR, PRICE) with primary key (VOLUME, NUMBER, STARTPAGE, ENDPAGE) and functional dependencies: (VOLUME, NUMBER, STARTPAGE, ENDPAGE) -> TITLE, (VOLUME, NUMBER) -> YEAR, (VOLUME, NUMBER, STARTPAGE, ENDPAGE) -> PRICE. The database is redesigned into (VOLUME, NUMBER, STARTPAGE, ENDPAGE, TITLE, PRICE) and (VOLUME, NUMBER, YEAR). Which is the weakest normal form that the new database satisfies, but the old one does not?",
+    "options": [
+      "1NF",
+      "2NF",
+      "3NF",
+      "BCNF"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "solution": "In the old schema YEAR depends on only part of the key, a partial dependency violating 2NF. Splitting YEAR into its own relation removes the partial dependency, so the new design reaches 2NF.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "DBMS",
+    "topic": "Transactions and Concurrency Control",
+    "year": 2016,
+    "type": "MCQ",
+    "question": "Consider the following two phase locking protocol. Suppose a transaction T accesses (for read or write operations) a certain set of objects {O1, ..., Ok} in this manner: Step 1. T acquires exclusive locks to O1, ..., Ok in increasing order of their addresses. Step 2. The required operations are performed. Step 3. All locks are released. This protocol will",
+    "options": [
+      "guarantee serializability and deadlock-freedom",
+      "guarantee neither serializability nor deadlock-freedom",
+      "guarantee serializability but not deadlock-freedom",
+      "guarantee deadlock-freedom but not serializability"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "All locks are taken before any release, so the protocol is two-phase and serializable. Acquiring locks in a fixed global order prevents circular waiting, so it is also deadlock-free.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Queues",
+    "year": 2016,
+    "type": "MCQ",
+    "question": "A queue is implemented using an array such that ENQUEUE and DEQUEUE operations are performed efficiently. Which one of the following statements is CORRECT (n refers to the number of items in the queue)?",
+    "options": [
+      "Both operations can be performed in O(1) time",
+      "At most one operation can be performed in O(1) time but the worst case time for the other operation will be Omega(n)",
+      "The worst case time complexity for both operations will be Omega(n)",
+      "Worst case time complexity for both operations will be Omega(log n)"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "A circular array with front and rear indices supports insertion at the rear and deletion at the front, each by moving one index. Both operations take O(1) time.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Sorting",
+    "year": 2016,
+    "type": "MCQ",
+    "question": "The worst case running times of Insertion sort, Merge sort and Quick sort, respectively, are:",
+    "options": [
+      "Theta(n log n), Theta(n log n) and Theta(n^2)",
+      "Theta(n^2), Theta(n^2) and Theta(n log n)",
+      "Theta(n^2), Theta(n log n) and Theta(n log n)",
+      "Theta(n^2), Theta(n log n) and Theta(n^2)"
+    ],
+    "answer": 3,
+    "difficulty": 1,
+    "solution": "Insertion sort is quadratic in the worst case, Merge sort is always Theta(n log n), and Quick sort degrades to Theta(n^2) with consistently bad pivots.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Minimum Spanning Trees",
+    "year": 2016,
+    "type": "MCQ",
+    "question": "Let G be a weighted connected undirected graph with distinct positive edge weights. If every edge weight is increased by the same value, then which of the following statements is/are TRUE? P: Minimum spanning tree of G does not change. Q: Shortest path between any pair of vertices does not change.",
+    "options": [
+      "P only",
+      "Q only",
+      "Neither P nor Q",
+      "Both P and Q"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "Every spanning tree has the same number of edges, so adding a constant to each edge adds the same total to every tree and the MST is unchanged. Paths have different numbers of edges, so shortest paths can change.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Minimum Spanning Trees",
+    "year": 2016,
+    "type": "NAT",
+    "question": "Consider the weighted undirected graph with 4 vertices, where the weight of edge {i, j} is given by the entry W_ij in the matrix W with rows: [0, 2, 8, 5], [2, 0, 5, 8], [8, 5, 0, x], [5, 8, x, 0]. The largest possible integer value of x, for which at least one shortest path between some pair of vertices will contain the edge with weight x, is ______.",
+    "options": null,
+    "answer": 12,
+    "difficulty": 3,
+    "solution": "The edge of weight x joins vertices 3 and 4, and the best alternative route between them costs 5 + 2 + 5 = 12. The direct edge can lie on a shortest path only if x <= 12, so the largest such integer is 12.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Minimum Spanning Trees",
+    "year": 2016,
+    "type": "NAT",
+    "question": "Let G be a complete undirected graph on 4 vertices, having 6 edges with weights being 1, 2, 3, 4, 5, and 6. The maximum possible weight that a minimum weight spanning tree of G can have is _________.",
+    "options": null,
+    "answer": 7,
+    "difficulty": 3,
+    "solution": "To make the MST expensive, place weights 1, 2, 3 on a triangle so one cheap edge is wasted, and weights 4, 5, 6 on edges to the fourth vertex. The MST then weighs 1 + 2 + 4 = 7, and no arrangement forces more.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Minimum Spanning Trees",
+    "year": 2016,
+    "type": "MCQ",
+    "question": "G = (V, E) is an undirected simple graph in which each edge has a distinct weight, and e is a particular edge of G. Which of the following statements about the minimum spanning trees (MSTs) of G is/are TRUE? I. If e is the lightest edge of some cycle in G, then every MST of G includes e. II. If e is the heaviest edge of some cycle in G, then every MST of G excludes e.",
+    "options": [
+      "I only",
+      "II only",
+      "both I and II",
+      "neither I nor II"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "The heaviest edge on a cycle can always be swapped out for a lighter one, so it is in no MST. But the lightest edge of one cycle may still be the heaviest on another cycle, so I can fail.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Digital Logic",
+    "topic": "Number Representation",
+    "year": 2016,
+    "type": "NAT",
+    "question": "The 16-bit 2's complement representation of an integer is 1111 1111 1111 0101; its decimal representation is __________.",
+    "options": null,
+    "answer": -11,
+    "difficulty": 1,
+    "solution": "The sign bit is 1, so invert and add 1 to get the magnitude: 0000 0000 0000 1011 = 11. The value is therefore -11.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Digital Logic",
+    "topic": "Adders",
+    "year": 2016,
+    "type": "MCQ",
+    "question": "Consider a carry lookahead adder for adding two n-bit integers, built using gates of fan-in at most two. The time to perform addition using this adder is",
+    "options": [
+      "Theta(1)",
+      "Theta(log n)",
+      "Theta(sqrt(n))",
+      "Theta(n)"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "Generate and propagate signals are combined in a tree of two-input gates, so carries are computed in Theta(log n) levels. The final sum bits then follow in constant extra time.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Discrete Mathematics",
+    "topic": "Propositional Logic",
+    "year": 2016,
+    "type": "NAT",
+    "question": "Let p, q, r, s represent the following propositions. p: x is in {8, 9, 10, 11, 12}. q: x is a composite number. r: x is a perfect square. s: x is a prime number. The integer x >= 2 which satisfies NOT((p => q) AND ((not r) OR (not s))) is _____________.",
+    "options": null,
+    "answer": 11,
+    "difficulty": 2,
+    "solution": "The negation requires p => q to be false or both r and s true. The second is impossible, so p must be true and q false, meaning x is in the set but not composite. Only 11 qualifies.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Discrete Mathematics",
+    "topic": "Recurrence Relations",
+    "year": 2016,
+    "type": "MCQ",
+    "question": "Let a_n be the number of n-bit strings that do NOT contain two consecutive 1s. Which one of the following is the recurrence relation for a_n?",
+    "options": [
+      "a_n = a_(n-1) + 2a_(n-2)",
+      "a_n = a_(n-1) + a_(n-2)",
+      "a_n = 2a_(n-1) + a_(n-2)",
+      "a_n = 2a_(n-1) + 2a_(n-2)"
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "solution": "If the first bit is 0, the remaining n-1 bits form any valid string. If the first bit is 1, the second must be 0 and the remaining n-2 bits are arbitrary valid. Hence a_n = a_(n-1) + a_(n-2).",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Discrete Mathematics",
+    "topic": "Generating Functions",
+    "year": 2016,
+    "type": "NAT",
+    "question": "The coefficient of x^12 in (x^3 + x^4 + x^5 + x^6 + ...)^3 is ___________ .",
+    "options": null,
+    "answer": 10,
+    "difficulty": 2,
+    "solution": "The series equals x^3/(1-x), so its cube is x^9/(1-x)^3. The coefficient needed is that of x^3 in (1-x)^(-3), which is C(5, 2) = 10.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Discrete Mathematics",
+    "topic": "Recurrence Relations",
+    "year": 2016,
+    "type": "NAT",
+    "question": "Consider the recurrence relation a_1 = 8, a_n = 6n^2 + 2n + a_(n-1). Let a_99 = K x 10^4. The value of K is ________.",
+    "options": null,
+    "answer": 198,
+    "difficulty": 3,
+    "solution": "Summing the recurrence from n = 2 to 99 gives a_99 = 8 + 6 times the sum of squares plus 2 times the sum of n over that range. This evaluates to 1,980,000, so K = 198.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Engineering Mathematics",
+    "topic": "Calculus",
+    "year": 2016,
+    "type": "NAT",
+    "question": "The limit as x tends to 4 of sin(x - 4)/(x - 4) = ___________.",
+    "options": null,
+    "answer": 1,
+    "difficulty": 1,
+    "solution": "Substituting t = x - 4 turns this into the standard limit of sin(t)/t as t tends to 0, which equals 1.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Engineering Mathematics",
+    "topic": "Probability Distributions",
+    "year": 2016,
+    "type": "NAT",
+    "question": "A probability density function on the interval [a, 1] is given by 1/x^2 and outside this interval the value of the function is zero. The value of a is ______.",
+    "options": null,
+    "answer": 0.5,
+    "difficulty": 2,
+    "solution": "The density must integrate to 1: integral of 1/x^2 from a to 1 equals 1/a - 1. Setting this equal to 1 gives a = 0.5.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Engineering Mathematics",
+    "topic": "Eigenvalues",
+    "year": 2016,
+    "type": "NAT",
+    "question": "Two eigenvalues of a 3x3 real matrix P are (2 + sqrt(-1)) and 3. The determinant of P is ______.",
+    "options": null,
+    "answer": 15,
+    "difficulty": 2,
+    "solution": "A real matrix has complex eigenvalues in conjugate pairs, so the third eigenvalue is 2 - i. The determinant is the product (2+i)(2-i)(3) = 5 x 3 = 15.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Engineering Mathematics",
+    "topic": "Probability",
+    "year": 2016,
+    "type": "NAT",
+    "question": "Consider the following experiment. Step 1. Flip a fair coin twice. Step 2. If the outcomes are (TAILS, HEADS) then output Y and stop. Step 3. If the outcomes are either (HEADS, HEADS) or (HEADS, TAILS), then output N and stop. Step 4. If the outcomes are (TAILS, TAILS), then go to Step 1. The probability that the output of the experiment is Y is (up to two decimal places) _____.",
+    "options": null,
+    "answer": 0.33,
+    "difficulty": 2,
+    "solution": "Each round outputs Y with probability 1/4, N with probability 1/2, and repeats with probability 1/4. Conditioning on a decisive round, P(Y) = (1/4)/(1/4 + 1/2) = 1/3, about 0.33.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Operating Systems",
+    "topic": "CPU Scheduling",
+    "year": 2016,
+    "type": "MCQ",
+    "question": "Consider an arbitrary set of CPU-bound processes with unequal CPU burst lengths submitted at the same time to a computer system. Which one of the following process scheduling algorithms would minimize the average waiting time in the ready queue?",
+    "options": [
+      "Shortest remaining time first",
+      "Round-robin with time quantum less than the shortest CPU burst",
+      "Uniform random",
+      "Highest priority first with priority proportional to CPU burst length"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "Running the job with the least remaining work first is optimal for minimizing average waiting (and turnaround) time. This is the shortest remaining time first policy.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Operating Systems",
+    "topic": "Virtual Memory",
+    "year": 2016,
+    "type": "NAT",
+    "question": "Consider a computer system with 40-bit virtual addressing and page size of sixteen kilobytes. If the computer system has a one-level page table per process and each page table entry requires 48 bits, then the size of the per-process page table is ___________ megabytes.",
+    "options": null,
+    "answer": 384,
+    "difficulty": 2,
+    "solution": "The number of pages is 2^40 / 2^14 = 2^26. Each entry is 6 bytes, so the table size is 6 x 2^26 bytes = 384 megabytes.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Operating Systems",
+    "topic": "Disk Scheduling",
+    "year": 2016,
+    "type": "NAT",
+    "question": "Consider a disk queue with requests for I/O to blocks on cylinders 47, 38, 121, 191, 87, 11, 92, 10. The C-LOOK scheduling algorithm is used. The head is initially at cylinder number 63, moving towards larger cylinder numbers on its servicing pass. The cylinders are numbered from 0 to 199. The total head movement (in number of cylinders) incurred while servicing these requests is ____________.",
+    "options": null,
+    "answer": 346,
+    "difficulty": 3,
+    "solution": "C-LOOK serves 87, 92, 121, 191 moving up (128 cylinders), jumps back to 10 (181 cylinders), then serves 11, 38, 47 (37 cylinders). Total movement is 128 + 181 + 37 = 346.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Theory of Computation",
+    "topic": "Context-Free Grammars",
+    "year": 2016,
+    "type": "MCQ",
+    "question": "Which of the following languages is generated by the given grammar? S -> aS | bS | epsilon",
+    "options": [
+      "{a^n b^m | n, m >= 0}",
+      "{w in {a, b}* | w has equal number of a's and b's}",
+      "{a^n | n >= 0} union {b^n | n >= 0} union {a^n b^n | n >= 0}",
+      "{a, b}*"
+    ],
+    "answer": 3,
+    "difficulty": 1,
+    "solution": "At each step the grammar can emit an a or a b and continue, or stop with epsilon. This generates every string over {a, b}, i.e. {a, b}*.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Theory of Computation",
+    "topic": "Undecidability",
+    "year": 2016,
+    "type": "MCQ",
+    "question": "Which of the following decision problems are undecidable? I. Given NFAs N1 and N2, is L(N1) intersect L(N2) = empty set? II. Given a CFG G = (N, Sigma, P, S) and a string x in Sigma*, does x belong to L(G)? III. Given CFGs G1 and G2, is L(G1) = L(G2)? IV. Given a TM M, is L(M) = empty set?",
+    "options": [
+      "I and IV only",
+      "II and III only",
+      "III and IV only",
+      "II and IV only"
+    ],
+    "answer": 2,
+    "difficulty": 2,
+    "solution": "Emptiness of NFA intersection and CFG membership are decidable. Equivalence of two CFGs and emptiness of a Turing machine language are undecidable.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Theory of Computation",
+    "topic": "Regular Expressions",
+    "year": 2016,
+    "type": "MCQ",
+    "question": "Which one of the following regular expressions represents the language: the set of all binary strings having two consecutive 0s and two consecutive 1s?",
+    "options": [
+      "(0+1)*0011(0+1)* + (0+1)*1100(0+1)*",
+      "(0+1)*(00(0+1)*11 + 11(0+1)*00)(0+1)*",
+      "(0+1)*00(0+1)* + (0+1)*11(0+1)*",
+      "00(0+1)*11 + 11(0+1)*00"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "Either the 00 block appears before the 11 block or after it, with arbitrary bits elsewhere. The second expression captures exactly these two cases.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Theory of Computation",
+    "topic": "Context-Free Grammars",
+    "year": 2016,
+    "type": "MCQ",
+    "question": "Consider the following context-free grammars: G1: S -> aS | B, B -> b | bB. G2: S -> aA | bB, A -> aA | B | epsilon, B -> bB | epsilon. Which one of the following pairs of languages is generated by G1 and G2, respectively?",
+    "options": [
+      "{a^m b^n | m > 0 or n > 0} and {a^m b^n | m > 0 and n > 0}",
+      "{a^m b^n | m > 0 and n > 0} and {a^m b^n | m > 0 or n >= 0}",
+      "{a^m b^n | m >= 0 or n > 0} and {a^m b^n | m > 0 and n > 0}",
+      "{a^m b^n | m >= 0 and n > 0} and {a^m b^n | m > 0 or n > 0}"
+    ],
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "G1 generates some a's (possibly none) followed by at least one b. G2 generates a^m b^n where at least one of m, n is positive, since the first step must emit an a or a b.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Theory of Computation",
+    "topic": "Recursive and Recursively Enumerable Languages",
+    "year": 2016,
+    "type": "MCQ",
+    "question": "Let X be a recursive language and Y be a recursively enumerable but not recursive language. Let W and Z be two languages such that complement of Y reduces to W, and Z reduces to complement of X (reduction means the standard many-one reduction). Which one of the following statements is TRUE?",
+    "options": [
+      "W can be recursively enumerable and Z is recursive",
+      "W can be recursive and Z is recursively enumerable",
+      "W is not recursively enumerable and Z is recursive",
+      "W is not recursively enumerable and Z is not recursive"
+    ],
+    "answer": 2,
+    "difficulty": 3,
+    "solution": "If W were RE, then complement of Y would be RE, making Y recursive, a contradiction; so W is not RE. Since complement of X is recursive and Z reduces to it, Z is recursive.",
+    "source": "GATE CS 2016 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Compiler Design",
+    "topic": "Intermediate Code",
+    "year": 2017,
+    "type": "MCQ",
+    "question": "Consider the following intermediate program in three address code: p = a - b; q = p * c; p = u * v; q = p + q. Which one of the following corresponds to a static single assignment form of the above code?",
+    "options": [
+      "p1 = a - b; q1 = p1 * c; p1 = u * v; q1 = p1 + q1",
+      "p3 = a - b; q4 = p3 * c; p4 = u * v; q5 = p4 + q4",
+      "p1 = a - b; q1 = p2 * c; p3 = u * v; q2 = p4 + q3",
+      "p1 = a - b; q1 = p * c; p2 = u * v; q2 = p + q"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "In SSA form each variable is assigned exactly once, with uses referring to the most recent version. The second option renames every assignment to a fresh version while preserving the data flow.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Compiler Design",
+    "topic": "Parsing",
+    "year": 2017,
+    "type": "MCQ",
+    "question": "Consider the following grammar: P -> xQRS, Q -> yz | z, R -> w | epsilon, S -> y. What is FOLLOW(Q)?",
+    "options": [
+      "{R}",
+      "{w}",
+      "{w, y}",
+      "{w, $}"
+    ],
+    "answer": 2,
+    "difficulty": 2,
+    "solution": "Q is followed by R in P -> xQRS. R can derive w, or epsilon, in which case S follows and S derives y. Hence FOLLOW(Q) = {w, y}.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Compiler Design",
+    "topic": "Control Flow",
+    "year": 2017,
+    "type": "NAT",
+    "question": "Consider the grammar: stmt -> if expr then expr else expr; stmt | epsilon; expr -> term relop term | term; term -> id | number; id -> a | b | c; number -> [0-9], where relop is a relational operator, epsilon refers to the empty statement, and if, then, else are terminals. Consider a program P following the above grammar containing ten if terminals. The number of control flow paths in P is ________. For example, the program 'if e1 then e2 else e3' has 2 control flow paths.",
+    "options": null,
+    "answer": 1024,
+    "difficulty": 2,
+    "solution": "Each if independently contributes a factor of 2 to the number of control flow paths, one for the then branch and one for the else branch. With ten ifs the total is 2^10 = 1024.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Compiler Design",
+    "topic": "Code Generation",
+    "year": 2017,
+    "type": "NAT",
+    "question": "Consider the expression (a-1) * (((b+c)/3)+d). Let X be the minimum number of registers required by an optimal code generation (without any register spill) algorithm for a load/store architecture, in which 1. only load and store instructions can have memory operands and 2. arithmetic instructions can have only register or immediate operands. The value of X is _____________.",
+    "options": null,
+    "answer": 2,
+    "difficulty": 3,
+    "solution": "Evaluate the right subexpression into one register, reusing it for each step, then load (a-1) into a second register and multiply. Two registers suffice and one clearly does not.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Networks",
+    "topic": "TCP Connection Management",
+    "year": 2017,
+    "type": "MCQ",
+    "question": "Consider a TCP client and a TCP server running on two different machines. After completing data transfer, the TCP client calls close to terminate the connection and a FIN segment is sent to the TCP server. Server-side TCP responds by sending an ACK, which is received by the client-side TCP. As per the TCP connection state diagram (RFC 793), in which state does the client-side TCP connection wait for the FIN from the server-side TCP?",
+    "options": [
+      "LAST-ACK",
+      "TIME-WAIT",
+      "FIN-WAIT-1",
+      "FIN-WAIT-2"
+    ],
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "Sending FIN moves the client to FIN-WAIT-1. When the ACK for that FIN arrives, it moves to FIN-WAIT-2 and waits there for the server's FIN.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Networks",
+    "topic": "Error Detection and Correction",
+    "year": 2017,
+    "type": "MCQ",
+    "question": "A computer network uses polynomials over GF(2) for error checking with 8 bits as information bits and uses x^3 + x + 1 as the generator polynomial to generate the check bits. In this network, the message 01011011 is transmitted as:",
+    "options": [
+      "01011011010",
+      "01011011011",
+      "01011011101",
+      "01011011100"
+    ],
+    "answer": 2,
+    "difficulty": 3,
+    "solution": "Append three zero bits to the message and divide 01011011000 by the generator 1011 in GF(2) arithmetic. The remainder is 101, so the transmitted codeword is 01011011101.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Networks",
+    "topic": "Network Security",
+    "year": 2017,
+    "type": "NAT",
+    "question": "In a RSA cryptosystem, a participant A uses two prime numbers p = 13 and q = 17 to generate her public and private keys. If the public key of A is 35, then the private key of A is __________.",
+    "options": null,
+    "answer": 11,
+    "difficulty": 2,
+    "solution": "The modulus is 13 x 17 = 221 and phi = 12 x 16 = 192. The private key d satisfies 35d = 1 mod 192, and 35 x 11 = 385 = 2 x 192 + 1, so d = 11.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Networks",
+    "topic": "Data Link Layer Protocols",
+    "year": 2017,
+    "type": "NAT",
+    "question": "The values of parameters for the Stop-and-Wait ARQ protocol are as given below: Bit rate of the transmission channel = 1 Mbps. Propagation delay from sender to receiver = 0.75 ms. Time to process a frame = 0.25 ms. Number of bytes in the information frame = 1980. Number of bytes in the acknowledge frame = 20. Number of overhead bytes in the information frame = 20. Assume there are no transmission errors. Then, the transmission efficiency (expressed in percentage) of the Stop-and-Wait ARQ protocol for the above parameters is _____________ (correct to 2 decimal places).",
+    "options": null,
+    "answer": 88.44,
+    "difficulty": 3,
+    "solution": "Sending 2000 bytes at 1 Mbps takes 16 ms, and the full cycle adds 0.75 ms propagation, 0.25 ms processing, 0.16 ms for the ACK and 0.75 ms return propagation, totalling 17.91 ms. Useful data time is 1980x8/1000 = 15.84 ms, giving efficiency 15.84/17.91, about 88.44 percent.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Organization",
+    "topic": "Addressing Modes",
+    "year": 2017,
+    "type": "MCQ",
+    "question": "Consider the C struct: struct data { int marks[100]; char grade; int cnumber; }; struct data student; The base address of student is available in register R1. The field student.grade can be accessed efficiently using:",
+    "options": [
+      "Post-increment addressing mode, (R1)+",
+      "Pre-decrement addressing mode, -(R1)",
+      "Register direct addressing mode, R1",
+      "Index addressing mode, X(R1), where X is an offset represented in 2's complement 16-bit representation"
+    ],
+    "answer": 3,
+    "difficulty": 1,
+    "solution": "The grade field sits at a fixed offset from the base of the struct, past the marks array. Index addressing X(R1) adds that offset to the base in R1 in one instruction.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Organization",
+    "topic": "Cache Memory",
+    "year": 2017,
+    "type": "NAT",
+    "question": "Consider a two-level cache hierarchy with L1 and L2 caches. An application incurs 1.4 memory accesses per instruction on average. For this application, the miss rate of L1 cache is 0.1; the L2 cache experiences, on average, 7 misses per 1000 instructions. The miss rate of L2 expressed correct to two decimal places is ________.",
+    "options": null,
+    "answer": 0.05,
+    "difficulty": 2,
+    "solution": "L1 misses per instruction are 1.4 x 0.1 = 0.14, and these become L2 accesses. L2 misses are 0.007 per instruction, so its miss rate is 0.007/0.14 = 0.05.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Organization",
+    "topic": "Instruction Formats and Addressing",
+    "year": 2017,
+    "type": "NAT",
+    "question": "Consider a RISC machine where each instruction is exactly 4 bytes long. Conditional and unconditional branch instructions use PC-relative addressing mode with Offset specified in bytes to the target location of the branch instruction. Further the Offset is always with respect to the address of the next instruction in the program sequence. Consider the instruction sequence: i: add R2, R3, R4; i+1: sub R5, R6, R7; i+2: cmp R1, R9, R10; i+3: beq R1, Offset. If the target of the branch instruction is i, then the decimal value of the Offset is ____________.",
+    "options": null,
+    "answer": -16,
+    "difficulty": 2,
+    "solution": "The branch is at instruction i+3, so the next instruction is i+4, which is 16 bytes past instruction i. Branching back to i therefore needs an offset of -16 bytes.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Organization",
+    "topic": "Cache Memory",
+    "year": 2017,
+    "type": "NAT",
+    "question": "A cache memory unit with capacity of N words and block size of B words is to be designed. If it is designed as a direct mapped cache, the length of the TAG field is 10 bits. If the cache unit is now designed as a 16-way set-associative cache, the length of the TAG field is ____________ bits.",
+    "options": null,
+    "answer": 14,
+    "difficulty": 2,
+    "solution": "Going from direct mapped to 16-way set associative reduces the number of sets by a factor of 16, shrinking the index field by 4 bits. Those 4 bits move to the tag, making it 10 + 4 = 14 bits.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "DBMS",
+    "topic": "Functional Dependencies",
+    "year": 2017,
+    "type": "MCQ",
+    "question": "The following functional dependencies hold true for the relational schema R{V, W, X, Y, Z}: V -> W, VW -> X, Y -> VX, Y -> Z. Which of the following is irreducible equivalent for this set of functional dependencies?",
+    "options": [
+      "V -> W, V -> X, Y -> V, Y -> Z",
+      "V -> W, W -> X, Y -> V, Y -> Z",
+      "V -> W, V -> X, Y -> V, Y -> X, Y -> Z",
+      "V -> W, W -> X, Y -> V, Y -> X, Y -> Z"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "solution": "Since V -> W, the dependency VW -> X simplifies to V -> X, and Y -> VX splits into Y -> V and Y -> X, but Y -> X already follows from Y -> V and V -> X. The irreducible set is V -> W, V -> X, Y -> V, Y -> Z.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "DBMS",
+    "topic": "Transactions and Concurrency Control",
+    "year": 2017,
+    "type": "MCQ",
+    "question": "In a database system, unique timestamps are assigned to each transaction using Lamport's logical clock. Let TS(T1) and TS(T2) be the timestamps of transactions T1 and T2 respectively. Besides, T1 holds a lock on the resource R, and T2 has requested a conflicting lock on the same resource R. The following algorithm is used to prevent deadlocks assuming that a killed transaction is restarted with the same timestamp: if TS(T2) < TS(T1) then T1 is killed else T2 waits. Assume any transaction that is not killed terminates eventually. Which of the following is TRUE about the database system that uses the above algorithm to prevent deadlocks?",
+    "options": [
+      "The database system is both deadlock-free and starvation-free",
+      "The database system is deadlock-free, but not starvation-free",
+      "The database system is starvation-free, but not deadlock-free",
+      "The database system is neither deadlock-free nor starvation-free"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "solution": "An older transaction wounds a younger lock holder, while a younger one waits for an older holder, so wait-for cycles cannot form. Restarting with the same timestamp makes a transaction eventually the oldest, preventing starvation.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "DBMS",
+    "topic": "Relational Algebra",
+    "year": 2017,
+    "type": "NAT",
+    "question": "Consider a database that has the relation schema CR(StudentName, CourseName) with rows: (SA,CA), (SA,CB), (SA,CC), (SB,CB), (SB,CC), (SC,CA), (SC,CB), (SC,CC), (SD,CA), (SD,CB), (SD,CC), (SD,CD), (SE,CD), (SE,CA), (SE,CB), (SF,CA), (SF,CB), (SF,CC). The following query is made on the database. T1 <- projection of CourseName from CR where StudentName = SA. T2 <- CR divided by T1. The number of rows in T2 is ______________.",
+    "options": null,
+    "answer": 4,
+    "difficulty": 2,
+    "solution": "SA takes courses CA, CB and CC, so the division keeps students enrolled in all three. Those are SA, SC, SD and SF, giving 4 rows.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Asymptotic Analysis",
+    "year": 2017,
+    "type": "MCQ",
+    "question": "Consider the following functions from positive integers to real numbers: 10, sqrt(n), n, log2(n), 100/n. The CORRECT arrangement of the above functions in increasing order of asymptotic complexity is:",
+    "options": [
+      "log2(n), 100/n, 10, sqrt(n), n",
+      "100/n, 10, log2(n), sqrt(n), n",
+      "10, 100/n, sqrt(n), log2(n), n",
+      "100/n, log2(n), 10, sqrt(n), n"
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "solution": "As n grows, 100/n tends to 0, then comes the constant 10, then log2(n), then sqrt(n), and finally n. This is the order in the second option.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Algorithm Design Paradigms",
+    "year": 2017,
+    "type": "MCQ",
+    "question": "Match the algorithms to the design paradigms they are based on. Algorithms: P. Kruskal, Q. Quicksort, R. Floyd-Warshall. Design Paradigms: i. Divide and Conquer, ii. Greedy, iii. Dynamic Programming.",
+    "options": [
+      "P-ii, Q-iii, R-i",
+      "P-iii, Q-i, R-ii",
+      "P-ii, Q-i, R-iii",
+      "P-i, Q-ii, R-iii"
+    ],
+    "answer": 2,
+    "difficulty": 1,
+    "solution": "Kruskal's algorithm greedily adds the cheapest safe edge, Quicksort partitions and recurses on subarrays, and Floyd-Warshall builds shortest paths through intermediate vertices by dynamic programming.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Binary Search Trees",
+    "year": 2017,
+    "type": "MCQ",
+    "question": "Let T be a binary search tree with 15 nodes. The minimum and maximum possible heights of T are: (Note: The height of a tree with a single node is 0.)",
+    "options": [
+      "4 and 15 respectively",
+      "3 and 14 respectively",
+      "4 and 14 respectively",
+      "3 and 15 respectively"
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "solution": "A complete tree of 15 nodes has height 3, since 2^4 - 1 = 15. In the worst case the tree is a chain of 15 nodes, giving height 14.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Minimum Spanning Trees",
+    "year": 2017,
+    "type": "MCQ",
+    "question": "Let G = (V, E) be any connected, undirected, edge-weighted graph. The weights of the edges in E are positive and distinct. Consider the following statements: (I) Minimum Spanning Tree of G is always unique. (II) Shortest path between any two vertices of G is always unique. Which of the above statements is/are necessarily true?",
+    "options": [
+      "I only",
+      "II only",
+      "both I and II",
+      "neither I nor II"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "With distinct edge weights the cut property forces a unique MST. But two different paths can still have the same total weight, so shortest paths need not be unique.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Searching",
+    "year": 2017,
+    "type": "NAT",
+    "question": "Let A be an array of 31 numbers consisting of a sequence of 0's followed by a sequence of 1's. The problem is to find the smallest index i such that A[i] is 1 by probing the minimum number of locations in A. The worst case number of probes performed by an optimal algorithm is ____________.",
+    "options": null,
+    "answer": 5,
+    "difficulty": 2,
+    "solution": "There are 32 possible answers for the boundary position, including the cases of all 0s and all 1s. Binary search distinguishes them with ceil(log2(32)) = 5 probes in the worst case.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Digital Logic",
+    "topic": "Number Representation",
+    "year": 2017,
+    "type": "MCQ",
+    "question": "The n-bit fixed-point representation of an unsigned real number X uses f bits for the fraction part. Let i = n - f. The range of decimal values for X in this representation is",
+    "options": [
+      "2^(-f) to 2^i",
+      "2^(-f) to (2^i - 2^(-f))",
+      "0 to 2^i",
+      "0 to (2^i - 2^(-f))"
+    ],
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "The smallest value is 0 and the step size is 2^(-f). With i integer bits the largest value is just below 2^i, namely 2^i - 2^(-f).",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Digital Logic",
+    "topic": "Binary Arithmetic",
+    "year": 2017,
+    "type": "MCQ",
+    "question": "When two 8-bit numbers A7...A0 and B7...B0 in 2's complement representation (with A0 and B0 as the least significant bits) are added using a ripple-carry adder, the sum bits obtained are S7...S0 and the carry bits are C7...C0. An overflow is said to have occurred if",
+    "options": [
+      "the carry bit C7 is 1",
+      "all the carry bits (C7, ..., C0) are 1",
+      "(A7.B7.(not S7) + (not A7).(not B7).S7) is 1",
+      "(A0.B0.(not S0) + (not A0).(not B0).S0) is 1"
+    ],
+    "answer": 2,
+    "difficulty": 2,
+    "solution": "Overflow in signed addition happens when both operands have the same sign bit but the result sign differs. That is exactly the condition A7.B7.(not S7) + (not A7).(not B7).S7 = 1.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Discrete Mathematics",
+    "topic": "Propositional Logic",
+    "year": 2017,
+    "type": "MCQ",
+    "question": "The statement (not p) => (not q) is logically equivalent to which of the statements below? I. p => q. II. q => p. III. (not q) OR p. IV. (not p) OR q.",
+    "options": [
+      "I only",
+      "I and IV only",
+      "II only",
+      "II and III only"
+    ],
+    "answer": 3,
+    "difficulty": 1,
+    "solution": "An implication is equivalent to its contrapositive, so (not p) => (not q) equals q => p, which is II. Writing q => p as (not q) OR p gives III as well.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Discrete Mathematics",
+    "topic": "Predicate Logic",
+    "year": 2017,
+    "type": "MCQ",
+    "question": "Consider the first-order logic sentence F: for all x (exists y R(x, y)). Assuming non-empty logical domains, which of the sentences below are implied by F? I. exists y (exists x R(x, y)). II. exists y (for all x R(x, y)). III. for all y (exists x R(x, y)). IV. not exists x (for all y not R(x, y)).",
+    "options": [
+      "IV only",
+      "I and IV only",
+      "II only",
+      "II and III only"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "Picking any x gives a y with R(x,y), proving I, and IV restates F itself. A single y working for all x (II) or every y being hit (III) need not hold.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Discrete Mathematics",
+    "topic": "Graph Theory",
+    "year": 2017,
+    "type": "NAT",
+    "question": "Let T be a tree with 10 vertices. The sum of the degrees of all the vertices in T is ________.",
+    "options": null,
+    "answer": 18,
+    "difficulty": 1,
+    "solution": "A tree on 10 vertices has 9 edges. By the handshaking lemma the degree sum is twice the number of edges, which is 18.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Discrete Mathematics",
+    "topic": "Propositional Logic",
+    "year": 2017,
+    "type": "MCQ",
+    "question": "Let p, q and r be propositions and the expression (p -> q) -> r be a contradiction. Then, the expression (r -> p) -> q is",
+    "options": [
+      "a tautology",
+      "a contradiction",
+      "always TRUE when p is FALSE",
+      "always TRUE when q is TRUE"
+    ],
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "For (p -> q) -> r to be always false, r must be false and p -> q true. Then r -> p is true, so (r -> p) -> q reduces to q, which is true whenever q is true.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Discrete Mathematics",
+    "topic": "Counting and Inclusion-Exclusion",
+    "year": 2017,
+    "type": "NAT",
+    "question": "The number of integers between 1 and 500 (both inclusive) that are divisible by 3 or 5 or 7 is ____________.",
+    "options": null,
+    "answer": 271,
+    "difficulty": 2,
+    "solution": "Inclusion-exclusion gives floor(500/3) + floor(500/5) + floor(500/7) = 166 + 100 + 71 = 337, minus the pairwise overlaps 33 + 23 + 14 = 70, plus the triple overlap 4. The total is 271.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Engineering Mathematics",
+    "topic": "Probability Distributions",
+    "year": 2017,
+    "type": "NAT",
+    "question": "Let X be a Gaussian random variable with mean 0 and variance sigma^2. Let Y = max(X, 0) where max(a, b) is the maximum of a and b. The median of Y is ______________.",
+    "options": null,
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "Y equals 0 whenever X <= 0, which happens with probability 1/2, and Y is never negative. So P(Y <= 0) = 1/2 and the median of Y is 0.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Engineering Mathematics",
+    "topic": "Calculus",
+    "year": 2017,
+    "type": "MCQ",
+    "question": "The value of the limit as x tends to 1 of (x^7 - 2x^5 + 1)/(x^3 - 3x^2 + 2) is",
+    "options": [
+      "0",
+      "-1",
+      "1",
+      "does not exist"
+    ],
+    "answer": 2,
+    "difficulty": 2,
+    "solution": "Both numerator and denominator vanish at x = 1, so apply L'Hospital's rule. The derivative ratio at x = 1 is (7 - 10)/(3 - 6) = 1.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra",
+    "year": 2017,
+    "type": "MCQ",
+    "question": "Let u and v be two vectors in R^2 whose Euclidean norms satisfy ||u|| = 2||v||. What is the value of alpha such that w = u + alpha*v bisects the angle between u and v?",
+    "options": [
+      "2",
+      "1/2",
+      "1",
+      "-1/2"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "The angle bisector direction is the sum of the unit vectors along u and v. Since u is twice as long as v, w = u + 2v is proportional to that sum, so alpha = 2.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Operating Systems",
+    "topic": "Threads",
+    "year": 2017,
+    "type": "MCQ",
+    "question": "Threads of a process share",
+    "options": [
+      "global variables but not heap",
+      "heap but not global variables",
+      "neither global variables nor heap",
+      "both heap and global variables"
+    ],
+    "answer": 3,
+    "difficulty": 1,
+    "solution": "Threads of one process share its address space, including global variables and the heap. Only stacks and registers are private to each thread.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Operating Systems",
+    "topic": "CPU Scheduling",
+    "year": 2017,
+    "type": "NAT",
+    "question": "Consider the following CPU processes with arrival times (in milliseconds) and length of CPU bursts (in milliseconds): P1 arrives at 0 with burst 7; P2 arrives at 3 with burst 3; P3 arrives at 5 with burst 5; P4 arrives at 6 with burst 2. If the pre-emptive shortest remaining time first scheduling algorithm is used to schedule the processes, then the average waiting time across all processes is _____________ milliseconds.",
+    "options": null,
+    "answer": 3,
+    "difficulty": 3,
+    "solution": "SRTF runs P1 (0-3), P2 (3-6), P4 (6-8), P1 (8-12) and P3 (12-17). Waiting times are 5, 0, 7 and 0, averaging to 3 milliseconds.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Operating Systems",
+    "topic": "Deadlock",
+    "year": 2017,
+    "type": "MCQ",
+    "question": "A multithreaded program P executes with x number of threads and uses y number of locks for ensuring mutual exclusion while operating on shared memory locations. All locks in the program are non-reentrant, i.e., if a thread holds a lock l, then it cannot re-acquire lock l without releasing it. If a thread is unable to acquire a lock, it blocks until the lock becomes available. The minimum value of x and the minimum value of y together for which execution of P can result in a deadlock are:",
+    "options": [
+      "x = 1, y = 2",
+      "x = 2, y = 1",
+      "x = 2, y = 2",
+      "x = 1, y = 1"
+    ],
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "A single thread holding a non-reentrant lock deadlocks itself if it tries to acquire the same lock again. So even x = 1 thread and y = 1 lock can deadlock.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Operating Systems",
+    "topic": "Page Replacement",
+    "year": 2017,
+    "type": "MCQ",
+    "question": "Recall that Belady's anomaly is that the page-fault rate may increase as the number of allocated frames increases. Now, consider the following statements: S1: Random page replacement algorithm (where a page chosen at random is replaced) suffers from Belady's anomaly. S2: LRU page replacement algorithm suffers from Belady's anomaly. Which of the following is CORRECT?",
+    "options": [
+      "S1 is true, S2 is true",
+      "S1 is true, S2 is false",
+      "S1 is false, S2 is true",
+      "S1 is false, S2 is false"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "LRU is a stack algorithm, so more frames can never increase faults. Random replacement has no such guarantee and can exhibit Belady's anomaly.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Theory of Computation",
+    "topic": "Context-Free Grammars",
+    "year": 2017,
+    "type": "MCQ",
+    "question": "Consider the following context-free grammar over the alphabet {a, b, c} with S as the start symbol: S -> abScT | abcT, T -> bT | b. Which one of the following represents the language generated by the above grammar?",
+    "options": [
+      "{(ab)^n (cb)^n | n >= 1}",
+      "{(ab)^n c b^(m1) c b^(m2) ... c b^(mn) | n, m1, m2, ..., mn >= 1}",
+      "{(ab)^n (c b^m)^n | m, n >= 1}",
+      "{(ab)^n (c b^n)^m | m, n >= 1}"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "solution": "Each use of S -> abScT adds one ab on the left and one cT block on the right, and each T generates one or more b's independently. Hence strings are (ab)^n followed by n blocks c b^(mi) with each mi >= 1.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Theory of Computation",
+    "topic": "Finite Automata",
+    "year": 2017,
+    "type": "NAT",
+    "question": "Consider the language L given by the regular expression (a+b)* b (a+b) over the alphabet {a, b}. The smallest number of states needed in a deterministic finite-state automaton (DFA) accepting L is ___________.",
+    "options": null,
+    "answer": 4,
+    "difficulty": 2,
+    "solution": "The language consists of strings whose second-last symbol is b. A DFA must remember the last two symbols seen, giving 4 states, and all four are distinguishable.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Theory of Computation",
+    "topic": "Context-Free Languages",
+    "year": 2017,
+    "type": "MCQ",
+    "question": "Consider the context-free grammars over the alphabet {a, b, c} given below. S and T are non-terminals. G1: S -> aSb | T, T -> cT | epsilon. G2: S -> bSa | T, T -> cT | epsilon. The language L(G1) intersect L(G2) is",
+    "options": [
+      "Finite",
+      "Not finite but regular",
+      "Context-Free but not regular",
+      "Recursive but not context-free"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "solution": "L(G1) contains a^n c^m b^n and L(G2) contains b^n c^m a^n. Their intersection forces n = 0 in both, leaving c^m for m >= 0, which is infinite but regular.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Theory of Computation",
+    "topic": "Context-Free Languages",
+    "year": 2017,
+    "type": "MCQ",
+    "question": "Consider the following languages over the alphabet {a, b, c}. Let L1 = {a^n b^n c^m | m, n >= 0} and L2 = {a^m b^n c^n | m, n >= 0}. Which of the following are context-free languages? I. L1 union L2. II. L1 intersect L2.",
+    "options": [
+      "I only",
+      "II only",
+      "I and II",
+      "Neither I nor II"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "Each of L1 and L2 is context-free and CFLs are closed under union, so I holds. The intersection is {a^n b^n c^n}, which is not context-free.",
+    "source": "GATE CS 2017 Set 1"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Compiler Design",
+    "topic": "Phases of Compilation",
+    "year": 2018,
+    "type": "MCQ",
+    "question": "Which one of the following statements is FALSE?",
+    "options": [
+      "Context-free grammar can be used to specify both lexical and syntax rules",
+      "Type checking is done before parsing",
+      "High-level language programs can be translated to different Intermediate Representations",
+      "Arguments to a function can be passed using the program stack"
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "solution": "Parsing must produce the syntax tree before semantic analysis such as type checking can run on it. So type checking is not done before parsing.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Compiler Design",
+    "topic": "Lexical Analysis",
+    "year": 2018,
+    "type": "MCQ",
+    "question": "A lexical analyzer uses the following patterns to recognize three tokens T1, T2, and T3 over the alphabet {a, b, c}. T1: a? (b|c)* a. T2: b? (a|c)* b. T3: c? (b|a)* c. Note that 'x?' means 0 or 1 occurrence of the symbol x. Note also that the analyzer outputs the token that matches the longest possible prefix. If the string bbaacabc is processed by the analyzer, which one of the following is the sequence of tokens it outputs?",
+    "options": [
+      "T1 T2 T3",
+      "T1 T1 T3",
+      "T2 T1 T3",
+      "T3 T3"
+    ],
+    "answer": 3,
+    "difficulty": 3,
+    "solution": "The longest prefix match is bbaac via T3, since T1 and T2 match only shorter prefixes. The remaining string abc also matches T3 in full, giving the sequence T3 T3.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Networks",
+    "topic": "Protocol Headers",
+    "year": 2018,
+    "type": "MCQ",
+    "question": "Match the following: P. UDP Header's Port Number, Q. Ethernet MAC Address, R. IPv6 Next Header, S. TCP Header's Sequence Number, with I. 48, II. 8, III. 32, IV. 16 (sizes in bits).",
+    "options": [
+      "P-III, Q-IV, R-II, S-I",
+      "P-II, Q-I, R-IV, S-III",
+      "P-IV, Q-I, R-II, S-III",
+      "P-IV, Q-I, R-III, S-II"
+    ],
+    "answer": 2,
+    "difficulty": 1,
+    "solution": "A UDP port number is 16 bits, a MAC address is 48 bits, the IPv6 Next Header field is 8 bits, and a TCP sequence number is 32 bits. This gives P-IV, Q-I, R-II, S-III.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Networks",
+    "topic": "TCP Congestion Control",
+    "year": 2018,
+    "type": "MCQ",
+    "question": "Consider the following statements regarding the slow start phase of the TCP congestion control algorithm. Note that cwnd stands for the TCP congestion window and MSS denotes the Maximum Segment Size. (i) The cwnd increases by 2 MSS on every successful acknowledgment. (ii) The cwnd approximately doubles on every successful acknowledgement. (iii) The cwnd increases by 1 MSS every round trip time. (iv) The cwnd approximately doubles every round trip time. Which one of the following is correct?",
+    "options": [
+      "Only (ii) and (iii) are true",
+      "Only (i) and (iii) are true",
+      "Only (iv) is true",
+      "Only (i) and (iv) are true"
+    ],
+    "answer": 2,
+    "difficulty": 2,
+    "solution": "In slow start, cwnd grows by 1 MSS for each ACK, and about cwnd/MSS ACKs arrive per round trip time. So cwnd roughly doubles every RTT, which is statement (iv) only.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Networks",
+    "topic": "TCP Sequence Numbers",
+    "year": 2018,
+    "type": "NAT",
+    "question": "Consider a long-lived TCP session with an end-to-end bandwidth of 1 Gbps (= 10^9 bits per second). The session starts with a sequence number of 1234. The minimum time (in seconds, rounded to the closest integer) before this sequence number can be used again is _______.",
+    "options": null,
+    "answer": 34,
+    "difficulty": 2,
+    "solution": "TCP sequence numbers count bytes and wrap after 2^32 bytes. At 10^9 bits per second, sending 2^32 bytes takes 8 x 2^32 / 10^9, about 34.4 seconds, which rounds to 34.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Networks",
+    "topic": "IP Fragmentation",
+    "year": 2018,
+    "type": "NAT",
+    "question": "Consider an IP packet with a length of 4,500 bytes that includes a 20-byte IPv4 header and a 40-byte TCP header. The packet is forwarded to an IPv4 router that supports a Maximum Transmission Unit (MTU) of 600 bytes. Assume that the length of the IP header in all the outgoing fragments of this packet is 20 bytes. Assume that the fragmentation offset value stored in the first fragment is 0. The fragmentation offset value stored in the third fragment is _______.",
+    "options": null,
+    "answer": 144,
+    "difficulty": 3,
+    "solution": "Each fragment can carry at most 580 bytes of data, rounded down to a multiple of 8, which is 576 bytes. Offsets are counted in 8-byte units, so the third fragment starts at 2x576/8 = 144.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Organization",
+    "topic": "RISC Architecture",
+    "year": 2018,
+    "type": "MCQ",
+    "question": "Consider the following processor design characteristics. I. Register-to-register arithmetic operations only. II. Fixed-length instruction format. III. Hardwired control unit. Which of the characteristics above are used in the design of a RISC processor?",
+    "options": [
+      "I and II only",
+      "II and III only",
+      "I and III only",
+      "I, II and III"
+    ],
+    "answer": 3,
+    "difficulty": 1,
+    "solution": "RISC designs use load/store access with register-to-register arithmetic, fixed-length instructions for simple decoding, and hardwired control. All three characteristics apply.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Organization",
+    "topic": "Cache Memory",
+    "year": 2018,
+    "type": "MCQ",
+    "question": "The size of the physical address space of a processor is 2^P bytes. The word length is 2^W bytes. The capacity of cache memory is 2^N bytes. The size of each cache block is 2^M words. For a K-way set-associative cache memory, the length (in number of bits) of the tag field is",
+    "options": [
+      "P - N - log2(K)",
+      "P - N + log2(K)",
+      "P - N - M - W - log2(K)",
+      "P - N - M - W + log2(K)"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "solution": "The block offset needs M + W bits and the set index needs N - log2(K) - M - W bits. Subtracting both from the P-bit address leaves a tag of P - N + log2(K) bits.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Organization",
+    "topic": "Pipelining",
+    "year": 2018,
+    "type": "NAT",
+    "question": "The instruction pipeline of a RISC processor has the following stages: Instruction Fetch (IF), Instruction Decode (ID), Operand Fetch (OF), Perform Operation (PO) and Writeback (WB). The IF, ID, OF and WB stages take 1 clock cycle each for every instruction. Consider a sequence of 100 instructions. In the PO stage, 40 instructions take 3 clock cycles each, 35 instructions take 2 clock cycles each, and the remaining 25 instructions take 1 clock cycle each. Assume that there are no data hazards and no control hazards. The number of clock cycles required for completion of execution of the sequence of instructions is ______.",
+    "options": null,
+    "answer": 219,
+    "difficulty": 3,
+    "solution": "The PO stage is busy for 40x3 + 35x2 + 25x1 = 215 cycles and never idles once the first instruction reaches it. Adding the pipeline fill and drain of 4 cycles gives 219 cycles in total.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Computer Organization",
+    "topic": "Instruction Formats",
+    "year": 2018,
+    "type": "NAT",
+    "question": "A processor has 16 integer registers (R0, R1, ..., R15) and 64 floating point registers (F0, F1, ..., F63). It uses a 2-byte instruction format. There are four categories of instructions: Type-1, Type-2, Type-3, and Type-4. Type-1 category consists of four instructions, each with 3 integer register operands. Type-2 category consists of eight instructions, each with 2 floating point register operands. Type-3 category consists of fourteen instructions, each with one integer register operand and one floating point register operand. Type-4 category consists of N instructions, each with a floating point register operand. The maximum value of N is __________.",
+    "options": null,
+    "answer": 32,
+    "difficulty": 3,
+    "solution": "There are 2^16 encodings. Type-1 uses 4x16^3, Type-2 uses 8x64^2 and Type-3 uses 14x16x64, totalling 63488. The remaining 2048 encodings allow 2048/64 = 32 Type-4 instructions.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "DBMS",
+    "topic": "ER Model",
+    "year": 2018,
+    "type": "MCQ",
+    "question": "In an Entity-Relationship (ER) model, suppose R is a many-to-one relationship from entity set E1 to entity set E2. Assume that E1 and E2 participate totally in R and that the cardinality of E1 is greater than the cardinality of E2. Which one of the following is true about R?",
+    "options": [
+      "Every entity in E1 is associated with exactly one entity in E2",
+      "Some entity in E1 is associated with more than one entity in E2",
+      "Every entity in E2 is associated with exactly one entity in E1",
+      "Every entity in E2 is associated with at most one entity in E1"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "Many-to-one means each E1 entity maps to at most one E2 entity, and total participation of E1 makes it exactly one. An E2 entity may be associated with many E1 entities.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "DBMS",
+    "topic": "SQL Joins",
+    "year": 2018,
+    "type": "MCQ",
+    "question": "Consider the tables Book(isbn, bname) and Stock(isbn, copies) and four queries: Query 1 joins Book and Stock with INNER JOIN on isbn, Query 2 with LEFT OUTER JOIN, Query 3 with RIGHT OUTER JOIN, and Query 4 with FULL OUTER JOIN, each selecting B.isbn and S.copies. Which one of the queries is certain to have an output that is a superset of the outputs of the other three queries?",
+    "options": [
+      "Query 1",
+      "Query 2",
+      "Query 3",
+      "Query 4"
+    ],
+    "answer": 3,
+    "difficulty": 1,
+    "solution": "A full outer join keeps matched rows plus unmatched rows from both tables, padded with NULLs. It therefore contains the results of the inner, left outer and right outer joins.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "DBMS",
+    "topic": "Normalization",
+    "year": 2018,
+    "type": "MCQ",
+    "question": "Consider four relational schemas, with all non-trivial functional dependencies listed. Schema I: Registration(rollno, courses), where courses is a set-valued attribute, rollno -> courses. Schema II: Registration(rollno, courseid, email), rollno,courseid -> email and email -> rollno. Schema III: Registration(rollno, courseid, marks, grade), rollno,courseid -> marks,grade and marks -> grade. Schema IV: Registration(rollno, courseid, credit), rollno,courseid -> credit and courseid -> credit. Which one of the relational schemas above is in 3NF but not in BCNF?",
+    "options": [
+      "Schema I",
+      "Schema II",
+      "Schema III",
+      "Schema IV"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "solution": "In Schema II, email -> rollno has a determinant that is not a superkey, violating BCNF, but rollno is a prime attribute so 3NF still holds. The other schemas fail 3NF or are not even in 1NF.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Queues and Linked Lists",
+    "year": 2018,
+    "type": "MCQ",
+    "question": "A queue is implemented using a non-circular singly linked list. The queue has a head pointer and a tail pointer. Let n denote the number of nodes in the queue. Let enqueue be implemented by inserting a new node at the head, and dequeue be implemented by deletion of a node from the tail. Which one of the following is the time complexity of the most time-efficient implementation of enqueue and dequeue, respectively, for this data structure?",
+    "options": [
+      "Theta(1), Theta(1)",
+      "Theta(1), Theta(n)",
+      "Theta(n), Theta(1)",
+      "Theta(n), Theta(n)"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "Insertion at the head is O(1) using the head pointer. Deleting the tail node of a singly linked list requires finding its predecessor, which needs a scan of Theta(n) nodes.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Tree Traversals",
+    "year": 2018,
+    "type": "NAT",
+    "question": "The postorder traversal of a binary tree is 8, 9, 6, 7, 4, 5, 2, 3, 1. The inorder traversal of the same tree is 8, 6, 9, 4, 7, 2, 5, 1, 3. The height of a tree is the length of the longest path from the root to any leaf. The height of the binary tree above is ______.",
+    "options": null,
+    "answer": 4,
+    "difficulty": 3,
+    "solution": "Reconstructing from the two traversals gives root 1, with left subtree rooted at 2 and the longest root-to-leaf chain 1-2-4-6-8 (or 1-2-4-6-9). That path has 4 edges, so the height is 4.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Graph Traversals",
+    "year": 2018,
+    "type": "MCQ",
+    "question": "Let G be a simple undirected graph. Let T_D be a depth first search tree of G. Let T_B be a breadth first search tree of G. Consider the following statements. (I) No edge of G is a cross edge with respect to T_D. (A cross edge in G is between two nodes neither of which is an ancestor of the other in T_D.) (II) For every edge (u, v) of G, if u is at depth i and v is at depth j in T_B, then |i - j| = 1. Which of the statements above must necessarily be true?",
+    "options": [
+      "I only",
+      "II only",
+      "Both I and II",
+      "Neither I nor II"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "solution": "In undirected DFS every non-tree edge joins a node to an ancestor, so there are no cross edges and I holds. In a BFS tree an edge can join nodes at the same depth, so |i-j| can be 0 and II fails.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Heaps",
+    "year": 2018,
+    "type": "NAT",
+    "question": "The number of possible min-heaps containing each value from {1, 2, 3, 4, 5, 6, 7} exactly once is _____.",
+    "options": null,
+    "answer": 80,
+    "difficulty": 3,
+    "solution": "The root must be 1. Choose which 3 of the remaining 6 values go to the left subtree (20 ways), and each subtree of 3 nodes forms 2 min-heaps. The total is 20 x 2 x 2 = 80.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Recursion and Complexity",
+    "year": 2018,
+    "type": "NAT",
+    "question": "Consider the following program written in pseudo-code. Assume that x and y are integers. Count(x, y) { if (y != 1) { if (x != 1) { print('*'); Count(x/2, y); } else { y = y - 1; Count(1024, y); } } } The number of times that the print statement is executed by the call Count(1024, 1024) is _____.",
+    "options": null,
+    "answer": 10230,
+    "difficulty": 3,
+    "solution": "For each value of y from 1024 down to 2, x is halved from 1024 to 2, printing 10 stars before x reaches 1. There are 1023 such values of y, so the total is 1023 x 10 = 10230.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Digital Logic",
+    "topic": "Boolean Algebra",
+    "year": 2018,
+    "type": "MCQ",
+    "question": "Let xor and xnor denote the Exclusive OR and Exclusive NOR operations, respectively. Which one of the following is NOT CORRECT?",
+    "options": [
+      "NOT(P xor Q) = P xnor Q",
+      "(NOT P) xor Q = P xnor Q",
+      "(NOT P) xor (NOT Q) = P xor Q",
+      "P xor (NOT P) xor Q = P xnor (NOT P) xnor (NOT Q)"
+    ],
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "The left side of the last identity is 1 xor Q = NOT Q. The right side is 0 xnor (NOT Q) = Q, so the two sides differ and the identity is not correct.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Digital Logic",
+    "topic": "Number Representation",
+    "year": 2018,
+    "type": "MCQ",
+    "question": "Consider the unsigned 8-bit fixed point binary number representation b7 b6 b5 b4 b3 . b2 b1 b0, where the position of the binary point is between b3 and b2. Assume b7 is the most significant bit. Some of the decimal numbers listed below cannot be represented exactly in the above representation: (i) 31.500 (ii) 0.875 (iii) 12.100 (iv) 3.001. Which one of the following statements is true?",
+    "options": [
+      "None of (i), (ii), (iii), (iv) can be exactly represented",
+      "Only (ii) cannot be exactly represented",
+      "Only (iii) and (iv) cannot be exactly represented",
+      "Only (i) and (ii) cannot be exactly represented"
+    ],
+    "answer": 2,
+    "difficulty": 2,
+    "solution": "There are 5 integer bits and 3 fraction bits, so fractions must be multiples of 1/8. Thus 31.500 and 0.875 are exact, while 12.100 and 3.001 are not.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Discrete Mathematics",
+    "topic": "Generating Functions",
+    "year": 2018,
+    "type": "MCQ",
+    "question": "Which one of the following is a closed form expression for the generating function of the sequence {a_n}, where a_n = 2n + 3 for all n = 0, 1, 2, ...?",
+    "options": [
+      "3/(1-x)^2",
+      "3x/(1-x)^2",
+      "(2-x)/(1-x)^2",
+      "(3-x)/(1-x)^2"
+    ],
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "Sum over n of 3x^n is 3/(1-x), and sum of 2n x^n is 2x/(1-x)^2. Adding and simplifying over the common denominator (1-x)^2 gives (3-x)/(1-x)^2.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Discrete Mathematics",
+    "topic": "Group Theory",
+    "year": 2018,
+    "type": "NAT",
+    "question": "Let G be a finite group on 84 elements. The size of a largest possible proper subgroup of G is ________.",
+    "options": null,
+    "answer": 42,
+    "difficulty": 2,
+    "solution": "By Lagrange's theorem a proper subgroup has order dividing 84 and index at least 2, so its order is at most 42. A subgroup of order 42 can occur, for example in a cyclic group.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Discrete Mathematics",
+    "topic": "Countability",
+    "year": 2018,
+    "type": "MCQ",
+    "question": "Let N be the set of natural numbers. Consider the following sets. P: Set of rational numbers (positive and negative). Q: Set of functions from {0, 1} to N. R: Set of functions from N to {0, 1}. S: Set of finite subsets of N. Which of the sets above are countable?",
+    "options": [
+      "Q and S only",
+      "P and S only",
+      "P and R only",
+      "P, Q and S only"
+    ],
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "Rationals, pairs of naturals (functions on a two-element domain) and finite subsets of N are all countable. Functions from N to {0,1} correspond to all subsets of N, which is uncountable.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Discrete Mathematics",
+    "topic": "Graph Theory",
+    "year": 2018,
+    "type": "NAT",
+    "question": "Let G be a graph with 100! vertices, with each vertex labelled by a distinct permutation of the numbers 1, 2, ..., 100. There is an edge between vertices u and v if and only if the label of u can be obtained by swapping two adjacent numbers in the label of v. Let y denote the degree of a vertex in G, and z denote the number of connected components in G. Then, y + 10z = _____.",
+    "options": null,
+    "answer": 109,
+    "difficulty": 2,
+    "solution": "Each permutation has 99 adjacent pairs that can be swapped, so every vertex has degree y = 99. Adjacent swaps generate all permutations, so the graph is connected and z = 1, giving 99 + 10 = 109.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Engineering Mathematics",
+    "topic": "Probability",
+    "year": 2018,
+    "type": "NAT",
+    "question": "Two people, P and Q, decide to independently roll two identical dice, each with 6 faces, numbered 1 to 6. The person with the lower number wins. In case of a tie, they roll the dice repeatedly until there is no tie. Define a trial as a throw of the dice by P and Q. Assume that all 6 numbers on each dice are equi-probable and that all trials are independent. The probability (rounded to 3 decimal places) that one of them wins on the third trial is _____.",
+    "options": null,
+    "answer": 0.023,
+    "difficulty": 2,
+    "solution": "A trial is tied with probability 6/36 = 1/6 and decisive with probability 5/6. Winning on the third trial needs two ties then a decisive trial: (1/6)^2 x (5/6) = 5/216, about 0.023.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Engineering Mathematics",
+    "topic": "Calculus",
+    "year": 2018,
+    "type": "NAT",
+    "question": "The value of the integral of x cos(x^2) dx from 0 to pi/4, correct to three decimal places (assuming pi = 3.14), is _____.",
+    "options": null,
+    "answer": 0.289,
+    "difficulty": 2,
+    "solution": "Substituting u = x^2 gives du = 2x dx, so the integral becomes (1/2) sin(u) evaluated up to (pi/4)^2. This is about 0.5 x sin(0.616) = 0.289.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Engineering Mathematics",
+    "topic": "Eigenvalues",
+    "year": 2018,
+    "type": "NAT",
+    "question": "Consider a matrix A = u v^T where u = (1, 2) as a column vector and v = (1, 1) as a column vector. Note that v^T denotes the transpose of v. The largest eigenvalue of A is _____.",
+    "options": null,
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "For a rank-one matrix u v^T, the non-zero eigenvalue is v^T u. Here v^T u = 1x1 + 1x2 = 3, and the other eigenvalue is 0.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Engineering Mathematics",
+    "topic": "Eigenvalues and Diagonalization",
+    "year": 2018,
+    "type": "MCQ",
+    "question": "Consider a matrix P whose only eigenvectors are the multiples of (1, 4) as a column vector. Consider the following statements. (I) P does not have an inverse. (II) P has a repeated eigenvalue. (III) P cannot be diagonalized. Which one of the following options is correct?",
+    "options": [
+      "Only I and III are necessarily true",
+      "Only II is necessarily true",
+      "Only I and II are necessarily true",
+      "Only II and III are necessarily true"
+    ],
+    "answer": 3,
+    "difficulty": 3,
+    "solution": "A 2x2 matrix with eigenvectors in only one direction must have a repeated eigenvalue with a single eigenvector direction. It therefore lacks a basis of eigenvectors and cannot be diagonalized, though it may still be invertible.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Operating Systems",
+    "topic": "Interrupts",
+    "year": 2018,
+    "type": "MCQ",
+    "question": "The following are some events that occur after a device controller issues an interrupt while process L is under execution. (P) The processor pushes the process status of L onto the control stack. (Q) The processor finishes the execution of the current instruction. (R) The processor executes the interrupt service routine. (S) The processor pops the process status of L from the control stack. (T) The processor loads the new PC value based on the interrupt. Which one of the following is the correct order in which the events above occur?",
+    "options": [
+      "QPTRS",
+      "PTRSQ",
+      "TRPQS",
+      "QTPRS"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "The current instruction finishes first, then the status is saved and the interrupt PC is loaded. The service routine runs, and finally the saved status is popped to resume L: Q, P, T, R, S.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Operating Systems",
+    "topic": "Virtual Memory",
+    "year": 2018,
+    "type": "MCQ",
+    "question": "Consider a process executing on an operating system that uses demand paging. The average time for a memory access in the system is M units if the corresponding memory page is available in memory, and D units if the memory access causes a page fault. It has been experimentally measured that the average time taken for a memory access in the process is X units. Which one of the following is the correct expression for the page fault rate experienced by the process?",
+    "options": [
+      "(D - M)/(X - M)",
+      "(X - M)/(D - M)",
+      "(D - X)/(D - M)",
+      "(X - M)/(D - X)"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "If p is the page fault rate, the average access time is X = (1-p)M + pD = M + p(D-M). Solving for p gives p = (X-M)/(D-M).",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Operating Systems",
+    "topic": "Disk Scheduling",
+    "year": 2018,
+    "type": "NAT",
+    "question": "Consider a storage disk with 4 platters (numbered as 0, 1, 2 and 3), 200 cylinders (numbered as 0, 1, ..., 199), and 256 sectors per track (numbered as 0, 1, ..., 255). The following 6 disk requests of the form [sector number, cylinder number, platter number] are received by the disk controller at the same time: [120, 72, 2], [180, 134, 1], [60, 20, 0], [212, 86, 3], [56, 116, 2], [118, 16, 1]. Currently the head is positioned at sector number 100 of cylinder 80, and is moving towards higher cylinder numbers. The average power dissipation in moving the head over 100 cylinders is 20 milliwatts and for reversing the direction of the head movement once is 15 milliwatts. Power dissipation associated with rotational latency and switching of head between different platters is negligible. The total power consumption in milliwatts to satisfy all of the above disk requests using the Shortest Seek Time First disk scheduling algorithm is _______.",
+    "options": null,
+    "answer": 85,
+    "difficulty": 3,
+    "solution": "SSTF serves cylinders in the order 86, 72, 116, 134, 20, 16, moving 200 cylinders in total with 3 direction reversals. Power is 2x20 + 3x15 = 85 milliwatts.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Theory of Computation",
+    "topic": "Finite Automata",
+    "year": 2018,
+    "type": "MCQ",
+    "question": "Let N be an NFA with n states. Let k be the number of states of a minimal DFA which is equivalent to N. Which one of the following is necessarily true?",
+    "options": [
+      "k >= 2^n",
+      "k >= n",
+      "k <= n^2",
+      "k <= 2^n"
+    ],
+    "answer": 3,
+    "difficulty": 1,
+    "solution": "The subset construction builds a DFA whose states are subsets of the n NFA states, so at most 2^n states are ever needed. Minimization can only reduce this number.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Theory of Computation",
+    "topic": "Recursive and Recursively Enumerable Languages",
+    "year": 2018,
+    "type": "MCQ",
+    "question": "The set of all recursively enumerable languages is",
+    "options": [
+      "closed under complementation",
+      "closed under intersection",
+      "a subset of the set of all recursive languages",
+      "an uncountable set"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "Two Turing machines can be simulated in parallel to accept the intersection of their languages, so RE languages are closed under intersection. They are not closed under complementation.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Theory of Computation",
+    "topic": "Context-Free Languages",
+    "year": 2018,
+    "type": "MCQ",
+    "question": "Consider the following languages: I. {a^m b^n c^p d^q | m + p = n + q, where m, n, p, q >= 0} II. {a^m b^n c^p d^q | m = n and p = q, where m, n, p, q >= 0} III. {a^m b^n c^p d^q | m = n = p and p != q, where m, n, p, q >= 0} IV. {a^m b^n c^p d^q | m*n = p + q, where m, n, p, q >= 0} Which of the languages above are context-free?",
+    "options": [
+      "I and IV only",
+      "I and II only",
+      "II and III only",
+      "II and IV only"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "solution": "Language I needs one stack to balance the two sums, and II is a concatenation of two context-free parts. III needs two independent equalities and IV needs multiplication, so neither is context-free.",
+    "source": "GATE CS 2018"
+  },
+  {
+    "exam": "GATE-CS",
+    "subject": "Theory of Computation",
+    "topic": "Undecidability",
+    "year": 2018,
+    "type": "MCQ",
+    "question": "Consider the following problems. L(G) denotes the language generated by a grammar G. L(M) denotes the language accepted by a machine M. (I) For an unrestricted grammar G and a string w, whether w is in L(G). (II) Given a Turing machine M, whether L(M) is regular. (III) Given two grammars G1 and G2, whether L(G1) = L(G2). (IV) Given an NFA N, whether there is a deterministic PDA P such that N and P accept the same language. Which one of the following statements is correct?",
+    "options": [
+      "Only I and II are undecidable",
+      "Only III is undecidable",
+      "Only II and IV are undecidable",
+      "Only I, II and III are undecidable"
+    ],
+    "answer": 3,
+    "difficulty": 3,
+    "solution": "Membership for unrestricted grammars, regularity of a Turing machine language, and grammar equivalence are all undecidable. But every NFA language is regular and hence accepted by some deterministic PDA, so IV is trivially decidable.",
+    "source": "GATE CS 2018"
+  }
+]

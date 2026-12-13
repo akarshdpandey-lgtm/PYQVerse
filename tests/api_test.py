@@ -139,6 +139,18 @@ def main():
         status, _ = srv.call("GET", "/api/me")
         check("me without token -> 401", status == 401)
 
+        status, r = srv.call("GET", "/api/overview")
+        check("overview total matches seed", status == 200
+              and r["total_questions"] == expected_total, str(r.get("total_questions")))
+        check("overview per-exam counts match seed",
+              {e["code"]: e["questions"] for e in r["exams"]} == expected_per_exam)
+        check("overview demo question is a real MCQ with solution",
+              bool(r.get("demo_question")) and r["demo_question"]["type"] == "MCQ"
+              and bool(r["demo_question"].get("solution"))
+              and isinstance(r["demo_question"].get("answer"), int))
+        check("overview difficulty split sums to total",
+              sum(r["difficulty"].values()) == expected_total)
+
         status, r = srv.call("GET", "/api/questions?q=thevenin")
         check("library text search responds", status == 200 and "questions" in r)
 
@@ -203,6 +215,12 @@ def main():
         check("stats: accuracy math = 50.0", r["accuracy"] == 50.0)
         check("stats: streak >= 1", r["streak"] >= 1)
         check("stats: per-subject present", len(r["per_subject"]) >= 1)
+        check("stats: 7-day activity present, today has the 4 attempts",
+              len(r.get("activity_7d", [])) == 7 and r["activity_7d"][-1]["attempts"] == 4,
+              str(r.get("activity_7d")))
+        check("stats: mistakes count = 1, bookmarks = 0 after toggle off",
+              r.get("mistakes") == 1 and r.get("bookmarks") == 0,
+              f"mistakes={r.get('mistakes')} bookmarks={r.get('bookmarks')}")
 
         # Fresh-set gating: set #1 was auto-served by revision/today.
         status, r = srv.call("POST", "/api/revision/new", {}, token)
