@@ -1,0 +1,2629 @@
+[
+  {
+    "id": "note-001",
+    "exam": "GATE-EC",
+    "subject": "Networks",
+    "topic": "Network Theorems",
+    "title": "Network Theorems — Short Notes",
+    "points": [
+      "Superposition applies only to linear circuits and one independent source at a time",
+      "Thevenin equivalent is Vth in series with Rth seen from load terminals",
+      "Norton current is short-circuit current; RN equals Rth",
+      "Maximum power transfer needs RL = Rth for resistive networks, RL = conjugate of Zth for AC",
+      "Dependent sources are never turned off while finding Rth",
+      "Source transformation keeps terminal behaviour, not internal power"
+    ],
+    "formulas": [
+      "Vth = open-circuit voltage at terminals",
+      "Rth = Vth / Isc when dependent sources present",
+      "Pmax = Vth^2 / (4 Rth) for resistive load",
+      "Efficiency at max power transfer = 50% for Thevenin source"
+    ],
+    "traps": [
+      "Do not deactivate dependent sources for Rth",
+      "Maximum power is not maximum efficiency",
+      "Superposition does not apply to power because power is quadratic"
+    ]
+  },
+  {
+    "id": "note-002",
+    "exam": "GATE-EC",
+    "subject": "Networks",
+    "topic": "Transient Analysis RC and RL",
+    "title": "Transient Analysis RC and RL — Short Notes",
+    "points": [
+      "Capacitor voltage and inductor current cannot change instantaneously with finite sources",
+      "Find initial value at 0+, final value at infinity, and time constant",
+      "At DC steady state capacitor acts open and inductor acts short",
+      "Source-free response decays exponentially",
+      "Complete response = steady-state response + transient response",
+      "Energy stored decides initial condition continuity"
+    ],
+    "formulas": [
+      "tau = R_eq C for RC; tau = L / R_eq for RL",
+      "x(t) = x(inf) + [x(0+) - x(inf)] e^(-t/tau)",
+      "w_C = (1/2) C v^2; w_L = (1/2) L i^2",
+      "R_eq is resistance seen by storage element with independent sources off"
+    ],
+    "traps": [
+      "R_eq is not always the resistor nearest the element",
+      "Use 0+ values after switching, not pre-switch values for other variables",
+      "Second-order circuits need two initial conditions"
+    ]
+  },
+  {
+    "id": "note-003",
+    "exam": "GATE-EC",
+    "subject": "Networks",
+    "topic": "Resonance and Two-Port Networks",
+    "title": "Resonance and Two-Port Networks — Short Notes",
+    "points": [
+      "Series resonance: impedance minimum, current maximum, power factor unity",
+      "Parallel resonance: impedance maximum for ideal LC tank",
+      "Q factor measures sharpness; bandwidth falls as Q rises",
+      "Z parameters use open-circuit tests, Y parameters use short-circuit tests",
+      "ABCD parameters suit cascaded networks",
+      "Reciprocal network: z12 = z21 and AD - BC = 1"
+    ],
+    "formulas": [
+      "f0 = 1 / (2 pi sqrt(LC))",
+      "Q_series = (1/R) sqrt(L/C); BW = f0 / Q",
+      "Z11 = V1/I1 with I2 = 0",
+      "h21 = I2/I1 with V2 = 0 (sign depends on current direction)"
+    ],
+    "traps": [
+      "Watch sign convention for I2 in two-port equations",
+      "At resonance reactive voltages can exceed supply voltage in series RLC",
+      "Bandwidth is between half-power frequencies, not peak frequencies"
+    ]
+  },
+  {
+    "id": "note-004",
+    "exam": "GATE-EC",
+    "subject": "Signals and Systems",
+    "topic": "Fourier Transform and Convolution",
+    "title": "Fourier Transform and Convolution — Short Notes",
+    "points": [
+      "Convolution in time becomes multiplication in frequency",
+      "Multiplication in time becomes convolution in frequency scaled by 1/(2pi)",
+      "Time shift adds linear phase; time scaling inversely scales frequency",
+      "Parseval relates time-domain energy to frequency-domain energy",
+      "FT of impulse is constant; FT of constant is impulse at zero",
+      "LTI output spectrum is input spectrum times frequency response"
+    ],
+    "formulas": [
+      "y(t) = x(t) * h(t) implies Y(jw) = X(jw) H(jw)",
+      "x(t - t0) <-> e^(-j w t0) X(jw)",
+      "dx/dt <-> jw X(jw)",
+      "Energy = integral |x(t)|^2 dt = (1/2pi) integral |X(jw)|^2 dw"
+    ],
+    "traps": [
+      "Differentiation property needs care when x(t) has a DC component",
+      "Convolution length for finite sequences: L1 + L2 - 1",
+      "Phase sign reverses for time reversal"
+    ]
+  },
+  {
+    "id": "note-005",
+    "exam": "GATE-EC",
+    "subject": "Signals and Systems",
+    "topic": "Laplace, Z-Transform and Sampling",
+    "title": "Laplace, Z-Transform and Sampling — Short Notes",
+    "points": [
+      "ROC decides causality and stability along with poles",
+      "Stable LTI system: ROC includes jw axis (Laplace) or unit circle (Z)",
+      "Causal system ROC is outside outermost pole",
+      "Sampling above Nyquist rate avoids aliasing",
+      "Ideal reconstruction needs low-pass filter with cutoff between fm and fs - fm",
+      "Initial and final value theorems need existence conditions"
+    ],
+    "formulas": [
+      "u(t) <-> 1/s, ROC Re(s) > 0",
+      "a^n u[n] <-> 1 / (1 - a z^-1), ROC |z| > |a|",
+      "Nyquist rate fs >= 2 fm for bandlimited signal",
+      "x(inf) = limit s->0 s X(s) if poles of sX(s) are in LHP"
+    ],
+    "traps": [
+      "Same algebraic transform can mean different signals for different ROC",
+      "Final value theorem fails for unstable or oscillatory systems",
+      "Aliasing folds high frequencies, it does not simply remove them"
+    ]
+  },
+  {
+    "id": "note-006",
+    "exam": "GATE-EC",
+    "subject": "Analog Circuits",
+    "topic": "Op-Amp Circuits",
+    "title": "Op-Amp Circuits — Short Notes",
+    "points": [
+      "Ideal op-amp in negative feedback: V+ = V-, input currents zero (virtual short)",
+      "Inverting amplifier gain is negative; non-inverting gain is at least 1",
+      "Integrator and differentiator swap R and C positions",
+      "Schmitt trigger uses positive feedback and has hysteresis",
+      "CMRR measures rejection of common-mode signal",
+      "Slew rate limits large-signal high-frequency output"
+    ],
+    "formulas": [
+      "Inverting gain = -Rf / R1",
+      "Non-inverting gain = 1 + Rf / R1",
+      "Integrator vo = -(1/RC) integral vi dt",
+      "Gain-bandwidth product approx constant for dominant-pole op-amp"
+    ],
+    "traps": [
+      "Virtual short holds only with negative feedback and no saturation",
+      "Check output saturation before applying linear gain formula",
+      "Differentiator amplifies high-frequency noise"
+    ]
+  },
+  {
+    "id": "note-007",
+    "exam": "GATE-EC",
+    "subject": "Analog Circuits",
+    "topic": "Feedback and Oscillators",
+    "title": "Feedback and Oscillators — Short Notes",
+    "points": [
+      "Negative feedback reduces gain but improves bandwidth and stability",
+      "Feedback type decides input and output resistance changes",
+      "Voltage sampling lowers output resistance; current sampling raises it",
+      "Series mixing raises input resistance; shunt mixing lowers it",
+      "Barkhausen criterion: loop gain magnitude 1 and phase 0 or 360 degrees",
+      "Wien bridge and RC phase-shift are RC oscillators; Hartley and Colpitts are LC"
+    ],
+    "formulas": [
+      "Closed-loop gain Af = A / (1 + A beta) for negative feedback",
+      "Desensitivity factor = 1 + A beta",
+      "RC phase-shift oscillator f = 1 / (2 pi R C sqrt(6)) for identical stages",
+      "Wien bridge f = 1 / (2 pi R C)"
+    ],
+    "traps": [
+      "Barkhausen is necessary, practical start-up needs loop gain slightly above 1",
+      "Identify sampling and mixing separately",
+      "Feedback formulas sign depends on summing junction convention"
+    ]
+  },
+  {
+    "id": "note-008",
+    "exam": "GATE-EC",
+    "subject": "Digital Circuits",
+    "topic": "Boolean Algebra and K-Maps",
+    "title": "Boolean Algebra and K-Maps — Short Notes",
+    "points": [
+      "K-map grouping must be in powers of two and wrap around edges",
+      "Don't cares can be used to enlarge groups but need not be covered",
+      "Prime implicant is a maximal group; essential prime implicant covers a minterm uniquely",
+      "SOP uses minterms, POS uses maxterms",
+      "De Morgan converts AND-OR forms with complemented variables",
+      "NAND and NOR are universal gates"
+    ],
+    "formulas": [
+      "A + A'B = A + B (absorption variant)",
+      "AB + A'C + BC = AB + A'C (consensus)",
+      "Number of cells in n-variable K-map = 2^n",
+      "Minterm index binary gives variable values, 1 = uncomplemented"
+    ],
+    "traps": [
+      "Groups must be rectangular in K-map adjacency including wrap-around",
+      "Don't care is not the same as required 1",
+      "Consensus term is redundant but useful for hazard-free design"
+    ]
+  },
+  {
+    "id": "note-009",
+    "exam": "GATE-EC",
+    "subject": "Digital Circuits",
+    "topic": "Flip-Flops, Counters and FSM",
+    "title": "Flip-Flops, Counters and FSM — Short Notes",
+    "points": [
+      "SR latch has invalid state for S = R = 1 in NOR form",
+      "JK toggles when J = K = 1; T toggles when T = 1",
+      "D flip-flop output follows input at active clock edge",
+      "Master-slave JK avoids race-around",
+      "Mod-n counter needs ceil(log2 n) flip-flops",
+      "Mealy output depends on state and input; Moore output depends only on state"
+    ],
+    "formulas": [
+      "Characteristic: Q_next = D for D FF",
+      "Q_next = T xor Q for T FF",
+      "Q_next = J Q' + K' Q for JK FF",
+      "Ring counter with n FFs has n states; Johnson counter has 2n states"
+    ],
+    "traps": [
+      "Asynchronous preset/clear override clock",
+      "Setup and hold times must both be respected",
+      "Unused states in counters can lock up if not self-starting"
+    ]
+  },
+  {
+    "id": "note-010",
+    "exam": "GATE-EC",
+    "subject": "Electronic Devices",
+    "topic": "PN Junction and Diodes",
+    "title": "PN Junction and Diodes — Short Notes",
+    "points": [
+      "Built-in potential rises with doping and falls with temperature",
+      "Depletion width increases with reverse bias",
+      "Diffusion capacitance dominates forward bias; transition capacitance dominates reverse bias",
+      "Zener breakdown is tunnelling at low voltage; avalanche is impact ionisation",
+      "Diode current is exponential in forward bias",
+      "Reverse saturation current roughly doubles every 10 degree C rise for silicon"
+    ],
+    "formulas": [
+      "Vbi = Vt ln(Na Nd / ni^2)",
+      "I = Is [exp(V/(eta Vt)) - 1]",
+      "Vt = kT/q, about 26 mV at 300 K",
+      "Cj proportional to 1/sqrt(Vbi + VR) for abrupt junction"
+    ],
+    "traps": [
+      "Built-in potential is not measurable as terminal voltage at equilibrium",
+      "Ideality factor eta is between 1 and 2 typically",
+      "Breakdown voltage rating must not be exceeded in rectifier design"
+    ]
+  },
+  {
+    "id": "note-011",
+    "exam": "GATE-EC",
+    "subject": "Electronic Devices",
+    "topic": "MOSFET and BJT Basics",
+    "title": "MOSFET and BJT Basics — Short Notes",
+    "points": [
+      "MOSFET threshold voltage depends on doping, oxide thickness and body effect",
+      "Saturation when Vds >= Vgs - Vth for NMOS enhancement device",
+      "Channel-length modulation makes saturation current rise slightly with Vds",
+      "BJT active mode: emitter-base forward, collector-base reverse",
+      "Transconductance gm measures small-signal current gain with voltage",
+      "Body effect increases Vth when source-body reverse bias increases"
+    ],
+    "formulas": [
+      "Id_sat = (1/2) mu Cox (W/L) (Vgs - Vth)^2 (1 + lambda Vds)",
+      "gm = 2 Id / (Vgs - Vth) in saturation ignoring lambda",
+      "Ic = beta Ib; alpha = beta/(beta+1)",
+      "Early effect: Ic rises with Vce due to base-width modulation"
+    ],
+    "traps": [
+      "Check region of operation before using saturation formula",
+      "PMOS signs reverse; use magnitudes carefully",
+      "gm formula differs in triode and subthreshold regions"
+    ]
+  },
+  {
+    "id": "note-012",
+    "exam": "GATE-EC",
+    "subject": "Control Systems",
+    "topic": "Transfer Function and Time Response",
+    "title": "Transfer Function and Time Response — Short Notes",
+    "points": [
+      "Poles decide stability and natural response modes",
+      "Zeros affect residues and overshoot but not stability directly",
+      "Type number is number of poles at origin; decides steady-state error",
+      "Second-order underdamped response oscillates with damped frequency",
+      "Peak overshoot depends only on damping ratio for standard second-order system",
+      "Settling time falls as real part of poles moves left"
+    ],
+    "formulas": [
+      "Standard TF = wn^2 / (s^2 + 2 zeta wn s + wn^2)",
+      "Peak time tp = pi / (wn sqrt(1 - zeta^2))",
+      "% overshoot = 100 exp(-pi zeta / sqrt(1 - zeta^2))",
+      "Settling time (2%) approx 4 / (zeta wn)"
+    ],
+    "traps": [
+      "Steady-state error formulas assume closed-loop stability",
+      "Dominant pole approximation needs other poles much faster",
+      "Type and order are different concepts"
+    ]
+  },
+  {
+    "id": "note-013",
+    "exam": "GATE-EC",
+    "subject": "Control Systems",
+    "topic": "Stability, Root Locus and Bode",
+    "title": "Stability, Root Locus and Bode — Short Notes",
+    "points": [
+      "Routh-Hurwitz: sign changes in first column equal RHP poles",
+      "Root locus starts at open-loop poles and ends at zeros or infinity",
+      "Breakaway points satisfy dK/ds = 0 on real axis segments",
+      "Gain margin is at phase crossover; phase margin at gain crossover",
+      "Bode magnitude slope changes by -20 dB/dec per pole, +20 per zero",
+      "Nyquist encirclements relate open-loop RHP poles to closed-loop stability"
+    ],
+    "formulas": [
+      "Asymptote angles = (2k+1)180 / (P - Z) degrees",
+      "Centroid = (sum poles - sum zeros) / (P - Z)",
+      "PM = 180 + phase at gain crossover frequency",
+      "GM in dB = -20 log |G(jw)| at phase crossover"
+    ],
+    "traps": [
+      "Routh special cases: zero in first column and all-zero row need handling",
+      "Root locus real-axis segment has odd number of poles+zeros to its right",
+      "Margins from Bode need minimum-phase caution"
+    ]
+  },
+  {
+    "id": "note-014",
+    "exam": "GATE-EC",
+    "subject": "Communications",
+    "topic": "Analog Modulation AM and FM",
+    "title": "Analog Modulation AM and FM — Short Notes",
+    "points": [
+      "AM bandwidth is twice message bandwidth",
+      "FM bandwidth by Carson rule depends on modulation index",
+      "FM is more noise-immune but uses more bandwidth",
+      "Superheterodyne receiver converts to fixed intermediate frequency",
+      "Envelope detector works for AM with sufficient carrier",
+      "Pre-emphasis boosts high frequencies before FM transmission"
+    ],
+    "formulas": [
+      "AM: s(t) = Ac [1 + ka m(t)] cos(wc t); modulation index mu <= 1 to avoid overmodulation",
+      "AM power Pt = Pc (1 + mu^2/2) for sinusoidal message",
+      "FM beta = delta_f / fm; BW approx 2 (delta_f + fm)",
+      "Image frequency f_image = f_signal + 2 f_IF for high-side injection"
+    ],
+    "traps": [
+      "Overmodulation causes envelope distortion",
+      "FM deviation depends on message amplitude, not message frequency",
+      "SSB bandwidth equals message bandwidth, half of DSB"
+    ]
+  },
+  {
+    "id": "note-015",
+    "exam": "GATE-EC",
+    "subject": "Electromagnetics",
+    "topic": "Maxwell Equations and Transmission Lines",
+    "title": "Maxwell Equations and Transmission Lines — Short Notes",
+    "points": [
+      "Displacement current term completes Ampere law for time-varying fields",
+      "In good conductor, fields decay with skin depth",
+      "TEM wave has E and H perpendicular to propagation and to each other",
+      "Characteristic impedance depends on L and C per unit length",
+      "Reflection coefficient depends on load versus line impedance",
+      "Quarter-wave line inverts impedance; half-wave line repeats it"
+    ],
+    "formulas": [
+      "nabla x H = J + dD/dt",
+      "Skin depth delta = sqrt(2 / (w mu sigma))",
+      "Z0 = sqrt(L/C) for lossless line",
+      "Gamma = (ZL - Z0)/(ZL + Z0); VSWR = (1+|Gamma|)/(1-|Gamma|)",
+      "Zin quarter-wave = Z0^2 / ZL"
+    ],
+    "traps": [
+      "Poynting vector direction is E cross H",
+      "Lossless line Z0 is real but load reflection still occurs if mismatched",
+      "Boundary conditions differ for tangential E and normal D"
+    ]
+  },
+  {
+    "id": "note-016",
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Sorting and Searching",
+    "title": "Sorting and Searching — Short Notes",
+    "points": [
+      "Comparison sorting lower bound is Omega(n log n)",
+      "Merge sort is stable and O(n log n) always but needs extra space",
+      "Quick sort average O(n log n), worst O(n^2) with bad pivot",
+      "Heap sort is in-place O(n log n) but not stable",
+      "Counting and radix sort beat comparison bound for restricted keys",
+      "Binary search needs sorted array and gives O(log n)"
+    ],
+    "formulas": [
+      "T(n) = 2T(n/2) + O(n) gives O(n log n) by Master theorem",
+      "Heapify build-heap is O(n), not O(n log n)",
+      "Binary search comparisons approx log2 n + 1",
+      "Radix sort O(d (n + k)) for d digits base k"
+    ],
+    "traps": [
+      "Quick sort worst case occurs with sorted input and first-element pivot",
+      "Stable sort preserves order of equal keys",
+      "Binary search on linked list is not O(log n) due to access cost"
+    ]
+  },
+  {
+    "id": "note-017",
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Trees, Heaps and Graphs",
+    "title": "Trees, Heaps and Graphs — Short Notes",
+    "points": [
+      "BST inorder traversal gives sorted order",
+      "AVL height is O(log n); balance factor in -1, 0, 1",
+      "Heap parent key dominates children; array indexing gives children 2i+1, 2i+2 (0-based)",
+      "BFS uses queue, DFS uses stack or recursion",
+      "Dijkstra needs non-negative edge weights; Bellman-Ford handles negative edges",
+      "MST by Kruskal uses DSU; Prim grows one tree"
+    ],
+    "formulas": [
+      "Nodes in full binary tree: leaves = internal nodes + 1 (each internal has 2 children)",
+      "Edges in tree with n nodes = n - 1",
+      "Dijkstra with binary heap O((V+E) log V)",
+      "Floyd-Warshall all-pairs O(V^3)"
+    ],
+    "traps": [
+      "Dijkstra fails with negative edges even without negative cycle",
+      "BST search worst case O(n) if skewed",
+      "Topological sort exists only for DAG"
+    ]
+  },
+  {
+    "id": "note-018",
+    "exam": "GATE-CS",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Dynamic Programming and Greedy",
+    "title": "Dynamic Programming and Greedy — Short Notes",
+    "points": [
+      "DP needs overlapping subproblems and optimal substructure",
+      "Memoization is top-down; tabulation is bottom-up",
+      "0/1 knapsack DP is pseudo-polynomial in capacity",
+      "Activity selection greedy by earliest finish time is optimal",
+      "Huffman coding greedy gives optimal prefix code",
+      "Fractional knapsack greedy by value/weight works, 0/1 does not"
+    ],
+    "formulas": [
+      "LCS DP O(m n) time",
+      "Matrix chain multiplication O(n^3)",
+      "Edit distance recurrence uses insert, delete, substitute costs",
+      "Coin change min coins DP O(amount x coins)"
+    ],
+    "traps": [
+      "Greedy choice must be proved; local optimum is not always global",
+      "DP state definition is the key step in exam questions",
+      "Pseudo-polynomial is exponential in input bit-length"
+    ]
+  },
+  {
+    "id": "note-019",
+    "exam": "GATE-CS",
+    "subject": "Operating Systems",
+    "topic": "Process Scheduling and Deadlock",
+    "title": "Process Scheduling and Deadlock — Short Notes",
+    "points": [
+      "FCFS can cause convoy effect; SJF minimises average waiting time",
+      "Round robin response depends on time quantum",
+      "Priority scheduling can starve low-priority processes; aging helps",
+      "Deadlock needs mutual exclusion, hold and wait, no preemption, circular wait",
+      "Banker's algorithm is deadlock avoidance using safe state",
+      "Semaphore wait/signal must be atomic"
+    ],
+    "formulas": [
+      "Turnaround = completion - arrival; waiting = turnaround - burst",
+      "CPU utilisation = 1 - p^n for n processes each waiting fraction p (approx model)",
+      "Throughput is processes completed per unit time",
+      "Response time is first response minus arrival"
+    ],
+    "traps": [
+      "SRTF is preemptive SJF; SJF alone is non-preemptive",
+      "Safe state does not mean deadlock-free execution order is unique",
+      "Busy waiting wastes CPU in spinlocks"
+    ]
+  },
+  {
+    "id": "note-020",
+    "exam": "GATE-CS",
+    "subject": "Operating Systems",
+    "topic": "Memory Management and Paging",
+    "title": "Memory Management and Paging — Short Notes",
+    "points": [
+      "Paging removes external fragmentation but has internal fragmentation",
+      "TLB caches page-table entries to speed translation",
+      "Page fault occurs when page not in memory",
+      "FIFO can show Belady anomaly; LRU and optimal do not",
+      "Optimal replacement evicts page used farthest in future",
+      "Thrashing is excessive paging with low CPU utilisation"
+    ],
+    "formulas": [
+      "Effective access time = hit_ratio*(TLB+mem) + miss_ratio*(TLB+2*mem) approx",
+      "Page table size = number of pages x entry size",
+      "Internal fragmentation average half page per process approx",
+      "Working set is pages used in recent window"
+    ],
+    "traps": [
+      "Segmentation has external fragmentation, paging has internal",
+      "More frames can increase faults only for FIFO-like anomalies",
+      "Virtual address splits into page number and offset"
+    ]
+  },
+  {
+    "id": "note-021",
+    "exam": "GATE-CS",
+    "subject": "DBMS",
+    "topic": "Normalization and Functional Dependencies",
+    "title": "Normalization and Functional Dependencies — Short Notes",
+    "points": [
+      "1NF: atomic values; 2NF: no partial dependency on candidate key",
+      "3NF: no transitive dependency of non-prime on key",
+      "BCNF: every determinant is a superkey",
+      "Lossless join and dependency preservation are separate goals",
+      "Closure of attributes finds keys and implied FDs",
+      "Minimal cover removes redundant FDs and extraneous attributes"
+    ],
+    "formulas": [
+      "X+ closure: start with X, repeatedly add RHS when LHS subset of current set",
+      "Candidate key closure = all attributes, and minimal",
+      "BCNF decomposition may lose dependency preservation",
+      "3NF decomposition can be lossless and dependency preserving"
+    ],
+    "traps": [
+      "Prime attribute belongs to some candidate key",
+      "BCNF is stricter than 3NF",
+      "Normalization reduces redundancy but can increase join cost"
+    ]
+  },
+  {
+    "id": "note-022",
+    "exam": "GATE-CS",
+    "subject": "DBMS",
+    "topic": "SQL, Transactions and Indexing",
+    "title": "SQL, Transactions and Indexing — Short Notes",
+    "points": [
+      "WHERE filters rows before grouping; HAVING filters groups",
+      "NULL comparisons need IS NULL, not = NULL",
+      "ACID: atomicity, consistency, isolation, durability",
+      "Two-phase locking ensures conflict serializability but can deadlock",
+      "B+ tree leaves are linked for range scans; internal nodes hold keys only",
+      "Clustered index decides physical order of records"
+    ],
+    "formulas": [
+      "Conflict serializable if precedence graph is acyclic",
+      "Strict 2PL holds exclusive locks till commit",
+      "B+ tree order m: max m-1 keys per node (convention varies)",
+      "Join cost depends on selectivity and available indexes"
+    ],
+    "traps": [
+      "COUNT(*) counts rows, COUNT(col) ignores NULLs",
+      "Serializable schedule is not necessarily serial",
+      "Index speeds reads but slows writes"
+    ]
+  },
+  {
+    "id": "note-023",
+    "exam": "GATE-CS",
+    "subject": "Computer Networks",
+    "topic": "OSI, TCP/IP and Addressing",
+    "title": "OSI, TCP/IP and Addressing — Short Notes",
+    "points": [
+      "Physical layer bits, data link frames, network packets, transport segments",
+      "TCP is connection-oriented reliable; UDP is connectionless best-effort",
+      "IP is unreliable; reliability is end-to-end at transport",
+      "Subnet mask splits network and host parts",
+      "Private IPv4 ranges are not routed on public internet",
+      "DNS maps names to IP; DHCP assigns configuration dynamically"
+    ],
+    "formulas": [
+      "Hosts per subnet = 2^h - 2 for classic IPv4 subnet",
+      "CIDR /24 means 24 network bits, 256 addresses",
+      "TCP header minimum 20 bytes; UDP header 8 bytes",
+      "IPv4 header minimum 20 bytes"
+    ],
+    "traps": [
+      "Broadcast and network addresses are not assignable to hosts in classic subnetting",
+      "TCP flow control is receiver window; congestion control is sender window",
+      "MAC address is link-local, IP address is logical"
+    ]
+  },
+  {
+    "id": "note-024",
+    "exam": "GATE-CS",
+    "subject": "Computer Networks",
+    "topic": "Routing, Flow Control and Congestion",
+    "title": "Routing, Flow Control and Congestion — Short Notes",
+    "points": [
+      "Distance-vector routing can suffer count-to-infinity; split horizon helps",
+      "Link-state routing uses Dijkstra on topology database",
+      "Sliding window efficiency depends on window size and propagation delay",
+      "Stop-and-wait is inefficient for large bandwidth-delay product",
+      "TCP slow start grows window exponentially until threshold",
+      "CSMA/CD detects collisions in wired Ethernet; Wi-Fi uses CSMA/CA"
+    ],
+    "formulas": [
+      "Efficiency stop-and-wait = Tt / (Tt + 2 Tp) ignoring ACK time",
+      "Window needed approx 1 + 2a where a = Tp/Tt",
+      "Bandwidth-delay product = bandwidth x RTT",
+      "Throughput limited by window / RTT"
+    ],
+    "traps": [
+      "Propagation delay depends on distance, transmission delay on packet size and bandwidth",
+      "ACK delay and processing often ignored unless stated",
+      "Congestion window and receiver window both limit sending"
+    ]
+  },
+  {
+    "id": "note-025",
+    "exam": "GATE-CS",
+    "subject": "Theory of Computation",
+    "topic": "Finite Automata and Regular Languages",
+    "title": "Finite Automata and Regular Languages — Short Notes",
+    "points": [
+      "DFA has exactly one transition per symbol per state",
+      "NFA and DFA have same expressive power; epsilon-NFA too",
+      "Regular languages closed under union, concatenation, Kleene star, complement, intersection",
+      "Pumping lemma proves non-regularity, not regularity",
+      "Minimal DFA is unique up to isomorphism",
+      "Regular expression, DFA, NFA are equivalent models"
+    ],
+    "formulas": [
+      "States in subset construction at most 2^n for n-state NFA",
+      "Pumping: s = xyz, |xy| <= p, |y| > 0, xy^i z in L for all i >= 0",
+      "Number of binary strings length n = 2^n",
+      "Myhill-Nerode classes equal minimal DFA states"
+    ],
+    "traps": [
+      "Pumping lemma converse is false",
+      "Complement of DFA needs complete DFA before swapping finals",
+      "NFA acceptance needs one accepting path, not all paths"
+    ]
+  },
+  {
+    "id": "note-026",
+    "exam": "GATE-CS",
+    "subject": "Theory of Computation",
+    "topic": "CFG, PDA, Turing Machines and Decidability",
+    "title": "CFG, PDA, Turing Machines and Decidability — Short Notes",
+    "points": [
+      "CFLs are recognised by PDA; DCFL is proper subset",
+      "CFG in CNF: productions A -> BC or A -> a (plus start epsilon case)",
+      "CFL closed under union, concatenation, star; not intersection or complement",
+      "Turing machine recognises recursively enumerable languages",
+      "Halting problem is undecidable; RE but not recursive",
+      "Rice theorem: non-trivial semantic properties of RE languages undecidable"
+    ],
+    "formulas": [
+      "Chomsky hierarchy: regular subset CFL subset CSL subset recursive subset RE",
+      "Pumping lemma for CFL: s = uvxyz with |vxy| <= p and |vy| > 0",
+      "Decidable languages are closed under complement; RE languages are not",
+      "Context-sensitive languages recognised by linear bounded automaton"
+    ],
+    "traps": [
+      "Ambiguous grammar does not mean language is inherently ambiguous",
+      "Recursive means TM halts on all inputs",
+      "Intersection of CFL with regular language is CFL"
+    ]
+  },
+  {
+    "id": "note-027",
+    "exam": "GATE-CS",
+    "subject": "Compiler Design",
+    "topic": "Lexical Analysis and Parsing",
+    "title": "Lexical Analysis and Parsing — Short Notes",
+    "points": [
+      "Lexer uses finite automata from regular expressions",
+      "Parser checks syntax using grammar; semantic analysis checks types and scope",
+      "LL(1) needs FIRST and FOLLOW sets, no left recursion or ambiguity",
+      "LR parsers handle larger grammar class than LL",
+      "Shift-reduce conflicts arise in LR parsing tables",
+      "Intermediate code generation is machine-independent phase"
+    ],
+    "formulas": [
+      "FIRST(alpha) is terminals starting strings derived from alpha",
+      "FOLLOW(A) is terminals that can follow A in sentential forms",
+      "LL(1) table entry M[A,a] uses FIRST of production, FOLLOW if epsilon",
+      "Operator precedence parsing suits expression grammars"
+    ],
+    "traps": [
+      "Left recursion must be removed for top-down parsing",
+      "Lexer removes whitespace/comments but keeps tokens with attributes",
+      "Syntax error recovery is separate from parsing correctness"
+    ]
+  },
+  {
+    "id": "note-028",
+    "exam": "GATE-CS",
+    "subject": "Computer Organization",
+    "topic": "Cache, Pipeline and Number Representation",
+    "title": "Cache, Pipeline and Number Representation — Short Notes",
+    "points": [
+      "Cache exploits temporal and spatial locality",
+      "Direct-mapped cache has conflict misses; fully associative is flexible but costly",
+      "Write-back updates memory on eviction; write-through updates immediately",
+      "Pipelining improves throughput, not single-instruction latency",
+      "Hazards: structural, data, control; forwarding and stalls help",
+      "Two's complement range is asymmetric"
+    ],
+    "formulas": [
+      "AMAT = hit time + miss rate x miss penalty",
+      "Speedup pipeline approx stages / (1 + stall cycles per instruction)",
+      "n-bit two's complement range -2^(n-1) to 2^(n-1)-1",
+      "Cache address = tag + index + offset bits"
+    ],
+    "traps": [
+      "Hit ratio alone is not performance; miss penalty matters",
+      "Branch prediction reduces control hazard penalty",
+      "Overflow detection differs for signed and unsigned addition"
+    ]
+  },
+  {
+    "id": "note-029",
+    "exam": "GATE-CS",
+    "subject": "Discrete Mathematics",
+    "topic": "Logic, Combinatorics and Probability",
+    "title": "Logic, Combinatorics and Probability — Short Notes",
+    "points": [
+      "Implication p -> q is false only when p true and q false",
+      "Contrapositive is equivalent; converse and inverse are not",
+      "Pigeonhole: n+1 items in n boxes forces a shared box",
+      "Bayes theorem updates probability with evidence",
+      "Expectation is linear even for dependent variables",
+      "Graph is bipartite iff no odd cycle"
+    ],
+    "formulas": [
+      "Permutations P(n,r) = n!/(n-r)!; combinations C(n,r) = n!/(r!(n-r)!)",
+      "P(A|B) = P(B|A) P(A) / P(B)",
+      "Variance = E[X^2] - (E[X])^2",
+      "Handshaking: sum of degrees = 2|E|"
+    ],
+    "traps": [
+      "Mutually exclusive is not the same as independent",
+      "Counting overcount must be divided by symmetry factor",
+      "Negation of quantifiers swaps for-all and exists"
+    ]
+  },
+  {
+    "id": "note-030",
+    "exam": "JEE-MAIN",
+    "subject": "Physics",
+    "topic": "Kinematics and Newton's Laws",
+    "title": "Kinematics and Newton's Laws — Short Notes",
+    "points": [
+      "Displacement is vector, distance is scalar path length",
+      "Projectile horizontal velocity constant if air resistance ignored",
+      "Friction opposes relative slipping, not always motion",
+      "Pseudo force appears in non-inertial frame",
+      "Normal reaction is not always equal to mg",
+      "Constraint equations link accelerations of connected bodies"
+    ],
+    "formulas": [
+      "v = u + at; s = ut + (1/2) a t^2; v^2 = u^2 + 2 a s",
+      "Projectile range R = u^2 sin(2 theta)/g; max height = u^2 sin^2(theta)/(2g)",
+      "Static friction max = mu_s N; kinetic = mu_k N",
+      "F_net = m a in inertial frame"
+    ],
+    "traps": [
+      "Range maximum at 45 degrees only for same launch and landing height",
+      "Friction can act in direction of motion of centre of mass",
+      "Sign convention must stay consistent in equations"
+    ]
+  },
+  {
+    "id": "note-031",
+    "exam": "JEE-MAIN",
+    "subject": "Physics",
+    "topic": "Work, Energy, Rotation and SHM",
+    "title": "Work, Energy, Rotation and SHM — Short Notes",
+    "points": [
+      "Work is dot product of force and displacement",
+      "Conservative force work is path independent",
+      "Rolling without slipping links v_cm and omega",
+      "Moment of inertia depends on axis choice; use parallel axis theorem",
+      "SHM acceleration proportional to negative displacement",
+      "Angular momentum conserved when external torque zero"
+    ],
+    "formulas": [
+      "W = F s cos(theta); KE = (1/2) m v^2",
+      "Torque tau = r F sin(theta) = I alpha",
+      "I = I_cm + M d^2 (parallel axis)",
+      "SHM period T = 2 pi sqrt(m/k); pendulum T = 2 pi sqrt(L/g) small angle"
+    ],
+    "traps": [
+      "Work by normal reaction is zero only if perpendicular to displacement",
+      "Rolling friction direction needs analysis, not assumption",
+      "Pendulum formula fails for large amplitude"
+    ]
+  },
+  {
+    "id": "note-032",
+    "exam": "JEE-MAIN",
+    "subject": "Physics",
+    "topic": "Electrostatics and Current Electricity",
+    "title": "Electrostatics and Current Electricity — Short Notes",
+    "points": [
+      "Electric field lines start on positive and end on negative charges",
+      "Potential is scalar; field is negative gradient of potential",
+      "Capacitors in series share charge; parallel share voltage",
+      "Kirchhoff current law is charge conservation; voltage law is energy conservation",
+      "Drift velocity is small though signal travels fast",
+      "Meter bridge and potentiometer use null deflection for accuracy"
+    ],
+    "formulas": [
+      "Coulomb F = k q1 q2 / r^2, k = 1/(4 pi epsilon0)",
+      "Capacitance parallel plate C = epsilon0 A / d",
+      "Series: 1/Ceq = sum 1/Ci; parallel: Ceq = sum Ci",
+      "Power P = V I = I^2 R = V^2 / R; resistivity rho = R A / L"
+    ],
+    "traps": [
+      "Field inside conductor in electrostatic equilibrium is zero",
+      "Dielectric increases capacitance but breakdown limits voltage",
+      "Internal resistance reduces terminal voltage under load"
+    ]
+  },
+  {
+    "id": "note-033",
+    "exam": "JEE-MAIN",
+    "subject": "Physics",
+    "topic": "Magnetism, EMI and Alternating Current",
+    "title": "Magnetism, EMI and Alternating Current — Short Notes",
+    "points": [
+      "Magnetic force on charge is perpendicular to velocity, does no work",
+      "Moving charge in uniform B follows circular or helical path",
+      "Faraday law: induced emf opposes change in flux (Lenz)",
+      "Self-inductance opposes change in current",
+      "AC resonance in series RLC gives maximum current",
+      "Transformer works on mutual induction, needs changing flux"
+    ],
+    "formulas": [
+      "F = q v B sin(theta); radius r = m v / (q B)",
+      "emf = - d(flux)/dt; flux = B A cos(theta)",
+      "X_L = w L; X_C = 1/(w C); Z = sqrt(R^2 + (X_L - X_C)^2)",
+      "Resonance w0 = 1/sqrt(LC); power factor = R/Z"
+    ],
+    "traps": [
+      "Magnetic force zero when velocity parallel to B",
+      "RMS values used for AC power calculations",
+      "Transformer does not work on steady DC"
+    ]
+  },
+  {
+    "id": "note-034",
+    "exam": "JEE-MAIN",
+    "subject": "Physics",
+    "topic": "Optics and Modern Physics",
+    "title": "Optics and Modern Physics — Short Notes",
+    "points": [
+      "Refraction bends light toward normal entering denser medium",
+      "Total internal reflection needs denser to rarer and angle above critical",
+      "Lens power in dioptre is reciprocal focal length in metres",
+      "Interference needs coherent sources; fringe width grows with wavelength",
+      "Photoelectric effect shows particle nature; threshold frequency exists",
+      "De Broglie wavelength falls with momentum"
+    ],
+    "formulas": [
+      "Snell: n1 sin(i) = n2 sin(r); critical angle sin(c) = n_rarer/n_denser",
+      "Lens formula 1/f = 1/v - 1/u (Cartesian sign convention)",
+      "Fringe width beta = lambda D / d",
+      "E = h nu; Kmax = h nu - phi; lambda_dB = h/(m v)"
+    ],
+    "traps": [
+      "Sign convention errors are the biggest optics trap",
+      "Magnification sign indicates inversion in Cartesian convention",
+      "Photoelectron KE depends on frequency, not intensity"
+    ]
+  },
+  {
+    "id": "note-035",
+    "exam": "JEE-MAIN",
+    "subject": "Chemistry",
+    "topic": "Mole Concept and Atomic Structure",
+    "title": "Mole Concept and Atomic Structure — Short Notes",
+    "points": [
+      "One mole contains Avogadro number of entities",
+      "Limiting reagent decides product amount",
+      "Quantum numbers: n, l, m_l, m_s with allowed ranges",
+      "Aufbau, Pauli and Hund rules govern electron filling",
+      "Bohr model works well only for hydrogen-like species",
+      "Heisenberg uncertainty limits simultaneous position and momentum"
+    ],
+    "formulas": [
+      "Moles = mass / molar mass = particles / 6.022e23",
+      "Molarity = moles solute / litres solution",
+      "Bohr energy En = -13.6 Z^2 / n^2 eV",
+      "de Broglie lambda = h/(m v); uncertainty dx dp >= h/(4 pi)"
+    ],
+    "traps": [
+      "Molality uses kg solvent, molarity uses litre solution",
+      "Half-filled and fully-filled subshells have extra stability",
+      "Orbital count for l is 2l+1"
+    ]
+  },
+  {
+    "id": "note-036",
+    "exam": "JEE-MAIN",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding and Molecular Structure",
+    "title": "Chemical Bonding and Molecular Structure — Short Notes",
+    "points": [
+      "VSEPR geometry depends on bond pairs and lone pairs",
+      "Lone pairs repel more than bond pairs, compressing bond angle",
+      "Hybridisation counts sigma bonds plus lone pairs on central atom",
+      "Bond order in MOT predicts stability and magnetism",
+      "Hydrogen bonding needs H attached to N, O or F",
+      "Dipole moment depends on geometry, not only bond polarity"
+    ],
+    "formulas": [
+      "Bond order = (bonding e- - antibonding e-)/2",
+      "Formal charge = valence e- - nonbonding e- - (bonding e-)/2",
+      "Steric number = sigma bonds + lone pairs",
+      "mu = q x d for dipole moment"
+    ],
+    "traps": [
+      "NH3 is pyramidal, CH4 tetrahedral, H2O bent",
+      "CO2 has polar bonds but zero net dipole",
+      "Paramagnetic species have unpaired electrons"
+    ]
+  },
+  {
+    "id": "note-037",
+    "exam": "JEE-MAIN",
+    "subject": "Chemistry",
+    "topic": "Thermodynamics and Equilibrium",
+    "title": "Thermodynamics and Equilibrium — Short Notes",
+    "points": [
+      "Enthalpy is state function; heat and work are path functions",
+      "Spontaneity decided by Gibbs energy at constant T and P",
+      "Le Chatelier: system opposes imposed change",
+      "Common ion effect suppresses ionisation of weak electrolyte",
+      "Buffer resists pH change; Henderson-Hasselbalch applies",
+      "Kp and Kc relation depends on change in gas moles"
+    ],
+    "formulas": [
+      "Delta G = Delta H - T Delta S; Delta G degree = -R T ln K",
+      "Kp = Kc (R T)^(Delta n_g)",
+      "pH = -log[H+]; pH + pOH = 14 at 25 C",
+      "Henderson: pH = pKa + log([salt]/[acid])"
+    ],
+    "traps": [
+      "Catalyst speeds equilibrium attainment, does not shift position",
+      "Delta G negative means spontaneous under given conditions",
+      "Solids and pure liquids omitted from equilibrium expression"
+    ]
+  },
+  {
+    "id": "note-038",
+    "exam": "JEE-MAIN",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics and Isomerism",
+    "title": "Organic Chemistry Basics and Isomerism — Short Notes",
+    "points": [
+      "Inductive effect acts through sigma bonds and weakens with distance",
+      "Resonance delocalises pi electrons; more stable contributor dominates",
+      "Hyperconjugation involves sigma-pi overlap, explains alkene stability",
+      "Carbocation stability: tertiary > secondary > primary (simple alkyl)",
+      "E/Z and R/S assign priority by atomic number",
+      "Tautomerism is functional isomerism with proton shift"
+    ],
+    "formulas": [
+      "Degree of unsaturation = C - H/2 + N/2 + 1 (halogen counts as H)",
+      "Markovnikov: H adds to carbon with more H in HBr addition (no peroxide)",
+      "Anti-Markovnikov HBr addition occurs with peroxide (Kharasch)",
+      "SN1 rate depends on substrate only; SN2 on substrate and nucleophile"
+    ],
+    "traps": [
+      "Resonance structures are not real separate molecules",
+      "Enantiomers rotate plane-polarised light oppositely",
+      "Peroxide effect works for HBr, not HCl or HI typically"
+    ]
+  },
+  {
+    "id": "note-039",
+    "exam": "JEE-MAIN",
+    "subject": "Chemistry",
+    "topic": "Named Reactions and Hydrocarbons",
+    "title": "Named Reactions and Hydrocarbons — Short Notes",
+    "points": [
+      "Aldol condensation needs alpha-hydrogen in aldehyde or ketone",
+      "Cannizzaro occurs for aldehydes without alpha-hydrogen in strong base",
+      "Wurtz coupling joins alkyl halides with sodium in dry ether",
+      "Friedel-Crafts alkylation can rearrange carbocation and polyalkylate",
+      "Ozonolysis cleaves alkene double bond to carbonyls",
+      "Grignard reagent reacts with water and carbonyl compounds"
+    ],
+    "formulas": [
+      "Alkane CnH2n+2; alkene CnH2n; alkyne CnH2n-2",
+      "Hydrogenation of alkene needs H2 with Ni/Pt/Pd catalyst",
+      "Tollens test positive for aldehydes; Fehling not for aromatic aldehydes",
+      "Iodoform test positive for CH3CO- group or CH3CH(OH)-"
+    ],
+    "traps": [
+      "Grignard reagent destroyed by moisture and acidic protons",
+      "Benzene resists addition, prefers electrophilic substitution",
+      "Acetylene acidic terminal H reacts with ammoniacal AgNO3"
+    ]
+  },
+  {
+    "id": "note-040",
+    "exam": "JEE-MAIN",
+    "subject": "Mathematics",
+    "topic": "Limits, Continuity and Derivatives",
+    "title": "Limits, Continuity and Derivatives — Short Notes",
+    "points": [
+      "Limit exists only if left and right limits equal",
+      "Continuity needs limit equal function value",
+      "Differentiability implies continuity, converse false",
+      "Chain rule for composite functions; product and quotient rules standard",
+      "L'Hospital applies only to 0/0 or infinity/infinity forms",
+      "Increasing function has derivative >= 0 on interval"
+    ],
+    "formulas": [
+      "lim x->0 sin x / x = 1 (x in radians)",
+      "d/dx ln x = 1/x; d/dx e^x = e^x",
+      "d/dx sin x = cos x; d/dx cos x = -sin x",
+      "Rolle and LMVT need continuity on [a,b], differentiability on (a,b)"
+    ],
+    "traps": [
+      "Modulus and greatest integer functions cause non-differentiability points",
+      "L'Hospital misuse on non-indeterminate forms is common",
+      "Derivative zero is necessary, not sufficient, for extremum"
+    ]
+  },
+  {
+    "id": "note-041",
+    "exam": "JEE-MAIN",
+    "subject": "Mathematics",
+    "topic": "Integration and Differential Equations",
+    "title": "Integration and Differential Equations — Short Notes",
+    "points": [
+      "Definite integral is signed area under curve",
+      "Substitution reverses chain rule; parts reverses product rule",
+      "King property helps for limits 0 to a",
+      "Area between curves integrates top minus bottom",
+      "Separable DE separates variables; linear DE uses integrating factor",
+      "Order is highest derivative; degree is its power when polynomial"
+    ],
+    "formulas": [
+      "Integral x^n dx = x^(n+1)/(n+1) + C, n not -1",
+      "Integral 1/x dx = ln|x| + C",
+      "Parts: integral u dv = u v - integral v du",
+      "Linear DE dy/dx + P y = Q; IF = e^(integral P dx)"
+    ],
+    "traps": [
+      "Absolute value needed in ln|x| and area calculations",
+      "Definite integral limits change with substitution",
+      "Degree undefined if derivative inside transcendental function"
+    ]
+  },
+  {
+    "id": "note-042",
+    "exam": "JEE-MAIN",
+    "subject": "Mathematics",
+    "topic": "Algebra: Quadratic, Complex and Sequences",
+    "title": "Algebra: Quadratic, Complex and Sequences — Short Notes",
+    "points": [
+      "Discriminant decides nature of quadratic roots",
+      "Sum and product of roots from coefficients",
+      "Complex modulus and argument give polar form",
+      "De Moivre theorem powers trigonometric form",
+      "AP common difference constant; GP common ratio constant",
+      "Binomial coefficients symmetric and sum to 2^n"
+    ],
+    "formulas": [
+      "Roots = [-b +/- sqrt(b^2 - 4ac)]/(2a)",
+      "Sum = -b/a; product = c/a",
+      "AP nth term a + (n-1)d; sum n/2 [2a + (n-1)d]",
+      "GP nth term a r^(n-1); infinite sum a/(1-r) for |r| < 1"
+    ],
+    "traps": [
+      "Quadratic inequality sign flips outside/inside roots depending on a",
+      "Argument principal value lies in (-pi, pi]",
+      "Infinite GP sum formula invalid for |r| >= 1"
+    ]
+  },
+  {
+    "id": "note-043",
+    "exam": "JEE-MAIN",
+    "subject": "Mathematics",
+    "topic": "Coordinate Geometry and Conics",
+    "title": "Coordinate Geometry and Conics — Short Notes",
+    "points": [
+      "Slope product -1 for perpendicular lines (non-vertical)",
+      "Circle general equation centre and radius from coefficients",
+      "Parabola focus, directrix and latus rectum are key",
+      "Ellipse major axis longer; hyperbola asymptotes guide shape",
+      "Eccentricity: circle 0, ellipse <1, parabola 1, hyperbola >1",
+      "Tangent condition differs for each conic"
+    ],
+    "formulas": [
+      "Distance sqrt((x2-x1)^2 + (y2-y1)^2)",
+      "Circle x^2+y^2+2gx+2fy+c=0: centre (-g,-f), r = sqrt(g^2+f^2-c)",
+      "Parabola y^2 = 4ax: focus (a,0), latus rectum 4a",
+      "Ellipse x^2/a^2 + y^2/b^2 = 1; e = sqrt(1 - b^2/a^2) for a > b"
+    ],
+    "traps": [
+      "Check which axis is major before using eccentricity formula",
+      "Pair of tangents and chord of contact formulas look similar",
+      "Homogenisation used for chord through origin problems"
+    ]
+  },
+  {
+    "id": "note-044",
+    "exam": "JEE-MAIN",
+    "subject": "Mathematics",
+    "topic": "Vectors, 3D Geometry and Probability",
+    "title": "Vectors, 3D Geometry and Probability — Short Notes",
+    "points": [
+      "Dot product zero means perpendicular; cross product magnitude gives area",
+      "Direction cosines satisfy sum of squares = 1",
+      "Plane equation normal vector coefficients are a, b, c",
+      "Bayes theorem and total probability for conditional cases",
+      "Binomial distribution for fixed trials with constant p",
+      "Mean and variance formulas differ by distribution"
+    ],
+    "formulas": [
+      "a dot b = |a||b| cos theta; |a cross b| = |a||b| sin theta",
+      "Projection of a on b = (a dot b)/|b|",
+      "P(A|B) = P(A and B)/P(B)",
+      "Binomial P(X=r) = C(n,r) p^r q^(n-r); mean np, variance npq"
+    ],
+    "traps": [
+      "Cross product direction by right-hand rule, order matters",
+      "Probability of at least one often easier via complement",
+      "Direction ratios are proportional, direction cosines are normalised"
+    ]
+  },
+  {
+    "id": "note-045",
+    "exam": "NEET",
+    "subject": "Biology",
+    "topic": "Cell Structure and Cell Cycle",
+    "title": "Cell Structure and Cell Cycle — Short Notes",
+    "points": [
+      "Cell theory: all organisms made of cells, cells arise from pre-existing cells",
+      "Mitochondria and chloroplast have own DNA and 70S ribosomes",
+      "Rough ER has ribosomes for protein synthesis; smooth ER for lipids",
+      "Golgi packages and modifies proteins for secretion",
+      "Mitosis maintains chromosome number; meiosis halves it",
+      "Crossing over occurs in pachytene of prophase I"
+    ],
+    "formulas": [
+      "Human somatic cell 46 chromosomes; gamete 23",
+      "DNA content doubles in S phase, chromosome number unchanged",
+      "Meiosis I separates homologous chromosomes; meiosis II separates sister chromatids",
+      "Cell cycle order G1 -> S -> G2 -> M"
+    ],
+    "traps": [
+      "Chromosome number and DNA content are not the same",
+      "Plant cytokinesis by cell plate, animal by cleavage furrow",
+      "Centrioles absent in most plant cells"
+    ]
+  },
+  {
+    "id": "note-046",
+    "exam": "NEET",
+    "subject": "Biology",
+    "topic": "Biomolecules and Enzymes",
+    "title": "Biomolecules and Enzymes — Short Notes",
+    "points": [
+      "Proteins are polymers of amino acids linked by peptide bonds",
+      "Primary structure is sequence; tertiary is 3D folding",
+      "Enzymes lower activation energy, do not change equilibrium",
+      "Competitive inhibitor raises apparent Km, Vmax unchanged",
+      "Starch and glycogen are glucose storage polysaccharides",
+      "DNA has thymine, RNA has uracil and ribose"
+    ],
+    "formulas": [
+      "Peptide bond formed by condensation, water removed",
+      "Michaelis-Menten v = Vmax [S] / (Km + [S])",
+      "Km is substrate concentration at half Vmax",
+      "Sucrose = glucose + fructose; lactose = glucose + galactose"
+    ],
+    "traps": [
+      "Enzyme optimum pH and temperature vary; extremes denature",
+      "Cellulose beta-linkages not digested by human enzymes",
+      "Saturated fats have no double bonds, generally solid at room temperature"
+    ]
+  },
+  {
+    "id": "note-047",
+    "exam": "NEET",
+    "subject": "Biology",
+    "topic": "Genetics and Molecular Biology",
+    "title": "Genetics and Molecular Biology — Short Notes",
+    "points": [
+      "Mendel monohybrid phenotypic ratio 3:1, dihybrid 9:3:3:1 in F2",
+      "Test cross reveals genotype of dominant phenotype",
+      "DNA replication is semiconservative and bidirectional in eukaryotes",
+      "Transcription makes RNA from template strand 3' to 5'",
+      "Translation reads codons 5' to 3' on mRNA; AUG is start",
+      "lac operon induced by lactose, repressed when lactose absent"
+    ],
+    "formulas": [
+      "Chargaff: A = T and G = C in double-stranded DNA",
+      "Codons total 64; 61 code amino acids, 3 are stop",
+      "Crossing over frequency indicates gene distance in centimorgans",
+      "Hardy-Weinberg p^2 + 2pq + q^2 = 1, p + q = 1"
+    ],
+    "traps": [
+      "Template and coding strands are opposite; mRNA matches coding strand except U",
+      "Incomplete dominance gives 1:2:1 phenotypic ratio",
+      "Linkage reduces recombinant types below 50 percent"
+    ]
+  },
+  {
+    "id": "note-048",
+    "exam": "NEET",
+    "subject": "Biology",
+    "topic": "Human Physiology: Digestion and Breathing",
+    "title": "Human Physiology: Digestion and Breathing — Short Notes",
+    "points": [
+      "Salivary amylase starts starch digestion in mouth",
+      "HCl activates pepsinogen and kills microbes in stomach",
+      "Bile emulsifies fats; it has no enzymes",
+      "Villi and microvilli increase absorption surface in small intestine",
+      "Alveoli are gas exchange site; thin walls and rich capillaries",
+      "Diaphragm contraction increases thoracic volume during inspiration"
+    ],
+    "formulas": [
+      "Tidal volume approx 500 mL in adult",
+      "Vital capacity = TV + IRV + ERV",
+      "Respiratory centre in medulla responds mainly to CO2 / H+",
+      "Oxygen carried mostly bound to haemoglobin, CO2 mostly as bicarbonate"
+    ],
+    "traps": [
+      "Pancreatic juice has enzymes for carbs, proteins and fats",
+      "Expiration is normally passive at rest",
+      "Emphysema damages alveolar walls, reduces surface area"
+    ]
+  },
+  {
+    "id": "note-049",
+    "exam": "NEET",
+    "subject": "Biology",
+    "topic": "Human Physiology: Circulation, Excretion and Neural Control",
+    "title": "Human Physiology: Circulation, Excretion and Neural Control — Short Notes",
+    "points": [
+      "SA node is pacemaker of heart",
+      "Double circulation separates oxygenated and deoxygenated blood",
+      "Nephron filters in glomerulus, reabsorbs in tubules",
+      "ADH increases water reabsorption in collecting duct",
+      "Action potential: depolarisation by Na+ influx, repolarisation by K+ efflux",
+      "Synapse transmits chemically via neurotransmitter across cleft"
+    ],
+    "formulas": [
+      "Cardiac output = stroke volume x heart rate",
+      "Normal BP approx 120/80 mm Hg",
+      "GFR approx 125 mL/min in healthy adult",
+      "Resting membrane potential approx -70 mV in neuron"
+    ],
+    "traps": [
+      "Pulmonary artery carries deoxygenated blood",
+      "Loop of Henle concentrates urine via countercurrent mechanism",
+      "Myelin speeds conduction by saltatory jumping"
+    ]
+  },
+  {
+    "id": "note-050",
+    "exam": "NEET",
+    "subject": "Biology",
+    "topic": "Plant Physiology: Photosynthesis and Respiration",
+    "title": "Plant Physiology: Photosynthesis and Respiration — Short Notes",
+    "points": [
+      "Light reactions in thylakoid make ATP and NADPH, release O2 from water",
+      "Calvin cycle in stroma fixes CO2 using ATP and NADPH",
+      "C4 plants separate CO2 fixation spatially, reduce photorespiration",
+      "CAM plants open stomata at night to save water",
+      "Glycolysis in cytoplasm yields net 2 ATP per glucose",
+      "Krebs cycle in mitochondrial matrix; ETC on inner membrane"
+    ],
+    "formulas": [
+      "Photosynthesis: 6CO2 + 6H2O -> C6H12O6 + 6O2 (light)",
+      "Aerobic respiration net approx 30-32 ATP per glucose in eukaryotes (modern estimate)",
+      "Respiratory quotient RQ = CO2 released / O2 consumed; glucose RQ = 1",
+      "First stable product C3 is 3-PGA; C4 is oxaloacetate (4C)"
+    ],
+    "traps": [
+      "Oxygen in photosynthesis comes from water, not CO2",
+      "Photorespiration wastes energy in C3 plants at high temperature",
+      "Fermentation yields only 2 ATP net per glucose"
+    ]
+  },
+  {
+    "id": "note-051",
+    "exam": "NEET",
+    "subject": "Biology",
+    "topic": "Ecology, Evolution and Biotechnology",
+    "title": "Ecology, Evolution and Biotechnology — Short Notes",
+    "points": [
+      "Producer -> herbivore -> carnivore energy transfer roughly 10 percent per level",
+      "Ecological pyramids of energy are always upright",
+      "Natural selection acts on phenotype; variation arises by mutation and recombination",
+      "Homologous organs show divergent evolution; analogous show convergent",
+      "Restriction enzymes cut DNA at specific palindromic sites",
+      "PCR amplifies DNA using denaturation, annealing, extension cycles"
+    ],
+    "formulas": [
+      "Population growth logistic dN/dt = rN(1 - N/K)",
+      "Hardy-Weinberg equilibrium needs no mutation, migration, selection, drift, random mating",
+      "Bt cotton expresses Cry toxin gene from Bacillus thuringiensis",
+      "Insulin production uses recombinant DNA in bacteria/yeast"
+    ],
+    "traps": [
+      "Pyramid of numbers can be inverted; energy pyramid cannot",
+      "Fossils and homologous structures are evidences, not mechanisms",
+      "PCR needs primers and Taq polymerase, heat-stable"
+    ]
+  },
+  {
+    "id": "note-052",
+    "exam": "NEET",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure, Bonding and Periodic Trends",
+    "title": "Atomic Structure, Bonding and Periodic Trends — Short Notes",
+    "points": [
+      "Atomic radius decreases across period, increases down group",
+      "Ionisation enthalpy generally increases across period with exceptions",
+      "Electronegativity highest for fluorine",
+      "Ionic compounds conduct when molten or aqueous, not solid",
+      "VSEPR shapes: linear, trigonal planar, tetrahedral, pyramidal, bent",
+      "Intermolecular forces order: H-bonding > dipole-dipole > dispersion generally"
+    ],
+    "formulas": [
+      "Effective nuclear charge rises across period",
+      "Bond order O2 = 2, O2+ = 2.5, O2- = 1.5",
+      "Hybridisation sp = linear, sp2 = trigonal planar, sp3 = tetrahedral",
+      "Isoelectronic species radius decreases with higher nuclear charge"
+    ],
+    "traps": [
+      "Half-filled subshell stability explains Cr and Cu configurations",
+      "Anion larger than parent atom; cation smaller",
+      "Metallic character increases down group"
+    ]
+  },
+  {
+    "id": "note-053",
+    "exam": "NEET",
+    "subject": "Chemistry",
+    "topic": "Thermodynamics, Equilibrium and Redox",
+    "title": "Thermodynamics, Equilibrium and Redox — Short Notes",
+    "points": [
+      "Oxidation is loss of electrons; reduction is gain",
+      "Oxidising agent gets reduced itself",
+      "Equilibrium constant K depends only on temperature",
+      "Acid strength rises as Ka rises and pKa falls",
+      "Common ion effect used in salt analysis",
+      "Gibbs energy predicts spontaneity at constant T, P"
+    ],
+    "formulas": [
+      "Oxidation number of O usually -2, H usually +1 (exceptions exist)",
+      "pH = -log[H+]; strong acid fully dissociates approx",
+      "Delta G = -n F E_cell for electrochemical cell",
+      "Kc expression products over reactants raised to stoichiometric powers"
+    ],
+    "traps": [
+      "Balance redox by half-reaction method in acidic/basic medium carefully",
+      "Le Chatelier pressure effect counts gas moles only",
+      "Buffer pH formula needs conjugate pair"
+    ]
+  },
+  {
+    "id": "note-054",
+    "exam": "NEET",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry and Hydrocarbons",
+    "title": "Organic Chemistry and Hydrocarbons — Short Notes",
+    "points": [
+      "IUPAC longest carbon chain decides parent name",
+      "Alkanes undergo free-radical substitution, not addition",
+      "Alkenes undergo electrophilic addition; Markovnikov rule applies",
+      "Benzene undergoes electrophilic substitution preserving aromaticity",
+      "Alcohols oxidise to aldehyde/ketone then acid depending on type",
+      "Carboxylic acids react with bases and carbonates releasing CO2"
+    ],
+    "formulas": [
+      "Combustion alkane CnH2n+2 + (3n+1)/2 O2 -> nCO2 + (n+1)H2O",
+      "Lucas test distinguishes primary, secondary, tertiary alcohols by turbidity rate",
+      "Tollens reagent oxidises aldehydes, silver mirror forms",
+      "Aromatic Huckel rule 4n+2 pi electrons, planar cyclic conjugated"
+    ],
+    "traps": [
+      "Tertiary alcohol reacts fastest in Lucas test",
+      "Phenol more acidic than alcohol, less than carboxylic acid",
+      "Aniline less basic than aliphatic amines due to resonance"
+    ]
+  },
+  {
+    "id": "note-055",
+    "exam": "NEET",
+    "subject": "Chemistry",
+    "topic": "Solutions, Electrochemistry and Kinetics",
+    "title": "Solutions, Electrochemistry and Kinetics — Short Notes",
+    "points": [
+      "Colligative properties depend on number of solute particles",
+      "Osmotic pressure used for molar mass of polymers",
+      "Galvanic cell converts chemical to electrical energy; electrolytic reverse",
+      "Faraday laws relate charge passed to mass deposited",
+      "Rate law exponents found experimentally, not from stoichiometry generally",
+      "Arrhenius equation links rate constant and temperature"
+    ],
+    "formulas": [
+      "Delta Tb = Kb m i; Delta Tf = Kf m i",
+      "Osmotic pressure pi = i C R T",
+      "E_cell = E_cathode - E_anode (reduction potentials)",
+      "k = A e^(-Ea/RT); half-life first order t1/2 = 0.693/k"
+    ],
+    "traps": [
+      "Van't Hoff factor i > 1 for dissociation, < 1 for association",
+      "Salt bridge maintains electrical neutrality in galvanic cell",
+      "Catalyst lowers activation energy, rate rises"
+    ]
+  },
+  {
+    "id": "note-056",
+    "exam": "NEET",
+    "subject": "Physics",
+    "topic": "Mechanics and Thermodynamics for NEET",
+    "title": "Mechanics and Thermodynamics for NEET — Short Notes",
+    "points": [
+      "Vector addition by components avoids geometry errors",
+      "Centre of mass motion follows external forces only",
+      "Gravitational potential energy zero usually at infinity",
+      "Simple harmonic motion projection of uniform circular motion",
+      "First law of thermodynamics is energy conservation",
+      "Carnot engine efficiency depends only on reservoir temperatures"
+    ],
+    "formulas": [
+      "Escape velocity ve = sqrt(2 g R) approx 11.2 km/s for Earth",
+      "Orbital velocity vo = sqrt(g R) near Earth surface approx 7.9 km/s",
+      "Delta U = Q - W (physics sign convention, W by system)",
+      "Carnot efficiency = 1 - T_cold/T_hot (kelvin)"
+    ],
+    "traps": [
+      "Use kelvin in gas and Carnot formulas",
+      "Adiabatic process Q = 0; isothermal Delta U = 0 for ideal gas",
+      "Weightlessness in orbit is free fall, gravity still acts"
+    ]
+  },
+  {
+    "id": "note-057",
+    "exam": "NEET",
+    "subject": "Physics",
+    "topic": "Electrodynamics and Magnetism for NEET",
+    "title": "Electrodynamics and Magnetism for NEET — Short Notes",
+    "points": [
+      "Electric potential decreases in direction of field",
+      "Series resistors add; parallel reciprocals add",
+      "Wheatstone bridge balanced when ratio arms equal",
+      "Lorentz force combines electric and magnetic forces",
+      "Induced emf direction by Lenz law opposes flux change",
+      "AC circuits phasor addition for R, L, C voltages"
+    ],
+    "formulas": [
+      "V = k q / r for point charge",
+      "R_series = R1 + R2; 1/R_parallel = 1/R1 + 1/R2",
+      "Drift current I = n A e vd",
+      "Average AC power = Vrms Irms cos(phi)"
+    ],
+    "traps": [
+      "Voltmeter high resistance in parallel; ammeter low resistance in series",
+      "Capacitor blocks steady DC, inductor blocks AC high frequency",
+      "Power factor maximum at resonance"
+    ]
+  },
+  {
+    "id": "note-058",
+    "exam": "NEET",
+    "subject": "Physics",
+    "topic": "Optics, Waves and Modern Physics for NEET",
+    "title": "Optics, Waves and Modern Physics for NEET — Short Notes",
+    "points": [
+      "Sound needs medium; light does not",
+      "Doppler effect frequency shifts with relative motion",
+      "Young double slit fringe width proportional to wavelength",
+      "Refractive index higher means slower light speed in medium",
+      "Nuclear binding energy per nucleon peaks near iron",
+      "Radioactive decay is exponential with half-life constant"
+    ],
+    "formulas": [
+      "Wave speed v = f lambda; sound in air approx 332 m/s at 0 C",
+      "Lens power P = 1/f(metres) dioptre",
+      "E = mc^2; photon E = h c / lambda",
+      "N = N0 (1/2)^(t/T_half); decay constant lambda = 0.693/T_half"
+    ],
+    "traps": [
+      "Myopia corrected by concave lens; hypermetropia by convex",
+      "Alpha decay reduces mass number by 4, atomic number by 2",
+      "Beta-minus decay increases atomic number by 1"
+    ]
+  },
+  {
+    "id": "note-059",
+    "exam": "GATE-ME",
+    "subject": "Thermodynamics",
+    "topic": "Laws of Thermodynamics and Cycles",
+    "title": "Laws of Thermodynamics and Cycles — Short Notes",
+    "points": [
+      "Zeroth law defines temperature equality",
+      "First law: energy conserved, heat and work interchangeable",
+      "Second law: entropy of universe never decreases",
+      "Carnot cycle is reversible benchmark between two reservoirs",
+      "Otto cycle constant volume heat addition; Diesel constant pressure",
+      "Rankine cycle is vapour power cycle with pump, boiler, turbine, condenser"
+    ],
+    "formulas": [
+      "Delta U = Q - W (W by system)",
+      "Carnot efficiency = 1 - TL/TH (kelvin)",
+      "Otto efficiency = 1 - 1/r^(gamma-1), r compression ratio",
+      "COP refrigerator = QL / W; COP heat pump = QH / W = COP_ref + 1"
+    ],
+    "traps": [
+      "Temperatures in efficiency formulas must be absolute",
+      "Entropy change zero only for reversible adiabatic, not all adiabatic",
+      "Throttling is isenthalpic, not isentropic"
+    ]
+  },
+  {
+    "id": "note-060",
+    "exam": "GATE-ME",
+    "subject": "Fluid Mechanics",
+    "topic": "Bernoulli, Continuity and Flow Measurement",
+    "title": "Bernoulli, Continuity and Flow Measurement — Short Notes",
+    "points": [
+      "Continuity is mass conservation; incompressible gives A1V1 = A2V2",
+      "Bernoulli assumes steady, incompressible, inviscid flow along streamline",
+      "Venturimeter and orifice meter use pressure drop to measure flow",
+      "Reynolds number ratio inertial to viscous forces",
+      "Laminar pipe flow parabolic profile; turbulent flatter",
+      "Boundary layer separation causes pressure drag"
+    ],
+    "formulas": [
+      "p/(rho g) + V^2/(2g) + z = constant (head form)",
+      "Re = rho V D / mu",
+      "Hagen-Poiseuille Q = pi D^4 Delta p / (128 mu L) laminar pipe",
+      "Head loss friction hf = f (L/D) V^2/(2g) Darcy-Weisbach"
+    ],
+    "traps": [
+      "Bernoulli not across pump/turbine or with large losses without head terms",
+      "Hydraulic diameter used for non-circular ducts",
+      "Cavitation when pressure falls to vapour pressure"
+    ]
+  },
+  {
+    "id": "note-061",
+    "exam": "GATE-ME",
+    "subject": "Strength of Materials",
+    "topic": "Stress, Strain and Bending",
+    "title": "Stress, Strain and Bending — Short Notes",
+    "points": [
+      "Normal stress acts perpendicular to cross-section; shear parallel",
+      "Hooke law linear elastic region only",
+      "Poisson ratio lateral strain to axial strain magnitude",
+      "Bending stress maximum at outer fibre, zero at neutral axis",
+      "Torsion shear stress maximum at outer surface of shaft",
+      "Euler buckling load depends on effective length and end conditions"
+    ],
+    "formulas": [
+      "sigma = P/A; epsilon = Delta L / L; E = sigma/epsilon",
+      "Bending sigma = M y / I",
+      "Torsion tau = T r / J; angle phi = T L / (G J)",
+      "Euler Pcr = pi^2 E I / (Le^2)"
+    ],
+    "traps": [
+      "Principal stresses from Mohr circle; max shear is radius",
+      "Short columns fail by crushing, long by buckling",
+      "Stress concentration at holes and fillets raises local stress"
+    ]
+  },
+  {
+    "id": "note-062",
+    "exam": "GATE-ME",
+    "subject": "Theory of Machines",
+    "topic": "Mechanisms, Gears and Vibrations",
+    "title": "Mechanisms, Gears and Vibrations — Short Notes",
+    "points": [
+      "Gruebler criterion counts degrees of freedom of planar mechanism",
+      "Four-bar linkage Grashof condition decides crank rotation",
+      "Gear module is pitch diameter divided by teeth",
+      "Involute profile gives constant velocity ratio",
+      "Flywheel stores energy to reduce speed fluctuation",
+      "Natural frequency rises with stiffness, falls with mass"
+    ],
+    "formulas": [
+      "DOF planar = 3(n-1) - 2j - h (Gruebler)",
+      "Velocity ratio gears = teeth driver / teeth driven for speed inverse",
+      "Module m = D / T; circular pitch = pi m",
+      "fn = (1/2pi) sqrt(k/m) Hz undamped SDOF"
+    ],
+    "traps": [
+      "Idler gear changes direction, not overall ratio magnitude",
+      "Resonance when excitation frequency near natural frequency",
+      "Damping ratio decides under, critical or over damped"
+    ]
+  },
+  {
+    "id": "note-063",
+    "exam": "GATE-EE",
+    "subject": "Electrical Machines",
+    "topic": "Transformers and Induction Motors",
+    "title": "Transformers and Induction Motors — Short Notes",
+    "points": [
+      "Transformer transfers AC power by mutual induction, frequency unchanged",
+      "Open-circuit test gives core loss and magnetising branch",
+      "Short-circuit test gives copper loss and equivalent impedance",
+      "Induction motor rotor speed below synchronous speed in motoring",
+      "Slip is relative speed difference normalised",
+      "Starting torque and max torque depend on rotor resistance"
+    ],
+    "formulas": [
+      "EMF equation E = 4.44 f N Phi_max",
+      "Turns ratio V2/V1 approx N2/N1 (ideal)",
+      "Synchronous speed Ns = 120 f / P rpm",
+      "Slip s = (Ns - Nr)/Ns; rotor frequency = s f"
+    ],
+    "traps": [
+      "Transformer efficiency maximum when iron loss equals copper loss",
+      "Induction motor cannot run at synchronous speed as motor (no torque)",
+      "Autotransformer has conductive connection, no isolation"
+    ]
+  },
+  {
+    "id": "note-064",
+    "exam": "GATE-EE",
+    "subject": "Power Systems",
+    "topic": "Load Flow, Faults and Stability",
+    "title": "Load Flow, Faults and Stability — Short Notes",
+    "points": [
+      "Load flow solves bus voltages given P, Q specifications",
+      "Slack bus balances power mismatch, angle reference",
+      "Per-unit system simplifies transformer calculations",
+      "Symmetrical fault analysis uses positive sequence only",
+      "Unsymmetrical faults need sequence networks connection",
+      "Transient stability depends on fault clearing time and inertia"
+    ],
+    "formulas": [
+      "Three-phase power P = sqrt(3) VL IL cos(phi)",
+      "Base impedance Zb = (kV_base)^2 / MVA_base (three-phase)",
+      "Swing equation M d2delta/dt2 = Pm - Pe",
+      "Fault MVA = base MVA / per-unit reactance to fault approx"
+    ],
+    "traps": [
+      "Generator bus PV, load bus PQ, slack V-delta specified",
+      "Line charging capacitance matters in long lines",
+      "Equal area criterion for transient stability assessment"
+    ]
+  },
+  {
+    "id": "note-065",
+    "exam": "GATE-EE",
+    "subject": "Power Electronics",
+    "topic": "Converters and Inverters",
+    "title": "Converters and Inverters — Short Notes",
+    "points": [
+      "Diode rectifier uncontrolled; thyristor rectifier firing angle controls output",
+      "Buck converter steps down DC; boost steps up",
+      "Continuous conduction mode inductor current never zero",
+      "PWM inverter controls output voltage magnitude and frequency",
+      "Freewheeling diode provides path for inductive current",
+      "Commutation transfers current between devices"
+    ],
+    "formulas": [
+      "Buck Vout = D Vin (ideal CCM)",
+      "Boost Vout = Vin / (1 - D)",
+      "Single-phase full-wave rectifier average Vdc = 2 Vm / pi (uncontrolled resistive)",
+      "Three-phase bridge average Vdc = 1.35 VL-L,rms approx uncontrolled"
+    ],
+    "traps": [
+      "Duty ratio D between 0 and 1; boost gain shoots up near D=1 practically limited",
+      "Thyristor needs anode current below holding to turn off naturally",
+      "Shoot-through in inverter leg must be prevented by dead time"
+    ]
+  },
+  {
+    "id": "note-066",
+    "exam": "GATE-EE",
+    "subject": "Electric Circuits",
+    "topic": "Three-Phase Circuits and Measurements",
+    "title": "Three-Phase Circuits and Measurements — Short Notes",
+    "points": [
+      "Balanced three-phase star line voltage sqrt(3) phase voltage",
+      "Delta line current sqrt(3) phase current balanced",
+      "Two-wattmeter method measures total power balanced or unbalanced three-wire",
+      "Resonance power factor unity",
+      "Moving coil meter measures DC average; moving iron AC/DC RMS approx",
+      "Bridge methods measure resistance, inductance, capacitance accurately"
+    ],
+    "formulas": [
+      "Star VL = sqrt(3) Vph; IL = Iph",
+      "Delta VL = Vph; IL = sqrt(3) Iph",
+      "P = sqrt(3) VL IL cos(phi); Q = sqrt(3) VL IL sin(phi)",
+      "Wattmeter readings W1+W2 = total power; tan(phi) = sqrt(3)(W1-W2)/(W1+W2)"
+    ],
+    "traps": [
+      "Phase sequence affects motor rotation direction",
+      "Neutral current zero only for balanced load",
+      "Instrument transformer extends meter range safely"
+    ]
+  },
+  {
+    "id": "note-067",
+    "exam": "GATE-CE",
+    "subject": "Structural Engineering",
+    "topic": "Structural Analysis and RCC Basics",
+    "title": "Structural Analysis and RCC Basics — Short Notes",
+    "points": [
+      "Determinate structures solved by equilibrium alone",
+      "Slope-deflection and moment distribution for indeterminate frames",
+      "Influence line shows effect of moving unit load",
+      "Concrete strong in compression, weak in tension; steel reinforcement takes tension",
+      "Under-reinforced section fails ductilely by steel yielding first",
+      "Limit state design uses partial safety factors"
+    ],
+    "formulas": [
+      "Degree static indeterminacy planar frame = 3m + r - 3j - e_c (releases)",
+      "Bending moment sign sagging positive in beams usually",
+      "Modular ratio m = Es/Ec approx 280/(3 sigma_cbc) in working stress method (IS)",
+      "Shear stress in beam tau = V Q / (I b)"
+    ],
+    "traps": [
+      "Over-reinforced RCC section brittle failure, avoid in design",
+      "Effective length of column depends on end restraint",
+      "Cracking moment uses modulus of rupture of concrete"
+    ]
+  },
+  {
+    "id": "note-068",
+    "exam": "GATE-CE",
+    "subject": "Geotechnical Engineering",
+    "topic": "Soil Mechanics and Foundations",
+    "title": "Soil Mechanics and Foundations — Short Notes",
+    "points": [
+      "Soil phases solid, water, air; degree saturation ratio water to voids",
+      "Atterberg limits liquid, plastic, shrinkage define consistency",
+      "Compaction maximum dry density at optimum moisture content",
+      "Permeability Darcy law laminar flow through soil",
+      "Effective stress controls soil strength and settlement",
+      "Terzaghi bearing capacity for shallow foundation"
+    ],
+    "formulas": [
+      "Void ratio e = Vv/Vs; porosity n = e/(1+e)",
+      "Effective stress sigma' = sigma - u pore pressure",
+      "Darcy v = k i; discharge q = k i A",
+      "Shear strength tau = c + sigma' tan(phi') Mohr-Coulomb"
+    ],
+    "traps": [
+      "Total stress analysis undrained; effective stress drained",
+      "Clay consolidation time depends on drainage path squared",
+      "Standard penetration test N value indicates relative density/consistency"
+    ]
+  },
+  {
+    "id": "note-069",
+    "exam": "GATE-CE",
+    "subject": "Fluid Mechanics",
+    "topic": "Hydraulics and Hydrology",
+    "title": "Hydraulics and Hydrology — Short Notes",
+    "points": [
+      "Specific energy minimum at critical depth in open channel",
+      "Froude number distinguishes subcritical and supercritical flow",
+      "Hydraulic jump dissipates energy, sequent depths related",
+      "Rational method peak runoff for small catchments",
+      "Unit hydrograph response to unit effective rainfall",
+      "Manning equation estimates open channel velocity"
+    ],
+    "formulas": [
+      "Critical depth rectangular yc = (q^2/g)^(1/3), q discharge per width",
+      "Froude Fr = V / sqrt(g D)",
+      "Manning V = (1/n) R^(2/3) S^(1/2)",
+      "Rational Q = C I A / 360 (Q m3/s, I mm/h, A hectares)"
+    ],
+    "traps": [
+      "Hydraulic radius R = area / wetted perimeter",
+      "Specific force conserved across hydraulic jump approx, energy not",
+      "Unit hydrograph assumptions linearity and time invariance"
+    ]
+  },
+  {
+    "id": "note-070",
+    "exam": "GATE-CE",
+    "subject": "Transportation Engineering",
+    "topic": "Highway and Traffic Engineering",
+    "title": "Highway and Traffic Engineering — Short Notes",
+    "points": [
+      "Stopping sight distance includes reaction and braking distance",
+      "Superelevation counters centrifugal force on curves",
+      "CBR test measures subgrade strength for pavement design",
+      "Traffic capacity maximum flow rate under ideal conditions",
+      "Bitumen penetration and softening point grade binder",
+      "Flexible pavement layers distribute load gradually to subgrade"
+    ],
+    "formulas": [
+      "SSD = v t_r + v^2/(2 g f) level road approx",
+      "Superelevation e + f = v^2/(g R)",
+      "Extra widening on curves for off-tracking and psychological reasons",
+      "Design speed decides geometric elements"
+    ],
+    "traps": [
+      "Camber drains water from road surface",
+      "Rigid pavement slab action distributes load over wide area",
+      "Headway and spacing relate speed, flow, density q = k v"
+    ]
+  },
+  {
+    "id": "note-071",
+    "exam": "GATE-DA",
+    "subject": "Linear Algebra",
+    "topic": "Vectors, Matrices and Eigenvalues",
+    "title": "Vectors, Matrices and Eigenvalues — Short Notes",
+    "points": [
+      "Rank is dimension of column space, equals row rank",
+      "Linearly independent vectors none is combination of others",
+      "Eigenvectors for distinct eigenvalues are linearly independent",
+      "Symmetric matrix has real eigenvalues and orthogonal eigenvectors",
+      "Determinant zero means singular, no inverse",
+      "Positive definite matrix all eigenvalues positive"
+    ],
+    "formulas": [
+      "Ax = lambda x; det(A - lambda I) = 0 characteristic",
+      "Trace = sum eigenvalues; determinant = product eigenvalues",
+      "Inverse exists iff rank = n for square matrix",
+      "Projection onto unit vector u: (u^T x) u"
+    ],
+    "traps": [
+      "Eigenvalues of triangular matrix are diagonal entries",
+      "Rank-nullity: rank + nullity = number columns",
+      "Orthogonal matrix Q^T Q = I, preserves length"
+    ]
+  },
+  {
+    "id": "note-072",
+    "exam": "GATE-DA",
+    "subject": "Probability and Statistics",
+    "topic": "Distributions, Estimation and Testing",
+    "title": "Distributions, Estimation and Testing — Short Notes",
+    "points": [
+      "Expectation linear; variance of sum needs covariance terms",
+      "Binomial counts successes; Poisson counts rare events",
+      "Normal distribution symmetric, mean median mode equal",
+      "Central limit theorem sample mean approx normal for large n",
+      "MLE maximises likelihood; unbiased estimator expectation equals parameter",
+      "Type I error reject true null; Type II fail to reject false null"
+    ],
+    "formulas": [
+      "Bayes P(A|B) = P(B|A)P(A)/P(B)",
+      "Binomial mean np, variance np(1-p)",
+      "Poisson mean = variance = lambda",
+      "Standard error mean = sigma/sqrt(n); z = (xbar - mu)/(sigma/sqrt(n))"
+    ],
+    "traps": [
+      "Correlation zero does not imply independence generally",
+      "P-value is not probability null hypothesis true",
+      "Confidence interval procedure coverage, not single interval probability strictly"
+    ]
+  },
+  {
+    "id": "note-073",
+    "exam": "GATE-DA",
+    "subject": "Machine Learning",
+    "topic": "Regression, Classification and Evaluation",
+    "title": "Regression, Classification and Evaluation — Short Notes",
+    "points": [
+      "Overfitting high variance; underfitting high bias",
+      "Regularisation L1 gives sparsity, L2 shrinks weights smoothly",
+      "Logistic regression outputs probability via sigmoid",
+      "Decision tree splits by impurity reduction; random forest ensembles trees",
+      "SVM maximises margin; kernel trick handles nonlinearity",
+      "Cross-validation estimates generalisation, test set final check"
+    ],
+    "formulas": [
+      "MSE = mean (y - yhat)^2; R2 = 1 - SSres/SStot",
+      "Precision = TP/(TP+FP); recall = TP/(TP+FN)",
+      "F1 = 2 precision recall/(precision+recall)",
+      "Sigmoid sigma(z) = 1/(1+e^-z)"
+    ],
+    "traps": [
+      "Accuracy misleading for imbalanced classes",
+      "Data leakage inflates validation scores unrealistically",
+      "Scaling matters for distance and gradient based models"
+    ]
+  },
+  {
+    "id": "note-074",
+    "exam": "GATE-DA",
+    "subject": "Calculus and Optimization",
+    "topic": "Optimization and AI Search Basics",
+    "title": "Optimization and AI Search Basics — Short Notes",
+    "points": [
+      "Gradient points direction of steepest ascent; descent moves opposite",
+      "Convex function local minimum is global minimum",
+      "Learning rate too large diverges, too small slow",
+      "BFS optimal for uniform cost; A* uses heuristic admissible",
+      "Heuristic admissible never overestimates true cost",
+      "Hill climbing can stuck in local optimum"
+    ],
+    "formulas": [
+      "Gradient descent x := x - alpha grad f(x)",
+      "Second derivative positive at critical point implies local minimum (1D)",
+      "A* f(n) = g(n) + h(n)",
+      "Newton update x := x - f'(x)/f''(x) for root/optimisation 1D"
+    ],
+    "traps": [
+      "SGD noisy gradient but faster per step on large data",
+      "Admissible heuristic needed for A* optimality in tree search",
+      "Constraint satisfaction backtracking with forward checking prunes search"
+    ]
+  },
+  {
+    "id": "note-075",
+    "exam": "UPSC-CSE",
+    "subject": "Polity",
+    "topic": "Constitution and Fundamental Rights",
+    "title": "Constitution and Fundamental Rights — Short Notes",
+    "points": [
+      "Preamble declares sovereign socialist secular democratic republic",
+      "Fundamental Rights Articles 12-35, enforceable by courts",
+      "Article 21 right to life expanded by judicial interpretation",
+      "Article 32 writ jurisdiction Supreme Court; Article 226 High Courts",
+      "Directive Principles non-justiciable but fundamental in governance",
+      "Fundamental Duties Article 51A added by 42nd Amendment"
+    ],
+    "formulas": [
+      "Writs: habeas corpus, mandamus, prohibition, quo warranto, certiorari",
+      "Reasonable restrictions on Article 19 freedoms listed in clauses 2-6",
+      "Article 368 amendment procedure; basic structure doctrine Kesavananda Bharati 1973",
+      "Emergency Articles 352 national, 356 state, 360 financial"
+    ],
+    "traps": [
+      "Right to property is legal right Article 300A, not fundamental right",
+      "Article 21A education for 6-14 years by 86th Amendment",
+      "Secularism Indian model principled distance, not strict separation"
+    ]
+  },
+  {
+    "id": "note-076",
+    "exam": "UPSC-CSE",
+    "subject": "Polity",
+    "topic": "Parliament, Federalism and Judiciary",
+    "title": "Parliament, Federalism and Judiciary — Short Notes",
+    "points": [
+      "Lok Sabha money bill introduced only there; Rajya Sabha can recommend amendments",
+      "President part of Parliament; assent needed for bill to become law",
+      "Seventh Schedule Union, State, Concurrent lists divide powers",
+      "Finance Commission Article 280 recommends tax devolution",
+      "Judicial review checks constitutionality of laws and executive action",
+      "Anti-defection law Tenth Schedule, Speaker decides disqualification"
+    ],
+    "formulas": [
+      "Quorum Parliament one-tenth total membership",
+      "Money Bill Article 110; Speaker certifies",
+      "Ordinance Article 123 when Parliament not in session",
+      "Panchayati Raj 73rd Amendment, municipalities 74th Amendment"
+    ],
+    "traps": [
+      "Rajya Sabha cannot reject money bill, return within 14 days",
+      "Governor ordinance Article 213 state level",
+      "Concurrent list conflict Union law prevails generally Article 254"
+    ]
+  },
+  {
+    "id": "note-077",
+    "exam": "UPSC-CSE",
+    "subject": "History",
+    "topic": "Modern India and Freedom Struggle",
+    "title": "Modern India and Freedom Struggle — Short Notes",
+    "points": [
+      "1857 revolt first major challenge, causes political economic social religious",
+      "INC founded 1885; moderate phase petitions and reforms",
+      "Partition of Bengal 1905 sparked Swadeshi movement",
+      "Gandhi movements Non-Cooperation, Civil Disobedience, Quit India",
+      "Simon Commission boycotted, no Indian member",
+      "Cabinet Mission, Mountbatten Plan led to partition and independence 1947"
+    ],
+    "formulas": [
+      "Jallianwala Bagh 1919; Rowlatt Act same year",
+      "Dandi March 1930 salt law defiance",
+      "Government of India Act 1935 provincial autonomy, federal scheme",
+      "INA trials and RIN mutiny 1946 pressure on British"
+    ],
+    "traps": [
+      "Morley-Minto 1909 separate electorates for Muslims",
+      "Montagu-Chelmsford 1919 dyarchy in provinces",
+      "Poona Pact 1932 reserved seats within joint electorate for Depressed Classes"
+    ]
+  },
+  {
+    "id": "note-078",
+    "exam": "UPSC-CSE",
+    "subject": "Geography",
+    "topic": "Physical Geography and India",
+    "title": "Physical Geography and India — Short Notes",
+    "points": [
+      "Monsoon driven by differential heating, ITCZ shift, jet streams",
+      "Western disturbances bring winter rain to north-west India",
+      "Himalayas young fold mountains, still rising",
+      "Alluvial plains fertile, delta regions flood prone",
+      "El Nino warm Pacific weakens Indian monsoon generally",
+      "Soil types alluvial, black cotton, red, laterite by region and climate"
+    ],
+    "formulas": [
+      "Tropic of Cancer passes through 8 Indian states",
+      "Standard meridian 82.5 degree E through Mirzapur",
+      "Longest river in India Ganga; largest delta Sundarbans",
+      "Earth rotation Coriolis deflects winds right in Northern Hemisphere"
+    ],
+    "traps": [
+      "Retreating monsoon brings rain to Tamil Nadu coast Oct-Nov",
+      "Black soil good for cotton, moisture retentive",
+      "Laterite soil leached, poor fertility, Western Ghats and NE"
+    ]
+  },
+  {
+    "id": "note-079",
+    "exam": "UPSC-CSE",
+    "subject": "Economy",
+    "topic": "Fiscal, Monetary Policy and Inflation",
+    "title": "Fiscal, Monetary Policy and Inflation — Short Notes",
+    "points": [
+      "Fiscal policy government taxation and spending; Budget annual statement",
+      "Monetary policy RBI controls money supply and interest rates",
+      "Repo rate RBI lends to banks against securities",
+      "Inflation erodes purchasing power; CPI measures retail inflation",
+      "Fiscal deficit total expenditure minus non-borrowed receipts",
+      "GST destination-based indirect tax, subsumed many state taxes"
+    ],
+    "formulas": [
+      "GDP = C + I + G + (X - M) expenditure method",
+      "Fiscal deficit = total expenditure - revenue receipts - non-debt capital receipts",
+      "CRR cash reserve ratio kept with RBI; SLR liquid assets with banks",
+      "Real interest rate approx nominal rate minus inflation"
+    ],
+    "traps": [
+      "RBI inflation target 4 percent with band 2-6 percent CPI",
+      "Current account deficit imports exceed exports of goods services income",
+      "Stagflation high inflation with stagnant growth"
+    ]
+  },
+  {
+    "id": "note-080",
+    "exam": "UPSC-CSE",
+    "subject": "Environment",
+    "topic": "Ecology, Biodiversity and Climate",
+    "title": "Ecology, Biodiversity and Climate — Short Notes",
+    "points": [
+      "Biodiversity levels genetic, species, ecosystem",
+      "Keystone species disproportionate ecosystem impact",
+      "Wetlands Ramsar Convention for conservation and wise use",
+      "Paris Agreement limit warming well below 2 degree C, pursue 1.5",
+      "Ozone depletion by CFCs; Montreal Protocol phased them out",
+      "EIA assesses project environmental impact before clearance"
+    ],
+    "formulas": [
+      "Greenhouse gases CO2, methane, nitrous oxide, fluorinated gases",
+      "Biodiversity hotspots high endemism and threat; Western Ghats, Himalaya, Indo-Burma, Sundaland in India region",
+      "Carbon sink absorbs more carbon than releases",
+      "Eutrophication nutrient enrichment causes algal bloom and oxygen depletion"
+    ],
+    "traps": [
+      "Kyoto Protocol binding targets developed countries; Paris nationally determined contributions",
+      "National parks highest protection; biosphere reserves zoned",
+      "Invasive species major biodiversity threat alongside habitat loss"
+    ]
+  },
+  {
+    "id": "note-081",
+    "exam": "SSC-CGL",
+    "subject": "Quantitative Aptitude",
+    "topic": "Percentage, Ratio and Profit-Loss",
+    "title": "Percentage, Ratio and Profit-Loss — Short Notes",
+    "points": [
+      "Percentage change base is original value unless stated",
+      "Successive percentage changes multiply factors, not add",
+      "Ratio parts sum to total shares",
+      "Profit percent calculated on cost price by default",
+      "Discount calculated on marked price",
+      "Simple interest linear; compound interest exponential"
+    ],
+    "formulas": [
+      "Profit % = (SP-CP)/CP x 100; loss % = (CP-SP)/CP x 100",
+      "SI = P R T /100; CI amount = P(1+R/100)^T",
+      "If A:B = a:b and B:C = c:d then A:B:C = ac:bc:bd",
+      "Percentage increase then decrease same % net loss x^2/100 percent"
+    ],
+    "traps": [
+      "CP from SP and profit: CP = SP x 100/(100+profit%)",
+      "Ratio units must be same quantity type",
+      "CI-SI difference 2 years = P(R/100)^2"
+    ]
+  },
+  {
+    "id": "note-082",
+    "exam": "SSC-CGL",
+    "subject": "Quantitative Aptitude",
+    "topic": "Algebra, Geometry and Trigonometry",
+    "title": "Algebra, Geometry and Trigonometry — Short Notes",
+    "points": [
+      "Algebraic identities speed factorisation and simplification",
+      "Triangle angle sum 180 degrees; exterior angle sum 360",
+      "Circle tangent perpendicular to radius at point of contact",
+      "Similar triangles sides proportional, areas ratio square",
+      "Trigonometric ratios in right triangle; standard angles table",
+      "Coordinate slope and distance formulas frequent"
+    ],
+    "formulas": [
+      "(a+b)^2 = a^2+2ab+b^2; a^2-b^2 = (a-b)(a+b)",
+      "sin^2 theta + cos^2 theta = 1; tan = sin/cos",
+      "Area triangle = (1/2) base height = sqrt(s(s-a)(s-b)(s-c)) Heron",
+      "Sum interior polygon angles = (n-2) x 180 degrees"
+    ],
+    "traps": [
+      "Complementary angles sin(90-theta)=cos theta",
+      "Diagonal rectangle sqrt(l^2+b^2); square diagonal side sqrt2",
+      "Height and distance angle of elevation from horizontal"
+    ]
+  },
+  {
+    "id": "note-083",
+    "exam": "SSC-CGL",
+    "subject": "Reasoning",
+    "topic": "Series, Coding and Analogy",
+    "title": "Series, Coding and Analogy — Short Notes",
+    "points": [
+      "Number series check differences, ratios, squares, cubes, primes",
+      "Letter series positions A=1 to Z=26, opposite pairs sum 27",
+      "Coding shift pattern may alternate or increase",
+      "Analogy relation type must match: part-whole, cause-effect, synonym",
+      "Odd one out by property shared by rest",
+      "Blood relation draw family tree, generations marked"
+    ],
+    "formulas": [
+      "Opposite letter position = 27 - position",
+      "Squares 1,4,9,16,25; cubes 1,8,27,64",
+      "Prime numbers 2,3,5,7,11,13,17,19,23,29",
+      "Direction turn left/right relative to facing direction"
+    ],
+    "traps": [
+      "Series may interleave two patterns",
+      "Coding vowels/consonants separate rules possible",
+      "Calendar odd days method for day of week"
+    ]
+  },
+  {
+    "id": "note-084",
+    "exam": "SSC-CGL",
+    "subject": "English",
+    "topic": "Grammar and Vocabulary",
+    "title": "Grammar and Vocabulary — Short Notes",
+    "points": [
+      "Subject-verb agreement nearest subject in either-or, neither-nor",
+      "Tense sequence reported speech backshift generally",
+      "Article a/an by sound, the for specific known noun",
+      "Preposition collocations depend on verb/adjective",
+      "Synonym antonym context decides meaning in sentence",
+      "Idioms meaning figurative, not literal words"
+    ],
+    "formulas": [
+      "Present perfect has/have + V3; past perfect had + V3",
+      "Passive be + V3, agent by if needed",
+      "Comparative than, superlative the + est/most",
+      "One of the + plural noun + singular verb"
+    ],
+    "traps": [
+      "Collective noun singular when unit acts together",
+      "Few vs a few: few negative, a few positive small number",
+      "Since point of time, for duration"
+    ]
+  },
+  {
+    "id": "note-085",
+    "exam": "SSC-CGL",
+    "subject": "General Awareness",
+    "topic": "Polity, History and General Science",
+    "title": "Polity, History and General Science — Short Notes",
+    "points": [
+      "Constitution adopted 26 Nov 1949, enforced 26 Jan 1950",
+      "First President Rajendra Prasad; first PM Jawaharlal Nehru",
+      "Freedom struggle dates and movements high yield",
+      "SI units and scientific instruments matching common",
+      "Human body vitamins deficiency diseases frequently asked",
+      "Geography rivers, dams, national parks, capitals revise maps"
+    ],
+    "formulas": [
+      "Fundamental Rights Articles 12-35; Duties 51A",
+      "Vitamin C scurvy, D rickets, B1 beriberi, A night blindness",
+      "Speed of light 3e8 m/s; g approx 9.8 m/s2",
+      "Water chemical H2O; common salt NaCl; baking soda NaHCO3"
+    ],
+    "traps": [
+      "Current affairs awards, sports, schemes update monthly",
+      "Static GK states capitals chief ministers change, verify date",
+      "Books and authors match carefully similar names"
+    ]
+  },
+  {
+    "id": "note-086",
+    "exam": "BANKING",
+    "subject": "Quantitative Aptitude",
+    "topic": "Data Interpretation and Percentages",
+    "title": "Data Interpretation and Percentages — Short Notes",
+    "points": [
+      "Read table units, years and footnotes before calculating",
+      "Percentage change, ratio and average dominate DI sets",
+      "Approximation options far apart allows rounding smartly",
+      "Bar graph height scale check axis starting value",
+      "Pie chart percent to degrees multiply by 3.6",
+      "Line graph trend slope indicates rate of change"
+    ],
+    "formulas": [
+      "Average = total / count; weighted average by quantities",
+      "Percentage change = change/original x 100",
+      "Pie angle = percent x 360/100 = percent x 3.6 degrees",
+      "Ratio simplification divide by HCF"
+    ],
+    "traps": [
+      "Base year value denominator for growth questions",
+      "Cumulative table needs subtraction for individual year",
+      "Do not calculate all values if options need only comparison"
+    ]
+  },
+  {
+    "id": "note-087",
+    "exam": "BANKING",
+    "subject": "Quantitative Aptitude",
+    "topic": "Number Series, Simplification and Arithmetic",
+    "title": "Number Series, Simplification and Arithmetic — Short Notes",
+    "points": [
+      "Simplification BODMAS order brackets, orders, division multiplication, addition subtraction",
+      "Approximation round to nearest convenient number, track error direction",
+      "Series pattern differences, multiplication, squares plus/minus",
+      "Time speed distance relative speed same direction subtract, opposite add",
+      "Work efficiency reciprocal time; men-days-hours constant product",
+      "Mixture alligation weighted average method"
+    ],
+    "formulas": [
+      "Speed = distance/time; km/h to m/s multiply 5/18",
+      "Average speed equal distance = 2xy/(x+y)",
+      "Work rate 1/x per day if job done in x days",
+      "Alligation ratio cheaper:dearer = (dearer-mean):(mean-cheaper)"
+    ],
+    "traps": [
+      "Quadratic equations roots compare signs and magnitude",
+      "Missing series term may be middle, verify both sides",
+      "Train crossing pole length only; platform length plus platform"
+    ]
+  },
+  {
+    "id": "note-088",
+    "exam": "BANKING",
+    "subject": "Reasoning Ability",
+    "topic": "Puzzles and Seating Arrangement",
+    "title": "Puzzles and Seating Arrangement — Short Notes",
+    "points": [
+      "Fix definite clues first, then conditional possibilities",
+      "Linear arrangement facing north/south left-right flips for south",
+      "Circular facing centre: left hand points clockwise, right hand anticlockwise",
+      "Floor puzzle assign floors top-bottom order clear",
+      "Day/month scheduling grid eliminates impossible slots",
+      "Blood relation puzzle combine with seating sometimes"
+    ],
+    "formulas": [
+      "Opposite in circle even persons distance n/2 seats",
+      "Between count excludes endpoints",
+      "Immediate neighbour no one between",
+      "Second to left means two positions left"
+    ],
+    "traps": [
+      "Facing outside centre reverses left-right",
+      "Either-or clues create cases, keep both till contradiction",
+      "Negative clues as powerful as positive for elimination"
+    ]
+  },
+  {
+    "id": "note-089",
+    "exam": "BANKING",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism, Inequality and Coding",
+    "title": "Syllogism, Inequality and Coding — Short Notes",
+    "points": [
+      "Syllogism Venn diagram all, some, no statements",
+      "Possibility conclusion true if not contradicted by diagram",
+      "Inequality chain combine signs; equal signs bridge",
+      "Coded inequality decode symbols first into >, <, =",
+      "Coding word pattern letter positions or rearrangement",
+      "Input-output machine steps pattern shift and operation"
+    ],
+    "formulas": [
+      "All A are B and all B are C implies all A are C",
+      "Some A are B implies some B are A conversion",
+      "If A > B and B >= C then A > C",
+      "A >= B and A <= B implies A = B"
+    ],
+    "traps": [
+      "Some not conclusion tricky in possibility cases",
+      "Coding new word same letters rearranged order check",
+      "Direction sense shortest distance Pythagoras"
+    ]
+  },
+  {
+    "id": "note-090",
+    "exam": "BANKING",
+    "subject": "English Language",
+    "topic": "Reading Comprehension and Grammar",
+    "title": "Reading Comprehension and Grammar — Short Notes",
+    "points": [
+      "Read questions first for factual RC to locate lines faster",
+      "Inference answer supported by passage, not outside knowledge",
+      "Vocabulary in context meaning as used in passage",
+      "Para jumbles opening sentence independent, pronouns follow noun",
+      "Error spotting subject-verb, tense, pronoun, preposition focus",
+      "Cloze collocation and grammar both fit blank"
+    ],
+    "formulas": [
+      "Main idea covers whole passage, not one paragraph detail",
+      "Tone words positive negative neutral identify author attitude",
+      "Connector however contrast, therefore result, moreover addition",
+      "Article and determiner errors common in spotting"
+    ],
+    "traps": [
+      "Extreme words always never in options often wrong in RC",
+      "Synonym option may be general meaning, not contextual",
+      "Sentence rearrangement mandatory pairs link connectors"
+    ]
+  },
+  {
+    "id": "note-091",
+    "exam": "CAT",
+    "subject": "Quantitative Ability",
+    "topic": "Arithmetic: Percentages, TSD and Work",
+    "title": "Arithmetic: Percentages, TSD and Work — Short Notes",
+    "points": [
+      "Percentage base clarity solves most arithmetic traps",
+      "Time speed distance relative motion and trains boats streams",
+      "Work rates add when together, pipes filling positive emptying negative",
+      "Mixtures alligation and successive dilution factor",
+      "Simple compound interest growth factor method",
+      "Profit loss discount marked price chain factors"
+    ],
+    "formulas": [
+      "Downstream speed = boat + stream; upstream = boat - stream",
+      "Work together time = xy/(x+y) for x,y individual times",
+      "CI amount factor (1+r)^n; effective annual rate conversion",
+      "Successive discount equivalent 1-(1-d1)(1-d2)"
+    ],
+    "traps": [
+      "Average speed harmonic for equal distances, not arithmetic mean",
+      "Percentage points difference vs percent change different",
+      "Efficiency ratio inverse time ratio"
+    ]
+  },
+  {
+    "id": "note-092",
+    "exam": "CAT",
+    "subject": "Quantitative Ability",
+    "topic": "Algebra, Functions and Number System",
+    "title": "Algebra, Functions and Number System — Short Notes",
+    "points": [
+      "Quadratic roots sum product and discriminant sign",
+      "Functions domain range, composition, inverse, graph shifts",
+      "Logarithm laws convert multiplication to addition",
+      "Progressions AP GP HP formulas and sum tricks",
+      "Remainders cyclicity powers and divisibility rules",
+      "Inequalities sign chart for rational expressions"
+    ],
+    "formulas": [
+      "log_a b = ln b / ln a; log xy = log x + log y",
+      "AP sum n/2(first+last); GP sum a(r^n-1)/(r-1)",
+      "Modulus |x-a| = distance on number line",
+      "AM >= GM >= HM for positive numbers"
+    ],
+    "traps": [
+      "Log argument positive and base positive not 1",
+      "Squaring inequality/equation can introduce extraneous roots",
+      "Integer solutions counting bounds and parity check"
+    ]
+  },
+  {
+    "id": "note-093",
+    "exam": "CAT",
+    "subject": "Quantitative Ability",
+    "topic": "Geometry and Mensuration",
+    "title": "Geometry and Mensuration — Short Notes",
+    "points": [
+      "Triangles similarity, Pythagoras, area ratios same height",
+      "Circles tangent, chord, angle in semicircle right angle",
+      "Coordinate geometry slope distance section formula",
+      "Mensuration surface area volume formulas solids",
+      "Polygon diagonals and interior angle sum",
+      "Trigonometry heights distances standard ratios"
+    ],
+    "formulas": [
+      "Circle area pi r^2 circumference 2 pi r",
+      "Sphere volume 4/3 pi r^3 surface 4 pi r^2",
+      "Cone volume 1/3 pi r^2 h; cylinder pi r^2 h",
+      "Diagonal cube sqrt3 a; cuboid sqrt(l^2+b^2+h^2)"
+    ],
+    "traps": [
+      "Units area square, volume cube conversion careful",
+      "Similar solids volume ratio cube linear ratio",
+      "Tangent length from external point equal both tangents"
+    ]
+  },
+  {
+    "id": "note-094",
+    "exam": "CAT",
+    "subject": "Data Interpretation and Logical Reasoning",
+    "topic": "DILR Sets and Caselets",
+    "title": "DILR Sets and Caselets — Short Notes",
+    "points": [
+      "Choose sets by familiarity and data clarity, not order",
+      "Tables charts caselet convert conditions into grid",
+      "Games tournaments points table wins losses draws logic",
+      "Arrangement scheduling constraints elimination grid",
+      "Maximisation minimisation bounds before exact construction",
+      "Leave tough set, return after easier sets"
+    ],
+    "formulas": [
+      "Points table total matches n(n-1)/2 round robin single",
+      "Venn diagram regions inclusion-exclusion count",
+      "Inclusion-exclusion |A union B| = |A|+|B|-|A cap B|",
+      "Grid possibilities multiply independent choices"
+    ],
+    "traps": [
+      "One wrong assumption cascades whole set, recheck conditions",
+      "Approximation DI options spacing guides precision",
+      "Time cap per set protect overall attempts"
+    ]
+  },
+  {
+    "id": "note-095",
+    "exam": "CAT",
+    "subject": "Verbal Ability and Reading Comprehension",
+    "topic": "VARC: RC, Para Summary and Odd Sentence",
+    "title": "VARC: RC, Para Summary and Odd Sentence — Short Notes",
+    "points": [
+      "RC main idea author purpose tone structure questions",
+      "Detail questions locate exact lines, paraphrase match",
+      "Inference must follow passage, avoid extreme options",
+      "Para summary captures central argument not examples",
+      "Odd sentence out breaks theme or flow link",
+      "Para jumbles connectors pronouns chronology order"
+    ],
+    "formulas": [
+      "Elimination: too broad, too narrow, opposite, out of scope",
+      "Transition words however contrast, thus conclusion, for example illustration",
+      "Summary option covering cause and implication preferred",
+      "Vocabulary context clues surrounding sentence"
+    ],
+    "traps": [
+      "Outside knowledge distractor in RC inference",
+      "First sentence para jumble no pronoun reference unresolved",
+      "Negative question NOT/EXCEPT mark carefully"
+    ]
+  },
+  {
+    "id": "note-096",
+    "exam": "CUET",
+    "subject": "English",
+    "topic": "Reading Comprehension and Grammar",
+    "title": "Reading Comprehension and Grammar — Short Notes",
+    "points": [
+      "Passage questions factual inference vocabulary based",
+      "Grammar tense agreement articles prepositions core",
+      "Synonym antonym context based in sentences",
+      "Sentence rearrangement logical flow connectors",
+      "Fill blanks collocation and tense consistency",
+      "Spelling and one-word substitution revise lists"
+    ],
+    "formulas": [
+      "Subject singular verb singular; plural subject plural verb",
+      "Past perfect earlier of two past actions",
+      "Comparative degree than; superlative the",
+      "Reported speech pronoun and tense shift"
+    ],
+    "traps": [
+      "An before vowel sound, not vowel letter always",
+      "Few negative, a few some positive",
+      "Since point time, for period duration"
+    ]
+  },
+  {
+    "id": "note-097",
+    "exam": "CUET",
+    "subject": "General Test",
+    "topic": "Reasoning, Quant and General Knowledge",
+    "title": "Reasoning, Quant and General Knowledge — Short Notes",
+    "points": [
+      "Series coding analogy pattern recognition speed",
+      "Percentage ratio average profit loss arithmetic base",
+      "Current affairs national international awards sports",
+      "Indian polity constitution articles institutions",
+      "Geography India rivers states capitals",
+      "Science everyday physics chemistry biology facts"
+    ],
+    "formulas": [
+      "Average total/count; percentage part/whole x100",
+      "Speed distance/time; work rate reciprocal",
+      "Opposite letter 27-position",
+      "Fundamental Rights Articles 12-35"
+    ],
+    "traps": [
+      "Static GK verify changed office holders dates",
+      "Approximation options close need exact calculation",
+      "Direction left right facing reference"
+    ]
+  },
+  {
+    "id": "note-098",
+    "exam": "CUET",
+    "subject": "Mathematics",
+    "topic": "Calculus, Algebra and Probability Basics",
+    "title": "Calculus, Algebra and Probability Basics — Short Notes",
+    "points": [
+      "Sets relations functions domain range types",
+      "Matrices determinant inverse system equations",
+      "Continuity differentiability derivative applications",
+      "Integration area under curve definite properties",
+      "Probability conditional Bayes random variables",
+      "Vectors 3D lines planes direction ratios"
+    ],
+    "formulas": [
+      "Derivative x^n = n x^(n-1); integral x^n = x^(n+1)/(n+1)+C",
+      "Determinant zero singular matrix no inverse",
+      "P(A|B)=P(A cap B)/P(B)",
+      "Distance point plane |ax0+by0+cz0+d|/sqrt(a^2+b^2+c^2)"
+    ],
+    "traps": [
+      "Inverse function domain range swap",
+      "Definite integral area sign below x-axis negative",
+      "Bayes denominator total probability all causes"
+    ]
+  },
+  {
+    "id": "note-099",
+    "exam": "NDA",
+    "subject": "Mathematics",
+    "topic": "Algebra, Trigonometry and Calculus",
+    "title": "Algebra, Trigonometry and Calculus — Short Notes",
+    "points": [
+      "Sets Venn diagram union intersection complement",
+      "Quadratic roots discriminant nature sign",
+      "Trigonometric identities standard angles heights distances",
+      "Matrices determinant properties inverse adjoint",
+      "Limits derivatives maxima minima applications",
+      "Probability combinations permutations events"
+    ],
+    "formulas": [
+      "sin^2+cos^2=1; tan=sin/cos; sec=1/cos",
+      "AP GP nth term sum formulas",
+      "Derivative product quotient chain rules",
+      "P(event)=favourable/total equally likely outcomes"
+    ],
+    "traps": [
+      "Trigonometric equation general solution period check",
+      "Matrix multiplication order matters AB not equal BA generally",
+      "Log domain positive argument"
+    ]
+  },
+  {
+    "id": "note-100",
+    "exam": "NDA",
+    "subject": "General Knowledge",
+    "topic": "Physics, Chemistry and Biology Basics",
+    "title": "Physics, Chemistry and Biology Basics — Short Notes",
+    "points": [
+      "Motion force energy gravitation basic laws",
+      "Light sound electricity magnetism everyday applications",
+      "Acids bases salts metals nonmetals reactions",
+      "Carbon compounds fuels soaps detergents",
+      "Cell tissues nutrition diseases human body systems",
+      "Environment pollution conservation resources"
+    ],
+    "formulas": [
+      "F=ma; work force x displacement cos theta",
+      "Ohm law V=IR; power VI",
+      "pH scale 0-14 acidic below 7 basic above 7",
+      "Photosynthesis CO2 water sunlight glucose oxygen"
+    ],
+    "traps": [
+      "SI units consistency in numericals",
+      "Oxidation loss electrons reduction gain",
+      "Vitamin deficiency disease matching"
+    ]
+  },
+  {
+    "id": "note-101",
+    "exam": "NDA",
+    "subject": "English",
+    "topic": "Grammar, Vocabulary and Comprehension",
+    "title": "Grammar, Vocabulary and Comprehension — Short Notes",
+    "points": [
+      "Parts of speech noun pronoun verb adjective adverb",
+      "Tense forms present past future perfect continuous",
+      "Subject verb agreement singular plural rules",
+      "Synonyms antonyms idioms phrases vocabulary",
+      "Spotting errors articles prepositions pronouns",
+      "Comprehension passage main idea detail inference"
+    ],
+    "formulas": [
+      "Present perfect has/have+V3; past perfect had+V3",
+      "Comparative than superlative the",
+      "Active passive be+V3 structure",
+      "Direct indirect speech tense backshift"
+    ],
+    "traps": [
+      "A/an sound based selection",
+      "Few a few little a little usage difference",
+      "Preposition fixed with verbs adjectives"
+    ]
+  }
+]

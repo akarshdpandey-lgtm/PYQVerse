@@ -1,0 +1,2846 @@
+[
+ {
+  "id": "fc-x001",
+  "exam": "GATE-EC",
+  "subject": "Networks",
+  "topic": "Nodal Analysis",
+  "title": "KCL at a node",
+  "front": "How is nodal analysis set up?",
+  "back": "Sum of currents leaving a node = 0 (KCL). For resistors, (Vnode-Vother)/R summed over branches = current sources entering."
+ },
+ {
+  "id": "fc-x002",
+  "exam": "GATE-EC",
+  "subject": "Networks",
+  "topic": "Superposition",
+  "title": "Superposition rule",
+  "front": "When can superposition be applied?",
+  "back": "Only in linear circuits: response = sum of responses to each independent source alone, others turned off (V short, I open). Power cannot be superposed."
+ },
+ {
+  "id": "fc-x003",
+  "exam": "GATE-EC",
+  "subject": "Networks",
+  "topic": "Star-Delta",
+  "title": "Star to delta",
+  "front": "Star resistances Ra,Rb,Rc to delta Rab?",
+  "back": "Rab = Ra+Rb+RaRb/Rc (cyclic). Delta to star: Ra = Rab*Rca/(Rab+Rbc+Rca)."
+ },
+ {
+  "id": "fc-x004",
+  "exam": "GATE-EC",
+  "subject": "Networks",
+  "topic": "AC Power",
+  "title": "Complex power",
+  "front": "Average and reactive power from phasors V,I (rms)?",
+  "back": "S = V I* = P + jQ. P = Vrms Irms cos(theta_v-theta_i), Q = Vrms Irms sin(theta_v-theta_i)."
+ },
+ {
+  "id": "fc-x005",
+  "exam": "GATE-EC",
+  "subject": "Signals and Systems",
+  "topic": "Convolution",
+  "title": "Convolution integral",
+  "front": "Output of LTI system with impulse response h(t)?",
+  "back": "y(t) = integral x(tau) h(t-tau) dtau. In frequency domain Y(jw)=X(jw)H(jw)."
+ },
+ {
+  "id": "fc-x006",
+  "exam": "GATE-EC",
+  "subject": "Signals and Systems",
+  "topic": "Sampling Theorem",
+  "title": "Nyquist rate",
+  "front": "Minimum sampling rate to recover bandlimited signal?",
+  "back": "fs > 2 fmax (Nyquist rate = 2 fmax). Below this, aliasing folds high frequencies into baseband."
+ },
+ {
+  "id": "fc-x007",
+  "exam": "GATE-EC",
+  "subject": "Signals and Systems",
+  "topic": "Laplace Transform",
+  "title": "ROC and causality",
+  "front": "ROC of right-sided signal e^(-at)u(t)?",
+  "back": "X(s)=1/(s+a), ROC Re(s) > -a. Causal stable system: ROC includes jw axis and is right of all poles."
+ },
+ {
+  "id": "fc-x008",
+  "exam": "GATE-EC",
+  "subject": "Signals and Systems",
+  "topic": "Z-Transform",
+  "title": "Z-transform pair",
+  "front": "Z-transform of a^n u[n]?",
+  "back": "X(z)=1/(1-a z^-1)=z/(z-a), ROC |z|>|a|. Stable iff ROC includes unit circle |z|=1."
+ },
+ {
+  "id": "fc-x009",
+  "exam": "GATE-EC",
+  "subject": "Signals and Systems",
+  "topic": "LTI Stability",
+  "title": "BIBO stability",
+  "front": "Condition for BIBO stability (continuous / discrete)?",
+  "back": "Integral |h(t)|dt < infinity; discrete: sum |h[n]| < infinity. Equivalently all poles in open LHP / inside unit circle for causal rational systems."
+ },
+ {
+  "id": "fc-x010",
+  "exam": "GATE-EC",
+  "subject": "Analog Circuits",
+  "topic": "Zener Diode",
+  "title": "Zener breakdown use",
+  "front": "How is a Zener diode used as voltage regulator?",
+  "back": "Operated in reverse breakdown; voltage stays approx Vz over wide current range. Series resistor limits current: Rs=(Vs-Vz)/Iz approx."
+ },
+ {
+  "id": "fc-x011",
+  "exam": "GATE-EC",
+  "subject": "Analog Circuits",
+  "topic": "BJT",
+  "title": "BJT current relations",
+  "front": "Relations among IC, IB, IE, beta, alpha?",
+  "back": "IC = beta IB, IE = IC+IB, alpha = IC/IE = beta/(beta+1). Active mode: EB forward, CB reverse."
+ },
+ {
+  "id": "fc-x012",
+  "exam": "GATE-EC",
+  "subject": "Analog Circuits",
+  "topic": "MOSFET Regions",
+  "title": "MOSFET cutoff, linear, saturation conditions",
+  "front": "Conditions for MOSFET operating regions (NMOS)?",
+  "back": "Cutoff: VGS<Vth. Linear/triode: VGS>Vth, VDS<VGS-Vth. Saturation: VGS>Vth, VDS>=VGS-Vth."
+ },
+ {
+  "id": "fc-x013",
+  "exam": "GATE-EC",
+  "subject": "Analog Circuits",
+  "topic": "Small Signal",
+  "title": "Transconductance gm",
+  "front": "gm for MOSFET and BJT?",
+  "back": "MOSFET: gm = mu Cox (W/L)(VGS-Vth) = 2ID/(VGS-Vth). BJT: gm = IC/VT. ro = 1/(lambda ID) (MOS), VA/IC (BJT)."
+ },
+ {
+  "id": "fc-x014",
+  "exam": "GATE-EC",
+  "subject": "Analog Circuits",
+  "topic": "Op-Amp",
+  "title": "Inverting amplifier",
+  "front": "Gain of inverting and non-inverting op-amp?",
+  "back": "Inverting: Av = -Rf/R1. Non-inverting: Av = 1+Rf/R1. Ideal op-amp in negative feedback: V+ = V-, input currents zero."
+ },
+ {
+  "id": "fc-x015",
+  "exam": "GATE-EC",
+  "subject": "Analog Circuits",
+  "topic": "Op-Amp Circuits",
+  "title": "Integrator and differentiator",
+  "front": "Output of op-amp integrator?",
+  "back": "vo(t) = -(1/RC) integral vi dt + vo(0). Differentiator: vo = -RC dvi/dt."
+ },
+ {
+  "id": "fc-x016",
+  "exam": "GATE-EC",
+  "subject": "Analog Circuits",
+  "topic": "Oscillators",
+  "title": "Barkhausen criterion",
+  "front": "Condition for sustained oscillation?",
+  "back": "Loop gain A beta = 1 in magnitude with total phase shift 0 or 360 degrees at oscillation frequency."
+ },
+ {
+  "id": "fc-x017",
+  "exam": "GATE-EC",
+  "subject": "Analog Circuits",
+  "topic": "Filters",
+  "title": "First-order low-pass",
+  "front": "Cutoff and roll-off of RC low-pass filter?",
+  "back": "fc = 1/(2 pi RC). Beyond fc magnitude falls at -20 dB/decade per pole; phase goes 0 to -90 degrees."
+ },
+ {
+  "id": "fc-x018",
+  "exam": "GATE-EC",
+  "subject": "Digital Circuits",
+  "topic": "Boolean Algebra",
+  "title": "De Morgan laws",
+  "front": "De Morgan theorems?",
+  "back": "NOT(A AND B) = (NOT A) OR (NOT B); NOT(A OR B) = (NOT A) AND (NOT B). Duality swaps AND/OR and 0/1."
+ },
+ {
+  "id": "fc-x019",
+  "exam": "GATE-EC",
+  "subject": "Digital Circuits",
+  "topic": "K-Map",
+  "title": "Karnaugh map grouping",
+  "front": "Rules for K-map simplification?",
+  "back": "Group 1,2,4,8... adjacent 1s (wrap-around allowed); each group eliminates one variable per doubling. Larger groups give simpler terms."
+ },
+ {
+  "id": "fc-x020",
+  "exam": "GATE-EC",
+  "subject": "Digital Circuits",
+  "topic": "Combinational Circuits",
+  "title": "Multiplexer",
+  "front": "How many select lines for n-to-1 MUX?",
+  "back": "log2(n) select lines. A 2^n-to-1 MUX with variables on selects can implement any n-variable function."
+ },
+ {
+  "id": "fc-x021",
+  "exam": "GATE-EC",
+  "subject": "Digital Circuits",
+  "topic": "Flip-Flops",
+  "title": "JK flip-flop",
+  "front": "JK flip-flop behaviour for J=K=1?",
+  "back": "Output toggles: Q(next)=NOT Q. J=0,K=1 resets; J=1,K=0 sets; J=K=0 holds. Characteristic: Q+ = J Q' + K' Q."
+ },
+ {
+  "id": "fc-x022",
+  "exam": "GATE-EC",
+  "subject": "Digital Circuits",
+  "topic": "Counters",
+  "title": "Mod-N counter",
+  "front": "Flip-flops needed for mod-N counter?",
+  "back": "n flip-flops give up to 2^n states; need 2^n >= N. Ripple counter max frequency limited by cumulative propagation delay."
+ },
+ {
+  "id": "fc-x023",
+  "exam": "GATE-EC",
+  "subject": "Digital Circuits",
+  "topic": "ADC",
+  "title": "ADC resolution",
+  "front": "Resolution of n-bit ADC with full scale VFS?",
+  "back": "LSB = VFS/2^n; quantisation error max = LSB/2. SNR approx 6.02n + 1.76 dB for ideal ADC."
+ },
+ {
+  "id": "fc-x024",
+  "exam": "GATE-EC",
+  "subject": "Electromagnetics",
+  "topic": "Maxwell Equations",
+  "title": "Maxwell equations (differential)",
+  "front": "Curl equations in differential form?",
+  "back": "curl E = -dB/dt; curl H = J + dD/dt; div D = rho_v; div B = 0."
+ },
+ {
+  "id": "fc-x025",
+  "exam": "GATE-EC",
+  "subject": "Electromagnetics",
+  "topic": "Boundary Conditions",
+  "title": "EM boundary conditions",
+  "front": "Tangential E and normal D at interface?",
+  "back": "Tangential E continuous; normal D jumps by surface charge: Dn1-Dn2 = rho_s. Tangential H jumps by surface current Js."
+ },
+ {
+  "id": "fc-x026",
+  "exam": "GATE-EC",
+  "subject": "Electromagnetics",
+  "topic": "Transmission Lines",
+  "title": "Reflection coefficient",
+  "front": "Load reflection coefficient and VSWR?",
+  "back": "Gamma = (ZL-Z0)/(ZL+Z0). VSWR = (1+|Gamma|)/(1-|Gamma|). Matched load ZL=Z0 gives Gamma=0, VSWR=1."
+ },
+ {
+  "id": "fc-x027",
+  "exam": "GATE-EC",
+  "subject": "Electromagnetics",
+  "topic": "Skin Depth",
+  "title": "Skin depth formula",
+  "front": "Skin depth in good conductor?",
+  "back": "delta = sqrt(2/(omega mu sigma)); current density decays e^(-z/delta). Higher frequency/conductivity gives smaller skin depth."
+ },
+ {
+  "id": "fc-x028",
+  "exam": "GATE-EC",
+  "subject": "Electromagnetics",
+  "topic": "Antennas",
+  "title": "Antenna gain",
+  "front": "Relation of gain, directivity, efficiency?",
+  "back": "G = eta * D, where eta is radiation efficiency. Isotropic radiator D=1 (0 dBi); half-wave dipole D=1.64 (2.15 dBi)."
+ },
+ {
+  "id": "fc-x029",
+  "exam": "GATE-EC",
+  "subject": "Communications",
+  "topic": "Amplitude Modulation",
+  "title": "AM bandwidth and power",
+  "front": "Bandwidth and total power of AM with index mu?",
+  "back": "BW = 2 fm. Pt = Pc(1+mu^2/2); sideband power fraction = (mu^2/2)/(1+mu^2/2). mu<=1 to avoid distortion."
+ },
+ {
+  "id": "fc-x030",
+  "exam": "GATE-EC",
+  "subject": "Communications",
+  "topic": "Frequency Modulation",
+  "title": "Carson rule",
+  "front": "FM bandwidth by Carson rule?",
+  "back": "BW approx 2(delta f + fm) = 2 fm(beta+1), beta = delta f/fm. FM SNR improves with beta (bandwidth-SNR tradeoff)."
+ },
+ {
+  "id": "fc-x031",
+  "exam": "GATE-EC",
+  "subject": "Communications",
+  "topic": "PCM",
+  "title": "PCM bit rate",
+  "front": "Bit rate of PCM with fs, n bits/sample?",
+  "back": "Rb = n fs bits/s; levels L=2^n. Quantisation SNR improves approx 6 dB per extra bit."
+ },
+ {
+  "id": "fc-x032",
+  "exam": "GATE-EC",
+  "subject": "Communications",
+  "topic": "Digital Modulation",
+  "title": "BPSK error probability",
+  "front": "Bit error probability of coherent BPSK in AWGN?",
+  "back": "Pb = Q(sqrt(2 Eb/N0)). Q(x) is tail probability of standard normal."
+ },
+ {
+  "id": "fc-x033",
+  "exam": "GATE-EC",
+  "subject": "Communications",
+  "topic": "Matched Filter",
+  "title": "Matched filter SNR",
+  "front": "Why is matched filter optimal for known pulse in AWGN?",
+  "back": "It maximises output SNR at sampling instant; impulse response is time-reversed conjugate of signal, h(t)=s(T-t). Max SNR=2E/N0."
+ },
+ {
+  "id": "fc-x034",
+  "exam": "GATE-EC",
+  "subject": "Communications",
+  "topic": "Information Theory",
+  "title": "Entropy",
+  "front": "Entropy of discrete source with probabilities pi?",
+  "back": "H = -sum pi log2 pi bits/symbol, max = log2 n for n equiprobable symbols."
+ },
+ {
+  "id": "fc-x035",
+  "exam": "GATE-EC",
+  "subject": "Control Systems",
+  "topic": "Transfer Function",
+  "title": "Poles, zeros, order",
+  "front": "What do poles determine?",
+  "back": "Poles determine stability and natural response modes e^(pt); zeros affect residues/weighting. Order = degree of denominator."
+ },
+ {
+  "id": "fc-x036",
+  "exam": "GATE-EC",
+  "subject": "Control Systems",
+  "topic": "Stability",
+  "title": "Routh-Hurwitz criterion",
+  "front": "How to test stability with Routh array?",
+  "back": "All first-column elements same sign (positive) for stability; sign changes = number of RHP poles."
+ },
+ {
+  "id": "fc-x037",
+  "exam": "GATE-EC",
+  "subject": "Control Systems",
+  "topic": "Root Locus",
+  "title": "Root locus asymptotes",
+  "front": "Asymptote angles and centroid?",
+  "back": "Angles = (2k+1)180/(P-Z) degrees; centroid sigma = (sum poles - sum zeros)/(P-Z). Locus starts at poles, ends at zeros/infinity."
+ },
+ {
+  "id": "fc-x038",
+  "exam": "GATE-EC",
+  "subject": "Control Systems",
+  "topic": "Time Response",
+  "title": "Damping and overshoot",
+  "front": "Peak overshoot vs damping ratio zeta (2nd order)?",
+  "back": "Mp = exp(-pi zeta/sqrt(1-zeta^2)) for 0<zeta<1. Settling time (2%) approx 4/(zeta omega_n)."
+ },
+ {
+  "id": "fc-x039",
+  "exam": "GATE-EC",
+  "subject": "Control Systems",
+  "topic": "State Space",
+  "title": "Controllability",
+  "front": "Kalman controllability condition?",
+  "back": "Controllability matrix [B AB A^2B ... A^(n-1)B] must have rank n. Observability: [C; CA; ...] rank n."
+ },
+ {
+  "id": "fc-x040",
+  "exam": "GATE-EC",
+  "subject": "Electronic Devices",
+  "topic": "Semiconductors",
+  "title": "Mass action law",
+  "front": "Intrinsic carrier concentration relation?",
+  "back": "np = ni^2 in thermal equilibrium. ni approx 1.5x10^10 /cm^3 for Si at 300 K; conductivity sigma = q(n mu_n + p mu_p)."
+ },
+ {
+  "id": "fc-x041",
+  "exam": "GATE-CS",
+  "subject": "Algorithms",
+  "topic": "Asymptotic Notation",
+  "title": "Big-O, Omega, Theta",
+  "front": "Meaning of O, Omega, Theta?",
+  "back": "f=O(g): f grows no faster than g (upper bound). f=Omega(g): lower bound. Theta: both bounds, tight growth."
+ },
+ {
+  "id": "fc-x042",
+  "exam": "GATE-CS",
+  "subject": "Algorithms",
+  "topic": "Counting Sort",
+  "title": "Counting sort complexity",
+  "front": "When is counting sort linear?",
+  "back": "For integer keys in range k, time O(n+k), space O(n+k); stable version exists. Beats n log n lower bound as non-comparison sort."
+ },
+ {
+  "id": "fc-x043",
+  "exam": "GATE-CS",
+  "subject": "Data Structures",
+  "topic": "Heaps",
+  "title": "Binary heap operations",
+  "front": "Insert and extract-max in binary heap?",
+  "back": "Both O(log n); build-heap is O(n). Heap property: parent >= children (max-heap); stored in array, children of i at 2i+1, 2i+2."
+ },
+ {
+  "id": "fc-x044",
+  "exam": "GATE-CS",
+  "subject": "Data Structures",
+  "topic": "Hashing",
+  "title": "Hash table load factor",
+  "front": "Expected search cost with chaining?",
+  "back": "Load factor alpha = n/m. Expected search O(1+alpha) with chaining and uniform hashing."
+ },
+ {
+  "id": "fc-x045",
+  "exam": "GATE-CS",
+  "subject": "Data Structures",
+  "topic": "BST",
+  "title": "BST search complexity",
+  "front": "Search cost in BST vs balanced BST?",
+  "back": "O(h) where h is height: O(log n) balanced, O(n) skewed. Inorder traversal gives sorted order."
+ },
+ {
+  "id": "fc-x046",
+  "exam": "GATE-CS",
+  "subject": "Algorithms",
+  "topic": "Graphs",
+  "title": "BFS and DFS",
+  "front": "Time complexity and data structures of BFS/DFS?",
+  "back": "Both O(V+E) with adjacency list. BFS uses queue (shortest path in unweighted graph); DFS uses stack/recursion."
+ },
+ {
+  "id": "fc-x047",
+  "exam": "GATE-CS",
+  "subject": "Algorithms",
+  "topic": "Shortest Paths",
+  "title": "Dijkstra algorithm",
+  "front": "When does Dijkstra work and its complexity?",
+  "back": "Non-negative edge weights only. With binary heap O((V+E) log V). Bellman-Ford handles negatives in O(VE), detects negative cycles."
+ },
+ {
+  "id": "fc-x048",
+  "exam": "GATE-CS",
+  "subject": "Algorithms",
+  "topic": "Dynamic Programming",
+  "title": "DP principle",
+  "front": "When does DP apply?",
+  "back": "Optimal substructure + overlapping subproblems. Memoisation (top-down) or tabulation (bottom-up) avoids recomputation."
+ },
+ {
+  "id": "fc-x049",
+  "exam": "GATE-CS",
+  "subject": "Algorithms",
+  "topic": "Greedy",
+  "title": "Activity selection",
+  "front": "Greedy choice for activity selection?",
+  "back": "Pick activity with earliest finish time compatible with previous; gives maximum cardinality set."
+ },
+ {
+  "id": "fc-x050",
+  "exam": "GATE-CS",
+  "subject": "Operating Systems",
+  "topic": "CPU Scheduling",
+  "title": "SRTF and RR",
+  "front": "Which scheduling minimises average waiting time?",
+  "back": "SJF/SRTF (preemptive SJF) is optimal for average waiting time. Round Robin quantum too large becomes FCFS; too small adds context-switch overhead."
+ },
+ {
+  "id": "fc-x051",
+  "exam": "GATE-CS",
+  "subject": "Operating Systems",
+  "topic": "Deadlock Detection",
+  "title": "Resource allocation graph cycle",
+  "front": "Cycle in resource allocation graph means?",
+  "back": "With single instance per resource, cycle implies deadlock. With multiple instances, cycle is necessary but not sufficient."
+ },
+ {
+  "id": "fc-x052",
+  "exam": "GATE-CS",
+  "subject": "Operating Systems",
+  "topic": "Paging",
+  "title": "Page fault and TLB",
+  "front": "Effective access time with TLB hit ratio h?",
+  "back": "EAT = h*(t_TLB + t_mem) + (1-h)*(t_TLB + 2 t_mem) ignoring page faults. Page table in memory adds one extra access without TLB."
+ },
+ {
+  "id": "fc-x053",
+  "exam": "GATE-CS",
+  "subject": "Operating Systems",
+  "topic": "Page Replacement",
+  "title": "Belady anomaly",
+  "front": "Which algorithm suffers Belady anomaly?",
+  "back": "FIFO: more frames can increase page faults. LRU and OPT are stack algorithms, anomaly-free; OPT is optimal but unrealisable."
+ },
+ {
+  "id": "fc-x054",
+  "exam": "GATE-CS",
+  "subject": "Operating Systems",
+  "topic": "Synchronisation",
+  "title": "Semaphore",
+  "front": "Wait/signal semantics?",
+  "back": "wait (P): decrement, block if negative. signal (V): increment, wake one waiter. Binary semaphore acts as mutex."
+ },
+ {
+  "id": "fc-x055",
+  "exam": "GATE-CS",
+  "subject": "DBMS",
+  "topic": "Functional Dependency",
+  "title": "Armstrong axioms",
+  "front": "Armstrong axioms for functional dependencies?",
+  "back": "Reflexivity: Y subset X => X->Y. Augmentation: X->Y => XZ->YZ. Transitivity: X->Y, Y->Z => X->Z. Sound and complete."
+ },
+ {
+  "id": "fc-x056",
+  "exam": "GATE-CS",
+  "subject": "DBMS",
+  "topic": "SQL",
+  "title": "SQL aggregation",
+  "front": "WHERE vs HAVING?",
+  "back": "WHERE filters rows before grouping; HAVING filters groups after GROUP BY. Aggregates cannot appear in WHERE."
+ },
+ {
+  "id": "fc-x057",
+  "exam": "GATE-CS",
+  "subject": "DBMS",
+  "topic": "Transactions",
+  "title": "ACID properties",
+  "front": "ACID stands for?",
+  "back": "Atomicity, Consistency, Isolation, Durability. Serialisability ensures concurrent schedule equivalent to some serial order."
+ },
+ {
+  "id": "fc-x058",
+  "exam": "GATE-CS",
+  "subject": "DBMS",
+  "topic": "Indexing",
+  "title": "B+ tree",
+  "front": "Why B+ trees for database indexing?",
+  "back": "High fanout keeps height low (few disk accesses); all data in leaves linked for range scans. Search O(log_m n)."
+ },
+ {
+  "id": "fc-x059",
+  "exam": "GATE-CS",
+  "subject": "Theory of Computation",
+  "topic": "Finite Automata",
+  "title": "DFA vs NFA",
+  "front": "DFA-NFA equivalence and state blowup?",
+  "back": "Equal power (regular languages). NFA to DFA subset construction: up to 2^n states."
+ },
+ {
+  "id": "fc-x060",
+  "exam": "GATE-CS",
+  "subject": "Theory of Computation",
+  "topic": "Regular Languages",
+  "title": "Pumping lemma",
+  "front": "Use of pumping lemma for regular languages?",
+  "back": "To prove non-regularity: for long enough string xyz, xy^i z must stay in language for all i>=0. Contrapositive gives proof."
+ },
+ {
+  "id": "fc-x061",
+  "exam": "GATE-CS",
+  "subject": "Theory of Computation",
+  "topic": "Context-Free Grammars",
+  "title": "CFG and PDA",
+  "front": "Languages recognised by PDA?",
+  "back": "Exactly context-free languages. Deterministic PDA recognises subset (DCFL); CFLs closed under union, concatenation, Kleene star, not intersection."
+ },
+ {
+  "id": "fc-x062",
+  "exam": "GATE-CS",
+  "subject": "Theory of Computation",
+  "topic": "Decidability",
+  "title": "Halting problem",
+  "front": "Is halting problem decidable?",
+  "back": "No, undecidable (Turing). Rice theorem: every non-trivial semantic property of programs is undecidable."
+ },
+ {
+  "id": "fc-x063",
+  "exam": "GATE-CS",
+  "subject": "Compiler Design",
+  "topic": "Phases",
+  "title": "Compiler phases order",
+  "front": "Order of compiler phases?",
+  "back": "Lexical analysis, syntax analysis, semantic analysis, intermediate code generation, optimisation, code generation; symbol table used throughout."
+ },
+ {
+  "id": "fc-x064",
+  "exam": "GATE-CS",
+  "subject": "Compiler Design",
+  "topic": "Parsing",
+  "title": "LL(1) and LR",
+  "front": "LL(1) parsing condition idea?",
+  "back": "Predictive parsing with 1 lookahead; grammar must have no left recursion and FIRST/FOLLOW sets must allow unique choice. LR parsers handle larger class, bottom-up."
+ },
+ {
+  "id": "fc-x065",
+  "exam": "GATE-CS",
+  "subject": "Computer Organisation",
+  "topic": "Cache",
+  "title": "Cache hit ratio and AMAT",
+  "front": "Average memory access time formula?",
+  "back": "AMAT = hit time + miss rate x miss penalty. Locality: temporal (reuse) and spatial (nearby) justify caching."
+ },
+ {
+  "id": "fc-x066",
+  "exam": "GATE-CS",
+  "subject": "Computer Organisation",
+  "topic": "Pipelining",
+  "title": "Pipeline speedup",
+  "front": "Ideal speedup of k-stage pipeline for n instructions?",
+  "back": "Time = (k+n-1) cycles vs nk unpipelined; speedup approaches k for large n. Hazards: structural, data, control."
+ },
+ {
+  "id": "fc-x067",
+  "exam": "GATE-CS",
+  "subject": "Computer Organisation",
+  "topic": "Number Systems",
+  "title": "Two's complement",
+  "front": "Range of n-bit two's complement?",
+  "back": "-2^(n-1) to 2^(n-1)-1. Negation: invert bits and add 1. Overflow when adding same-sign numbers gives opposite sign."
+ },
+ {
+  "id": "fc-x068",
+  "exam": "GATE-CS",
+  "subject": "Digital Logic",
+  "topic": "Boolean Algebra",
+  "title": "Canonical forms",
+  "front": "SOP and POS forms?",
+  "back": "SOP: sum of minterms where output=1. POS: product of maxterms where output=0. n variables give 2^n minterms."
+ },
+ {
+  "id": "fc-x069",
+  "exam": "GATE-CS",
+  "subject": "Computer Networks",
+  "topic": "OSI Model",
+  "title": "OSI layers",
+  "front": "OSI layers bottom to top?",
+  "back": "Physical, Data Link, Network, Transport, Session, Presentation, Application. TCP/IP merges top three into Application."
+ },
+ {
+  "id": "fc-x070",
+  "exam": "GATE-CS",
+  "subject": "Computer Networks",
+  "topic": "TCP",
+  "title": "TCP reliability",
+  "front": "How does TCP ensure reliability?",
+  "back": "Sequence numbers, acknowledgements, retransmission on timeout/duplicate ACKs, flow control (window), congestion control (slow start, AIMD)."
+ },
+ {
+  "id": "fc-x071",
+  "exam": "GATE-CS",
+  "subject": "Computer Networks",
+  "topic": "TCP vs UDP",
+  "title": "TCP vs UDP choice",
+  "front": "When choose UDP over TCP?",
+  "back": "UDP: connectionless, no retransmission/ordering, low overhead - DNS, streaming, VoIP. TCP: reliable ordered byte stream - web, email, file transfer."
+ },
+ {
+  "id": "fc-x072",
+  "exam": "GATE-CS",
+  "subject": "Computer Networks",
+  "topic": "Routing",
+  "title": "Distance vector vs link state",
+  "front": "RIP vs OSPF basis?",
+  "back": "RIP: distance vector, Bellman-Ford, hop count, count-to-infinity problem. OSPF: link state, Dijkstra, faster convergence."
+ },
+ {
+  "id": "fc-x073",
+  "exam": "GATE-CS",
+  "subject": "Computer Networks",
+  "topic": "DNS and HTTP",
+  "title": "DNS resolution",
+  "front": "What does DNS do and which port?",
+  "back": "Maps domain names to IP addresses; UDP/TCP port 53. HTTP port 80, HTTPS 443."
+ },
+ {
+  "id": "fc-x074",
+  "exam": "GATE-CS",
+  "subject": "Discrete Mathematics",
+  "topic": "Propositional Logic",
+  "title": "Implication equivalence",
+  "front": "p -> q equivalent forms?",
+  "back": "p->q is equivalent to (not p) OR q, and to contrapositive (not q)->(not p). Converse q->p is not equivalent."
+ },
+ {
+  "id": "fc-x075",
+  "exam": "GATE-CS",
+  "subject": "Discrete Mathematics",
+  "topic": "Combinatorics",
+  "title": "Permutations and combinations",
+  "front": "nPr and nCr formulas?",
+  "back": "nPr = n!/(n-r)!; nCr = n!/(r!(n-r)!). Stars and bars: solutions of x1+...+xk=n (xi>=0) = C(n+k-1,k-1)."
+ },
+ {
+  "id": "fc-x076",
+  "exam": "GATE-CS",
+  "subject": "Discrete Mathematics",
+  "topic": "Graph Theory",
+  "title": "Eulerian trail",
+  "front": "Condition for Eulerian circuit?",
+  "back": "Graph connected (ignoring isolated vertices) and every vertex even degree. Eulerian trail: exactly 0 or 2 odd-degree vertices."
+ },
+ {
+  "id": "fc-x077",
+  "exam": "GATE-CS",
+  "subject": "Probability",
+  "topic": "Bayes Theorem",
+  "title": "Bayes rule",
+  "front": "Bayes theorem formula?",
+  "back": "P(A|B) = P(B|A)P(A)/P(B). Total probability: P(B)=sum P(B|Ai)P(Ai) over partition Ai."
+ },
+ {
+  "id": "fc-x078",
+  "exam": "GATE-CS",
+  "subject": "Probability",
+  "topic": "Distributions",
+  "title": "Binomial distribution",
+  "front": "Mean and variance of Binomial(n,p)?",
+  "back": "Mean = np, variance = np(1-p). Poisson(lambda): mean=variance=lambda."
+ },
+ {
+  "id": "fc-x079",
+  "exam": "GATE-CS",
+  "subject": "Linear Algebra",
+  "topic": "Eigenvalues",
+  "title": "Eigenvalues and determinant",
+  "front": "Relations of eigenvalues to trace/determinant?",
+  "back": "Sum of eigenvalues = trace(A); product = determinant(A). Eigenvalues of triangular matrix are diagonal entries."
+ },
+ {
+  "id": "fc-x080",
+  "exam": "GATE-CS",
+  "subject": "Linear Algebra",
+  "topic": "Rank",
+  "title": "Rank-nullity theorem",
+  "front": "Rank-nullity statement?",
+  "back": "For m x n matrix A: rank(A) + nullity(A) = n. System Ax=b consistent iff rank(A)=rank([A|b])."
+ },
+ {
+  "id": "fc-x081",
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Kinematics",
+  "title": "Equations of motion",
+  "front": "Equations for uniformly accelerated motion?",
+  "back": "v=u+at; s=ut+(1/2)at^2; v^2=u^2+2as. Projectile range R=u^2 sin2theta/g, max height u^2 sin^2theta/(2g)."
+ },
+ {
+  "id": "fc-x082",
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Laws of Motion",
+  "title": "Friction",
+  "front": "Maximum static friction and kinetic friction?",
+  "back": "fs,max = mu_s N; fk = mu_k N, usually mu_k < mu_s. Friction opposes relative motion/sliding tendency."
+ },
+ {
+  "id": "fc-x083",
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Circular Motion",
+  "title": "Vertical circle condition",
+  "front": "Minimum speed at top of vertical circle (string)?",
+  "back": "v_top >= sqrt(gL) to keep string taut; speed at bottom then sqrt(5gL). For rigid rod, v_top can approach zero."
+ },
+ {
+  "id": "fc-x084",
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Rotational Motion",
+  "title": "Moment of inertia",
+  "front": "Moment of inertia of disc, ring, solid sphere?",
+  "back": "Disc (central axis) MR^2/2; ring MR^2; solid sphere 2MR^2/5; rod about centre ML^2/12. Torque tau = I alpha."
+ },
+ {
+  "id": "fc-x085",
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Gravitation",
+  "title": "Escape velocity",
+  "front": "Escape velocity from Earth surface?",
+  "back": "ve = sqrt(2gR) = sqrt(2GM/R) approx 11.2 km/s. Orbital velocity in low orbit sqrt(gR) approx 7.9 km/s."
+ },
+ {
+  "id": "fc-x086",
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Thermodynamics",
+  "title": "First law",
+  "front": "First law sign convention (physics)?",
+  "back": "Delta U = Q - W, W work done by system. Isothermal ideal gas: Delta U=0 so Q=W=nRT ln(V2/V1)."
+ },
+ {
+  "id": "fc-x087",
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Electrostatics",
+  "title": "Coulomb and field",
+  "front": "Electric field of point charge and Gauss law?",
+  "back": "E = kq/r^2 radial, k=1/(4 pi eps0). Gauss: flux = Q_enclosed/eps0."
+ },
+ {
+  "id": "fc-x088",
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Capacitance",
+  "title": "Capacitor energy",
+  "front": "Energy stored in capacitor?",
+  "back": "U = (1/2)CV^2 = Q^2/(2C). Series: 1/Ceq=sum 1/Ci; parallel: Ceq=sum Ci."
+ },
+ {
+  "id": "fc-x089",
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Current Electricity",
+  "title": "Kirchhoff laws",
+  "front": "KCL and KVL statements?",
+  "back": "KCL: sum currents at junction =0 (charge conservation). KVL: sum voltages around loop=0 (energy conservation)."
+ },
+ {
+  "id": "fc-x090",
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Magnetism",
+  "title": "Force on charge",
+  "front": "Lorentz force on moving charge?",
+  "back": "F = q(v x B); magnitude qvB sin theta. Radius of circular path r=mv/(qB)."
+ },
+ {
+  "id": "fc-x091",
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Electromagnetic Induction",
+  "title": "Faraday law",
+  "front": "Induced emf formula?",
+  "back": "emf = -dPhi/dt; minus sign is Lenz law (opposes change). Self inductance emf = -L dI/dt."
+ },
+ {
+  "id": "fc-x092",
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Optics",
+  "title": "Lens and mirror formula",
+  "front": "Lens formula and magnification?",
+  "back": "1/f = 1/v - 1/u (sign convention), m=v/u. Mirror: 1/f=1/v+1/u, m=-v/u. Power P=1/f(metres) dioptre."
+ },
+ {
+  "id": "fc-x093",
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Wave Optics",
+  "title": "YDSE fringe width",
+  "front": "Fringe width in Young's double slit?",
+  "back": "beta = lambda D/d. Path difference for bright fringe = n lambda; dark = (2n-1)lambda/2."
+ },
+ {
+  "id": "fc-x094",
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Modern Physics",
+  "title": "Photoelectric effect",
+  "front": "Einstein photoelectric equation?",
+  "back": "Kmax = h nu - phi, phi work function. Stopping potential eV0=Kmax; Kmax independent of intensity."
+ },
+ {
+  "id": "fc-x095",
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Semiconductors",
+  "title": "Logic gates and diode",
+  "front": "Forward bias of p-n junction?",
+  "back": "Forward bias (p positive) lowers barrier, current rises exponentially; reverse bias widens depletion region, small saturation current."
+ },
+ {
+  "id": "fc-x096",
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Mole Concept",
+  "title": "Moles and molarity",
+  "front": "Molarity and mole relations?",
+  "back": "Molarity = moles solute / litre solution. Moles = mass/molar mass = N/NA, NA=6.022x10^23."
+ },
+ {
+  "id": "fc-x097",
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Atomic Structure",
+  "title": "Bohr model",
+  "front": "Energy and radius of Bohr orbit (hydrogen-like)?",
+  "back": "En = -13.6 Z^2/n^2 eV; rn = 0.529 n^2/Z angstrom. Angular momentum mvr = nh/(2pi)."
+ },
+ {
+  "id": "fc-x098",
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Chemical Bonding",
+  "title": "Hybridisation",
+  "front": "Hybridisation of CH4, NH3, H2O, CO2?",
+  "back": "CH4 sp3 tetrahedral; NH3 sp3 pyramidal; H2O sp3 bent; CO2 sp linear. Lone pairs compress bond angle."
+ },
+ {
+  "id": "fc-x099",
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Thermodynamics",
+  "title": "Gibbs energy",
+  "front": "Spontaneity criterion?",
+  "back": "Delta G = Delta H - T Delta S; spontaneous if Delta G<0 at constant T,P. Delta G = -nFEcell = -RT ln K."
+ },
+ {
+  "id": "fc-x100",
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Equilibrium",
+  "title": "Le Chatelier",
+  "front": "Effect of pressure on gas equilibrium?",
+  "back": "Increasing pressure shifts equilibrium toward fewer gas moles. Catalyst speeds both directions, does not change K."
+ },
+ {
+  "id": "fc-x101",
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Electrochemistry",
+  "title": "Nernst equation",
+  "front": "Nernst equation at 298 K?",
+  "back": "E = E0 - (0.0591/n) log Q. Standard hydrogen electrode E0=0 V by definition."
+ },
+ {
+  "id": "fc-x102",
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Chemical Kinetics",
+  "title": "Rate law and order",
+  "front": "Half-life of first-order reaction?",
+  "back": "t1/2 = 0.693/k, independent of initial concentration. Rate = k[A]^x[B]^y; order = x+y from experiment, not stoichiometry."
+ },
+ {
+  "id": "fc-x103",
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Organic Chemistry",
+  "title": "IUPAC and isomerism",
+  "front": "Structural vs stereoisomerism?",
+  "back": "Structural: different connectivity (chain, position, functional). Stereoisomers: same connectivity, different space arrangement (geometrical, optical)."
+ },
+ {
+  "id": "fc-x104",
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Organic Chemistry",
+  "title": "SN1 vs SN2",
+  "front": "SN1 and SN2 key features?",
+  "back": "SN1: two steps, carbocation, racemisation, rate=k[RX], favoured by 3-degree halide. SN2: one step, inversion, rate=k[RX][Nu], favoured by methyl/1-degree."
+ },
+ {
+  "id": "fc-x105",
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Coordination Compounds",
+  "title": "Crystal field splitting",
+  "front": "Octahedral splitting and CFSE idea?",
+  "back": "d orbitals split into t2g (lower) and eg (higher), gap Delta_o. Strong field ligand: low spin pairing; weak field: high spin."
+ },
+ {
+  "id": "fc-x106",
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Quadratic Equations",
+  "title": "Roots relations",
+  "front": "Sum and product of roots of ax^2+bx+c=0?",
+  "back": "Sum = -b/a, product = c/a. Discriminant D=b^2-4ac: D>0 distinct real, D=0 equal, D<0 complex."
+ },
+ {
+  "id": "fc-x107",
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Sequences",
+  "title": "AP and GP sums",
+  "front": "Sum of n terms of AP and GP?",
+  "back": "AP: Sn=n/2[2a+(n-1)d]. GP: Sn=a(r^n-1)/(r-1), r not 1; infinite GP sum a/(1-r) for |r|<1."
+ },
+ {
+  "id": "fc-x108",
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "title": "Trig identities",
+  "front": "sin2A, cos2A formulas?",
+  "back": "sin2A=2 sinA cosA; cos2A=cos^2A-sin^2A=2cos^2A-1=1-2sin^2A; tan2A=2tanA/(1-tan^2A)."
+ },
+ {
+  "id": "fc-x109",
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry",
+  "title": "Circle and conic",
+  "front": "General circle equation and radius?",
+  "back": "x^2+y^2+2gx+2fy+c=0: centre (-g,-f), radius sqrt(g^2+f^2-c). Parabola y^2=4ax focus (a,0)."
+ },
+ {
+  "id": "fc-x110",
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Limits and Derivatives",
+  "title": "Standard limits",
+  "front": "lim x->0 sinx/x and (1+x)^(1/x)?",
+  "back": "sinx/x -> 1; (1+x)^(1/x) -> e; (e^x-1)/x -> 1; ln(1+x)/x -> 1 (x in radians)."
+ },
+ {
+  "id": "fc-x111",
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Definite Integration",
+  "title": "King property",
+  "front": "Integral property integral 0 to a f(x)dx?",
+  "back": "Equals integral 0 to a f(a-x)dx. Area under curve = integral y dx between limits."
+ },
+ {
+  "id": "fc-x112",
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Vectors",
+  "title": "Dot and cross product",
+  "front": "Dot and cross product magnitudes?",
+  "back": "a.b = |a||b|cos theta (scalar); |a x b| = |a||b|sin theta (area of parallelogram), direction by right-hand rule."
+ },
+ {
+  "id": "fc-x113",
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "title": "Conditional probability",
+  "front": "P(A|B) and independence?",
+  "back": "P(A|B)=P(A and B)/P(B). Independent iff P(A and B)=P(A)P(B)."
+ },
+ {
+  "id": "fc-x114",
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Matrices",
+  "title": "Inverse and determinant",
+  "front": "Inverse of matrix condition?",
+  "back": "A^-1 = adj(A)/|A|, exists iff |A| not 0. |AB|=|A||B|; (AB)^-1 = B^-1 A^-1."
+ },
+ {
+  "id": "fc-x115",
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Binomial Theorem",
+  "title": "General term",
+  "front": "General term in (x+a)^n expansion?",
+  "back": "T(r+1) = C(n,r) x^(n-r) a^r. Sum of binomial coefficients = 2^n."
+ },
+ {
+  "id": "fc-x116",
+  "exam": "NEET",
+  "subject": "Biology",
+  "topic": "Cell Membrane",
+  "title": "Fluid mosaic model",
+  "front": "Fluid mosaic model components?",
+  "back": "Phospholipid bilayer with embedded proteins, cholesterol, glycolipids/proteins; selectively permeable, proteins move laterally."
+ },
+ {
+  "id": "fc-x117",
+  "exam": "NEET",
+  "subject": "Biology",
+  "topic": "Cell Cycle",
+  "title": "Mitosis phases",
+  "front": "Order of mitosis phases?",
+  "back": "Prophase, metaphase (chromosomes at equator), anaphase (sister chromatids separate), telophase, then cytokinesis."
+ },
+ {
+  "id": "fc-x118",
+  "exam": "NEET",
+  "subject": "Biology",
+  "topic": "Genetics",
+  "title": "Mendel ratios",
+  "front": "Monohybrid F2 phenotypic and genotypic ratio?",
+  "back": "Phenotypic 3:1, genotypic 1:2:1. Dihybrid F2 phenotypic 9:3:3:1 (independent assortment)."
+ },
+ {
+  "id": "fc-x119",
+  "exam": "NEET",
+  "subject": "Biology",
+  "topic": "Molecular Biology",
+  "title": "Central dogma",
+  "front": "Central dogma flow?",
+  "back": "DNA -> (transcription) -> RNA -> (translation) -> Protein. Reverse transcription in retroviruses: RNA -> DNA."
+ },
+ {
+  "id": "fc-x120",
+  "exam": "NEET",
+  "subject": "Biology",
+  "topic": "Human Physiology",
+  "title": "Heart and circulation",
+  "front": "Pacemaker of heart and double circulation?",
+  "back": "SA node is pacemaker. Double circulation: pulmonary (heart-lungs) and systemic (heart-body); left ventricle wall thickest."
+ },
+ {
+  "id": "fc-x121",
+  "exam": "NEET",
+  "subject": "Biology",
+  "topic": "Human Physiology",
+  "title": "Nephron function",
+  "front": "Functional unit of kidney and filtration site?",
+  "back": "Nephron; ultrafiltration in glomerulus/Bowman capsule. ADH increases water reabsorption in collecting duct."
+ },
+ {
+  "id": "fc-x122",
+  "exam": "NEET",
+  "subject": "Biology",
+  "topic": "Human Physiology",
+  "title": "Respiration",
+  "front": "Site of gas exchange and breathing control?",
+  "back": "Alveoli for gas exchange (thin, moist, rich capillaries). Medulla oblongata controls breathing; CO2/H+ main stimulus."
+ },
+ {
+  "id": "fc-x123",
+  "exam": "NEET",
+  "subject": "Biology",
+  "topic": "Human Physiology",
+  "title": "Digestive enzymes",
+  "front": "Enzymes for starch, protein, fat digestion?",
+  "back": "Amylase: starch to maltose. Pepsin/trypsin: proteins to peptides. Lipase: fats to fatty acids + glycerol; bile emulsifies fat (no enzyme)."
+ },
+ {
+  "id": "fc-x124",
+  "exam": "NEET",
+  "subject": "Biology",
+  "topic": "Photorespiration",
+  "title": "C3 vs C4 plants",
+  "front": "Why C4 plants reduce photorespiration?",
+  "back": "C4 separates CO2 fixation (mesophyll, PEP carboxylase) from Calvin cycle (bundle sheath), concentrating CO2 around RuBisCO."
+ },
+ {
+  "id": "fc-x125",
+  "exam": "NEET",
+  "subject": "Biology",
+  "topic": "Seed Germination",
+  "title": "Gibberellin and aleurone layer",
+  "front": "Role of gibberellin in barley seed germination?",
+  "back": "Embryo releases gibberellin, aleurone layer secretes alpha-amylase, starch hydrolysed to sugars for growing embryo."
+ },
+ {
+  "id": "fc-x126",
+  "exam": "NEET",
+  "subject": "Biology",
+  "topic": "Ecology",
+  "title": "Ecosystem energy flow",
+  "front": "10 percent law?",
+  "back": "Only about 10% energy transfers to next trophic level; rest lost as heat/respiration. Energy flow unidirectional, nutrients cycle."
+ },
+ {
+  "id": "fc-x127",
+  "exam": "NEET",
+  "subject": "Biology",
+  "topic": "Evolution",
+  "title": "Natural selection",
+  "front": "Darwin theory core and Hardy-Weinberg?",
+  "back": "Variation + selection of fitter individuals. Hardy-Weinberg: p^2+2pq+q^2=1, allele frequencies constant without evolutionary forces."
+ },
+ {
+  "id": "fc-x128",
+  "exam": "NEET",
+  "subject": "Biology",
+  "topic": "Biotechnology",
+  "title": "PCR and restriction enzymes",
+  "front": "PCR steps and restriction endonuclease role?",
+  "back": "PCR: denaturation, annealing, extension (Taq polymerase). Restriction enzymes cut DNA at specific palindromic sequences."
+ },
+ {
+  "id": "fc-x129",
+  "exam": "NEET",
+  "subject": "Biology",
+  "topic": "Human Health",
+  "title": "Immunity types",
+  "front": "Active vs passive immunity?",
+  "back": "Active: own antibodies after infection/vaccine, long lasting. Passive: ready antibodies (e.g. antivenom, maternal IgG), immediate, short lived."
+ },
+ {
+  "id": "fc-x130",
+  "exam": "NEET",
+  "subject": "Biology",
+  "topic": "Reproduction",
+  "title": "Menstrual cycle hormones",
+  "front": "Hormone triggering ovulation?",
+  "back": "LH surge triggers ovulation around day 14. FSH matures follicle; progesterone from corpus luteum maintains endometrium."
+ },
+ {
+  "id": "fc-x131",
+  "exam": "NEET",
+  "subject": "Biology",
+  "topic": "Genetics",
+  "title": "Sex determination",
+  "front": "XX-XY and ZZ-ZW systems?",
+  "back": "Humans: XX female, XY male (father determines sex). Birds: ZZ male, ZW female (mother determines)."
+ },
+ {
+  "id": "fc-x132",
+  "exam": "NEET",
+  "subject": "Biology",
+  "topic": "Microbiology",
+  "title": "Viruses and bacteria",
+  "front": "Virus nature and bacterial cell wall?",
+  "back": "Viruses: obligate intracellular parasites, DNA or RNA + protein coat. Bacterial wall: peptidoglycan; Gram-positive thick, Gram-negative thin + outer membrane."
+ },
+ {
+  "id": "fc-x133",
+  "exam": "NEET",
+  "subject": "Chemistry",
+  "topic": "Organic Chemistry",
+  "title": "Functional groups",
+  "front": "Tests for aldehyde vs ketone?",
+  "back": "Tollens reagent oxidised by aldehydes (silver mirror), not ketones. Fehling test positive for aliphatic aldehydes."
+ },
+ {
+  "id": "fc-x134",
+  "exam": "NEET",
+  "subject": "Chemistry",
+  "topic": "Physical Chemistry",
+  "title": "pH scale",
+  "front": "pH definition and relation with pOH?",
+  "back": "pH = -log[H+]; pH+pOH=14 at 25 C. Neutral pH=7 at 25 C."
+ },
+ {
+  "id": "fc-x135",
+  "exam": "NEET",
+  "subject": "Chemistry",
+  "topic": "Inorganic Chemistry",
+  "title": "Oxidation states of transition metals",
+  "front": "Why transition metals show variable oxidation states?",
+  "back": "(n-1)d and ns electrons have similar energy, both can participate in bonding. Zn (+2 only, d10) is not typical transition metal behaviour."
+ },
+ {
+  "id": "fc-x136",
+  "exam": "NEET",
+  "subject": "Chemistry",
+  "topic": "Chemical Bonding",
+  "title": "VSEPR shapes",
+  "front": "Shapes of NH3, H2O, BF3, CH4?",
+  "back": "CH4 tetrahedral 109.5 deg; NH3 pyramidal 107 deg; H2O bent 104.5 deg; BF3 trigonal planar 120 deg."
+ },
+ {
+  "id": "fc-x137",
+  "exam": "NEET",
+  "subject": "Physics",
+  "topic": "Units and Measurement",
+  "title": "Dimensional formula",
+  "front": "Dimensions of force, energy, power?",
+  "back": "Force [MLT^-2]; energy/work [ML^2T^-2]; power [ML^2T^-3]; pressure [ML^-1T^-2]."
+ },
+ {
+  "id": "fc-x138",
+  "exam": "NEET",
+  "subject": "Physics",
+  "topic": "Mechanics",
+  "title": "Centripetal force",
+  "front": "Centripetal acceleration formula?",
+  "back": "a_c = v^2/r = omega^2 r, toward centre. Required force F=mv^2/r provided by tension/friction/gravity etc."
+ },
+ {
+  "id": "fc-x139",
+  "exam": "NEET",
+  "subject": "Physics",
+  "topic": "Thermodynamics",
+  "title": "Carnot efficiency",
+  "front": "Efficiency of Carnot engine?",
+  "back": "eta = 1 - T_cold/T_hot (kelvin). No engine between same reservoirs can exceed Carnot efficiency."
+ },
+ {
+  "id": "fc-x140",
+  "exam": "NEET",
+  "subject": "Physics",
+  "topic": "Optics",
+  "title": "Total internal reflection",
+  "front": "Condition for TIR?",
+  "back": "Light goes denser to rarer medium and incidence angle > critical angle, sin C = n_rarer/n_denser."
+ },
+ {
+  "id": "fc-x141",
+  "exam": "NEET",
+  "subject": "Physics",
+  "topic": "Electricity",
+  "title": "Ohm law and resistivity",
+  "front": "Resistance dependence on dimensions/temperature?",
+  "back": "R = rho L/A. For metals resistivity increases with temperature; semiconductors decreases."
+ },
+ {
+  "id": "fc-x142",
+  "exam": "NEET",
+  "subject": "Physics",
+  "topic": "Magnetism",
+  "title": "Magnetic field of wire",
+  "front": "Field due to long straight wire and solenoid?",
+  "back": "Wire: B = mu0 I/(2 pi r). Solenoid inside: B = mu0 n I (n turns per metre)."
+ },
+ {
+  "id": "fc-x143",
+  "exam": "NEET",
+  "subject": "Physics",
+  "topic": "Modern Physics",
+  "title": "de Broglie wavelength",
+  "front": "de Broglie wavelength of particle?",
+  "back": "lambda = h/(mv) = h/p. For electron accelerated through V: lambda approx 12.27/sqrt(V) angstrom."
+ },
+ {
+  "id": "fc-x144",
+  "exam": "NEET",
+  "subject": "Biology",
+  "topic": "Anatomy",
+  "title": "Skeletal system",
+  "front": "Total bones and longest bone in adult human?",
+  "back": "206 bones in adult human. Femur is longest and strongest bone."
+ },
+ {
+  "id": "fc-x145",
+  "exam": "NEET",
+  "subject": "Biology",
+  "topic": "Plant Anatomy",
+  "title": "Xylem and phloem",
+  "front": "Functions of xylem and phloem?",
+  "back": "Xylem: water/minerals upward (tracheids, vessels dead). Phloem: food translocation (sieve tubes living, companion cells)."
+ },
+ {
+  "id": "fc-x146",
+  "exam": "NEET",
+  "subject": "Biology",
+  "topic": "Animal Kingdom",
+  "title": "Phylum examples",
+  "front": "Cnidaria, Platyhelminthes, Annelida examples?",
+  "back": "Cnidaria: Hydra, jellyfish (cnidoblasts). Platyhelminthes: flatworms, Taenia. Annelida: earthworm, leech (segmented)."
+ },
+ {
+  "id": "fc-x147",
+  "exam": "NEET",
+  "subject": "Chemistry",
+  "topic": "Solutions",
+  "title": "Colligative properties",
+  "front": "Elevation of boiling point formula?",
+  "back": "Delta Tb = Kb m; Delta Tf = Kf m (m molality). Osmotic pressure pi = CRT."
+ },
+ {
+  "id": "fc-x148",
+  "exam": "NEET",
+  "subject": "Chemistry",
+  "topic": "Redox",
+  "title": "Oxidation number",
+  "front": "Oxidation number rules quick check?",
+  "back": "O usually -2 (peroxide -1), H +1 (metal hydride -1), sum equals charge of species. Oxidation = increase in oxidation number."
+ },
+ {
+  "id": "fc-x149",
+  "exam": "NEET",
+  "subject": "Physics",
+  "topic": "Waves",
+  "title": "Sound intensity and beats",
+  "front": "Beat frequency formula?",
+  "back": "Beat frequency = |f1-f2|. Sound speed in air approx 332 m/s at 0 C, increases with temperature."
+ },
+ {
+  "id": "fc-x150",
+  "exam": "NEET",
+  "subject": "Biology",
+  "topic": "Biomolecules",
+  "title": "Proteins and enzymes",
+  "front": "Enzyme nature and lock-key model?",
+  "back": "Most enzymes are proteins, lower activation energy, specific to substrate, sensitive to pH/temperature; denatured by heat."
+ },
+ {
+  "id": "fc-x151",
+  "exam": "GATE-ME",
+  "subject": "Thermodynamics",
+  "topic": "Laws",
+  "title": "Carnot and Otto efficiency",
+  "front": "Otto cycle efficiency formula?",
+  "back": "eta_Otto = 1 - 1/r^(gamma-1), r compression ratio. Diesel eta depends also on cut-off ratio."
+ },
+ {
+  "id": "fc-x152",
+  "exam": "GATE-ME",
+  "subject": "Thermodynamics",
+  "topic": "Entropy",
+  "title": "Entropy change",
+  "front": "Entropy change for reversible process?",
+  "back": "dS = dQ_rev/T. For isolated system Delta S >= 0; equality only reversible."
+ },
+ {
+  "id": "fc-x153",
+  "exam": "GATE-ME",
+  "subject": "Fluid Mechanics",
+  "topic": "Bernoulli",
+  "title": "Bernoulli equation",
+  "front": "Bernoulli equation terms?",
+  "back": "p/rho g + v^2/(2g) + z = constant along streamline (steady, incompressible, inviscid)."
+ },
+ {
+  "id": "fc-x154",
+  "exam": "GATE-ME",
+  "subject": "Fluid Mechanics",
+  "topic": "Reynolds Number",
+  "title": "Flow regime",
+  "front": "Reynolds number and pipe flow regimes?",
+  "back": "Re = rho V D/mu. Pipe: laminar Re<2000 (approx), turbulent Re>4000."
+ },
+ {
+  "id": "fc-x155",
+  "exam": "GATE-ME",
+  "subject": "Strength of Materials",
+  "topic": "Stress-Strain",
+  "title": "Hooke law and Poisson",
+  "front": "Young modulus and Poisson ratio?",
+  "back": "sigma = E epsilon (elastic). Poisson nu = -lateral strain/axial strain. G = E/(2(1+nu))."
+ },
+ {
+  "id": "fc-x156",
+  "exam": "GATE-ME",
+  "subject": "Strength of Materials",
+  "topic": "Bending",
+  "title": "Bending stress",
+  "front": "Flexure formula?",
+  "back": "sigma = My/I, max at outer fibre. Section modulus Z=I/y_max, M=sigma Z."
+ },
+ {
+  "id": "fc-x157",
+  "exam": "GATE-ME",
+  "subject": "Strength of Materials",
+  "topic": "Torsion",
+  "title": "Torsion formula",
+  "front": "Angle of twist of shaft?",
+  "back": "tau = Tr/J; theta = TL/(GJ). Solid shaft J = pi d^4/32."
+ },
+ {
+  "id": "fc-x158",
+  "exam": "GATE-ME",
+  "subject": "Theory of Machines",
+  "topic": "Gears",
+  "title": "Gear ratio",
+  "front": "Velocity ratio of gear pair?",
+  "back": "N1/N2 = T2/T1 (teeth inverse to speed). Module m = pitch diameter/teeth."
+ },
+ {
+  "id": "fc-x159",
+  "exam": "GATE-ME",
+  "subject": "Theory of Machines",
+  "topic": "Vibrations",
+  "title": "Natural frequency",
+  "front": "Natural frequency of spring-mass system?",
+  "back": "omega_n = sqrt(k/m) rad/s; f_n = omega_n/(2pi). Damping ratio zeta = c/(2 sqrt(km))."
+ },
+ {
+  "id": "fc-x160",
+  "exam": "GATE-ME",
+  "subject": "Heat Transfer",
+  "topic": "Conduction",
+  "title": "Fourier law",
+  "front": "Fourier law of conduction?",
+  "back": "Q = -kA dT/dx. Thermal resistance of slab = L/(kA)."
+ },
+ {
+  "id": "fc-x161",
+  "exam": "GATE-ME",
+  "subject": "Heat Transfer",
+  "topic": "Convection",
+  "title": "Newton cooling",
+  "front": "Convective heat transfer formula?",
+  "back": "Q = hA(Ts-T_inf). Nusselt Nu = hL/k compares convection to conduction."
+ },
+ {
+  "id": "fc-x162",
+  "exam": "GATE-ME",
+  "subject": "Manufacturing",
+  "topic": "Machining",
+  "title": "Tool life",
+  "front": "Taylor tool life equation?",
+  "back": "V T^n = C, V cutting speed, T tool life. Higher speed sharply reduces life."
+ },
+ {
+  "id": "fc-x163",
+  "exam": "GATE-ME",
+  "subject": "IC Engines",
+  "topic": "Cycles",
+  "title": "SI vs CI engine",
+  "front": "Petrol vs diesel engine basics?",
+  "back": "SI (petrol): spark ignition, Otto cycle, lower compression ratio. CI (diesel): compression ignition, higher ratio, better efficiency."
+ },
+ {
+  "id": "fc-x164",
+  "exam": "GATE-ME",
+  "subject": "Engineering Mechanics",
+  "topic": "Friction",
+  "title": "Angle of friction",
+  "front": "Relation mu and friction angle phi?",
+  "back": "mu = tan phi. Self-locking when load angle less than friction angle."
+ },
+ {
+  "id": "fc-x165",
+  "exam": "GATE-ME",
+  "subject": "Materials Science",
+  "topic": "Iron-Carbon",
+  "title": "Eutectoid point",
+  "front": "Eutectoid composition/temperature of steel?",
+  "back": "0.76% C approx at 727 C, austenite transforms to pearlite (ferrite+cementite)."
+ },
+ {
+  "id": "fc-x166",
+  "exam": "GATE-EE",
+  "subject": "Electric Circuits",
+  "topic": "Three Phase",
+  "title": "Star-delta power",
+  "front": "Three-phase power formula?",
+  "back": "P = sqrt(3) VL IL cos phi. Star: VL=sqrt(3)Vph, IL=Iph. Delta: VL=Vph, IL=sqrt(3)Iph."
+ },
+ {
+  "id": "fc-x167",
+  "exam": "GATE-EE",
+  "subject": "Electrical Machines",
+  "topic": "Transformer",
+  "title": "EMF equation",
+  "front": "Transformer EMF equation?",
+  "back": "E = 4.44 f N Phi_m. Turns ratio V1/V2 approx N1/N2; efficiency max when iron loss = copper loss."
+ },
+ {
+  "id": "fc-x168",
+  "exam": "GATE-EE",
+  "subject": "Electrical Machines",
+  "topic": "DC Machines",
+  "title": "DC motor EMF",
+  "front": "Back EMF of DC motor?",
+  "back": "Eb = (P Phi N Z)/(60 A). Speed proportional to Eb/Phi; torque proportional to Phi Ia."
+ },
+ {
+  "id": "fc-x169",
+  "exam": "GATE-EE",
+  "subject": "Electrical Machines",
+  "topic": "Induction Motor",
+  "title": "Slip",
+  "front": "Slip definition and rotor frequency?",
+  "back": "s = (Ns-Nr)/Ns; Ns=120f/P rpm. Rotor frequency fr = s f."
+ },
+ {
+  "id": "fc-x170",
+  "exam": "GATE-EE",
+  "subject": "Electrical Machines",
+  "topic": "Synchronous Machine",
+  "title": "Synchronous speed",
+  "front": "Synchronous speed formula?",
+  "back": "Ns = 120f/P rpm. Alternator EMF E=4.44 Kf f N Phi (Kf form factor etc.)."
+ },
+ {
+  "id": "fc-x171",
+  "exam": "GATE-EE",
+  "subject": "Power Systems",
+  "topic": "Per Unit",
+  "title": "Per-unit system",
+  "front": "Base impedance formula?",
+  "back": "Z_base = (kV_base)^2 / MVA_base (3-phase). pu value = actual/base."
+ },
+ {
+  "id": "fc-x172",
+  "exam": "GATE-EE",
+  "subject": "Power Systems",
+  "topic": "Fault Analysis",
+  "title": "Symmetrical fault",
+  "front": "Short-circuit MVA idea?",
+  "back": "Fault current If = Vth/Zth at fault point; fault MVA = sqrt(3) VL If (3-phase)."
+ },
+ {
+  "id": "fc-x173",
+  "exam": "GATE-EE",
+  "subject": "Power Systems",
+  "topic": "Transmission",
+  "title": "Ferranti effect",
+  "front": "Ferranti effect cause?",
+  "back": "Receiving-end voltage exceeds sending-end on lightly loaded long line due to line capacitance charging current."
+ },
+ {
+  "id": "fc-x174",
+  "exam": "GATE-EE",
+  "subject": "Power Electronics",
+  "topic": "Rectifiers",
+  "title": "Single-phase full-wave",
+  "front": "Average output of full-wave rectifier?",
+  "back": "Vdc = 2Vm/pi (uncontrolled, resistive). Half-wave: Vm/pi. Ripple frequency double supply for full-wave."
+ },
+ {
+  "id": "fc-x175",
+  "exam": "GATE-EE",
+  "subject": "Power Electronics",
+  "topic": "Converters",
+  "title": "Buck converter",
+  "front": "Buck converter output voltage?",
+  "back": "Vo = D Vs (ideal CCM), D duty ratio 0-1. Boost: Vo = Vs/(1-D)."
+ },
+ {
+  "id": "fc-x176",
+  "exam": "GATE-EE",
+  "subject": "Control Systems",
+  "topic": "Steady State Error",
+  "title": "Error constants",
+  "front": "Kp, Kv, Ka meaning?",
+  "back": "Position, velocity, acceleration error constants from lim s->0 G(s), sG(s), s^2G(s). ess step=1/(1+Kp)."
+ },
+ {
+  "id": "fc-x177",
+  "exam": "GATE-EE",
+  "subject": "Signals",
+  "topic": "Fourier Series",
+  "title": "Parseval",
+  "front": "Parseval theorem idea?",
+  "back": "Average power in time = sum of harmonic powers in frequency domain."
+ },
+ {
+  "id": "fc-x178",
+  "exam": "GATE-EE",
+  "subject": "Measurements",
+  "topic": "Instruments",
+  "title": "PMMC meter",
+  "front": "PMMC meter measures?",
+  "back": "DC only (average value), linear scale, torque proportional to current. Moving iron measures RMS AC/DC."
+ },
+ {
+  "id": "fc-x179",
+  "exam": "GATE-EE",
+  "subject": "Electromagnetics",
+  "topic": "Inductance",
+  "title": "Energy in inductor",
+  "front": "Energy stored in inductor/capacitor?",
+  "back": "Inductor (1/2)L I^2; capacitor (1/2)C V^2."
+ },
+ {
+  "id": "fc-x180",
+  "exam": "GATE-EE",
+  "subject": "Analog",
+  "topic": "Feedback",
+  "title": "Feedback gain",
+  "front": "Closed-loop gain with feedback beta?",
+  "back": "Af = A/(1+A beta) for negative feedback. Gain stabilised, bandwidth increased, distortion reduced."
+ },
+ {
+  "id": "fc-x181",
+  "exam": "GATE-CE",
+  "subject": "Structural Analysis",
+  "topic": "Beams",
+  "title": "Simply supported beam",
+  "front": "Max bending moment, central point load?",
+  "back": "Mmax = PL/4 at centre; reactions P/2 each. UDL w: Mmax = wL^2/8."
+ },
+ {
+  "id": "fc-x182",
+  "exam": "GATE-CE",
+  "subject": "Strength of Materials",
+  "topic": "Columns",
+  "title": "Euler buckling",
+  "front": "Euler critical load formula?",
+  "back": "Pcr = pi^2 EI / Le^2. Effective length: pinned-pinned L, fixed-free 2L, fixed-fixed L/2."
+ },
+ {
+  "id": "fc-x183",
+  "exam": "GATE-CE",
+  "subject": "Geotechnical",
+  "topic": "Soil Properties",
+  "title": "Void ratio and porosity",
+  "front": "Relation e and n?",
+  "back": "e = Vv/Vs; n = Vv/V; n = e/(1+e), e = n/(1-n). Degree saturation S = Vw/Vv."
+ },
+ {
+  "id": "fc-x184",
+  "exam": "GATE-CE",
+  "subject": "Geotechnical",
+  "topic": "Permeability",
+  "title": "Darcy law",
+  "front": "Darcy law formula?",
+  "back": "v = k i, discharge Q = k i A, i hydraulic gradient = head loss/length."
+ },
+ {
+  "id": "fc-x185",
+  "exam": "GATE-CE",
+  "subject": "Geotechnical",
+  "topic": "Consolidation",
+  "title": "Terzaghi consolidation",
+  "front": "Time factor Tv relation?",
+  "back": "Tv = Cv t / Hd^2. Settlement time proportional to square of drainage path."
+ },
+ {
+  "id": "fc-x186",
+  "exam": "GATE-CE",
+  "subject": "Fluid Mechanics",
+  "topic": "Open Channel",
+  "title": "Manning equation",
+  "front": "Manning velocity formula?",
+  "back": "V = (1/n) R^(2/3) S^(1/2), R hydraulic radius = A/P."
+ },
+ {
+  "id": "fc-x187",
+  "exam": "GATE-CE",
+  "subject": "Hydrology",
+  "topic": "Rainfall Runoff",
+  "title": "Rational formula",
+  "front": "Peak runoff by rational method?",
+  "back": "Qp = C I A / 360 (Q m3/s, I mm/h, A hectares) approx; C runoff coefficient."
+ },
+ {
+  "id": "fc-x188",
+  "exam": "GATE-CE",
+  "subject": "Concrete",
+  "topic": "RCC Design",
+  "title": "Neutral axis",
+  "front": "Limit state balanced section idea?",
+  "back": "Balanced: steel yields and concrete crushes (0.0035 strain) simultaneously. Under-reinforced preferred: ductile failure."
+ },
+ {
+  "id": "fc-x189",
+  "exam": "GATE-CE",
+  "subject": "Concrete",
+  "topic": "Mix Design",
+  "title": "Water-cement ratio",
+  "front": "Effect of w/c ratio on strength?",
+  "back": "Lower w/c gives higher strength/durability but lower workability (Abrams law)."
+ },
+ {
+  "id": "fc-x190",
+  "exam": "GATE-CE",
+  "subject": "Surveying",
+  "topic": "Levelling",
+  "title": "Height of instrument",
+  "front": "HI method formula?",
+  "back": "HI = RL of benchmark + back sight. RL of point = HI - fore/intermediate sight."
+ },
+ {
+  "id": "fc-x191",
+  "exam": "GATE-CE",
+  "subject": "Transportation",
+  "topic": "Highway Design",
+  "title": "Stopping sight distance",
+  "front": "SSD components?",
+  "back": "SSD = reaction distance (0.278 V t, V km/h) + braking distance V^2/(254 f) approx."
+ },
+ {
+  "id": "fc-x192",
+  "exam": "GATE-CE",
+  "subject": "Environmental",
+  "topic": "Water Treatment",
+  "title": "BOD and COD",
+  "front": "BOD vs COD meaning?",
+  "back": "BOD: oxygen demand by microbes (5-day, 20 C). COD: chemical oxidation, usually COD > BOD."
+ },
+ {
+  "id": "fc-x193",
+  "exam": "GATE-CE",
+  "subject": "Steel Structures",
+  "topic": "Connections",
+  "title": "Bolted connection",
+  "front": "Shear strength idea of bolt?",
+  "back": "Design shear strength proportional to bolt area and ultimate strength; bearing and tear-out also checked."
+ },
+ {
+  "id": "fc-x194",
+  "exam": "GATE-CE",
+  "subject": "Engineering Mechanics",
+  "topic": "Trusses",
+  "title": "Determinacy",
+  "front": "Condition for simple truss determinacy?",
+  "back": "m + r = 2j for determinate (m members, r reactions, j joints), plus stability arrangement."
+ },
+ {
+  "id": "fc-x195",
+  "exam": "GATE-CE",
+  "subject": "Construction Materials",
+  "topic": "Cement",
+  "title": "Cement tests",
+  "front": "Initial/final setting time of OPC?",
+  "back": "Initial setting time min 30 min; final max 600 min (10 h) for ordinary Portland cement."
+ },
+ {
+  "id": "fc-x196",
+  "exam": "GATE-DA",
+  "subject": "Statistics",
+  "topic": "Probability",
+  "title": "Conditional probability",
+  "front": "Bayes theorem in ML context?",
+  "back": "P(class|data) proportional to P(data|class) P(class); denominator is evidence."
+ },
+ {
+  "id": "fc-x197",
+  "exam": "GATE-DA",
+  "subject": "Statistics",
+  "topic": "Distributions",
+  "title": "Normal distribution",
+  "front": "68-95-99.7 rule?",
+  "back": "About 68% within 1 sigma, 95% within 2 sigma, 99.7% within 3 sigma of mean for normal distribution."
+ },
+ {
+  "id": "fc-x198",
+  "exam": "GATE-DA",
+  "subject": "Statistics",
+  "topic": "Estimation",
+  "title": "MLE",
+  "front": "Maximum likelihood idea?",
+  "back": "Choose parameters maximising likelihood L(theta)=product P(xi|theta), equivalently log-likelihood."
+ },
+ {
+  "id": "fc-x199",
+  "exam": "GATE-DA",
+  "subject": "Linear Algebra",
+  "topic": "SVD",
+  "title": "Singular value decomposition",
+  "front": "SVD form and use?",
+  "back": "A = U Sigma V^T; singular values sqrt(eigenvalues of A^T A). Used in PCA, compression, pseudoinverse."
+ },
+ {
+  "id": "fc-x200",
+  "exam": "GATE-DA",
+  "subject": "Machine Learning",
+  "topic": "Regression",
+  "title": "Linear regression loss",
+  "front": "Least squares solution?",
+  "back": "Minimise sum (y - Xw)^2; normal equation w = (X^T X)^-1 X^T y if invertible."
+ },
+ {
+  "id": "fc-x201",
+  "exam": "GATE-DA",
+  "subject": "Machine Learning",
+  "topic": "Classification",
+  "title": "Logistic regression",
+  "front": "Logistic (sigmoid) function?",
+  "back": "p = 1/(1+e^-z), z=w.x+b. Trained by cross-entropy loss, decision boundary linear."
+ },
+ {
+  "id": "fc-x202",
+  "exam": "GATE-DA",
+  "subject": "Machine Learning",
+  "topic": "Bias-Variance",
+  "title": "Bias-variance tradeoff",
+  "front": "Decomposition of expected error?",
+  "back": "Error = bias^2 + variance + irreducible noise. Regularisation trades higher bias for lower variance."
+ },
+ {
+  "id": "fc-x203",
+  "exam": "GATE-DA",
+  "subject": "Machine Learning",
+  "topic": "Decision Trees",
+  "title": "Entropy and Gini",
+  "front": "Split criterion in decision tree?",
+  "back": "Choose split maximising information gain (entropy reduction) or minimising Gini impurity 1-sum pi^2."
+ },
+ {
+  "id": "fc-x204",
+  "exam": "GATE-DA",
+  "subject": "Machine Learning",
+  "topic": "Clustering",
+  "title": "K-means",
+  "front": "K-means objective and steps?",
+  "back": "Minimise within-cluster sum squared distances; alternate assign to nearest centroid and recompute centroids."
+ },
+ {
+  "id": "fc-x205",
+  "exam": "GATE-DA",
+  "subject": "Machine Learning",
+  "topic": "Evaluation",
+  "title": "Precision and recall",
+  "front": "Precision, recall, F1 definitions?",
+  "back": "Precision=TP/(TP+FP); Recall=TP/(TP+FN); F1=2PR/(P+R)."
+ },
+ {
+  "id": "fc-x206",
+  "exam": "GATE-DA",
+  "subject": "Machine Learning",
+  "topic": "Regularisation",
+  "title": "L1 vs L2",
+  "front": "Lasso vs Ridge effect?",
+  "back": "L1 (Lasso) penalty sum|w| gives sparse weights/feature selection. L2 (Ridge) sum w^2 shrinks weights smoothly."
+ },
+ {
+  "id": "fc-x207",
+  "exam": "GATE-DA",
+  "subject": "Databases",
+  "topic": "SQL",
+  "title": "Joins",
+  "front": "Inner vs left join?",
+  "back": "Inner: only matching rows. Left: all left rows, NULLs where no right match."
+ },
+ {
+  "id": "fc-x208",
+  "exam": "GATE-DA",
+  "subject": "Programming",
+  "topic": "Python Data",
+  "title": "NumPy broadcasting",
+  "front": "Broadcasting rule idea?",
+  "back": "Dimensions compared from trailing side; compatible if equal or one is 1, then stretched."
+ },
+ {
+  "id": "fc-x209",
+  "exam": "GATE-DA",
+  "subject": "Optimisation",
+  "topic": "Gradient Descent",
+  "title": "Gradient descent update",
+  "front": "Update rule and learning rate role?",
+  "back": "w := w - eta grad L(w). Too large eta diverges; too small converges slowly. Convex loss: global minimum."
+ },
+ {
+  "id": "fc-x210",
+  "exam": "GATE-DA",
+  "subject": "Statistics",
+  "topic": "Hypothesis Testing",
+  "title": "p-value",
+  "front": "Meaning of p-value?",
+  "back": "Probability of data at least as extreme assuming null hypothesis true. Reject H0 if p < alpha (significance level)."
+ },
+ {
+  "id": "fc-x211",
+  "exam": "UPSC-CSE",
+  "subject": "Polity",
+  "topic": "Fundamental Rights",
+  "title": "Articles 14-18",
+  "front": "Right to Equality articles?",
+  "back": "Art 14 equality before law, 15 no discrimination, 16 equal opportunity in public employment, 17 abolition of untouchability, 18 abolition of titles."
+ },
+ {
+  "id": "fc-x212",
+  "exam": "UPSC-CSE",
+  "subject": "Polity",
+  "topic": "Parliament",
+  "title": "Money Bill",
+  "front": "Money Bill article and Rajya Sabha power?",
+  "back": "Article 110 defines Money Bill; Rajya Sabha can only recommend changes within 14 days, Lok Sabha may accept/reject."
+ },
+ {
+  "id": "fc-x213",
+  "exam": "UPSC-CSE",
+  "subject": "Polity",
+  "topic": "Federal System",
+  "title": "Seventh Schedule",
+  "front": "Union, State, Concurrent lists?",
+  "back": "Seventh Schedule distributes subjects: Union List, State List, Concurrent List (both can legislate; Union law prevails in conflict generally)."
+ },
+ {
+  "id": "fc-x214",
+  "exam": "UPSC-CSE",
+  "subject": "Polity",
+  "topic": "Judiciary",
+  "title": "Writs",
+  "front": "Five writs under Article 32/226?",
+  "back": "Habeas corpus, mandamus, prohibition, quo warranto, certiorari. Art 32 Supreme Court, Art 226 High Courts."
+ },
+ {
+  "id": "fc-x215",
+  "exam": "UPSC-CSE",
+  "subject": "History",
+  "topic": "Modern India",
+  "title": "Revolt of 1857",
+  "front": "Immediate cause and centres?",
+  "back": "Spark: greased cartridges issue; centres Delhi, Kanpur, Lucknow, Jhansi, Bareilly. Led to end of Company rule, Crown takeover 1858."
+ },
+ {
+  "id": "fc-x216",
+  "exam": "UPSC-CSE",
+  "subject": "History",
+  "topic": "Freedom Struggle",
+  "title": "Non-Cooperation Movement",
+  "front": "Years and withdrawal reason?",
+  "back": "1920-22, Gandhi; withdrawn after Chauri Chaura violence (1922). Khilafat issue linked."
+ },
+ {
+  "id": "fc-x217",
+  "exam": "UPSC-CSE",
+  "subject": "History",
+  "topic": "Ancient India",
+  "title": "Indus Valley",
+  "front": "Harappan town planning features?",
+  "back": "Grid streets, baked bricks, covered drainage, Great Bath at Mohenjo-daro, granaries; no clear temple/palace evidence."
+ },
+ {
+  "id": "fc-x218",
+  "exam": "UPSC-CSE",
+  "subject": "Geography",
+  "topic": "Physical Geography",
+  "title": "Monsoon mechanism",
+  "front": "Southwest monsoon timing/branches?",
+  "back": "June-September; Arabian Sea and Bay of Bengal branches. Driven by differential heating, ITCZ shift, jet streams, ENSO/IOD influence."
+ },
+ {
+  "id": "fc-x219",
+  "exam": "UPSC-CSE",
+  "subject": "Geography",
+  "topic": "Indian Geography",
+  "title": "Rivers",
+  "front": "Longest peninsular river?",
+  "back": "Godavari is longest peninsular river (Dakshina Ganga). Ganga is longest river flowing through India."
+ },
+ {
+  "id": "fc-x220",
+  "exam": "UPSC-CSE",
+  "subject": "Economy",
+  "topic": "Macroeconomics",
+  "title": "GDP and GNP",
+  "front": "GDP vs GNP difference?",
+  "back": "GDP: value added within territory. GNP = GDP + net factor income from abroad."
+ },
+ {
+  "id": "fc-x221",
+  "exam": "UPSC-CSE",
+  "subject": "Economy",
+  "topic": "Fiscal Policy",
+  "title": "Fiscal deficit",
+  "front": "Fiscal deficit definition?",
+  "back": "Total expenditure minus total receipts excluding borrowings; shows government borrowing requirement."
+ },
+ {
+  "id": "fc-x222",
+  "exam": "UPSC-CSE",
+  "subject": "Economy",
+  "topic": "Banking",
+  "title": "RBI monetary tools",
+  "front": "Repo rate meaning?",
+  "back": "Rate at which RBI lends to banks against securities; raising repo tightens liquidity and helps control inflation."
+ },
+ {
+  "id": "fc-x223",
+  "exam": "UPSC-CSE",
+  "subject": "Environment",
+  "topic": "Climate",
+  "title": "Greenhouse gases",
+  "front": "Major greenhouse gases?",
+  "back": "CO2, methane, nitrous oxide, fluorinated gases; water vapour is major natural GHG. Paris Agreement aims limit warming well below 2 C."
+ },
+ {
+  "id": "fc-x224",
+  "exam": "UPSC-CSE",
+  "subject": "Environment",
+  "topic": "Biodiversity",
+  "title": "Biodiversity hotspots India",
+  "front": "Hotspots in India?",
+  "back": "Himalaya, Indo-Burma, Western Ghats-Sri Lanka, Sundaland (Nicobar part) are recognised hotspots covering India."
+ },
+ {
+  "id": "fc-x225",
+  "exam": "UPSC-CSE",
+  "subject": "Science and Technology",
+  "topic": "Space",
+  "title": "ISRO missions",
+  "front": "Chandrayaan-3 achievement?",
+  "back": "Soft landing near lunar south pole region in Aug 2023; India first to land near south pole, fourth country soft-land on Moon."
+ },
+ {
+  "id": "fc-x226",
+  "exam": "SSC-CGL",
+  "subject": "Quantitative Aptitude",
+  "topic": "Percentage",
+  "title": "Successive percentage change",
+  "front": "Net change for +x% then -x%?",
+  "back": "Net = -x^2/100 percent (decrease). General: a+b+ab/100 for successive a%, b%."
+ },
+ {
+  "id": "fc-x227",
+  "exam": "SSC-CGL",
+  "subject": "Quantitative Aptitude",
+  "topic": "Profit and Loss",
+  "title": "CP, SP, discount",
+  "front": "Profit percent formula?",
+  "back": "Profit% = (SP-CP)/CP x100. Discount% calculated on marked price."
+ },
+ {
+  "id": "fc-x228",
+  "exam": "SSC-CGL",
+  "subject": "Quantitative Aptitude",
+  "topic": "Time and Work",
+  "title": "Work efficiency",
+  "front": "A does work in x days, B in y days together?",
+  "back": "Together time = xy/(x+y) days. Efficiency inverse of time taken."
+ },
+ {
+  "id": "fc-x229",
+  "exam": "SSC-CGL",
+  "subject": "Quantitative Aptitude",
+  "topic": "Time Speed Distance",
+  "title": "Average speed",
+  "front": "Average speed for equal distances at speeds a,b?",
+  "back": "Harmonic mean 2ab/(a+b). Speed = distance/time; km/h to m/s multiply 5/18."
+ },
+ {
+  "id": "fc-x230",
+  "exam": "SSC-CGL",
+  "subject": "Quantitative Aptitude",
+  "topic": "Simple and Compound Interest",
+  "title": "SI vs CI",
+  "front": "SI and CI formulas?",
+  "back": "SI = PRT/100. Amount CI = P(1+R/100)^T. Difference grows with time/rate."
+ },
+ {
+  "id": "fc-x231",
+  "exam": "SSC-CGL",
+  "subject": "Quantitative Aptitude",
+  "topic": "Geometry",
+  "title": "Triangle angles",
+  "front": "Exterior angle theorem?",
+  "back": "Exterior angle equals sum of two opposite interior angles. Sum of interior angles of triangle 180 degrees."
+ },
+ {
+  "id": "fc-x232",
+  "exam": "SSC-CGL",
+  "subject": "Quantitative Aptitude",
+  "topic": "Trigonometry",
+  "title": "Standard angles",
+  "front": "sin/cos standard values?",
+  "back": "sin30=1/2, cos30=sqrt3/2, sin45=cos45=1/sqrt2, tan60=sqrt3, tan45=1."
+ },
+ {
+  "id": "fc-x233",
+  "exam": "SSC-CGL",
+  "subject": "Reasoning",
+  "topic": "Series",
+  "title": "Number series approach",
+  "front": "Common series patterns?",
+  "back": "Check differences, ratios, squares/cubes, prime numbers, alternating patterns."
+ },
+ {
+  "id": "fc-x234",
+  "exam": "SSC-CGL",
+  "subject": "Reasoning",
+  "topic": "Blood Relations",
+  "title": "Blood relation method",
+  "front": "How to solve blood relations?",
+  "back": "Draw family tree generation-wise; note gender only when stated/derived, do not assume from name."
+ },
+ {
+  "id": "fc-x235",
+  "exam": "SSC-CGL",
+  "subject": "Reasoning",
+  "topic": "Coding-Decoding",
+  "title": "Letter positions",
+  "front": "EJOTY positions?",
+  "back": "E=5,J=10,O=15,T=20,Y=25 helps recall alphabet positions; opposite letter pairs sum to 27 (A-Z)."
+ },
+ {
+  "id": "fc-x236",
+  "exam": "SSC-CGL",
+  "subject": "English",
+  "topic": "Grammar",
+  "title": "Subject-verb agreement",
+  "front": "Either/or verb rule?",
+  "back": "Verb agrees with nearer subject in either-or/neither-nor. Collective noun usually singular when unit."
+ },
+ {
+  "id": "fc-x237",
+  "exam": "SSC-CGL",
+  "subject": "English",
+  "topic": "Vocabulary",
+  "title": "Synonyms approach",
+  "front": "One-word substitution tip?",
+  "back": "Learn roots/prefixes: bene=good, mal=bad, chron=time, geo=earth, bio=life."
+ },
+ {
+  "id": "fc-x238",
+  "exam": "SSC-CGL",
+  "subject": "General Awareness",
+  "topic": "Polity",
+  "title": "Constitution basics",
+  "front": "Preamble ideals and adoption date?",
+  "back": "Sovereign, Socialist, Secular, Democratic, Republic; Justice, Liberty, Equality, Fraternity. Adopted 26 Nov 1949, enforced 26 Jan 1950."
+ },
+ {
+  "id": "fc-x239",
+  "exam": "SSC-CGL",
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "title": "India extremes",
+  "front": "Northernmost/southernmost points?",
+  "back": "Indira Col (north, Ladakh region), Indira Point (south, Great Nicobar). Kanyakumari southernmost mainland point."
+ },
+ {
+  "id": "fc-x240",
+  "exam": "SSC-CGL",
+  "subject": "General Awareness",
+  "topic": "Science",
+  "title": "SI units",
+  "front": "SI units of force, energy, power, pressure?",
+  "back": "Force newton, energy joule, power watt, pressure pascal, frequency hertz."
+ },
+ {
+  "id": "fc-x241",
+  "exam": "BANKING",
+  "subject": "Quantitative Aptitude",
+  "topic": "Simplification",
+  "title": "BODMAS order",
+  "front": "Order of operations?",
+  "back": "Brackets, Orders (powers/roots), Division, Multiplication, Addition, Subtraction; division/multiplication left to right."
+ },
+ {
+  "id": "fc-x242",
+  "exam": "BANKING",
+  "subject": "Quantitative Aptitude",
+  "topic": "Data Interpretation",
+  "title": "Percentage in DI",
+  "front": "Growth percent formula?",
+  "back": "Percent change = (new-old)/old x100. Ratio a:b simplified by common factor."
+ },
+ {
+  "id": "fc-x243",
+  "exam": "BANKING",
+  "subject": "Quantitative Aptitude",
+  "topic": "Mixtures",
+  "title": "Alligation rule",
+  "front": "Alligation ratio formula?",
+  "back": "Quantity ratio = (dearer-mean):(mean-cheaper) for mixing cheaper and dearer items."
+ },
+ {
+  "id": "fc-x244",
+  "exam": "BANKING",
+  "subject": "Quantitative Aptitude",
+  "topic": "Boats and Streams",
+  "title": "Upstream downstream",
+  "front": "Speed formulas boats?",
+  "back": "Downstream = boat+stream; upstream = boat-stream. Boat speed = (down+up)/2, stream=(down-up)/2."
+ },
+ {
+  "id": "fc-x245",
+  "exam": "BANKING",
+  "subject": "Reasoning",
+  "topic": "Puzzles",
+  "title": "Seating arrangement",
+  "front": "Circular seating approach?",
+  "back": "Fix one person as reference; facing centre left/right reverses vs facing outside. Use definite clues first."
+ },
+ {
+  "id": "fc-x246",
+  "exam": "BANKING",
+  "subject": "Reasoning",
+  "topic": "Syllogisms",
+  "title": "All/Some/No statements",
+  "front": "Venn diagram method?",
+  "back": "Draw possibilities; conclusion valid only if true in all possible diagrams. Some = at least one."
+ },
+ {
+  "id": "fc-x247",
+  "exam": "BANKING",
+  "subject": "Reasoning",
+  "topic": "Inequalities",
+  "title": "Coded inequalities",
+  "front": "Symbols chain rule?",
+  "back": "Combine chains carefully; > and >= can give definite >, but > and < in opposite directions gives no relation."
+ },
+ {
+  "id": "fc-x248",
+  "exam": "BANKING",
+  "subject": "English",
+  "topic": "Reading Comprehension",
+  "title": "RC strategy",
+  "front": "RC answering approach?",
+  "back": "Read questions skim, locate keywords in passage, eliminate extreme options; answer from passage not prior knowledge."
+ },
+ {
+  "id": "fc-x249",
+  "exam": "BANKING",
+  "subject": "English",
+  "topic": "Error Spotting",
+  "title": "Common errors",
+  "front": "Few vs a few vs the few?",
+  "back": "Few = almost none (negative), a few = some (positive), the few = all of small number. Similarly little/a little for uncountable."
+ },
+ {
+  "id": "fc-x250",
+  "exam": "BANKING",
+  "subject": "Banking Awareness",
+  "topic": "RBI",
+  "title": "RBI functions",
+  "front": "Central bank functions?",
+  "back": "Monetary policy, currency issue (except coins/1 rupee note by Govt), banker to government/banks, regulator of banks."
+ },
+ {
+  "id": "fc-x251",
+  "exam": "BANKING",
+  "subject": "Banking Awareness",
+  "topic": "Monetary Policy",
+  "title": "CRR and SLR",
+  "front": "CRR vs SLR difference?",
+  "back": "CRR: cash reserve with RBI. SLR: liquid assets (cash/gold/govt securities) maintained by bank itself."
+ },
+ {
+  "id": "fc-x252",
+  "exam": "BANKING",
+  "subject": "Banking Awareness",
+  "topic": "Banking Terms",
+  "title": "NPA definition",
+  "front": "When is loan NPA?",
+  "back": "Generally when interest/principal overdue more than 90 days. Gross NPA vs Net NPA (after provisions)."
+ },
+ {
+  "id": "fc-x253",
+  "exam": "BANKING",
+  "subject": "Banking Awareness",
+  "topic": "Digital Banking",
+  "title": "NEFT RTGS IMPS UPI",
+  "front": "Difference NEFT/RTGS/IMPS?",
+  "back": "RTGS real-time gross, high value. NEFT batch settlement. IMPS/UPI instant 24x7 retail payments."
+ },
+ {
+  "id": "fc-x254",
+  "exam": "BANKING",
+  "subject": "General Awareness",
+  "topic": "Economy",
+  "title": "Inflation measures",
+  "front": "CPI vs WPI?",
+  "back": "CPI measures retail consumer prices (RBI target based on CPI). WPI measures wholesale prices."
+ },
+ {
+  "id": "fc-x255",
+  "exam": "BANKING",
+  "subject": "Computer Awareness",
+  "topic": "Basics",
+  "title": "Memory types",
+  "front": "RAM vs ROM, volatile?",
+  "back": "RAM volatile working memory; ROM non-volatile firmware. Cache fastest small memory near CPU."
+ },
+ {
+  "id": "fc-x256",
+  "exam": "CAT",
+  "subject": "Quantitative Aptitude",
+  "topic": "Arithmetic",
+  "title": "Ratios and proportions",
+  "front": "Ratio a:b=c:d property?",
+  "back": "ad=bc. If a:b and b:c given, combine by making b common (LCM)."
+ },
+ {
+  "id": "fc-x257",
+  "exam": "CAT",
+  "subject": "Quantitative Aptitude",
+  "topic": "Algebra",
+  "title": "Quadratic roots",
+  "front": "Nature of roots from discriminant?",
+  "back": "D>0 two distinct real, D=0 equal real, D<0 no real roots. Sum=-b/a, product=c/a."
+ },
+ {
+  "id": "fc-x258",
+  "exam": "CAT",
+  "subject": "Quantitative Aptitude",
+  "topic": "Geometry",
+  "title": "Circle theorems",
+  "front": "Angle in semicircle?",
+  "back": "Angle in semicircle is right angle (90 deg). Central angle double inscribed angle on same chord."
+ },
+ {
+  "id": "fc-x259",
+  "exam": "CAT",
+  "subject": "Quantitative Aptitude",
+  "topic": "Number System",
+  "title": "Divisibility rules",
+  "front": "Divisibility by 3,9,11?",
+  "back": "3/9: digit sum divisible by 3/9. 11: difference of alternate digit sums multiple of 11."
+ },
+ {
+  "id": "fc-x260",
+  "exam": "CAT",
+  "subject": "Quantitative Aptitude",
+  "topic": "Permutation Combination",
+  "title": "Circular arrangement",
+  "front": "Circular permutations of n distinct objects?",
+  "back": "(n-1)! arrangements around circle (rotations identical). Necklace flips also identical: (n-1)!/2."
+ },
+ {
+  "id": "fc-x261",
+  "exam": "CAT",
+  "subject": "Quantitative Aptitude",
+  "topic": "Probability",
+  "title": "Complement rule",
+  "front": "Probability of at least one?",
+  "back": "P(at least one)=1-P(none). Mutually exclusive: P(A or B)=P(A)+P(B)."
+ },
+ {
+  "id": "fc-x262",
+  "exam": "CAT",
+  "subject": "Quantitative Aptitude",
+  "topic": "Functions",
+  "title": "Logarithms",
+  "front": "Log rules?",
+  "back": "log(ab)=log a+log b; log(a^n)=n log a; log base change log_b a = ln a/ln b."
+ },
+ {
+  "id": "fc-x263",
+  "exam": "CAT",
+  "subject": "Logical Reasoning",
+  "topic": "Arrangements",
+  "title": "Linear arrangement",
+  "front": "Arrangement puzzle method?",
+  "back": "Tabulate positions, place fixed clues first, use elimination; consider cases when ambiguous."
+ },
+ {
+  "id": "fc-x264",
+  "exam": "CAT",
+  "subject": "Data Interpretation",
+  "topic": "Charts",
+  "title": "Growth and share",
+  "front": "Market share calculation?",
+  "back": "Share = part/total x100. CAGR = (end/start)^(1/years)-1."
+ },
+ {
+  "id": "fc-x265",
+  "exam": "CAT",
+  "subject": "Data Interpretation",
+  "topic": "Tables",
+  "title": "Average in DI",
+  "front": "Weighted average formula?",
+  "back": "Weighted avg = sum(w_i x_i)/sum w_i. Overall percent not simple average unless bases equal."
+ },
+ {
+  "id": "fc-x266",
+  "exam": "CAT",
+  "subject": "Verbal Ability",
+  "topic": "Reading Comprehension",
+  "title": "Inference questions",
+  "front": "Inference vs explicit detail?",
+  "back": "Inference must follow logically from passage, not outside knowledge; avoid extreme words always/never unless stated."
+ },
+ {
+  "id": "fc-x267",
+  "exam": "CAT",
+  "subject": "Verbal Ability",
+  "topic": "Para Jumbles",
+  "title": "Para jumble clues",
+  "front": "Ordering paragraph sentences?",
+  "back": "Find opening sentence (introduces topic), pronoun/article references, transition words, chronological/logical flow."
+ },
+ {
+  "id": "fc-x268",
+  "exam": "CAT",
+  "subject": "Verbal Ability",
+  "topic": "Para Summary",
+  "title": "Summary choice",
+  "front": "Good summary features?",
+  "back": "Covers main idea + key supporting point, no new info, no minor detail/example, neutral tone."
+ },
+ {
+  "id": "fc-x269",
+  "exam": "CAT",
+  "subject": "Quantitative Aptitude",
+  "topic": "Progressions",
+  "title": "AM GM HM relation",
+  "front": "Relation for two positive numbers?",
+  "back": "AM >= GM >= HM, equality when numbers equal. For a,b: AM=(a+b)/2, GM=sqrt(ab), HM=2ab/(a+b)."
+ },
+ {
+  "id": "fc-x270",
+  "exam": "CAT",
+  "subject": "Quantitative Aptitude",
+  "topic": "Coordinate Geometry",
+  "title": "Slope and distance",
+  "front": "Distance and slope formulas?",
+  "back": "Distance sqrt((x2-x1)^2+(y2-y1)^2); slope m=(y2-y1)/(x2-x1); perpendicular slopes product -1."
+ },
+ {
+  "id": "fc-x271",
+  "exam": "JEE-ADVANCED",
+  "subject": "Physics",
+  "topic": "Mechanics",
+  "title": "Centre of mass",
+  "front": "COM velocity and momentum conservation?",
+  "back": "V_com = (m1v1+m2v2)/(m1+m2). No external force: total momentum and V_com constant."
+ },
+ {
+  "id": "fc-x272",
+  "exam": "JEE-ADVANCED",
+  "subject": "Physics",
+  "topic": "Thermodynamics",
+  "title": "Adiabatic process",
+  "front": "Adiabatic relations ideal gas?",
+  "back": "PV^gamma=constant, TV^(gamma-1)=constant, Q=0 so Delta U=-W. gamma=Cp/Cv."
+ },
+ {
+  "id": "fc-x273",
+  "exam": "JEE-ADVANCED",
+  "subject": "Physics",
+  "topic": "Electrodynamics",
+  "title": "RLC circuit",
+  "front": "Impedance of series RLC?",
+  "back": "Z=sqrt(R^2+(XL-XC)^2), XL=omega L, XC=1/(omega C). Resonance XL=XC, current max."
+ },
+ {
+  "id": "fc-x274",
+  "exam": "JEE-ADVANCED",
+  "subject": "Chemistry",
+  "topic": "Physical Chemistry",
+  "title": "Chemical kinetics Arrhenius",
+  "front": "Arrhenius equation?",
+  "back": "k=A e^(-Ea/RT). Higher T or lower Ea (catalyst) increases k."
+ },
+ {
+  "id": "fc-x275",
+  "exam": "JEE-ADVANCED",
+  "subject": "Chemistry",
+  "topic": "Organic Chemistry",
+  "title": "Aldol and Cannizzaro",
+  "front": "Aldol vs Cannizzaro condition?",
+  "back": "Aldehyde/ketone with alpha-H + dilute base: aldol. Aldehyde without alpha-H + conc base: Cannizzaro disproportionation."
+ },
+ {
+  "id": "fc-x276",
+  "exam": "JEE-ADVANCED",
+  "subject": "Chemistry",
+  "topic": "Inorganic Chemistry",
+  "title": "Salt analysis",
+  "front": "Flame colours Na, K, Ca, Ba?",
+  "back": "Na golden yellow, K lilac/violet, Ca brick red, Ba apple green, Cu blue-green."
+ },
+ {
+  "id": "fc-x277",
+  "exam": "JEE-ADVANCED",
+  "subject": "Mathematics",
+  "topic": "Calculus",
+  "title": "Definite integral area",
+  "front": "Area between curves?",
+  "back": "Integral |f(x)-g(x)| dx between intersection x-values. Volume of revolution pi integral y^2 dx about x-axis."
+ },
+ {
+  "id": "fc-x278",
+  "exam": "JEE-ADVANCED",
+  "subject": "Mathematics",
+  "topic": "Algebra",
+  "title": "Complex numbers",
+  "front": "Modulus argument and De Moivre?",
+  "back": "z=r(cos theta+i sin theta); z^n=r^n(cos n theta+i sin n theta). |z1 z2|=|z1||z2|."
+ },
+ {
+  "id": "fc-x279",
+  "exam": "JEE-ADVANCED",
+  "subject": "Mathematics",
+  "topic": "Geometry",
+  "title": "Ellipse hyperbola",
+  "front": "Standard ellipse/hyperbola eccentricity?",
+  "back": "Ellipse x^2/a^2+y^2/b^2=1, e=sqrt(1-b^2/a^2)<1. Hyperbola x^2/a^2-y^2/b^2=1, e=sqrt(1+b^2/a^2)>1."
+ },
+ {
+  "id": "fc-x280",
+  "exam": "JEE-ADVANCED",
+  "subject": "Physics",
+  "topic": "Optics",
+  "title": "Interference thin film",
+  "front": "Path difference thin film reflection?",
+  "back": "Extra lambda/2 phase change on reflection from denser medium; account before bright/dark condition."
+ },
+ {
+  "id": "fc-x281",
+  "exam": "CUET",
+  "subject": "General Test",
+  "topic": "Quantitative",
+  "title": "Percentages basics",
+  "front": "Percent to fraction conversions?",
+  "back": "25%=1/4, 20%=1/5, 12.5%=1/8, 33.33%=1/3, 16.66%=1/6."
+ },
+ {
+  "id": "fc-x282",
+  "exam": "CUET",
+  "subject": "English",
+  "topic": "Grammar",
+  "title": "Tenses",
+  "front": "Present perfect usage?",
+  "back": "Has/have + past participle for action with present relevance; since+point of time, for+duration."
+ },
+ {
+  "id": "fc-x283",
+  "exam": "CUET",
+  "subject": "English",
+  "topic": "Vocabulary",
+  "title": "Antonyms approach",
+  "front": "Prefix meanings un-, in-, dis-?",
+  "back": "These prefixes usually negate: unhappy, incorrect, disagree. Learn word families."
+ },
+ {
+  "id": "fc-x284",
+  "exam": "CUET",
+  "subject": "Domain - Physics",
+  "topic": "Current Electricity",
+  "title": "Resistivity",
+  "front": "Factors affecting resistance?",
+  "back": "R=rho L/A; rho depends on material and temperature, not dimensions."
+ },
+ {
+  "id": "fc-x285",
+  "exam": "CUET",
+  "subject": "Domain - Chemistry",
+  "topic": "Solutions",
+  "title": "Mole fraction",
+  "front": "Mole fraction definition?",
+  "back": "x_A = n_A/(n_A+n_B); sum of mole fractions =1. Dimensionless, temperature independent."
+ },
+ {
+  "id": "fc-x286",
+  "exam": "CUET",
+  "subject": "Domain - Biology",
+  "topic": "Genetics",
+  "title": "DNA structure",
+  "front": "Watson-Crick model points?",
+  "back": "Double helix, antiparallel strands, A-T (2 H bonds), G-C (3 H bonds), sugar-phosphate backbone."
+ },
+ {
+  "id": "fc-x287",
+  "exam": "CUET",
+  "subject": "Domain - Mathematics",
+  "topic": "Relations Functions",
+  "title": "One-one onto",
+  "front": "Bijective function meaning?",
+  "back": "One-one (distinct inputs distinct outputs) and onto (range=codomain); inverse exists iff bijective."
+ },
+ {
+  "id": "fc-x288",
+  "exam": "CUET",
+  "subject": "General Test",
+  "topic": "Reasoning",
+  "title": "Analogies",
+  "front": "Analogy solving method?",
+  "back": "Identify exact relation (cause-effect, part-whole, degree) then apply same relation to options."
+ },
+ {
+  "id": "fc-x289",
+  "exam": "NDA",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "title": "Height and distance",
+  "front": "Angle of elevation use?",
+  "back": "tan(elevation)=height/distance. Draw right triangle, identify opposite/adjacent."
+ },
+ {
+  "id": "fc-x290",
+  "exam": "NDA",
+  "subject": "Mathematics",
+  "topic": "Algebra",
+  "title": "Logarithms",
+  "front": "Log base e and 10?",
+  "back": "ln is log base e, log usually base 10. log 1=0, log_a a=1."
+ },
+ {
+  "id": "fc-x291",
+  "exam": "NDA",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "title": "Mean median mode",
+  "front": "Empirical relation mode median mean?",
+  "back": "Mode approx 3 Median - 2 Mean for moderately skewed distribution."
+ },
+ {
+  "id": "fc-x292",
+  "exam": "NDA",
+  "subject": "General Ability",
+  "topic": "Physics",
+  "title": "Motion",
+  "front": "Newton laws summary?",
+  "back": "1st inertia, 2nd F=ma, 3rd action-reaction equal opposite on different bodies."
+ },
+ {
+  "id": "fc-x293",
+  "exam": "NDA",
+  "subject": "General Ability",
+  "topic": "Chemistry",
+  "title": "Acids bases salts",
+  "front": "pH and indicators?",
+  "back": "Acid pH<7, neutral 7, base >7 at 25C. Litmus red in acid, blue in base."
+ },
+ {
+  "id": "fc-x294",
+  "exam": "NDA",
+  "subject": "General Ability",
+  "topic": "Geography",
+  "title": "Latitudes",
+  "front": "Important parallels?",
+  "back": "Equator 0 deg, Tropic of Cancer 23.5N, Capricorn 23.5S, Arctic Circle 66.5N."
+ },
+ {
+  "id": "fc-x295",
+  "exam": "NDA",
+  "subject": "General Ability",
+  "topic": "History",
+  "title": "Indian freedom",
+  "front": "Quit India Movement year?",
+  "back": "1942, Gandhi Do or Die call; Cripps Mission same year failed."
+ },
+ {
+  "id": "fc-x296",
+  "exam": "NDA",
+  "subject": "English",
+  "topic": "Grammar",
+  "title": "Prepositions",
+  "front": "In/on/at time usage?",
+  "back": "At specific time, on days/dates, in months/years/periods."
+ },
+ {
+  "id": "fc-x297",
+  "exam": "CLAT",
+  "subject": "Legal Reasoning",
+  "topic": "Constitution",
+  "title": "Fundamental duties",
+  "front": "Article 51A fundamental duties?",
+  "back": "Duties of citizens added by 42nd Amendment 1976; non-justiciable like DPSP."
+ },
+ {
+  "id": "fc-x298",
+  "exam": "CLAT",
+  "subject": "Legal Reasoning",
+  "topic": "Torts",
+  "title": "Negligence elements",
+  "front": "Negligence essentials?",
+  "back": "Duty of care, breach, causation, damage. Reasonable person standard."
+ },
+ {
+  "id": "fc-x299",
+  "exam": "CLAT",
+  "subject": "Legal Reasoning",
+  "topic": "Contracts",
+  "title": "Valid contract essentials",
+  "front": "Indian Contract Act essentials?",
+  "back": "Offer, acceptance, consideration, competent parties, free consent, lawful object."
+ },
+ {
+  "id": "fc-x300",
+  "exam": "CLAT",
+  "subject": "Logical Reasoning",
+  "topic": "Arguments",
+  "title": "Strengthen weaken",
+  "front": "Assumption identification?",
+  "back": "Assumption is unstated link between evidence and conclusion; negation test helps."
+ },
+ {
+  "id": "fc-x301",
+  "exam": "CLAT",
+  "subject": "English",
+  "topic": "Comprehension",
+  "title": "Main idea",
+  "front": "Finding main idea?",
+  "back": "What author mostly discusses + stance; title should cover whole passage, not one paragraph."
+ },
+ {
+  "id": "fc-x302",
+  "exam": "CLAT",
+  "subject": "Quantitative Techniques",
+  "topic": "Data",
+  "title": "Ratio in tables",
+  "front": "Comparing ratios method?",
+  "back": "Convert to percentages or common denominator before comparing."
+ },
+ {
+  "id": "fc-x303",
+  "exam": "CTET",
+  "subject": "Child Development",
+  "topic": "Piaget",
+  "title": "Stages of development",
+  "front": "Piaget stages order?",
+  "back": "Sensorimotor (0-2), preoperational (2-7), concrete operational (7-11), formal operational (11+)."
+ },
+ {
+  "id": "fc-x304",
+  "exam": "CTET",
+  "subject": "Child Development",
+  "topic": "Vygotsky",
+  "title": "Zone of proximal development",
+  "front": "ZPD meaning?",
+  "back": "Gap between what child can do alone and with guidance; scaffolding supports learning in ZPD."
+ },
+ {
+  "id": "fc-x305",
+  "exam": "CTET",
+  "subject": "Child Development",
+  "topic": "Inclusive Education",
+  "title": "Inclusive classroom",
+  "front": "Inclusive education principle?",
+  "back": "All children learn together with support/accommodations; diversity as resource, not segregation."
+ },
+ {
+  "id": "fc-x306",
+  "exam": "CTET",
+  "subject": "Pedagogy",
+  "topic": "Assessment",
+  "title": "Formative vs summative",
+  "front": "Formative assessment purpose?",
+  "back": "During learning to give feedback and improve teaching; summative at end to judge achievement."
+ },
+ {
+  "id": "fc-x307",
+  "exam": "CTET",
+  "subject": "Language Pedagogy",
+  "topic": "Language Acquisition",
+  "title": "Mother tongue role",
+  "front": "Role of home language in school?",
+  "back": "Bridge from home language to school language supports comprehension and identity; multilingualism is resource."
+ },
+ {
+  "id": "fc-x308",
+  "exam": "CTET",
+  "subject": "Mathematics Pedagogy",
+  "topic": "Number Sense",
+  "title": "Concrete to abstract",
+  "front": "Teaching maths progression?",
+  "back": "Concrete (objects) -> pictorial -> abstract symbols; errors reveal misconceptions to address."
+ },
+ {
+  "id": "fc-x309",
+  "exam": "UGC-NET",
+  "subject": "Teaching Aptitude",
+  "topic": "Teaching Methods",
+  "title": "Learner-centred teaching",
+  "front": "Characteristics learner-centred?",
+  "back": "Active participation, prior knowledge link, feedback, varied strategies; teacher as facilitator."
+ },
+ {
+  "id": "fc-x310",
+  "exam": "UGC-NET",
+  "subject": "Research Aptitude",
+  "topic": "Research Types",
+  "title": "Qualitative vs quantitative",
+  "front": "Difference basics?",
+  "back": "Quantitative: numeric measurement, hypothesis testing. Qualitative: meanings, interviews, thematic analysis."
+ },
+ {
+  "id": "fc-x311",
+  "exam": "UGC-NET",
+  "subject": "Research Aptitude",
+  "topic": "Sampling",
+  "title": "Probability sampling",
+  "front": "Random sampling types?",
+  "back": "Simple random, stratified, cluster, systematic. Non-probability: convenience, purposive, snowball."
+ },
+ {
+  "id": "fc-x312",
+  "exam": "UGC-NET",
+  "subject": "ICT",
+  "topic": "Internet Basics",
+  "title": "Web terms",
+  "front": "URL, HTTP, browser meaning?",
+  "back": "URL web address; HTTP protocol for web transfer; browser software to access web. HTTPS encrypted."
+ },
+ {
+  "id": "fc-x313",
+  "exam": "UGC-NET",
+  "subject": "Higher Education",
+  "topic": "Institutions",
+  "title": "UGC role",
+  "front": "UGC established and role?",
+  "back": "Established 1953, statutory 1956; coordinates/maintains standards of university education in India."
+ },
+ {
+  "id": "fc-x314",
+  "exam": "UGC-NET",
+  "subject": "Environment",
+  "topic": "Sustainable Development",
+  "title": "SDG basics",
+  "front": "SDGs number and target year?",
+  "back": "17 Sustainable Development Goals adopted 2015, target 2030 (Agenda 2030)."
+ },
+ {
+  "id": "fc-x315",
+  "exam": "UGC-NET",
+  "subject": "Logical Reasoning",
+  "topic": "Fallacies",
+  "title": "Ad hominem fallacy",
+  "front": "Ad hominem meaning?",
+  "back": "Attacking person instead of argument. Straw man misrepresents opponent position."
+ },
+ {
+  "id": "fc-x316",
+  "exam": "UGC-NET",
+  "subject": "Data Interpretation",
+  "topic": "Graphs",
+  "title": "Bar vs pie chart",
+  "front": "When use pie chart?",
+  "back": "Pie shows parts of whole (percentages); bar compares categories/values."
+ }
+]

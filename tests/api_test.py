@@ -52,7 +52,10 @@ class Server:
         self.port = port
         self.db = tempfile.NamedTemporaryFile(suffix=".db", delete=False).name
         env = dict(os.environ, PORT=str(port), PYQVERSE_DB=self.db,
-                   PYQVERSE_SECRET="test-secret")
+                   PYQVERSE_SECRET="test-secret", PYQVERSE_DEV_OTP="1",
+                   PAYMENTS_ENABLED="1")
+        env.pop("SMTP_HOST", None)
+        env.pop("DATABASE_URL", None)
         if extra_env:
             env.update(extra_env)
         self.proc = subprocess.Popen(
@@ -76,6 +79,31 @@ class Server:
             self.proc.kill()
         os.unlink(self.db)
 
+    def _otp_finish(self, path, body, payload):
+        """Dev-mode signup: register returns dev_otp; verify it and set the
+        password here, merging token/user so suites keep working.
+        Raw flow is covered in otp_login_test.py."""
+        if path == "/api/register" and payload.get("dev_otp"):
+            _, v = self.call("POST", "/api/register/verify-otp",
+                             {"email": body["email"], "otp": payload["dev_otp"]})
+            _, cap = self.call("GET", "/api/register/captcha")
+            ans = str(eval(cap["question"].replace("=", "").replace("?", "").strip()))
+            pw = body.get("password", "secret123")
+            self.call("POST", "/api/register/set-password",
+                      {"signup_token": v["signup_token"], "password": pw,
+                       "confirm_password": pw,
+                       "captcha_id": cap["captcha_id"],
+                       "captcha_answer": ans})
+            _, done = self.call("POST", "/api/login",
+                                {"email": body["email"], "password": pw})
+            payload = {**payload, **done}
+        elif path == "/api/login" and payload.get("dev_otp"):
+            # legacy unverified account: one-time OTP verification
+            _, v = self.call("POST", "/api/login/verify-otp",
+                             {"email": body["email"], "otp": payload["dev_otp"]})
+            payload = {**payload, **v}
+        return payload
+
     def call(self, method, path, body=None, token=None):
         req = urllib.request.Request(self.base + path, method=method)
         data = None
@@ -86,7 +114,8 @@ class Server:
             req.add_header("Authorization", "Bearer " + token)
         try:
             with urllib.request.urlopen(req, data=data, timeout=10) as resp:
-                return resp.status, json.loads(resp.read() or b"{}")
+                status, payload = resp.status, json.loads(resp.read() or b"{}")
+                return status, self._otp_finish(path, body, payload)
         except urllib.error.HTTPError as e:
             raw = e.read()
             try:
@@ -95,10 +124,19 @@ class Server:
                 return e.code, {}
 
 
-def wrong_choice(q):
+def seed_answer(q, items):
+    """Correct answer from the seed bank. API payloads must NOT carry it
+    before an attempt (solution gating), so tests look it up here."""
+    for it in items:
+        if it["exam"] == q["exam"] and it["question"] == q["question"]:
+            return it["answer"]
+    raise AssertionError("question not in seed: " + q["question"][:60])
+
+
+def wrong_choice(q, answer):
     if q["type"] == "MCQ":
-        return (q["answer"] + 1) % len(q["options"])
-    return q["answer"] + 7.5
+        return (answer + 1) % len(q["options"])
+    return answer + 7.5
 
 
 def main():
@@ -121,19 +159,19 @@ def main():
         check("topic counts sum to seed total", nested == expected_total)
 
         status, r = srv.call("POST", "/api/register",
-                             {"email": "aspirant@test.in", "password": "secret1"})
-        check("register 201 + token", status == 201 and bool(r.get("token")))
+                             {"email": "aspirant@test.in", "password": "secret123", "name": "Aspirant"})
+        check("register OTP step, token after verify+password", status == 200 and bool(r.get("token")))
         token = r["token"]
         check("new user starts on free plan", r["user"]["plan"] == "free")
         status, _ = srv.call("POST", "/api/register",
-                             {"email": "aspirant@test.in", "password": "secret1"})
-        check("duplicate register rejected", status == 409)
+                             {"email": "aspirant@test.in", "password": "secret123", "name": "Aspirant"})
+        check("duplicate register generic (no enumeration)", status == 200)
         status, r = srv.call("POST", "/api/login",
                              {"email": "aspirant@test.in", "password": "wrong-pass"})
         check("bad password rejected", status == 401)
         status, r = srv.call("POST", "/api/login",
-                             {"email": "aspirant@test.in", "password": "secret1"})
-        check("login ok", status == 200 and r["user"]["email"] == "aspirant@test.in")
+                             {"email": "aspirant@test.in", "password": "secret123", "name": "Aspirant"})
+        check("login direct ok (verified email, no OTP)", status == 200 and r["user"]["email"] == "aspirant@test.in")
         status, r = srv.call("GET", "/api/me", token=token)
         check("GET /api/me", status == 200 and r["user"]["plan"] == "free")
         status, _ = srv.call("GET", "/api/me")
@@ -144,10 +182,21 @@ def main():
               and r["total_questions"] == expected_total, str(r.get("total_questions")))
         check("overview per-exam counts match seed",
               {e["code"]: e["questions"] for e in r["exams"]} == expected_per_exam)
-        check("overview demo question is a real MCQ with solution",
-              bool(r.get("demo_question")) and r["demo_question"]["type"] == "MCQ"
-              and bool(r["demo_question"].get("solution"))
-              and isinstance(r["demo_question"].get("answer"), int))
+        demo = r.get("demo_question") or {}
+        check("overview demo question is a real MCQ, gated (no answer/solution)",
+              demo.get("type") == "MCQ" and "answer" not in demo
+              and "solution" not in demo, str(sorted(demo)))
+        status, r2 = srv.call("POST", "/api/guest/attempt",
+                              {"question_id": demo["id"],
+                               "chosen": seed_answer(demo, items)})
+        check("guest attempt on demo reveals answer + solution after answering",
+              status == 200 and r2["correct"] is True
+              and isinstance(r2["question"].get("answer"), int)
+              and bool(r2["question"].get("solution")))
+        status, r2 = srv.call("POST", "/api/guest/attempt",
+                              {"question_id": demo["id"]})
+        check("guest attempt without a choice reveals nothing (400)",
+              status == 400 and "question" not in r2)
         check("overview difficulty split sums to total",
               sum(r["difficulty"].values()) == expected_total)
 
@@ -170,9 +219,12 @@ def main():
         diffs = {q["difficulty"] for q in fresh}
         check("fresh set has a difficulty mix (>=2 levels, incl. Easy & Medium)",
               len(diffs) >= 2 and 1 in diffs and 2 in diffs, f"diffs={diffs}")
-        check("fresh items carry solutions", all(q.get("solution") for q in fresh))
+        check("fresh items are gated (no answer/solution before attempt)",
+              all("answer" not in q and "solution" not in q for q in fresh))
 
         q_ok, q_bad = fresh[0], fresh[1]
+        q_ok = dict(q_ok, answer=seed_answer(q_ok, items))
+        q_bad_answer = seed_answer(q_bad, items)
         tomorrow = (date.today() + timedelta(days=1)).isoformat()
         status, r = srv.call("POST", "/api/attempt",
                              {"question_id": q_ok["id"], "chosen": q_ok["answer"]}, token)
@@ -186,13 +238,13 @@ def main():
         check("card after 2nd correct: interval 3, due in 3 days",
               r["card"]["interval_days"] == 3 and r["card"]["due_date"] == in3, str(r["card"]))
         status, r = srv.call("POST", "/api/attempt",
-                             {"question_id": q_bad["id"], "chosen": wrong_choice(q_bad)}, token)
+                             {"question_id": q_bad["id"], "chosen": wrong_choice(q_bad, q_bad_answer)}, token)
         check("wrong attempt flagged wrong", status == 200 and r["correct"] is False)
         check("wrong answer: due tomorrow, reps reset",
               r["card"]["due_date"] == tomorrow and r["card"]["reps"] == 0, str(r["card"]))
         ease_after_wrong = r["card"]["ease"]
         status, r = srv.call("POST", "/api/attempt",
-                             {"question_id": q_bad["id"], "chosen": wrong_choice(q_bad)}, token)
+                             {"question_id": q_bad["id"], "chosen": wrong_choice(q_bad, q_bad_answer)}, token)
         check("ease drops on repeated wrong", r["card"]["ease"] < ease_after_wrong,
               f"{ease_after_wrong} -> {r['card']['ease']}")
 
@@ -234,7 +286,8 @@ def main():
         check("mock hides answers/solutions",
               all("answer" not in q and "solution" not in q for q in r["questions"]))
         mock_items = [{"question_id": q["id"], "chosen": 0} for q in r["questions"]]
-        status, r = srv.call("POST", "/api/mock/submit", {"items": mock_items}, token)
+        status, r = srv.call("POST", "/api/mock/submit",
+                             {"items": mock_items, "session_id": r["session_id"]}, token)
         check("mock submit scores + reviews", status == 200 and r["total"] == 5
               and 0 <= r["score"] <= 5 and len(r["review"]) == 5)
         status, r = srv.call("POST", "/api/mock", {"exam_id": ec["id"], "count": 5}, token)
@@ -244,8 +297,10 @@ def main():
         check("upgrade refuses without payment/dev flag (402)", status == 402,
               f"status={status}")
         status, r = srv.call("GET", "/api/plans")
-        check("plans list free + pro ₹199", status == 200
-              and r["plans"]["pro"]["price_inr"] == 199)
+        check("plans list free + pro only, no other paid plan", status == 200
+              and r["plans"]["free"]["price_inr"] == 0
+              and r["plans"]["pro49"]["price_inr"] == 49
+              and set(r["plans"]) == {"free", "pro49"})
     finally:
         srv.stop()
 
@@ -254,10 +309,10 @@ def main():
     srv = Server(5098, {"PYQVERSE_DEV_UNLOCK": "1"})
     try:
         status, r = srv.call("POST", "/api/register",
-                             {"email": "pro@test.in", "password": "secret1"})
+                             {"email": "pro@test.in", "password": "secret123", "name": "Pro User"})
         token = r["token"]
         status, r = srv.call("POST", "/api/upgrade", {}, token)
-        check("dev-unlock upgrade activates pro", status == 200 and r["user"]["plan"] == "pro")
+        check("dev-unlock upgrade activates pro", status == 200 and r["user"]["plan"] == "pro49")
         status, exams = srv.call("GET", "/api/exams")
         ec = next(e for e in exams["exams"] if e["code"] == "GATE-EC")
         topic = ec["subjects"][0]["topics"][0]

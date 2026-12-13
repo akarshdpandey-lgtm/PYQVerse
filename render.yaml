@@ -4,19 +4,74 @@ services:
     env: python
     plan: free
     buildCommand: pip install -r requirements.txt
-    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --workers 1
+    # 1 worker on purpose: the rate limiter is in-memory per process
+    # (audit M5/M12), so extra workers would split its buckets. Threads
+    # give concurrency (a slow SMTP call no longer blocks the whole site)
+    # while the limiter stays in one process. Move to 2+ workers only
+    # with a DB/Redis-backed limiter.
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --workers 1 --threads 4
     envVars:
       - key: PYTHON_VERSION
-        value: 3.12.3
+        value: 3.12.11
       - key: PYQVERSE_SECRET
         generateValue: true
-      # SQLite lives on the instance filesystem. On Render's free plan the
-      # filesystem is ephemeral (reset on deploy/spin-down) - attach a
-      # persistent disk and set PYQVERSE_DB=/var/data/pyqverse.db, or move
-      # to Postgres, before real users sign up.
+      # Canonical public origin for password-reset links (audit H2). Without
+      # this the app fell back to the request Host header, so a forged Host
+      # could put a real reset token on an attacker domain. Keep this set to
+      # the real deployed origin; update it if a custom domain is added.
+      - key: APP_BASE_URL
+        value: https://pyqverse.dpdns.org
+      # Persistent database: when DATABASE_URL is set the app uses Postgres
+      # (user accounts, attempts, notebooks, test history all persist across
+      # deploys/restarts) and seeds the question bank on first boot (and tops up missing questions on later deploys).
+      # NOTE: Render's free Postgres expires after 30 days - upgrade the
+      # database plan (or move to Neon/Supabase free tier and paste its
+      # connection string as DATABASE_URL) before real users depend on it.
+      - key: DATABASE_URL
+        sync: false
+      # Google Sign-In code exists but is HIDDEN (founder decision
+      # 13 Dec 2026): login is email + password + email OTP only.
+      # Set GOOGLE_LOGIN_ENABLED=1 (plus client id, see
+      # GOOGLE-AUTH-SETUP.md) to bring the Google button back.
+      - key: GOOGLE_LOGIN_ENABLED
+        value: "0"
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: GOOGLE_CLIENT_SECRET
+        sync: false
+      # Email OTP + password-reset email (SMTP). REQUIRED for login:
+      # without it the API honestly returns 503 instead of fake success.
+      # Gmail: 2-Step Verification on, create an App Password, then
+      # SMTP_HOST=smtp.gmail.com SMTP_PORT=587 SMTP_USER=<gmail>
+      # SMTP_PASS=<app password> SMTP_FROM=PYQVerse <gmail>.
+      # Or Resend/Brevo free SMTP with their host/user/pass.
+      - key: SMTP_HOST
+        sync: false
+      - key: SMTP_PORT
+        value: "587"
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASS
+        sync: false
+      - key: SMTP_FROM
+        sync: false
+      # Fallback SQLite path, only used when DATABASE_URL is unset.
       - key: PYQVERSE_DB
         value: /tmp/pyqverse.db
       # NEVER set this in production: it lets /api/upgrade activate Pro
       # without a verified payment. Local development/testing only.
       - key: PYQVERSE_DEV_UNLOCK
         value: "0"
+      # Payments (UPI QR + UTR, see PAYMENTS-SETUP.md). Launch strategy:
+      # everything is FREE right now and the UI shows no paid plan. Keep
+      # PAYMENTS_ENABLED unset/0; the dormant backend flow only switches
+      # on with "1" plus UPI_ID + ADMIN_EMAIL when the founder decides.
+      - key: PAYMENTS_ENABLED
+        value: "0"
+      - key: UPI_ID
+        sync: false
+      - key: UPI_NAME
+        value: PYQVerse
+      - key: ADMIN_EMAIL
+        sync: false
+

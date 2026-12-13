@@ -1,0 +1,594 @@
+[
+ {
+  "id": "fc-001",
+  "exam": "GATE-EC",
+  "subject": "Networks",
+  "title": "Thevenin equivalent",
+  "front": "How do you find Vth and Rth for a linear network?",
+  "back": "Vth = open-circuit voltage at the terminals. Rth = equivalent resistance seen from the terminals with independent sources turned off (voltage source shorted, current source opened). With dependent sources, Rth = Vth / Isc."
+ },
+ {
+  "id": "fc-002",
+  "exam": "GATE-EC",
+  "subject": "Networks",
+  "title": "Maximum power transfer",
+  "front": "When is maximum power delivered to a load RL?",
+  "back": "When RL = Rth (for a purely resistive source). Pmax = Vth^2 / (4 Rth). For AC, ZL = conjugate of Zth."
+ },
+ {
+  "id": "fc-003",
+  "exam": "GATE-EC",
+  "subject": "Networks",
+  "title": "RC/RL transient",
+  "front": "Voltage across a capacitor after switching?",
+  "back": "vc(t) = vc(inf) + [vc(0+) - vc(inf)] e^(-t/RC). Capacitor voltage and inductor current cannot change instantaneously. Time constant: RC for RC, L/R for RL."
+ },
+ {
+  "id": "fc-004",
+  "exam": "GATE-EC",
+  "subject": "Networks",
+  "title": "Resonance",
+  "front": "Series RLC resonance frequency and Q?",
+  "back": "f0 = 1/(2 pi sqrt(LC)). Q = (1/R) sqrt(L/C) = f0 / bandwidth. At resonance impedance is purely resistive and minimum (series) / maximum (parallel)."
+ },
+ {
+  "id": "fc-005",
+  "exam": "GATE-EC",
+  "subject": "Networks",
+  "title": "Two-port parameters",
+  "front": "Relation between Z, Y and ABCD parameters?",
+  "back": "Y = Z^-1. ABCD (transmission) cascades by matrix multiplication. For a reciprocal network AD - BC = 1; symmetric network has A = D."
+ },
+ {
+  "id": "fc-006",
+  "exam": "GATE-EC",
+  "subject": "Signals and Systems",
+  "title": "Fourier transform pairs",
+  "front": "FT of e^(-at)u(t) and of a rectangular pulse?",
+  "back": "e^(-at)u(t), a>0  <->  1/(a + jw). Rect(t/T) <-> T sinc(wT/2pi) form: T * sin(wT/2)/(wT/2). Duality swaps time and frequency."
+ },
+ {
+  "id": "fc-007",
+  "exam": "GATE-EC",
+  "subject": "Signals and Systems",
+  "title": "Sampling theorem",
+  "front": "Minimum sampling rate to avoid aliasing?",
+  "back": "fs >= 2 fmax (Nyquist rate). Below that, spectra overlap (aliasing) and the signal cannot be recovered exactly."
+ },
+ {
+  "id": "fc-008",
+  "exam": "GATE-EC",
+  "subject": "Signals and Systems",
+  "title": "Laplace ROC",
+  "front": "ROC of a causal vs anti-causal exponential?",
+  "back": "e^(-at)u(t) <-> 1/(s+a), ROC Re(s) > -a (right-sided). -e^(-at)u(-t) <-> 1/(s+a), ROC Re(s) < -a. Same transform, ROC decides the signal."
+ },
+ {
+  "id": "fc-009",
+  "exam": "GATE-EC",
+  "subject": "Signals and Systems",
+  "title": "Z-transform stability",
+  "front": "When is an LTI system stable in z-domain?",
+  "back": "ROC must include the unit circle |z| = 1. Causal + stable => all poles inside the unit circle."
+ },
+ {
+  "id": "fc-010",
+  "exam": "GATE-EC",
+  "subject": "Signals and Systems",
+  "title": "Convolution properties",
+  "front": "Convolution in time equals what in frequency?",
+  "back": "Multiplication: x(t)*h(t) <-> X(w)H(w). Conversely multiplication in time is (1/2pi) convolution in frequency. Energy: integral |x|^2 = (1/2pi) integral |X|^2 (Parseval)."
+ },
+ {
+  "id": "fc-011",
+  "exam": "GATE-EC",
+  "subject": "Control Systems",
+  "title": "Routh-Hurwitz",
+  "front": "Condition for stability from the Routh array?",
+  "back": "All first-column elements must have the same sign (positive). Number of sign changes = number of RHP poles."
+ },
+ {
+  "id": "fc-012",
+  "exam": "GATE-EC",
+  "subject": "Control Systems",
+  "title": "Steady-state error",
+  "front": "ess for type-0/1/2 systems with step input?",
+  "back": "Type 0: ess = 1/(1+Kp). Type 1 and above: ess = 0 for step. Ramp error: type 1 gives 1/Kv, type 0 gives infinity."
+ },
+ {
+  "id": "fc-013",
+  "exam": "GATE-EC",
+  "subject": "Control Systems",
+  "title": "Gain and phase margin",
+  "front": "Definitions of GM and PM?",
+  "back": "PM = 180 + phase at gain-crossover (|G|=1). GM = 1/|G| at phase-crossover (phase = -180 deg). Positive margins (with the usual minimum-phase assumptions) mean stable."
+ },
+ {
+  "id": "fc-014",
+  "exam": "GATE-EC",
+  "subject": "Control Systems",
+  "title": "Second-order response",
+  "front": "Peak overshoot and settling time formulas?",
+  "back": "Mp = exp(-pi zeta / sqrt(1-zeta^2)). Settling time (2%) approx 4/(zeta wn). Damped frequency wd = wn sqrt(1-zeta^2)."
+ },
+ {
+  "id": "fc-015",
+  "exam": "GATE-EC",
+  "subject": "Digital Circuits",
+  "title": "K-map minimisation",
+  "front": "How are groups formed in a K-map?",
+  "back": "Group 1s in powers of two (1,2,4,8...), largest groups first, wrap-around allowed. Each group of 2^k cells eliminates k variables."
+ },
+ {
+  "id": "fc-016",
+  "exam": "GATE-EC",
+  "subject": "Digital Circuits",
+  "title": "Flip-flop timing",
+  "front": "Setup/hold and max clock frequency?",
+  "back": "Data must be stable t_setup before and t_hold after the clock edge. Tclk >= t_cq + t_logic_max + t_setup (+ skew margin)."
+ },
+ {
+  "id": "fc-017",
+  "exam": "GATE-EC",
+  "subject": "Digital Circuits",
+  "title": "Number systems",
+  "front": "2's complement range for n bits?",
+  "back": "Range: -2^(n-1) to 2^(n-1)-1. Negation: invert bits and add 1. Overflow when adding two same-sign numbers gives opposite sign."
+ },
+ {
+  "id": "fc-018",
+  "exam": "GATE-EC",
+  "subject": "Digital Circuits",
+  "title": "ADC/DAC basics",
+  "front": "Resolution and quantization error of an n-bit ADC?",
+  "back": "LSB = Vref / 2^n. Max quantization error = +/- LSB/2. SNR approx 6.02n + 1.76 dB for a full-scale sine."
+ },
+ {
+  "id": "fc-019",
+  "exam": "GATE-EC",
+  "subject": "Electronic Devices",
+  "title": "Diode equation",
+  "front": "Shockley diode current equation?",
+  "back": "I = Is (e^(V/(n Vt)) - 1), Vt = kT/q approx 26 mV at 300 K. Small-signal resistance rd = n Vt / ID."
+ },
+ {
+  "id": "fc-020",
+  "exam": "GATE-EC",
+  "subject": "Electronic Devices",
+  "title": "MOSFET saturation",
+  "front": "Drain current in saturation (long channel)?",
+  "back": "ID = (1/2) mu Cox (W/L) (VGS - Vth)^2 (1 + lambda VDS). Saturation when VDS >= VGS - Vth. gm = mu Cox (W/L)(VGS - Vth) = 2 ID/(VGS - Vth)."
+ },
+ {
+  "id": "fc-021",
+  "exam": "GATE-EC",
+  "subject": "Electronic Devices",
+  "title": "BJT basics",
+  "front": "Relation of IC, IB, IE and alpha/beta?",
+  "back": "IC = beta IB, IE = IC + IB, alpha = IC/IE = beta/(beta+1). Early effect: IC rises slightly with VCE (finite ro = VA/IC)."
+ },
+ {
+  "id": "fc-022",
+  "exam": "GATE-EC",
+  "subject": "Analog Circuits",
+  "title": "Op-amp golden rules",
+  "front": "Ideal op-amp in negative feedback?",
+  "back": "V+ = V- (virtual short) and no input current. Inverting gain = -Rf/R1; non-inverting gain = 1 + Rf/R1. Slew rate limits large-signal bandwidth: fmax = SR/(2 pi Vp)."
+ },
+ {
+  "id": "fc-023",
+  "exam": "GATE-EC",
+  "subject": "Analog Circuits",
+  "title": "Feedback topologies",
+  "front": "Four feedback types and what they stabilise?",
+  "back": "Voltage-series (stabilises voltage gain), current-series (transconductance), voltage-shunt (transresistance), current-shunt (current gain). Negative feedback trades gain for bandwidth and stability."
+ },
+ {
+  "id": "fc-024",
+  "exam": "GATE-EC",
+  "subject": "Communications",
+  "title": "Shannon capacity",
+  "front": "Channel capacity formula?",
+  "back": "C = B log2(1 + SNR) bits/s. No error-free rate above C. Minimum Eb/N0 limit is ln 2, i.e. -1.59 dB."
+ },
+ {
+  "id": "fc-025",
+  "exam": "GATE-EC",
+  "subject": "Communications",
+  "title": "AM/FM bandwidth",
+  "front": "Bandwidth of AM and FM (Carson's rule)?",
+  "back": "AM: BW = 2 fm. FM: BW approx 2 (delta f + fm) = 2 fm (beta + 1), beta = delta f / fm."
+ },
+ {
+  "id": "fc-026",
+  "exam": "GATE-EC",
+  "subject": "Communications",
+  "title": "Matched filter",
+  "front": "Why matched filter, and its SNR?",
+  "back": "Maximises output SNR for a known signal in white noise. Max SNR = 2E/N0 where E is signal energy. Impulse response is time-reversed signal."
+ },
+ {
+  "id": "fc-027",
+  "exam": "GATE-EC",
+  "subject": "Electromagnetics",
+  "title": "Maxwell equations (integral)",
+  "front": "Faraday and Ampere-Maxwell laws?",
+  "back": "oint E.dl = -d/dt integral B.dS. oint H.dl = I_enc + d/dt integral D.dS. Displacement current makes Ampere's law consistent with charge continuity."
+ },
+ {
+  "id": "fc-028",
+  "exam": "GATE-EC",
+  "subject": "Electromagnetics",
+  "title": "Transmission lines",
+  "front": "Reflection coefficient and VSWR?",
+  "back": "Gamma = (ZL - Z0)/(ZL + Z0). VSWR = (1+|Gamma|)/(1-|Gamma|). Quarter-wave line inverts impedance: Zin = Z0^2 / ZL."
+ },
+ {
+  "id": "fc-029",
+  "exam": "GATE-EC",
+  "subject": "Electromagnetics",
+  "title": "Waveguide cutoff",
+  "front": "TE10 cutoff in rectangular waveguide a x b?",
+  "back": "fc = c/(2a) for TE10 (a > b). Below fc the mode is evanescent. Guide wavelength lambda_g = lambda / sqrt(1 - (fc/f)^2)."
+ },
+ {
+  "id": "fc-030",
+  "exam": "GATE-EC",
+  "subject": "Engineering Mathematics",
+  "title": "Eigenvalues",
+  "front": "Key properties of eigenvalues?",
+  "back": "Sum of eigenvalues = trace, product = determinant. Similar matrices share eigenvalues. Symmetric matrix: real eigenvalues, orthogonal eigenvectors."
+ },
+ {
+  "id": "fc-031",
+  "exam": "GATE-EC",
+  "subject": "Engineering Mathematics",
+  "title": "Probability basics",
+  "front": "Bayes theorem and conditional probability?",
+  "back": "P(A|B) = P(B|A) P(A) / P(B). Independent events: P(A and B) = P(A)P(B). Variance Var(X) = E[X^2] - (E X)^2."
+ },
+ {
+  "id": "fc-032",
+  "exam": "GATE-CS",
+  "subject": "Data Structures and Algorithms",
+  "title": "Sorting complexities",
+  "front": "Average/worst case of quicksort, mergesort, heapsort?",
+  "back": "Quicksort: avg O(n log n), worst O(n^2). Mergesort: O(n log n) always, O(n) extra space. Heapsort: O(n log n) always, in-place, not stable."
+ },
+ {
+  "id": "fc-033",
+  "exam": "GATE-CS",
+  "subject": "Data Structures and Algorithms",
+  "title": "Master theorem",
+  "front": "T(n) = aT(n/b) + f(n) cases?",
+  "back": "Compare f(n) with n^(log_b a). If f smaller polynomially: Theta(n^(log_b a)). If equal: Theta(n^(log_b a) log n). If f larger and regularity holds: Theta(f(n))."
+ },
+ {
+  "id": "fc-034",
+  "exam": "GATE-CS",
+  "subject": "Data Structures and Algorithms",
+  "title": "Graph algorithms",
+  "front": "Dijkstra vs Bellman-Ford vs Floyd-Warshall?",
+  "back": "Dijkstra: non-negative edges, O((V+E) log V). Bellman-Ford: handles negative edges, O(VE), detects negative cycles. Floyd-Warshall: all pairs, O(V^3)."
+ },
+ {
+  "id": "fc-035",
+  "exam": "GATE-CS",
+  "subject": "Data Structures and Algorithms",
+  "title": "Hashing",
+  "front": "Load factor and expected search cost?",
+  "back": "Load factor alpha = n/m. Chaining: expected search O(1 + alpha). Open addressing degrades sharply as alpha approaches 1."
+ },
+ {
+  "id": "fc-036",
+  "exam": "GATE-CS",
+  "subject": "Operating Systems",
+  "title": "CPU scheduling",
+  "front": "FCFS convoy effect; SJF optimality?",
+  "back": "FCFS can make short jobs wait behind a long one (convoy effect). SJF/SRTF minimises average waiting time but needs burst-time prediction."
+ },
+ {
+  "id": "fc-037",
+  "exam": "GATE-CS",
+  "subject": "Operating Systems",
+  "title": "Deadlock conditions",
+  "front": "Four necessary conditions for deadlock?",
+  "back": "Mutual exclusion, hold and wait, no preemption, circular wait. Break any one to prevent deadlock. Banker's algorithm = avoidance."
+ },
+ {
+  "id": "fc-038",
+  "exam": "GATE-CS",
+  "subject": "Operating Systems",
+  "title": "Paging",
+  "front": "Effective access time with TLB?",
+  "back": "EAT = hit_ratio*(TLB + mem) + (1-hit_ratio)*(TLB + 2*mem). Page fault adds disk service time, dominating EAT even at tiny fault rates."
+ },
+ {
+  "id": "fc-039",
+  "exam": "GATE-CS",
+  "subject": "DBMS",
+  "title": "Normal forms",
+  "front": "2NF, 3NF, BCNF in one line each?",
+  "back": "2NF: no partial dependency on a composite key. 3NF: no transitive dependency (or RHS prime). BCNF: every determinant is a superkey."
+ },
+ {
+  "id": "fc-040",
+  "exam": "GATE-CS",
+  "subject": "DBMS",
+  "title": "Transactions",
+  "front": "ACID and serializability?",
+  "back": "Atomicity, Consistency, Isolation, Durability. Conflict-serializable iff precedence graph is acyclic. Strict 2PL prevents cascading aborts."
+ },
+ {
+  "id": "fc-041",
+  "exam": "GATE-CS",
+  "subject": "Computer Networks",
+  "title": "TCP vs UDP",
+  "front": "Key differences and TCP reliability tools?",
+  "back": "TCP: connection-oriented, reliable, ordered, congestion control (slow start, AIMD). UDP: datagrams, no guarantees, low overhead. TCP header 20 bytes min, UDP 8."
+ },
+ {
+  "id": "fc-042",
+  "exam": "GATE-CS",
+  "subject": "Computer Networks",
+  "title": "Subnetting",
+  "front": "Hosts in a /n subnet; classless basics?",
+  "back": "Usable hosts = 2^(32-n) - 2. Network address = IP AND mask. Longest-prefix match decides forwarding."
+ },
+ {
+  "id": "fc-043",
+  "exam": "GATE-CS",
+  "subject": "Theory of Computation",
+  "title": "Automata hierarchy",
+  "front": "DFA/NFA/PDA/TM power order?",
+  "back": "Regular (DFA=NFA) subset of CFL (PDA) subset of CSL subset of recursive subset of RE (TM). NFA to DFA: subset construction, up to 2^n states."
+ },
+ {
+  "id": "fc-044",
+  "exam": "GATE-CS",
+  "subject": "Theory of Computation",
+  "title": "Pumping lemma use",
+  "front": "How is pumping lemma used?",
+  "back": "To prove a language is NOT regular/CFL: assume it is, take a long string, show every split pumped breaks membership. It can never prove regularity."
+ },
+ {
+  "id": "fc-045",
+  "exam": "GATE-CS",
+  "subject": "Discrete Mathematics",
+  "title": "Counting",
+  "front": "Permutations vs combinations; pigeonhole?",
+  "back": "P(n,r) = n!/(n-r)!, C(n,r) = n!/(r!(n-r)!). Pigeonhole: n+1 items in n boxes => some box has at least 2."
+ },
+ {
+  "id": "fc-046",
+  "exam": "GATE-CS",
+  "subject": "Compiler Design",
+  "title": "Parsing",
+  "front": "LL(1) vs LR(1)?",
+  "back": "LL(1): top-down, 1 lookahead, needs left-recursion removal and left factoring. LR(1): bottom-up, handles larger grammar class. FIRST/FOLLOW drive LL table construction."
+ },
+ {
+  "id": "fc-047",
+  "exam": "GATE-CS",
+  "subject": "Computer Organization",
+  "title": "Cache performance",
+  "front": "AMAT formula?",
+  "back": "AMAT = hit time + miss rate x miss penalty. Larger blocks cut compulsory misses but raise miss penalty; associativity cuts conflict misses."
+ },
+ {
+  "id": "fc-048",
+  "exam": "GATE-CS",
+  "subject": "Digital Logic",
+  "title": "Boolean algebra",
+  "front": "De Morgan and consensus theorem?",
+  "back": "(A+B)' = A'B'; (AB)' = A'+B'. Consensus: AB + A'C + BC = AB + A'C (BC is redundant)."
+ },
+ {
+  "id": "fc-049",
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "title": "Kinematics equations",
+  "front": "Equations of motion for constant acceleration?",
+  "back": "v = u + at; s = ut + (1/2)at^2; v^2 = u^2 + 2as. Projectile range R = u^2 sin(2 theta)/g, max at 45 degrees."
+ },
+ {
+  "id": "fc-050",
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "title": "Work-energy theorem",
+  "front": "Work done and kinetic energy relation?",
+  "back": "W_net = delta KE = (1/2)m(v^2 - u^2). Conservative forces: W = -delta U. Power P = F . v."
+ },
+ {
+  "id": "fc-051",
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "title": "Rotational motion",
+  "front": "Torque, angular momentum, moment of inertia?",
+  "back": "tau = I alpha = r x F. L = I omega, conserved when net external torque is zero. Rolling without slipping: v = omega R, KE = (1/2)mv^2(1 + k^2/R^2)."
+ },
+ {
+  "id": "fc-052",
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "title": "Electrostatics",
+  "front": "Field/potential of point charge; Gauss law?",
+  "back": "E = kq/r^2, V = kq/r (k = 1/(4 pi eps0)). Gauss: flux = q_enc/eps0. Capacitance of parallel plate: C = eps0 A/d."
+ },
+ {
+  "id": "fc-053",
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "title": "Optics formulas",
+  "front": "Mirror/lens formula and magnification?",
+  "back": "Mirror: 1/f = 1/v + 1/u, m = -v/u. Lens: 1/f = 1/v - 1/u, m = v/u. Lensmaker: 1/f = (mu-1)(1/R1 - 1/R2)."
+ },
+ {
+  "id": "fc-054",
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "title": "Modern physics",
+  "front": "Photoelectric equation and de Broglie wavelength?",
+  "back": "Kmax = hf - phi. lambda = h/p = h/sqrt(2m KE). Bohr: E_n = -13.6 Z^2/n^2 eV."
+ },
+ {
+  "id": "fc-055",
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "title": "Mole concept",
+  "front": "Molarity, molality, mole fraction?",
+  "back": "Molarity = moles/litre of solution (T-dependent). Molality = moles/kg solvent. Mole fraction x_A = n_A/(n_A + n_B)."
+ },
+ {
+  "id": "fc-056",
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "title": "Thermodynamics",
+  "front": "Delta G, Delta H, Delta S relations?",
+  "back": "Delta G = Delta H - T Delta S. Spontaneous if Delta G < 0. Delta G = -nFE_cell = -RT ln K."
+ },
+ {
+  "id": "fc-057",
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "title": "Chemical kinetics",
+  "front": "Rate laws and half-life (first order)?",
+  "back": "First order: k = (2.303/t) log([A]0/[A]), t_half = 0.693/k (independent of concentration). Arrhenius: k = A e^(-Ea/RT)."
+ },
+ {
+  "id": "fc-058",
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "title": "pH and buffers",
+  "front": "pH definition; Henderson-Hasselbalch?",
+  "back": "pH = -log[H+], pH + pOH = 14 at 25 C. Buffer: pH = pKa + log([salt]/[acid])."
+ },
+ {
+  "id": "fc-059",
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "title": "Quadratic equations",
+  "front": "Roots, discriminant, sum/product?",
+  "back": "x = [-b +/- sqrt(b^2 - 4ac)]/(2a). Sum = -b/a, product = c/a. D > 0 real distinct, D = 0 equal, D < 0 complex."
+ },
+ {
+  "id": "fc-060",
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "title": "AP/GP sums",
+  "front": "Sum of n terms of AP and GP?",
+  "back": "AP: Sn = n/2 [2a + (n-1)d]. GP: Sn = a(r^n - 1)/(r - 1); infinite GP (r<1): a/(1-r)."
+ },
+ {
+  "id": "fc-061",
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "title": "Trigonometry identities",
+  "front": "sin^2+cos^2, double angle, tan(A+B)?",
+  "back": "sin^2 x + cos^2 x = 1. sin 2x = 2 sin x cos x. cos 2x = 2cos^2 x - 1 = 1 - 2 sin^2 x. tan(A+B) = (tan A + tan B)/(1 - tan A tan B)."
+ },
+ {
+  "id": "fc-062",
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "title": "Calculus essentials",
+  "front": "Derivative/integral of standard functions?",
+  "back": "d/dx x^n = n x^(n-1); d/dx e^x = e^x; d/dx ln x = 1/x; d/dx sin x = cos x. Integral 1/x dx = ln|x| + C; integration by parts: int u dv = uv - int v du."
+ },
+ {
+  "id": "fc-063",
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "title": "Probability",
+  "front": "Conditional probability and Bayes (JEE form)?",
+  "back": "P(A|B) = P(A and B)/P(B). Independent: P(A and B) = P(A)P(B). Binomial: P(X=r) = C(n,r) p^r q^(n-r)."
+ },
+ {
+  "id": "fc-064",
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "title": "Vectors and 3D",
+  "front": "Dot/cross product and plane equation?",
+  "back": "a.b = |a||b| cos theta; |a x b| = |a||b| sin theta = area of parallelogram. Plane: ax + by + cz = d, normal (a,b,c). Distance from point = |ax1+by1+cz1-d|/sqrt(a^2+b^2+c^2)."
+ },
+ {
+  "id": "fc-065",
+  "exam": "NEET",
+  "subject": "Biology",
+  "title": "Cell organelles",
+  "front": "Powerhouse, protein factory, suicide bag?",
+  "back": "Mitochondria: ATP (powerhouse). Ribosomes: protein synthesis. Lysosomes: digestive enzymes (suicide bags). Golgi: packaging and dispatch."
+ },
+ {
+  "id": "fc-066",
+  "exam": "NEET",
+  "subject": "Biology",
+  "title": "Photosynthesis",
+  "front": "Overall equation and site of light reactions?",
+  "back": "6CO2 + 12H2O -> C6H12O6 + 6O2 + 6H2O. Light reactions: thylakoid membrane (ATP + NADPH). Calvin cycle: stroma. O2 comes from water splitting (PS II)."
+ },
+ {
+  "id": "fc-067",
+  "exam": "NEET",
+  "subject": "Biology",
+  "title": "Human heart",
+  "front": "Pacemaker, valves, double circulation?",
+  "back": "SA node = pacemaker. Tricuspid (right AV), bicuspid/mitral (left AV), semilunar at aorta/pulmonary artery. Double circulation: pulmonary + systemic, no mixing in humans."
+ },
+ {
+  "id": "fc-068",
+  "exam": "NEET",
+  "subject": "Biology",
+  "title": "Genetics ratios",
+  "front": "Monohybrid and dihybrid F2 ratios?",
+  "back": "Monohybrid: phenotypic 3:1, genotypic 1:2:1. Dihybrid: 9:3:3:1. Test cross 1:1 (mono), 1:1:1:1 (di). Incomplete dominance: 1:2:1 phenotypic."
+ },
+ {
+  "id": "fc-069",
+  "exam": "NEET",
+  "subject": "Biology",
+  "title": "DNA replication",
+  "front": "Semiconservative proof and key enzymes?",
+  "back": "Meselson-Stahl (N15/N14) proved semiconservative replication. Helicase unwinds, primase lays primer, DNA polymerase III extends 5'->3', ligase joins Okazaki fragments."
+ },
+ {
+  "id": "fc-070",
+  "exam": "NEET",
+  "subject": "Biology",
+  "title": "Plant hormones",
+  "front": "Auxin, gibberellin, cytokinin, ABA, ethylene roles?",
+  "back": "Auxin: elongation, apical dominance. Gibberellin: stem elongation, seed germination. Cytokinin: cell division. ABA: stress, stomatal closure. Ethylene: fruit ripening."
+ },
+ {
+  "id": "fc-071",
+  "exam": "NEET",
+  "subject": "Chemistry",
+  "title": "Periodic trends",
+  "front": "Atomic radius, IE, electronegativity trends?",
+  "back": "Across a period: radius decreases, IE and electronegativity increase. Down a group: radius increases, IE decreases. Noble gases have highest IE in period."
+ },
+ {
+  "id": "fc-072",
+  "exam": "NEET",
+  "subject": "Chemistry",
+  "title": "Organic basics",
+  "front": "IUPAC priority order of functional groups?",
+  "back": "Carboxylic acid > anhydride > ester > acid halide > amide > nitrile > aldehyde > ketone > alcohol > amine > alkene > alkyne."
+ },
+ {
+  "id": "fc-073",
+  "exam": "NEET",
+  "subject": "Physics",
+  "title": "Units and dimensions",
+  "front": "Dimensional formulas: force, energy, power?",
+  "back": "Force [MLT^-2], Energy [ML^2T^-2], Power [ML^2T^-3], Pressure [ML^-1T^-2]. Same dimensions does not mean same quantity (torque vs energy)."
+ },
+ {
+  "id": "fc-074",
+  "exam": "NEET",
+  "subject": "Physics",
+  "title": "Gravitation",
+  "front": "Escape velocity and orbital velocity?",
+  "back": "v_escape = sqrt(2gR) = 11.2 km/s for Earth. v_orbit (near surface) = sqrt(gR) = 7.9 km/s. Kepler: T^2 proportional to r^3."
+ }
+]

@@ -1,0 +1,715 @@
+[
+  {
+    "id": "diag-001",
+    "title": "RC charging curve",
+    "exams": [
+      "GATE-EC",
+      "JEE-MAIN"
+    ],
+    "subjects": [
+      "Networks",
+      "Physics"
+    ],
+    "topic_keywords": [
+      "rc circuit",
+      "capacitor charging",
+      "rc transient",
+      "time constant rc"
+    ],
+    "caption": "Capacitor voltage rises as Vc = Vs(1 - e^(-t/RC)); at t = RC it reaches 63.2% of Vs.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><line x1='45' y1='165' x2='295' y2='165' stroke='#1f2937' stroke-width='1.5'/><line x1='45' y1='165' x2='45' y2='25' stroke='#1f2937' stroke-width='1.5'/><polyline points='288,161 295,165 288,169' fill='none' stroke='#1f2937' stroke-width='1.5'/><polyline points='41,32 45,25 49,32' fill='none' stroke='#1f2937' stroke-width='1.5'/><line x1='45' y1='45' x2='295' y2='45' stroke='#b45309' stroke-width='1.5' stroke-dasharray='5,4'/><path d='M45,165 C90,80 130,55 295,46' fill='none' stroke='#14532d' stroke-width='3'/><text x='270' y='38' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Vs</text><text x='95' y='175' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>t</text><text x='28' y='60' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Vc</text><line x1='120' y1='165' x2='120' y2='82' stroke='#1d4ed8' stroke-width='1.2' stroke-dasharray='4,3'/><line x1='45' y1='82' x2='120' y2='82' stroke='#1d4ed8' stroke-width='1.2' stroke-dasharray='4,3'/><text x='120' y='182' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>RC</text><text x='72' y='78' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>0.632 Vs</text><text x='210' y='95' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Vc=Vs(1-e^-t/RC)</text></svg>"
+  },
+  {
+    "id": "diag-002",
+    "title": "RL transient current rise",
+    "exams": [
+      "GATE-EC",
+      "JEE-MAIN"
+    ],
+    "subjects": [
+      "Networks",
+      "Physics"
+    ],
+    "topic_keywords": [
+      "rl circuit",
+      "inductor current transient",
+      "rl transient",
+      "time constant l/r"
+    ],
+    "caption": "Inductor current rises as i = (Vs/R)(1 - e^(-Rt/L)) with time constant L/R; inductor opposes sudden current change.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><line x1='45' y1='165' x2='295' y2='165' stroke='#1f2937' stroke-width='1.5'/><line x1='45' y1='165' x2='45' y2='25' stroke='#1f2937' stroke-width='1.5'/><polyline points='288,161 295,165 288,169' fill='none' stroke='#1f2937' stroke-width='1.5'/><polyline points='41,32 45,25 49,32' fill='none' stroke='#1f2937' stroke-width='1.5'/><line x1='45' y1='45' x2='295' y2='45' stroke='#b45309' stroke-width='1.5' stroke-dasharray='5,4'/><path d='M45,165 C90,80 130,55 295,46' fill='none' stroke='#1d4ed8' stroke-width='3'/><text x='262' y='38' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Vs/R</text><text x='95' y='175' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>t</text><text x='28' y='60' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>iL</text><line x1='120' y1='165' x2='120' y2='82' stroke='#14532d' stroke-width='1.2' stroke-dasharray='4,3'/><text x='120' y='182' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>L/R</text><text x='72' y='78' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>63.2%</text><text x='205' y='100' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>i=(Vs/R)(1-e^-Rt/L)</text></svg>"
+  },
+  {
+    "id": "diag-003",
+    "title": "Series resonance current curve",
+    "exams": [
+      "GATE-EC"
+    ],
+    "subjects": [
+      "Networks"
+    ],
+    "topic_keywords": [
+      "series resonance",
+      "resonant frequency series rlc",
+      "series rlc",
+      "quality factor bandwidth"
+    ],
+    "caption": "In series RLC, current is maximum at resonance f0 where XL = XC and impedance is minimum (= R).",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><line x1='45' y1='165' x2='295' y2='165' stroke='#1f2937' stroke-width='1.5'/><line x1='45' y1='165' x2='45' y2='25' stroke='#1f2937' stroke-width='1.5'/><polyline points='288,161 295,165 288,169' fill='none' stroke='#1f2937' stroke-width='1.5'/><polyline points='41,32 45,25 49,32' fill='none' stroke='#1f2937' stroke-width='1.5'/><path d='M55,160 C110,155 135,45 165,40 C195,45 220,155 285,160' fill='none' stroke='#14532d' stroke-width='3'/><line x1='165' y1='165' x2='165' y2='40' stroke='#b45309' stroke-width='1.2' stroke-dasharray='4,3'/><text x='165' y='182' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>f0</text><text x='165' y='32' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Imax=V/R</text><text x='28' y='60' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>I</text><text x='280' y='182' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>f</text><line x1='138' y1='78' x2='192' y2='78' stroke='#1d4ed8' stroke-width='1.5'/><text x='165' y='70' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>BW</text><text x='105' y='120' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>XL&lt;XC</text><text x='230' y='120' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>XL&gt;XC</text></svg>"
+  },
+  {
+    "id": "diag-004",
+    "title": "Parallel resonance impedance curve",
+    "exams": [
+      "GATE-EC"
+    ],
+    "subjects": [
+      "Networks"
+    ],
+    "topic_keywords": [
+      "parallel resonance",
+      "parallel rlc",
+      "antiresonance",
+      "tank circuit"
+    ],
+    "caption": "In parallel RLC (tank), impedance is maximum at resonance and line current is minimum.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><line x1='45' y1='165' x2='295' y2='165' stroke='#1f2937' stroke-width='1.5'/><line x1='45' y1='165' x2='45' y2='25' stroke='#1f2937' stroke-width='1.5'/><polyline points='288,161 295,165 288,169' fill='none' stroke='#1f2937' stroke-width='1.5'/><polyline points='41,32 45,25 49,32' fill='none' stroke='#1f2937' stroke-width='1.5'/><path d='M55,160 C110,155 135,45 165,40 C195,45 220,155 285,160' fill='none' stroke='#b45309' stroke-width='3'/><line x1='165' y1='165' x2='165' y2='40' stroke='#14532d' stroke-width='1.2' stroke-dasharray='4,3'/><text x='165' y='182' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>f0</text><text x='165' y='32' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>|Z|max</text><text x='30' y='60' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>|Z|</text><text x='280' y='182' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>f</text><text x='90' y='100' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>line I min</text><text x='235' y='100' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>at f0</text></svg>"
+  },
+  {
+    "id": "diag-005",
+    "title": "Op-amp inverting amplifier",
+    "exams": [
+      "GATE-EC"
+    ],
+    "subjects": [
+      "Analog Circuits"
+    ],
+    "topic_keywords": [
+      "inverting amplifier",
+      "op-amp inverting",
+      "virtual ground inverting"
+    ],
+    "caption": "Inverting amplifier: gain Av = -Rf/R1, input at virtual ground, output 180 degrees out of phase.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><line x1='20' y1='70' x2='70' y2='70' stroke='#14532d' stroke-width='2'/><rect x='70' y='58' width='38' height='24' rx='4' fill='#dcfce7' stroke='#14532d' stroke-width='2'/><text x='89' y='74' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>R1</text><line x1='108' y1='70' x2='145' y2='70' stroke='#14532d' stroke-width='2'/><polyline points='145,45 145,125 225,85 145,45' fill='#dcfce7' stroke='#14532d' stroke-width='2'/><text x='158' y='72' font-size='13' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>-</text><text x='158' y='112' font-size='13' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>+</text><line x1='145' y1='110' x2='120' y2='110' stroke='#14532d' stroke-width='2'/><line x1='120' y1='110' x2='120' y2='150' stroke='#14532d' stroke-width='2'/><line x1='105' y1='150' x2='135' y2='150' stroke='#14532d' stroke-width='2'/><line x1='112' y1='157' x2='128' y2='157' stroke='#14532d' stroke-width='2'/><line x1='225' y1='85' x2='285' y2='85' stroke='#14532d' stroke-width='2'/><line x1='126' y1='70' x2='126' y2='35' stroke='#14532d' stroke-width='2'/><line x1='126' y1='35' x2='205' y2='35' stroke='#14532d' stroke-width='2'/><rect x='160' y='23' width='38' height='24' rx='4' fill='#fef3c7' stroke='#14532d' stroke-width='2'/><text x='179' y='39' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Rf</text><line x1='205' y1='35' x2='205' y2='72' stroke='#14532d' stroke-width='2'/><circle cx='126' cy='70' r='3' fill='#14532d' stroke='#14532d' stroke-width='2'/><text x='35' y='60' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Vin</text><text x='285' y='75' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Vout</text><text x='160' y='175' font-size='13' fill='#14532d' text-anchor='middle' font-weight='bold' font-family='sans-serif'>Av = -Rf / R1</text><text x='126' y='92' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>virtual gnd</text></svg>"
+  },
+  {
+    "id": "diag-006",
+    "title": "Op-amp non-inverting amplifier",
+    "exams": [
+      "GATE-EC"
+    ],
+    "subjects": [
+      "Analog Circuits"
+    ],
+    "topic_keywords": [
+      "non-inverting amplifier",
+      "op-amp non inverting",
+      "noninverting gain"
+    ],
+    "caption": "Non-inverting amplifier: gain Av = 1 + Rf/R1, output in phase with input.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><polyline points='145,45 145,125 225,85 145,45' fill='#dcfce7' stroke='#14532d' stroke-width='2'/><text x='158' y='72' font-size='13' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>-</text><text x='158' y='112' font-size='13' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>+</text><line x1='70' y1='110' x2='145' y2='110' stroke='#14532d' stroke-width='2'/><text x='50' y='104' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Vin</text><line x1='145' y1='70' x2='115' y2='70' stroke='#14532d' stroke-width='2'/><line x1='115' y1='70' x2='115' y2='140' stroke='#14532d' stroke-width='2'/><rect x='96' y='105' width='38' height='24' rx='4' fill='#dcfce7' stroke='#14532d' stroke-width='2'/><text x='115' y='121' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>R1</text><line x1='115' y1='129' x2='115' y2='155' stroke='#14532d' stroke-width='2'/><line x1='100' y1='155' x2='130' y2='155' stroke='#14532d' stroke-width='2'/><line x1='107' y1='162' x2='123' y2='162' stroke='#14532d' stroke-width='2'/><line x1='115' y1='70' x2='115' y2='35' stroke='#14532d' stroke-width='2'/><line x1='115' y1='35' x2='205' y2='35' stroke='#14532d' stroke-width='2'/><rect x='155' y='23' width='38' height='24' rx='4' fill='#fef3c7' stroke='#14532d' stroke-width='2'/><text x='174' y='39' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Rf</text><line x1='205' y1='35' x2='205' y2='72' stroke='#14532d' stroke-width='2'/><line x1='225' y1='85' x2='285' y2='85' stroke='#14532d' stroke-width='2'/><circle cx='115' cy='70' r='3' fill='#14532d' stroke='#14532d' stroke-width='2'/><text x='285' y='75' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Vout</text><text x='170' y='188' font-size='13' fill='#14532d' text-anchor='middle' font-weight='bold' font-family='sans-serif'>Av = 1 + Rf / R1</text></svg>"
+  },
+  {
+    "id": "diag-007",
+    "title": "PN diode I-V characteristic",
+    "exams": [
+      "GATE-EC"
+    ],
+    "subjects": [
+      "Electronic Devices"
+    ],
+    "topic_keywords": [
+      "diode i-v",
+      "diode characteristic",
+      "forward bias diode",
+      "reverse saturation current"
+    ],
+    "caption": "Diode conducts strongly after cut-in voltage (~0.7 V for Si); reverse current is tiny saturation current until breakdown.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><line x1='160' y1='100' x2='300' y2='100' stroke='#1f2937' stroke-width='1.5'/><line x1='160' y1='100' x2='160' y2='20' stroke='#1f2937' stroke-width='1.5'/><polyline points='293,96 300,100 293,104' fill='none' stroke='#1f2937' stroke-width='1.5'/><polyline points='156,27 160,20 164,27' fill='none' stroke='#1f2937' stroke-width='1.5'/><line x1='160' y1='100' x2='160' y2='180' stroke='#1f2937' stroke-width='1.5'/><line x1='160' y1='100' x2='25' y2='100' stroke='#1f2937' stroke-width='1.5'/><path d='M35,108 L150,104 C185,102 205,95 218,55 C225,35 232,25 240,20' fill='none' stroke='#14532d' stroke-width='3'/><path d='M45,180 C48,130 52,112 70,106' fill='none' stroke='#b91c1c' stroke-width='2'/><text x='270' y='90' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>V</text><text x='175' y='32' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>I</text><text x='218' y='118' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>0.7V</text><line x1='218' y1='100' x2='218' y2='60' stroke='#1d4ed8' stroke-width='1.2' stroke-dasharray='4,3'/><text x='95' y='88' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>-Is</text><text x='75' y='175' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>breakdown</text><text x='245' y='55' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>forward</text></svg>"
+  },
+  {
+    "id": "diag-008",
+    "title": "Zener diode I-V and regulation",
+    "exams": [
+      "GATE-EC"
+    ],
+    "subjects": [
+      "Electronic Devices"
+    ],
+    "topic_keywords": [
+      "zener diode",
+      "zener breakdown",
+      "voltage regulator zener"
+    ],
+    "caption": "Zener diode operates in reverse breakdown at Vz, holding voltage nearly constant over a range of current.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><line x1='170' y1='100' x2='300' y2='100' stroke='#1f2937' stroke-width='1.5'/><line x1='170' y1='100' x2='170' y2='20' stroke='#1f2937' stroke-width='1.5'/><polyline points='293,96 300,100 293,104' fill='none' stroke='#1f2937' stroke-width='1.5'/><polyline points='166,27 170,20 174,27' fill='none' stroke='#1f2937' stroke-width='1.5'/><line x1='170' y1='100' x2='170' y2='180' stroke='#1f2937' stroke-width='1.5'/><line x1='170' y1='100' x2='25' y2='100' stroke='#1f2937' stroke-width='1.5'/><path d='M185,102 C215,100 230,80 238,40' fill='none' stroke='#14532d' stroke-width='3'/><path d='M165,104 L95,106 C82,107 78,130 76,175' fill='none' stroke='#b91c1c' stroke-width='3'/><line x1='82' y1='100' x2='82' y2='165' stroke='#1d4ed8' stroke-width='1.2' stroke-dasharray='4,3'/><text x='82' y='90' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>-Vz</text><text x='270' y='90' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>V</text><text x='185' y='32' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>I</text><text x='120' y='140' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>reverse breakdown</text><text x='240' y='70' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>forward</text></svg>"
+  },
+  {
+    "id": "diag-009",
+    "title": "BJT output characteristics",
+    "exams": [
+      "GATE-EC"
+    ],
+    "subjects": [
+      "Electronic Devices"
+    ],
+    "topic_keywords": [
+      "bjt output characteristics",
+      "collector current bjt",
+      "common emitter characteristics",
+      "early effect"
+    ],
+    "caption": "BJT Ic vs Vce for stepped Ib: saturation at low Vce, active region nearly flat, slight rise due to Early effect.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><line x1='45' y1='165' x2='295' y2='165' stroke='#1f2937' stroke-width='1.5'/><line x1='45' y1='165' x2='45' y2='25' stroke='#1f2937' stroke-width='1.5'/><polyline points='288,161 295,165 288,169' fill='none' stroke='#1f2937' stroke-width='1.5'/><polyline points='41,32 45,25 49,32' fill='none' stroke='#1f2937' stroke-width='1.5'/><path d='M45,165 C65,137 85,132 290,117' fill='none' stroke='#14532d' stroke-width='2.5'/><path d='M45,165 C65,109 85,104 290,89' fill='none' stroke='#1d4ed8' stroke-width='2.5'/><path d='M45,165 C65,81 85,76 290,61' fill='none' stroke='#b45309' stroke-width='2.5'/><path d='M45,165 C65,53 85,48 290,33' fill='none' stroke='#b91c1c' stroke-width='2.5'/><text x='28' y='55' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Ic</text><text x='280' y='182' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Vce</text><text x='250' y='42' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Ib4</text><text x='250' y='70' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Ib3</text><text x='250' y='98' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Ib2</text><text x='250' y='126' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Ib1</text><line x1='85' y1='165' x2='85' y2='35' stroke='#1d4ed8' stroke-width='1.2' stroke-dasharray='4,3'/><text x='68' y='182' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Vce(sat)</text><text x='180' y='175' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>active region</text></svg>"
+  },
+  {
+    "id": "diag-010",
+    "title": "MOSFET output characteristics",
+    "exams": [
+      "GATE-EC"
+    ],
+    "subjects": [
+      "Electronic Devices"
+    ],
+    "topic_keywords": [
+      "mosfet output characteristics",
+      "mosfet saturation region",
+      "id vds",
+      "threshold voltage mosfet"
+    ],
+    "caption": "MOSFET Id rises linearly then saturates for Vds >= Vgs - Vth; higher Vgs gives higher saturation current.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><line x1='45' y1='165' x2='295' y2='165' stroke='#1f2937' stroke-width='1.5'/><line x1='45' y1='165' x2='45' y2='25' stroke='#1f2937' stroke-width='1.5'/><polyline points='288,161 295,165 288,169' fill='none' stroke='#1f2937' stroke-width='1.5'/><polyline points='41,32 45,25 49,32' fill='none' stroke='#1f2937' stroke-width='1.5'/><path d='M45,165 C90,135 120,130 290,128' fill='none' stroke='#14532d' stroke-width='2.5'/><path d='M45,165 C90,105 120,100 290,98' fill='none' stroke='#1d4ed8' stroke-width='2.5'/><path d='M45,165 C90,75 120,70 290,68' fill='none' stroke='#b45309' stroke-width='2.5'/><text x='28' y='55' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Id</text><text x='280' y='182' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Vds</text><text x='250' y='62' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Vgs3</text><text x='250' y='92' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Vgs2</text><text x='250' y='122' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Vgs1</text><path d='M45,165 C110,110 160,55 210,30' fill='none' stroke='#b91c1c' stroke-width='1.5'/><text x='185' y='45' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>pinch-off locus</text><text x='105' y='150' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>linear</text><text x='215' y='150' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>saturation</text></svg>"
+  },
+  {
+    "id": "diag-011",
+    "title": "AM spectrum",
+    "exams": [
+      "GATE-EC"
+    ],
+    "subjects": [
+      "Communications"
+    ],
+    "topic_keywords": [
+      "amplitude modulation spectrum",
+      "am sidebands",
+      "am bandwidth",
+      "modulation index am"
+    ],
+    "caption": "AM has carrier fc and two sidebands fc +/- fm; bandwidth = 2 fm.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><line x1='35' y1='160' x2='300' y2='160' stroke='#1f2937' stroke-width='1.5'/><line x1='160' y1='160' x2='160' y2='35' stroke='#14532d' stroke-width='3'/><line x1='95' y1='160' x2='95' y2='85' stroke='#1d4ed8' stroke-width='3'/><line x1='225' y1='160' x2='225' y2='85' stroke='#1d4ed8' stroke-width='3'/><text x='160' y='28' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>fc</text><text x='95' y='78' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>fc-fm</text><text x='225' y='78' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>fc+fm</text><text x='160' y='150' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Ac</text><text x='95' y='150' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>mAc/2</text><text x='225' y='150' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>mAc/2</text><line x1='95' y1='175' x2='225' y2='175' stroke='#b45309' stroke-width='1.5'/><text x='160' y='192' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>BW = 2 fm</text><text x='285' y='175' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>f</text></svg>"
+  },
+  {
+    "id": "diag-012",
+    "title": "FM spectrum (Bessel sidebands)",
+    "exams": [
+      "GATE-EC"
+    ],
+    "subjects": [
+      "Communications"
+    ],
+    "topic_keywords": [
+      "frequency modulation spectrum",
+      "fm sidebands",
+      "carson rule",
+      "bessel fm",
+      "modulation index fm"
+    ],
+    "caption": "FM produces sidebands at fc +/- n fm with Bessel amplitudes; Carson bandwidth approx 2(delta f + fm).",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><line x1='25' y1='160' x2='305' y2='160' stroke='#1f2937' stroke-width='1.5'/><line x1='55' y1='160' x2='55' y2='125' stroke='#1d4ed8' stroke-width='3'/><line x1='85' y1='160' x2='85' y2='95' stroke='#1d4ed8' stroke-width='3'/><line x1='115' y1='160' x2='115' y2='65' stroke='#b45309' stroke-width='3'/><line x1='160' y1='160' x2='160' y2='105' stroke='#14532d' stroke-width='3'/><line x1='205' y1='160' x2='205' y2='65' stroke='#b45309' stroke-width='3'/><line x1='235' y1='160' x2='235' y2='95' stroke='#1d4ed8' stroke-width='3'/><line x1='265' y1='160' x2='265' y2='125' stroke='#1d4ed8' stroke-width='3'/><text x='160' y='95' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>fc</text><text x='115' y='55' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>fc-fm</text><text x='205' y='55' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>fc+fm</text><text x='55' y='115' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>fc-3fm</text><text x='265' y='115' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>fc+3fm</text><line x1='55' y1='175' x2='265' y2='175' stroke='#b91c1c' stroke-width='1.5'/><text x='160' y='192' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>BW approx 2(delta-f + fm)  Carson</text></svg>"
+  },
+  {
+    "id": "diag-013",
+    "title": "Bode magnitude plot (single pole)",
+    "exams": [
+      "GATE-EC"
+    ],
+    "subjects": [
+      "Control Systems",
+      "Analog Circuits"
+    ],
+    "topic_keywords": [
+      "bode plot",
+      "bode magnitude",
+      "gain margin phase margin",
+      "corner frequency bode"
+    ],
+    "caption": "Single-pole low-pass: flat 0 dB till corner wc, then -20 dB/decade; -3 dB at wc.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><line x1='45' y1='165' x2='295' y2='165' stroke='#1f2937' stroke-width='1.5'/><line x1='45' y1='165' x2='45' y2='25' stroke='#1f2937' stroke-width='1.5'/><polyline points='288,161 295,165 288,169' fill='none' stroke='#1f2937' stroke-width='1.5'/><polyline points='41,32 45,25 49,32' fill='none' stroke='#1f2937' stroke-width='1.5'/><polyline points='45,55 150,55 290,140' fill='none' stroke='#14532d' stroke-width='3'/><line x1='150' y1='165' x2='150' y2='55' stroke='#b45309' stroke-width='1.2' stroke-dasharray='4,3'/><line x1='45' y1='72' x2='150' y2='72' stroke='#1d4ed8' stroke-width='1.2' stroke-dasharray='4,3'/><text x='150' y='182' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>wc</text><text x='28' y='50' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>dB</text><text x='270' y='182' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>log w</text><text x='90' y='45' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>0 dB</text><text x='72' y='66' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>-3dB</text><text x='235' y='95' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>-20 dB/dec</text></svg>"
+  },
+  {
+    "id": "diag-014",
+    "title": "Nyquist plot",
+    "exams": [
+      "GATE-EC"
+    ],
+    "subjects": [
+      "Control Systems"
+    ],
+    "topic_keywords": [
+      "nyquist plot",
+      "nyquist stability",
+      "encirclement nyquist",
+      "gain margin nyquist"
+    ],
+    "caption": "Nyquist plot of G(jw): stability judged by encirclements of -1 + j0 point.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><line x1='35' y1='100' x2='300' y2='100' stroke='#1f2937' stroke-width='1.5'/><line x1='160' y1='180' x2='160' y2='20' stroke='#1f2937' stroke-width='1.5'/><path d='M285,100 C230,35 110,30 85,75 C65,110 95,145 160,140 C215,136 255,120 285,100' fill='none' stroke='#14532d' stroke-width='3'/><path d='M285,100 C230,165 110,170 85,125' fill='none' stroke='#1d4ed8' stroke-width='1.5'/><circle cx='110' cy='100' r='4' fill='#b91c1c' stroke='#b91c1c' stroke-width='2'/><text x='110' y='88' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>-1</text><text x='285' y='90' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>w=0</text><text x='85' y='65' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>w increases</text><text x='290' y='115' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Re</text><text x='172' y='30' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Im</text><text x='160' y='192' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Encirclements of -1 decide stability</text></svg>"
+  },
+  {
+    "id": "diag-015",
+    "title": "Smith chart basics",
+    "exams": [
+      "GATE-EC"
+    ],
+    "subjects": [
+      "Electromagnetics",
+      "Microwave"
+    ],
+    "topic_keywords": [
+      "smith chart",
+      "impedance matching smith",
+      "normalized impedance",
+      "reflection coefficient smith"
+    ],
+    "caption": "Smith chart maps normalized impedance z = r + jx; centre is matched (z=1), left short, right open.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><circle cx='160' cy='100' r='78' fill='none' stroke='#14532d' stroke-width='2'/><circle cx='195' cy='100' r='43' fill='none' stroke='#1d4ed8' stroke-width='1.5'/><circle cx='135' cy='100' r='25' fill='none' stroke='#b45309' stroke-width='1.5'/><circle cx='160' cy='45' r='38' fill='none' stroke='#14532d' stroke-width='1.2'/><circle cx='160' cy='155' r='38' fill='none' stroke='#14532d' stroke-width='1.2'/><line x1='82' y1='100' x2='238' y2='100' stroke='#1f2937' stroke-width='1.2'/><circle cx='160' cy='100' r='4' fill='#b91c1c' stroke='#b91c1c' stroke-width='2'/><text x='160' y='90' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>z=1 match</text><text x='82' y='88' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>short</text><text x='238' y='88' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>open</text><text x='205' y='55' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>+jx</text><text x='205' y='155' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>-jx</text><text x='160' y='192' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>r circles + x arcs, |Gamma| = radius</text></svg>"
+  },
+  {
+    "id": "diag-016",
+    "title": "Transmission line model",
+    "exams": [
+      "GATE-EC"
+    ],
+    "subjects": [
+      "Electromagnetics"
+    ],
+    "topic_keywords": [
+      "transmission line",
+      "characteristic impedance",
+      "distributed parameters line",
+      "telegrapher equations"
+    ],
+    "caption": "Transmission line: series R,L and shunt G,C per unit length; Z0 = sqrt((R+jwL)/(G+jwC)).",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><line x1='30' y1='60' x2='290' y2='60' stroke='#14532d' stroke-width='2'/><line x1='30' y1='150' x2='290' y2='150' stroke='#14532d' stroke-width='2'/><rect x='75' y='48' width='42' height='24' rx='4' fill='#dcfce7' stroke='#14532d' stroke-width='2'/><text x='96' y='64' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>R</text><path d='M130,60 q8,-16 16,0 q8,-16 16,0 q8,-16 16,0' fill='none' stroke='#1d4ed8' stroke-width='2'/><text x='154' y='38' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>L</text><line x1='205' y1='60' x2='205' y2='88' stroke='#14532d' stroke-width='2'/><line x1='188' y1='88' x2='222' y2='88' stroke='#14532d' stroke-width='2'/><line x1='188' y1='98' x2='222' y2='98' stroke='#14532d' stroke-width='2'/><line x1='205' y1='98' x2='205' y2='150' stroke='#14532d' stroke-width='2'/><text x='232' y='96' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>C</text><line x1='255' y1='60' x2='255' y2='150' stroke='#b45309' stroke-width='2'/><text x='268' y='108' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>G</text><text x='45' y='50' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Vs</text><rect x='278' y='88' width='30' height='44' rx='4' fill='#fef3c7' stroke='#14532d' stroke-width='2'/><text x='293' y='114' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>ZL</text><text x='160' y='182' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>per unit length: R, L series; G, C shunt</text></svg>"
+  },
+  {
+    "id": "diag-017",
+    "title": "Basic logic gates",
+    "exams": [
+      "GATE-EC",
+      "GATE-CS"
+    ],
+    "subjects": [
+      "Digital Circuits"
+    ],
+    "topic_keywords": [
+      "logic gates",
+      "and or not gate",
+      "boolean gate symbols"
+    ],
+    "caption": "AND: Y=AB, OR: Y=A+B, NOT: Y=A' (bubble denotes inversion).",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><line x1='25' y1='45' x2='60' y2='45' stroke='#14532d' stroke-width='2'/><line x1='25' y1='75' x2='60' y2='75' stroke='#14532d' stroke-width='2'/><path d='M60,30 L85,30 A30,30 0 0 1 85,90 L60,90 Z' fill='#dcfce7' stroke='#14532d' stroke-width='2'/><line x1='115' y1='60' x2='145' y2='60' stroke='#14532d' stroke-width='2'/><text x='88' y='65' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>AND</text><text x='20' y='42' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>A</text><text x='20' y='72' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>B</text><text x='150' y='55' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>AB</text><line x1='175' y1='45' x2='205' y2='45' stroke='#14532d' stroke-width='2'/><line x1='175' y1='75' x2='205' y2='75' stroke='#14532d' stroke-width='2'/><path d='M205,30 Q220,60 205,90 Q245,90 260,60 Q245,30 205,30' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><line x1='260' y1='60' x2='290' y2='60' stroke='#14532d' stroke-width='2'/><text x='228' y='65' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>OR</text><text x='295' y='55' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>A+B</text><line x1='45' y1='145' x2='85' y2='145' stroke='#14532d' stroke-width='2'/><polyline points='85,125 85,165 130,145 85,125' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><circle cx='137' cy='145' r='6' fill='white' stroke='#b45309' stroke-width='2'/><line x1='143' y1='145' x2='180' y2='145' stroke='#14532d' stroke-width='2'/><text x='35' y='140' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>A</text><text x='195' y='140' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>A'</text><text x='240' y='148' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>NOT</text></svg>"
+  },
+  {
+    "id": "diag-018",
+    "title": "D flip-flop timing diagram",
+    "exams": [
+      "GATE-EC",
+      "GATE-CS"
+    ],
+    "subjects": [
+      "Digital Circuits"
+    ],
+    "topic_keywords": [
+      "flip-flop timing",
+      "d flip flop",
+      "clock edge triggered",
+      "setup hold time"
+    ],
+    "caption": "Edge-triggered D flip-flop: Q takes D value at rising clock edge and holds it till next edge.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><text x='35' y='48' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>CLK</text><polyline points='60,55 60,35 105,35 105,55 150,55 150,35 195,35 195,55 240,55 240,35 285,35' fill='none' stroke='#14532d' stroke-width='2.5'/><text x='35' y='98' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>D</text><polyline points='60,105 125,105 125,85 215,85 215,105 285,105' fill='none' stroke='#1d4ed8' stroke-width='2.5'/><text x='35' y='148' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Q</text><polyline points='60,155 150,155 150,135 240,135 240,155 285,155' fill='none' stroke='#b91c1c' stroke-width='2.5'/><line x1='150' y1='25' x2='150' y2='165' stroke='#b45309' stroke-width='1.2' stroke-dasharray='4,3'/><line x1='240' y1='25' x2='240' y2='165' stroke='#b45309' stroke-width='1.2' stroke-dasharray='4,3'/><text x='150' y='182' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>rising edge: Q=D</text><text x='240' y='182' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Q=D</text></svg>"
+  },
+  {
+    "id": "diag-019",
+    "title": "PN junction and depletion region",
+    "exams": [
+      "GATE-EC"
+    ],
+    "subjects": [
+      "Electronic Devices"
+    ],
+    "topic_keywords": [
+      "pn junction",
+      "depletion region",
+      "built-in potential",
+      "space charge region"
+    ],
+    "caption": "At PN junction, diffusion leaves ionized dopants in depletion region, creating built-in potential barrier.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><rect x='45' y='55' width='105' height='90' rx='4' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><rect x='170' y='55' width='105' height='90' rx='4' fill='#fef3c7' stroke='#b91c1c' stroke-width='2'/><rect x='140' y='55' width='40' height='90' rx='4' fill='#e5e7eb' stroke='#1f2937' stroke-width='1.2'/><text x='95' y='80' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>P-type</text><text x='95' y='105' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>holes +</text><text x='95' y='128' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>acceptors -</text><text x='222' y='80' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>N-type</text><text x='222' y='105' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>electrons -</text><text x='222' y='128' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>donors +</text><text x='160' y='42' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>depletion region</text><line x1='140' y1='50' x2='180' y2='50' stroke='#b45309' stroke-width='1.5'/><text x='160' y='168' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>built-in potential Vbi opposes diffusion</text><text x='160' y='188' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>forward bias narrows, reverse widens depletion</text></svg>"
+  },
+  {
+    "id": "diag-020",
+    "title": "Binary search tree",
+    "exams": [
+      "GATE-CS"
+    ],
+    "subjects": [
+      "Data Structures"
+    ],
+    "topic_keywords": [
+      "binary search tree",
+      "bst inorder",
+      "bst insertion search"
+    ],
+    "caption": "BST: left subtree keys < node < right subtree keys; inorder traversal gives sorted order.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><circle cx='160' cy='35' r='18' fill='#dcfce7' stroke='#14532d' stroke-width='2'/><text x='160' y='40' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>50</text><line x1='148' y1='48' x2='95' y2='78' stroke='#14532d' stroke-width='2'/><line x1='172' y1='48' x2='225' y2='78' stroke='#14532d' stroke-width='2'/><circle cx='90' cy='92' r='18' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><text x='90' y='97' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>30</text><circle cx='230' cy='92' r='18' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><text x='230' y='97' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>70</text><line x1='78' y1='105' x2='50' y2='132' stroke='#14532d' stroke-width='2'/><line x1='102' y1='105' x2='130' y2='132' stroke='#14532d' stroke-width='2'/><line x1='218' y1='105' x2='195' y2='132' stroke='#14532d' stroke-width='2'/><line x1='242' y1='105' x2='270' y2='132' stroke='#14532d' stroke-width='2'/><circle cx='45' cy='145' r='16' fill='white' stroke='#14532d' stroke-width='2'/><text x='45' y='150' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>20</text><circle cx='135' cy='145' r='16' fill='white' stroke='#14532d' stroke-width='2'/><text x='135' y='150' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>40</text><circle cx='190' cy='145' r='16' fill='white' stroke='#14532d' stroke-width='2'/><text x='190' y='150' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>60</text><circle cx='275' cy='145' r='16' fill='white' stroke='#14532d' stroke-width='2'/><text x='275' y='150' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>80</text><text x='160' y='185' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Inorder: 20 30 40 50 60 70 80</text></svg>"
+  },
+  {
+    "id": "diag-021",
+    "title": "Max-heap (tree and array)",
+    "exams": [
+      "GATE-CS"
+    ],
+    "subjects": [
+      "Data Structures"
+    ],
+    "topic_keywords": [
+      "max heap",
+      "heap property",
+      "priority queue heap",
+      "heap array representation"
+    ],
+    "caption": "Max-heap: every parent >= children; array stores level order, children of i at 2i+1 and 2i+2 (0-based).",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><circle cx='160' cy='32' r='17' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><text x='160' y='37' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>90</text><line x1='148' y1='44' x2='95' y2='70' stroke='#14532d' stroke-width='2'/><line x1='172' y1='44' x2='225' y2='70' stroke='#14532d' stroke-width='2'/><circle cx='90' cy='82' r='17' fill='#dcfce7' stroke='#14532d' stroke-width='2'/><text x='90' y='87' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>70</text><circle cx='230' cy='82' r='17' fill='#dcfce7' stroke='#14532d' stroke-width='2'/><text x='230' y='87' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>80</text><line x1='80' y1='95' x2='55' y2='118' stroke='#14532d' stroke-width='2'/><line x1='100' y1='95' x2='125' y2='118' stroke='#14532d' stroke-width='2'/><circle cx='50' cy='130' r='15' fill='white' stroke='#1d4ed8' stroke-width='2'/><text x='50' y='135' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>40</text><circle cx='130' cy='130' r='15' fill='white' stroke='#1d4ed8' stroke-width='2'/><text x='130' y='135' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>60</text><text x='235' y='135' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>parent &#8805; children</text><rect x='55' y='158' width='38' height='24' rx='0' fill='#dcfce7' stroke='#14532d' stroke-width='1.5'/><text x='74' y='174' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>90</text><rect x='93' y='158' width='38' height='24' rx='0' fill='white' stroke='#14532d' stroke-width='1.5'/><text x='112' y='174' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>70</text><rect x='131' y='158' width='38' height='24' rx='0' fill='white' stroke='#14532d' stroke-width='1.5'/><text x='150' y='174' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>80</text><rect x='169' y='158' width='38' height='24' rx='0' fill='white' stroke='#14532d' stroke-width='1.5'/><text x='188' y='174' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>40</text><rect x='207' y='158' width='38' height='24' rx='0' fill='white' stroke='#14532d' stroke-width='1.5'/><text x='226' y='174' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>60</text><text x='270' y='174' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>array</text></svg>"
+  },
+  {
+    "id": "diag-022",
+    "title": "Graph BFS and DFS traversal",
+    "exams": [
+      "GATE-CS"
+    ],
+    "subjects": [
+      "Algorithms"
+    ],
+    "topic_keywords": [
+      "breadth first search",
+      "depth first search",
+      "graph traversal bfs dfs"
+    ],
+    "caption": "BFS explores level by level using a queue; DFS goes deep first using a stack/recursion.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><circle cx='70' cy='55' r='18' fill='#dcfce7' stroke='#14532d' stroke-width='2'/><text x='70' y='60' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>A</text><circle cx='160' cy='35' r='18' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><text x='160' y='40' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>B</text><circle cx='160' cy='105' r='18' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><text x='160' y='110' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>C</text><circle cx='250' cy='55' r='18' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><text x='250' y='60' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>D</text><circle cx='250' cy='125' r='18' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><text x='250' y='130' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>E</text><line x1='86' y1='48' x2='143' y2='40' stroke='#14532d' stroke-width='2'/><line x1='82' y1='68' x2='145' y2='95' stroke='#14532d' stroke-width='2'/><line x1='176' y1='42' x2='233' y2='50' stroke='#14532d' stroke-width='2'/><line x1='175' y1='100' x2='233' y2='118' stroke='#14532d' stroke-width='2'/><line x1='160' y1='53' x2='160' y2='87' stroke='#14532d' stroke-width='2'/><text x='160' y='155' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>BFS from A: A B C D E (queue)</text><text x='160' y='178' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>DFS from A: A B D ... deep first (stack)</text></svg>"
+  },
+  {
+    "id": "diag-023",
+    "title": "OSI vs TCP/IP layers",
+    "exams": [
+      "GATE-CS"
+    ],
+    "subjects": [
+      "Computer Networks"
+    ],
+    "topic_keywords": [
+      "osi model layers",
+      "tcp ip layers",
+      "network layers osi"
+    ],
+    "caption": "OSI has 7 layers; TCP/IP merges top three into Application and bottom two into Link.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><rect x='45' y='18' width='110' height='21' rx='2' fill='#dcfce7' stroke='#14532d' stroke-width='1.2'/><text x='100' y='33' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>7 Application</text><rect x='45' y='41' width='110' height='21' rx='2' fill='#dcfce7' stroke='#14532d' stroke-width='1.2'/><text x='100' y='56' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>6 Presentation</text><rect x='45' y='64' width='110' height='21' rx='2' fill='#dcfce7' stroke='#14532d' stroke-width='1.2'/><text x='100' y='79' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>5 Session</text><rect x='45' y='87' width='110' height='21' rx='2' fill='#dbeafe' stroke='#14532d' stroke-width='1.2'/><text x='100' y='102' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>4 Transport</text><rect x='45' y='110' width='110' height='21' rx='2' fill='#fef3c7' stroke='#14532d' stroke-width='1.2'/><text x='100' y='125' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>3 Network</text><rect x='45' y='133' width='110' height='21' rx='2' fill='#fee2e2' stroke='#14532d' stroke-width='1.2'/><text x='100' y='148' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>2 Data Link</text><rect x='45' y='156' width='110' height='21' rx='2' fill='#e5e7eb' stroke='#14532d' stroke-width='1.2'/><text x='100' y='171' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>1 Physical</text><rect x='190' y='18' width='105' height='21' rx='2' fill='#dcfce7' stroke='#1d4ed8' stroke-width='1.2'/><text x='242' y='33' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Application</text><rect x='190' y='87' width='105' height='21' rx='2' fill='#dbeafe' stroke='#1d4ed8' stroke-width='1.2'/><text x='242' y='102' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Transport</text><rect x='190' y='110' width='105' height='21' rx='2' fill='#fef3c7' stroke='#1d4ed8' stroke-width='1.2'/><text x='242' y='125' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Internet</text><rect x='190' y='133' width='105' height='21' rx='2' fill='#fee2e2' stroke='#1d4ed8' stroke-width='1.2'/><text x='242' y='148' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Link</text><text x='100' y='192' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>OSI (7)</text><text x='242' y='192' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>TCP/IP (4)</text></svg>"
+  },
+  {
+    "id": "diag-024",
+    "title": "Direct-mapped cache",
+    "exams": [
+      "GATE-CS"
+    ],
+    "subjects": [
+      "Computer Organization"
+    ],
+    "topic_keywords": [
+      "direct mapped cache",
+      "cache mapping",
+      "cache tag index offset",
+      "cache hit miss"
+    ],
+    "caption": "Direct-mapped cache: address splits into tag | index | offset; index selects one line, tag decides hit/miss.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><rect x='35' y='35' width='90' height='28' rx='4' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><text x='80' y='53' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>TAG</text><rect x='125' y='35' width='80' height='28' rx='4' fill='#dcfce7' stroke='#14532d' stroke-width='2'/><text x='165' y='53' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>INDEX</text><rect x='205' y='35' width='80' height='28' rx='4' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><text x='245' y='53' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>OFFSET</text><line x1='165' y1='63' x2='165' y2='90' stroke='#14532d' stroke-width='2'/><text x='165' y='82' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>selects line</text><rect x='85' y='95' width='160' height='22' rx='4' fill='white' stroke='#14532d' stroke-width='2'/><text x='165' y='110' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>cache line: valid | tag | data block</text><rect x='85' y='122' width='160' height='22' rx='4' fill='white' stroke='#1d4ed8' stroke-width='2'/><text x='165' y='137' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>one fixed line per block</text><text x='160' y='168' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Tag match + valid = HIT, else MISS</text><text x='160' y='188' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Offset picks byte/word inside block</text></svg>"
+  },
+  {
+    "id": "diag-025",
+    "title": "Process state diagram",
+    "exams": [
+      "GATE-CS"
+    ],
+    "subjects": [
+      "Operating Systems"
+    ],
+    "topic_keywords": [
+      "process states",
+      "ready running waiting process",
+      "process scheduling states"
+    ],
+    "caption": "Process moves New -> Ready -> Running; Running may wait for I/O, be preempted to Ready, or terminate.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><rect x='20' y='80' width='55' height='32' rx='4' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><text x='47' y='100' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>New</text><rect x='95' y='80' width='65' height='32' rx='4' fill='#dcfce7' stroke='#14532d' stroke-width='2'/><text x='127' y='100' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Ready</text><rect x='185' y='80' width='75' height='32' rx='4' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><text x='222' y='100' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Running</text><rect x='185' y='145' width='75' height='32' rx='4' fill='#fee2e2' stroke='#b91c1c' stroke-width='2'/><text x='222' y='165' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Waiting</text><rect x='95' y='145' width='65' height='32' rx='4' fill='#e5e7eb' stroke='#1f2937' stroke-width='2'/><text x='127' y='165' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Terminated</text><line x1='75' y1='96' x2='95' y2='96' stroke='#14532d' stroke-width='2'/><line x1='160' y1='96' x2='185' y2='96' stroke='#14532d' stroke-width='2'/><text x='172' y='88' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>dispatch</text><path d='M222,80 C200,45 150,45 128,78' fill='none' stroke='#1d4ed8' stroke-width='1.8'/><text x='175' y='42' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>preempt</text><line x1='222' y1='112' x2='222' y2='145' stroke='#14532d' stroke-width='2'/><text x='255' y='132' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>I/O wait</text><path d='M185,161 C150,161 140,130 135,114' fill='none' stroke='#14532d' stroke-width='1.8'/><text x='105' y='132' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>I/O done</text><path d='M185,105 C160,125 165,145 162,158' fill='none' stroke='#1f2937' stroke-width='1.8'/></svg>"
+  },
+  {
+    "id": "diag-026",
+    "title": "Paging address translation",
+    "exams": [
+      "GATE-CS"
+    ],
+    "subjects": [
+      "Operating Systems"
+    ],
+    "topic_keywords": [
+      "paging virtual memory",
+      "page table translation",
+      "tlb paging",
+      "virtual address page offset"
+    ],
+    "caption": "Virtual address = page number + offset; page table maps page to frame, offset stays unchanged.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><rect x='25' y='40' width='80' height='30' rx='4' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><text x='65' y='59' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Page no.</text><rect x='105' y='40' width='80' height='30' rx='4' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><text x='145' y='59' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Offset</text><text x='105' y='32' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>virtual address</text><line x1='65' y1='70' x2='65' y2='95' stroke='#14532d' stroke-width='2'/><rect x='30' y='98' width='110' height='55' rx='4' fill='white' stroke='#14532d' stroke-width='2'/><text x='85' y='115' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Page table</text><line x1='30' y1='122' x2='140' y2='122' stroke='#1f2937' stroke-width='1'/><text x='85' y='138' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>page &#8594; frame</text><line x1='140' y1='125' x2='185' y2='125' stroke='#14532d' stroke-width='2'/><rect x='190' y='40' width='55' height='30' rx='4' fill='#dcfce7' stroke='#14532d' stroke-width='2'/><text x='217' y='59' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Frame</text><rect x='245' y='40' width='55' height='30' rx='4' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><text x='272' y='59' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Offset</text><text x='245' y='32' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>physical address</text><line x1='217' y1='70' x2='217' y2='95' stroke='#14532d' stroke-width='2'/><rect x='185' y='98' width='110' height='55' rx='4' fill='#f0fdf4' stroke='#14532d' stroke-width='2'/><text x='240' y='122' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Main memory</text><text x='240' y='140' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>frames</text><text x='160' y='182' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>TLB caches recent page-table entries</text></svg>"
+  },
+  {
+    "id": "diag-027",
+    "title": "Projectile motion",
+    "exams": [
+      "JEE-MAIN"
+    ],
+    "subjects": [
+      "Physics"
+    ],
+    "topic_keywords": [
+      "projectile motion",
+      "range of projectile",
+      "time of flight projectile"
+    ],
+    "caption": "Projectile: horizontal velocity constant, vertical acceleration g; range R = u^2 sin2theta / g.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><line x1='35' y1='165' x2='300' y2='165' stroke='#1f2937' stroke-width='1.5'/><path d='M45,165 C110,45 200,45 275,165' fill='none' stroke='#14532d' stroke-width='3'/><line x1='45' y1='165' x2='95' y2='105' stroke='#1d4ed8' stroke-width='2.5'/><text x='62' y='118' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>u</text><path d='M75,165 A32,32 0 0 0 68,140' fill='none' stroke='#b45309' stroke-width='1.8'/><text x='88' y='155' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>theta</text><line x1='160' y1='165' x2='160' y2='72' stroke='#1d4ed8' stroke-width='1.2' stroke-dasharray='4,3'/><text x='160' y='62' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Hmax</text><line x1='45' y1='180' x2='275' y2='180' stroke='#b91c1c' stroke-width='1.5'/><text x='160' y='195' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Range R</text><text x='275' y='155' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>land</text></svg>"
+  },
+  {
+    "id": "diag-028",
+    "title": "Simple harmonic motion",
+    "exams": [
+      "JEE-MAIN"
+    ],
+    "subjects": [
+      "Physics"
+    ],
+    "topic_keywords": [
+      "simple harmonic motion",
+      "shm displacement time",
+      "spring mass oscillation"
+    ],
+    "caption": "SHM: x = A sin(wt + phi), acceleration a = -w^2 x, period T = 2pi sqrt(m/k) for spring-mass.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><line x1='45' y1='100' x2='295' y2='100' stroke='#1f2937' stroke-width='1.5'/><line x1='45' y1='100' x2='45' y2='25' stroke='#1f2937' stroke-width='1.5'/><polyline points='288,96 295,100 288,104' fill='none' stroke='#1f2937' stroke-width='1.5'/><polyline points='41,32 45,25 49,32' fill='none' stroke='#1f2937' stroke-width='1.5'/><line x1='45' y1='100' x2='295' y2='100' stroke='#1f2937' stroke-width='1.2'/><path d='M45,100 C75,35 105,35 135,100 C165,165 195,165 225,100 C245,60 270,45 290,55' fill='none' stroke='#14532d' stroke-width='3'/><text x='90' y='42' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>A</text><text x='180' y='158' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>-A</text><text x='28' y='55' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>x</text><text x='280' y='118' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>t</text><text x='160' y='188' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>x = A sin(wt+phi),  a = -w^2 x</text></svg>"
+  },
+  {
+    "id": "diag-029",
+    "title": "Convex lens ray diagram",
+    "exams": [
+      "JEE-MAIN",
+      "NEET"
+    ],
+    "subjects": [
+      "Physics"
+    ],
+    "topic_keywords": [
+      "convex lens ray diagram",
+      "lens formula image formation",
+      "focal length lens"
+    ],
+    "caption": "Convex lens: ray through centre goes straight, parallel ray passes through focus; 1/f = 1/v - 1/u.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><line x1='20' y1='100' x2='305' y2='100' stroke='#1f2937' stroke-width='1.2'/><path d='M160,35 Q185,100 160,165 Q135,100 160,35' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2.5'/><line x1='70' y1='100' x2='70' y2='60' stroke='#14532d' stroke-width='3'/><polyline points='62,68 70,58 78,68' fill='none' stroke='#14532d' stroke-width='2'/><text x='70' y='52' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>object</text><circle cx='105' cy='100' r='3' fill='#b91c1c' stroke='#b91c1c' stroke-width='2'/><text x='105' y='118' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>F</text><circle cx='215' cy='100' r='3' fill='#b91c1c' stroke='#b91c1c' stroke-width='2'/><text x='215' y='118' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>F'</text><circle cx='160' cy='100' r='3' fill='#1f2937' stroke='#1f2937' stroke-width='2'/><text x='160' y='118' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>O</text><line x1='70' y1='60' x2='160' y2='60' stroke='#b45309' stroke-width='1.8'/><line x1='160' y1='60' x2='255' y2='118' stroke='#b45309' stroke-width='1.8'/><line x1='70' y1='60' x2='255' y2='118' stroke='#14532d' stroke-width='1.8'/><line x1='255' y1='100' x2='255' y2='118' stroke='#b91c1c' stroke-width='3'/><polyline points='247,110 255,120 263,110' fill='none' stroke='#b91c1c' stroke-width='2'/><text x='255' y='140' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>real inverted image</text></svg>"
+  },
+  {
+    "id": "diag-030",
+    "title": "Prism refraction and dispersion",
+    "exams": [
+      "JEE-MAIN",
+      "NEET"
+    ],
+    "subjects": [
+      "Physics"
+    ],
+    "topic_keywords": [
+      "prism dispersion",
+      "prism refraction deviation",
+      "angle of prism"
+    ],
+    "caption": "Prism bends light toward base; violet deviates most, red least, splitting white light into spectrum.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><polyline points='160,30 85,155 235,155 160,30' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2.5'/><line x1='25' y1='75' x2='118' y2='95' stroke='#1f2937' stroke-width='2.5'/><text x='42' y='65' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>white</text><line x1='202' y1='95' x2='290' y2='72' stroke='#b91c1c' stroke-width='2.5'/><line x1='202' y1='102' x2='290' y2='92' stroke='#b45309' stroke-width='2.5'/><line x1='202' y1='109' x2='290' y2='112' stroke='#1d4ed8' stroke-width='2.5'/><text x='292' y='70' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>R</text><text x='292' y='92' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Y</text><text x='292' y='114' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>V</text><text x='160' y='175' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>deviation: violet > red, toward base</text><text x='160' y='55' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>A</text></svg>"
+  },
+  {
+    "id": "diag-031",
+    "title": "Bohr model of hydrogen atom",
+    "exams": [
+      "JEE-MAIN",
+      "NEET"
+    ],
+    "subjects": [
+      "Physics",
+      "Chemistry"
+    ],
+    "topic_keywords": [
+      "bohr model",
+      "hydrogen spectrum bohr",
+      "bohr orbit energy"
+    ],
+    "caption": "Bohr: electrons in quantized orbits En = -13.6/n^2 eV; photon emitted on jumping to lower orbit.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><circle cx='160' cy='100' r='8' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><text x='160' y='105' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>+</text><circle cx='160' cy='100' r='32' fill='none' stroke='#14532d' stroke-width='1.8'/><circle cx='160' cy='100' r='55' fill='none' stroke='#1d4ed8' stroke-width='1.8'/><circle cx='160' cy='100' r='78' fill='none' stroke='#b91c1c' stroke-width='1.5'/><circle cx='192' cy='100' r='6' fill='#dcfce7' stroke='#14532d' stroke-width='2'/><circle cx='160' cy='45' r='6' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><circle cx='95' cy='145' r='6' fill='#fee2e2' stroke='#b91c1c' stroke-width='2'/><text x='200' y='88' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>n=1</text><text x='175' y='42' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>n=2</text><text x='72' y='140' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>n=3</text><path d='M105,132 C125,105 140,80 152,55' fill='none' stroke='#b45309' stroke-width='2'/><text x='100' y='85' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>photon hv</text><text x='160' y='192' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>En = -13.6 / n^2 eV (hydrogen)</text></svg>"
+  },
+  {
+    "id": "diag-032",
+    "title": "Periodic trends across a period",
+    "exams": [
+      "JEE-MAIN",
+      "NEET"
+    ],
+    "subjects": [
+      "Chemistry"
+    ],
+    "topic_keywords": [
+      "periodic trend",
+      "atomic radius trend",
+      "ionisation energy trend",
+      "electronegativity trend"
+    ],
+    "caption": "Across a period (left to right): atomic radius decreases, ionisation energy and electronegativity generally increase.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><line x1='45' y1='165' x2='295' y2='165' stroke='#1f2937' stroke-width='1.5'/><line x1='45' y1='165' x2='45' y2='25' stroke='#1f2937' stroke-width='1.5'/><polyline points='288,161 295,165 288,169' fill='none' stroke='#1f2937' stroke-width='1.5'/><polyline points='41,32 45,25 49,32' fill='none' stroke='#1f2937' stroke-width='1.5'/><path d='M55,55 C120,75 200,125 285,145' fill='none' stroke='#b91c1c' stroke-width='3'/><path d='M55,145 C120,125 200,75 285,55' fill='none' stroke='#14532d' stroke-width='3'/><text x='235' y='135' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>atomic radius</text><text x='105' y='125' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>IE / electronegativity</text><text x='160' y='182' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>across period -></text><text x='30' y='50' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>value</text><text x='160' y='32' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Left to right in a period</text></svg>"
+  },
+  {
+    "id": "diag-033",
+    "title": "Circle in coordinate geometry",
+    "exams": [
+      "JEE-MAIN"
+    ],
+    "subjects": [
+      "Mathematics"
+    ],
+    "topic_keywords": [
+      "equation of circle",
+      "circle centre radius coordinate",
+      "tangent to circle"
+    ],
+    "caption": "Circle (x-h)^2 + (y-k)^2 = r^2 has centre (h,k) and radius r; radius to tangent is perpendicular to tangent.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><line x1='35' y1='165' x2='300' y2='165' stroke='#1f2937' stroke-width='1.2'/><line x1='70' y1='180' x2='70' y2='25' stroke='#1f2937' stroke-width='1.2'/><circle cx='175' cy='100' r='58' fill='#dcfce7' stroke='#14532d' stroke-width='2.5'/><circle cx='175' cy='100' r='4' fill='#b91c1c' stroke='#b91c1c' stroke-width='2'/><text x='175' y='90' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>C(h,k)</text><line x1='175' y1='100' x2='216' y2='59' stroke='#1d4ed8' stroke-width='2'/><text x='205' y='72' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>r</text><line x1='185' y1='28' x2='248' y2='90' stroke='#b45309' stroke-width='2.5'/><text x='240' y='42' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>tangent</text><text x='160' y='188' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>(x-h)^2+(y-k)^2 = r^2</text></svg>"
+  },
+  {
+    "id": "diag-034",
+    "title": "Parabola y^2 = 4ax",
+    "exams": [
+      "JEE-MAIN"
+    ],
+    "subjects": [
+      "Mathematics"
+    ],
+    "topic_keywords": [
+      "parabola focus directrix",
+      "y2 4ax parabola",
+      "conic section parabola"
+    ],
+    "caption": "Parabola y^2 = 4ax: vertex at origin, focus (a,0), directrix x = -a, opens right.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><line x1='35' y1='100' x2='300' y2='100' stroke='#1f2937' stroke-width='1.2'/><line x1='110' y1='180' x2='110' y2='25' stroke='#1f2937' stroke-width='1.2'/><path d='M110,100 C150,55 220,32 290,28' fill='none' stroke='#14532d' stroke-width='3'/><path d='M110,100 C150,145 220,168 290,172' fill='none' stroke='#14532d' stroke-width='3'/><circle cx='150' cy='100' r='4' fill='#b91c1c' stroke='#b91c1c' stroke-width='2'/><text x='150' y='118' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>focus (a,0)</text><line x1='70' y1='30' x2='70' y2='170' stroke='#1d4ed8' stroke-width='1.8'/><text x='70' y='22' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>directrix x=-a</text><text x='110' y='118' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>vertex</text><text x='215' y='55' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>y^2=4ax</text></svg>"
+  },
+  {
+    "id": "diag-035",
+    "title": "Animal cell structure",
+    "exams": [
+      "NEET"
+    ],
+    "subjects": [
+      "Biology"
+    ],
+    "topic_keywords": [
+      "animal cell structure",
+      "cell organelles",
+      "mitochondria nucleus cell"
+    ],
+    "caption": "Animal cell: nucleus controls cell, mitochondria make ATP, ribosomes make proteins, membrane is selectively permeable.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><path d='M160,25 C240,25 285,60 285,100 C285,150 235,178 160,178 C85,178 35,150 35,100 C35,60 80,25 160,25' fill='#f0fdf4' stroke='#14532d' stroke-width='2.5'/><circle cx='145' cy='95' r='34' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><circle cx='145' cy='95' r='12' fill='#fef3c7' stroke='#b45309' stroke-width='1.5'/><text x='145' y='99' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>nucleus</text><path d='M220,65 q28,8 18,24 q-10,14 -32,6 q-18,-8 -8,-22 q8,-10 22,-8' fill='#fee2e2' stroke='#b91c1c' stroke-width='2'/><text x='222' y='88' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>mito.</text><path d='M75,135 q25,-12 38,2 q-8,16 -30,12 q-18,-4 -8,-14' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><text x='92' y='148' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>ER/Golgi</text><circle cx='90' cy='65' r='3' fill='#14532d' stroke='#14532d' stroke-width='2'/><circle cx='245' cy='135' r='3' fill='#14532d' stroke='#14532d' stroke-width='2'/><circle cx='200' cy='150' r='3' fill='#14532d' stroke='#14532d' stroke-width='2'/><circle cx='65' cy='105' r='3' fill='#14532d' stroke='#14532d' stroke-width='2'/><text x='250' y='152' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>ribosomes</text><text x='160' y='195' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>cell membrane (no cell wall in animal cell)</text></svg>"
+  },
+  {
+    "id": "diag-036",
+    "title": "Human heart schematic",
+    "exams": [
+      "NEET"
+    ],
+    "subjects": [
+      "Biology"
+    ],
+    "topic_keywords": [
+      "human heart structure",
+      "heart chambers valves",
+      "double circulation heart"
+    ],
+    "caption": "Heart: right side pumps deoxygenated blood to lungs, left side pumps oxygenated blood to body; septum separates sides.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><path d='M160,35 L160,165' fill='none' stroke='#1f2937' stroke-width='2'/><rect x='75' y='55' width='85' height='55' rx='4' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><rect x='160' y='55' width='85' height='55' rx='4' fill='#fee2e2' stroke='#b91c1c' stroke-width='2'/><rect x='75' y='110' width='85' height='60' rx='4' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><rect x='160' y='110' width='85' height='60' rx='4' fill='#fee2e2' stroke='#b91c1c' stroke-width='2'/><text x='117' y='80' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>RA</text><text x='202' y='80' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>LA</text><text x='117' y='138' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>RV</text><text x='202' y='138' font-size='12' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>LV</text><text x='117' y='98' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>deoxy.</text><text x='202' y='98' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>oxy.</text><line x1='117' y1='35' x2='117' y2='55' stroke='#1d4ed8' stroke-width='3'/><line x1='202' y1='35' x2='202' y2='55' stroke='#b91c1c' stroke-width='3'/><text x='117' y='28' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>vena cava</text><text x='202' y='28' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>pulm. vein</text><text x='160' y='190' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>RA/RV = right (lungs)   LA/LV = left (body)</text></svg>"
+  },
+  {
+    "id": "diag-037",
+    "title": "DNA double helix",
+    "exams": [
+      "NEET"
+    ],
+    "subjects": [
+      "Biology"
+    ],
+    "topic_keywords": [
+      "dna double helix",
+      "dna base pairing",
+      "antiparallel dna strands"
+    ],
+    "caption": "DNA: two antiparallel strands, A pairs T (2 H-bonds), G pairs C (3 H-bonds), sugar-phosphate backbone outside.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><path d='M120,20 C200,45 120,75 200,100 C120,125 200,155 140,182' fill='none' stroke='#14532d' stroke-width='3'/><path d='M200,20 C120,45 200,75 120,100 C200,125 120,155 180,182' fill='none' stroke='#1d4ed8' stroke-width='3'/><line x1='140' y1='38' x2='180' y2='38' stroke='#b45309' stroke-width='2'/><line x1='146' y1='60' x2='174' y2='60' stroke='#b45309' stroke-width='2'/><line x1='152' y1='82' x2='168' y2='82' stroke='#b45309' stroke-width='2'/><line x1='158' y1='104' x2='162' y2='104' stroke='#b45309' stroke-width='2'/><line x1='164' y1='126' x2='156' y2='126' stroke='#b45309' stroke-width='2'/><line x1='170' y1='148' x2='150' y2='148' stroke='#b45309' stroke-width='2'/><text x='92' y='55' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>A-T</text><text x='228' y='88' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>G-C</text><text x='92' y='125' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>T-A</text><text x='228' y='150' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>C-G</text><text x='160' y='195' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>antiparallel strands, bases inside</text></svg>"
+  },
+  {
+    "id": "diag-038",
+    "title": "Nephron structure",
+    "exams": [
+      "NEET"
+    ],
+    "subjects": [
+      "Biology"
+    ],
+    "topic_keywords": [
+      "nephron structure",
+      "glomerulus bowman capsule",
+      "loop of henle kidney"
+    ],
+    "caption": "Nephron filters blood at glomerulus; tubule reabsorbs useful substances, loop of Henle concentrates urine.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><circle cx='95' cy='60' r='30' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><path d='M78,48 q18,-14 34,2 q14,16 -4,28 q-20,10 -34,-6 q-10,-14 4,-24' fill='none' stroke='#b91c1c' stroke-width='2'/><text x='95' y='64' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>glomerulus</text><text x='95' y='108' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>Bowman's capsule</text><path d='M125,60 C175,45 205,70 190,95 C180,112 150,105 155,128 L155,165' fill='none' stroke='#14532d' stroke-width='3'/><path d='M190,95 C225,85 245,110 230,135 L230,168' fill='none' stroke='#1d4ed8' stroke-width='3'/><text x='185' y='38' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>PCT</text><text x='155' y='182' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>loop of Henle</text><text x='238' y='182' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>DCT &#8594; collecting duct</text><line x1='45' y1='60' x2='68' y2='60' stroke='#b91c1c' stroke-width='3'/><text x='38' y='50' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>blood in</text></svg>"
+  },
+  {
+    "id": "diag-039",
+    "title": "Neuron structure",
+    "exams": [
+      "NEET"
+    ],
+    "subjects": [
+      "Biology"
+    ],
+    "topic_keywords": [
+      "neuron structure",
+      "axon myelin sheath",
+      "synapse neuron"
+    ],
+    "caption": "Neuron: dendrites receive signals, axon (often myelinated) conducts impulse to synapse terminals.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><path d='M65,100 L35,70 M65,100 L30,100 M65,100 L38,132 M65,100 L55,60' fill='none' stroke='#14532d' stroke-width='2.5'/><circle cx='78' cy='100' r='20' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><circle cx='78' cy='100' r='7' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><text x='78' y='135' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>cell body</text><text x='38' y='55' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>dendrites</text><line x1='98' y1='100' x2='255' y2='100' stroke='#1d4ed8' stroke-width='3'/><rect x='115' y='86' width='24' height='28' rx='8' fill='#dcfce7' stroke='#14532d' stroke-width='1.5'/><rect x='147' y='86' width='24' height='28' rx='8' fill='#dcfce7' stroke='#14532d' stroke-width='1.5'/><rect x='179' y='86' width='24' height='28' rx='8' fill='#dcfce7' stroke='#14532d' stroke-width='1.5'/><rect x='211' y='86' width='24' height='28' rx='8' fill='#dcfce7' stroke='#14532d' stroke-width='1.5'/><text x='175' y='78' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>myelin sheath (Schwann cells)</text><text x='175' y='132' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>axon &#8594; impulse direction</text><path d='M255,100 L285,78 M255,100 L290,100 M255,100 L285,124' fill='none' stroke='#b91c1c' stroke-width='2.5'/><text x='282' y='145' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>synaptic terminals</text></svg>"
+  },
+  {
+    "id": "diag-040",
+    "title": "Flower parts",
+    "exams": [
+      "NEET"
+    ],
+    "subjects": [
+      "Biology"
+    ],
+    "topic_keywords": [
+      "flower parts",
+      "stamen carpel flower",
+      "pollination flower structure"
+    ],
+    "caption": "Flower: sepals protect bud, petals attract pollinators, stamen (male) makes pollen, carpel (female) contains ovary.",
+    "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' role='img'><path d='M160,165 C120,130 95,95 105,55 C135,75 150,105 160,140 C170,105 185,75 215,55 C225,95 200,130 160,165' fill='#fce7f3' stroke='#14532d' stroke-width='2'/><text x='105' y='45' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>petal</text><path d='M160,170 C130,150 105,150 85,165 C115,178 145,180 160,170 C175,180 205,178 235,165 C215,150 190,150 160,170' fill='#dcfce7' stroke='#14532d' stroke-width='2'/><text x='80' y='190' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>sepal</text><line x1='145' y1='160' x2='135' y2='95' stroke='#b45309' stroke-width='2'/><circle cx='135' cy='88' r='8' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><line x1='175' y1='160' x2='185' y2='95' stroke='#b45309' stroke-width='2'/><circle cx='185' cy='88' r='8' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><text x='110' y='80' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>stamen (anther)</text><line x1='160' y1='165' x2='160' y2='80' stroke='#b91c1c' stroke-width='2.5'/><circle cx='160' cy='72' r='9' fill='#fee2e2' stroke='#b91c1c' stroke-width='2'/><rect x='145' y='140' width='30' height='28' rx='4' fill='#fee2e2' stroke='#b91c1c' stroke-width='2'/><text x='215' y='75' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>stigma</text><text x='205' y='158' font-size='11' fill='#1f2937' text-anchor='middle' font-weight='normal' font-family='sans-serif'>ovary</text><line x1='160' y1='170' x2='160' y2='192' stroke='#14532d' stroke-width='3'/></svg>"
+  }
+]

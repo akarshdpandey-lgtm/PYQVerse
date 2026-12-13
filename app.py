@@ -3,12 +3,21 @@
 PYQVerse - full-stack exam PYQ revision app.
 Stack: Flask + SQLite (stdlib sqlite3). One-command run: `python3 app.py`.
 
-Auth: email + PBKDF2 password hashing; HMAC-signed bearer tokens.
-Payments: /api/upgrade is the single integration point - see README
-"Monetisation" and the comment on the upgrade() view. In production a
-Razorpay/Stripe webhook must verify payment and then flip users.plan.
+Auth (founder decision, 13 Dec 2026): signup = name + email, 6-digit
+email OTP verification (10-minute expiry, hashed at rest, max 5
+attempts), then set password; account is created verified and logged in
+straight away. Login = email + password, direct (no OTP every time),
+but only for email-verified accounts; a legacy unverified account gets a
+one-time OTP verification at login. Session = HMAC-signed 30-day bearer
+token. Google Sign-In code is kept but hidden behind
+GOOGLE_LOGIN_ENABLED (default off).
+Payments: simple UPI QR + UTR flow (see PAYMENTS-SETUP.md). The user pays
+the founder's UPI ID (env UPI_ID) by scanning a QR for the server-fixed plan
+amount, submits the UTR, and the admin (env ADMIN_EMAIL) approves/rejects;
+approval activates the plan for 30 days. No gateway, no commission.
 """
 import os
+import re
 import sys
 
 # --- self-bootstrap into the project venv when Flask is not importable ---
@@ -25,31 +34,601 @@ except ImportError:
     )
 
 import base64
+import io
 import hashlib
 import hmac
 import json
+import random
+import re
 import secrets
+import smtplib
+import threading
 import sqlite3
 import time
+import urllib.parse
+import urllib.request
 from datetime import date, datetime, timedelta, timezone
+from email.message import EmailMessage
+from html import escape as html_escape
 from functools import wraps
 
 from flask import Flask, g, jsonify, request, send_from_directory
+from werkzeug.middleware.proxy_fix import ProxyFix
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DB_PATH = os.environ.get("PYQVERSE_DB", os.path.join(BASE_DIR, "pyqverse.db"))
+DATABASE_URL = os.environ.get("DATABASE_URL", "").strip()
+if DATABASE_URL.startswith("postgres://"):
+    DATABASE_URL = "postgresql://" + DATABASE_URL[len("postgres://"):]
+if DATABASE_URL and not DATABASE_URL.startswith("postgresql://"):
+    raise SystemExit("DATABASE_URL is set but is not a postgres:// URL; "
+                     "refusing to silently fall back to ephemeral SQLite.")
+USE_POSTGRES = DATABASE_URL.startswith("postgresql://")
 SEED_PATH = os.path.join(BASE_DIR, "seed", "questions.json")
 SEED_PARTS_DIR = os.path.join(BASE_DIR, "seed", "parts")
-SECRET_KEY = os.environ.get("PYQVERSE_SECRET", "pyqverse-dev-secret-change-me")
+FLASHCARDS_PATH = os.path.join(BASE_DIR, "seed", "flashcards.json")
+FLASHCARDS_EXTRA_PATH = os.path.join(BASE_DIR, "seed", "flashcards_extra.json")
+NOTES_PATH = os.path.join(BASE_DIR, "seed", "notes.json")
+DIAGRAMS_PATH = os.path.join(BASE_DIR, "seed", "diagrams.json")
+SECRET_KEY = os.environ.get("PYQVERSE_SECRET", "").strip()
+IS_PRODUCTION = (os.environ.get("PYQVERSE_ENV", "").lower() == "production"
+                 or os.environ.get("RENDER", "").lower() == "true"
+                 or bool(DATABASE_URL))
+if IS_PRODUCTION and SECRET_KEY and len(SECRET_KEY) < 32:
+    raise SystemExit("PYQVERSE_SECRET is too short for production "
+                     "(minimum 32 characters).")
+if not SECRET_KEY:
+    # Never a known default: an unset secret gets a random per-boot key
+    # (sessions reset on restart) instead of a forgeable one.
+    SECRET_KEY = secrets.token_hex(32)
+    print("WARNING: PYQVERSE_SECRET not set - using a random per-boot key; "
+          "logins will reset on restart. Set it in production.", file=sys.stderr)
 DEV_UNLOCK = os.environ.get("PYQVERSE_DEV_UNLOCK") == "1"
+# Local dev only: return the OTP in the API response when SMTP is unset.
+# Separate from DEV_UNLOCK so tests/local runs don't unlock paid plans.
+DEV_OTP = DEV_UNLOCK or os.environ.get("PYQVERSE_DEV_OTP") == "1"
+if IS_PRODUCTION and (DEV_UNLOCK or DEV_OTP):
+    raise SystemExit("PYQVERSE_DEV_UNLOCK/PYQVERSE_DEV_OTP must never be "
+                     "enabled in production.")
 PORT = int(os.environ.get("PORT", "5000"))
+GOOGLE_CLIENT_ID = os.environ.get("GOOGLE_CLIENT_ID", "").strip()
+# Founder decision (13 Dec 2026): Google login is NOT shown for now; the
+# code stays, gated by this flag. Set GOOGLE_LOGIN_ENABLED=1 to re-enable.
+GOOGLE_LOGIN_ENABLED = os.environ.get("GOOGLE_LOGIN_ENABLED", "0") == "1"
+GOOGLE_CLIENT_SECRET = os.environ.get("GOOGLE_CLIENT_SECRET", "").strip()
+APP_BASE_URL = os.environ.get("APP_BASE_URL", "").strip().rstrip("/")
+if APP_BASE_URL and not APP_BASE_URL.startswith(("https://", "http://localhost", "http://127.0.0.1")):
+    raise SystemExit("APP_BASE_URL must be an https:// URL.")
+# UPI payments (dormant backend only): founder's UPI ID + the admin
+# account that approves UTRs. The UI shows no paid plan right now -
+# everything is free. See PAYMENTS-SETUP.md.
+UPI_ID = os.environ.get("UPI_ID", "").strip()
+UPI_NAME = os.environ.get("UPI_NAME", "PYQVerse").strip() or "PYQVerse"
+ADMIN_EMAIL = os.environ.get("ADMIN_EMAIL", "").strip().lower()
+# Launch strategy: everything is FREE right now. The single paid plan
+# (Pro, backend only) stays dormant until PAYMENTS_ENABLED=1 is set.
+# While disabled, logged-in users get full unlimited limits (no paywall)
+# and the UPI flow stays dormant. Guest preview caps remain as abuse guard.
+PAYMENTS_ENABLED = os.environ.get("PAYMENTS_ENABLED", "0") == "1"
 
-EXAM_NAMES = {
-    "GATE-EC": "GATE EC (Electronics & Communication)",
-    "GATE-CS": "GATE CS (Computer Science)",
-    "JEE-MAIN": "JEE Main",
-    "NEET": "NEET-UG",
+# --------------------------------------------------------------------------
+# Language: English by default, Hindi (Devanagari) when the user's
+# language is "hi". Every user-facing API error/detail string lives in
+# MESSAGES; endpoints pass lang explicitly where they know it (register,
+# login-OTP, forgot-password), otherwise msg() resolves it from the
+# request (JSON "lang", ?lang=, X-Lang header), then the stored user
+# language (g.user / g.lang set by the endpoint), then Accept-Language.
+# --------------------------------------------------------------------------
+MESSAGES = {
+    "bad_request": {"en": "bad request", "hi": "गलत अनुरोध"},
+    "server_error": {"en": "server error", "hi": "सर्वर त्रुटि"},
+    "too_many": {"en": "too many attempts - wait a minute and try again",
+                 "hi": "बहुत अधिक प्रयास — एक मिनट प्रतीक्षा करके फिर प्रयास करें"},
+    "login_required": {"en": "login required", "hi": "लॉगिन आवश्यक है"},
+    "admin_only": {"en": "admin only", "hi": "केवल व्यवस्थापक के लिए"},
+    "not_found": {"en": "not found", "hi": "नहीं मिला"},
+    "email_service_unavailable": {
+        "en": "The email service is being set up, so we cannot send an OTP "
+              "right now. Please try again in a little while.",
+        "hi": "ईमेल सेवा तैयार की जा रही है, इसलिए अभी OTP नहीं भेजा जा "
+              "सकता। कृपया कुछ देर बाद फिर प्रयास करें।"},
+    "smtp_not_configured_otp": {
+        "en": "SMTP is not configured on this server yet, so no OTP email "
+              "could be sent.",
+        "hi": "इस सर्वर पर SMTP अभी सेट नहीं है, इसलिए OTP ईमेल नहीं भेजा "
+              "जा सका।"},
+    "otp_email_failed": {
+        "en": "We could not send the OTP email. Please try again in a "
+              "little while.",
+        "hi": "OTP ईमेल नहीं भेजा जा सका। कृपया कुछ देर बाद फिर प्रयास करें।"},
+    "otp_sent": {
+        "en": "An OTP has been sent to {email}. The code is valid for "
+              "{minutes} minutes.",
+        "hi": "{email} पर OTP भेज दिया गया है। यह कोड {minutes} मिनट तक "
+              "मान्य है।"},
+    "dev_otp_detail": {
+        "en": "SMTP is not configured, so no email was sent. Dev mode OTP: {otp}",
+        "hi": "SMTP सेट नहीं है, इसलिए कोई ईमेल नहीं भेजा गया। "
+              "Dev मोड OTP: {otp}"},
+    "invalid_registration": {"en": "Invalid registration details.",
+                             "hi": "पंजीकरण विवरण अमान्य है।"},
+    "name_required": {"en": "Please enter your name.",
+                      "hi": "कृपया अपना नाम दर्ज करें।"},
+    "valid_email": {"en": "Enter a valid email address.",
+                    "hi": "मान्य ईमेल पता दर्ज करें।"},
+    "email_registered": {"en": "Email already registered - log in instead.",
+                         "hi": "यह ईमेल पहले से पंजीकृत है — लॉगिन करें।"},
+    "signup_start_first": {
+        "en": "Please start signup by entering your name and email first.",
+        "hi": "कृपया पहले अपना नाम और ईमेल दर्ज करके पंजीकरण शुरू करें।"},
+    "otp_invalid": {"en": "Incorrect OTP. Please check it and try again.",
+                    "hi": "OTP गलत है। कृपया जाँचकर फिर प्रयास करें।"},
+    "otp_expired": {"en": "The OTP has expired. Please request a new OTP.",
+                    "hi": "OTP की समय-सीमा समाप्त हो गई है। कृपया नया OTP माँगें।"},
+    "otp_too_many_wrong": {
+        "en": "Too many incorrect OTP attempts. Please request a new OTP.",
+        "hi": "बहुत बार गलत OTP दर्ज किया गया। कृपया नया OTP माँगें।"},
+    "otp_invalid_left": {
+        "en": "Incorrect OTP. {left} attempt(s) remaining.",
+        "hi": "OTP गलत है। {left} प्रयास शेष हैं।"},
+    "email_verified_set_password": {
+        "en": "Your email has been verified. Now set your password.",
+        "hi": "आपका ईमेल सत्यापित हो गया है। अब अपना पासवर्ड सेट करें।"},
+    "signup_session_expired": {
+        "en": "Your signup session has expired. Please sign up again.",
+        "hi": "आपका पंजीकरण सत्र समाप्त हो गया है। कृपया फिर से पंजीकरण करें।"},
+    "password_weak_common": {
+        "en": "Password must be 8+ characters and not a common password "
+              "like 12345678.",
+        "hi": "पासवर्ड कम से कम 8 अक्षरों का होना चाहिए और 12345678 जैसा "
+              "सामान्य पासवर्ड नहीं होना चाहिए।"},
+    "password_mismatch": {
+        "en": "The passwords do not match. Please enter the same password "
+              "in both fields.",
+        "hi": "पासवर्ड एक जैसे नहीं हैं। कृपया दोनों स्थानों पर एक ही "
+              "पासवर्ड दर्ज करें।"},
+    "captcha_wrong": {
+        "en": "Incorrect captcha. Please solve the new captcha.",
+        "hi": "कैप्चा गलत है। कृपया नया कैप्चा हल करें।"},
+    "account_created_detail": {
+        "en": "Your account has been created. Go to the login page and "
+              "log in with your email and password.",
+        "hi": "आपका खाता बन गया है। लॉगिन पृष्ठ पर जाकर अपने ईमेल और "
+              "पासवर्ड से लॉगिन करें।"},
+    "invalid_credentials": {"en": "Invalid email or password.",
+                            "hi": "ईमेल या पासवर्ड गलत है।"},
+    "email_verify_pending": {
+        "en": "Email verification is still pending. ",
+        "hi": "ईमेल सत्यापन अभी बाकी है। "},
+    "question_not_found": {"en": "question not found", "hi": "प्रश्न नहीं मिला"},
+    "unknown_question": {"en": "unknown question", "hi": "अज्ञात प्रश्न"},
+    "pick_answer": {"en": "pick an answer first",
+                    "hi": "पहले एक उत्तर चुनें"},
+    "unknown_topic": {"en": "unknown topic", "hi": "अज्ञात विषय"},
+    "plan_limit": {"en": "plan limit reached",
+                   "hi": "योजना की सीमा पूरी हो गई है"},
+    "fresh_detail": {
+        "en": "Your plan allows {limit} fresh revision sets per day. "
+              "Due-card reviews are unlimited.",
+        "hi": "आपकी योजना में प्रतिदिन {limit} नए अभ्यास सेट मिलते हैं। "
+              "देय कार्डों की समीक्षा असीमित है।"},
+    "no_questions_available": {"en": "no questions available",
+                               "hi": "कोई प्रश्न उपलब्ध नहीं है"},
+    "no_questions_available_detail": {
+        "en": "Study a topic first (Dashboard) so a fresh set can be "
+              "built from it.",
+        "hi": "पहले कोई विषय पढ़ें (डैशबोर्ड), ताकि उससे नया सेट बनाया "
+              "जा सके।"},
+    "topic_not_found": {"en": "topic not found", "hi": "विषय नहीं मिला"},
+    "period_invalid": {"en": "period must be daily or overall",
+                       "hi": "अवधि daily या overall होनी चाहिए"},
+    "points_rule": {
+        "en": "First attempt per question counts: correct = 10 points, "
+              "wrong = 2. Daily board = today's daily challenge only.",
+        "hi": "प्रत्येक प्रश्न का पहला प्रयास गिना जाता है: सही = 10 अंक, "
+              "गलत = 2 अंक। दैनिक सूची में केवल आज की दैनिक चुनौती है।"},
+    "display_name_invalid": {
+        "en": "Choose a display name of 2-30 characters (no email address).",
+        "hi": "2–30 अक्षरों का प्रदर्शन नाम चुनें (ईमेल पता नहीं)।"},
+    "display_name_taken": {
+        "en": "That display name is taken on the leaderboard. Pick another.",
+        "hi": "यह प्रदर्शन नाम लीडरबोर्ड पर पहले से लिया गया है। कोई और चुनें।"},
+    "unknown_exam": {"en": "unknown exam", "hi": "अज्ञात परीक्षा"},
+    "subject_not_in_exam": {
+        "en": "that subject does not belong to this exam",
+        "hi": "यह विषय इस परीक्षा का नहीं है"},
+    "mock_detail": {
+        "en": "Your plan allows {limit} mock test(s) per day. Come back "
+              "tomorrow for more.",
+        "hi": "आपकी योजना में प्रतिदिन {limit} मॉक टेस्ट मिलते हैं। "
+              "अधिक के लिए कल फिर आएँ।"},
+    "no_questions_selection": {
+        "en": "no questions for that selection",
+        "hi": "इस चयन के लिए कोई प्रश्न नहीं है"},
+    "items_list": {"en": "items must be a non-empty list",
+                   "hi": "items एक गैर-रिक्त सूची होनी चाहिए"},
+    "item_object": {"en": "each item must be an object",
+                    "hi": "प्रत्येक item एक object होना चाहिए"},
+    "start_test_first": {
+        "en": "start a test first - this submission is not tied to a "
+              "served test",
+        "hi": "पहले टेस्ट शुरू करें — यह जमा किसी दिए गए टेस्ट से जुड़ा "
+              "नहीं है"},
+    "test_already_submitted": {"en": "this test was already submitted",
+                               "hi": "यह टेस्ट पहले ही जमा किया जा चुका है"},
+    "pricing_note_paid": {
+        "en": "Pay by UPI QR, submit your UTR, and the plan activates "
+              "after a quick manual verification.",
+        "hi": "UPI QR से भुगतान करें, अपना UTR जमा करें, और त्वरित मैनुअल "
+              "सत्यापन के बाद योजना सक्रिय हो जाएगी।"},
+    "pricing_note_free": {
+        "en": "Everything is free right now - every feature unlocked, "
+              "no payment, no card.",
+        "hi": "अभी सब कुछ मुफ़्त है — हर सुविधा खुली है, कोई भुगतान नहीं, "
+              "कोई कार्ड नहीं।"},
+    "upi_flow": {"en": "use the UPI payment flow",
+                 "hi": "UPI भुगतान प्रक्रिया का उपयोग करें"},
+    "upi_flow_detail": {
+        "en": "Pick a plan on the pricing page, pay by UPI QR and submit "
+              "your UTR - activation follows verification.",
+        "hi": "मूल्य पृष्ठ पर योजना चुनें, UPI QR से भुगतान करें और अपना "
+              "UTR जमा करें — सत्यापन के बाद सक्रियण होगा।"},
+    "everything_free": {"en": "everything is free right now",
+                        "hi": "अभी सब कुछ मुफ़्त है"},
+    "everything_free_detail": {
+        "en": "PYQVerse is free right now - no payment needed today.",
+        "hi": "PYQVerse अभी मुफ़्त है — आज कोई भुगतान आवश्यक नहीं है।"},
+    "payments_soon": {"en": "payments opening soon",
+                      "hi": "भुगतान जल्द शुरू होगा"},
+    "payments_soon_detail": {
+        "en": "UPI payments are not switched on yet.",
+        "hi": "UPI भुगतान अभी चालू नहीं है।"},
+    "unknown_plan": {"en": "unknown plan", "hi": "अज्ञात योजना"},
+    "payment_awaiting": {
+        "en": "a payment is already awaiting verification",
+        "hi": "एक भुगतान पहले से सत्यापन की प्रतीक्षा में है"},
+    "utr_text": {"en": "UTR must be text", "hi": "UTR टेक्स्ट होना चाहिए"},
+    "utr_invalid": {
+        "en": "that does not look like a UTR - it is the 12-digit "
+              "reference in your UPI app's payment details",
+        "hi": "यह UTR जैसा नहीं लगता — यह आपके UPI ऐप के भुगतान विवरण में "
+              "दिया गया 12 अंकों का संदर्भ नंबर है"},
+    "order_not_found": {"en": "order not found", "hi": "ऑर्डर नहीं मिला"},
+    "order_already_status": {"en": "order is already {status}",
+                             "hi": "ऑर्डर पहले से {status} स्थिति में है"},
+    "utr_already": {"en": "this UTR has already been submitted",
+                    "hi": "यह UTR पहले ही जमा किया जा चुका है"},
+    "payments_awaiting_wait": {
+        "en": "you already have payments awaiting verification - please "
+              "wait for those",
+        "hi": "आपके भुगतान पहले से सत्यापन की प्रतीक्षा में हैं — कृपया "
+              "उनकी प्रतीक्षा करें"},
+    "utr_received_detail": {
+        "en": "UTR received. Your plan activates after a quick manual "
+              "verification.",
+        "hi": "UTR प्राप्त हुआ। त्वरित मैनुअल सत्यापन के बाद आपकी योजना "
+              "सक्रिय हो जाएगी।"},
+    "unknown_status": {"en": "unknown status", "hi": "अज्ञात स्थिति"},
+    "decision_invalid": {"en": "decision must be approve or reject",
+                         "hi": "निर्णय approve या reject होना चाहिए"},
+    "order_not_pending": {"en": "order is {status}, not pending",
+                          "hi": "ऑर्डर {status} स्थिति में है, pending नहीं"},
+    "chapter_not_found": {"en": "chapter not found",
+                          "hi": "अध्याय नहीं मिला"},
+    "daily_goal_number": {"en": "daily_goal must be a number",
+                          "hi": "daily_goal एक संख्या होनी चाहिए"},
+    "custom_detail": {
+        "en": "Your plan allows {limit} custom tests a day. Come back "
+              "tomorrow for more.",
+        "hi": "आपकी योजना में प्रतिदिन {limit} कस्टम टेस्ट मिलते हैं। "
+              "अधिक के लिए कल फिर आएँ।"},
+    "free_custom_detail": {
+        "en": "Free plan allows 2 custom tests a day. Come back tomorrow "
+              "for more.",
+        "hi": "मुफ़्त योजना में प्रतिदिन 2 कस्टम टेस्ट मिलते हैं। अधिक के "
+              "लिए कल फिर आएँ।"},
+    "no_questions_match": {"en": "no questions match that selection",
+                           "hi": "इस चयन से कोई प्रश्न मेल नहीं खाता"},
+    "no_questions_match_detail": {
+        "en": "Widen the chapters or difficulty and try again.",
+        "hi": "अध्यायों या कठिनाई का दायरा बढ़ाकर फिर प्रयास करें।"},
+    "notebook_name_required": {"en": "notebook name required",
+                               "hi": "नोटबुक का नाम आवश्यक है"},
+    "notebook_not_found": {"en": "notebook not found",
+                           "hi": "नोटबुक नहीं मिली"},
+    "unknown_card": {"en": "unknown card", "hi": "अज्ञात कार्ड"},
+    "daily_test_detail": {
+        "en": "Your daily test limit is used up. Come back tomorrow for more.",
+        "hi": "आपकी दैनिक टेस्ट सीमा पूरी हो गई है। अधिक के लिए कल फिर आएँ।"},
+    "no_questions_paper": {"en": "no questions for that paper",
+                           "hi": "इस प्रश्नपत्र के लिए कोई प्रश्न नहीं है"},
+    "exam_id_required": {"en": "exam_id required",
+                         "hi": "exam_id आवश्यक है"},
+    "task_title_date": {"en": "Give the task a title and a valid date.",
+                        "hi": "कार्य को शीर्षक और मान्य तिथि दें।"},
+    "planner_detail": {"en": "Your plan allows {limit} planner tasks.",
+                       "hi": "आपकी योजना में {limit} योजनाकार कार्य मिलते हैं।"},
+    "unknown_task": {"en": "unknown task", "hi": "अज्ञात कार्य"},
+    "google_off": {"en": "google sign-in is turned off",
+                   "hi": "Google साइन-इन बंद है"},
+    "google_off_detail": {"en": "Please use email and OTP login.",
+                          "hi": "कृपया ईमेल और OTP लॉगिन का उपयोग करें।"},
+    "google_not_configured": {"en": "google sign-in not configured yet",
+                              "hi": "Google साइन-इन अभी सेट नहीं है"},
+    "google_not_configured_detail": {
+        "en": "The site owner needs to add GOOGLE_CLIENT_ID (see "
+              "GOOGLE-AUTH-SETUP.md). Email login works meanwhile.",
+        "hi": "साइट स्वामी को GOOGLE_CLIENT_ID जोड़ना होगा (देखें "
+              "GOOGLE-AUTH-SETUP.md)। इस बीच ईमेल लॉगिन काम करता है।"},
+    "google_credential_missing": {"en": "missing Google credential",
+                                  "hi": "Google क्रेडेंशियल अनुपस्थित है"},
+    "google_credential_invalid": {"en": "invalid Google credential",
+                                  "hi": "Google क्रेडेंशियल अमान्य है"},
+    "reset_detail_sent": {
+        "en": "If that email has an account, a reset link is on its way.",
+        "hi": "यदि उस ईमेल पर खाता है, तो रीसेट लिंक भेजा जा रहा है।"},
+    "reset_not_configured_detail": {
+        "en": "Password-reset email is not configured on this server yet, "
+              "so no email could be sent. Please contact the site owner.",
+        "hi": "इस सर्वर पर पासवर्ड-रीसेट ईमेल अभी सेट नहीं है, इसलिए कोई "
+              "ईमेल नहीं भेजा जा सका। कृपया साइट स्वामी से संपर्क करें।"},
+    "reset_dev_detail": {
+        "en": "SMTP is not configured, so no email was sent. Dev mode: "
+              "use the reset link returned here.",
+        "hi": "SMTP सेट नहीं है, इसलिए कोई ईमेल नहीं भेजा गया। Dev मोड: "
+              "यहाँ दिया गया रीसेट लिंक उपयोग करें।"},
+    "password_weak": {
+        "en": "Password must be 8+ characters and not a common password.",
+        "hi": "पासवर्ड कम से कम 8 अक्षरों का होना चाहिए और सामान्य "
+              "पासवर्ड नहीं होना चाहिए।"},
+    "reset_link_invalid": {"en": "invalid or already-used reset link",
+                           "hi": "रीसेट लिंक अमान्य है या पहले ही उपयोग "
+                                 "किया जा चुका है"},
+    "reset_link_expired": {
+        "en": "reset link expired \u2014 request a new one",
+        "hi": "रीसेट लिंक की समय-सीमा समाप्त हो गई है — नया लिंक माँगें"},
+    "password_changed_detail": {
+        "en": "Your password has been changed. Please log in with your "
+              "new password.",
+        "hi": "आपका पासवर्ड बदल गया है। कृपया अपने नए पासवर्ड से लॉगिन करें।"},
 }
+
+
+def norm_lang(value):
+    """'hi' / 'en' for a recognisable language tag, else None."""
+    if not isinstance(value, str):
+        return None
+    v = value.strip().lower().replace("_", "-")
+    if v == "hi" or v.startswith("hi-"):
+        return "hi"
+    if v == "en" or v.startswith("en-"):
+        return "en"
+    return None
+
+
+def _strong_lang(data=None):
+    """Explicitly requested language: JSON body, ?lang=, X-Lang header."""
+    if isinstance(data, dict):
+        lang = norm_lang(data.get("lang"))
+        if lang:
+            return lang
+    try:
+        lang = norm_lang(request.args.get("lang"))
+        if lang:
+            return lang
+        lang = norm_lang(request.headers.get("X-Lang")
+                         or request.headers.get("X-Language"))
+        if lang:
+            return lang
+        body = request.get_json(force=False, silent=True)
+        if isinstance(body, dict):
+            return norm_lang(body.get("lang"))
+    except Exception:
+        pass
+    return None
+
+
+def _accept_lang():
+    try:
+        first = (request.headers.get("Accept-Language") or "").split(",")[0]
+        return norm_lang(first.split(";")[0])
+    except Exception:
+        return None
+
+
+def resolve_lang(data=None, user=None, fallback=None):
+    """Requested language first, then the stored user language, then
+    Accept-Language; English is the default."""
+    lang = _strong_lang(data)
+    if lang:
+        return lang
+    if isinstance(user, dict):
+        lang = norm_lang(user.get("lang"))
+        if lang:
+            return lang
+    lang = norm_lang(fallback)
+    if lang:
+        return lang
+    try:
+        lang = norm_lang(getattr(g, "lang", None))
+        if lang:
+            return lang
+        current = getattr(g, "user", None)
+        if isinstance(current, dict):
+            lang = norm_lang(current.get("lang"))
+            if lang:
+                return lang
+    except Exception:
+        pass
+    return _accept_lang() or "en"
+
+
+def remember_lang(lang):
+    """Pin the resolved language for this request (stored-user cases
+    where the caller is not authenticated yet)."""
+    lang = norm_lang(lang) or "en"
+    try:
+        g.lang = lang
+    except Exception:
+        pass
+    return lang
+
+
+def msg(key, lang=None, **fmt):
+    """Localised user-facing message; English unless lang is 'hi'."""
+    entry = MESSAGES[key]
+    text = entry[norm_lang(lang) or resolve_lang()]
+    return text.format(**fmt) if fmt else text
+
+
+# Exam catalogue, grouped by category. This is the single source of truth
+# for exam codes/names/order: seeding, /api/exams, /api/overview and
+# /api/chapters all derive from it, so a new exam only needs an entry here
+# (plus its seed questions) and every picker/tree/test builder picks it up.
+# Exams listed here with zero questions in the DB are reported as
+# "coming soon" (available=False, real count 0) - never with invented counts.
+EXAM_CATEGORIES = [
+    ("Engineering", [
+        ("GATE-EC", "GATE EC (Electronics & Communication)"),
+        ("GATE-CS", "GATE CS (Computer Science)"),
+        ("GATE-ME", "GATE ME (Mechanical)"),
+        ("GATE-EE", "GATE EE (Electrical)"),
+        ("GATE-CE", "GATE CE (Civil)"),
+        ("GATE-DA", "GATE DA (Data Science & AI)"),
+        ("JEE-MAIN", "JEE Main"),
+        ("JEE-ADVANCED", "JEE Advanced"),
+    ]),
+    ("Medical", [
+        ("NEET", "NEET-UG"),
+    ]),
+    ("Govt Jobs · Central", [
+        ("UPSC-CSE", "UPSC Civil Services"),
+    ]),
+    ("Govt Jobs · SSC", [
+        ("SSC-CGL", "SSC CGL"),
+        ("SSC-CHSL", "SSC CHSL"),
+        ("SSC-MTS", "SSC MTS"),
+        ("SSC-GD", "SSC GD Constable"),
+        ("SSC-JE", "SSC JE"),
+    ]),
+    ("Govt Jobs · Railway", [
+        ("RRB-NTPC", "RRB NTPC"),
+        ("RRB-GROUP-D", "RRB Group D"),
+        ("RRB-JE", "RRB JE"),
+    ]),
+    ("Banking", [
+        ("BANKING", "Banking (IBPS / SBI PO)"),
+        ("IBPS-CLERK", "IBPS Clerk"),
+        ("SBI-CLERK", "SBI Clerk"),
+        ("RBI-ASSISTANT", "RBI Assistant"),
+        ("LIC-AAO", "LIC AAO"),
+    ]),
+    ("Police & Defence", [
+        ("NDA", "NDA"),
+        ("CDS", "CDS"),
+        ("AFCAT", "AFCAT"),
+        ("AGNIVEER", "Indian Army Agniveer"),
+        ("DELHI-POLICE", "Delhi Police"),
+        ("UP-POLICE", "UP Police"),
+        ("MP-POLICE", "MP Police"),
+        ("BIHAR-POLICE", "Bihar Police"),
+    ]),
+    ("State PSC", [
+        ("MPPSC", "MPPSC (Madhya Pradesh)"),
+        ("UPPSC", "UPPSC (Uttar Pradesh)"),
+        ("BPSC", "BPSC (Bihar)"),
+        ("RAS", "RAS (Rajasthan PSC)"),
+        ("UKPSC", "UKPSC (Uttarakhand)"),
+        ("JPSC", "JPSC (Jharkhand)"),
+        ("CGPSC", "CGPSC (Chhattisgarh)"),
+        ("ODISHA-PSC", "Odisha PSC"),
+        ("WBPSC", "WBPSC (West Bengal)"),
+        ("MPSC", "MPSC (Maharashtra)"),
+        ("GPSC", "GPSC (Gujarat)"),
+        ("KPSC", "KPSC (Karnataka)"),
+        ("TNPSC", "TNPSC (Tamil Nadu)"),
+        ("KERALA-PSC", "Kerala PSC"),
+        ("APPSC", "APPSC (Andhra Pradesh)"),
+        ("TSPSC", "TSPSC (Telangana)"),
+        ("PUNJAB-PSC", "Punjab PSC"),
+        ("HIMACHAL-PSC", "Himachal PSC"),
+        ("ASSAM-PSC", "Assam PSC"),
+    ]),
+    ("State Govt Jobs", [
+        ("BIHAR-SSC", "Bihar SSC"),
+        ("HARYANA-SSC", "Haryana SSC"),
+        ("PATWARI", "Patwari (MP / UP)"),
+        ("LEKHPAL", "UP Lekhpal"),
+        ("FOREST-GUARD", "Forest Guard"),
+        ("ANGANWADI", "Anganwadi Supervisor"),
+    ]),
+    ("Law", [
+        ("CLAT", "CLAT"),
+    ]),
+    ("Teaching & Research", [
+        ("CTET", "CTET"),
+        ("DSSSB", "DSSSB"),
+        ("KVS-NVS", "KVS / NVS Teacher"),
+        ("UGC-NET", "UGC NET (Paper 1 + subjects)"),
+        ("CSIR-NET", "CSIR NET (Life Sciences)"),
+    ]),
+    ("Boards", [
+        ("CBSE-BOARD", "CBSE Board (Class 10 & 12)"),
+    ]),
+    ("Management", [
+        ("CAT", "CAT (MBA)"),
+    ]),
+    ("University", [
+        ("CUET", "CUET-UG"),
+    ]),
+]
+EXAM_NAMES = {code: name for _cat, exams in EXAM_CATEGORIES for code, name in exams}
+EXAM_CATEGORY = {code: cat for cat, exams in EXAM_CATEGORIES for code, _n in exams}
+_CATEGORY_ORDER = {cat: i for i, (cat, _e) in enumerate(EXAM_CATEGORIES)}
+_EXAM_ORDER = {code: i for i, code in enumerate(EXAM_NAMES)}
+
+
+def exam_category(code):
+    """Category for any exam code; unknown codes fall back to 'Other'."""
+    return EXAM_CATEGORY.get(code, "Other")
+
+
+def exam_sort_key(code):
+    return (_CATEGORY_ORDER.get(exam_category(code), 99),
+            _EXAM_ORDER.get(code, 999), code)
+
+
+def categories_payload(db):
+    """Category -> exams tree with REAL DB counts. Catalogue exams with no
+    questions yet appear with questions=0 / coming_soon=True; DB exams that
+    are not in the catalogue yet appear under 'Other'. Nothing is invented."""
+    rows = db.execute(
+        """SELECT e.id, e.code, e.name, COUNT(q.id) AS n
+           FROM exams e LEFT JOIN questions q ON q.exam_id = e.id
+           GROUP BY e.id, e.code, e.name""").fetchall()
+    in_db = {r["code"]: r for r in rows}
+    out = []
+    for cat, exams in EXAM_CATEGORIES:
+        entries = []
+        for code, name in exams:
+            row = in_db.pop(code, None)
+            n = row["n"] if row else 0
+            entries.append({
+                "id": row["id"] if row else None, "code": code,
+                "name": row["name"] if row else name, "category": cat,
+                "questions": n, "available": n > 0, "coming_soon": n == 0,
+            })
+        out.append({"name": cat, "exams": entries,
+                    "questions": sum(e["questions"] for e in entries)})
+    if in_db:  # seeded exams not in the catalogue yet - still fully usable
+        entries = [{"id": r["id"], "code": r["code"], "name": r["name"],
+                    "category": "Other", "questions": r["n"],
+                    "available": r["n"] > 0, "coming_soon": r["n"] == 0}
+                   for r in sorted(in_db.values(),
+                                   key=lambda r: exam_sort_key(r["code"]))]
+        out.append({"name": "Other", "exams": entries,
+                    "questions": sum(e["questions"] for e in entries)})
+    return out
 
 PLANS = {
     "free": {
@@ -58,37 +637,193 @@ PLANS = {
         "fresh_sets_per_day": 2,
         "mocks_per_day": 1,
         "mock_max_questions": 15,
+        "custom_tests_per_day": 2,
         "mistakes_shown": 20,
+        "flashcards_shown": 60,
+        "notes_shown": 15,
+        "planner_tasks": 10,
         "full_paper": False,
+        "full_analysis": False,
     },
-    "pro": {
+    # Dormant paid plan (backend only, not shown in the UI while
+    # everything is free): one plan, everything unlimited.
+    "pro49": {
         "name": "Pro",
-        "price_inr": 199,
+        "price_inr": 49,
         "fresh_sets_per_day": None,  # unlimited
         "mocks_per_day": None,
         "mock_max_questions": 100,
+        "custom_tests_per_day": None,
         "mistakes_shown": None,
+        "flashcards_shown": None,
+        "notes_shown": None,
+        "planner_tasks": None,
         "full_paper": True,
+        "full_analysis": True,
     },
 }
+# Legacy accounts created under the old single "pro" plan keep full access.
+PLAN_ALIASES = {"pro": "pro49"}
+
+
+def normalise_plan(plan):
+    plan = PLAN_ALIASES.get(plan, plan)
+    return plan if plan in PLANS else "free"
+
+
+def effective_plan(user):
+    """Plan whose limits apply. Early-access period (payments off): every
+    logged-in user gets full unlimited limits - everything is free for now. Guests
+    keep the Free preview caps."""
+    if user and not PAYMENTS_ENABLED:
+        return "pro49"
+    return normalise_plan(user.get("plan")) if user else "free"
+
+
+def limits_for(user):
+    return PLANS[effective_plan(user)]
 
 app = Flask(__name__, static_folder=None)
+app.config["MAX_CONTENT_LENGTH"] = 1024 * 1024  # 1 MB request cap
+# Exactly one trusted proxy hop (Render). ProxyFix rewrites remote_addr
+# from the LAST X-Forwarded-For entry the proxy appended, so a client
+# cannot spoof its IP by sending its own X-Forwarded-For header (H1).
+app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_proto=1, x_host=0)
+
+
+@app.after_request
+def _security_headers(resp):
+    resp.headers.setdefault("X-Content-Type-Options", "nosniff")
+    resp.headers.setdefault("X-Frame-Options", "SAMEORIGIN")
+    resp.headers.setdefault("Referrer-Policy", "strict-origin-when-cross-origin")
+    resp.headers.setdefault("Permissions-Policy",
+                            "camera=(), microphone=(), geolocation=()")
+    resp.headers.setdefault("Cross-Origin-Opener-Policy", "same-origin")
+    resp.headers.setdefault("Cross-Origin-Resource-Policy", "same-origin")
+    if request.is_secure or IS_PRODUCTION:
+        resp.headers.setdefault(
+            "Strict-Transport-Security",
+            "max-age=31536000; includeSubDomains")
+    google = " https://accounts.google.com" if GOOGLE_LOGIN_ENABLED else ""
+    gimg = " https://*.googleusercontent.com" if GOOGLE_LOGIN_ENABLED else ""
+    resp.headers.setdefault(
+        "Content-Security-Policy",
+        "default-src 'self'; "
+        f"script-src 'self'{google}; "
+        f"style-src 'self' 'unsafe-inline'{google}; "
+        f"img-src 'self' data:{gimg}; "
+        f"frame-src{google or chr(32) + chr(39) + 'none' + chr(39)}; "
+        f"connect-src 'self'{google}; "
+        "base-uri 'self'; form-action 'self'; frame-ancestors 'self'; "
+        "object-src 'none'")
+    if request.path.startswith("/api/"):
+        resp.headers["Cache-Control"] = "no-store"
+    resp.headers.pop("Server", None)
+    return resp
+
+
+@app.before_request
+def _global_rate_limits():
+    """M12: blanket limits so no endpoint is unlimited. Auth endpoints
+    keep their own stricter buckets on top of these."""
+    if not request.path.startswith("/api/"):
+        return None
+    if request.method == "GET":
+        if rate_limited(f"api-get:{client_ip()}", 600):
+            return too_many()
+    elif request.path not in ("/api/login", "/api/register",
+                              "/api/forgot-password"):
+        auth = request.headers.get("Authorization", "")
+        who = ("u:" + hashlib.sha256(auth.encode()).hexdigest()[:16]
+               if auth.startswith("Bearer ") else "ip:" + client_ip())
+        if rate_limited(f"api-write:{who}", 300):
+            return too_many()
+    return None
+
+
+@app.errorhandler(400)
+@app.errorhandler(405)
+@app.errorhandler(413)
+@app.errorhandler(500)
+def _json_errors(err):
+    if request.path.startswith("/api/"):
+        code = getattr(err, "code", 500) or 500
+        return jsonify({"error": msg("bad_request" if code < 500 else "server_error")}), code
+    return err
+
+
+# --- tiny in-memory rate limiter (single-worker deployment) ---------------
+_RATE = {}
+_RATE_LOCK = threading.Lock()
+_LIMIT_LOCK = threading.Lock()  # serialises free-plan check+bump
+
+
+_RATE_MAX_BUCKETS = 10000
+_rate_calls = [0]
+
+
+def rate_limited(bucket, limit, window=60):
+    """True when `bucket` already made `limit` calls in the last window.
+    Expired buckets are purged periodically and the dict is size-capped
+    so spoofed keys cannot grow memory without bound (M5)."""
+    now = time.time()
+    with _RATE_LOCK:
+        _rate_calls[0] += 1
+        if _rate_calls[0] % 200 == 0 or len(_RATE) > _RATE_MAX_BUCKETS:
+            for key in [k for k, v in _RATE.items()
+                        if not v or now - v[-1] >= 3600]:
+                del _RATE[key]
+            while len(_RATE) > _RATE_MAX_BUCKETS:
+                _RATE.pop(next(iter(_RATE)))
+        hits = [t for t in _RATE.get(bucket, []) if now - t < window]
+        if len(hits) >= limit:
+            _RATE[bucket] = hits
+            return True
+        hits.append(now)
+        _RATE[bucket] = hits
+        return False
+
+
+def client_ip():
+    # ProxyFix (x_for=1) has already resolved remote_addr from the one
+    # trusted proxy hop; never read X-Forwarded-For directly (H1).
+    return request.remote_addr or "unknown"
+
+
+def too_many():
+    return jsonify({"error": msg("too_many")}), 429
+
+
+def body_str(data, key, maxlen=1000):
+    """String field or None when the JSON type is wrong (no 500s)."""
+    v = data.get(key)
+    if v is None:
+        return ""
+    if not isinstance(v, str):
+        return None
+    return v[:maxlen]
 
 
 # --------------------------------------------------------------------------
-# Database
+# Database: SQLite locally, Postgres when DATABASE_URL is set (Render).
+# A thin wrapper normalises rows to dict-like objects and translates the
+# few SQLite-isms used below (? placeholders, INSERT OR IGNORE, LIKE,
+# date(datetime(ts, '+5 hours', '30 minutes'))) so the same queries run on both engines.
 # --------------------------------------------------------------------------
-SCHEMA = """
+def _schema(postgres):
+    pk = "SERIAL PRIMARY KEY" if postgres else "INTEGER PRIMARY KEY"
+    now = "CURRENT_TIMESTAMP" if postgres else "(datetime('now'))"
+    return f"""
 CREATE TABLE IF NOT EXISTS exams (
-    id INTEGER PRIMARY KEY, code TEXT UNIQUE NOT NULL, name TEXT NOT NULL);
+    id {pk}, code TEXT UNIQUE NOT NULL, name TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS subjects (
-    id INTEGER PRIMARY KEY, exam_id INTEGER NOT NULL REFERENCES exams(id),
+    id {pk}, exam_id INTEGER NOT NULL REFERENCES exams(id),
     name TEXT NOT NULL, UNIQUE(exam_id, name));
 CREATE TABLE IF NOT EXISTS topics (
-    id INTEGER PRIMARY KEY, subject_id INTEGER NOT NULL REFERENCES subjects(id),
+    id {pk}, subject_id INTEGER NOT NULL REFERENCES subjects(id),
     name TEXT NOT NULL, UNIQUE(subject_id, name));
 CREATE TABLE IF NOT EXISTS questions (
-    id INTEGER PRIMARY KEY,
+    id {pk},
     exam_id INTEGER NOT NULL REFERENCES exams(id),
     subject_id INTEGER NOT NULL REFERENCES subjects(id),
     topic_id INTEGER NOT NULL REFERENCES topics(id),
@@ -96,38 +831,232 @@ CREATE TABLE IF NOT EXISTS questions (
     text TEXT NOT NULL, options TEXT, answer TEXT NOT NULL,
     solution TEXT, difficulty INTEGER NOT NULL DEFAULT 2, source TEXT);
 CREATE TABLE IF NOT EXISTS users (
-    id INTEGER PRIMARY KEY, email TEXT UNIQUE NOT NULL, passhash TEXT NOT NULL,
-    plan TEXT NOT NULL DEFAULT 'free', plan_since TEXT,
-    created_at TEXT NOT NULL DEFAULT (datetime('now')));
+    id {pk}, email TEXT UNIQUE NOT NULL, passhash TEXT,
+    name TEXT, google_sub TEXT,
+    email_verified INTEGER NOT NULL DEFAULT 0,
+    daily_goal INTEGER NOT NULL DEFAULT 20,
+    display_name TEXT,
+    leaderboard_opt_in INTEGER NOT NULL DEFAULT 0,
+    target_exam_id INTEGER REFERENCES exams(id) ON DELETE SET NULL,
+    plan TEXT NOT NULL DEFAULT 'free', plan_since TEXT, plan_until TEXT,
+    lang TEXT NOT NULL DEFAULT 'en',
+    token_version INTEGER NOT NULL DEFAULT 0,
+    created_at TEXT NOT NULL DEFAULT {now});
 CREATE TABLE IF NOT EXISTS attempts (
-    id INTEGER PRIMARY KEY, user_id INTEGER NOT NULL REFERENCES users(id),
-    question_id INTEGER NOT NULL REFERENCES questions(id),
-    correct INTEGER NOT NULL, chosen TEXT, ts TEXT NOT NULL DEFAULT (datetime('now')));
+    id {pk}, user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    question_id INTEGER NOT NULL REFERENCES questions(id) ON DELETE CASCADE,
+    correct INTEGER NOT NULL, chosen TEXT, ts TEXT NOT NULL DEFAULT {now});
 CREATE TABLE IF NOT EXISTS bookmarks (
-    id INTEGER PRIMARY KEY, user_id INTEGER NOT NULL, question_id INTEGER NOT NULL,
+    id {pk}, user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    question_id INTEGER NOT NULL REFERENCES questions(id) ON DELETE CASCADE,
     UNIQUE(user_id, question_id));
 CREATE TABLE IF NOT EXISTS revision_cards (
-    id INTEGER PRIMARY KEY, user_id INTEGER NOT NULL, question_id INTEGER NOT NULL,
+    id {pk}, user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    question_id INTEGER NOT NULL REFERENCES questions(id) ON DELETE CASCADE,
     interval_days REAL NOT NULL DEFAULT 0, ease REAL NOT NULL DEFAULT 2.5,
     due_date TEXT NOT NULL, reps INTEGER NOT NULL DEFAULT 0,
     UNIQUE(user_id, question_id));
 CREATE TABLE IF NOT EXISTS study_logs (
-    id INTEGER PRIMARY KEY, user_id INTEGER NOT NULL, topic_id INTEGER NOT NULL,
+    id {pk}, user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    topic_id INTEGER NOT NULL REFERENCES topics(id) ON DELETE CASCADE,
     date TEXT NOT NULL, UNIQUE(user_id, topic_id, date));
 CREATE TABLE IF NOT EXISTS usage_counters (
-    user_id INTEGER NOT NULL, date TEXT NOT NULL, kind TEXT NOT NULL,
+    user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE, date TEXT NOT NULL, kind TEXT NOT NULL,
     count INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (user_id, date, kind));
 CREATE TABLE IF NOT EXISTS revision_served (
-    user_id INTEGER NOT NULL, date TEXT NOT NULL,
+    user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE, date TEXT NOT NULL,
     question_ids TEXT NOT NULL DEFAULT '[]', PRIMARY KEY (user_id, date));
+CREATE TABLE IF NOT EXISTS notebooks (
+    id {pk}, user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    name TEXT NOT NULL, created_at TEXT NOT NULL DEFAULT {now});
+CREATE TABLE IF NOT EXISTS notebook_questions (
+    notebook_id INTEGER NOT NULL REFERENCES notebooks(id) ON DELETE CASCADE,
+    question_id INTEGER NOT NULL REFERENCES questions(id) ON DELETE CASCADE,
+    added_at TEXT NOT NULL DEFAULT {now},
+    PRIMARY KEY (notebook_id, question_id));
+CREATE TABLE IF NOT EXISTS daily_challenges (
+    user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE, date TEXT NOT NULL,
+    question_ids TEXT NOT NULL DEFAULT '[]',
+    PRIMARY KEY (user_id, date));
+CREATE TABLE IF NOT EXISTS test_results (
+    id {pk}, user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    kind TEXT NOT NULL DEFAULT 'mock', title TEXT,
+    score INTEGER NOT NULL, total INTEGER NOT NULL,
+    seconds_taken INTEGER, created_at TEXT NOT NULL DEFAULT {now});
+CREATE TABLE IF NOT EXISTS test_result_items (
+    id {pk}, result_id INTEGER NOT NULL REFERENCES test_results(id) ON DELETE CASCADE,
+    question_id INTEGER NOT NULL REFERENCES questions(id) ON DELETE CASCADE, chosen TEXT,
+    correct INTEGER NOT NULL, seconds INTEGER);
+CREATE TABLE IF NOT EXISTS flashcard_reviews (
+    user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE, card_id TEXT NOT NULL,
+    known INTEGER NOT NULL DEFAULT 0, updated_at TEXT NOT NULL DEFAULT {now},
+    PRIMARY KEY (user_id, card_id));
+CREATE TABLE IF NOT EXISTS study_tasks (
+    id {pk}, user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    title TEXT NOT NULL, date TEXT NOT NULL,
+    done INTEGER NOT NULL DEFAULT 0,
+    created_at TEXT NOT NULL DEFAULT {now});
+CREATE TABLE IF NOT EXISTS test_sessions (
+    id TEXT PRIMARY KEY, user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    kind TEXT NOT NULL DEFAULT 'mock', question_ids TEXT NOT NULL,
+    total_seconds INTEGER, created_at TEXT NOT NULL DEFAULT {now},
+    submitted INTEGER NOT NULL DEFAULT 0);
+CREATE TABLE IF NOT EXISTS payment_orders (
+    id {pk}, ref TEXT UNIQUE NOT NULL,
+    user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    plan TEXT NOT NULL, amount INTEGER NOT NULL,
+    utr TEXT UNIQUE, status TEXT NOT NULL DEFAULT 'created',
+    created_at TEXT NOT NULL DEFAULT {now},
+    decided_at TEXT, decided_by TEXT);
+CREATE INDEX IF NOT EXISTS idx_payment_orders_user ON payment_orders(user_id);
+CREATE INDEX IF NOT EXISTS idx_payment_orders_status ON payment_orders(status);
+CREATE TABLE IF NOT EXISTS password_resets (
+    id {pk}, user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    token_hash TEXT NOT NULL, expires_at TEXT NOT NULL,
+    used INTEGER NOT NULL DEFAULT 0);
+CREATE TABLE IF NOT EXISTS login_otps (
+    id {pk}, user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    otp_hash TEXT NOT NULL, purpose TEXT NOT NULL DEFAULT 'login',
+    expires_at TEXT NOT NULL, attempts INTEGER NOT NULL DEFAULT 0,
+    used INTEGER NOT NULL DEFAULT 0,
+    created_at TEXT NOT NULL DEFAULT {now});
+CREATE INDEX IF NOT EXISTS idx_login_otps_user ON login_otps(user_id, used);
+CREATE TABLE IF NOT EXISTS pending_signups (
+    id {pk}, email TEXT UNIQUE NOT NULL, name TEXT NOT NULL,
+    otp_hash TEXT NOT NULL, expires_at TEXT NOT NULL,
+    attempts INTEGER NOT NULL DEFAULT 0,
+    lang TEXT NOT NULL DEFAULT 'en',
+    created_at TEXT NOT NULL DEFAULT {now});
+CREATE TABLE IF NOT EXISTS captchas (
+    id TEXT PRIMARY KEY, answer_hash TEXT NOT NULL,
+    expires_at TEXT NOT NULL, used INTEGER NOT NULL DEFAULT 0,
+    created_at TEXT NOT NULL DEFAULT {now});
+CREATE UNIQUE INDEX IF NOT EXISTS idx_users_google_sub
+    ON users(google_sub) WHERE google_sub IS NOT NULL;
+CREATE INDEX IF NOT EXISTS idx_questions_exam ON questions(exam_id);
+CREATE INDEX IF NOT EXISTS idx_questions_subject ON questions(subject_id);
+CREATE INDEX IF NOT EXISTS idx_questions_topic ON questions(topic_id);
+CREATE INDEX IF NOT EXISTS idx_subjects_exam ON subjects(exam_id);
+CREATE INDEX IF NOT EXISTS idx_topics_subject ON topics(subject_id);
+CREATE INDEX IF NOT EXISTS idx_attempts_user_q ON attempts(user_id, question_id);
+CREATE INDEX IF NOT EXISTS idx_notebooks_user ON notebooks(user_id);
+CREATE INDEX IF NOT EXISTS idx_test_results_user ON test_results(user_id);
+CREATE INDEX IF NOT EXISTS idx_study_tasks_user ON study_tasks(user_id);
+CREATE INDEX IF NOT EXISTS idx_test_sessions_user ON test_sessions(user_id);
+CREATE INDEX IF NOT EXISTS idx_password_resets_user ON password_resets(user_id);
+CREATE INDEX IF NOT EXISTS idx_password_resets_hash ON password_resets(token_hash);
+CREATE INDEX IF NOT EXISTS idx_bookmarks_user ON bookmarks(user_id);
+CREATE INDEX IF NOT EXISTS idx_revision_cards_user ON revision_cards(user_id);
+CREATE TABLE IF NOT EXISTS used_signup_tokens (
+    jti TEXT PRIMARY KEY, used_at TEXT NOT NULL DEFAULT {now});
 """
+
+
+class Row(dict):
+    """Dict row that also supports positional access (row[0])."""
+    def __getitem__(self, key):
+        if isinstance(key, int):
+            return list(self.values())[key]
+        return super().__getitem__(key)
+
+
+class Cursor:
+    def __init__(self, cur, postgres):
+        self._cur = cur
+        self._pg = postgres
+        self.lastrowid = getattr(cur, "lastrowid", None)
+        self.rowcount = getattr(cur, "rowcount", -1)
+
+    def _wrap(self, row):
+        if row is None:
+            return None
+        if isinstance(row, dict):
+            return Row(row)
+        cols = [d[0] for d in self._cur.description]
+        return Row(zip(cols, row))
+
+    def fetchone(self):
+        return self._wrap(self._cur.fetchone())
+
+    def fetchall(self):
+        return [self._wrap(r) for r in self._cur.fetchall()]
+
+    def __iter__(self):
+        return iter(self.fetchall())
+
+
+def _translate_pg(sql):
+    ignore = "INSERT OR IGNORE INTO" in sql
+    sql = sql.replace("INSERT OR IGNORE INTO", "INSERT INTO")
+    sql = sql.replace(" LIKE ", " ILIKE ")
+    sql = sql.replace("date(datetime(ts, '+5 hours', '30 minutes'))",
+                      "date((ts::timestamp) + interval '5 hours 30 minutes')::text")
+    sql = sql.replace("%", "%%").replace("?", "%s")
+    if ignore:
+        sql = sql.rstrip().rstrip(";") + " ON CONFLICT DO NOTHING"
+    return sql
+
+
+_PG_POOL = []
+_PG_POOL_LOCK = threading.Lock()
+_PG_POOL_MAX = 5
+
+
+def _pg_connect():
+    import psycopg
+    from psycopg.rows import dict_row
+    url = DATABASE_URL
+    host = urllib.parse.urlparse(url).hostname or ""
+    # Enforce TLS for any real (dotted) external host - Neon/Supabase -
+    # so credentials/data never travel in plaintext (M13). Render's
+    # internal hostname has no dot and stays on the private network.
+    if "." in host and host not in ("localhost",) and "sslmode=" not in url:
+        url += ("&" if "?" in url else "?") + "sslmode=require"
+    return psycopg.connect(url, row_factory=dict_row, connect_timeout=5)
+
+
+class DB:
+    def __init__(self):
+        self.postgres = USE_POSTGRES
+        if self.postgres:
+            with _PG_POOL_LOCK:
+                self._conn = _PG_POOL.pop() if _PG_POOL else None
+            if self._conn is None or self._conn.closed:
+                self._conn = _pg_connect()
+        else:
+            self._conn = sqlite3.connect(DB_PATH, timeout=5)
+            self._conn.execute("PRAGMA foreign_keys = ON")
+            self._conn.execute("PRAGMA busy_timeout = 5000")
+
+    def execute(self, sql, params=()):
+        if self.postgres:
+            cur = self._conn.execute(_translate_pg(sql), tuple(params))
+        else:
+            cur = self._conn.execute(sql, tuple(params))
+        return Cursor(cur, self.postgres)
+
+    def commit(self):
+        self._conn.commit()
+
+    def rollback(self):
+        self._conn.rollback()
+
+    def close(self):
+        if self.postgres:
+            try:
+                self._conn.rollback()
+            except Exception:
+                pass
+            with _PG_POOL_LOCK:
+                if len(_PG_POOL) < _PG_POOL_MAX and not self._conn.closed:
+                    _PG_POOL.append(self._conn)
+                    return
+        self._conn.close()
 
 
 def get_db():
     if "db" not in g:
-        g.db = sqlite3.connect(DB_PATH)
-        g.db.row_factory = sqlite3.Row
-        g.db.execute("PRAGMA foreign_keys = ON")
+        g.db = DB()
     return g.db
 
 
@@ -135,11 +1064,25 @@ def get_db():
 def close_db(exc=None):
     db = g.pop("db", None)
     if db is not None:
+        if exc is not None:
+            try:
+                db.rollback()
+            except Exception:
+                pass
         db.close()
 
 
+IST = timezone(timedelta(hours=5, minutes=30))
+
+
+def today_ist():
+    """The app's users are in India: 'today' (streak/goal/daily) is IST,
+    not server-local/UTC, so the day flips at IST midnight."""
+    return datetime.now(IST).date()
+
+
 def today_str():
-    return date.today().isoformat()
+    return today_ist().isoformat()
 
 
 def load_seed_items():
@@ -156,48 +1099,99 @@ def load_seed_items():
     return items
 
 
+def _columns(db, table):
+    if db.postgres:
+        rows = db.execute(
+            "SELECT column_name FROM information_schema.columns WHERE table_name=?",
+            (table,)).fetchall()
+        return {r["column_name"] for r in rows}
+    return {r["name"] for r in db.execute(f"PRAGMA table_info({table})").fetchall()}
+
+
+def _migrate(db):
+    """Add columns introduced after the first release to existing DBs."""
+    cols = _columns(db, "users")
+    for col, ddl in (("name", "TEXT"), ("google_sub", "TEXT"),
+                     ("token_version", "INTEGER NOT NULL DEFAULT 0"),
+                     ("daily_goal", "INTEGER NOT NULL DEFAULT 20"),
+                     ("display_name", "TEXT"),
+                     ("leaderboard_opt_in", "INTEGER NOT NULL DEFAULT 0"),
+                     ("target_exam_id", "INTEGER"),
+                     ("plan_until", "TEXT"),
+                     ("lang", "TEXT NOT NULL DEFAULT 'en'"),
+                     ("email_verified", "INTEGER NOT NULL DEFAULT 0")):
+        if col not in cols:
+            db.execute(f"ALTER TABLE users ADD COLUMN {col} {ddl}")
+    if "lang" not in _columns(db, "pending_signups"):
+        db.execute("ALTER TABLE pending_signups ADD COLUMN lang "
+                   "TEXT NOT NULL DEFAULT 'en'")
+    for idx in ("CREATE INDEX IF NOT EXISTS idx_notebooks_user ON notebooks(user_id)",
+                "CREATE INDEX IF NOT EXISTS idx_test_results_user ON test_results(user_id)",
+                "CREATE INDEX IF NOT EXISTS idx_study_tasks_user ON study_tasks(user_id)",
+                "CREATE INDEX IF NOT EXISTS idx_test_sessions_user ON test_sessions(user_id)",
+                "CREATE INDEX IF NOT EXISTS idx_password_resets_user ON password_resets(user_id)",
+                "CREATE INDEX IF NOT EXISTS idx_password_resets_hash ON password_resets(token_hash)"):
+        db.execute(idx)
+    db.commit()
+
+
 def init_db():
-    db = sqlite3.connect(DB_PATH)
-    db.executescript(SCHEMA)
-    count = db.execute("SELECT COUNT(*) FROM questions").fetchone()[0]
-    if count == 0:
-        items = load_seed_items()
+    db = DB()
+    for stmt in _schema(db.postgres).split(";"):
+        if stmt.strip():
+            db.execute(stmt)
+    db.commit()
+    _migrate(db)
+    count = db.execute("SELECT COUNT(*) AS n FROM questions").fetchone()["n"]
+    items = load_seed_items()
+    if count < len(items):
+        # Seed the missing questions even into a non-empty DB (deploying a
+        # bigger bank must reach existing users). Dedupe key: exam + text.
+        existing = {(r["code"], r["text"]) for r in db.execute(
+            "SELECT e.code AS code, q.text AS text FROM questions q "
+            "JOIN exams e ON e.id = q.exam_id")}
+        items = [it for it in items
+                 if (it["exam"], it["question"]) not in existing]
+        exam_ids, subject_ids, topic_ids = {}, {}, {}
         for it in items:
             code = it["exam"]
-            db.execute(
-                "INSERT OR IGNORE INTO exams(code, name) VALUES (?, ?)",
-                (code, EXAM_NAMES.get(code, code)),
-            )
-            exam_id = db.execute("SELECT id FROM exams WHERE code=?", (code,)).fetchone()[0]
-            db.execute(
-                "INSERT OR IGNORE INTO subjects(exam_id, name) VALUES (?, ?)",
-                (exam_id, it["subject"]),
-            )
-            subject_id = db.execute(
-                "SELECT id FROM subjects WHERE exam_id=? AND name=?", (exam_id, it["subject"])
-            ).fetchone()[0]
-            db.execute(
-                "INSERT OR IGNORE INTO topics(subject_id, name) VALUES (?, ?)",
-                (subject_id, it["topic"]),
-            )
-            topic_id = db.execute(
-                "SELECT id FROM topics WHERE subject_id=? AND name=?", (subject_id, it["topic"])
-            ).fetchone()[0]
+            if code not in exam_ids:
+                db.execute("INSERT OR IGNORE INTO exams(code, name) VALUES (?, ?)",
+                           (code, EXAM_NAMES.get(code, code)))
+                exam_ids[code] = db.execute(
+                    "SELECT id FROM exams WHERE code=?", (code,)).fetchone()["id"]
+            exam_id = exam_ids[code]
+            skey = (exam_id, it["subject"])
+            if skey not in subject_ids:
+                db.execute("INSERT OR IGNORE INTO subjects(exam_id, name) VALUES (?, ?)",
+                           skey)
+                subject_ids[skey] = db.execute(
+                    "SELECT id FROM subjects WHERE exam_id=? AND name=?",
+                    skey).fetchone()["id"]
+            subject_id = subject_ids[skey]
+            tkey = (subject_id, it["topic"])
+            if tkey not in topic_ids:
+                db.execute("INSERT OR IGNORE INTO topics(subject_id, name) VALUES (?, ?)",
+                           tkey)
+                topic_ids[tkey] = db.execute(
+                    "SELECT id FROM topics WHERE subject_id=? AND name=?",
+                    tkey).fetchone()["id"]
             options = it.get("options")
             db.execute(
                 """INSERT INTO questions(exam_id, subject_id, topic_id, year, type, text,
                    options, answer, solution, difficulty, source)
                    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
-                (
-                    exam_id, subject_id, topic_id, it.get("year"), it.get("type", "MCQ"),
-                    it["question"],
-                    json.dumps(options) if options is not None else None,
-                    str(it["answer"]), it.get("solution", ""), int(it.get("difficulty", 2)),
-                    it.get("source", ""),
-                ),
-            )
+                (exam_id, subject_id, topic_ids[tkey], it.get("year"),
+                 it.get("type", "MCQ"), it["question"],
+                 json.dumps(options) if options is not None else None,
+                 str(it["answer"]), it.get("solution", ""),
+                 int(it.get("difficulty", 2)), it.get("source", "")))
         db.commit()
-        app.logger.info("Seeded %d questions", len(items))
+        app.logger.info("Seeded %d new questions", len(items))
+    # Keep exam display names in sync with the catalogue.
+    for code, name in EXAM_NAMES.items():
+        db.execute("UPDATE exams SET name=? WHERE code=?", (name, code))
+    db.commit()
     db.close()
 
 
@@ -206,8 +1200,8 @@ def init_db():
 # --------------------------------------------------------------------------
 def hash_password(password, salt=None):
     salt = salt or secrets.token_bytes(16)
-    digest = hashlib.pbkdf2_hmac("sha256", password.encode(), salt, 200_000)
-    return "pbkdf2$200000$%s$%s" % (
+    digest = hashlib.pbkdf2_hmac("sha256", password.encode(), salt, 600_000)
+    return "pbkdf2$600000$%s$%s" % (
         base64.b64encode(salt).decode(), base64.b64encode(digest).decode())
 
 
@@ -221,8 +1215,9 @@ def check_password(password, stored):
         return False
 
 
-def make_token(user_id):
-    payload = {"uid": user_id, "exp": int(time.time()) + 7 * 24 * 3600}
+def make_token(user_id, token_version=0):
+    payload = {"uid": user_id, "ver": token_version,
+               "iat": int(time.time()), "exp": int(time.time()) + 30 * 24 * 3600}
     body = base64.urlsafe_b64encode(json.dumps(payload).encode()).decode()
     sig = hmac.new(SECRET_KEY.encode(), body.encode(), hashlib.sha256).hexdigest()
     return body + "." + sig
@@ -237,7 +1232,7 @@ def parse_token(token):
         payload = json.loads(base64.urlsafe_b64decode(body.encode()))
         if payload["exp"] < int(time.time()):
             return None
-        return payload["uid"]
+        return payload
     except Exception:
         return None
 
@@ -246,11 +1241,27 @@ def current_user():
     header = request.headers.get("Authorization", "")
     if not header.startswith("Bearer "):
         return None
-    uid = parse_token(header[7:].strip())
-    if uid is None:
+    payload = parse_token(header[7:].strip())
+    if not payload:
         return None
-    row = get_db().execute("SELECT * FROM users WHERE id=?", (uid,)).fetchone()
-    return dict(row) if row else None
+    row = get_db().execute("SELECT * FROM users WHERE id=?",
+                           (payload.get("uid"),)).fetchone()
+    if not row:
+        return None
+    user = dict(row)
+    user["plan"] = normalise_plan(user.get("plan"))
+    if user["plan"] != "free" and user.get("plan_until"):
+        try:
+            until = datetime.fromisoformat(user["plan_until"])
+            if until.tzinfo is None:
+                until = until.replace(tzinfo=timezone.utc)
+            if until <= datetime.now(timezone.utc):
+                user["plan"] = "free"  # paid month over; row kept for history
+        except ValueError:
+            pass
+    if int(payload.get("ver") or 0) != int(user.get("token_version") or 0):
+        return None  # password was reset since this token was issued
+    return user
 
 
 def login_required(view):
@@ -258,27 +1269,86 @@ def login_required(view):
     def wrapper(*args, **kwargs):
         user = current_user()
         if not user:
-            return jsonify({"error": "login required"}), 401
+            return jsonify({"error": msg("login_required")}), 401
         g.user = user
         return view(*args, **kwargs)
     return wrapper
 
 
 def public_user(user):
-    limits = PLANS[user["plan"]]
+    limits = limits_for(user)
     return {
         "id": user["id"], "email": user["email"], "plan": user["plan"],
-        "plan_since": user["plan_since"],
+        "name": user.get("name"), "daily_goal": user.get("daily_goal") or 20,
+        "lang": norm_lang(user.get("lang")) or "en",
+        "display_name": user.get("display_name"),
+        "leaderboard_opt_in": bool(user.get("leaderboard_opt_in")),
+        "google_linked": bool(user.get("google_sub")),
+        "email_verified": bool(user.get("email_verified")),
+        "plan_since": user.get("plan_since"),
+        "plan_until": user.get("plan_until") if user["plan"] != "free" else None,
+        "is_admin": bool(ADMIN_EMAIL) and user["email"].lower() == ADMIN_EMAIL,
+        "early_access": not PAYMENTS_ENABLED,
         "limits": {k: limits[k] for k in
                    ("fresh_sets_per_day", "mocks_per_day", "mock_max_questions",
-                    "mistakes_shown", "full_paper")},
+                    "custom_tests_per_day", "mistakes_shown",
+                    "flashcards_shown", "notes_shown", "planner_tasks",
+                    "full_paper", "full_analysis")},
     }
 
 
 # --------------------------------------------------------------------------
 # Question serialisation + answer checking
 # --------------------------------------------------------------------------
+_DIAGRAMS = None
+_NOTES = None
+
+
+def _load_json_file(path):
+    try:
+        with open(path, encoding="utf-8") as fh:
+            data = json.load(fh)
+        return data if isinstance(data, list) else []
+    except (OSError, ValueError):
+        return []
+
+
+def load_diagrams():
+    global _DIAGRAMS
+    if _DIAGRAMS is None:
+        _DIAGRAMS = _load_json_file(DIAGRAMS_PATH)
+    return _DIAGRAMS
+
+
+def load_notes():
+    global _NOTES
+    if _NOTES is None:
+        _NOTES = _load_json_file(NOTES_PATH)
+    return _NOTES
+
+
+def match_diagram(q):
+    """Attach a topic diagram (own SVG) when keywords match. Diagrams are
+    study aids shown with the question; they never reveal the answer."""
+    hay = " ".join(str(q.get(k) or "") for k in
+                   ("topic", "subject", "question")).lower()
+    for d in load_diagrams():
+        exams = d.get("exams") or []
+        if exams and q.get("exam") not in exams:
+            continue
+        for kw in d.get("topic_keywords") or []:
+            if kw.lower() in hay:
+                return {"id": d["id"], "title": d.get("title", ""),
+                        "caption": d.get("caption", ""), "svg": d.get("svg", "")}
+    return None
+
+
 def question_dict(row, include_answer=False, bookmarked_ids=None):
+    """Serialise a question. HARD RULE (solution gating): answer/solution
+    are included ONLY when include_answer=True, which callers may pass only
+    after the user has submitted an attempt (attempt / guest-attempt /
+    mock-submit review) or for the mistakes notebook (already attempted).
+    Every question-fetch endpoint must use the default False."""
     q = {
         "id": row["id"], "exam_id": row["exam_id"], "subject_id": row["subject_id"],
         "topic_id": row["topic_id"], "year": row["year"], "type": row["type"],
@@ -290,6 +1360,9 @@ def question_dict(row, include_answer=False, bookmarked_ids=None):
     }
     if bookmarked_ids is not None:
         q["bookmarked"] = row["id"] in bookmarked_ids
+    diag = match_diagram(q)
+    if diag:
+        q["diagram"] = diag
     if include_answer:
         q["answer"] = (int(row["answer"]) if row["type"] == "MCQ"
                        else float(row["answer"]))
@@ -306,14 +1379,25 @@ JOIN topics t ON t.id = q.topic_id
 """
 
 
+def valid_choice(question_row, chosen):
+    """A real attempt: MCQ index 0-3 (int, not bool/float/junk), NAT number."""
+    if question_row["type"] == "MCQ":
+        return isinstance(chosen, int) and not isinstance(chosen, bool) \
+            and 0 <= chosen <= 3
+    if isinstance(chosen, bool) or chosen is None:
+        return False
+    try:
+        float(chosen)
+        return str(chosen).strip() != ""
+    except (TypeError, ValueError):
+        return False
+
+
 def is_correct(question_row, chosen):
-    if chosen is None or str(chosen).strip() == "":
+    if not valid_choice(question_row, chosen):
         return False
     if question_row["type"] == "MCQ":
-        try:
-            return int(chosen) == int(question_row["answer"])
-        except (TypeError, ValueError):
-            return False
+        return int(chosen) == int(question_row["answer"])
     try:
         given = float(chosen)
         expected = float(question_row["answer"])
@@ -329,7 +1413,7 @@ def update_card(db, user_id, question_id, correct):
     row = db.execute(
         "SELECT * FROM revision_cards WHERE user_id=? AND question_id=?",
         (user_id, question_id)).fetchone()
-    today = date.today()
+    today = today_ist()
     if row is None:
         ease, reps, interval = 2.5, 0, 0.0
     else:
@@ -375,7 +1459,7 @@ def bump_usage(db, user_id, kind):
 
 
 def over_limit(user, kind, limit_key):
-    limit = PLANS[user["plan"]][limit_key]
+    limit = limits_for(user)[limit_key]
     if limit is None:
         return False
     return usage_today(get_db(), user["id"], kind) >= limit
@@ -384,33 +1468,697 @@ def over_limit(user, kind, limit_key):
 # --------------------------------------------------------------------------
 # API: auth
 # --------------------------------------------------------------------------
+EMAIL_RE = re.compile(r"^[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}$")
+COMMON_PASSWORDS = {
+    "123456", "1234567", "12345678", "123456789", "1234567890",
+    "12345678910", "0123456789", "987654321", "87654321", "11111111",
+    "00000000", "password", "password1", "password123", "passw0rd",
+    "qwerty", "qwerty123", "qwertyui", "qwertyuiop", "abcd1234",
+    "abc12345", "iloveyou", "letmein1", "welcome1", "admin123",
+    "india123", "student1", "pyqverse", "exam1234", "1q2w3e4r",
+    "zxcvbnm1", "asdfghjkl", "football", "baseball", "sunshine",
+    "princess", "superman", "trustno1", "starwars", "whatever",
+    "freedom1", "computer", "internet", "samsung1", "google123",
+}
+
+
+def valid_new_password(password):
+    if not isinstance(password, str) or not 8 <= len(password) <= 200:
+        return False
+    low = password.lower()
+    if low in COMMON_PASSWORDS:
+        return False
+    if len(set(low)) == 1:  # aaaaaaaa
+        return False
+    # Pure sequences (123456789, abcdefgh, qwertyui) are not passwords.
+    for seq in ("0123456789", "abcdefghijklmnopqrstuvwxyz",
+                "qwertyuiopasdfghjklzxcvbnm"):
+        if low in seq or low in seq[::-1]:
+            return False
+    return True
+
+
+# --------------------------------------------------------------------------
+# Email OTP (signup verification; one-time for legacy logins)
+# --------------------------------------------------------------------------
+OTP_TTL_MINUTES = 10
+OTP_MAX_ATTEMPTS = 5
+
+
+def _smtp_configured():
+    return bool(os.environ.get("SMTP_HOST", "").strip())
+
+
+def _send_email(email, subject, text, html=None):
+    """Send via SMTP env vars. Returns True when sent, False when SMTP is
+    not configured at all. Raises on a configured-but-failing server so
+    callers can answer honestly instead of faking success."""
+    host = os.environ.get("SMTP_HOST", "").strip()
+    if not host:
+        return False
+    msg = EmailMessage()
+    msg["Subject"] = subject
+    sender = os.environ.get("SMTP_FROM", "").strip() or "no-reply@pyqverse.app"
+    if "<" in sender and ">" in sender:
+        sender = sender[sender.index("<") + 1:sender.index(">")].strip() \
+            or "no-reply@pyqverse.app"
+    sender = f"PYQVerse <{sender}>"
+    msg["From"] = sender
+    msg["To"] = email
+    msg.set_content(text)
+    if html:
+        msg.add_alternative(html, subtype="html")
+    port = int(os.environ.get("SMTP_PORT", "587"))
+    with smtplib.SMTP(host, port, timeout=15) as smtp:
+        if os.environ.get("SMTP_TLS", "1") == "1":
+            smtp.starttls()
+        user = os.environ.get("SMTP_USER", "")
+        if user:
+            smtp.login(user, os.environ.get("SMTP_PASS", ""))
+        smtp.send_message(msg)
+    return True
+
+
+def _otp_hash(user_id, otp):
+    return hmac.new(SECRET_KEY.encode(), f"otp:{user_id}:{otp}".encode(),
+                    hashlib.sha256).hexdigest()
+
+
+def _send_otp_email(email, otp, name=None, lang="en"):
+    """Verification-code email, kept deliberately plain (deliverability):
+    From name PYQVerse, clear subject, plain text + simple HTML, no
+    links, no marketing words. English unless lang is 'hi'."""
+    if norm_lang(lang) == "hi":
+        hello = f"नमस्ते {name}," if name else "नमस्ते,"
+        subject = "आपका PYQVerse सत्यापन कोड"
+        text = (f"{hello}\n\n"
+                f"आपका PYQVerse सत्यापन कोड है: {otp}\n\n"
+                f"यह कोड {OTP_TTL_MINUTES} मिनट तक मान्य है।\n\n"
+                "यदि आपने यह कोड नहीं माँगा था, तो इस ईमेल को अनदेखा "
+                "कर सकते हैं।\n\n"
+                "PYQVerse")
+        html = (f"<p>{html_escape(hello)}</p>"
+                "<p>आपका PYQVerse सत्यापन कोड है:</p>"
+                f'<p style="font-size:28px;font-weight:bold;'
+                f'letter-spacing:4px">{otp}</p>'
+                f"<p>यह कोड {OTP_TTL_MINUTES} मिनट तक मान्य है।</p>"
+                "<p>यदि आपने यह कोड नहीं माँगा था, तो इस ईमेल को "
+                "अनदेखा कर सकते हैं।</p>"
+                "<p>PYQVerse</p>")
+    else:
+        hello = f"Hello {name}," if name else "Hello,"
+        subject = "Your PYQVerse verification code"
+        text = (f"{hello}\n\n"
+                f"Your PYQVerse verification code is: {otp}\n\n"
+                f"This code is valid for {OTP_TTL_MINUTES} minutes.\n\n"
+                "If you did not request this code, you can ignore this "
+                "email.\n\n"
+                "PYQVerse")
+        html = (f"<p>{html_escape(hello)}</p>"
+                "<p>Your PYQVerse verification code is:</p>"
+                f'<p style="font-size:28px;font-weight:bold;'
+                f'letter-spacing:4px">{otp}</p>'
+                f"<p>This code is valid for {OTP_TTL_MINUTES} minutes.</p>"
+                "<p>If you did not request this code, you can ignore "
+                "this email.</p>"
+                "<p>PYQVerse</p>")
+    return _send_email(email, subject, text, html)
+
+
+def _send_welcome_email(email, name, lang="en"):
+    """Account-created notification, spam-safe like the OTP email:
+    From name PYQVerse, clear subject, plain text + simple HTML, no
+    marketing words. English unless lang is 'hi'.
+    Returns True/False from _send_email."""
+    first = (name or "").split(" ")[0] if name else ""
+    if norm_lang(lang) == "hi":
+        hello = f"नमस्ते {first}," if first else "नमस्ते,"
+        subject = "आपका PYQVerse खाता तैयार है"
+        text = (f"{hello}\n\n"
+                "आपका PYQVerse खाता तैयार है।\n\n"
+                f"लॉगिन ईमेल: {email}\n\n"
+                "PYQVerse पर जाकर Sign in / Login में अपना ईमेल और "
+                "पासवर्ड दर्ज करके लॉगिन करें।\n\n"
+                "यदि यह खाता आपने नहीं बनाया है, तो इस ईमेल को अनदेखा "
+                "कर दें।\n\n"
+                "PYQVerse")
+        html = (f"<p>{html_escape(hello)}</p>"
+                "<p>आपका PYQVerse खाता तैयार है।</p>"
+                f"<p>लॉगिन ईमेल: <b>{html_escape(email)}</b></p>"
+                "<p>PYQVerse पर जाकर Sign in / Login में अपना ईमेल और "
+                "पासवर्ड दर्ज करके लॉगिन करें।</p>"
+                "<p>यदि यह खाता आपने नहीं बनाया है, तो इस ईमेल को "
+                "अनदेखा कर दें।</p>"
+                "<p>PYQVerse</p>")
+    else:
+        hello = f"Hello {first}," if first else "Hello,"
+        subject = "Your PYQVerse account is ready"
+        text = (f"{hello}\n\n"
+                "Your PYQVerse account is ready.\n\n"
+                f"Login email: {email}\n\n"
+                "Go to PYQVerse and log in from Sign in / Login with "
+                "your email and password.\n\n"
+                "If you did not create this account, you can ignore "
+                "this email.\n\n"
+                "PYQVerse")
+        html = (f"<p>{html_escape(hello)}</p>"
+                "<p>Your PYQVerse account is ready.</p>"
+                f"<p>Login email: <b>{html_escape(email)}</b></p>"
+                "<p>Go to PYQVerse and log in from Sign in / Login "
+                "with your email and password.</p>"
+                "<p>If you did not create this account, you can ignore "
+                "this email.</p>"
+                "<p>PYQVerse</p>")
+    return _send_email(email, subject, text, html)
+
+
+# Free math captcha (server-generated, one-time, 5-minute expiry).
+# No external/paid captcha service.
+CAPTCHA_TTL_MINUTES = 5
+
+
+def _captcha_hash(captcha_id, answer):
+    return hmac.new(SECRET_KEY.encode(),
+                    f"captcha:{captcha_id}:{answer}".encode(),
+                    hashlib.sha256).hexdigest()
+
+
+def _issue_captcha(db):
+    a = secrets.randbelow(40) + 11        # 11..50
+    b = secrets.randbelow(40) + 11
+    kind = secrets.randbelow(3)
+    if kind == 0:
+        question, answer = f"{a} + {b} = ?", a + b
+    elif kind == 1:
+        hi, lo = max(a, b), min(a, b)
+        question, answer = f"{hi} - {lo} = ?", hi - lo
+    else:
+        x, y = secrets.randbelow(8) + 3, secrets.randbelow(8) + 3
+        question, answer = f"{x} * {y} = ?", x * y
+    captcha_id = secrets.token_urlsafe(18)
+    expires = (datetime.now(timezone.utc)
+               + timedelta(minutes=CAPTCHA_TTL_MINUTES)).isoformat()
+    # Opportunistic cleanup of dead captchas.
+    db.execute("DELETE FROM captchas WHERE expires_at < ?",
+               (datetime.now(timezone.utc).isoformat(),))
+    db.execute("INSERT INTO captchas(id, answer_hash, expires_at) "
+               "VALUES (?, ?, ?)",
+               (captcha_id, _captcha_hash(captcha_id, str(answer)), expires))
+    db.commit()
+    return {"captcha_id": captcha_id, "question": question,
+            "expires_in": CAPTCHA_TTL_MINUTES * 60}
+
+
+def _verify_captcha(db, captcha_id, answer):
+    """One-time check: the captcha is consumed on ANY attempt (right or
+    wrong), so it cannot be brute-forced. Returns True only once."""
+    if not captcha_id or answer is None:
+        return False
+    answer = str(answer).strip()
+    if not re.fullmatch(r"-?\d{1,3}", answer):
+        return False
+    row = db.execute("SELECT * FROM captchas WHERE id=?",
+                     (captcha_id,)).fetchone()
+    if not row or int(row["used"] or 0):
+        return False
+    # Atomic one-time claim: parallel requests cannot both consume it.
+    claimed = db.execute(
+        "UPDATE captchas SET used=1 WHERE id=? AND used=0", (captcha_id,))
+    db.commit()
+    if claimed.rowcount != 1:
+        return False
+    try:
+        expires = datetime.fromisoformat(str(row["expires_at"]))
+        if expires.tzinfo is None:
+            expires = expires.replace(tzinfo=timezone.utc)
+    except ValueError:
+        return False
+    if expires < datetime.now(timezone.utc):
+        return False
+    return hmac.compare_digest(_captcha_hash(captcha_id, answer),
+                               row["answer_hash"])
+
+
+def _signup_otp_hash(email, otp):
+    return hmac.new(SECRET_KEY.encode(), f"signup-otp:{email}:{otp}".encode(),
+                    hashlib.sha256).hexdigest()
+
+
+def _issue_signup_otp(db, email, name, lang="en"):
+    """Store/replace a pending signup and email its OTP.
+    Returns (response_dict, status). No account exists yet."""
+    lang = norm_lang(lang) or "en"
+    if not _smtp_configured() and not DEV_OTP:
+        return ({"error": msg("email_service_unavailable", lang),
+                 "detail": msg("smtp_not_configured_otp", lang)}, 503)
+    otp = f"{secrets.randbelow(1_000_000):06d}"
+    expires = (datetime.now(timezone.utc)
+               + timedelta(minutes=OTP_TTL_MINUTES)).isoformat()
+    db.execute(
+        "INSERT INTO pending_signups(email, name, otp_hash, expires_at, "
+        "attempts, lang) VALUES (?, ?, ?, ?, 0, ?) "
+        "ON CONFLICT(email) DO UPDATE SET name=excluded.name, "
+        "otp_hash=excluded.otp_hash, expires_at=excluded.expires_at, "
+        "attempts=0, lang=excluded.lang",
+        (email, name, _signup_otp_hash(email, otp), expires, lang))
+    db.commit()
+    try:
+        sent = _send_otp_email(email, otp, name, lang)
+    except Exception:
+        db.execute("DELETE FROM pending_signups WHERE email=?", (email,))
+        db.commit()
+        return ({"error": msg("otp_email_failed", lang)}, 502)
+    resp = {"otp_required": True, "email": email,
+            "detail": msg("otp_sent", lang, email=email,
+                          minutes=OTP_TTL_MINUTES)}
+    if not sent:
+        resp["dev_otp"] = otp
+        resp["detail"] = msg("dev_otp_detail", lang, otp=otp)
+    return resp, 200
+
+
+def _make_signup_token(email, name, lang="en"):
+    payload = {"purpose": "signup", "jti": secrets.token_urlsafe(16),
+               "email": email, "name": name,
+               "lang": norm_lang(lang) or "en",
+               "exp": int(time.time()) + 15 * 60}
+    body = base64.urlsafe_b64encode(json.dumps(payload).encode()).decode()
+    sig = hmac.new(SECRET_KEY.encode(), body.encode(), hashlib.sha256).hexdigest()
+    return body + "." + sig
+
+
+def _parse_signup_token(token):
+    try:
+        body, sig = token.rsplit(".", 1)
+        expected = hmac.new(SECRET_KEY.encode(), body.encode(),
+                            hashlib.sha256).hexdigest()
+        if not hmac.compare_digest(sig, expected):
+            return None
+        payload = json.loads(base64.urlsafe_b64decode(body.encode()))
+        if payload.get("purpose") != "signup":
+            return None
+        if payload["exp"] < int(time.time()):
+            return None
+        return payload
+    except Exception:
+        return None
+
+
+def _issue_otp(db, user, purpose, lang=None):
+    """Create + email a fresh 6-digit OTP. Returns (response_dict, status).
+    No token is ever issued here - only /api/login/verify-otp does that.
+    Language: explicit lang, else the stored user language."""
+    lang = norm_lang(lang) or norm_lang(user.get("lang")) or "en"
+    if not _smtp_configured() and not DEV_OTP:
+        return ({"error": msg("email_service_unavailable", lang),
+                 "detail": msg("smtp_not_configured_otp", lang)}, 503)
+    otp = f"{secrets.randbelow(1_000_000):06d}"
+    # Only the newest OTP works: kill every older unused one.
+    db.execute("UPDATE login_otps SET used=1 WHERE user_id=? AND used=0",
+               (user["id"],))
+    expires = (datetime.now(timezone.utc)
+               + timedelta(minutes=OTP_TTL_MINUTES)).isoformat()
+    db.execute(
+        "INSERT INTO login_otps(user_id, otp_hash, purpose, expires_at) "
+        "VALUES (?, ?, ?, ?)",
+        (user["id"], _otp_hash(user["id"], otp), purpose, expires))
+    db.commit()
+    sent = False
+    try:
+        sent = _send_otp_email(user["email"], otp,
+                               user.get("name"), lang)
+    except Exception:
+        # Configured SMTP failed: invalidate the OTP, answer honestly.
+        db.execute("UPDATE login_otps SET used=1 WHERE user_id=? AND used=0",
+                   (user["id"],))
+        db.commit()
+        return ({"error": msg("otp_email_failed", lang)}, 502)
+    resp = {"otp_required": True, "email": user["email"],
+            "detail": msg("otp_sent", lang, email=user["email"],
+                          minutes=OTP_TTL_MINUTES)}
+    if not sent:
+        # Local development only (PYQVERSE_DEV_OTP=1, no SMTP): hand the
+        # OTP back so the flow can be tested. Never in production.
+        resp["dev_otp"] = otp
+        resp["detail"] = msg("dev_otp_detail", lang, otp=otp)
+    return resp, 200
+
+
+def _check_credentials(email, password):
+    """Shared email+password check. Returns user dict or None (with the
+    same PBKDF2 burn for unknown emails, so timing can't enumerate)."""
+    db = get_db()
+    row = db.execute("SELECT * FROM users WHERE email=?", (email,)).fetchone()
+    if not row:
+        hash_password(password or "x", salt=b"pyqverse-dummy00")
+        return None
+    if not row["passhash"]:
+        hash_password(password or "x", salt=b"pyqverse-dummy00")
+        return None
+    if not check_password(password, row["passhash"]):
+        return None
+    return dict(row)
+
+
+@app.get("/api/register/captcha")
+def register_captcha():
+    """Fresh math captcha for the signup last step."""
+    if rate_limited(f"captcha:{client_ip()}", 30):
+        return too_many()
+    return jsonify(_issue_captcha(get_db()))
+
+
 @app.post("/api/register")
 def register():
+    """Signup step 1: name + email -> OTP on email. No account yet,
+    no password yet (that comes after OTP verification)."""
+    if rate_limited(f"register:{client_ip()}", 10):
+        return too_many()
     data = request.get_json(force=True, silent=True) or {}
-    email = (data.get("email") or "").strip().lower()
-    password = data.get("password") or ""
-    if "@" not in email or len(password) < 6:
-        return jsonify({"error": "valid email and a 6+ character password required"}), 400
+    lang = remember_lang(resolve_lang(data))
+    email = body_str(data, "email", 200)
+    name_raw = body_str(data, "name", 80)
+    if email is None or name_raw is None:
+        return jsonify({"error": msg("invalid_registration")}), 400
+    email = email.strip().lower()
+    name = " ".join(name_raw.split())
+    if not name:
+        return jsonify({"error": msg("name_required")}), 400
+    if not EMAIL_RE.match(email):
+        return jsonify({"error": msg("valid_email")}), 400
+    if rate_limited(f"register-email:{email}", 5, 3600):
+        return too_many()
     db = get_db()
     if db.execute("SELECT id FROM users WHERE email=?", (email,)).fetchone():
-        return jsonify({"error": "email already registered"}), 409
-    cur = db.execute(
-        "INSERT INTO users(email, passhash) VALUES (?, ?)", (email, hash_password(password)))
+        # Generic response (M2): do not reveal the account exists.
+        # No OTP is issued; the real owner can simply log in.
+        return jsonify({"otp_required": True, "email": email,
+                        "detail": msg("otp_sent", lang, email=email,
+                                      minutes=OTP_TTL_MINUTES)})
+    resp, status = _issue_signup_otp(db, email, name, lang)
+    return jsonify(resp), status
+
+
+@app.post("/api/register/resend-otp")
+def register_resend_otp():
+    data = request.get_json(force=True, silent=True) or {}
+    email = body_str(data, "email", 200)
+    if email is None:
+        return jsonify({"error": msg("valid_email")}), 400
+    email = email.strip().lower()
+    if rate_limited(f"signup-resend:{client_ip()}:{email}", 3):
+        return too_many()
+    if rate_limited(f"signup-resend-email:{email}", 5, 3600):
+        return too_many()
+    db = get_db()
+    row = db.execute("SELECT * FROM pending_signups WHERE email=?",
+                     (email,)).fetchone()
+    if not row:
+        lang = remember_lang(resolve_lang(data))
+        return jsonify({"otp_required": True, "email": email,
+                        "detail": msg("otp_sent", lang, email=email,
+                                      minutes=OTP_TTL_MINUTES)})
+    lang = remember_lang(resolve_lang(data, fallback=row.get("lang")))
+    resp, status = _issue_signup_otp(db, email, row["name"], lang)
+    return jsonify(resp), status
+
+
+@app.post("/api/register/verify-otp")
+def register_verify_otp():
+    """Signup step 2: OTP verify -> short-lived signup token (NOT a
+    session token). Password is set in step 3."""
+    data = request.get_json(force=True, silent=True) or {}
+    email = body_str(data, "email", 200)
+    otp = body_str(data, "otp", 20)
+    if email is None or otp is None:
+        return jsonify({"error": msg("otp_invalid")}), 401
+    email = email.strip().lower()
+    otp = otp.strip()
+    if rate_limited(f"signup-verify:{client_ip()}:{email}", 20):
+        return too_many()
+    db = get_db()
+    row = db.execute("SELECT * FROM pending_signups WHERE email=?",
+                     (email,)).fetchone()
+    if row:
+        remember_lang(resolve_lang(data, fallback=row.get("lang")))
+    if not row or not re.fullmatch(r"\d{6}", otp):
+        return jsonify({"error": msg("otp_invalid")}), 401
+    try:
+        expires = datetime.fromisoformat(str(row["expires_at"]))
+        if expires.tzinfo is None:
+            expires = expires.replace(tzinfo=timezone.utc)
+    except ValueError:
+        expires = None
+    if not expires or expires < datetime.now(timezone.utc):
+        db.execute("DELETE FROM pending_signups WHERE email=?", (email,))
+        db.commit()
+        return jsonify({"error": msg("otp_expired")}), 401
+    # Atomic attempt claim (M3): parallel guesses cannot exceed the cap.
+    claimed = db.execute(
+        "UPDATE pending_signups SET attempts=attempts+1 "
+        "WHERE email=? AND attempts<?", (email, OTP_MAX_ATTEMPTS))
     db.commit()
-    user = dict(db.execute("SELECT * FROM users WHERE id=?", (cur.lastrowid,)).fetchone())
-    return jsonify({"token": make_token(user["id"]), "user": public_user(user)}), 201
+    if claimed.rowcount != 1:
+        db.execute("DELETE FROM pending_signups WHERE email=?", (email,))
+        db.commit()
+        return jsonify({"error": msg("otp_too_many_wrong")}), 401
+    attempts = db.execute(
+        "SELECT attempts FROM pending_signups WHERE email=?",
+        (email,)).fetchone()["attempts"]
+    if not hmac.compare_digest(_signup_otp_hash(email, otp), row["otp_hash"]):
+        if attempts >= OTP_MAX_ATTEMPTS:
+            db.execute("DELETE FROM pending_signups WHERE email=?", (email,))
+            db.commit()
+            return jsonify({"error": msg("otp_too_many_wrong")}), 401
+        left = OTP_MAX_ATTEMPTS - attempts
+        return jsonify({"error": msg("otp_invalid_left", left=left)}), 401
+    name = row["name"]
+    db.execute("DELETE FROM pending_signups WHERE email=?", (email,))
+    db.commit()
+    lang = resolve_lang(data, fallback=row.get("lang"))
+    return jsonify({"otp_verified": True, "email": email, "name": name,
+                    "signup_token": _make_signup_token(email, name, lang),
+                    "detail": msg("email_verified_set_password", lang)})
+
+
+@app.post("/api/register/set-password")
+def register_set_password():
+    """Signup last step: password + confirm password + math captcha ->
+    account created (email verified) + welcome email. NO session token:
+    the user then goes to the login page and logs in with email +
+    password, like every other website."""
+    if rate_limited(f"set-password:{client_ip()}", 10):
+        return too_many()
+    data = request.get_json(force=True, silent=True) or {}
+    token = body_str(data, "signup_token", 1000) or ""
+    password = data.get("password")
+    confirm = data.get("confirm_password")
+    payload = _parse_signup_token(token)
+    if not payload:
+        return jsonify({"error": msg("signup_session_expired")}), 401
+    if not valid_new_password(password):
+        return jsonify({"error": msg("password_weak_common")}), 400
+    if confirm != password:
+        return jsonify({"error": msg("password_mismatch")}), 400
+    email, name = payload["email"], payload["name"]
+    lang = remember_lang(resolve_lang(data, fallback=payload.get("lang")))
+    db = get_db()
+    if not payload.get("jti") or db.execute(
+            "SELECT jti FROM used_signup_tokens WHERE jti=?",
+            (payload["jti"],)).fetchone():
+        return jsonify({"error": msg("signup_session_expired")}), 401
+    captcha_id = body_str(data, "captcha_id", 100) or ""
+    if not _verify_captcha(db, captcha_id, data.get("captcha_answer")):
+        return jsonify({"error": msg("captcha_wrong"),
+                        "captcha_error": True}), 400
+    try:
+        with _LIMIT_LOCK:
+            db.execute("INSERT INTO used_signup_tokens(jti) VALUES (?)",
+                       (payload["jti"],))
+            db.execute(
+                "INSERT INTO users(email, passhash, name, email_verified, "
+                "lang) VALUES (?, ?, ?, 1, ?)",
+                (email, hash_password(password), name, lang))
+            db.commit()
+    except Exception:
+        db.rollback()
+        return jsonify({"error": msg("email_registered")}), 409
+    # Welcome / account-created notification. A mail failure must not
+    # undo the account; report honestly whether it was sent.
+    welcome_sent = False
+    try:
+        welcome_sent = bool(_send_welcome_email(email, name, lang))
+    except Exception:
+        welcome_sent = False
+    return jsonify({"account_created": True, "email": email, "name": name,
+                    "welcome_email_sent": welcome_sent,
+                    "detail": msg("account_created_detail")}), 201
 
 
 @app.post("/api/login")
 def login():
+    """Email + password, direct login (no OTP every time) - but the
+    email must be verified. A legacy unverified account gets a one-time
+    OTP verification here, then direct login forever after."""
     data = request.get_json(force=True, silent=True) or {}
-    email = (data.get("email") or "").strip().lower()
+    email = body_str(data, "email", 200)
+    password = data.get("password")
+    if email is None or not isinstance(password, str):
+        return jsonify({"error": msg("invalid_credentials")}), 401
+    email = email.strip().lower()
+    if rate_limited(f"login-ip:{client_ip()}", 50):
+        return too_many()
+    if rate_limited(f"login:{client_ip()}:{email}", 10):
+        return too_many()
+    user = _check_credentials(email, password)
+    if not user:
+        return jsonify({"error": msg("invalid_credentials")}), 401
+    lang = remember_lang(resolve_lang(data, user=user))
+    if _strong_lang(data) and _strong_lang(data) != norm_lang(user.get("lang")):
+        # Password verified: an explicitly requested language becomes
+        # the stored preference for future emails/messages.
+        get_db().execute("UPDATE users SET lang=? WHERE id=?",
+                         (lang, user["id"]))
+        get_db().commit()
+        user["lang"] = lang
+    if not user.get("email_verified"):
+        resp, status = _issue_otp(get_db(), user, "verify-email", lang)
+        if status == 200:
+            resp["email_verification_required"] = True
+            if "dev_otp" not in resp:
+                resp["detail"] = (msg("email_verify_pending", lang) +
+                                  resp["detail"])
+        return jsonify(resp), status
+    return jsonify({"token": make_token(user["id"],
+                                         user.get("token_version") or 0),
+                    "user": public_user(user)})
+
+
+@app.post("/api/login/resend-otp")
+def resend_otp():
+    data = request.get_json(force=True, silent=True) or {}
+    email = body_str(data, "email", 200)
+    password = data.get("password")
+    if email is None or not isinstance(password, str):
+        return jsonify({"error": msg("invalid_credentials")}), 401
+    email = email.strip().lower()
+    if rate_limited(f"otp-resend:{client_ip()}:{email}", 3):
+        return too_many()
+    if rate_limited(f"otp-resend-email:{email}", 5, 3600):
+        return too_many()
+    user = _check_credentials(email, password)
+    if not user:
+        return jsonify({"error": msg("invalid_credentials")}), 401
+    lang = remember_lang(resolve_lang(data, user=user))
+    if _strong_lang(data) and _strong_lang(data) != norm_lang(user.get("lang")):
+        get_db().execute("UPDATE users SET lang=? WHERE id=?",
+                         (lang, user["id"]))
+        get_db().commit()
+        user["lang"] = lang
+    resp, status = _issue_otp(get_db(), user, "login", lang)
+    return jsonify(resp), status
+
+
+@app.post("/api/login/verify-otp")
+def verify_otp():
+    data = request.get_json(force=True, silent=True) or {}
+    email = body_str(data, "email", 200)
+    otp = body_str(data, "otp", 20)
+    if email is None or otp is None:
+        return jsonify({"error": msg("otp_invalid")}), 401
+    email = email.strip().lower()
+    otp = otp.strip()
+    if rate_limited(f"otp-verify:{client_ip()}:{email}", 20):
+        return too_many()
     db = get_db()
     row = db.execute("SELECT * FROM users WHERE email=?", (email,)).fetchone()
-    if not row or not check_password(data.get("password") or "", row["passhash"]):
-        return jsonify({"error": "invalid email or password"}), 401
-    user = dict(row)
-    return jsonify({"token": make_token(user["id"]), "user": public_user(user)})
+    if row:
+        remember_lang(resolve_lang(data, fallback=row.get("lang")))
+    if not row or not re.fullmatch(r"\d{6}", otp):
+        return jsonify({"error": msg("otp_invalid")}), 401
+    rec = db.execute(
+        "SELECT * FROM login_otps WHERE user_id=? AND used=0 "
+        "ORDER BY id DESC", (row["id"],)).fetchone()
+    if not rec:
+        return jsonify({"error": msg("otp_expired")}), 401
+    try:
+        expires = datetime.fromisoformat(str(rec["expires_at"]))
+        if expires.tzinfo is None:
+            expires = expires.replace(tzinfo=timezone.utc)
+    except ValueError:
+        expires = None
+    if not expires or expires < datetime.now(timezone.utc):
+        db.execute("UPDATE login_otps SET used=1 WHERE id=?", (rec["id"],))
+        db.commit()
+        return jsonify({"error": msg("otp_expired")}), 401
+    claimed = db.execute(
+        "UPDATE login_otps SET attempts=attempts+1 "
+        "WHERE id=? AND used=0 AND attempts<?",
+        (rec["id"], OTP_MAX_ATTEMPTS))
+    db.commit()
+    if claimed.rowcount != 1:
+        db.execute("UPDATE login_otps SET used=1 WHERE id=?", (rec["id"],))
+        db.commit()
+        return jsonify({"error": msg("otp_too_many_wrong")}), 401
+    attempts = db.execute("SELECT attempts FROM login_otps WHERE id=?",
+                          (rec["id"],)).fetchone()["attempts"]
+    if not hmac.compare_digest(_otp_hash(row["id"], otp), rec["otp_hash"]):
+        if attempts >= OTP_MAX_ATTEMPTS:
+            db.execute("UPDATE login_otps SET used=1 WHERE id=?", (rec["id"],))
+            db.commit()
+            return jsonify({"error": msg("otp_too_many_wrong")}), 401
+        left = OTP_MAX_ATTEMPTS - attempts
+        return jsonify({"error": msg("otp_invalid_left", left=left)}), 401
+    db.execute("UPDATE login_otps SET used=1 WHERE user_id=?", (row["id"],))
+    if _strong_lang(data):
+        db.execute("UPDATE users SET email_verified=1, lang=? WHERE id=?",
+                   (_strong_lang(data), row["id"]))
+    else:
+        db.execute("UPDATE users SET email_verified=1 WHERE id=?", (row["id"],))
+    db.commit()
+    user = dict(db.execute("SELECT * FROM users WHERE id=?",
+                           (row["id"],)).fetchone())
+    return jsonify({"token": make_token(user["id"],
+                                         user.get("token_version") or 0),
+                    "user": public_user(user)})
+
+
+@app.post("/api/logout")
+@login_required
+def logout():
+    """Server-side revocation: bump token_version so every issued
+    session token (including a stolen copy) stops working (M4)."""
+    db = get_db()
+    db.execute("UPDATE users SET token_version=COALESCE(token_version,0)+1 "
+               "WHERE id=?", (g.user["id"],))
+    db.commit()
+    return jsonify({"ok": True})
+
+
+@app.post("/api/change-password")
+@login_required
+def change_password():
+    data = request.get_json(force=True, silent=True) or {}
+    current = data.get("current_password")
+    new = data.get("new_password")
+    if rate_limited(f"change-pw:{g.user['id']}", 5, 3600):
+        return too_many()
+    if not isinstance(current, str) or not g.user.get("passhash") \
+            or not check_password(current, g.user["passhash"]):
+        return jsonify({"error": msg("invalid_credentials")}), 401
+    if not valid_new_password(new):
+        return jsonify({"error": msg("password_weak")}), 400
+    db = get_db()
+    db.execute("UPDATE users SET passhash=?, "
+               "token_version=COALESCE(token_version,0)+1 WHERE id=?",
+               (hash_password(new), g.user["id"]))
+    db.commit()
+    user = dict(db.execute("SELECT * FROM users WHERE id=?",
+                           (g.user["id"],)).fetchone())
+    return jsonify({"ok": True,
+                    "token": make_token(user["id"],
+                                        user.get("token_version") or 0),
+                    "user": public_user(user)})
 
 
 @app.get("/api/me")
@@ -426,7 +2174,9 @@ def me():
 def exams():
     db = get_db()
     out = []
-    for exam in db.execute("SELECT * FROM exams ORDER BY code").fetchall():
+    exam_rows = sorted(db.execute("SELECT * FROM exams").fetchall(),
+                       key=lambda e: exam_sort_key(e["code"]))
+    for exam in exam_rows:
         subjects = []
         for subj in db.execute(
                 "SELECT * FROM subjects WHERE exam_id=? ORDER BY name", (exam["id"],)):
@@ -444,8 +2194,10 @@ def exams():
                              "questions": n, "topics": topics})
         total = sum(s["questions"] for s in subjects)
         out.append({"id": exam["id"], "code": exam["code"], "name": exam["name"],
-                    "questions": total, "subjects": subjects})
-    return jsonify({"exams": out})
+                    "category": exam_category(exam["code"]),
+                    "questions": total, "available": total > 0,
+                    "coming_soon": total == 0, "subjects": subjects})
+    return jsonify({"exams": out, "categories": categories_payload(db)})
 
 
 @app.get("/api/overview")
@@ -464,7 +2216,9 @@ def overview():
     types = {r["type"]: r["n"] for r in db.execute(
         "SELECT type, COUNT(*) AS n FROM questions GROUP BY type")}
     exams = []
-    for exam in db.execute("SELECT * FROM exams ORDER BY code").fetchall():
+    exam_rows = sorted(db.execute("SELECT * FROM exams").fetchall(),
+                       key=lambda e: exam_sort_key(e["code"]))
+    for exam in exam_rows:
         n = db.execute("SELECT COUNT(*) FROM questions WHERE exam_id=?",
                        (exam["id"],)).fetchone()[0]
         subjects = db.execute(
@@ -473,7 +2227,9 @@ def overview():
             """SELECT COUNT(*) FROM topics t JOIN subjects s ON s.id = t.subject_id
                WHERE s.exam_id=?""", (exam["id"],)).fetchone()[0]
         exams.append({"id": exam["id"], "code": exam["code"], "name": exam["name"],
-                      "questions": n, "subjects": subjects, "topics": topics})
+                      "category": exam_category(exam["code"]),
+                      "questions": n, "available": n > 0, "coming_soon": n == 0,
+                      "subjects": subjects, "topics": topics})
     # One real, medium, solution-backed MCQ as the landing "try a question" demo.
     demo_row = db.execute(
         QUESTION_SELECT + """ WHERE q.type='MCQ' AND q.difficulty=2
@@ -485,7 +2241,10 @@ def overview():
         "year_min": years["lo"], "year_max": years["hi"],
         "difficulty": difficulty, "types": types,
         "exams": exams,
-        "demo_question": question_dict(demo_row, include_answer=True) if demo_row else None,
+        "categories": categories_payload(db),
+        # Gated: no answer/solution until the guest submits an attempt
+        # via POST /api/guest/attempt.
+        "demo_question": question_dict(demo_row) if demo_row else None,
     })
 
 
@@ -502,31 +2261,78 @@ def questions_list():
             params.append(val)
     search = request.args.get("q")
     if search:
-        clauses.append("(q.text LIKE ? OR q.solution LIKE ?)")
-        params += [f"%{search}%", f"%{search}%"]
+        # Search question text only: searching solutions would leak answers
+        # (a search-oracle for the solution before any attempt).
+        clauses.append("q.text LIKE ? ESCAPE '\\'")
+        params.append("%" + search.replace("\\", "\\\\")
+                      .replace("%", "\\%").replace("_", "\\_") + "%")
     sql = QUESTION_SELECT
     if clauses:
         sql += " WHERE " + " AND ".join(clauses)
-    sql += " ORDER BY q.year DESC, q.id"
-    rows = db.execute(sql, params).fetchall()
+    total = db.execute("SELECT COUNT(*) AS n FROM questions q" +
+                       (" WHERE " + " AND ".join(clauses) if clauses else ""),
+                       params).fetchone()["n"]
+    try:
+        limit = int(request.args.get("limit") or 50)
+    except ValueError:
+        limit = 50
+    try:
+        offset = int(request.args.get("offset") or 0)
+    except ValueError:
+        offset = 0
+    limit = max(1, min(limit, 50))
+    offset = max(0, offset)
+    sql += " ORDER BY q.year DESC, q.id LIMIT ? OFFSET ?"
+    rows = db.execute(sql, params + [limit, offset]).fetchall()
     user = current_user()
     bookmarked = set()
     if user:
         bookmarked = {r["question_id"] for r in db.execute(
             "SELECT question_id FROM bookmarks WHERE user_id=?", (user["id"],))}
-    # Library browsing is guest-friendly, so solutions are included here.
-    return jsonify({"questions": [question_dict(r, include_answer=True,
+    # Gated: browsing never includes answer/solution - they are returned
+    # only after an attempt is submitted (see /api/attempt, /api/guest/attempt).
+    return jsonify({"questions": [question_dict(r,
                                                 bookmarked_ids=bookmarked)
                                   for r in rows],
-                    "count": len(rows)})
+                    "count": total, "returned": len(rows),
+                    "limit": limit, "offset": offset,
+                    "has_more": offset + len(rows) < total})
 
 
 @app.get("/api/questions/<int:qid>")
 def question_one(qid):
     row = get_db().execute(QUESTION_SELECT + " WHERE q.id=?", (qid,)).fetchone()
     if not row:
-        return jsonify({"error": "question not found"}), 404
-    return jsonify({"question": question_dict(row, include_answer=True)})
+        return jsonify({"error": msg("question_not_found")}), 404
+    return jsonify({"question": question_dict(row)})
+
+
+@app.post("/api/guest/attempt")
+def guest_attempt():
+    """Guest (landing demo / guest library & chapter practice) attempt check.
+    The answer + solution are returned ONLY in response to a submitted
+    choice; nothing is recorded. A missing choice is not an attempt."""
+    if rate_limited(f"guest:{client_ip()}", 20):
+        return too_many()
+    data = request.get_json(force=True, silent=True) or {}
+    db = get_db()
+    # Guest reveal is ONLY for the landing demo question (M6): anything
+    # else needs a logged-in attempt, so the bank cannot be harvested
+    # and active tests cannot be cheated via guest reveal.
+    demo = db.execute(
+        "SELECT id FROM questions WHERE type='MCQ' AND difficulty=2 "
+        "AND solution IS NOT NULL AND solution != '' "
+        "ORDER BY year DESC, id LIMIT 1").fetchone()
+    if not demo or data.get("question_id") != demo["id"]:
+        return jsonify({"error": msg("login_required")}), 401
+    row = db.execute(QUESTION_SELECT + " WHERE q.id=?",
+                     (data.get("question_id"),)).fetchone()
+    if not row:
+        return jsonify({"error": msg("unknown_question")}), 400
+    if not valid_choice(row, data.get("chosen")):
+        return jsonify({"error": msg("pick_answer")}), 400
+    return jsonify({"correct": is_correct(row, data.get("chosen")),
+                    "question": question_dict(row, include_answer=True)})
 
 
 # --------------------------------------------------------------------------
@@ -539,7 +2345,7 @@ def study():
     topic_id = data.get("topic_id")
     db = get_db()
     if not db.execute("SELECT id FROM topics WHERE id=?", (topic_id,)).fetchone():
-        return jsonify({"error": "unknown topic"}), 400
+        return jsonify({"error": msg("unknown_topic")}), 400
     db.execute(
         "INSERT OR IGNORE INTO study_logs(user_id, topic_id, date) VALUES (?, ?, ?)",
         (g.user["id"], topic_id, today_str()))
@@ -621,7 +2427,7 @@ def revision_today():
         QUESTION_SELECT + """ JOIN revision_cards rc ON rc.question_id = q.id
            WHERE rc.user_id=? AND rc.due_date<=? ORDER BY rc.due_date, q.id""",
         (uid, today_str())).fetchall()
-    due = [question_dict(r, include_answer=True) for r in due_rows]
+    due = [question_dict(r) for r in due_rows]
 
     served_row = db.execute(
         "SELECT question_ids FROM revision_served WHERE user_id=? AND date=?",
@@ -633,8 +2439,7 @@ def revision_today():
         rows = db.execute(
             QUESTION_SELECT + f" WHERE q.id IN ({marks})", served_ids).fetchall()
         by_id = {r["id"]: r for r in rows}
-        fresh = [question_dict(by_id[i], include_answer=True)
-                 for i in served_ids if i in by_id]
+        fresh = [question_dict(by_id[i]) for i in served_ids if i in by_id]
     else:
         picked = build_fresh_set(db, uid, set())
         if picked:
@@ -649,7 +2454,7 @@ def revision_today():
                     QUESTION_SELECT + " WHERE q.id IN (%s)" % ",".join("?" * len(picked)),
                     picked).fetchall()
                 by_id = {r["id"]: r for r in rows}
-                fresh = [question_dict(by_id[i], include_answer=True) for i in picked]
+                fresh = [question_dict(by_id[i]) for i in picked]
     db.commit()
     return jsonify({"due": due, "fresh": fresh, "fresh_blocked": fresh_blocked,
                     "date": today_str()})
@@ -659,14 +2464,17 @@ def revision_today():
 @login_required
 def revision_new():
     """Request another fresh set today (plan-gated)."""
+    with _LIMIT_LOCK:
+        return _revision_new_locked()
+
+
+def _revision_new_locked():
     db = get_db()
     uid = g.user["id"]
     if over_limit(g.user, "fresh_set", "fresh_sets_per_day"):
-        return jsonify({"error": "free plan limit reached",
-                        "detail": "Free plan allows %s fresh revision sets per day. "
-                                  "Due-card reviews are unlimited. Upgrade to Pro for "
-                                  "unlimited sets." %
-                                  PLANS["free"]["fresh_sets_per_day"],
+        return jsonify({"error": msg("plan_limit"),
+                        "detail": msg("fresh_detail",
+                                      limit=limits_for(g.user)["fresh_sets_per_day"]),
                         "upgrade": True}), 403
     served_row = db.execute(
         "SELECT question_ids FROM revision_served WHERE user_id=? AND date=?",
@@ -674,9 +2482,8 @@ def revision_new():
     served_ids = set(json.loads(served_row["question_ids"])) if served_row else set()
     picked = build_fresh_set(db, uid, served_ids)
     if not picked:
-        return jsonify({"error": "no questions available",
-                        "detail": "Study a topic first (Dashboard) so a fresh set "
-                                  "can be built from it."}), 400
+        return jsonify({"error": msg("no_questions_available"),
+                        "detail": msg("no_questions_available_detail")}), 400
     bump_usage(db, uid, "fresh_set")
     all_served = list(served_ids) + [i for i in picked if i not in served_ids]
     db.execute(
@@ -688,7 +2495,7 @@ def revision_new():
         QUESTION_SELECT + " WHERE q.id IN (%s)" % ",".join("?" * len(picked)),
         picked).fetchall()
     by_id = {r["id"]: r for r in rows}
-    return jsonify({"fresh": [question_dict(by_id[i], include_answer=True) for i in picked]})
+    return jsonify({"fresh": [question_dict(by_id[i]) for i in picked]})
 
 
 # --------------------------------------------------------------------------
@@ -702,7 +2509,10 @@ def attempt():
     row = db.execute("SELECT * FROM questions WHERE id=?",
                      (data.get("question_id"),)).fetchone()
     if not row:
-        return jsonify({"error": "unknown question"}), 400
+        return jsonify({"error": msg("unknown_question")}), 400
+    if not valid_choice(row, data.get("chosen")):
+        # No real choice = no attempt = no answer/solution reveal.
+        return jsonify({"error": msg("pick_answer")}), 400
     correct = is_correct(row, data.get("chosen"))
     db.execute(
         "INSERT INTO attempts(user_id, question_id, correct, chosen) VALUES (?, ?, ?, ?)",
@@ -721,7 +2531,9 @@ def bookmarks_list():
     rows = get_db().execute(
         QUESTION_SELECT + """ JOIN bookmarks b ON b.question_id = q.id
            WHERE b.user_id=? ORDER BY b.id DESC""", (g.user["id"],)).fetchall()
-    return jsonify({"questions": [question_dict(r, include_answer=True) for r in rows]})
+    # Gated: a bookmarked question may never have been attempted.
+    return jsonify({"questions": [question_dict(r, bookmarked_ids={r["id"]})
+                                  for r in rows]})
 
 
 @app.post("/api/bookmarks")
@@ -731,7 +2543,7 @@ def bookmarks_toggle():
     qid = data.get("question_id")
     db = get_db()
     if not db.execute("SELECT id FROM questions WHERE id=?", (qid,)).fetchone():
-        return jsonify({"error": "unknown question"}), 400
+        return jsonify({"error": msg("unknown_question")}), 400
     existing = db.execute(
         "SELECT id FROM bookmarks WHERE user_id=? AND question_id=?",
         (g.user["id"], qid)).fetchone()
@@ -757,13 +2569,434 @@ def mistakes():
                          WHERE a2.user_id = a.user_id AND a2.question_id = a.question_id)
              AND a.correct = 0
            ORDER BY a.id DESC""", (g.user["id"],)).fetchall()
-    cap = PLANS[g.user["plan"]]["mistakes_shown"]
+    cap = limits_for(g.user)["mistakes_shown"]
     total = len(rows)
     if cap is not None:
         rows = rows[:cap]
+    # Mistakes exception: every question here was already attempted (and
+    # got wrong), so showing the answer/solution is allowed.
     return jsonify({"questions": [question_dict(r, include_answer=True) for r in rows],
                     "total": total, "shown": len(rows),
                     "capped": cap is not None and total > len(rows)})
+
+
+# --------------------------------------------------------------------------
+# API: mistake analysis (weak topics, improvement tracking) + leaderboard
+# --------------------------------------------------------------------------
+# A topic is only called "weak" after enough evidence: at least
+# WEAK_MIN_ATTEMPTS attempts AND accuracy below WEAK_MAX_ACCURACY.
+# One or two mistakes do not make a topic weak.
+WEAK_MIN_ATTEMPTS = 5
+WEAK_MAX_ACCURACY = 70.0
+
+
+def _acc(correct, attempts):
+    return round(100.0 * correct / attempts, 1) if attempts else None
+
+
+def _parse_ts(ts):
+    try:
+        dt = datetime.fromisoformat(str(ts).replace("Z", "+00:00"))
+    except (ValueError, TypeError):
+        return None
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt
+
+
+def _improvement(history):
+    """Accuracy change over time from attempt history [(ts, correct), ...]
+    in chronological order. Preferred: last 7 days vs everything before.
+    If either side has <3 attempts, fall back to first-half vs second-half
+    of the attempt sequence. Returns None when there is not enough data
+    to say anything honest."""
+    if len(history) < 6:
+        return None
+    cutoff = datetime.now(timezone.utc) - timedelta(days=7)
+    before = [c for ts, c in history if ts and ts < cutoff]
+    recent = [c for ts, c in history if ts and ts >= cutoff]
+    method = "last_7_days_vs_before"
+    if len(before) < 3 or len(recent) < 3:
+        half = len(history) // 2
+        before = [c for _, c in history[:half]]
+        recent = [c for _, c in history[half:]]
+        method = "first_half_vs_second_half"
+    if len(before) < 3 or len(recent) < 3:
+        return None
+    b_acc, r_acc = _acc(sum(before), len(before)), _acc(sum(recent), len(recent))
+    # Weekly buckets (last 8 IST weeks) for a small trend chart.
+    weeks = []
+    today = today_ist()
+    for back in range(7, -1, -1):
+        start = today - timedelta(days=today.weekday() + 7 * back)
+        end = start + timedelta(days=7)
+        bucket = [c for ts, c in history
+                  if ts and start <= (ts + timedelta(hours=5, minutes=30)).date() < end]
+        weeks.append({"week_start": start.isoformat(),
+                      "attempts": len(bucket), "correct": sum(bucket),
+                      "accuracy": _acc(sum(bucket), len(bucket))})
+    return {"method": method,
+            "before_accuracy": b_acc, "before_attempts": len(before),
+            "now_accuracy": r_acc, "now_attempts": len(recent),
+            "change_pp": round(r_acc - b_acc, 1),
+            "weekly": weeks}
+
+
+def _topic_histories(db, uid):
+    """{(exam, subject, topic_id): {...stats, history}} from real attempts."""
+    rows = db.execute(
+        """SELECT a.correct, a.ts, q.topic_id, t.name AS topic,
+                  s.name AS subject, e.code AS exam, e.id AS exam_id,
+                  s.id AS subject_id
+           FROM attempts a JOIN questions q ON q.id = a.question_id
+           JOIN topics t ON t.id = q.topic_id
+           JOIN subjects s ON s.id = q.subject_id
+           JOIN exams e ON e.id = q.exam_id
+           WHERE a.user_id=? ORDER BY a.id""", (uid,)).fetchall()
+    topics = {}
+    for r in rows:
+        t = topics.setdefault(r["topic_id"], {
+            "topic_id": r["topic_id"], "topic": r["topic"],
+            "subject": r["subject"], "subject_id": r["subject_id"],
+            "exam": r["exam"], "exam_id": r["exam_id"],
+            "attempted": 0, "correct": 0, "history": []})
+        t["attempted"] += 1
+        t["correct"] += 1 if r["correct"] else 0
+        t["history"].append((_parse_ts(r["ts"]), 1 if r["correct"] else 0))
+    for t in topics.values():
+        t["wrong"] = t["attempted"] - t["correct"]
+        t["accuracy"] = _acc(t["correct"], t["attempted"])
+        t["is_weak"] = (t["attempted"] >= WEAK_MIN_ATTEMPTS
+                        and t["accuracy"] is not None
+                        and t["accuracy"] < WEAK_MAX_ACCURACY)
+        t["improvement"] = _improvement(t["history"])
+    return topics
+
+
+def _public_topic(t):
+    return {k: t[k] for k in ("topic_id", "topic", "subject", "subject_id",
+                              "exam", "exam_id", "attempted", "correct",
+                              "wrong", "accuracy", "is_weak", "improvement")}
+
+
+@app.get("/api/mistakes/analysis")
+@login_required
+def mistakes_analysis():
+    """Exam -> chapter (subject) -> topic accuracy breakdown, weakest
+    topics ranked first, with improvement tracking per topic."""
+    db = get_db()
+    topics = _topic_histories(db, g.user["id"])
+    # Nested exam -> chapter -> topics tree.
+    exams = {}
+    for t in topics.values():
+        ex = exams.setdefault(t["exam"], {"exam": t["exam"],
+                                          "exam_id": t["exam_id"],
+                                          "attempted": 0, "correct": 0,
+                                          "chapters": {}})
+        ch = ex["chapters"].setdefault(t["subject"], {
+            "chapter": t["subject"], "subject_id": t["subject_id"],
+            "attempted": 0, "correct": 0, "topics": []})
+        for node in (ex, ch):
+            node["attempted"] += t["attempted"]
+            node["correct"] += t["correct"]
+        ch["topics"].append(_public_topic(t))
+    exam_list = []
+    for ex in exams.values():
+        chapters = []
+        for ch in ex["chapters"].values():
+            ch["topics"].sort(key=lambda x: (x["accuracy"], -x["attempted"]))
+            chapters.append({**ch, "wrong": ch["attempted"] - ch["correct"],
+                             "accuracy": _acc(ch["correct"], ch["attempted"])})
+        chapters.sort(key=lambda c: (c["accuracy"], -c["attempted"]))
+        exam_list.append({**ex, "chapters": chapters,
+                          "wrong": ex["attempted"] - ex["correct"],
+                          "accuracy": _acc(ex["correct"], ex["attempted"])})
+    exam_list.sort(key=lambda e: -e["attempted"])
+    weak = sorted((t for t in topics.values() if t["is_weak"]),
+                  key=lambda t: (t["accuracy"], -t["wrong"]))
+    total_attempted = sum(t["attempted"] for t in topics.values())
+    total_correct = sum(t["correct"] for t in topics.values())
+    if not limits_for(g.user)["full_analysis"]:
+        # Basic level (M8): totals only, no weak-topic breakdown.
+        return jsonify({
+            "analysis_level": "basic",
+            "min_attempts_for_weak": WEAK_MIN_ATTEMPTS,
+            "weak_accuracy_below": WEAK_MAX_ACCURACY,
+            "totals": {"attempted": total_attempted,
+                       "correct": total_correct,
+                       "wrong": total_attempted - total_correct,
+                       "accuracy": _acc(total_correct, total_attempted),
+                       "topics_attempted": len(topics),
+                       "weak_topics": len(weak)},
+            "weak_topics": [], "exams": [], "upgrade": True})
+    return jsonify({
+        "analysis_level": "full",
+        "min_attempts_for_weak": WEAK_MIN_ATTEMPTS,
+        "weak_accuracy_below": WEAK_MAX_ACCURACY,
+        "totals": {"attempted": total_attempted, "correct": total_correct,
+                   "wrong": total_attempted - total_correct,
+                   "accuracy": _acc(total_correct, total_attempted),
+                   "topics_attempted": len(topics),
+                   "weak_topics": len(weak)},
+        "weak_topics": [_public_topic(t) for t in weak],
+        "exams": exam_list,
+    })
+
+
+def _norm_name(s):
+    return re.sub(r"[^a-z0-9]+", " ", str(s or "").lower()).strip()
+
+
+def _matching_study_material(exam, subject, topic):
+    """Existing notes/flashcards for a topic. Exact topic match first;
+    subject-level material is labelled as such, never passed off as
+    topic-specific."""
+    t_norm, s_norm = _norm_name(topic), _norm_name(subject)
+
+    def level(item):
+        if item.get("exam") != exam:
+            return None
+        item_topic = _norm_name(item.get("topic"))
+        if item_topic and (item_topic == t_norm
+                           or item_topic in t_norm or t_norm in item_topic):
+            return "topic"
+        if _norm_name(item.get("subject")) == s_norm:
+            return "subject"
+        return None
+
+    notes, cards = [], []
+    for n in load_notes():
+        lv = level(n)
+        if lv:
+            notes.append({**n, "match_level": lv})
+    for c in load_flashcards():
+        lv = level(c)
+        if lv:
+            cards.append({**c, "match_level": lv})
+    notes.sort(key=lambda n: 0 if n["match_level"] == "topic" else 1)
+    cards.sort(key=lambda c: 0 if c["match_level"] == "topic" else 1)
+    return notes[:6], cards[:12]
+
+
+@app.get("/api/mistakes/topic/<int:topic_id>")
+@login_required
+def mistakes_topic(topic_id):
+    """Weak-topic detail: stats + improvement, existing short notes and
+    flashcards, a revision card built ONLY from solutions of questions
+    this user already attempted in the topic (nothing invented, no
+    unattempted solution leaks), and gated practice questions."""
+    db = get_db()
+    meta = db.execute(
+        """SELECT t.id, t.name AS topic, s.id AS subject_id,
+                  s.name AS subject, e.id AS exam_id, e.code AS exam
+           FROM topics t JOIN subjects s ON s.id = t.subject_id
+           JOIN exams e ON e.id = s.exam_id WHERE t.id=?""",
+        (topic_id,)).fetchone()
+    if not meta:
+        return jsonify({"error": msg("topic_not_found")}), 404
+    topics = _topic_histories(db, g.user["id"])
+    mine = topics.get(topic_id)
+    stats = (_public_topic(mine) if mine else {
+        "topic_id": topic_id, "topic": meta["topic"],
+        "subject": meta["subject"], "subject_id": meta["subject_id"],
+        "exam": meta["exam"], "exam_id": meta["exam_id"],
+        "attempted": 0, "correct": 0, "wrong": 0, "accuracy": None,
+        "is_weak": False, "improvement": None})
+    notes, cards = _matching_study_material(
+        meta["exam"], meta["subject"], meta["topic"])
+    if not limits_for(g.user)["full_analysis"]:
+        # Free plan (M8): material only from the fixed preview sets and
+        # only for topics the user actually attempted.
+        if not mine:
+            notes, cards = [], []
+        else:
+            note_cap = limits_for(g.user)["notes_shown"]
+            card_cap = limits_for(g.user)["flashcards_shown"]
+            preview_notes = {id(n) for n in _preview_set(load_notes(), note_cap)}
+            preview_cards = {c["id"] for c in _preview_cards(card_cap)}
+            notes = [n for n in notes
+                     if any(n.get("title") == pn.get("title")
+                            for pn in _preview_set(load_notes(), note_cap))]
+            cards = [c for c in cards if c["id"] in preview_cards]
+    # Revision card from the user's own attempted questions in this topic
+    # (wrong ones first). Solutions shown only for attempted questions.
+    last_attempts = db.execute(
+        """SELECT a.question_id, a.correct FROM attempts a
+           JOIN questions q ON q.id = a.question_id
+           WHERE a.user_id = ? AND q.topic_id = ?
+             AND a.id = (SELECT MAX(a2.id) FROM attempts a2
+                         WHERE a2.user_id = a.user_id
+                           AND a2.question_id = a.question_id)
+           ORDER BY a.correct ASC, a.id DESC LIMIT 8""",
+        (g.user["id"], topic_id)).fetchall()
+    # Free plan: revision points only for questions inside the global
+    # mistakes cap (latest wrong set), same as /api/mistakes (M8).
+    mistake_cap = limits_for(g.user)["mistakes_shown"]
+    allowed_mistakes = None
+    if mistake_cap is not None:
+        allowed_mistakes = {r["question_id"] for r in db.execute(
+            """SELECT a.question_id FROM attempts a
+               WHERE a.user_id=? AND a.correct=0 AND a.id = (
+                   SELECT MAX(a2.id) FROM attempts a2
+                   WHERE a2.user_id=a.user_id
+                     AND a2.question_id=a.question_id)
+               ORDER BY a.id DESC LIMIT ?""",
+            (g.user["id"], mistake_cap))}
+    revision_points = []
+    generated_cards = []
+    for la in last_attempts:
+        if allowed_mistakes is not None and not la["correct"] \
+                and la["question_id"] not in allowed_mistakes:
+            continue
+        r = db.execute(QUESTION_SELECT + " WHERE q.id=?",
+                       (la["question_id"],)).fetchone()
+        q = question_dict(r, include_answer=True)
+        point = {"question_id": q["id"], "question": q["question"],
+                 "answer": answer_label_text(q), "solution": q["solution"],
+                 "you_got_it_right": bool(la["correct"])}
+        revision_points.append(point)
+        if not cards and q["solution"]:
+            generated_cards.append({
+                "id": f"gen-{q['id']}", "exam": meta["exam"],
+                "subject": meta["subject"], "topic": meta["topic"],
+                "title": meta["topic"],
+                "front": "Recall the key idea: " + q["question"][:220],
+                "back": q["solution"], "match_level": "from_your_mistakes",
+                "generated": True})
+    # Practice: this topic's questions, wrong/unattempted first, gated.
+    practice_rows = db.execute(
+        QUESTION_SELECT + """ WHERE q.topic_id=?
+           ORDER BY CASE WHEN q.id IN (
+               SELECT question_id FROM attempts
+               WHERE user_id=? AND correct=1) THEN 1 ELSE 0 END,
+             RANDOM() LIMIT 10""", (topic_id, g.user["id"])).fetchall()
+    return jsonify({
+        "topic": dict(meta), "stats": stats,
+        "notes": notes, "flashcards": cards or generated_cards,
+        "flashcards_generated": not cards and bool(generated_cards),
+        "revision_card": {
+            "title": f"{meta['topic']} — revision from your attempts",
+            "points": revision_points,
+            "source": "Built from solutions of questions you already "
+                      "attempted in this topic. Nothing added."},
+        "practice_questions": [question_dict(r) for r in practice_rows],
+    })
+
+
+def answer_label_text(q):
+    if q["type"] == "MCQ" and q.get("options"):
+        return "ABCD"[q["answer"]] + ". " + str(q["options"][q["answer"]])
+    return str(q["answer"])
+
+
+# Leaderboard points: only the FIRST attempt at a question counts, so
+# re-answering a known question cannot farm points.
+# correct = 10 points, wrong = 2 (showing up counts, accuracy wins).
+def _leaderboard_rows(db, period):
+    today = today_str()
+    if period == "daily":
+        # Today's daily-challenge questions only, first attempt each.
+        sql = """SELECT u.id, u.display_name, a.question_id, a.correct, a.id AS aid
+                 FROM attempts a JOIN users u ON u.id = a.user_id
+                 JOIN daily_challenges dc
+                   ON dc.user_id = a.user_id AND dc.date = ?
+                 WHERE u.leaderboard_opt_in = 1
+                   AND u.display_name IS NOT NULL AND u.display_name != ''
+                   AND date(datetime(a.ts, '+5 hours', '30 minutes')) = ?
+                 ORDER BY a.id"""
+        rows = db.execute(sql, (today, today)).fetchall()
+        challenge = {}
+        for r in db.execute(
+                "SELECT user_id, question_ids FROM daily_challenges WHERE date=?",
+                (today,)):
+            challenge[r["user_id"]] = set(json.loads(r["question_ids"]))
+        rows = [r for r in rows
+                if r["question_id"] in challenge.get(r["id"], set())]
+    else:
+        rows = db.execute(
+            """SELECT u.id, u.display_name, a.question_id, a.correct, a.id AS aid
+               FROM attempts a JOIN users u ON u.id = a.user_id
+               WHERE u.leaderboard_opt_in = 1
+                 AND u.display_name IS NOT NULL AND u.display_name != ''
+               ORDER BY a.id""").fetchall()
+    seen, board = set(), {}
+    for r in rows:
+        key = (r["id"], r["question_id"])
+        if key in seen:
+            continue
+        seen.add(key)
+        entry = board.setdefault(r["id"], {
+            "user_id": r["id"], "display_name": r["display_name"],
+            "points": 0, "attempted": 0, "correct": 0})
+        entry["attempted"] += 1
+        entry["correct"] += 1 if r["correct"] else 0
+        entry["points"] += 10 if r["correct"] else 2
+    ranked = sorted(board.values(),
+                    key=lambda e: (-e["points"], -e["correct"],
+                                   e["display_name"].lower()))
+    for i, entry in enumerate(ranked, 1):
+        entry["rank"] = i
+        entry["accuracy"] = _acc(entry["correct"], entry["attempted"])
+    return ranked
+
+
+@app.get("/api/leaderboard")
+def leaderboard():
+    """Real registered users only, opt-in with a chosen display name.
+    No fake names, no fake scores; empty board says so honestly."""
+    period = request.args.get("period", "overall")
+    if period not in ("daily", "overall"):
+        return jsonify({"error": msg("period_invalid")}), 400
+    db = get_db()
+    ranked = _leaderboard_rows(db, period)
+    user = current_user()
+    me = None
+    if user:
+        me = next((e for e in ranked if e["user_id"] == user["id"]), None)
+    joined = db.execute(
+        "SELECT COUNT(*) AS n FROM users WHERE leaderboard_opt_in=1 "
+        "AND display_name IS NOT NULL AND display_name != ''").fetchone()["n"]
+    return jsonify({
+        "period": period,
+        "entries": [{k: e[k] for k in ("rank", "display_name", "points",
+                                        "attempted", "correct", "accuracy")}
+                    for e in ranked[:50]],
+        "total_ranked": len(ranked),
+        "total_joined": joined,
+        "me": ({k: me[k] for k in ("rank", "display_name", "points",
+                                   "attempted", "correct", "accuracy")}
+               if me else None),
+        "you_joined": bool(user and user.get("leaderboard_opt_in")),
+        "your_display_name": user.get("display_name") if user else None,
+        "points_rule": msg("points_rule"),
+    })
+
+
+@app.post("/api/leaderboard/join")
+@login_required
+def leaderboard_join():
+    data = request.get_json(force=True, silent=True) or {}
+    db = get_db()
+    if data.get("opt_in") is False:
+        db.execute("UPDATE users SET leaderboard_opt_in=0 WHERE id=?",
+                   (g.user["id"],))
+        db.commit()
+        return jsonify({"ok": True, "leaderboard_opt_in": False,
+                        "display_name": g.user.get("display_name")})
+    name = re.sub(r"\s+", " ", str(data.get("display_name") or "")).strip()
+    if not (2 <= len(name) <= 30) or "@" in name or "<" in name or ">" in name:
+        return jsonify({"error": msg("display_name_invalid")}), 400
+    clash = db.execute(
+        "SELECT id FROM users WHERE leaderboard_opt_in=1 AND id != ? "
+        "AND LOWER(display_name) = LOWER(?)", (g.user["id"], name)).fetchone()
+    if clash:
+        return jsonify({"error": msg("display_name_taken")}), 409
+    db.execute(
+        "UPDATE users SET display_name=?, leaderboard_opt_in=1 WHERE id=?",
+        (name, g.user["id"]))
+    db.commit()
+    return jsonify({"ok": True, "leaderboard_opt_in": True,
+                    "display_name": name})
 
 
 @app.get("/api/stats")
@@ -778,10 +3011,10 @@ def stats():
         """SELECT s.name AS subject, e.code AS exam, COUNT(*) AS n, SUM(a.correct) AS c
            FROM attempts a JOIN questions q ON q.id = a.question_id
            JOIN subjects s ON s.id = q.subject_id JOIN exams e ON e.id = q.exam_id
-           WHERE a.user_id=? GROUP BY s.id ORDER BY n DESC""", (uid,)).fetchall()
+           WHERE a.user_id=? GROUP BY s.id, s.name, e.code ORDER BY n DESC""", (uid,)).fetchall()
     days = {r["d"] for r in db.execute(
-        "SELECT DISTINCT date(ts) AS d FROM attempts WHERE user_id=?", (uid,))}
-    streak, cursor = 0, date.today()
+        "SELECT DISTINCT date(datetime(ts, '+5 hours', '30 minutes')) AS d FROM attempts WHERE user_id=?", (uid,))}
+    streak, cursor = 0, today_ist()
     if cursor.isoformat() not in days:
         cursor -= timedelta(days=1)  # streak survives until end of today
     while cursor.isoformat() in days:
@@ -795,10 +3028,10 @@ def stats():
     n, c = totals["n"], totals["c"]
     activity = []
     for back in range(6, -1, -1):
-        day = date.today() - timedelta(days=back)
+        day = today_ist() - timedelta(days=back)
         row = db.execute(
             """SELECT COUNT(*) AS n, COALESCE(SUM(correct),0) AS c
-               FROM attempts WHERE user_id=? AND date(ts)=?""",
+               FROM attempts WHERE user_id=? AND date(datetime(ts, '+5 hours', '30 minutes'))=?""",
             (uid, day.isoformat())).fetchone()
         activity.append({"date": day.isoformat(), "attempts": row["n"],
                          "correct": row["c"]})
@@ -826,6 +3059,16 @@ def stats():
 # --------------------------------------------------------------------------
 # API: mock tests + plans
 # --------------------------------------------------------------------------
+def start_test_session(db, user_id, kind, question_ids, total_seconds=None):
+    """Server-side test session: submit is bound to the exact questions
+    served, once. Without this, /api/mock/submit was a solution-harvest
+    and free-limit bypass."""
+    sid = secrets.token_urlsafe(24)
+    db.execute(
+        "INSERT INTO test_sessions(id, user_id, kind, question_ids, total_seconds)"
+        " VALUES (?, ?, ?, ?, ?)",
+        (sid, user_id, kind, json.dumps(question_ids), total_seconds))
+    return sid
 @app.post("/api/mock")
 @login_required
 def mock():
@@ -833,60 +3076,165 @@ def mock():
     db = get_db()
     exam_id = data.get("exam_id")
     if not db.execute("SELECT id FROM exams WHERE id=?", (exam_id,)).fetchone():
-        return jsonify({"error": "unknown exam"}), 400
-    if over_limit(g.user, "mock", "mocks_per_day"):
-        return jsonify({"error": "free plan limit reached",
-                        "detail": "Free plan allows %s mock test per day. Upgrade to "
-                                  "Pro for unlimited mocks and full-paper mode." %
-                                  PLANS["free"]["mocks_per_day"],
-                        "upgrade": True}), 403
-    max_q = PLANS[g.user["plan"]]["mock_max_questions"]
+        return jsonify({"error": msg("unknown_exam")}), 400
+    max_q = limits_for(g.user)["mock_max_questions"]
     try:
         count = int(data.get("count") or 15)
     except (TypeError, ValueError):
         count = 15
     count = max(1, min(count, max_q))
     subject_id = data.get("subject_id")
-    if subject_id:
-        rows = db.execute(
-            QUESTION_SELECT + " WHERE q.exam_id=? AND q.subject_id=? ORDER BY RANDOM() LIMIT ?",
-            (exam_id, subject_id, count)).fetchall()
-    else:
-        rows = db.execute(
-            QUESTION_SELECT + " WHERE q.exam_id=? ORDER BY RANDOM() LIMIT ?",
-            (exam_id, count)).fetchall()
-    bump_usage(db, g.user["id"], "mock")
-    db.commit()
+    if subject_id and not db.execute(
+            "SELECT id FROM subjects WHERE id=? AND exam_id=?",
+            (subject_id, exam_id)).fetchone():
+        return jsonify({"error": msg("subject_not_in_exam")}), 400
+    with _LIMIT_LOCK:
+        if over_limit(g.user, "mock", "mocks_per_day"):
+            return jsonify({"error": msg("plan_limit"),
+                            "detail": msg("mock_detail",
+                                          limit=limits_for(g.user)["mocks_per_day"]),
+                            "upgrade": True}), 403
+        if subject_id:
+            rows = db.execute(
+                QUESTION_SELECT + " WHERE q.exam_id=? AND q.subject_id=? ORDER BY RANDOM() LIMIT ?",
+                (exam_id, subject_id, count)).fetchall()
+        else:
+            rows = db.execute(
+                QUESTION_SELECT + " WHERE q.exam_id=? ORDER BY RANDOM() LIMIT ?",
+                (exam_id, count)).fetchall()
+        if not rows:
+            return jsonify({"error": msg("no_questions_selection")}), 400
+        bump_usage(db, g.user["id"], "mock")
+        sid = start_test_session(db, g.user["id"], "mock",
+                                 [r["id"] for r in rows], len(rows) * 120)
+        db.commit()
     return jsonify({
         "questions": [question_dict(r, include_answer=False) for r in rows],
         "count": len(rows), "exam_id": exam_id, "subject_id": subject_id,
-        "seconds_per_question": 120,
+        "seconds_per_question": 120, "session_id": sid,
     })
+
+
+def analyse_review(review, seconds_taken=None):
+    """Subject/chapter/difficulty breakdown of one submitted test."""
+    def bucket(keyfn):
+        out = {}
+        for item in review:
+            k = keyfn(item["question"])
+            key = tuple(sorted(k.items()))
+            b = out.setdefault(key, {"total": 0, "correct": 0, "seconds": 0,
+                                     "_meta": k})
+            b["total"] += 1
+            b["correct"] += 1 if item["correct"] else 0
+            b["seconds"] += int(item.get("seconds") or 0)
+        rows = []
+        for b in out.values():
+            row = {kk: vv for kk, vv in b.items() if kk != "_meta"}
+            row.update(b["_meta"])
+            row["accuracy"] = round(100.0 * b["correct"] / b["total"], 1)
+            rows.append(row)
+        return sorted(rows, key=lambda r: (r["accuracy"], -r["total"]))
+
+    by_subject = bucket(lambda q: {"subject": q["subject"], "exam": q["exam"]})
+    by_chapter = bucket(lambda q: {"chapter": q["topic"], "subject": q["subject"],
+                                   "exam": q["exam"], "topic_id": q["topic_id"]})
+    by_difficulty = bucket(lambda q: {"difficulty": q["difficulty"]})
+    total_seconds = seconds_taken
+    if total_seconds is None:
+        total_seconds = sum(int(i.get("seconds") or 0) for i in review) or None
+    return {
+        "by_subject": by_subject,
+        "by_chapter": by_chapter,
+        "weak_chapters": [c for c in by_chapter if c["accuracy"] < 100][:5],
+        "by_difficulty": by_difficulty,
+        "seconds_taken": total_seconds,
+        "avg_seconds_per_question": (round(total_seconds / len(review), 1)
+                                     if total_seconds and review else None),
+    }
 
 
 @app.post("/api/mock/submit")
 @login_required
 def mock_submit():
     data = request.get_json(force=True, silent=True) or {}
-    items = data.get("items") or []
+    items = data.get("items")
+    if not isinstance(items, list) or not items or len(items) > 200:
+        return jsonify({"error": msg("items_list")}), 400
+    if any(not isinstance(i, dict) for i in items):
+        return jsonify({"error": msg("item_object")}), 400
     db = get_db()
-    review, score = [], 0
+    with _LIMIT_LOCK:
+        sess = db.execute(
+            "SELECT * FROM test_sessions WHERE id=? AND user_id=?",
+            (data.get("session_id"), g.user["id"])).fetchone()
+        if not sess:
+            return jsonify({"error": msg("start_test_first")}), 400
+        if sess["submitted"]:
+            return jsonify({"error": msg("test_already_submitted")}), 409
+        db.execute("UPDATE test_sessions SET submitted=1 WHERE id=?", (sess["id"],))
+        db.commit()
+    allowed = json.loads(sess["question_ids"])
+    kind = sess["kind"] if sess["kind"] in ("mock", "custom", "paper") else "mock"
+    title_raw = body_str(data, "title", 120)
+    title = (title_raw or ("Custom test" if kind == "custom" else
+             "Previous-year paper" if kind == "paper" else "Mock test"))
+    try:
+        seconds_taken = int(data["seconds_taken"]) if data.get("seconds_taken") else None
+    except (TypeError, ValueError):
+        seconds_taken = None
+    cap = (sess["total_seconds"] or 0) + 600
+    if seconds_taken is not None:
+        seconds_taken = max(0, min(seconds_taken, cap if cap else seconds_taken))
+    chosen_by_id = {}
     for item in items:
-        row = db.execute("SELECT * FROM questions WHERE id=?",
-                         (item.get("question_id"),)).fetchone()
+        qid = item.get("question_id")
+        if qid in allowed and qid not in chosen_by_id:
+            chosen_by_id[qid] = item
+    review, score = [], 0
+    for qid in allowed:
+        item = chosen_by_id.get(qid, {})
+        row = db.execute("SELECT * FROM questions WHERE id=?", (qid,)).fetchone()
         if not row:
             continue
-        correct = is_correct(row, item.get("chosen"))
+        chosen = item.get("chosen")
+        attempted = valid_choice(row, chosen)
+        correct = attempted and is_correct(row, chosen)
         score += 1 if correct else 0
-        db.execute(
-            "INSERT INTO attempts(user_id, question_id, correct, chosen) VALUES (?, ?, ?, ?)",
-            (g.user["id"], row["id"], 1 if correct else 0, str(item.get("chosen"))))
-        update_card(db, g.user["id"], row["id"], correct)
+        if attempted:
+            db.execute(
+                "INSERT INTO attempts(user_id, question_id, correct, chosen) VALUES (?, ?, ?, ?)",
+                (g.user["id"], row["id"], 1 if correct else 0, str(chosen)))
+            update_card(db, g.user["id"], row["id"], correct)
         full = db.execute(QUESTION_SELECT + " WHERE q.id=?", (row["id"],)).fetchone()
-        review.append({"question": question_dict(full, include_answer=True),
-                       "chosen": item.get("chosen"), "correct": correct})
+        try:
+            secs = int(item["seconds"]) if item.get("seconds") is not None else None
+        except (TypeError, ValueError):
+            secs = None
+        if secs is not None:
+            secs = max(0, min(secs, 3600))
+        # Solution only for attempted questions (M9).
+        review.append({"question": question_dict(full, include_answer=attempted),
+                       "chosen": chosen if attempted else None,
+                       "correct": correct, "seconds": secs})
+    result_id = None
+    if review:
+        cur = db.execute(
+            """INSERT INTO test_results(user_id, kind, title, score, total, seconds_taken)
+               VALUES (?, ?, ?, ?, ?, ?) RETURNING id""" if db.postgres else
+            """INSERT INTO test_results(user_id, kind, title, score, total, seconds_taken)
+               VALUES (?, ?, ?, ?, ?, ?)""",
+            (g.user["id"], kind, title, score, len(review), seconds_taken))
+        result_id = (cur.fetchone()["id"] if db.postgres else cur.lastrowid)
+        for item in review:
+            db.execute(
+                """INSERT INTO test_result_items(result_id, question_id, chosen, correct, seconds)
+                   VALUES (?, ?, ?, ?, ?)""",
+                (result_id, item["question"]["id"], str(item["chosen"]),
+                 1 if item["correct"] else 0, item["seconds"]))
     db.commit()
-    return jsonify({"score": score, "total": len(review), "review": review})
+    return jsonify({"score": score, "total": len(review), "review": review,
+                    "result_id": result_id,
+                    "analysis": analyse_review(review, seconds_taken)})
 
 
 @app.get("/api/plans")
@@ -895,35 +3243,1277 @@ def plans():
     return jsonify({
         "plans": PLANS,
         "current": user["plan"] if user else None,
-        "payments_live": False,
-        "note": "Payments go live with the founder's Razorpay account. "
-                "Pro unlocks in this build only via the local dev flag.",
+        "plan_until": user.get("plan_until") if user and user["plan"] != "free" else None,
+        "payments_live": bool(PAYMENTS_ENABLED and UPI_ID),
+        "early_access": not PAYMENTS_ENABLED,
+        "note": (msg("pricing_note_paid")
+                 if PAYMENTS_ENABLED and UPI_ID else
+                 msg("pricing_note_free")),
     })
 
 
 @app.post("/api/upgrade")
 @login_required
 def upgrade():
-    # PAYMENT INTEGRATION POINT ------------------------------------------------
-    # Production flow: the frontend collects payment via Razorpay Checkout,
-    # then Razorpay calls a webhook (or the frontend posts the payment id
-    # here) and this endpoint MUST verify the Razorpay signature / payment
-    # status server-side before setting plan='pro'. Until the founder's
-    # Razorpay keys exist, activation is deliberately impossible over HTTP
-    # unless PYQVERSE_DEV_UNLOCK=1 is set for local development/testing.
-    # ------------------------------------------------------------------------
+    # Legacy direct-activation endpoint: deliberately impossible over HTTP
+    # unless PYQVERSE_DEV_UNLOCK=1 (local dev/testing). Real activation goes
+    # through the UPI QR + UTR flow below, approved by the admin.
     if not DEV_UNLOCK:
         return jsonify({
-            "error": "payments not live yet",
-            "detail": "Online payment activates with the founder's Razorpay "
-                      "account. Pro cannot be activated in this build.",
+            "error": msg("upi_flow"),
+            "detail": msg("upi_flow_detail"),
         }), 402
+    data = request.get_json(force=True, silent=True) or {}
+    target = data.get("plan") if data.get("plan") == "pro49" else "pro49"
     db = get_db()
-    db.execute("UPDATE users SET plan='pro', plan_since=? WHERE id=?",
-               (datetime.now(timezone.utc).isoformat(), g.user["id"]))
+    now = datetime.now(timezone.utc)
+    db.execute("UPDATE users SET plan=?, plan_since=?, plan_until=? WHERE id=?",
+               (target, now.isoformat(),
+                (now + timedelta(days=30)).isoformat(), g.user["id"]))
     db.commit()
     user = dict(db.execute("SELECT * FROM users WHERE id=?", (g.user["id"],)).fetchone())
+    user["plan"] = normalise_plan(user.get("plan"))
     return jsonify({"user": public_user(user), "dev_mode": True})
+
+
+# --------------------------------------------------------------------------
+# Payments: UPI QR + UTR, admin-approved (no gateway, 0% commission).
+# Amount is ALWAYS taken from PLANS server-side; the client only picks the
+# plan. An order starts 'created' (QR shown), becomes 'pending' when the
+# user submits the UTR, and 'approved'/'rejected' by the admin. Approval
+# sets users.plan + plan_until = +30 days (extends on renewal).
+# --------------------------------------------------------------------------
+PAID_PLANS = ("pro49",)
+UTR_RE = re.compile(r"^[A-Z0-9]{12,22}$")
+
+
+def is_admin(user):
+    return bool(user) and bool(ADMIN_EMAIL) \
+        and user["email"].lower() == ADMIN_EMAIL
+
+
+def admin_required(view):
+    @wraps(view)
+    def wrapper(*args, **kwargs):
+        user = current_user()
+        if not user:
+            return jsonify({"error": msg("login_required")}), 401
+        if not is_admin(user):
+            return jsonify({"error": msg("admin_only")}), 403
+        g.user = user
+        return view(*args, **kwargs)
+    return wrapper
+
+
+def upi_uri(order):
+    params = {
+        "pa": UPI_ID, "pn": UPI_NAME, "am": f"{order['amount']:.2f}",
+        "cu": "INR",
+        "tn": f"PYQVerse {PLANS.get(order['plan'], {}).get('name', 'Pro')} {order['ref']}",
+        "tr": order["ref"],
+    }
+    return "upi://pay?" + urllib.parse.urlencode(params)
+
+
+def qr_svg(uri):
+    """QR as inline SVG (pure-python qrcode lib, no Pillow needed)."""
+    try:
+        import qrcode
+        import qrcode.image.svg
+        img = qrcode.make(uri, image_factory=qrcode.image.svg.SvgPathImage,
+                          box_size=10, border=2)
+        buf = io.BytesIO()
+        img.save(buf)
+        return buf.getvalue().decode()
+    except Exception:
+        return None
+
+
+def order_dict(row, with_qr=False):
+    out = {
+        "id": row["id"], "ref": row["ref"], "plan": row["plan"],
+        "plan_name": PLANS.get(row["plan"], {}).get("name", "Pro"),
+        "amount": row["amount"],
+        "utr": row["utr"], "status": row["status"],
+        "created_at": str(row["created_at"]) if row["created_at"] else None,
+        "decided_at": row["decided_at"],
+    }
+    if with_qr and row["status"] == "created" and UPI_ID:
+        uri = upi_uri(row)
+        out["upi_uri"] = uri
+        out["upi_id"] = UPI_ID
+        out["qr_svg"] = qr_svg(uri)
+    return out
+
+
+@app.post("/api/payments/orders")
+@login_required
+def payment_order_create():
+    if not PAYMENTS_ENABLED:
+        return jsonify({"error": msg("everything_free"),
+                        "detail": msg("everything_free_detail")}), 503
+    if not UPI_ID:
+        return jsonify({"error": msg("payments_soon"),
+                        "detail": msg("payments_soon_detail")}), 503
+    if rate_limited(f"pay-order:{g.user['id']}", 10, 3600):
+        return too_many()
+    data = request.get_json(force=True, silent=True) or {}
+    plan = data.get("plan")
+    if plan not in PAID_PLANS:
+        return jsonify({"error": msg("unknown_plan")}), 400
+    db = get_db()
+    pending = db.execute(
+        "SELECT * FROM payment_orders WHERE user_id=? AND status='pending' "
+        "ORDER BY id DESC LIMIT 1", (g.user["id"],)).fetchone()
+    if pending:
+        return jsonify({"error": msg("payment_awaiting"),
+                        "order": order_dict(pending)}), 409
+    # Reuse an unpaid 'created' order for the same plan instead of spamming
+    # new refs every time the pricing page is opened.
+    existing = db.execute(
+        "SELECT * FROM payment_orders WHERE user_id=? AND plan=? "
+        "AND status='created' ORDER BY id DESC LIMIT 1",
+        (g.user["id"], plan)).fetchone()
+    if existing:
+        return jsonify({"order": order_dict(existing, with_qr=True)})
+    ref = "PV" + secrets.token_hex(5).upper()
+    amount = PLANS[plan]["price_inr"]  # server-side, never from the client
+    cur = db.execute(
+        """INSERT INTO payment_orders(ref, user_id, plan, amount)
+           VALUES (?, ?, ?, ?) RETURNING id""" if db.postgres else
+        """INSERT INTO payment_orders(ref, user_id, plan, amount)
+           VALUES (?, ?, ?, ?)""",
+        (ref, g.user["id"], plan, amount))
+    oid = cur.fetchone()["id"] if db.postgres else cur.lastrowid
+    db.commit()
+    row = db.execute("SELECT * FROM payment_orders WHERE id=?", (oid,)).fetchone()
+    return jsonify({"order": order_dict(row, with_qr=True)}), 201
+
+
+@app.post("/api/payments/orders/<ref>/utr")
+@login_required
+def payment_order_utr(ref):
+    if rate_limited(f"pay-utr:{g.user['id']}", 10, 3600):
+        return too_many()
+    data = request.get_json(force=True, silent=True) or {}
+    utr = body_str(data, "utr", 40)
+    if utr is None:
+        return jsonify({"error": msg("utr_text")}), 400
+    utr = re.sub(r"[\s-]", "", utr).upper()
+    if not UTR_RE.match(utr):
+        return jsonify({"error": msg("utr_invalid")}), 400
+    db = get_db()
+    row = db.execute("SELECT * FROM payment_orders WHERE ref=? AND user_id=?",
+                     (ref, g.user["id"])).fetchone()
+    if not row:
+        return jsonify({"error": msg("order_not_found")}), 404
+    if row["status"] != "created":
+        return jsonify({"error": msg("order_already_status", status=row["status"]),
+                        "order": order_dict(row)}), 409
+    dupe = db.execute("SELECT id FROM payment_orders WHERE utr=?", (utr,)).fetchone()
+    if dupe:
+        return jsonify({"error": msg("utr_already")}), 409
+    pending = db.execute(
+        "SELECT COUNT(*) AS n FROM payment_orders "
+        "WHERE user_id=? AND status='pending'", (g.user["id"],)).fetchone()["n"]
+    if pending >= 2:
+        return jsonify({"error": msg("payments_awaiting_wait")}), 409
+    try:
+        db.execute("UPDATE payment_orders SET utr=?, status='pending' WHERE id=?",
+                   (utr, row["id"]))
+        db.commit()
+    except Exception:
+        db.rollback()
+        return jsonify({"error": msg("utr_already")}), 409
+    row = db.execute("SELECT * FROM payment_orders WHERE id=?", (row["id"],)).fetchone()
+    return jsonify({"order": order_dict(row),
+                    "detail": msg("utr_received_detail")})
+
+
+@app.get("/api/payments/orders")
+@login_required
+def payment_orders_mine():
+    rows = get_db().execute(
+        "SELECT * FROM payment_orders WHERE user_id=? ORDER BY id DESC LIMIT 20",
+        (g.user["id"],)).fetchall()
+    return jsonify({"orders": [order_dict(r) for r in rows],
+                    "plan": g.user["plan"],
+                    "plan_until": g.user.get("plan_until")
+                    if g.user["plan"] != "free" else None})
+
+
+@app.get("/api/admin/stats")
+@admin_required
+def admin_stats():
+    db = get_db()
+    total = db.execute("SELECT COUNT(*) AS n FROM users").fetchone()["n"]
+    paid = db.execute(
+        "SELECT COUNT(*) AS n FROM users WHERE plan = 'pro49'"
+    ).fetchone()["n"]
+    pending = db.execute(
+        "SELECT COUNT(*) AS n FROM payment_orders WHERE status='pending'"
+    ).fetchone()["n"]
+    return jsonify({"total_users": total, "paid_users": paid,
+                    "pending_orders": pending,
+                    "payments_enabled": PAYMENTS_ENABLED,
+                    "payments_live": bool(PAYMENTS_ENABLED and UPI_ID)})
+
+
+@app.get("/api/admin/payment-orders")
+@admin_required
+def admin_payment_orders():
+    status = request.args.get("status", "pending")
+    if status not in ("created", "pending", "approved", "rejected", "all"):
+        return jsonify({"error": msg("unknown_status")}), 400
+    sql = ("SELECT o.*, u.email AS user_email, u.name AS user_name "
+           "FROM payment_orders o JOIN users u ON u.id = o.user_id ")
+    params = ()
+    if status != "all":
+        sql += "WHERE o.status=? "
+        params = (status,)
+    sql += "ORDER BY o.id DESC LIMIT 100"
+    rows = get_db().execute(sql, params).fetchall()
+    out = []
+    for r in rows:
+        d = order_dict(r)
+        d["user_email"] = r["user_email"]
+        d["user_name"] = r["user_name"]
+        out.append(d)
+    counts = {r["status"]: r["n"] for r in get_db().execute(
+        "SELECT status, COUNT(*) AS n FROM payment_orders GROUP BY status")}
+    return jsonify({"orders": out, "counts": counts})
+
+
+@app.post("/api/admin/payment-orders/<int:oid>/<decision>")
+@admin_required
+def admin_payment_decide(oid, decision):
+    if decision not in ("approve", "reject"):
+        return jsonify({"error": msg("decision_invalid")}), 400
+    db = get_db()
+    row = db.execute("SELECT * FROM payment_orders WHERE id=?", (oid,)).fetchone()
+    if not row:
+        return jsonify({"error": msg("order_not_found")}), 404
+    if row["status"] != "pending":
+        return jsonify({"error": msg("order_not_pending", status=row["status"])}), 409
+    confirm = request.get_json(force=True, silent=True) or {}
+    if decision == "approve":
+        # If the admin UI sends what it verified against the bank
+        # statement, it must match the order exactly (L13).
+        if confirm.get("confirm_amount") is not None and \
+                int(confirm["confirm_amount"]) != int(row["amount"]):
+            return jsonify({"error": msg("bad_request")}), 400
+        if confirm.get("confirm_utr") and \
+                str(confirm["confirm_utr"]).upper() != str(row["utr"] or ""):
+            return jsonify({"error": msg("bad_request")}), 400
+    now = datetime.now(timezone.utc)
+    new_status = "approved" if decision == "approve" else "rejected"
+    db.execute(
+        "UPDATE payment_orders SET status=?, decided_at=?, decided_by=? WHERE id=?",
+        (new_status, now.isoformat(), g.user["email"], oid))
+    plan_until = None
+    if decision == "approve":
+        buyer = db.execute("SELECT * FROM users WHERE id=?",
+                           (row["user_id"],)).fetchone()
+        base = now
+        # Renewing an active plan extends from its current expiry
+        # instead of wasting the days already paid for.
+        if buyer and normalise_plan(buyer["plan"]) in PAID_PLANS \
+                and buyer["plan_until"]:
+            try:
+                cur_until = datetime.fromisoformat(buyer["plan_until"])
+                if cur_until.tzinfo is None:
+                    cur_until = cur_until.replace(tzinfo=timezone.utc)
+                if cur_until > base:
+                    base = cur_until
+            except ValueError:
+                pass
+        plan_until = (base + timedelta(days=30)).isoformat()
+        db.execute("UPDATE users SET plan=?, plan_since=?, plan_until=? WHERE id=?",
+                   (row["plan"], now.isoformat(), plan_until, row["user_id"]))
+    db.commit()
+    row = db.execute("SELECT * FROM payment_orders WHERE id=?", (oid,)).fetchone()
+    return jsonify({"order": order_dict(row), "plan_until": plan_until})
+
+
+# --------------------------------------------------------------------------
+# API: chapter-wise browsing + practice
+# --------------------------------------------------------------------------
+@app.get("/api/chapters")
+def chapters():
+    """Exam -> subject -> chapter tree with real counts and (when logged in)
+    per-chapter attempted/correct progress."""
+    db = get_db()
+    user = current_user()
+    exam_id = request.args.get("exam_id")
+    exams = sorted(db.execute("SELECT * FROM exams").fetchall(),
+                   key=lambda e: exam_sort_key(e["code"]))
+    if exam_id:
+        exams = [e for e in exams if str(e["id"]) == str(exam_id)]
+    progress = {}
+    if user:
+        for r in db.execute(
+                """SELECT q.topic_id AS tid, COUNT(DISTINCT a.question_id) AS attempted,
+                          COUNT(DISTINCT CASE WHEN a.correct=1 THEN a.question_id END) AS correct
+                   FROM attempts a JOIN questions q ON q.id = a.question_id
+                   WHERE a.user_id=? GROUP BY q.topic_id""", (user["id"],)):
+            progress[r["tid"]] = (r["attempted"], r["correct"])
+    out = []
+    for exam in exams:
+        subjects = []
+        for subj in db.execute(
+                "SELECT * FROM subjects WHERE exam_id=? ORDER BY name", (exam["id"],)):
+            chapters_ = []
+            for topic in db.execute(
+                    """SELECT t.id, t.name, COUNT(q.id) AS n,
+                              SUM(CASE WHEN q.difficulty=1 THEN 1 ELSE 0 END) AS easy,
+                              SUM(CASE WHEN q.difficulty=3 THEN 1 ELSE 0 END) AS hard
+                       FROM topics t LEFT JOIN questions q ON q.topic_id = t.id
+                       WHERE t.subject_id=? GROUP BY t.id, t.name ORDER BY t.name""",
+                    (subj["id"],)):
+                attempted, correct = progress.get(topic["id"], (0, 0))
+                chapters_.append({
+                    "id": topic["id"], "name": topic["name"],
+                    "questions": topic["n"], "easy": topic["easy"] or 0,
+                    "hard": topic["hard"] or 0,
+                    "attempted": attempted, "correct": correct,
+                    "progress": round(100.0 * attempted / topic["n"], 1)
+                    if topic["n"] else 0,
+                })
+            subjects.append({"id": subj["id"], "name": subj["name"],
+                             "questions": sum(c["questions"] for c in chapters_),
+                             "chapters": chapters_})
+        total = sum(s["questions"] for s in subjects)
+        out.append({"id": exam["id"], "code": exam["code"], "name": exam["name"],
+                    "category": exam_category(exam["code"]),
+                    "questions": total, "available": total > 0,
+                    "coming_soon": total == 0, "subjects": subjects})
+    return jsonify({"exams": out, "categories": categories_payload(db)})
+
+
+@app.get("/api/chapters/<int:topic_id>/questions")
+def chapter_questions(topic_id):
+    db = get_db()
+    meta = db.execute(
+        """SELECT t.id, t.name AS chapter, s.id AS subject_id, s.name AS subject,
+                  e.id AS exam_id, e.code AS exam
+           FROM topics t JOIN subjects s ON s.id = t.subject_id
+           JOIN exams e ON e.id = s.exam_id WHERE t.id=?""", (topic_id,)).fetchone()
+    if not meta:
+        return jsonify({"error": msg("chapter_not_found")}), 404
+    difficulty = request.args.get("difficulty")
+    clauses, params = ["q.topic_id=?"], [topic_id]
+    if difficulty:
+        clauses.append("q.difficulty=?")
+        params.append(difficulty)
+    order = "RANDOM()" if request.args.get("order") == "random" else "q.year DESC, q.id"
+    rows = db.execute(
+        QUESTION_SELECT + " WHERE " + " AND ".join(clauses) + f" ORDER BY {order}",
+        params).fetchall()
+    user = current_user()
+    bookmarked, attempted = set(), {}
+    if user:
+        bookmarked = {r["question_id"] for r in db.execute(
+            "SELECT question_id FROM bookmarks WHERE user_id=?", (user["id"],))}
+        for r in db.execute(
+                """SELECT a.question_id, a.correct FROM attempts a
+                   JOIN questions q ON q.id = a.question_id
+                   WHERE a.user_id=? AND q.topic_id=?
+                     AND a.id = (SELECT MAX(a2.id) FROM attempts a2
+                                 WHERE a2.user_id=a.user_id
+                                   AND a2.question_id=a.question_id)""",
+                (user["id"], topic_id)):
+            attempted[r["question_id"]] = bool(r["correct"])
+    questions = []
+    for r in rows:
+        q = question_dict(r, bookmarked_ids=bookmarked)
+        q["attempted"] = r["id"] in attempted
+        q["last_correct"] = attempted.get(r["id"])
+        questions.append(q)
+    return jsonify({"chapter": dict(meta), "questions": questions,
+                    "count": len(questions)})
+
+
+# --------------------------------------------------------------------------
+# API: daily goal + daily challenge
+# --------------------------------------------------------------------------
+def _streak(db, uid):
+    days = {str(r["d"])[:10] for r in db.execute(
+        "SELECT DISTINCT date(datetime(ts, '+5 hours', '30 minutes')) AS d FROM attempts WHERE user_id=?", (uid,))}
+    streak, cursor = 0, today_ist()
+    if cursor.isoformat() not in days:
+        cursor -= timedelta(days=1)
+    while cursor.isoformat() in days:
+        streak += 1
+        cursor -= timedelta(days=1)
+    return streak
+
+
+def _challenge_ids(db, user):
+    today = today_str()
+    row = db.execute(
+        "SELECT question_ids FROM daily_challenges WHERE user_id=? AND date=?",
+        (user["id"], today)).fetchone()
+    if row:
+        return json.loads(row["question_ids"])
+    exam_id = user.get("target_exam_id")
+    if exam_id and not db.execute(
+            "SELECT id FROM exams WHERE id=?", (exam_id,)).fetchone():
+        exam_id = None
+    sql = "SELECT id, difficulty FROM questions"
+    params = ()
+    if exam_id:
+        sql += " WHERE exam_id=?"
+        params = (exam_id,)
+    pool = db.execute(sql, params).fetchall()
+    rng = random.Random(f"pyqverse-{user['id']}-{today}")
+    by_diff = {1: [], 2: [], 3: []}
+    for r in pool:
+        by_diff[r["difficulty"]].append(r["id"])
+    picked = []
+    for diff, want in ((1, 3), (2, 4), (3, 3)):
+        ids = by_diff[diff][:]
+        rng.shuffle(ids)
+        picked.extend(ids[:want])
+    if len(picked) < 10:
+        rest = [r["id"] for r in pool if r["id"] not in picked]
+        rng.shuffle(rest)
+        picked.extend(rest[:10 - len(picked)])
+    rng.shuffle(picked)
+    db.execute(
+        "INSERT OR IGNORE INTO daily_challenges(user_id, date, question_ids) VALUES (?, ?, ?)",
+        (user["id"], today, json.dumps(picked)))
+    db.commit()
+    return picked
+
+
+@app.get("/api/daily")
+@login_required
+def daily():
+    db = get_db()
+    uid = g.user["id"]
+    goal = g.user.get("daily_goal") or 20
+    done = db.execute(
+        "SELECT COUNT(DISTINCT question_id) AS n FROM attempts WHERE user_id=? AND date(datetime(ts, '+5 hours', '30 minutes'))=?",
+        (uid, today_str())).fetchone()["n"]
+    ids = _challenge_ids(db, g.user)
+    questions = []
+    if ids:
+        rows = db.execute(
+            QUESTION_SELECT + " WHERE q.id IN (%s)" % ",".join("?" * len(ids)),
+            ids).fetchall()
+        by_id = {r["id"]: r for r in rows}
+        bookmarked = {r["question_id"] for r in db.execute(
+            "SELECT question_id FROM bookmarks WHERE user_id=?", (uid,))}
+        questions = [question_dict(by_id[i], bookmarked_ids=bookmarked)
+                     for i in ids if i in by_id]
+    attempted = {}
+    for r in db.execute(
+            """SELECT question_id, correct FROM attempts
+               WHERE user_id=? AND date(datetime(ts, '+5 hours', '30 minutes'))=? ORDER BY id""", (uid, today_str())):
+        # First attempt of the day counts - re-answering after seeing the
+        # solution must not inflate the challenge score.
+        attempted.setdefault(r["question_id"], bool(r["correct"]))
+    challenge_done = [i for i in ids if i in attempted]
+    return jsonify({
+        "date": today_str(), "goal": goal, "done_today": done,
+        "goal_met": done >= goal, "streak": _streak(db, uid),
+        "challenge": {
+            "questions": questions, "total": len(questions),
+            "attempted_ids": challenge_done,
+            "correct": sum(1 for i in challenge_done if attempted[i]),
+            "completed": len(challenge_done) >= len(questions) and bool(questions),
+        },
+    })
+
+
+@app.post("/api/goal")
+@login_required
+def set_goal():
+    data = request.get_json(force=True, silent=True) or {}
+    db = get_db()
+    if norm_lang(data.get("lang")):
+        db.execute("UPDATE users SET lang=? WHERE id=?",
+                   (norm_lang(data.get("lang")), g.user["id"]))
+        g.user["lang"] = norm_lang(data.get("lang"))
+        remember_lang(g.user["lang"])
+    if data.get("daily_goal") is not None:
+        try:
+            goal = int(data["daily_goal"])
+        except (TypeError, ValueError):
+            return jsonify({"error": msg("daily_goal_number")}), 400
+        goal = max(5, min(goal, 200))
+        db.execute("UPDATE users SET daily_goal=? WHERE id=?", (goal, g.user["id"]))
+    if data.get("target_exam_id") is not None:
+        exam_id = data["target_exam_id"] or None
+        if exam_id and not db.execute(
+                "SELECT id FROM exams WHERE id=?", (exam_id,)).fetchone():
+            return jsonify({"error": msg("unknown_exam")}), 400
+        db.execute("UPDATE users SET target_exam_id=? WHERE id=?",
+                   (exam_id, g.user["id"]))
+    db.commit()
+    user = dict(db.execute("SELECT * FROM users WHERE id=?", (g.user["id"],)).fetchone())
+    return jsonify({"user": public_user(user),
+                    "target_exam_id": user.get("target_exam_id")})
+
+
+# --------------------------------------------------------------------------
+# API: custom test builder
+# --------------------------------------------------------------------------
+@app.post("/api/custom-test")
+@login_required
+def custom_test():
+    data = request.get_json(force=True, silent=True) or {}
+    db = get_db()
+    exam_id = data.get("exam_id")
+    if not db.execute("SELECT id FROM exams WHERE id=?", (exam_id,)).fetchone():
+        return jsonify({"error": msg("unknown_exam")}), 400
+    plan = limits_for(g.user)
+    if over_limit(g.user, "custom_test", "custom_tests_per_day"):
+        return jsonify({"error": msg("plan_limit"),
+                        "detail": msg("custom_detail",
+                                      limit=limits_for(g.user)["custom_tests_per_day"]),
+                        "upgrade": True}), 403
+    try:
+        count = int(data.get("count") or 15)
+    except (TypeError, ValueError):
+        count = 15
+    count = max(1, min(count, plan["mock_max_questions"]))
+    try:
+        minutes = int(data.get("minutes") or 0)
+    except (TypeError, ValueError):
+        minutes = 0
+    minutes = max(0, min(minutes, 300))
+    clauses, params = ["q.exam_id=?"], [exam_id]
+    if data.get("subject_id"):
+        clauses.append("q.subject_id=?")
+        params.append(data["subject_id"])
+    topic_ids = [t for t in (data.get("topic_ids") or []) if str(t).isdigit()]
+    if topic_ids:
+        clauses.append("q.topic_id IN (%s)" % ",".join("?" * len(topic_ids)))
+        params.extend(int(t) for t in topic_ids)
+    diffs = data.get("difficulties") or (
+        [data["difficulty"]] if data.get("difficulty") else [])
+    diffs = [int(d) for d in diffs if str(d) in ("1", "2", "3")]
+    if diffs:
+        clauses.append("q.difficulty IN (%s)" % ",".join("?" * len(diffs)))
+        params.extend(diffs)
+    years = [int(y) for y in (data.get("years") or []) if str(y).isdigit()]
+    if years:
+        clauses.append("q.year IN (%s)" % ",".join("?" * len(years)))
+        params.extend(years)
+    with _LIMIT_LOCK:
+        if effective_plan(g.user) == "free" and usage_today(db, g.user["id"], "custom_test") >= 2:
+            return jsonify({"error": msg("plan_limit"),
+                            "detail": msg("free_custom_detail"),
+                            "upgrade": True}), 403
+        rows = db.execute(
+            QUESTION_SELECT + " WHERE " + " AND ".join(clauses) +
+            " ORDER BY RANDOM() LIMIT ?", params + [count]).fetchall()
+        if not rows:
+            return jsonify({"error": msg("no_questions_match"),
+                            "detail": msg("no_questions_match_detail")}), 400
+        bump_usage(db, g.user["id"], "custom_test")
+        total_seconds = minutes * 60 if minutes else len(rows) * 120
+        sid = start_test_session(db, g.user["id"], "custom",
+                                 [r["id"] for r in rows], total_seconds)
+        db.commit()
+    return jsonify({
+        "questions": [question_dict(r, include_answer=False) for r in rows],
+        "count": len(rows), "exam_id": exam_id,
+        "total_seconds": total_seconds, "kind": "custom", "session_id": sid,
+    })
+
+
+# --------------------------------------------------------------------------
+# API: notebooks (organised bookmarks)
+# --------------------------------------------------------------------------
+def _own_notebook(db, notebook_id, uid):
+    return db.execute(
+        "SELECT * FROM notebooks WHERE id=? AND user_id=?",
+        (notebook_id, uid)).fetchone()
+
+
+@app.get("/api/notebooks")
+@login_required
+def notebooks_list():
+    rows = get_db().execute(
+        """SELECT n.id, n.name, n.created_at, COUNT(nq.question_id) AS questions
+           FROM notebooks n LEFT JOIN notebook_questions nq ON nq.notebook_id = n.id
+           WHERE n.user_id=? GROUP BY n.id, n.name, n.created_at ORDER BY n.id DESC""",
+        (g.user["id"],)).fetchall()
+    return jsonify({"notebooks": [dict(r) for r in rows]})
+
+
+@app.post("/api/notebooks")
+@login_required
+def notebooks_create():
+    data = request.get_json(force=True, silent=True) or {}
+    name = (body_str(data, "name", 80) or "").strip()
+    if not name:
+        return jsonify({"error": msg("notebook_name_required")}), 400
+    db = get_db()
+    if db.postgres:
+        cur = db.execute("INSERT INTO notebooks(user_id, name) VALUES (?, ?) RETURNING id",
+                         (g.user["id"], name))
+        nb_id = cur.fetchone()["id"]
+    else:
+        cur = db.execute("INSERT INTO notebooks(user_id, name) VALUES (?, ?)",
+                         (g.user["id"], name))
+        nb_id = cur.lastrowid
+    db.commit()
+    return jsonify({"notebook": {"id": nb_id, "name": name,
+                                 "questions": 0}}), 201
+
+
+@app.patch("/api/notebooks/<int:notebook_id>")
+@login_required
+def notebooks_rename(notebook_id):
+    data = request.get_json(force=True, silent=True) or {}
+    name = (body_str(data, "name", 80) or "").strip()
+    if not name:
+        return jsonify({"error": msg("notebook_name_required")}), 400
+    db = get_db()
+    if not _own_notebook(db, notebook_id, g.user["id"]):
+        return jsonify({"error": msg("notebook_not_found")}), 404
+    db.execute("UPDATE notebooks SET name=? WHERE id=?", (name, notebook_id))
+    db.commit()
+    return jsonify({"notebook": {"id": notebook_id, "name": name}})
+
+
+@app.delete("/api/notebooks/<int:notebook_id>")
+@login_required
+def notebooks_delete(notebook_id):
+    db = get_db()
+    if not _own_notebook(db, notebook_id, g.user["id"]):
+        return jsonify({"error": msg("notebook_not_found")}), 404
+    db.execute("DELETE FROM notebook_questions WHERE notebook_id=?", (notebook_id,))
+    db.execute("DELETE FROM notebooks WHERE id=?", (notebook_id,))
+    db.commit()
+    return jsonify({"ok": True})
+
+
+@app.get("/api/notebooks/<int:notebook_id>")
+@login_required
+def notebook_detail(notebook_id):
+    db = get_db()
+    nb = _own_notebook(db, notebook_id, g.user["id"])
+    if not nb:
+        return jsonify({"error": msg("notebook_not_found")}), 404
+    rows = db.execute(
+        QUESTION_SELECT + """ JOIN notebook_questions nq ON nq.question_id = q.id
+           WHERE nq.notebook_id=? ORDER BY nq.added_at DESC, q.id DESC""",
+        (notebook_id,)).fetchall()
+    return jsonify({"notebook": {"id": nb["id"], "name": nb["name"]},
+                    # Gated: saved != attempted.
+                    "questions": [question_dict(r) for r in rows]})
+
+
+@app.post("/api/notebooks/<int:notebook_id>/questions")
+@login_required
+def notebook_add(notebook_id):
+    data = request.get_json(force=True, silent=True) or {}
+    db = get_db()
+    if not _own_notebook(db, notebook_id, g.user["id"]):
+        return jsonify({"error": msg("notebook_not_found")}), 404
+    if not db.execute("SELECT id FROM questions WHERE id=?",
+                      (data.get("question_id"),)).fetchone():
+        return jsonify({"error": msg("unknown_question")}), 400
+    db.execute(
+        "INSERT OR IGNORE INTO notebook_questions(notebook_id, question_id) VALUES (?, ?)",
+        (notebook_id, data["question_id"]))
+    # Saving to a notebook also bookmarks it, so it shows in Bookmarks too.
+    db.execute(
+        "INSERT OR IGNORE INTO bookmarks(user_id, question_id) VALUES (?, ?)",
+        (g.user["id"], data["question_id"]))
+    db.commit()
+    count = db.execute(
+        "SELECT COUNT(*) AS n FROM notebook_questions WHERE notebook_id=?",
+        (notebook_id,)).fetchone()["n"]
+    return jsonify({"ok": True, "notebook_id": notebook_id, "questions": count})
+
+
+@app.delete("/api/notebooks/<int:notebook_id>/questions/<int:question_id>")
+@login_required
+def notebook_remove(notebook_id, question_id):
+    db = get_db()
+    if not _own_notebook(db, notebook_id, g.user["id"]):
+        return jsonify({"error": msg("notebook_not_found")}), 404
+    db.execute(
+        "DELETE FROM notebook_questions WHERE notebook_id=? AND question_id=?",
+        (notebook_id, question_id))
+    db.commit()
+    return jsonify({"ok": True})
+
+
+# --------------------------------------------------------------------------
+# API: formula flashcards
+# --------------------------------------------------------------------------
+_FLASHCARDS = None
+
+
+def load_flashcards():
+    global _FLASHCARDS
+    if _FLASHCARDS is None:
+        _FLASHCARDS = _load_json_file(FLASHCARDS_PATH) + \
+            _load_json_file(FLASHCARDS_EXTRA_PATH)
+    return _FLASHCARDS
+
+
+def _preview_cards(cap):
+    """Fixed global free-preview deck (M7): round-robin across exams,
+    topic cards first. Filters apply INSIDE this set, so filtering can
+    never harvest beyond the cap."""
+    cards = load_flashcards()
+    if cap is None or len(cards) <= cap:
+        return list(cards)
+    by_exam = {}
+    for c in cards:
+        by_exam.setdefault(c["exam"], []).append(c)
+    for exam_cards in by_exam.values():
+        exam_cards.sort(key=lambda c: 0 if c.get("topic") else 1)
+    mixed = []
+    while len(mixed) < cap and any(by_exam.values()):
+        for exam_cards in by_exam.values():
+            if exam_cards and len(mixed) < cap:
+                mixed.append(exam_cards.pop(0))
+    return mixed
+
+
+def _preview_set(items, cap):
+    """Fixed global preview slice for notes (M7)."""
+    if cap is None:
+        return list(items)
+    return list(items[:cap])
+
+
+@app.get("/api/flashcards")
+def flashcards():
+    user = current_user()
+    cap = limits_for(user)["flashcards_shown"]
+    cards = _preview_cards(cap)
+    total_matching = len(load_flashcards())
+    exam = request.args.get("exam")
+    subject = request.args.get("subject")
+    topic = request.args.get("topic")
+    if exam:
+        cards = [c for c in cards if c["exam"] == exam]
+    if subject:
+        cards = [c for c in cards if c["subject"] == subject]
+    if topic:
+        cards = [c for c in cards if c.get("topic") == topic]
+    known = {}
+    if user:
+        known = {r["card_id"]: bool(r["known"]) for r in get_db().execute(
+            "SELECT card_id, known FROM flashcard_reviews WHERE user_id=?",
+            (user["id"],))}
+    out = [dict(c, known=known.get(c["id"])) for c in cards]
+    subjects = sorted({(c["exam"], c["subject"]) for c in load_flashcards()})
+    decks = {}
+    for c in load_flashcards():
+        key = (c["exam"], c["subject"], c.get("topic") or c["subject"])
+        decks[key] = decks.get(key, 0) + 1
+    return jsonify({"cards": out, "count": len(out),
+                    "total": len(load_flashcards()),
+                    "matching": total_matching,
+                    "capped": cap is not None and total_matching > cap,
+                    "subjects": [{"exam": e, "subject": s} for e, s in subjects],
+                    "decks": [{"exam": e, "subject": s, "topic": t, "cards": n}
+                              for (e, s, t), n in sorted(decks.items())]})
+
+
+@app.post("/api/flashcards/review")
+@login_required
+def flashcard_review():
+    data = request.get_json(force=True, silent=True) or {}
+    card_id = data.get("card_id")
+    if card_id not in {c["id"] for c in load_flashcards()}:
+        return jsonify({"error": msg("unknown_card")}), 400
+    db = get_db()
+    db.execute(
+        """INSERT INTO flashcard_reviews(user_id, card_id, known) VALUES (?, ?, ?)
+           ON CONFLICT(user_id, card_id) DO UPDATE SET known=excluded.known""",
+        (g.user["id"], card_id, 1 if data.get("known") is True else 0))
+    db.commit()
+    return jsonify({"ok": True, "card_id": card_id,
+                    "known": data.get("known") is True})
+
+
+
+# --------------------------------------------------------------------------
+# API: short notes, previous-year paper mode, topic weightage, planner
+# --------------------------------------------------------------------------
+@app.get("/api/notes")
+def notes():
+    user = current_user()
+    cap = limits_for(user)["notes_shown"]
+    items = _preview_set(load_notes(), cap)
+    exam = request.args.get("exam")
+    subject = request.args.get("subject")
+    q = (request.args.get("q") or "").strip().lower()
+    if exam:
+        items = [n for n in items if n["exam"] == exam]
+    if subject:
+        items = [n for n in items if n["subject"] == subject]
+    if q:
+        items = [n for n in items if q in " ".join(
+            [n.get("title", ""), n.get("topic", ""), n.get("subject", "")]
+            + n.get("points", [])).lower()]
+    exams = sorted({n["exam"] for n in load_notes()})
+    matching = len(load_notes())
+    if cap is not None:
+        matching = len(load_notes())
+    return jsonify({"notes": items, "count": len(items),
+                    "total": len(load_notes()), "matching": matching,
+                    "capped": cap is not None and matching > cap,
+                    "exams": exams})
+
+
+@app.get("/api/papers")
+def papers():
+    db = get_db()
+    exam_id = request.args.get("exam_id", type=int)
+    sql = """SELECT e.id AS exam_id, e.code AS exam, q.year AS year,
+                    COUNT(*) AS n
+             FROM questions q JOIN exams e ON e.id = q.exam_id
+             WHERE q.year IS NOT NULL"""
+    args = []
+    if exam_id:
+        sql += " AND q.exam_id=?"
+        args.append(exam_id)
+    sql += " GROUP BY e.id, e.code, q.year ORDER BY e.code, q.year DESC"
+    rows = db.execute(sql, args).fetchall()
+    return jsonify({"papers": [dict(r) for r in rows]})
+
+
+@app.post("/api/papers/start")
+@login_required
+def paper_start():
+    data = request.get_json(force=True, silent=True) or {}
+    db = get_db()
+    exam_id, year = data.get("exam_id"), data.get("year")
+    if not db.execute("SELECT id FROM exams WHERE id=?", (exam_id,)).fetchone():
+        return jsonify({"error": msg("unknown_exam")}), 400
+    with _LIMIT_LOCK:
+        if over_limit(g.user, "mock", "mocks_per_day"):
+            return jsonify({"error": msg("plan_limit"), "upgrade": True,
+                            "detail": msg("daily_test_detail")}), 403
+        rows = db.execute(
+            QUESTION_SELECT + " WHERE q.exam_id=? AND q.year=? ORDER BY q.id",
+            (exam_id, year)).fetchall()
+        if not rows:
+            return jsonify({"error": msg("no_questions_paper")}), 404
+        full_total = len(rows)
+        truncated = False
+        if not limits_for(g.user)["full_paper"]:
+            cap = limits_for(g.user)["mock_max_questions"]
+            if full_total > cap:
+                rows, truncated = rows[:cap], True
+        bump_usage(db, g.user["id"], "mock")
+        sid = start_test_session(db, g.user["id"], "paper",
+                                 [r["id"] for r in rows], len(rows) * 120)
+        db.commit()
+    return jsonify({
+        "questions": [question_dict(r, include_answer=False) for r in rows],
+        "count": len(rows), "full_total": full_total, "truncated": truncated,
+        "exam_id": exam_id, "year": year,
+        "seconds_per_question": 120, "session_id": sid})
+
+
+@app.get("/api/weightage")
+def weightage():
+    db = get_db()
+    exam_id = request.args.get("exam_id", type=int)
+    if not exam_id:
+        return jsonify({"error": msg("exam_id_required")}), 400
+    rows = db.execute(
+        """SELECT s.name AS subject, t.name AS topic, q.year AS year,
+                  COUNT(*) AS n
+           FROM questions q JOIN subjects s ON s.id = q.subject_id
+           JOIN topics t ON t.id = q.topic_id
+           WHERE q.exam_id=? GROUP BY s.name, t.name, q.year""",
+        (exam_id,)).fetchall()
+    topics = {}
+    years = set()
+    for r in rows:
+        key = (r["subject"], r["topic"])
+        t = topics.setdefault(key, {"subject": r["subject"],
+                                    "topic": r["topic"], "total": 0,
+                                    "by_year": {}})
+        t["total"] += r["n"]
+        if r["year"]:
+            years.add(r["year"])
+            t["by_year"][str(r["year"])] = r["n"]
+    out = sorted(topics.values(), key=lambda t: -t["total"])
+    total = sum(t["total"] for t in out)
+    for t in out:
+        t["share_pct"] = round(100.0 * t["total"] / total, 2) if total else 0
+    return jsonify({"topics": out, "years": sorted(years), "total": total})
+
+
+@app.get("/api/planner")
+@login_required
+def planner_list():
+    rows = get_db().execute(
+        "SELECT id, title, date, done FROM study_tasks WHERE user_id=?"
+        " ORDER BY date, id", (g.user["id"],)).fetchall()
+    return jsonify({"tasks": [dict(r, done=bool(r["done"])) for r in rows]})
+
+
+@app.post("/api/planner")
+@login_required
+def planner_add():
+    data = request.get_json(force=True, silent=True) or {}
+    title = (body_str(data, "title", 160) or "").strip()
+    date_s = (body_str(data, "date", 10) or "").strip()
+    try:
+        datetime.strptime(date_s, "%Y-%m-%d")
+        valid_date = True
+    except ValueError:
+        valid_date = False
+    if not title or not valid_date:
+        return jsonify({"error": msg("task_title_date")}), 400
+    cap = limits_for(g.user)["planner_tasks"]
+    db = get_db()
+    # Check + insert under one lock so parallel adds cannot exceed cap.
+    _planner_lock_acquired = _LIMIT_LOCK.acquire()
+    try:
+        return _planner_add_locked(db, title, date_s, cap)
+    finally:
+        if _planner_lock_acquired:
+            _LIMIT_LOCK.release()
+
+
+def _planner_add_locked(db, title, date_s, cap):
+    if cap is not None:
+        n = db.execute(
+            "SELECT COUNT(*) AS n FROM study_tasks WHERE user_id=?",
+            (g.user["id"],)).fetchone()["n"]
+        if n >= cap:
+            return jsonify({"error": msg("plan_limit"),
+                            "detail": msg("planner_detail", limit=cap),
+                            "upgrade": True}), 403
+    if db.postgres:
+        cur = db.execute(
+            "INSERT INTO study_tasks(user_id, title, date) VALUES (?, ?, ?) RETURNING id",
+            (g.user["id"], title, date_s))
+        new_id = cur.fetchone()["id"]
+    else:
+        cur = db.execute(
+            "INSERT INTO study_tasks(user_id, title, date) VALUES (?, ?, ?)",
+            (g.user["id"], title, date_s))
+        new_id = cur.lastrowid
+    db.commit()
+    return jsonify({"ok": True, "id": new_id})
+
+
+@app.post("/api/planner/<int:task_id>/toggle")
+@login_required
+def planner_toggle(task_id):
+    db = get_db()
+    row = db.execute("SELECT done FROM study_tasks WHERE id=? AND user_id=?",
+                     (task_id, g.user["id"])).fetchone()
+    if not row:
+        return jsonify({"error": msg("unknown_task")}), 404
+    db.execute("UPDATE study_tasks SET done=? WHERE id=?",
+               (0 if row["done"] else 1, task_id))
+    db.commit()
+    return jsonify({"ok": True, "done": not bool(row["done"])})
+
+
+@app.delete("/api/planner/<int:task_id>")
+@login_required
+def planner_delete(task_id):
+    db = get_db()
+    if not db.execute("SELECT id FROM study_tasks WHERE id=? AND user_id=?",
+                      (task_id, g.user["id"])).fetchone():
+        return jsonify({"error": msg("unknown_task")}), 404
+    db.execute("DELETE FROM study_tasks WHERE id=? AND user_id=?",
+               (task_id, g.user["id"]))
+    db.commit()
+    return jsonify({"ok": True})
+
+
+# --------------------------------------------------------------------------
+# API: score analysis (overall)
+# --------------------------------------------------------------------------
+@app.get("/api/analysis")
+@login_required
+def analysis():
+    db = get_db()
+    uid = g.user["id"]
+    by_subject = db.execute(
+        """SELECT s.name AS subject, e.code AS exam, COUNT(*) AS n, SUM(a.correct) AS c
+           FROM attempts a JOIN questions q ON q.id = a.question_id
+           JOIN subjects s ON s.id = q.subject_id JOIN exams e ON e.id = q.exam_id
+           WHERE a.user_id=? GROUP BY s.id, s.name, e.code ORDER BY n DESC""",
+        (uid,)).fetchall()
+    by_chapter = db.execute(
+        """SELECT t.id AS topic_id, t.name AS chapter, s.name AS subject,
+                  e.code AS exam, COUNT(*) AS n, SUM(a.correct) AS c
+           FROM attempts a JOIN questions q ON q.id = a.question_id
+           JOIN topics t ON t.id = q.topic_id
+           JOIN subjects s ON s.id = q.subject_id JOIN exams e ON e.id = q.exam_id
+           WHERE a.user_id=? GROUP BY t.id, t.name, s.name, e.code
+           HAVING COUNT(*) >= 3 ORDER BY (SUM(a.correct) * 1.0 / COUNT(*)) ASC, n DESC
+           LIMIT 8""", (uid,)).fetchall()
+    tests = db.execute(
+        """SELECT id, kind, title, score, total, seconds_taken, created_at
+           FROM test_results WHERE user_id=? ORDER BY id DESC LIMIT 10""",
+        (uid,)).fetchall()
+    trend = []
+    for back in range(13, -1, -1):
+        day = today_ist() - timedelta(days=back)
+        row = db.execute(
+            """SELECT COUNT(*) AS n, COALESCE(SUM(correct),0) AS c FROM attempts
+               WHERE user_id=? AND date(datetime(ts, '+5 hours', '30 minutes'))=?""", (uid, day.isoformat())).fetchone()
+        trend.append({"date": day.isoformat(), "attempts": row["n"],
+                      "correct": row["c"],
+                      "accuracy": round(100.0 * row["c"] / row["n"], 1)
+                      if row["n"] else None})
+    timing = db.execute(
+        """SELECT AVG(seconds) AS avg_s FROM test_result_items i
+           JOIN test_results r ON r.id = i.result_id
+           WHERE r.user_id=? AND i.seconds IS NOT NULL""", (uid,)).fetchone()
+
+    def acc(r):
+        return round(100.0 * r["c"] / r["n"], 1) if r["n"] else None
+
+    full = limits_for(g.user)["full_analysis"]
+    return jsonify({
+        "analysis_level": "full" if full else "basic",
+        "by_subject": [{"subject": r["subject"], "exam": r["exam"],
+                        "attempts": r["n"], "correct": r["c"], "accuracy": acc(r)}
+                       for r in by_subject],
+        "weak_chapters": ([{"topic_id": r["topic_id"], "chapter": r["chapter"],
+                           "subject": r["subject"], "exam": r["exam"],
+                           "attempts": r["n"], "correct": r["c"],
+                           "accuracy": acc(r)} for r in by_chapter] if full else []),
+        "recent_tests": [dict(r) for r in tests],
+        "trend_14d": trend,
+        "avg_seconds_per_question": (round(float(timing["avg_s"]), 1)
+                                     if full and timing and timing["avg_s"] is not None
+                                     else None),
+    })
+
+
+# --------------------------------------------------------------------------
+# API: Google Sign-In + forgot/reset password
+# --------------------------------------------------------------------------
+@app.get("/api/auth/config")
+def auth_config():
+    return jsonify({
+        "google_enabled": bool(GOOGLE_LOGIN_ENABLED and GOOGLE_CLIENT_ID),
+        "google_client_id": (GOOGLE_CLIENT_ID or None)
+                            if GOOGLE_LOGIN_ENABLED else None,
+        "email_enabled": bool(os.environ.get("SMTP_HOST", "").strip()),
+    })
+
+
+def _verify_google_id_token(credential):
+    """Verify a Google ID token via Google's tokeninfo endpoint."""
+    url = "https://oauth2.googleapis.com/tokeninfo?" + urllib.parse.urlencode(
+        {"id_token": credential})
+    try:
+        with urllib.request.urlopen(url, timeout=10) as resp:
+            info = json.loads(resp.read().decode())
+    except Exception:
+        return None
+    if info.get("aud") != GOOGLE_CLIENT_ID:
+        return None
+    if info.get("iss") not in ("accounts.google.com", "https://accounts.google.com"):
+        return None
+    try:
+        if int(info.get("exp", 0)) < int(time.time()):
+            return None
+    except (TypeError, ValueError):
+        return None
+    if str(info.get("email_verified")).lower() != "true" or not info.get("email"):
+        return None
+    return info
+
+
+@app.post("/api/auth/google")
+def google_login():
+    if rate_limited(f"google:{client_ip()}", 20):
+        return too_many()
+    if not GOOGLE_LOGIN_ENABLED:
+        return jsonify({
+            "error": msg("google_off"),
+            "detail": msg("google_off_detail"),
+        }), 503
+    if not GOOGLE_CLIENT_ID:
+        return jsonify({
+            "error": msg("google_not_configured"),
+            "detail": msg("google_not_configured_detail"),
+        }), 503
+    data = request.get_json(force=True, silent=True) or {}
+    credential = data.get("credential") or ""
+    if not credential:
+        return jsonify({"error": msg("google_credential_missing")}), 400
+    info = _verify_google_id_token(credential)
+    if not info:
+        return jsonify({"error": msg("google_credential_invalid")}), 401
+    db = get_db()
+    email = info["email"].strip().lower()
+    sub = info.get("sub")
+    row = None
+    if sub:
+        row = db.execute("SELECT * FROM users WHERE google_sub=?", (sub,)).fetchone()
+    if not row:
+        row = db.execute("SELECT * FROM users WHERE email=?", (email,)).fetchone()
+    if row:
+        if _strong_lang(data):
+            db.execute(
+                "UPDATE users SET google_sub=?, name=COALESCE(name, ?), "
+                "lang=? WHERE id=?",
+                (sub, info.get("name"), _strong_lang(data), row["id"]))
+        else:
+            db.execute(
+                "UPDATE users SET google_sub=?, name=COALESCE(name, ?) "
+                "WHERE id=?",
+                (sub, info.get("name"), row["id"]))
+    else:
+        db.execute(
+            "INSERT INTO users(email, passhash, name, google_sub, lang) "
+            "VALUES (?, ?, ?, ?, ?)",
+            (email, "", info.get("name"), sub, resolve_lang(data)))
+    db.commit()
+    user = dict(db.execute("SELECT * FROM users WHERE email=?", (email,)).fetchone())
+    return jsonify({"token": make_token(user["id"], user.get("token_version") or 0), "user": public_user(user)})
+
+
+def _send_reset_email(email, link, lang="en"):
+    """Password-reset email: From name PYQVerse, plain text + simple
+    HTML, English unless lang is 'hi'."""
+    if norm_lang(lang) == "hi":
+        subject = "अपना PYQVerse पासवर्ड रीसेट करें"
+        text = ("इस PYQVerse खाते के लिए पासवर्ड रीसेट करने का अनुरोध "
+                "किया गया था।\n\n"
+                "नया पासवर्ड सेट करने के लिए 1 घंटे के भीतर यह लिंक "
+                f"खोलें:\n{link}\n\n"
+                "यदि यह आपने नहीं किया था, तो इस ईमेल को अनदेखा करें — "
+                "आपका पासवर्ड अपरिवर्तित रहेगा।\n\n"
+                "PYQVerse")
+        html = ("<p>इस PYQVerse खाते के लिए पासवर्ड रीसेट करने का "
+                "अनुरोध किया गया था।</p>"
+                "<p>नया पासवर्ड सेट करने के लिए 1 घंटे के भीतर यह लिंक "
+                f'खोलें:<br><a href="{html_escape(link)}">'
+                f"{html_escape(link)}</a></p>"
+                "<p>यदि यह आपने नहीं किया था, तो इस ईमेल को अनदेखा "
+                "करें — आपका पासवर्ड अपरिवर्तित रहेगा।</p>"
+                "<p>PYQVerse</p>")
+    else:
+        subject = "Reset your PYQVerse password"
+        text = ("Someone asked to reset the password for this PYQVerse "
+                "account.\n\n"
+                "Open this link within 1 hour to set a new password:\n"
+                f"{link}\n\n"
+                "If this wasn't you, ignore this email \u2014 your "
+                "password stays unchanged.\n\n"
+                "PYQVerse")
+        html = ("<p>Someone asked to reset the password for this "
+                "PYQVerse account.</p>"
+                "<p>Open this link within 1 hour to set a new "
+                f'password:<br><a href="{html_escape(link)}">'
+                f"{html_escape(link)}</a></p>"
+                "<p>If this wasn't you, ignore this email \u2014 your "
+                "password stays unchanged.</p>"
+                "<p>PYQVerse</p>")
+    return _send_email(email, subject, text, html)
+
+
+@app.post("/api/forgot-password")
+def forgot_password():
+    if rate_limited(f"forgot:{client_ip()}", 5):
+        return too_many()
+    data = request.get_json(force=True, silent=True) or {}
+    email = (body_str(data, "email", 200) or "").strip().lower()
+    if email and rate_limited(f"forgot-email:{email}", 3, 3600):
+        return too_many()
+    if not APP_BASE_URL and not DEV_UNLOCK:
+        # H2: never build a reset link from the Host header. Without a
+        # configured base URL the endpoint is unavailable for everyone
+        # (same answer whether or not the account exists).
+        return jsonify({"error": msg("email_service_unavailable")}), 503
+    db = get_db()
+    row = db.execute("SELECT * FROM users WHERE email=?", (email,)).fetchone()
+    # Requested language wins; otherwise the stored user language.
+    lang = remember_lang(resolve_lang(
+        data, user=dict(row) if row else None))
+    # Always answer the same way so the endpoint can't enumerate accounts.
+    resp = {"ok": True, "detail": msg("reset_detail_sent", lang)}
+    if row:
+        token = secrets.token_urlsafe(32)
+        token_hash = hashlib.sha256(token.encode()).hexdigest()
+        expires = (datetime.now(timezone.utc) + timedelta(hours=1)).isoformat()
+        # Only the newest reset link is valid (L4).
+        db.execute("UPDATE password_resets SET used=1 WHERE user_id=?",
+                   (row["id"],))
+        db.execute(
+            "INSERT INTO password_resets(user_id, token_hash, expires_at) VALUES (?, ?, ?)",
+            (row["id"], token_hash, expires))
+        db.commit()
+        base = APP_BASE_URL or request.host_url.rstrip("/")
+        link = f"{base}/#/reset?token={token}"
+        sent = False
+        if DEV_UNLOCK and not _smtp_configured():
+            sent = False
+        else:
+            # Async send (M2): response timing must not reveal whether
+            # the account exists; detail is identical either way.
+            threading.Thread(
+                target=lambda: _send_reset_email(email, link, lang),
+                daemon=True).start()
+            sent = True
+        if not sent and DEV_UNLOCK:
+            # Local development only: no SMTP configured, hand the link back
+            # so the flow can be tested end to end. Never in production.
+            resp["dev_reset_link"] = link
+            resp["detail"] = msg("reset_dev_detail", lang)
+    return jsonify(resp)
+
+
+@app.post("/api/reset-password")
+def reset_password():
+    if rate_limited(f"reset:{client_ip()}", 10):
+        return too_many()
+    data = request.get_json(force=True, silent=True) or {}
+    token = body_str(data, "token", 500) or ""
+    password = data.get("password")
+    if not valid_new_password(password):
+        return jsonify({"error": msg("password_weak")}), 400
+    db = get_db()
+    token_hash = hashlib.sha256(token.encode()).hexdigest()
+    row = db.execute(
+        "SELECT * FROM password_resets WHERE token_hash=? AND used=0",
+        (token_hash,)).fetchone()
+    if row:
+        owner = db.execute("SELECT lang FROM users WHERE id=?",
+                           (row["user_id"],)).fetchone()
+        remember_lang(resolve_lang(
+            data, fallback=owner.get("lang") if owner else None))
+    if not row:
+        return jsonify({"error": msg("reset_link_invalid")}), 400
+    try:
+        expires = datetime.fromisoformat(str(row["expires_at"]))
+        if expires.tzinfo is None:
+            expires = expires.replace(tzinfo=timezone.utc)
+    except ValueError:
+        expires = None
+    if not expires or expires < datetime.now(timezone.utc):
+        return jsonify({"error": msg("reset_link_expired")}), 400
+    db.execute(
+        "UPDATE users SET passhash=?, email_verified=1, "
+        "token_version=COALESCE(token_version,0)+1"
+        " WHERE id=?", (hash_password(password), row["user_id"]))
+    # Every outstanding reset link dies with this one.
+    db.execute("UPDATE password_resets SET used=1 WHERE user_id=?",
+               (row["user_id"],))
+    db.commit()
+    # No token here: after a reset the user logs in normally
+    # (email + new password, direct).
+    return jsonify({"ok": True,
+                    "detail": msg("password_changed_detail")})
 
 
 # --------------------------------------------------------------------------
@@ -939,14 +4529,76 @@ def static_files(name):
     return send_from_directory(os.path.join(BASE_DIR, "static"), name)
 
 
+# PWA files must live at root scope: the service worker controls "/"
+# only when served from "/", and browsers expect the manifest MIME type.
+@app.get("/sw.js")
+def service_worker():
+    resp = send_from_directory(os.path.join(BASE_DIR, "static"), "sw.js",
+                               mimetype="application/javascript")
+    resp.headers["Service-Worker-Allowed"] = "/"
+    resp.headers["Cache-Control"] = "no-cache"
+    return resp
+
+
+@app.get("/manifest.webmanifest")
+def web_manifest():
+    resp = send_from_directory(os.path.join(BASE_DIR, "static"),
+                               "manifest.webmanifest",
+                               mimetype="application/manifest+json")
+    resp.headers["Cache-Control"] = "no-cache"
+    return resp
+
+
+@app.get("/offline.html")
+def offline_page():
+    return send_from_directory(os.path.join(BASE_DIR, "static"), "offline.html")
+
+
+_ICON_SIZES = {"icon-192.png": 192, "icon-512.png": 512,
+               "maskable-512.png": 512, "apple-touch-icon.png": 180}
+_icon_cache = {}
+
+@app.get("/static/icons/<name>")
+def pwa_icon(name):
+    # Icons are generated at runtime (Pillow) so the repo stays text-only.
+    size = _ICON_SIZES.get(name)
+    if not size:
+        return jsonify({"error": msg("not_found")}), 404
+    if name not in _icon_cache:
+        import io
+        from PIL import Image, ImageDraw, ImageFont
+        img = Image.new("RGB", (size, size), "#0b7a5c")
+        d = ImageDraw.Draw(img)
+        try:
+            font = ImageFont.load_default(size=int(size * 0.58))
+        except TypeError:
+            font = ImageFont.load_default()
+        d.text((size / 2, size / 2), "P", font=font, fill="#ffffff",
+               anchor="mm")
+        r = max(6, size // 16)
+        cx, cy = int(size * 0.72), int(size * 0.72)
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill="#f2b33d")
+        buf = io.BytesIO()
+        img.save(buf, "PNG")
+        _icon_cache[name] = buf.getvalue()
+    from flask import Response
+    resp = Response(_icon_cache[name], mimetype="image/png")
+    resp.headers["Cache-Control"] = "public, max-age=86400"
+    return resp
+
+@app.get("/privacy")
+def privacy_page():
+    return send_from_directory(os.path.join(BASE_DIR, "static"), "privacy.html")
+
+
 @app.errorhandler(404)
 def not_found(_err):
-    if request.path.startswith("/api/"):
-        return jsonify({"error": "not found"}), 404
+    if request.path.startswith("/api/") or "." in request.path.rsplit("/", 1)[-1]:
+        return jsonify({"error": msg("not_found")}), 404
     return send_from_directory(os.path.join(BASE_DIR, "static"), "index.html")
 
 
 init_db()
 
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=PORT)
+    app.run(host=os.environ.get("HOST", "127.0.0.1"), port=PORT)
