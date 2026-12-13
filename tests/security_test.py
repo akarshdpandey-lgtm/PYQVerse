@@ -175,7 +175,7 @@ def main():
         for exam in ("GATE-EC", "GATE-CS", "JEE", "NEET"):
             _, nt, _ = srv.call("GET", f"/api/notes?exam={exam}", token=tok)
             seen_n.update(n["title"] for n in nt["notes"])
-        check("M7 notes harvest <= free cap 15", len(seen_n) <= 15, str(len(seen_n)))
+        check("notes free for all subjects (founder decision)", len(seen_n) > 15, str(len(seen_n)))
 
         # M8 mistakes analysis basic for free
         code, an, _ = srv.call("GET", "/api/mistakes/analysis", token=tok)

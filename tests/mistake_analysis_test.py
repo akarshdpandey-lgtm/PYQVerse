@@ -109,7 +109,14 @@ class Server:
 
 
 def main():
-    items = json.load(open(os.path.join(ROOT, "seed", "questions.json")))
+    # The app seeds from seed/parts/*.json (load_seed_items); the merged
+    # questions.json has independently shuffled option order, so its
+    # answer indexes do not match the served questions.
+    items = []
+    parts_dir = os.path.join(ROOT, "seed", "parts")
+    for name in sorted(os.listdir(parts_dir)):
+        if name.endswith(".json"):
+            items.extend(json.load(open(os.path.join(parts_dir, name))))
     answers = {(it["exam"], it["question"]): it["answer"] for it in items}
     srv = Server(5093)
     try:
