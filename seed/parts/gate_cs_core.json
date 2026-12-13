@@ -15,7 +15,15 @@
   "subject": "Digital Logic",
   "topic": "Boolean Algebra and Minimization",
   "type": "MCQ",
-  "year": 2014
+  "year": 2014,
+  "question_hi": "Boolean function F(P, Q, R, S) = PQ + P'QR + P'QRS का न्यूनतम sum-of-products रूप है",
+  "options_hi": [
+   "PQ + P'QR",
+   "PQ + P'QS",
+   "P'QR + QS",
+   "PQ + QR + S"
+  ],
+  "solution_hi": "पद P'QRS, P'QR द्वारा अवशोषित हो जाता है, क्योंकि P'QR + P'QRS = P'QR(1 + S) = P'QR। शेष दो पदों PQ और P'QR में कोई ऐसा उभयनिष्ठ गुणनखंड नहीं है जिससे और सरलीकरण हो सके, अतः न्यूनतम रूप PQ + P'QR है।"
  },
  {
   "answer": 1,
@@ -33,7 +41,15 @@
   "subject": "Digital Logic",
   "topic": "Boolean Algebra and Minimization",
   "type": "MCQ",
-  "year": 2016
+  "year": 2016,
+  "question_hi": "एक Boolean function F(A, B, C, D) minterms m(0, 2, 5, 7, 8, 10, 13, 15) के योग द्वारा दिया गया है। इसका न्यूनतम sum-of-products व्यंजक है",
+  "options_hi": [
+   "AB + CD",
+   "BD + B'D'",
+   "AD + A'D'",
+   "AC + B'D"
+  ],
+  "solution_hi": "सूचीबद्ध प्रत्येक minterm में B और D का मान समान है: minterms 0, 2, 8, 10 के लिए दोनों 0 हैं और minterms 5, 7, 13, 15 के लिए दोनों 1 हैं, A और C से स्वतंत्र रूप से। अतः K-map पर आठ minterms चार-चार के दो समूह बनाते हैं, जिससे F = BD + B'D' प्राप्त होता है, जो B और D का XNOR है।"
  },
  {
   "answer": 1,
@@ -51,7 +67,15 @@
   "subject": "Digital Logic",
   "topic": "Boolean Algebra and Minimization",
   "type": "MCQ",
-  "year": 2015
+  "year": 2015,
+  "question_hi": "Boolean function F = AB + C'D का complement है",
+  "options_hi": [
+   "A'B' + CD",
+   "(A' + B')(C + D')",
+   "(A + B)(C' + D)",
+   "A'B' + CD'"
+  ],
+  "solution_hi": "De Morgan के नियम से, (AB + C'D)' = (AB)' (C'D)' = (A' + B')(C + D')। योग, complement किए गए पदों के गुणनफल में बदल जाता है, और प्रत्येक गुणनफल complement किए गए literals के योग में बदल जाता है।"
  },
  {
   "answer": 19.2,
@@ -64,7 +88,10 @@
   "subject": "Digital Logic",
   "topic": "Combinational and Sequential Circuits",
   "type": "NAT",
-  "year": 2015
+  "year": 2015,
+  "question_hi": "एक half adder एक XOR gate और एक AND gate से बनाया गया है। एक full adder दो half adders और एक OR gate से बनाया गया है। XOR gate का propagation delay AND या OR gate के propagation delay का दोगुना है, और AND या OR gate का propagation delay 1.2 microseconds है। चार full adders का उपयोग करके एक 4-bit ripple-carry binary adder बनाया गया है। इस 4-bit binary adder का कुल propagation time, microseconds में, है",
+  "options_hi": [],
+  "solution_hi": "XOR delay 2 x 1.2 = 2.4 microseconds है। एक full adder का carry path एक XOR, एक AND और एक OR gate से होकर जाता है, जिसमें 2.4 + 1.2 + 1.2 = 4.8 microseconds लगते हैं। Ripple-carry adder में carry को सभी 4 stages से होकर गुजरना होता है, अतः कुल समय 4 x 4.8 = 19.2 microseconds है।"
  },
  {
   "answer": 1,
@@ -82,7 +109,15 @@
   "subject": "Digital Logic",
   "topic": "Combinational and Sequential Circuits",
   "type": "MCQ",
-  "year": 2017
+  "year": 2017,
+  "question_hi": "255 तक गिनने वाले binary counter, अर्थात MOD-256 counter, को बनाने के लिए आवश्यक flip-flops की न्यूनतम संख्या है",
+  "options_hi": [
+   "7",
+   "8",
+   "16",
+   "256"
+  ],
+  "solution_hi": "n flip-flops से बने counter में अधिकतम 2^n भिन्न states होती हैं। 256 states के लिए हमें 2^n >= 256 चाहिए, अतः n = 8 flip-flops आवश्यक और पर्याप्त हैं।"
  },
  {
   "answer": 0,
@@ -100,7 +135,15 @@
   "subject": "Digital Logic",
   "topic": "Combinational and Sequential Circuits",
   "type": "MCQ",
-  "year": 2018
+  "year": 2018,
+  "question_hi": "एक 8-to-1 multiplexer में select lines A, B और C हैं, जिनमें A सबसे महत्वपूर्ण bit है। इसके data inputs I0 से I7 क्रमशः 0, 1, 1, 0, 1, 0, 0, 1 पर set हैं, जो minterms 0 से 7 के संगत हैं। Multiplexer का output है",
+  "options_hi": [
+   "A XOR B XOR C, odd-parity function",
+   "ABC + A'B'C'",
+   "A + B + C",
+   "A'B'C' + ABC'"
+  ],
+  "solution_hi": "Data input ठीक minterms 1, 2, 4 और 7 के लिए 1 है, अतः output minterms m(1, 2, 4, 7) का योग है। ये ठीक वे input संयोजन हैं जिनमें 1 की संख्या विषम है, जो function A XOR B XOR C है।"
  },
  {
   "answer": 0,
@@ -118,7 +161,15 @@
   "subject": "Digital Logic",
   "topic": "Number Systems and Codes",
   "type": "MCQ",
-  "year": 2017
+  "year": 2017,
+  "question_hi": "16-bit unsigned integer X के मान का hexadecimal number system में निरूपण BCA9 है। X के मान का octal number system में निरूपण है",
+  "options_hi": [
+   "136251",
+   "136521",
+   "571247",
+   "154251"
+  ],
+  "solution_hi": "BCA9 binary में 1011 1100 1010 1001 है। इन bits को दाईं ओर से तीन-तीन के समूहों में बाँटने पर 1 011 110 010 101 001 मिलता है, अर्थात octal अंक 1, 3, 6, 2, 5, 1। अतः X octal में 136251 है।"
  },
  {
   "answer": 0,
@@ -136,7 +187,15 @@
   "subject": "Digital Logic",
   "topic": "Number Systems and Codes",
   "type": "MCQ",
-  "year": 2014
+  "year": 2014,
+  "question_hi": "n-bit 2's complement number system द्वारा निरूपित किए जा सकने वाले integers की range है",
+  "options_hi": [
+   "-2^(n-1) से 2^(n-1) - 1",
+   "-2^(n-1) - 1 से 2^(n-1)",
+   "0 से 2^n - 1",
+   "-2^n से 2^n - 1"
+  ],
+  "solution_hi": "n-bit 2's complement में, सबसे ऋणात्मक मान 100...0 है, जो -2^(n-1) के बराबर है, और सबसे धनात्मक मान 011...1 है, जो 2^(n-1) - 1 के बराबर है। Range असममित है क्योंकि एक अतिरिक्त ऋणात्मक मान होता है।"
  },
  {
   "answer": 0,
@@ -154,7 +213,15 @@
   "subject": "Theory of Computation",
   "topic": "Regular Languages and Finite Automata",
   "type": "MCQ",
-  "year": 2019
+  "year": 2019,
+  "question_hi": "वर्णमाला {0, 1} पर निम्नलिखित में से कौन-सी language regular expression (0+1)*0(0+1)*0(0+1)* द्वारा वर्णित है?",
+  "options_hi": [
+   "सभी strings का समुच्चय जिनमें कम से कम दो 0 हैं",
+   "सभी strings का समुच्चय जिनमें ठीक दो 0 हैं",
+   "सभी strings का समुच्चय जिनमें अधिकतम दो 0 हैं",
+   "सभी strings का समुच्चय जिनमें कम से कम दो 1 हैं"
+  ],
+  "solution_hi": "यह expression 0 की दो विशिष्ट उपस्थितियों को बाध्य करता है, जिनके पहले, बीच में और बाद में स्वेच्छ strings ((0+1)* भाग) हो सकती हैं। अतः कोई string ठीक तभी मेल खाती है जब उसमें दो या अधिक 0 हों, अर्थात कम से कम दो 0 हों।"
  },
  {
   "answer": 1,
@@ -172,7 +239,15 @@
   "subject": "Theory of Computation",
   "topic": "Regular Languages and Finite Automata",
   "type": "MCQ",
-  "year": 2016
+  "year": 2016,
+  "question_hi": "वर्णमाला {0, 1} पर उस DFA में आवश्यक states की न्यूनतम संख्या, जो 0 की सम संख्या और 1 की सम संख्या वाली सभी strings को accept करता है, है",
+  "options_hi": [
+   "2",
+   "4",
+   "5",
+   "6"
+  ],
+  "solution_hi": "Automaton को 0 की संख्या की parity और 1 की संख्या की parity को स्वतंत्र रूप से track करना होता है। इससे 2 x 2 = 4 संयोजन मिलते हैं, और चारों पहुँच योग्य तथा भिन्न पहचाने जा सकने योग्य हैं, अतः न्यूनतम DFA में 4 states होती हैं, जिनमें (even, even) state ही एकमात्र accepting state होती है।"
  },
  {
   "answer": 1,
@@ -190,7 +265,15 @@
   "subject": "Theory of Computation",
   "topic": "Regular Languages and Finite Automata",
   "type": "MCQ",
-  "year": 2017
+  "year": 2017,
+  "question_hi": "वर्णमाला {0, 1} पर निम्नलिखित में से कौन-सी language regular नहीं है?",
+  "options_hi": [
+   "{0^n 1^m | n, m >= 0}",
+   "{0^n 1^n | n >= 0}",
+   "सम लंबाई वाली सभी strings का समुच्चय",
+   "{0^n | n विषम है}"
+  ],
+  "solution_hi": "Language {0^n 1^n} के लिए machine को 1 से मेल खाने हेतु 0 की असीमित संख्या याद रखनी होती है, जो finite automaton नहीं कर सकता; regular languages के लिए pumping lemma पुष्टि करता है कि यह regular नहीं है। अन्य तीन languages को केवल finite memory चाहिए और वे regular हैं।"
  },
  {
   "answer": 1,
@@ -208,7 +291,15 @@
   "subject": "Theory of Computation",
   "topic": "Context-Free Languages and PDA",
   "type": "MCQ",
-  "year": 2015
+  "year": 2015,
+  "question_hi": "Context-free languages के बारे में निम्नलिखित में से कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "Context-free languages intersection के अंतर्गत बंद होती हैं",
+   "Context-free languages union के अंतर्गत बंद होती हैं",
+   "Context-free languages complementation के अंतर्गत बंद होती हैं",
+   "दो context-free languages का intersection सदैव context-free होता है"
+  ],
+  "solution_hi": "दो CFLs के लिए disjoint non-terminals वाले grammars दिए जाने पर, दोनों start symbols तक productions वाला नया start symbol उनके union को generate करता है, अतः CFLs union के अंतर्गत बंद होती हैं। वे intersection या complementation के अंतर्गत बंद नहीं होतीं, जैसा कि {a^n b^n c^m} intersect {a^m b^n c^n} जैसे उत्कृष्ट counterexamples से स्पष्ट होता है।"
  },
  {
   "answer": 1,
@@ -226,7 +317,15 @@
   "subject": "Theory of Computation",
   "topic": "Context-Free Languages and PDA",
   "type": "MCQ",
-  "year": 2018
+  "year": 2018,
+  "question_hi": "निम्नलिखित में से कौन-सी language context-free language है?",
+  "options_hi": [
+   "{a^n b^n c^n | n >= 1}",
+   "{a^n b^n | n >= 1}",
+   "{ww | w in {a, b}*}",
+   "{a^n b^n c^n d^n | n >= 1}"
+  ],
+  "solution_hi": "PDA प्रत्येक a के लिए एक symbol push और प्रत्येक b के लिए एक symbol pop कर सकता है, और {a^n b^n} को ठीक तभी accept करता है जब संख्याएँ मेल खाएँ, अतः यह context-free है (S -> aSb | ab द्वारा generated)। अन्य languages में तीन blocks का मेल या string की copy चाहिए, जो एकल stack नहीं कर सकता।"
  },
  {
   "answer": 2,
@@ -244,7 +343,15 @@
   "subject": "Theory of Computation",
   "topic": "Context-Free Languages and PDA",
   "type": "MCQ",
-  "year": 2020
+  "year": 2020,
+  "question_hi": "निम्नलिखित में से कौन-सी language context-free language नहीं है?",
+  "options_hi": [
+   "{a^n b^n | n >= 0}",
+   "{a^i b^j | i, j >= 0 and i < j}",
+   "{ww | w in {a, b}*}",
+   "{a^n b^m | n, m >= 0}"
+  ],
+  "solution_hi": "Language {ww} में यह सत्यापित करना होता है कि string का दूसरा आधा भाग पहले आधे भाग की ठीक copy है। PDA का stack string को उलट सकता है, परंतु midpoint खोजते हुए उसे उसी क्रम में पुनः प्रस्तुत नहीं कर सकता, और CFLs के लिए pumping lemma दर्शाता है कि {ww} context-free नहीं है। अन्य तीन languages के सरल CFGs या PDAs हैं।"
  },
  {
   "answer": 2,
@@ -262,7 +369,15 @@
   "subject": "Theory of Computation",
   "topic": "Turing Machines and Computability",
   "type": "MCQ",
-  "year": 2014
+  "year": 2014,
+  "question_hi": "निम्नलिखित में से कौन-सी समस्या undecidable है?",
+  "options_hi": [
+   "यह तय करना कि दो दिए गए DFAs equivalent हैं या नहीं",
+   "यह तय करना कि दिया गया DFA empty string को accept करता है या नहीं",
+   "यह तय करना कि दी गई Turing machine दिए गए input पर halts होती है या नहीं",
+   "यह तय करना कि दी गई string दिए गए context-free grammar की language से संबंधित है या नहीं"
+  ],
+  "solution_hi": "Halting problem undecidable है: Turing ने सिद्ध किया कि कोई algorithm प्रत्येक machine और input के लिए यह तय नहीं कर सकता कि machine halts होगी या नहीं। DFA equivalence और DFA emptiness मानक automata algorithms द्वारा decidable हैं, और CFG membership भी decidable है, उदाहरण के लिए CYK algorithm द्वारा।"
  },
  {
   "answer": 0,
@@ -280,7 +395,15 @@
   "subject": "Theory of Computation",
   "topic": "Turing Machines and Computability",
   "type": "MCQ",
-  "year": 2016
+  "year": 2016,
+  "question_hi": "Recursive और recursively enumerable languages के बारे में निम्नलिखित में से कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "कोई language recursive होती है यदि और केवल यदि वह और उसका complement दोनों recursively enumerable हों",
+   "प्रत्येक recursively enumerable language recursive होती है",
+   "Recursive language का complement recursive होना आवश्यक नहीं है",
+   "प्रत्येक regular language recursively enumerable होती है परंतु recursive नहीं"
+  ],
+  "solution_hi": "यदि L और उसका complement दोनों recursively enumerable हों, तो दोनों recognizers को समानांतर चलाने से उनमें से एक सदैव accept करेगा, जिससे L के लिए decider मिलता है; विपरीत दिशा स्पष्ट है क्योंकि decider L और उसके complement दोनों को recognize भी करता है। अतः L ठीक तभी recursive होती है जब L और उसका complement दोनों RE हों, जबकि halting language जैसी RE language recursive नहीं होती।"
  },
  {
   "answer": 2,
@@ -298,7 +421,15 @@
   "subject": "Theory of Computation",
   "topic": "Turing Machines and Computability",
   "type": "MCQ",
-  "year": 2019
+  "year": 2019,
+  "question_hi": "समस्या पर विचार कीजिए: Turing machine M दी गई है, तय कीजिए कि M द्वारा accept की गई language में कम से कम एक palindrome है या नहीं। यह समस्या है",
+  "options_hi": [
+   "CYK algorithm का उपयोग करके decidable है",
+   "Decidable है, क्योंकि सभी palindromes का समुच्चय context-free है",
+   "Rice's theorem द्वारा undecidable है",
+   "Decidable है, क्योंकि M को सभी palindromes पर एक-एक करके simulate किया जा सकता है"
+  ],
+  "solution_hi": "Palindrome का होना language L(M) का गुण है, machine के विवरण का नहीं, और यह non-trivial है: कुछ Turing machines ऐसी language accept करती हैं जिसमें palindrome होता है और अन्य ऐसी जिसमें कोई नहीं होता। Rice's theorem के अनुसार, RE languages का प्रत्येक ऐसा non-trivial semantic गुण undecidable होता है।"
  },
  {
   "answer": 7,
@@ -311,7 +442,10 @@
   "subject": "Operating Systems",
   "topic": "Process Scheduling and Synchronization",
   "type": "NAT",
-  "year": 2015
+  "year": 2015,
+  "question_hi": "चार processes P1, P2, P3 और P4 पर विचार कीजिए जो time 0 पर क्रमशः 6, 8, 7 और 3 milliseconds के CPU burst times के साथ आते हैं। यदि processes को non-preemptive Shortest Job First scheduling द्वारा schedule किया जाए, तो average waiting time, milliseconds में, है",
+  "options_hi": [],
+  "solution_hi": "SJF processes को P4 (3), P1 (6), P3 (7), P2 (8) क्रम में चलाता है। उनके waiting times क्रमशः 0, 3, 9 और 16 milliseconds हैं। Average waiting time (0 + 3 + 9 + 16) / 4 = 28 / 4 = 7 milliseconds है।"
  },
  {
   "answer": 1,
@@ -329,7 +463,15 @@
   "subject": "Operating Systems",
   "topic": "Process Scheduling and Synchronization",
   "type": "MCQ",
-  "year": 2017
+  "year": 2017,
+  "question_hi": "तीन processes P1, P2 और P3 उस क्रम में time 0 पर आते हैं, जिनके CPU burst times क्रमशः 5, 3 और 2 milliseconds हैं। उन्हें 2 milliseconds के time quantum के साथ Round Robin scheduling द्वारा schedule किया जाता है। Processes का average waiting time है",
+  "options_hi": [
+   "4 ms",
+   "5 ms",
+   "6 ms",
+   "8.33 ms"
+  ],
+  "solution_hi": "Execution क्रम P1 (0-2), P2 (2-4), P3 (4-6, समाप्त), P1 (6-8), P2 (8-9, समाप्त), P1 (9-10, समाप्त) है। Completion times P1 = 10, P2 = 9, P3 = 6 हैं, अतः waiting times 10 - 5 = 5, 9 - 3 = 6 और 6 - 2 = 4 हैं। Average (5 + 6 + 4) / 3 = 5 ms है।"
  },
  {
   "answer": 1,
@@ -347,7 +489,15 @@
   "subject": "Operating Systems",
   "topic": "Process Scheduling and Synchronization",
   "type": "MCQ",
-  "year": 2016
+  "year": 2016,
+  "question_hi": "एक counting semaphore S को 10 से initialize किया गया है। फिर S पर पाँच wait (P) operations और तीन signal (V) operations किए जाते हैं, और कोई भी wait operation किसी process को block नहीं करता। S का अंतिम मान है",
+  "options_hi": [
+   "5",
+   "8",
+   "12",
+   "15"
+  ],
+  "solution_hi": "प्रत्येक wait operation semaphore को घटाता है और प्रत्येक signal operation उसे बढ़ाता है। चूँकि कोई process block नहीं होता, अंतिम मान केवल 10 - 5 + 3 = 8 है।"
  },
  {
   "answer": 3,
@@ -365,7 +515,15 @@
   "subject": "Operating Systems",
   "topic": "Process Scheduling and Synchronization",
   "type": "MCQ",
-  "year": 2017
+  "year": 2017,
+  "question_hi": "n CPUs वाले computer system के लिए Ready state में रह सकने वाले processes की अधिकतम संख्या है",
+  "options_hi": [
+   "n",
+   "n^2",
+   "Degree of multiprogramming",
+   "n से स्वतंत्र"
+  ],
+  "solution_hi": "Ready queue में CPU की प्रतीक्षा कर रहे कितने भी processes रह सकते हैं, चाहे system में कितने भी CPUs हों; CPUs बढ़ाने से केवल यह बदलता है कि कितने processes एक साथ चलते हैं, यह नहीं कि कितने ready रह सकते हैं। अतः Ready state में processes की अधिकतम संख्या n से स्वतंत्र है।"
  },
  {
   "answer": 196,
@@ -378,7 +536,10 @@
   "subject": "Operating Systems",
   "topic": "Memory Management and Virtual Memory",
   "type": "NAT",
-  "year": 2020
+  "year": 2020,
+  "question_hi": "एक system page replacement के लिए FIFO policy का उपयोग करता है। इसमें 4 page frames हैं जिनमें प्रारंभ में कोई page loaded नहीं है। System पहले किसी क्रम में 100 भिन्न pages को access करता है और फिर उन्हीं 100 pages को उल्टे क्रम में access करता है। System द्वारा incurred page faults की संख्या है",
+  "options_hi": [],
+  "solution_hi": "100 भिन्न pages पर पहला pass 100 faults उत्पन्न करता है, जिससे frames में अंतिम 4 accessed pages रह जाते हैं। उल्टे pass में, वे 4 pages पहले access होते हैं और hit होते हैं, परंतु शेष 96 pages में से प्रत्येक evict हो चुका होता है और fault करता है, प्रत्येक बाद में आवश्यक page को evict करते हुए। कुल faults = 100 + 96 = 196।"
  },
  {
   "answer": 2,
@@ -396,7 +557,15 @@
   "subject": "Operating Systems",
   "topic": "Memory Management and Virtual Memory",
   "type": "MCQ",
-  "year": 2016
+  "year": 2016,
+  "question_hi": "3 प्रारंभिक रूप से empty page frames वाले system के लिए page reference string 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5 पर विचार कीजिए। Least Recently Used (LRU) page replacement policy का उपयोग करके page faults की संख्या है",
+  "options_hi": [
+   "8",
+   "9",
+   "10",
+   "15"
+  ],
+  "solution_hi": "LRU का simulation करने पर: references 1, 2, 3, 4, 1, 2, 5 सभी fault करते हैं (7 faults), फिर 1 और 2 hit होते हैं, और अंतिम references 3, 4, 5 प्रत्येक fault करता है, हर बार least recently used page को evict करते हुए। Page faults की कुल संख्या 7 + 3 = 10 है।"
  },
  {
   "answer": 2,
@@ -414,7 +583,15 @@
   "subject": "Operating Systems",
   "topic": "Memory Management and Virtual Memory",
   "type": "MCQ",
-  "year": 2019
+  "year": 2019,
+  "question_hi": "एक system में 90% hit ratio वाला Translation Lookaside Buffer (TLB) है। TLB access time 10 ns है और main memory access time 100 ns है। TLB miss पर, page table entry पढ़ने के लिए एक अतिरिक्त main memory access आवश्यक होता है। Effective access time, nanoseconds में, है",
+  "options_hi": [
+   "110",
+   "119",
+   "120",
+   "210"
+  ],
+  "solution_hi": "TLB hit पर लागत 10 + 100 = 110 ns है। Miss पर लागत 10 + 100 (page table) + 100 (data) = 210 ns है। Effective access time = 0.9 x 110 + 0.1 x 210 = 99 + 21 = 120 ns है।"
  },
  {
   "answer": 1,
@@ -432,7 +609,15 @@
   "subject": "Operating Systems",
   "topic": "Deadlock and File Systems",
   "type": "MCQ",
-  "year": 2015
+  "year": 2015,
+  "question_hi": "एक system में एकल resource type के 12 instances हैं। वर्तमान allocation और maximum needs हैं: P0 के पास 5 हैं और उसे अधिकतम 10 चाहिए; P1 के पास 2 हैं और उसे अधिकतम 4 चाहिए; P2 के पास 2 हैं और उसे अधिकतम 9 चाहिए। Banker's algorithm का उपयोग करते हुए, निम्नलिखित में से कौन-सा safe sequence है?",
+  "options_hi": [
+   "P0, P1, P2",
+   "P1, P0, P2",
+   "P2, P1, P0",
+   "System unsafe state में है"
+  ],
+  "solution_hi": "Available instances = 12 - (5 + 2 + 2) = 3 हैं। शेष needs P0 = 5, P1 = 2, P2 = 7 हैं, अतः केवल P1 पहले चल सकता है; वह 2 छोड़ता है, जिससे 5 available हो जाते हैं, जिससे P0 (need 5) चलकर 5 छोड़ सकता है, जिसके बाद P2 चल सकता है। Safe sequence P1, P0, P2 है।"
  },
  {
   "answer": 0,
@@ -450,7 +635,15 @@
   "subject": "Operating Systems",
   "topic": "Deadlock and File Systems",
   "type": "MCQ",
-  "year": 2018
+  "year": 2018,
+  "question_hi": "एक system में 3 processes पुनः उपयोग किए जा सकने वाले resource type के 4 instances साझा करते हैं। प्रत्येक process को resource के अधिकतम 2 instances चाहिए। इस system में deadlock के बारे में निम्नलिखित में से कौन-सा सत्य है?",
+  "options_hi": [
+   "Deadlock कभी नहीं हो सकता",
+   "Deadlock निश्चित रूप से होगा",
+   "Deadlock केवल तब होता है जब processes concurrently चलते हैं",
+   "Deadlock केवल तभी होता है यदि कोई process 2 instances रखता है"
+  ],
+  "solution_hi": "सबसे खराब स्थिति में 3 processes में से प्रत्येक 1 instance रखता है, जिससे 4 instances में से 3 उपयोग होते हैं। शेष instance किसी एक process के दूसरे अनुरोध को पूरा कर सकता है, जिससे वह समाप्त होकर अपने दोनों instances छोड़ देगा, जिसके बाद अन्य आगे बढ़ सकते हैं। अतः circular wait कभी बना नहीं रह सकता और deadlock कभी नहीं हो सकता।"
  },
  {
   "answer": 1,
@@ -468,6 +661,14 @@
   "subject": "Operating Systems",
   "topic": "Deadlock and File Systems",
   "type": "MCQ",
-  "year": 2014
+  "year": 2014,
+  "question_hi": "एक disk drive में 200 cylinders हैं, जिनकी संख्या 0 से 199 है। Drive वर्तमान में cylinder 53 पर अनुरोध की सेवा कर रहा है। Pending requests की queue, FIFO क्रम में, 98, 183, 37, 122, 14, 124, 65, 67 है। वर्तमान head position से आरंभ करते हुए, Shortest Seek Time First (SSTF) algorithm का उपयोग करके सभी अनुरोधों को पूरा करने के लिए disk arm कुल कितनी दूरी (cylinders में) चलता है?",
+  "options_hi": [
+   "208 cylinders",
+   "236 cylinders",
+   "332 cylinders",
+   "640 cylinders"
+  ],
+  "solution_hi": "SSTF अनुरोधों की सेवा 65, 67, 37, 14, 98, 122, 124, 183 क्रम में करता है, सदैव वर्तमान head position के निकटतम pending request को चुनते हुए। गतियाँ 12 + 2 + 30 + 23 + 84 + 24 + 2 + 59 = 236 cylinders हैं।"
  }
 ]

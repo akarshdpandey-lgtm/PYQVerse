@@ -1,648 +1,924 @@
 [
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Physics",
-    "topic": "Mechanics",
-    "year": 2019,
-    "type": "MCQ",
-    "question": "A particle moves in a circle of radius 2 m with a constant speed of 4 m/s. What is its centripetal acceleration?",
-    "options": [
-      "4 m/s^2",
-      "8 m/s^2",
-      "16 m/s^2",
-      "2 m/s^2"
-    ],
-    "answer": 1,
-    "difficulty": 1,
-    "solution": "Centripetal acceleration a = v^2 / r = 4^2 / 2 = 16 / 2 = 8 m/s^2, directed towards the centre.",
-    "source": "JEE Main 2019"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Physics",
-    "topic": "Mechanics",
-    "year": 2021,
-    "type": "MCQ",
-    "question": "The moment of inertia of a uniform solid sphere of mass M and radius R about an axis through its diameter is",
-    "options": [
-      "(1/2) M R^2",
-      "(2/5) M R^2",
-      "(2/3) M R^2",
-      "M R^2"
-    ],
-    "answer": 1,
-    "difficulty": 2,
-    "solution": "For a uniform solid sphere about a diameter, I = (2/5) M R^2. This is smaller than for a hollow sphere, (2/3) M R^2, because mass lies closer to the axis.",
-    "source": "JEE Main 2021"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Physics",
-    "topic": "Mechanics",
-    "year": 2020,
-    "type": "MCQ",
-    "question": "A satellite of mass m moves in a circular orbit of radius r around the Earth, of mass M. Its total mechanical energy is",
-    "options": [
-      "- G M m / r",
-      "- G M m / (2 r)",
-      "G M m / (2 r)",
-      "- 2 G M m / r"
-    ],
-    "answer": 1,
-    "difficulty": 2,
-    "solution": "For a circular orbit, kinetic energy is G M m / (2 r) and potential energy is - G M m / r. Adding them gives total energy - G M m / (2 r).",
-    "source": "JEE Main 2020"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Physics",
-    "topic": "Mechanics",
-    "year": 2018,
-    "type": "MCQ",
-    "question": "A particle executes simple harmonic motion given by x = 0.05 sin (100 pi t) metre, where t is in seconds. The frequency of oscillation is",
-    "options": [
-      "25 Hz",
-      "50 Hz",
-      "100 Hz",
-      "200 Hz"
-    ],
-    "answer": 1,
-    "difficulty": 1,
-    "solution": "Comparing with x = A sin (2 pi f t), 2 pi f = 100 pi, so f = 50 Hz.",
-    "source": "JEE Main 2018"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Physics",
-    "topic": "Mechanics",
-    "year": 2022,
-    "type": "NAT",
-    "question": "A body of mass 5 kg has its speed increased from 2 m/s to 6 m/s by a force. The work done by the force, in joule, is",
-    "options": null,
-    "answer": 80,
-    "difficulty": 2,
-    "solution": "By the work-energy theorem, work done = change in kinetic energy = (1/2) x 5 x (6^2 - 2^2) = (1/2) x 5 x 32 = 80 J.",
-    "source": "JEE Main 2022"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Physics",
-    "topic": "Electrodynamics",
-    "year": 2019,
-    "type": "MCQ",
-    "question": "Resistors of 2 ohm and 4 ohm are connected in parallel. The equivalent resistance of the combination is",
-    "options": [
-      "6 ohm",
-      "3 ohm",
-      "4/3 ohm",
-      "2 ohm"
-    ],
-    "answer": 2,
-    "difficulty": 1,
-    "solution": "For parallel resistors, 1 / R = 1/2 + 1/4 = 3/4, so R = 4/3 ohm, less than the smallest individual resistance.",
-    "source": "JEE Main 2019"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Physics",
-    "topic": "Electrodynamics",
-    "year": 2020,
-    "type": "MCQ",
-    "question": "The electric potential at a point at distance r from a point charge Q in vacuum is",
-    "options": [
-      "(1 / (4 pi epsilon0)) x Q / r^2",
-      "(1 / (4 pi epsilon0)) x Q / r",
-      "(1 / (4 pi epsilon0)) x Q x r",
-      "(4 pi epsilon0) x Q / r"
-    ],
-    "answer": 1,
-    "difficulty": 2,
-    "solution": "Potential is work done per unit charge in bringing a test charge from infinity, V = (1 / (4 pi epsilon0)) x Q / r. It falls as 1/r, unlike the field which falls as 1/r^2.",
-    "source": "JEE Main 2020"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Physics",
-    "topic": "Electrodynamics",
-    "year": 2021,
-    "type": "MCQ",
-    "question": "A dielectric slab of dielectric constant K completely fills the space between the plates of a parallel plate capacitor of original capacitance C. The new capacitance is",
-    "options": [
-      "C / K",
-      "C",
-      "K C",
-      "K^2 C"
-    ],
-    "answer": 2,
-    "difficulty": 1,
-    "solution": "Inserting a dielectric multiplies the capacitance by the dielectric constant, so the new capacitance is K C.",
-    "source": "JEE Main 2021"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Physics",
-    "topic": "Electrodynamics",
-    "year": 2023,
-    "type": "NAT",
-    "question": "A long straight wire carries a current of 10 A. The magnitude of the magnetic field at a point 5 cm from the wire, in units of 10^-5 tesla, is",
-    "options": null,
-    "answer": 4,
-    "difficulty": 3,
-    "solution": "B = mu0 I / (2 pi r) = (4 pi x 10^-7 x 10) / (2 pi x 0.05) = 4 x 10^-5 tesla, so the answer in units of 10^-5 tesla is 4.",
-    "source": "JEE Main 2023"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Physics",
-    "topic": "Optics and Modern Physics",
-    "year": 2019,
-    "type": "MCQ",
-    "question": "In the photoelectric effect, increasing the frequency of the incident light, keeping it above the threshold frequency, will",
-    "options": [
-      "only increase the number of photoelectrons emitted",
-      "increase the maximum kinetic energy of the photoelectrons",
-      "decrease the maximum kinetic energy of the photoelectrons",
-      "stop the emission of photoelectrons"
-    ],
-    "answer": 1,
-    "difficulty": 1,
-    "solution": "By Einstein's equation, maximum kinetic energy = h f - work function, so it increases linearly with frequency. Intensity, not frequency, controls the number of photoelectrons.",
-    "source": "JEE Main 2019"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Physics",
-    "topic": "Optics and Modern Physics",
-    "year": 2020,
-    "type": "MCQ",
-    "question": "The energy of an electron in the second orbit (n = 2) of a hydrogen atom is",
-    "options": [
-      "-13.6 eV",
-      "-6.8 eV",
-      "-3.4 eV",
-      "-1.5 eV"
-    ],
-    "answer": 2,
-    "difficulty": 2,
-    "solution": "In the Bohr model, E_n = -13.6 / n^2 eV. For n = 2, E = -13.6 / 4 = -3.4 eV.",
-    "source": "JEE Main 2020"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Physics",
-    "topic": "Optics and Modern Physics",
-    "year": 2021,
-    "type": "MCQ",
-    "question": "An object is placed 30 cm from a convex lens of focal length 20 cm, on the principal axis. The image is formed at a distance of",
-    "options": [
-      "10 cm",
-      "30 cm",
-      "60 cm",
-      "12 cm"
-    ],
-    "answer": 2,
-    "difficulty": 3,
-    "solution": "Using the lens formula 1/v - 1/u = 1/f with u = -30 cm and f = +20 cm gives 1/v = 1/20 - 1/30 = 1/60, so v = 60 cm on the other side of the lens.",
-    "source": "JEE Main 2021"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Physics",
-    "topic": "Optics and Modern Physics",
-    "year": 2022,
-    "type": "MCQ",
-    "question": "A radioactive sample has a half-life of 5 days. The fraction of the original sample remaining after 15 days is",
-    "options": [
-      "1/2",
-      "1/4",
-      "1/8",
-      "1/16"
-    ],
-    "answer": 2,
-    "difficulty": 2,
-    "solution": "15 days is 3 half-lives. The remaining fraction is (1/2)^3 = 1/8 of the original sample.",
-    "source": "JEE Main 2022"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Chemistry",
-    "topic": "Physical Chemistry",
-    "year": 2018,
-    "type": "MCQ",
-    "question": "The mass of one mole of carbon dioxide, CO2, is (atomic masses: C = 12, O = 16)",
-    "options": [
-      "28 g",
-      "32 g",
-      "44 g",
-      "12 g"
-    ],
-    "answer": 2,
-    "difficulty": 1,
-    "solution": "Molar mass of CO2 = 12 + 2 x 16 = 44 g per mole.",
-    "source": "JEE Main 2018"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Chemistry",
-    "topic": "Physical Chemistry",
-    "year": 2020,
-    "type": "MCQ",
-    "question": "For the free expansion of an ideal gas into a vacuum under adiabatic conditions, which statement is correct?",
-    "options": [
-      "Work done by the gas is positive",
-      "Heat absorbed by the gas is positive",
-      "The internal energy of the gas remains unchanged",
-      "The temperature of the gas increases"
-    ],
-    "answer": 2,
-    "difficulty": 2,
-    "solution": "In free expansion against vacuum, work done is zero, and under adiabatic conditions heat exchange is also zero. By the first law, change in internal energy is zero, so temperature is unchanged.",
-    "source": "JEE Main 2020"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Chemistry",
-    "topic": "Physical Chemistry",
-    "year": 2021,
-    "type": "MCQ",
-    "question": "The pH of a 0.01 M aqueous solution of HCl at 298 K is",
-    "options": [
-      "1",
-      "2",
-      "7",
-      "12"
-    ],
-    "answer": 1,
-    "difficulty": 2,
-    "solution": "HCl is a strong acid and dissociates completely, so [H+] = 0.01 = 10^-2 M. pH = - log base 10 (10^-2) = 2.",
-    "source": "JEE Main 2021"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Chemistry",
-    "topic": "Physical Chemistry",
-    "year": 2019,
-    "type": "MCQ",
-    "question": "For the cell Zn(s) | Zn2+ || Cu2+ | Cu(s), given the standard reduction potential of Zn2+/Zn is -0.76 V and of Cu2+/Cu is +0.34 V, the standard cell potential is",
-    "options": [
-      "0.42 V",
-      "-1.10 V",
-      "1.10 V",
-      "-0.42 V"
-    ],
-    "answer": 2,
-    "difficulty": 3,
-    "solution": "E degree cell = E degree cathode - E degree anode = 0.34 - (-0.76) = 1.10 V. Copper is reduced and zinc is oxidised.",
-    "source": "JEE Main 2019"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Chemistry",
-    "topic": "Organic Chemistry",
-    "year": 2022,
-    "type": "MCQ",
-    "question": "Which of the following compounds is the most acidic?",
-    "options": [
-      "Ethanol",
-      "Phenol",
-      "Diethyl ether",
-      "Ethane"
-    ],
-    "answer": 1,
-    "difficulty": 1,
-    "solution": "Phenol is most acidic because its conjugate base, the phenoxide ion, is resonance stabilised by the benzene ring. Ethanol, ether and ethane have no such stabilisation.",
-    "source": "JEE Main 2022"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Chemistry",
-    "topic": "Organic Chemistry",
-    "year": 2017,
-    "type": "MCQ",
-    "question": "Ozonolysis of ethene, followed by treatment with zinc and water, gives as the organic product",
-    "options": [
-      "Ethanol",
-      "Acetaldehyde",
-      "Formaldehyde",
-      "Formic acid"
-    ],
-    "answer": 2,
-    "difficulty": 1,
-    "solution": "Reductive ozonolysis cleaves the C=C bond of ethene, CH2=CH2, giving two molecules of formaldehyde, HCHO.",
-    "source": "JEE Main 2017"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Chemistry",
-    "topic": "Organic Chemistry",
-    "year": 2021,
-    "type": "MCQ",
-    "question": "Acetaldehyde on treatment with dilute sodium hydroxide undergoes aldol condensation. The aldol addition product is",
-    "options": [
-      "2-hydroxypropanal",
-      "3-hydroxybutanal",
-      "Butanoic acid",
-      "Ethanol"
-    ],
-    "answer": 1,
-    "difficulty": 2,
-    "solution": "Two molecules of acetaldehyde combine: the alpha carbon of one adds to the carbonyl carbon of the other, giving CH3-CH(OH)-CH2-CHO, which is 3-hydroxybutanal.",
-    "source": "JEE Main 2021"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Chemistry",
-    "topic": "Organic Chemistry",
-    "year": 2020,
-    "type": "MCQ",
-    "question": "Which of the following alkyl halides reacts fastest by an SN1 mechanism?",
-    "options": [
-      "(CH3)3C-Br",
-      "CH3-Br",
-      "CH3CH2-Br",
-      "(CH3)2CH-Br"
-    ],
-    "answer": 0,
-    "difficulty": 3,
-    "solution": "SN1 rate depends on carbocation stability. (CH3)3C-Br forms a tertiary carbocation, the most stable, so it reacts fastest.",
-    "source": "JEE Main 2020"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Chemistry",
-    "topic": "Inorganic Chemistry",
-    "year": 2019,
-    "type": "MCQ",
-    "question": "Which element has the highest electronegativity on the Pauling scale?",
-    "options": [
-      "Chlorine",
-      "Oxygen",
-      "Fluorine",
-      "Nitrogen"
-    ],
-    "answer": 2,
-    "difficulty": 1,
-    "solution": "Fluorine is the most electronegative element, with a Pauling value of about 4.0, as it is the smallest highly electron-attracting halogen.",
-    "source": "JEE Main 2019"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Chemistry",
-    "topic": "Inorganic Chemistry",
-    "year": 2018,
-    "type": "MCQ",
-    "question": "The hybridization of carbon in methane, CH4, and its molecular shape are",
-    "options": [
-      "sp, linear",
-      "sp2, trigonal planar",
-      "sp3, tetrahedral",
-      "sp3, square planar"
-    ],
-    "answer": 2,
-    "difficulty": 2,
-    "solution": "Carbon in CH4 forms four sigma bonds with no lone pair, so it is sp3 hybridised and the molecule is tetrahedral with bond angle about 109.5 degrees.",
-    "source": "JEE Main 2018"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Chemistry",
-    "topic": "Inorganic Chemistry",
-    "year": 2021,
-    "type": "MCQ",
-    "question": "The oxidation state of iron in K4[Fe(CN)6] is",
-    "options": [
-      "+3",
-      "+2",
-      "0",
-      "+6"
-    ],
-    "answer": 1,
-    "difficulty": 2,
-    "solution": "Let the oxidation state of Fe be x. Then 4 x (+1) + x + 6 x (-1) = 0, so x = +2.",
-    "source": "JEE Main 2021"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Chemistry",
-    "topic": "Inorganic Chemistry",
-    "year": 2023,
-    "type": "NAT",
-    "question": "The number of unpaired electrons in a high-spin Fe3+ ion (atomic number of Fe = 26) is",
-    "options": null,
-    "answer": 5,
-    "difficulty": 3,
-    "solution": "Fe3+ has the configuration 3d^5. In a high-spin state all five d electrons remain unpaired, one in each d orbital, by Hund's rule.",
-    "source": "JEE Main 2023"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Mathematics",
-    "topic": "Algebra",
-    "year": 2019,
-    "type": "MCQ",
-    "question": "If alpha and beta are the roots of x^2 - 5x + 6 = 0, then alpha + beta is equal to",
-    "options": [
-      "6",
-      "-5",
-      "5",
-      "-6"
-    ],
-    "answer": 2,
-    "difficulty": 1,
-    "solution": "For x^2 - 5x + 6 = 0, sum of roots = - (coefficient of x) / (coefficient of x^2) = 5. The roots are 2 and 3, whose sum is indeed 5.",
-    "source": "JEE Main 2019"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Mathematics",
-    "topic": "Algebra",
-    "year": 2020,
-    "type": "MCQ",
-    "question": "The 10th term of the arithmetic progression 2, 5, 8, 11, ... is",
-    "options": [
-      "26",
-      "29",
-      "32",
-      "20"
-    ],
-    "answer": 1,
-    "difficulty": 1,
-    "solution": "Here a = 2 and common difference d = 3. The 10th term = a + 9d = 2 + 27 = 29.",
-    "source": "JEE Main 2020"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Mathematics",
-    "topic": "Algebra",
-    "year": 2021,
-    "type": "NAT",
-    "question": "The determinant of the matrix [[1, 2], [3, 4]] is",
-    "options": null,
-    "answer": -2,
-    "difficulty": 2,
-    "solution": "Determinant = 1 x 4 - 2 x 3 = 4 - 6 = -2.",
-    "source": "JEE Main 2021"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Mathematics",
-    "topic": "Algebra",
-    "year": 2022,
-    "type": "MCQ",
-    "question": "A fair die is rolled once. The probability of getting an even number is",
-    "options": [
-      "1/6",
-      "1/3",
-      "1/2",
-      "2/3"
-    ],
-    "answer": 2,
-    "difficulty": 2,
-    "solution": "The even outcomes are 2, 4 and 6, that is 3 favourable outcomes out of 6, so the probability is 3/6 = 1/2.",
-    "source": "JEE Main 2022"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Mathematics",
-    "topic": "Calculus",
-    "year": 2018,
-    "type": "MCQ",
-    "question": "The value of limit as x tends to 0 of (sin x) / x is",
-    "options": [
-      "0",
-      "1",
-      "-1",
-      "does not exist"
-    ],
-    "answer": 1,
-    "difficulty": 1,
-    "solution": "This is the standard limit limit as x tends to 0 of (sin x) / x = 1, with x measured in radians.",
-    "source": "JEE Main 2018"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Mathematics",
-    "topic": "Calculus",
-    "year": 2020,
-    "type": "MCQ",
-    "question": "The value of the integral from 0 to pi/2 of sin x dx is",
-    "options": [
-      "0",
-      "2",
-      "1",
-      "-1"
-    ],
-    "answer": 2,
-    "difficulty": 2,
-    "solution": "Integral of sin x is -cos x. Evaluating from 0 to pi/2 gives -cos (pi/2) + cos 0 = 0 + 1 = 1.",
-    "source": "JEE Main 2020"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Mathematics",
-    "topic": "Calculus",
-    "year": 2021,
-    "type": "MCQ",
-    "question": "The area under the curve y = x^2 from x = 0 to x = 1, in square units, is",
-    "options": [
-      "1",
-      "1/2",
-      "1/3",
-      "1/4"
-    ],
-    "answer": 2,
-    "difficulty": 3,
-    "solution": "Area = integral from 0 to 1 of x^2 dx = [x^3 / 3] from 0 to 1 = 1/3 square units.",
-    "source": "JEE Main 2021"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Mathematics",
-    "topic": "Calculus",
-    "year": 2019,
-    "type": "MCQ",
-    "question": "If f(x) = x^3, then f'(2) is equal to",
-    "options": [
-      "6",
-      "8",
-      "12",
-      "3"
-    ],
-    "answer": 2,
-    "difficulty": 1,
-    "solution": "f'(x) = 3 x^2, so f'(2) = 3 x 4 = 12.",
-    "source": "JEE Main 2019"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Mathematics",
-    "topic": "Coordinate Geometry and Vectors",
-    "year": 2022,
-    "type": "MCQ",
-    "question": "The slope of a line perpendicular to the line y = 2x + 3 is",
-    "options": [
-      "2",
-      "-2",
-      "1/2",
-      "-1/2"
-    ],
-    "answer": 3,
-    "difficulty": 1,
-    "solution": "The given line has slope 2. Slopes of perpendicular lines multiply to -1, so the required slope is -1/2.",
-    "source": "JEE Main 2022"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Mathematics",
-    "topic": "Coordinate Geometry and Vectors",
-    "year": 2017,
-    "type": "MCQ",
-    "question": "The radius of the circle x^2 + y^2 = 25 is",
-    "options": [
-      "25",
-      "10",
-      "5",
-      "sqrt(5)"
-    ],
-    "answer": 2,
-    "difficulty": 1,
-    "solution": "Comparing with x^2 + y^2 = r^2 gives r^2 = 25, so the radius r = 5.",
-    "source": "JEE Main 2017"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Mathematics",
-    "topic": "Coordinate Geometry and Vectors",
-    "year": 2020,
-    "type": "MCQ",
-    "question": "The magnitude of the vector 2 i + 3 j + 6 k is",
-    "options": [
-      "5",
-      "6",
-      "7",
-      "49"
-    ],
-    "answer": 2,
-    "difficulty": 2,
-    "solution": "Magnitude = sqrt(2^2 + 3^2 + 6^2) = sqrt(4 + 9 + 36) = sqrt(49) = 7.",
-    "source": "JEE Main 2020"
-  },
-  {
-    "exam": "JEE-MAIN",
-    "subject": "Mathematics",
-    "topic": "Coordinate Geometry and Vectors",
-    "year": 2023,
-    "type": "MCQ",
-    "question": "The distance of the point (1, 2, 2) from the origin is",
-    "options": [
-      "9",
-      "3",
-      "sqrt(5)",
-      "5"
-    ],
-    "answer": 1,
-    "difficulty": 3,
-    "solution": "Distance from origin = sqrt(1^2 + 2^2 + 2^2) = sqrt(1 + 4 + 4) = sqrt(9) = 3.",
-    "source": "JEE Main 2023"
-  }
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Mechanics",
+  "year": 2019,
+  "type": "MCQ",
+  "question": "A particle moves in a circle of radius 2 m with a constant speed of 4 m/s. What is its centripetal acceleration?",
+  "options": [
+   "4 m/s^2",
+   "8 m/s^2",
+   "16 m/s^2",
+   "2 m/s^2"
+  ],
+  "answer": 1,
+  "difficulty": 1,
+  "solution": "Centripetal acceleration a = v^2 / r = 4^2 / 2 = 16 / 2 = 8 m/s^2, directed towards the centre.",
+  "source": "JEE Main 2019",
+  "question_hi": "एक कण 2 m त्रिज्या के वृत्त में 4 m/s की नियत चाल से गति करता है। इसका अभिकेंद्रीय त्वरण क्या है?",
+  "options_hi": [
+   "4 m/s^2",
+   "8 m/s^2",
+   "16 m/s^2",
+   "2 m/s^2"
+  ],
+  "solution_hi": "अभिकेंद्रीय त्वरण a = v^2 / r = 4^2 / 2 = 16 / 2 = 8 m/s^2 है, जो केंद्र की ओर निर्देशित होता है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Mechanics",
+  "year": 2021,
+  "type": "MCQ",
+  "question": "The moment of inertia of a uniform solid sphere of mass M and radius R about an axis through its diameter is",
+  "options": [
+   "(1/2) M R^2",
+   "(2/5) M R^2",
+   "(2/3) M R^2",
+   "M R^2"
+  ],
+  "answer": 1,
+  "difficulty": 2,
+  "solution": "For a uniform solid sphere about a diameter, I = (2/5) M R^2. This is smaller than for a hollow sphere, (2/3) M R^2, because mass lies closer to the axis.",
+  "source": "JEE Main 2021",
+  "question_hi": "द्रव्यमान M और त्रिज्या R वाले एकसमान ठोस गोले का उसके व्यास से जाने वाले अक्ष के परितः जड़त्व आघूर्ण है",
+  "options_hi": [
+   "(1/2) M R^2",
+   "(2/5) M R^2",
+   "(2/3) M R^2",
+   "M R^2"
+  ],
+  "solution_hi": "व्यास के परितः एकसमान ठोस गोले के लिए I = (2/5) M R^2 होता है। यह खोखले गोले के (2/3) M R^2 से छोटा है, क्योंकि द्रव्यमान अक्ष के अधिक निकट स्थित होता है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Mechanics",
+  "year": 2020,
+  "type": "MCQ",
+  "question": "A satellite of mass m moves in a circular orbit of radius r around the Earth, of mass M. Its total mechanical energy is",
+  "options": [
+   "- G M m / r",
+   "- G M m / (2 r)",
+   "G M m / (2 r)",
+   "- 2 G M m / r"
+  ],
+  "answer": 1,
+  "difficulty": 2,
+  "solution": "For a circular orbit, kinetic energy is G M m / (2 r) and potential energy is - G M m / r. Adding them gives total energy - G M m / (2 r).",
+  "source": "JEE Main 2020",
+  "question_hi": "द्रव्यमान m का एक उपग्रह द्रव्यमान M वाली पृथ्वी के चारों ओर त्रिज्या r की वृत्ताकार कक्षा में गति करता है। इसकी कुल यांत्रिक ऊर्जा है",
+  "options_hi": [
+   "- G M m / r",
+   "- G M m / (2 r)",
+   "G M m / (2 r)",
+   "- 2 G M m / r"
+  ],
+  "solution_hi": "वृत्ताकार कक्षा के लिए गतिज ऊर्जा G M m / (2 r) और स्थितिज ऊर्जा - G M m / r होती है। इन्हें जोड़ने पर कुल ऊर्जा - G M m / (2 r) प्राप्त होती है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Mechanics",
+  "year": 2018,
+  "type": "MCQ",
+  "question": "A particle executes simple harmonic motion given by x = 0.05 sin (100 pi t) metre, where t is in seconds. The frequency of oscillation is",
+  "options": [
+   "25 Hz",
+   "50 Hz",
+   "100 Hz",
+   "200 Hz"
+  ],
+  "answer": 1,
+  "difficulty": 1,
+  "solution": "Comparing with x = A sin (2 pi f t), 2 pi f = 100 pi, so f = 50 Hz.",
+  "source": "JEE Main 2018",
+  "question_hi": "एक कण सरल आवर्त गति करता है, जो x = 0.05 sin (100 pi t) metre द्वारा दी गई है, जहाँ t seconds में है। दोलन की आवृत्ति है",
+  "options_hi": [
+   "25 Hz",
+   "50 Hz",
+   "100 Hz",
+   "200 Hz"
+  ],
+  "solution_hi": "x = A sin (2 pi f t) से तुलना करने पर 2 pi f = 100 pi मिलता है, इसलिए f = 50 Hz।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Mechanics",
+  "year": 2022,
+  "type": "NAT",
+  "question": "A body of mass 5 kg has its speed increased from 2 m/s to 6 m/s by a force. The work done by the force, in joule, is",
+  "options": null,
+  "answer": 80,
+  "difficulty": 2,
+  "solution": "By the work-energy theorem, work done = change in kinetic energy = (1/2) x 5 x (6^2 - 2^2) = (1/2) x 5 x 32 = 80 J.",
+  "source": "JEE Main 2022",
+  "question_hi": "5 kg द्रव्यमान वाले पिंड की चाल किसी बल द्वारा 2 m/s से बढ़ाकर 6 m/s कर दी जाती है। बल द्वारा किया गया कार्य, joule में, है",
+  "options_hi": [],
+  "solution_hi": "कार्य-ऊर्जा प्रमेय के अनुसार, किया गया कार्य = गतिज ऊर्जा में परिवर्तन = (1/2) x 5 x (6^2 - 2^2) = (1/2) x 5 x 32 = 80 J।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Electrodynamics",
+  "year": 2019,
+  "type": "MCQ",
+  "question": "Resistors of 2 ohm and 4 ohm are connected in parallel. The equivalent resistance of the combination is",
+  "options": [
+   "6 ohm",
+   "3 ohm",
+   "4/3 ohm",
+   "2 ohm"
+  ],
+  "answer": 2,
+  "difficulty": 1,
+  "solution": "For parallel resistors, 1 / R = 1/2 + 1/4 = 3/4, so R = 4/3 ohm, less than the smallest individual resistance.",
+  "source": "JEE Main 2019",
+  "question_hi": "2 ohm और 4 ohm के प्रतिरोधक समांतर में जुड़े हैं। संयोजन का तुल्य प्रतिरोध है",
+  "options_hi": [
+   "6 ohm",
+   "3 ohm",
+   "4/3 ohm",
+   "2 ohm"
+  ],
+  "solution_hi": "समांतर प्रतिरोधकों के लिए 1 / R = 1/2 + 1/4 = 3/4 होता है, इसलिए R = 4/3 ohm, जो सबसे छोटे व्यक्तिगत प्रतिरोध से भी कम है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Electrodynamics",
+  "year": 2020,
+  "type": "MCQ",
+  "question": "The electric potential at a point at distance r from a point charge Q in vacuum is",
+  "options": [
+   "(1 / (4 pi epsilon0)) x Q / r^2",
+   "(1 / (4 pi epsilon0)) x Q / r",
+   "(1 / (4 pi epsilon0)) x Q x r",
+   "(4 pi epsilon0) x Q / r"
+  ],
+  "answer": 1,
+  "difficulty": 2,
+  "solution": "Potential is work done per unit charge in bringing a test charge from infinity, V = (1 / (4 pi epsilon0)) x Q / r. It falls as 1/r, unlike the field which falls as 1/r^2.",
+  "source": "JEE Main 2020",
+  "question_hi": "निर्वात में बिंदु आवेश Q से दूरी r पर स्थित बिंदु पर विद्युत विभव है",
+  "options_hi": [
+   "(1 / (4 pi epsilon0)) x Q / r^2",
+   "(1 / (4 pi epsilon0)) x Q / r",
+   "(1 / (4 pi epsilon0)) x Q x r",
+   "(4 pi epsilon0) x Q / r"
+  ],
+  "solution_hi": "विभव, परीक्षण आवेश को अनंत से लाने में प्रति इकाई आवेश किया गया कार्य होता है, V = (1 / (4 pi epsilon0)) x Q / r। यह 1/r के अनुसार घटता है, जबकि क्षेत्र 1/r^2 के अनुसार घटता है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Electrodynamics",
+  "year": 2021,
+  "type": "MCQ",
+  "question": "A dielectric slab of dielectric constant K completely fills the space between the plates of a parallel plate capacitor of original capacitance C. The new capacitance is",
+  "options": [
+   "C / K",
+   "C",
+   "K C",
+   "K^2 C"
+  ],
+  "answer": 2,
+  "difficulty": 1,
+  "solution": "Inserting a dielectric multiplies the capacitance by the dielectric constant, so the new capacitance is K C.",
+  "source": "JEE Main 2021",
+  "question_hi": "परावैद्युत नियतांक K वाली परावैद्युत पट्टिका, मूल धारिता C वाले समांतर प्लेट संधारित्र की प्लेटों के बीच के स्थान को पूरी तरह भर देती है। नई धारिता है",
+  "options_hi": [
+   "C / K",
+   "C",
+   "K C",
+   "K^2 C"
+  ],
+  "solution_hi": "परावैद्युत डालने से धारिता परावैद्युत नियतांक से गुणा हो जाती है, इसलिए नई धारिता K C है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Electrodynamics",
+  "year": 2023,
+  "type": "NAT",
+  "question": "A long straight wire carries a current of 10 A. The magnitude of the magnetic field at a point 5 cm from the wire, in units of 10^-5 tesla, is",
+  "options": null,
+  "answer": 4,
+  "difficulty": 3,
+  "solution": "B = mu0 I / (2 pi r) = (4 pi x 10^-7 x 10) / (2 pi x 0.05) = 4 x 10^-5 tesla, so the answer in units of 10^-5 tesla is 4.",
+  "source": "JEE Main 2023",
+  "question_hi": "एक लंबे सीधे तार में 10 A धारा प्रवाहित होती है। तार से 5 cm दूर स्थित बिंदु पर चुंबकीय क्षेत्र का परिमाण, 10^-5 tesla की इकाइयों में, है",
+  "options_hi": [],
+  "solution_hi": "B = mu0 I / (2 pi r) = (4 pi x 10^-7 x 10) / (2 pi x 0.05) = 4 x 10^-5 tesla, इसलिए 10^-5 tesla की इकाइयों में उत्तर 4 है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Optics and Modern Physics",
+  "year": 2019,
+  "type": "MCQ",
+  "question": "In the photoelectric effect, increasing the frequency of the incident light, keeping it above the threshold frequency, will",
+  "options": [
+   "only increase the number of photoelectrons emitted",
+   "increase the maximum kinetic energy of the photoelectrons",
+   "decrease the maximum kinetic energy of the photoelectrons",
+   "stop the emission of photoelectrons"
+  ],
+  "answer": 1,
+  "difficulty": 1,
+  "solution": "By Einstein's equation, maximum kinetic energy = h f - work function, so it increases linearly with frequency. Intensity, not frequency, controls the number of photoelectrons.",
+  "source": "JEE Main 2019",
+  "question_hi": "प्रकाशविद्युत प्रभाव में, आपतित प्रकाश की आवृत्ति को देहली आवृत्ति से ऊपर रखते हुए बढ़ाने पर",
+  "options_hi": [
+   "केवल उत्सर्जित फोटोइलेक्ट्रॉनों की संख्या बढ़ेगी",
+   "फोटोइलेक्ट्रॉनों की अधिकतम गतिज ऊर्जा बढ़ेगी",
+   "फोटोइलेक्ट्रॉनों की अधिकतम गतिज ऊर्जा घटेगी",
+   "फोटोइलेक्ट्रॉनों का उत्सर्जन रुक जाएगा"
+  ],
+  "solution_hi": "Einstein के समीकरण के अनुसार, अधिकतम गतिज ऊर्जा = h f - कार्य फलन होती है, इसलिए यह आवृत्ति के साथ रैखिक रूप से बढ़ती है। फोटोइलेक्ट्रॉनों की संख्या को आवृत्ति नहीं, तीव्रता नियंत्रित करती है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Optics and Modern Physics",
+  "year": 2020,
+  "type": "MCQ",
+  "question": "The energy of an electron in the second orbit (n = 2) of a hydrogen atom is",
+  "options": [
+   "-13.6 eV",
+   "-6.8 eV",
+   "-3.4 eV",
+   "-1.5 eV"
+  ],
+  "answer": 2,
+  "difficulty": 2,
+  "solution": "In the Bohr model, E_n = -13.6 / n^2 eV. For n = 2, E = -13.6 / 4 = -3.4 eV.",
+  "source": "JEE Main 2020",
+  "question_hi": "हाइड्रोजन परमाणु की दूसरी कक्षा (n = 2) में इलेक्ट्रॉन की ऊर्जा है",
+  "options_hi": [
+   "-13.6 eV",
+   "-6.8 eV",
+   "-3.4 eV",
+   "-1.5 eV"
+  ],
+  "solution_hi": "Bohr मॉडल में E_n = -13.6 / n^2 eV होता है। n = 2 के लिए E = -13.6 / 4 = -3.4 eV।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Optics and Modern Physics",
+  "year": 2021,
+  "type": "MCQ",
+  "question": "An object is placed 30 cm from a convex lens of focal length 20 cm, on the principal axis. The image is formed at a distance of",
+  "options": [
+   "10 cm",
+   "30 cm",
+   "60 cm",
+   "12 cm"
+  ],
+  "answer": 2,
+  "difficulty": 3,
+  "solution": "Using the lens formula 1/v - 1/u = 1/f with u = -30 cm and f = +20 cm gives 1/v = 1/20 - 1/30 = 1/60, so v = 60 cm on the other side of the lens.",
+  "source": "JEE Main 2021",
+  "question_hi": "एक वस्तु 20 cm फोकस दूरी वाले उत्तल लेंस से मुख्य अक्ष पर 30 cm दूर रखी है। प्रतिबिंब जिस दूरी पर बनता है, वह है",
+  "options_hi": [
+   "10 cm",
+   "30 cm",
+   "60 cm",
+   "12 cm"
+  ],
+  "solution_hi": "लेंस सूत्र 1/v - 1/u = 1/f में u = -30 cm और f = +20 cm रखने पर 1/v = 1/20 - 1/30 = 1/60 मिलता है, इसलिए v = 60 cm, लेंस के दूसरी ओर।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Physics",
+  "topic": "Optics and Modern Physics",
+  "year": 2022,
+  "type": "MCQ",
+  "question": "A radioactive sample has a half-life of 5 days. The fraction of the original sample remaining after 15 days is",
+  "options": [
+   "1/2",
+   "1/4",
+   "1/8",
+   "1/16"
+  ],
+  "answer": 2,
+  "difficulty": 2,
+  "solution": "15 days is 3 half-lives. The remaining fraction is (1/2)^3 = 1/8 of the original sample.",
+  "source": "JEE Main 2022",
+  "question_hi": "एक रेडियोधर्मी नमूने की अर्धायु 5 days है। 15 days के बाद मूल नमूने का शेष अंश है",
+  "options_hi": [
+   "1/2",
+   "1/4",
+   "1/8",
+   "1/16"
+  ],
+  "solution_hi": "15 days अर्थात् 3 अर्धायुएँ। शेष अंश मूल नमूने का (1/2)^3 = 1/8 है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Physical Chemistry",
+  "year": 2018,
+  "type": "MCQ",
+  "question": "The mass of one mole of carbon dioxide, CO2, is (atomic masses: C = 12, O = 16)",
+  "options": [
+   "28 g",
+   "32 g",
+   "44 g",
+   "12 g"
+  ],
+  "answer": 2,
+  "difficulty": 1,
+  "solution": "Molar mass of CO2 = 12 + 2 x 16 = 44 g per mole.",
+  "source": "JEE Main 2018",
+  "question_hi": "एक mole कार्बन डाइऑक्साइड, CO2, का द्रव्यमान है (परमाणु द्रव्यमान: C = 12, O = 16)",
+  "options_hi": [
+   "28 g",
+   "32 g",
+   "44 g",
+   "12 g"
+  ],
+  "solution_hi": "CO2 का मोलर द्रव्यमान = 12 + 2 x 16 = 44 g प्रति mole।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Physical Chemistry",
+  "year": 2020,
+  "type": "MCQ",
+  "question": "For the free expansion of an ideal gas into a vacuum under adiabatic conditions, which statement is correct?",
+  "options": [
+   "Work done by the gas is positive",
+   "Heat absorbed by the gas is positive",
+   "The internal energy of the gas remains unchanged",
+   "The temperature of the gas increases"
+  ],
+  "answer": 2,
+  "difficulty": 2,
+  "solution": "In free expansion against vacuum, work done is zero, and under adiabatic conditions heat exchange is also zero. By the first law, change in internal energy is zero, so temperature is unchanged.",
+  "source": "JEE Main 2020",
+  "question_hi": "रुद्धोष्म परिस्थितियों में आदर्श गैस के निर्वात में मुक्त प्रसार के लिए, कौन-सा कथन सही है?",
+  "options_hi": [
+   "गैस द्वारा किया गया कार्य धनात्मक है",
+   "गैस द्वारा अवशोषित ऊष्मा धनात्मक है",
+   "गैस की आंतरिक ऊर्जा अपरिवर्तित रहती है",
+   "गैस का तापमान बढ़ता है"
+  ],
+  "solution_hi": "निर्वात के विरुद्ध मुक्त प्रसार में किया गया कार्य शून्य होता है, और रुद्धोष्म परिस्थितियों में ऊष्मा विनिमय भी शून्य होता है। प्रथम नियम के अनुसार आंतरिक ऊर्जा में परिवर्तन शून्य होता है, इसलिए तापमान अपरिवर्तित रहता है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Physical Chemistry",
+  "year": 2021,
+  "type": "MCQ",
+  "question": "The pH of a 0.01 M aqueous solution of HCl at 298 K is",
+  "options": [
+   "1",
+   "2",
+   "7",
+   "12"
+  ],
+  "answer": 1,
+  "difficulty": 2,
+  "solution": "HCl is a strong acid and dissociates completely, so [H+] = 0.01 = 10^-2 M. pH = - log base 10 (10^-2) = 2.",
+  "source": "JEE Main 2021",
+  "question_hi": "298 K पर HCl के 0.01 M जलीय विलयन का pH है",
+  "options_hi": [
+   "1",
+   "2",
+   "7",
+   "12"
+  ],
+  "solution_hi": "HCl प्रबल अम्ल है और पूर्णतः वियोजित होता है, इसलिए [H+] = 0.01 = 10^-2 M। pH = - log base 10 (10^-2) = 2।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Physical Chemistry",
+  "year": 2019,
+  "type": "MCQ",
+  "question": "For the cell Zn(s) | Zn2+ || Cu2+ | Cu(s), given the standard reduction potential of Zn2+/Zn is -0.76 V and of Cu2+/Cu is +0.34 V, the standard cell potential is",
+  "options": [
+   "0.42 V",
+   "-1.10 V",
+   "1.10 V",
+   "-0.42 V"
+  ],
+  "answer": 2,
+  "difficulty": 3,
+  "solution": "E degree cell = E degree cathode - E degree anode = 0.34 - (-0.76) = 1.10 V. Copper is reduced and zinc is oxidised.",
+  "source": "JEE Main 2019",
+  "question_hi": "सेल Zn(s) | Zn2+ || Cu2+ | Cu(s) के लिए, Zn2+/Zn का मानक अपचयन विभव -0.76 V और Cu2+/Cu का +0.34 V दिया गया है, मानक सेल विभव है",
+  "options_hi": [
+   "0.42 V",
+   "-1.10 V",
+   "1.10 V",
+   "-0.42 V"
+  ],
+  "solution_hi": "E degree cell = E degree cathode - E degree anode = 0.34 - (-0.76) = 1.10 V। कॉपर का अपचयन होता है और ज़िंक का ऑक्सीकरण होता है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Organic Chemistry",
+  "year": 2022,
+  "type": "MCQ",
+  "question": "Which of the following compounds is the most acidic?",
+  "options": [
+   "Ethanol",
+   "Phenol",
+   "Diethyl ether",
+   "Ethane"
+  ],
+  "answer": 1,
+  "difficulty": 1,
+  "solution": "Phenol is most acidic because its conjugate base, the phenoxide ion, is resonance stabilised by the benzene ring. Ethanol, ether and ethane have no such stabilisation.",
+  "source": "JEE Main 2022",
+  "question_hi": "निम्नलिखित यौगिकों में से कौन-सा सबसे अधिक अम्लीय है?",
+  "options_hi": [
+   "Ethanol",
+   "Phenol",
+   "Diethyl ether",
+   "Ethane"
+  ],
+  "solution_hi": "Phenol सबसे अधिक अम्लीय है क्योंकि इसका संयुग्मी क्षार, phenoxide आयन, बेंजीन वलय द्वारा अनुनाद-स्थायीकृत होता है। Ethanol, ether और ethane में ऐसा स्थायीकरण नहीं होता।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Organic Chemistry",
+  "year": 2017,
+  "type": "MCQ",
+  "question": "Ozonolysis of ethene, followed by treatment with zinc and water, gives as the organic product",
+  "options": [
+   "Ethanol",
+   "Acetaldehyde",
+   "Formaldehyde",
+   "Formic acid"
+  ],
+  "answer": 2,
+  "difficulty": 1,
+  "solution": "Reductive ozonolysis cleaves the C=C bond of ethene, CH2=CH2, giving two molecules of formaldehyde, HCHO.",
+  "source": "JEE Main 2017",
+  "question_hi": "एथीन के ओज़ोनीकरण के बाद ज़िंक और जल से उपचार करने पर कार्बनिक उत्पाद के रूप में मिलता है",
+  "options_hi": [
+   "Ethanol",
+   "Acetaldehyde",
+   "Formaldehyde",
+   "Formic acid"
+  ],
+  "solution_hi": "अपचायक ओज़ोनीकरण एथीन, CH2=CH2, के C=C आबंध को तोड़ता है, जिससे formaldehyde, HCHO, के दो अणु प्राप्त होते हैं।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Organic Chemistry",
+  "year": 2021,
+  "type": "MCQ",
+  "question": "Acetaldehyde on treatment with dilute sodium hydroxide undergoes aldol condensation. The aldol addition product is",
+  "options": [
+   "2-hydroxypropanal",
+   "3-hydroxybutanal",
+   "Butanoic acid",
+   "Ethanol"
+  ],
+  "answer": 1,
+  "difficulty": 2,
+  "solution": "Two molecules of acetaldehyde combine: the alpha carbon of one adds to the carbonyl carbon of the other, giving CH3-CH(OH)-CH2-CHO, which is 3-hydroxybutanal.",
+  "source": "JEE Main 2021",
+  "question_hi": "Acetaldehyde तनु sodium hydroxide से उपचार पर aldol संघनन करता है। aldol योग उत्पाद है",
+  "options_hi": [
+   "2-hydroxypropanal",
+   "3-hydroxybutanal",
+   "Butanoic acid",
+   "Ethanol"
+  ],
+  "solution_hi": "Acetaldehyde के दो अणु जुड़ते हैं: एक का alpha कार्बन दूसरे के carbonyl कार्बन से जुड़ता है, जिससे CH3-CH(OH)-CH2-CHO प्राप्त होता है, जो 3-hydroxybutanal है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Organic Chemistry",
+  "year": 2020,
+  "type": "MCQ",
+  "question": "Which of the following alkyl halides reacts fastest by an SN1 mechanism?",
+  "options": [
+   "(CH3)3C-Br",
+   "CH3-Br",
+   "CH3CH2-Br",
+   "(CH3)2CH-Br"
+  ],
+  "answer": 0,
+  "difficulty": 3,
+  "solution": "SN1 rate depends on carbocation stability. (CH3)3C-Br forms a tertiary carbocation, the most stable, so it reacts fastest.",
+  "source": "JEE Main 2020",
+  "question_hi": "निम्नलिखित alkyl halides में से कौन-सा SN1 क्रियाविधि द्वारा सबसे तेज़ अभिक्रिया करता है?",
+  "options_hi": [
+   "(CH3)3C-Br",
+   "CH3-Br",
+   "CH3CH2-Br",
+   "(CH3)2CH-Br"
+  ],
+  "solution_hi": "SN1 की दर carbocation के स्थायित्व पर निर्भर करती है। (CH3)3C-Br तृतीयक carbocation बनाता है, जो सबसे स्थायी होता है, इसलिए यह सबसे तेज़ अभिक्रिया करता है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Inorganic Chemistry",
+  "year": 2019,
+  "type": "MCQ",
+  "question": "Which element has the highest electronegativity on the Pauling scale?",
+  "options": [
+   "Chlorine",
+   "Oxygen",
+   "Fluorine",
+   "Nitrogen"
+  ],
+  "answer": 2,
+  "difficulty": 1,
+  "solution": "Fluorine is the most electronegative element, with a Pauling value of about 4.0, as it is the smallest highly electron-attracting halogen.",
+  "source": "JEE Main 2019",
+  "question_hi": "Pauling पैमाने पर किस तत्व की विद्युतऋणात्मकता सबसे अधिक है?",
+  "options_hi": [
+   "Chlorine",
+   "Oxygen",
+   "Fluorine",
+   "Nitrogen"
+  ],
+  "solution_hi": "Fluorine सबसे अधिक विद्युतऋणात्मक तत्व है, जिसका Pauling मान लगभग 4.0 है, क्योंकि यह सबसे छोटा अत्यधिक इलेक्ट्रॉन-आकर्षक halogen है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Inorganic Chemistry",
+  "year": 2018,
+  "type": "MCQ",
+  "question": "The hybridization of carbon in methane, CH4, and its molecular shape are",
+  "options": [
+   "sp, linear",
+   "sp2, trigonal planar",
+   "sp3, tetrahedral",
+   "sp3, square planar"
+  ],
+  "answer": 2,
+  "difficulty": 2,
+  "solution": "Carbon in CH4 forms four sigma bonds with no lone pair, so it is sp3 hybridised and the molecule is tetrahedral with bond angle about 109.5 degrees.",
+  "source": "JEE Main 2018",
+  "question_hi": "Methane, CH4, में कार्बन का संकरण और उसका आणविक आकार हैं",
+  "options_hi": [
+   "sp, रैखिक",
+   "sp2, त्रिकोणीय समतलीय",
+   "sp3, चतुष्फलकीय",
+   "sp3, वर्ग समतलीय"
+  ],
+  "solution_hi": "CH4 में कार्बन बिना किसी एकाकी युग्म के चार sigma आबंध बनाता है, इसलिए यह sp3 संकरित होता है और अणु चतुष्फलकीय होता है, जिसका आबंध कोण लगभग 109.5 degrees होता है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Inorganic Chemistry",
+  "year": 2021,
+  "type": "MCQ",
+  "question": "The oxidation state of iron in K4[Fe(CN)6] is",
+  "options": [
+   "+3",
+   "+2",
+   "0",
+   "+6"
+  ],
+  "answer": 1,
+  "difficulty": 2,
+  "solution": "Let the oxidation state of Fe be x. Then 4 x (+1) + x + 6 x (-1) = 0, so x = +2.",
+  "source": "JEE Main 2021",
+  "question_hi": "K4[Fe(CN)6] में लोहे की ऑक्सीकरण अवस्था है",
+  "options_hi": [
+   "+3",
+   "+2",
+   "0",
+   "+6"
+  ],
+  "solution_hi": "मान लीजिए Fe की ऑक्सीकरण अवस्था x है। तब 4 x (+1) + x + 6 x (-1) = 0, इसलिए x = +2।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Chemistry",
+  "topic": "Inorganic Chemistry",
+  "year": 2023,
+  "type": "NAT",
+  "question": "The number of unpaired electrons in a high-spin Fe3+ ion (atomic number of Fe = 26) is",
+  "options": null,
+  "answer": 5,
+  "difficulty": 3,
+  "solution": "Fe3+ has the configuration 3d^5. In a high-spin state all five d electrons remain unpaired, one in each d orbital, by Hund's rule.",
+  "source": "JEE Main 2023",
+  "question_hi": "उच्च-स्पिन Fe3+ आयन (Fe का परमाणु क्रमांक = 26) में अयुग्मित इलेक्ट्रॉनों की संख्या है",
+  "options_hi": [],
+  "solution_hi": "Fe3+ का विन्यास 3d^5 होता है। उच्च-स्पिन अवस्था में Hund के नियम के अनुसार सभी पाँच d इलेक्ट्रॉन अयुग्मित रहते हैं, प्रत्येक d कक्षक में एक।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Algebra",
+  "year": 2019,
+  "type": "MCQ",
+  "question": "If alpha and beta are the roots of x^2 - 5x + 6 = 0, then alpha + beta is equal to",
+  "options": [
+   "6",
+   "-5",
+   "5",
+   "-6"
+  ],
+  "answer": 2,
+  "difficulty": 1,
+  "solution": "For x^2 - 5x + 6 = 0, sum of roots = - (coefficient of x) / (coefficient of x^2) = 5. The roots are 2 and 3, whose sum is indeed 5.",
+  "source": "JEE Main 2019",
+  "question_hi": "यदि alpha और beta, x^2 - 5x + 6 = 0 के मूल हैं, तो alpha + beta बराबर है",
+  "options_hi": [
+   "6",
+   "-5",
+   "5",
+   "-6"
+  ],
+  "solution_hi": "x^2 - 5x + 6 = 0 के लिए, मूलों का योग = - (x का गुणांक) / (x^2 का गुणांक) = 5 होता है। मूल 2 और 3 हैं, जिनका योग वास्तव में 5 है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Algebra",
+  "year": 2020,
+  "type": "MCQ",
+  "question": "The 10th term of the arithmetic progression 2, 5, 8, 11, ... is",
+  "options": [
+   "26",
+   "29",
+   "32",
+   "20"
+  ],
+  "answer": 1,
+  "difficulty": 1,
+  "solution": "Here a = 2 and common difference d = 3. The 10th term = a + 9d = 2 + 27 = 29.",
+  "source": "JEE Main 2020",
+  "question_hi": "समांतर श्रेढ़ी 2, 5, 8, 11, ... का 10th पद है",
+  "options_hi": [
+   "26",
+   "29",
+   "32",
+   "20"
+  ],
+  "solution_hi": "यहाँ a = 2 और सार्व अंतर d = 3 है। 10th पद = a + 9d = 2 + 27 = 29।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Algebra",
+  "year": 2021,
+  "type": "NAT",
+  "question": "The determinant of the matrix [[1, 2], [3, 4]] is",
+  "options": null,
+  "answer": -2,
+  "difficulty": 2,
+  "solution": "Determinant = 1 x 4 - 2 x 3 = 4 - 6 = -2.",
+  "source": "JEE Main 2021",
+  "question_hi": "मैट्रिक्स [[1, 2], [3, 4]] का सारणिक है",
+  "options_hi": [],
+  "solution_hi": "सारणिक = 1 x 4 - 2 x 3 = 4 - 6 = -2।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Algebra",
+  "year": 2022,
+  "type": "MCQ",
+  "question": "A fair die is rolled once. The probability of getting an even number is",
+  "options": [
+   "1/6",
+   "1/3",
+   "1/2",
+   "2/3"
+  ],
+  "answer": 2,
+  "difficulty": 2,
+  "solution": "The even outcomes are 2, 4 and 6, that is 3 favourable outcomes out of 6, so the probability is 3/6 = 1/2.",
+  "source": "JEE Main 2022",
+  "question_hi": "एक निष्पक्ष पासा एक बार फेंका जाता है। सम संख्या आने की प्रायिकता है",
+  "options_hi": [
+   "1/6",
+   "1/3",
+   "1/2",
+   "2/3"
+  ],
+  "solution_hi": "सम परिणाम 2, 4 और 6 हैं, अर्थात् 6 में से 3 अनुकूल परिणाम, इसलिए प्रायिकता 3/6 = 1/2 है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Calculus",
+  "year": 2018,
+  "type": "MCQ",
+  "question": "The value of limit as x tends to 0 of (sin x) / x is",
+  "options": [
+   "0",
+   "1",
+   "-1",
+   "does not exist"
+  ],
+  "answer": 1,
+  "difficulty": 1,
+  "solution": "This is the standard limit limit as x tends to 0 of (sin x) / x = 1, with x measured in radians.",
+  "source": "JEE Main 2018",
+  "question_hi": "x के 0 की ओर जाने पर (sin x) / x की सीमा का मान है",
+  "options_hi": [
+   "0",
+   "1",
+   "-1",
+   "अस्तित्व में नहीं है"
+  ],
+  "solution_hi": "यह मानक सीमा है: x के 0 की ओर जाने पर (sin x) / x की सीमा = 1, जहाँ x radians में मापा जाता है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Calculus",
+  "year": 2020,
+  "type": "MCQ",
+  "question": "The value of the integral from 0 to pi/2 of sin x dx is",
+  "options": [
+   "0",
+   "2",
+   "1",
+   "-1"
+  ],
+  "answer": 2,
+  "difficulty": 2,
+  "solution": "Integral of sin x is -cos x. Evaluating from 0 to pi/2 gives -cos (pi/2) + cos 0 = 0 + 1 = 1.",
+  "source": "JEE Main 2020",
+  "question_hi": "0 से pi/2 तक sin x dx के समाकल का मान है",
+  "options_hi": [
+   "0",
+   "2",
+   "1",
+   "-1"
+  ],
+  "solution_hi": "sin x का समाकल -cos x होता है। 0 से pi/2 तक मान रखने पर -cos (pi/2) + cos 0 = 0 + 1 = 1 प्राप्त होता है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Calculus",
+  "year": 2021,
+  "type": "MCQ",
+  "question": "The area under the curve y = x^2 from x = 0 to x = 1, in square units, is",
+  "options": [
+   "1",
+   "1/2",
+   "1/3",
+   "1/4"
+  ],
+  "answer": 2,
+  "difficulty": 3,
+  "solution": "Area = integral from 0 to 1 of x^2 dx = [x^3 / 3] from 0 to 1 = 1/3 square units.",
+  "source": "JEE Main 2021",
+  "question_hi": "x = 0 से x = 1 तक वक्र y = x^2 के नीचे का क्षेत्रफल, वर्ग इकाइयों में, है",
+  "options_hi": [
+   "1",
+   "1/2",
+   "1/3",
+   "1/4"
+  ],
+  "solution_hi": "क्षेत्रफल = 0 से 1 तक x^2 dx का समाकल = [x^3 / 3], 0 से 1 तक = 1/3 वर्ग इकाइयाँ।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Calculus",
+  "year": 2019,
+  "type": "MCQ",
+  "question": "If f(x) = x^3, then f'(2) is equal to",
+  "options": [
+   "6",
+   "8",
+   "12",
+   "3"
+  ],
+  "answer": 2,
+  "difficulty": 1,
+  "solution": "f'(x) = 3 x^2, so f'(2) = 3 x 4 = 12.",
+  "source": "JEE Main 2019",
+  "question_hi": "यदि f(x) = x^3 है, तो f'(2) बराबर है",
+  "options_hi": [
+   "6",
+   "8",
+   "12",
+   "3"
+  ],
+  "solution_hi": "f'(x) = 3 x^2, इसलिए f'(2) = 3 x 4 = 12।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry and Vectors",
+  "year": 2022,
+  "type": "MCQ",
+  "question": "The slope of a line perpendicular to the line y = 2x + 3 is",
+  "options": [
+   "2",
+   "-2",
+   "1/2",
+   "-1/2"
+  ],
+  "answer": 3,
+  "difficulty": 1,
+  "solution": "The given line has slope 2. Slopes of perpendicular lines multiply to -1, so the required slope is -1/2.",
+  "source": "JEE Main 2022",
+  "question_hi": "रेखा y = 2x + 3 पर लंब रेखा की प्रवणता है",
+  "options_hi": [
+   "2",
+   "-2",
+   "1/2",
+   "-1/2"
+  ],
+  "solution_hi": "दी गई रेखा की प्रवणता 2 है। लंब रेखाओं की प्रवणताओं का गुणनफल -1 होता है, इसलिए आवश्यक प्रवणता -1/2 है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry and Vectors",
+  "year": 2017,
+  "type": "MCQ",
+  "question": "The radius of the circle x^2 + y^2 = 25 is",
+  "options": [
+   "25",
+   "10",
+   "5",
+   "sqrt(5)"
+  ],
+  "answer": 2,
+  "difficulty": 1,
+  "solution": "Comparing with x^2 + y^2 = r^2 gives r^2 = 25, so the radius r = 5.",
+  "source": "JEE Main 2017",
+  "question_hi": "वृत्त x^2 + y^2 = 25 की त्रिज्या है",
+  "options_hi": [
+   "25",
+   "10",
+   "5",
+   "sqrt(5)"
+  ],
+  "solution_hi": "x^2 + y^2 = r^2 से तुलना करने पर r^2 = 25 मिलता है, इसलिए त्रिज्या r = 5 है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry and Vectors",
+  "year": 2020,
+  "type": "MCQ",
+  "question": "The magnitude of the vector 2 i + 3 j + 6 k is",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "49"
+  ],
+  "answer": 2,
+  "difficulty": 2,
+  "solution": "Magnitude = sqrt(2^2 + 3^2 + 6^2) = sqrt(4 + 9 + 36) = sqrt(49) = 7.",
+  "source": "JEE Main 2020",
+  "question_hi": "सदिश 2 i + 3 j + 6 k का परिमाण है",
+  "options_hi": [
+   "5",
+   "6",
+   "7",
+   "49"
+  ],
+  "solution_hi": "परिमाण = sqrt(2^2 + 3^2 + 6^2) = sqrt(4 + 9 + 36) = sqrt(49) = 7।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry and Vectors",
+  "year": 2023,
+  "type": "MCQ",
+  "question": "The distance of the point (1, 2, 2) from the origin is",
+  "options": [
+   "9",
+   "3",
+   "sqrt(5)",
+   "5"
+  ],
+  "answer": 1,
+  "difficulty": 3,
+  "solution": "Distance from origin = sqrt(1^2 + 2^2 + 2^2) = sqrt(1 + 4 + 4) = sqrt(9) = 3.",
+  "source": "JEE Main 2023",
+  "question_hi": "बिंदु (1, 2, 2) की मूलबिंदु से दूरी है",
+  "options_hi": [
+   "9",
+   "3",
+   "sqrt(5)",
+   "5"
+  ],
+  "solution_hi": "मूलबिंदु से दूरी = sqrt(1^2 + 2^2 + 2^2) = sqrt(1 + 4 + 4) = sqrt(9) = 3।"
+ }
 ]

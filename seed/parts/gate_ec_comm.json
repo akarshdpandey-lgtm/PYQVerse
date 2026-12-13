@@ -1,1 +1,596 @@
-[{"answer":0.5,"difficulty":2,"exam":"GATE-EC","options":null,"question":"The amplitude of a sinusoidal carrier is modulated by a single sinusoid to obtain the amplitude modulated signal s(t) = 5 cos(1600 pi t) + 20 cos(1800 pi t) + 5 cos(2000 pi t). The value of the modulation index is _____.","solution":"Compare with s(t) = Ac cos(wc t) + (Ac mu / 2) cos((wc - wm) t) + (Ac mu / 2) cos((wc + wm) t). Here Ac = 20 and Ac mu / 2 = 5, so mu = (2 x 5) / 20 = 0.5.","source":"GATE EC 2016","subject":"Communications","topic":"Analog Modulation","type":"NAT","year":2016},{"answer":1,"difficulty":1,"exam":"GATE-EC","options":["0.25","0.5","0.75","1"],"question":"Consider sinusoidal modulation in an AM system. Assuming no over-modulation, the modulation index (mu) when the maximum and minimum values of the envelope are 3 V and 1 V respectively is","solution":"Amax = Ac(1 + mu) and Amin = Ac(1 - mu), so mu = (Amax - Amin) / (Amax + Amin) = (3 - 1) / (3 + 1) = 0.5.","source":"GATE EC 2019","subject":"Communications","topic":"Analog Modulation","type":"MCQ","year":2019},{"answer":2,"difficulty":2,"exam":"GATE-EC","options":["90 kHz","150 kHz","180 kHz","270 kHz"],"question":"An FM signal has a peak frequency deviation of 75 kHz and the highest modulating frequency is 15 kHz. Using Carson's rule, the bandwidth of the FM signal is approximately","solution":"By Carson's rule, BW = 2 (delta f + fm) = 2 (75 + 15) kHz = 180 kHz. This bandwidth contains about 98% of the total FM power.","source":"GATE EC 2015","subject":"Communications","topic":"Analog Modulation","type":"MCQ","year":2015},{"answer":2,"difficulty":1,"exam":"GATE-EC","options":["8/6","12","16","8"],"question":"In a PCM system, if the code word length is increased from 6 bits to 8 bits, the signal to quantization noise ratio improves by a factor of","solution":"SQNR is proportional to L^2 where L = 2^n is the number of quantization levels. Going from 6 to 8 bits multiplies L by 4, so SQNR improves by 4^2 = 16 (equivalently 2^(2 x 2) = 16, about 12 dB).","source":"GATE EC 2017","subject":"Communications","topic":"Digital Communication","type":"MCQ","year":2017},{"answer":1,"difficulty":1,"exam":"GATE-EC","options":["s(t)","s(T - t)","s(-t)","s(t - T)"],"question":"A signal s(t) of duration T (0 <= t <= T) is transmitted over an AWGN channel. The impulse response of the filter matched to s(t), which maximizes the output SNR at t = T, is","solution":"A matched filter has impulse response h(t) = s*(T - t), i.e. the time-reversed (and conjugated) version of the signal. For a real signal this is s(T - t), and it maximizes the SNR at the sampling instant t = T.","source":"GATE EC 2018","subject":"Communications","topic":"Digital Communication","type":"MCQ","year":2018},{"answer":1,"difficulty":2,"exam":"GATE-EC","options":["Q(sqrt(Eb / N0))","Q(sqrt(2 Eb / N0))","Q(sqrt(Eb / (2 N0)))","Q(2 Eb / N0)"],"question":"For coherent BPSK signalling over an AWGN channel with two-sided noise PSD N0/2, the probability of bit error is given by","solution":"The two BPSK signals are separated by distance 2 sqrt(Eb), giving Pb = Q(d / (2 sigma)) with sigma^2 = N0/2. This simplifies to the standard result Pb = Q(sqrt(2 Eb / N0)).","source":"GATE EC 2020","subject":"Communications","topic":"Digital Communication","type":"MCQ","year":2020},{"answer":1,"difficulty":3,"exam":"GATE-EC","options":["increases linearly with W without bound","increases and approaches the finite limit 1.44 Pav / N0","decreases with W","remains constant for all W"],"question":"Consider an AWGN channel with bandwidth W and noise PSD N0/2. Let Pav denote the average transmit power constraint. Keeping Pav and N0 fixed, as the bandwidth W increases, the channel capacity C","solution":"By Shannon-Hartley, C = W log2(1 + Pav / (N0 W)). As W tends to infinity, C tends to (Pav / N0) log2(e) = 1.44 Pav / N0, a finite limit, so C rises with W but saturates.","source":"GATE EC 2025","subject":"Communications","topic":"Random Processes and Information Theory","type":"MCQ","year":2025},{"answer":4,"difficulty":1,"exam":"GATE-EC","options":null,"question":"A source transmits symbols from an alphabet of size 16. The value of the maximum achievable entropy (in bits) is _____.","solution":"Entropy is maximum when all symbols are equally likely. For an alphabet of size M = 16, Hmax = log2(16) = 4 bits per symbol.","source":"GATE EC 2024","subject":"Communications","topic":"Random Processes and Information Theory","type":"NAT","year":2024},{"answer":0,"difficulty":1,"exam":"GATE-EC","options":["rho_L / (2 pi epsilon0 r) in the radial direction","rho_L / (4 pi epsilon0 r^2) in the radial direction","rho_L / (2 pi epsilon0 r^2) in the radial direction","zero everywhere outside the line"],"question":"An infinitely long line charge with uniform charge density rho_L (C/m) lies along the z-axis in free space. The electric field at a radial distance r from the line is","solution":"Apply Gauss's law to a coaxial cylindrical surface of radius r and length L: E (2 pi r L) = rho_L L / epsilon0. Hence E = rho_L / (2 pi epsilon0 r), directed radially outward.","source":"GATE EC 2014","subject":"Electromagnetics","topic":"Electrostatics and Magnetostatics","type":"MCQ","year":2014},{"answer":1,"difficulty":2,"exam":"GATE-EC","options":["The normal component of E and the tangential component of D are continuous","The tangential component of E and the normal component of D are continuous","Both components of E are discontinuous","The tangential component of D and the normal component of E are continuous"],"question":"At the interface between two dielectric media (with no free surface charge on the interface), which of the following boundary conditions is correct?","solution":"From curl E = 0 in electrostatics, Et1 = Et2 (tangential E is continuous). From Gauss's law with zero free surface charge, Dn1 = Dn2 (normal D is continuous).","source":"GATE EC 2018","subject":"Electromagnetics","topic":"Electrostatics and Magnetostatics","type":"MCQ","year":2018},{"answer":2,"difficulty":1,"exam":"GATE-EC","options":["Q / (4 pi epsilon0 r^2)","Q / (4 pi epsilon0 R^2)","zero","Q r / (4 pi epsilon0 R^3)"],"question":"A conducting sphere of radius R carries a total charge Q in electrostatic equilibrium. The electric field at a point inside the sphere (r < R) is","solution":"In electrostatic equilibrium all the charge resides on the outer surface of the conductor. A Gaussian surface with r < R encloses no charge, so by Gauss's law the field inside is zero.","source":"GATE EC 2016","subject":"Electromagnetics","topic":"Electrostatics and Magnetostatics","type":"MCQ","year":2016},{"answer":1,"difficulty":1,"exam":"GATE-EC","options":["120 ohm","377 ohm","50 ohm","73 ohm"],"question":"The intrinsic impedance of free space is approximately","solution":"eta0 = sqrt(mu0 / epsilon0) = sqrt((4 pi x 10^(-7)) / (8.854 x 10^(-12))) which is approximately 120 pi = 377 ohm.","source":"GATE EC 2015","subject":"Electromagnetics","topic":"Maxwell Equations and EM Waves","type":"MCQ","year":2015},{"answer":1,"difficulty":3,"exam":"GATE-EC","options":["26.5 W/m^2","13.3 W/m^2","377 W/m^2","1.33 W/m^2"],"question":"A uniform plane wave travelling in free space has a peak electric field amplitude of 100 V/m. The average power density (magnitude of the average Poynting vector) carried by the wave is approximately","solution":"S_avg = E_rms^2 / eta0 = (100 / sqrt(2))^2 / 377 = 5000 / 377, which is approximately 13.3 W/m^2. The Poynting vector E x H gives the direction of power flow.","source":"GATE EC 2020","subject":"Electromagnetics","topic":"Maxwell Equations and EM Waves","type":"MCQ","year":2020},{"answer":1,"difficulty":2,"exam":"GATE-EC","options":["25%","49%","70%","85%"],"question":"A two-wire transmission line terminates in a television set. The VSWR measured on the line is 5.8. The percentage of the incident power that is reflected from the television set is","solution":"|Gamma| = (VSWR - 1) / (VSWR + 1) = 4.8 / 6.8 = 0.7 (approx). The reflected power fraction is |Gamma|^2 = 0.49, i.e. 49% of the incident power is reflected.","source":"GATE EC 2017","subject":"Electromagnetics","topic":"Transmission Lines and Waveguides","type":"MCQ","year":2017},{"answer":1,"difficulty":2,"exam":"GATE-EC","options":["1.875 GHz","3.75 GHz","7.5 GHz","15 GHz"],"question":"An air-filled rectangular waveguide has a broad-wall dimension a = 4 cm. The cutoff frequency of the dominant TE10 mode is","solution":"For the TE10 mode, fc = c / (2a) = (3 x 10^8) / (2 x 0.04) = 3.75 x 10^9 Hz = 3.75 GHz. TE10 is the dominant mode because it has the lowest cutoff frequency.","source":"GATE EC 2019","subject":"Electromagnetics","topic":"Transmission Lines and Waveguides","type":"MCQ","year":2019},{"answer":3,"difficulty":1,"exam":"GATE-EC","options":null,"question":"The number of distinct eigenvalues of the matrix A = [[2, 2, 3, 3], [0, 1, 1, 1], [0, 0, 3, 3], [0, 0, 0, 2]] is equal to _____.","solution":"A is upper triangular, so its eigenvalues are the diagonal entries 2, 1, 3 and 2. The distinct values are {1, 2, 3}, so the number of distinct eigenvalues is 3.","source":"GATE EC 2019","subject":"Engineering Mathematics","topic":"Linear Algebra","type":"NAT","year":2019},{"answer":2,"difficulty":3,"exam":"GATE-EC","options":["8","14","26","30"],"question":"If the vectors (1, 1, 2), (7, 3, x) and (2, 3, 1) in R^3 are linearly dependent, the value of x is","solution":"Linear dependence requires the determinant to vanish: det[[1,1,2],[7,3,x],[2,3,1]] = (3 - 3x) - (7 - 2x) + 2(21 - 6) = 26 - x = 0. Hence x = 26.","source":"GATE EC 2021","subject":"Engineering Mathematics","topic":"Linear Algebra","type":"MCQ","year":2021},{"answer":1,"difficulty":1,"exam":"GATE-EC","options":["1","2","3","0"],"question":"The rank of the matrix [[1, 2, 3], [2, 4, 6], [1, 1, 1]] is","solution":"The second row is twice the first row, so it adds no independent row. The first and third rows are linearly independent, hence the rank is 2.","source":"GATE EC 2017","subject":"Engineering Mathematics","topic":"Linear Algebra","type":"MCQ","year":2017},{"answer":2,"difficulty":2,"exam":"GATE-EC","options":["-2","0","2","4"],"question":"The function f(x) = x^3 - 3x has a local maximum at x = -1, and the local maximum value is","solution":"f'(x) = 3x^2 - 3 = 0 gives x = 1 and x = -1. f''(x) = 6x is negative at x = -1, so it is a local maximum, with f(-1) = -1 + 3 = 2.","source":"GATE EC 2018","subject":"Engineering Mathematics","topic":"Calculus and Differential Equations","type":"MCQ","year":2018},{"answer":1,"difficulty":3,"exam":"GATE-EC","options":["circles and rectangular hyperbolas","rectangular hyperbolas and circles","parabolas and circles","hyperbolas and parabolas"],"question":"The families of curves represented by the solution of the equation dy/dx = -(x/y)^n for n = -1 and n = 1 respectively are","solution":"For n = -1: dy/dx = -y/x gives x dy + y dx = 0, i.e. xy = constant, a family of rectangular hyperbolas. For n = 1: dy/dx = -x/y gives x dx + y dy = 0, i.e. x^2 + y^2 = constant, a family of circles.","source":"GATE EC 2019","subject":"Engineering Mathematics","topic":"Calculus and Differential Equations","type":"MCQ","year":2019},{"answer":2,"difficulty":3,"exam":"GATE-EC","options":["0","1","2","pi"],"question":"The value of the double integral over the region 0 <= y <= pi, y <= x <= pi of (sin x)/x dx dy is equal to","solution":"Swap the order of integration: the region becomes 0 <= x <= pi, 0 <= y <= x. The inner integral over y gives a factor x, so the integral is int_0^pi sin x dx = [-cos x]_0^pi = 2.","source":"GATE EC 2019","subject":"Engineering Mathematics","topic":"Calculus and Differential Equations","type":"MCQ","year":2019},{"answer":2,"difficulty":2,"exam":"GATE-EC","options":["0.4","0.5","0.6","0.75"],"question":"Box A contains 3 red and 2 blue balls, and box B contains 2 red and 3 blue balls. A box is chosen at random (equal probability) and a ball is drawn from it, which turns out to be red. The probability that the ball came from box A is","solution":"By Bayes' theorem, P(A | red) = P(A) P(red | A) / [P(A) P(red | A) + P(B) P(red | B)] = (0.5 x 3/5) / (0.5 x 3/5 + 0.5 x 2/5) = 3/5 = 0.6.","source":"GATE EC 2016","subject":"Engineering Mathematics","topic":"Probability and Complex Variables","type":"MCQ","year":2016},{"answer":1,"difficulty":2,"exam":"GATE-EC","options":["1","2","3","4"],"question":"Let X be a Poisson random variable such that P(X = 1) = P(X = 2). The mean of X is","solution":"For a Poisson variable with mean lambda, P(X = k) = e^(-lambda) lambda^k / k!. Setting P(X=1) = P(X=2) gives lambda = lambda^2 / 2, so lambda = 2 (lambda = 0 is trivial and excluded).","source":"GATE EC 2015","subject":"Engineering Mathematics","topic":"Probability and Complex Variables","type":"MCQ","year":2015},{"answer":1,"difficulty":1,"exam":"GATE-EC","options":["f(z) = 1/z","f(z) = e^z","f(z) = z_bar (conjugate of z)","f(z) = |z|^2"],"question":"Which one of the following functions is analytic over the entire complex plane?","solution":"e^z satisfies the Cauchy-Riemann equations at every point of the complex plane, so it is entire. In contrast, 1/z is singular at z = 0, and z_bar and |z|^2 do not satisfy the Cauchy-Riemann equations (except at isolated points).","source":"GATE EC 2019","subject":"Engineering Mathematics","topic":"Probability and Complex Variables","type":"MCQ","year":2019}]
+[
+ {
+  "answer": 0.5,
+  "difficulty": 2,
+  "exam": "GATE-EC",
+  "options": null,
+  "question": "The amplitude of a sinusoidal carrier is modulated by a single sinusoid to obtain the amplitude modulated signal s(t) = 5 cos(1600 pi t) + 20 cos(1800 pi t) + 5 cos(2000 pi t). The value of the modulation index is _____.",
+  "solution": "Compare with s(t) = Ac cos(wc t) + (Ac mu / 2) cos((wc - wm) t) + (Ac mu / 2) cos((wc + wm) t). Here Ac = 20 and Ac mu / 2 = 5, so mu = (2 x 5) / 20 = 0.5.",
+  "source": "GATE EC 2016",
+  "subject": "Communications",
+  "topic": "Analog Modulation",
+  "type": "NAT",
+  "year": 2016,
+  "question_hi": "Sinusoidal carrier के amplitude को एकल sinusoid द्वारा modulate करके amplitude modulated signal s(t) = 5 cos(1600 pi t) + 20 cos(1800 pi t) + 5 cos(2000 pi t) प्राप्त किया जाता है। Modulation index का मान _____ है।",
+  "options_hi": [],
+  "solution_hi": "s(t) = Ac cos(wc t) + (Ac mu / 2) cos((wc - wm) t) + (Ac mu / 2) cos((wc + wm) t) से तुलना कीजिए। यहाँ Ac = 20 और Ac mu / 2 = 5 है, अतः mu = (2 x 5) / 20 = 0.5।"
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": [
+   "0.25",
+   "0.5",
+   "0.75",
+   "1"
+  ],
+  "question": "Consider sinusoidal modulation in an AM system. Assuming no over-modulation, the modulation index (mu) when the maximum and minimum values of the envelope are 3 V and 1 V respectively is",
+  "solution": "Amax = Ac(1 + mu) and Amin = Ac(1 - mu), so mu = (Amax - Amin) / (Amax + Amin) = (3 - 1) / (3 + 1) = 0.5.",
+  "source": "GATE EC 2019",
+  "subject": "Communications",
+  "topic": "Analog Modulation",
+  "type": "MCQ",
+  "year": 2019,
+  "question_hi": "AM system में sinusoidal modulation पर विचार कीजिए। कोई over-modulation न मानते हुए, जब envelope के maximum और minimum मान क्रमशः 3 V और 1 V हों, तो modulation index (mu) है",
+  "options_hi": [
+   "0.25",
+   "0.5",
+   "0.75",
+   "1"
+  ],
+  "solution_hi": "Amax = Ac(1 + mu) और Amin = Ac(1 - mu) है, अतः mu = (Amax - Amin) / (Amax + Amin) = (3 - 1) / (3 + 1) = 0.5।"
+ },
+ {
+  "answer": 2,
+  "difficulty": 2,
+  "exam": "GATE-EC",
+  "options": [
+   "90 kHz",
+   "150 kHz",
+   "180 kHz",
+   "270 kHz"
+  ],
+  "question": "An FM signal has a peak frequency deviation of 75 kHz and the highest modulating frequency is 15 kHz. Using Carson's rule, the bandwidth of the FM signal is approximately",
+  "solution": "By Carson's rule, BW = 2 (delta f + fm) = 2 (75 + 15) kHz = 180 kHz. This bandwidth contains about 98% of the total FM power.",
+  "source": "GATE EC 2015",
+  "subject": "Communications",
+  "topic": "Analog Modulation",
+  "type": "MCQ",
+  "year": 2015,
+  "question_hi": "एक FM signal का peak frequency deviation 75 kHz है और उच्चतम modulating frequency 15 kHz है। Carson's rule का उपयोग करते हुए, FM signal की bandwidth लगभग है",
+  "options_hi": [
+   "90 kHz",
+   "150 kHz",
+   "180 kHz",
+   "270 kHz"
+  ],
+  "solution_hi": "Carson's rule द्वारा, BW = 2 (delta f + fm) = 2 (75 + 15) kHz = 180 kHz। इस bandwidth में कुल FM power का लगभग 98% होता है।"
+ },
+ {
+  "answer": 2,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": [
+   "8/6",
+   "12",
+   "16",
+   "8"
+  ],
+  "question": "In a PCM system, if the code word length is increased from 6 bits to 8 bits, the signal to quantization noise ratio improves by a factor of",
+  "solution": "SQNR is proportional to L^2 where L = 2^n is the number of quantization levels. Going from 6 to 8 bits multiplies L by 4, so SQNR improves by 4^2 = 16 (equivalently 2^(2 x 2) = 16, about 12 dB).",
+  "source": "GATE EC 2017",
+  "subject": "Communications",
+  "topic": "Digital Communication",
+  "type": "MCQ",
+  "year": 2017,
+  "question_hi": "PCM system में, यदि code word length 6 bits से बढ़ाकर 8 bits कर दी जाए, तो signal to quantization noise ratio किस गुणक से सुधरता है?",
+  "options_hi": [
+   "8/6",
+   "12",
+   "16",
+   "8"
+  ],
+  "solution_hi": "SQNR L^2 के समानुपाती होता है जहाँ L = 2^n quantization levels की संख्या है। 6 से 8 bits जाने पर L 4 गुना हो जाता है, अतः SQNR 4^2 = 16 गुना सुधरता है (समतुल्य रूप से 2^(2 x 2) = 16, लगभग 12 dB)।"
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": [
+   "s(t)",
+   "s(T - t)",
+   "s(-t)",
+   "s(t - T)"
+  ],
+  "question": "A signal s(t) of duration T (0 <= t <= T) is transmitted over an AWGN channel. The impulse response of the filter matched to s(t), which maximizes the output SNR at t = T, is",
+  "solution": "A matched filter has impulse response h(t) = s*(T - t), i.e. the time-reversed (and conjugated) version of the signal. For a real signal this is s(T - t), and it maximizes the SNR at the sampling instant t = T.",
+  "source": "GATE EC 2018",
+  "subject": "Communications",
+  "topic": "Digital Communication",
+  "type": "MCQ",
+  "year": 2018,
+  "question_hi": "अवधि T (0 <= t <= T) वाला signal s(t) AWGN channel पर transmitted किया जाता है। s(t) से matched filter का impulse response, जो t = T पर output SNR को अधिकतम करता है, है",
+  "options_hi": [
+   "s(t)",
+   "s(T - t)",
+   "s(-t)",
+   "s(t - T)"
+  ],
+  "solution_hi": "Matched filter का impulse response h(t) = s*(T - t) होता है, अर्थात signal का time-reversed (और conjugated) रूप। Real signal के लिए यह s(T - t) है, और यह sampling instant t = T पर SNR को अधिकतम करता है।"
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "GATE-EC",
+  "options": [
+   "Q(sqrt(Eb / N0))",
+   "Q(sqrt(2 Eb / N0))",
+   "Q(sqrt(Eb / (2 N0)))",
+   "Q(2 Eb / N0)"
+  ],
+  "question": "For coherent BPSK signalling over an AWGN channel with two-sided noise PSD N0/2, the probability of bit error is given by",
+  "solution": "The two BPSK signals are separated by distance 2 sqrt(Eb), giving Pb = Q(d / (2 sigma)) with sigma^2 = N0/2. This simplifies to the standard result Pb = Q(sqrt(2 Eb / N0)).",
+  "source": "GATE EC 2020",
+  "subject": "Communications",
+  "topic": "Digital Communication",
+  "type": "MCQ",
+  "year": 2020,
+  "question_hi": "दो-पक्षीय noise PSD N0/2 वाले AWGN channel पर coherent BPSK signalling के लिए, bit error की probability दी जाती है",
+  "options_hi": [
+   "Q(sqrt(Eb / N0))",
+   "Q(sqrt(2 Eb / N0))",
+   "Q(sqrt(Eb / (2 N0)))",
+   "Q(2 Eb / N0)"
+  ],
+  "solution_hi": "दो BPSK signals दूरी 2 sqrt(Eb) से अलग होते हैं, जिससे Pb = Q(d / (2 sigma)) मिलता है जहाँ sigma^2 = N0/2 है। यह मानक परिणाम Pb = Q(sqrt(2 Eb / N0)) में सरल हो जाता है।"
+ },
+ {
+  "answer": 1,
+  "difficulty": 3,
+  "exam": "GATE-EC",
+  "options": [
+   "increases linearly with W without bound",
+   "increases and approaches the finite limit 1.44 Pav / N0",
+   "decreases with W",
+   "remains constant for all W"
+  ],
+  "question": "Consider an AWGN channel with bandwidth W and noise PSD N0/2. Let Pav denote the average transmit power constraint. Keeping Pav and N0 fixed, as the bandwidth W increases, the channel capacity C",
+  "solution": "By Shannon-Hartley, C = W log2(1 + Pav / (N0 W)). As W tends to infinity, C tends to (Pav / N0) log2(e) = 1.44 Pav / N0, a finite limit, so C rises with W but saturates.",
+  "source": "GATE EC 2025",
+  "subject": "Communications",
+  "topic": "Random Processes and Information Theory",
+  "type": "MCQ",
+  "year": 2025,
+  "question_hi": "Bandwidth W और noise PSD N0/2 वाले AWGN channel पर विचार कीजिए। Pav average transmit power constraint को दर्शाता है। Pav और N0 को fixed रखते हुए, जैसे-जैसे bandwidth W बढ़ती है, channel capacity C",
+  "options_hi": [
+   "W के साथ बिना सीमा के linearly बढ़ती है",
+   "बढ़ती है और finite limit 1.44 Pav / N0 के निकट पहुँचती है",
+   "W के साथ घटती है",
+   "सभी W के लिए constant रहती है"
+  ],
+  "solution_hi": "Shannon-Hartley द्वारा, C = W log2(1 + Pav / (N0 W))। जैसे-जैसे W अनंत की ओर जाता है, C (Pav / N0) log2(e) = 1.44 Pav / N0 की ओर जाता है, जो finite limit है, अतः C W के साथ बढ़ता है परंतु saturate हो जाता है।"
+ },
+ {
+  "answer": 4,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": null,
+  "question": "A source transmits symbols from an alphabet of size 16. The value of the maximum achievable entropy (in bits) is _____.",
+  "solution": "Entropy is maximum when all symbols are equally likely. For an alphabet of size M = 16, Hmax = log2(16) = 4 bits per symbol.",
+  "source": "GATE EC 2024",
+  "subject": "Communications",
+  "topic": "Random Processes and Information Theory",
+  "type": "NAT",
+  "year": 2024,
+  "question_hi": "एक source आकार 16 वाले alphabet से symbols transmit करता है। अधिकतम प्राप्त की जा सकने वाली entropy (bits में) का मान _____ है।",
+  "options_hi": [],
+  "solution_hi": "Entropy तब अधिकतम होती है जब सभी symbols समान रूप से संभावित हों। आकार M = 16 वाले alphabet के लिए, Hmax = log2(16) = 4 bits per symbol।"
+ },
+ {
+  "answer": 0,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": [
+   "rho_L / (2 pi epsilon0 r) in the radial direction",
+   "rho_L / (4 pi epsilon0 r^2) in the radial direction",
+   "rho_L / (2 pi epsilon0 r^2) in the radial direction",
+   "zero everywhere outside the line"
+  ],
+  "question": "An infinitely long line charge with uniform charge density rho_L (C/m) lies along the z-axis in free space. The electric field at a radial distance r from the line is",
+  "solution": "Apply Gauss's law to a coaxial cylindrical surface of radius r and length L: E (2 pi r L) = rho_L L / epsilon0. Hence E = rho_L / (2 pi epsilon0 r), directed radially outward.",
+  "source": "GATE EC 2014",
+  "subject": "Electromagnetics",
+  "topic": "Electrostatics and Magnetostatics",
+  "type": "MCQ",
+  "year": 2014,
+  "question_hi": "एकसमान charge density rho_L (C/m) वाली अनंत लंबी line charge free space में z-axis के अनुदिश स्थित है। Line से radial दूरी r पर electric field है",
+  "options_hi": [
+   "rho_L / (2 pi epsilon0 r) radial दिशा में",
+   "rho_L / (4 pi epsilon0 r^2) radial दिशा में",
+   "rho_L / (2 pi epsilon0 r^2) radial दिशा में",
+   "line के बाहर हर जगह zero"
+  ],
+  "solution_hi": "त्रिज्या r और लंबाई L वाले coaxial cylindrical surface पर Gauss's law लागू कीजिए: E (2 pi r L) = rho_L L / epsilon0। अतः E = rho_L / (2 pi epsilon0 r) है, radial रूप से बाहर की ओर निर्देशित।"
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "GATE-EC",
+  "options": [
+   "The normal component of E and the tangential component of D are continuous",
+   "The tangential component of E and the normal component of D are continuous",
+   "Both components of E are discontinuous",
+   "The tangential component of D and the normal component of E are continuous"
+  ],
+  "question": "At the interface between two dielectric media (with no free surface charge on the interface), which of the following boundary conditions is correct?",
+  "solution": "From curl E = 0 in electrostatics, Et1 = Et2 (tangential E is continuous). From Gauss's law with zero free surface charge, Dn1 = Dn2 (normal D is continuous).",
+  "source": "GATE EC 2018",
+  "subject": "Electromagnetics",
+  "topic": "Electrostatics and Magnetostatics",
+  "type": "MCQ",
+  "year": 2018,
+  "question_hi": "दो dielectric media के बीच interface पर (interface पर कोई free surface charge नहीं है), निम्नलिखित boundary conditions में से कौन-सी सही है?",
+  "options_hi": [
+   "E का normal component और D का tangential component continuous होते हैं",
+   "E का tangential component और D का normal component continuous होते हैं",
+   "E के दोनों components discontinuous होते हैं",
+   "D का tangential component और E का normal component continuous होते हैं"
+  ],
+  "solution_hi": "Electrostatics में curl E = 0 से, Et1 = Et2 (tangential E continuous होता है)। Zero free surface charge के साथ Gauss's law से, Dn1 = Dn2 (normal D continuous होता है)।"
+ },
+ {
+  "answer": 2,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": [
+   "Q / (4 pi epsilon0 r^2)",
+   "Q / (4 pi epsilon0 R^2)",
+   "zero",
+   "Q r / (4 pi epsilon0 R^3)"
+  ],
+  "question": "A conducting sphere of radius R carries a total charge Q in electrostatic equilibrium. The electric field at a point inside the sphere (r < R) is",
+  "solution": "In electrostatic equilibrium all the charge resides on the outer surface of the conductor. A Gaussian surface with r < R encloses no charge, so by Gauss's law the field inside is zero.",
+  "source": "GATE EC 2016",
+  "subject": "Electromagnetics",
+  "topic": "Electrostatics and Magnetostatics",
+  "type": "MCQ",
+  "year": 2016,
+  "question_hi": "त्रिज्या R वाला conducting sphere electrostatic equilibrium में कुल charge Q रखता है। Sphere के भीतर किसी बिंदु (r < R) पर electric field है",
+  "options_hi": [
+   "Q / (4 pi epsilon0 r^2)",
+   "Q / (4 pi epsilon0 R^2)",
+   "zero",
+   "Q r / (4 pi epsilon0 R^3)"
+  ],
+  "solution_hi": "Electrostatic equilibrium में सभी charge conductor की बाहरी सतह पर रहता है। r < R वाला Gaussian surface कोई charge enclose नहीं करता, अतः Gauss's law द्वारा भीतर field zero होता है।"
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": [
+   "120 ohm",
+   "377 ohm",
+   "50 ohm",
+   "73 ohm"
+  ],
+  "question": "The intrinsic impedance of free space is approximately",
+  "solution": "eta0 = sqrt(mu0 / epsilon0) = sqrt((4 pi x 10^(-7)) / (8.854 x 10^(-12))) which is approximately 120 pi = 377 ohm.",
+  "source": "GATE EC 2015",
+  "subject": "Electromagnetics",
+  "topic": "Maxwell Equations and EM Waves",
+  "type": "MCQ",
+  "year": 2015,
+  "question_hi": "Free space का intrinsic impedance लगभग है",
+  "options_hi": [
+   "120 ohm",
+   "377 ohm",
+   "50 ohm",
+   "73 ohm"
+  ],
+  "solution_hi": "eta0 = sqrt(mu0 / epsilon0) = sqrt((4 pi x 10^(-7)) / (8.854 x 10^(-12))) जो लगभग 120 pi = 377 ohm है।"
+ },
+ {
+  "answer": 1,
+  "difficulty": 3,
+  "exam": "GATE-EC",
+  "options": [
+   "26.5 W/m^2",
+   "13.3 W/m^2",
+   "377 W/m^2",
+   "1.33 W/m^2"
+  ],
+  "question": "A uniform plane wave travelling in free space has a peak electric field amplitude of 100 V/m. The average power density (magnitude of the average Poynting vector) carried by the wave is approximately",
+  "solution": "S_avg = E_rms^2 / eta0 = (100 / sqrt(2))^2 / 377 = 5000 / 377, which is approximately 13.3 W/m^2. The Poynting vector E x H gives the direction of power flow.",
+  "source": "GATE EC 2020",
+  "subject": "Electromagnetics",
+  "topic": "Maxwell Equations and EM Waves",
+  "type": "MCQ",
+  "year": 2020,
+  "question_hi": "Free space में चल रही uniform plane wave का peak electric field amplitude 100 V/m है। Wave द्वारा ले जाई गई average power density (average Poynting vector का परिमाण) लगभग है",
+  "options_hi": [
+   "26.5 W/m^2",
+   "13.3 W/m^2",
+   "377 W/m^2",
+   "1.33 W/m^2"
+  ],
+  "solution_hi": "S_avg = E_rms^2 / eta0 = (100 / sqrt(2))^2 / 377 = 5000 / 377, जो लगभग 13.3 W/m^2 है। Poynting vector E x H power flow की दिशा देता है।"
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "GATE-EC",
+  "options": [
+   "25%",
+   "49%",
+   "70%",
+   "85%"
+  ],
+  "question": "A two-wire transmission line terminates in a television set. The VSWR measured on the line is 5.8. The percentage of the incident power that is reflected from the television set is",
+  "solution": "|Gamma| = (VSWR - 1) / (VSWR + 1) = 4.8 / 6.8 = 0.7 (approx). The reflected power fraction is |Gamma|^2 = 0.49, i.e. 49% of the incident power is reflected.",
+  "source": "GATE EC 2017",
+  "subject": "Electromagnetics",
+  "topic": "Transmission Lines and Waveguides",
+  "type": "MCQ",
+  "year": 2017,
+  "question_hi": "एक two-wire transmission line television set पर समाप्त होती है। Line पर मापा गया VSWR 5.8 है। Television set से reflected incident power का प्रतिशत है",
+  "options_hi": [
+   "25%",
+   "49%",
+   "70%",
+   "85%"
+  ],
+  "solution_hi": "|Gamma| = (VSWR - 1) / (VSWR + 1) = 4.8 / 6.8 = 0.7 (लगभग)। Reflected power fraction |Gamma|^2 = 0.49 है, अर्थात incident power का 49% reflected होता है।"
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "GATE-EC",
+  "options": [
+   "1.875 GHz",
+   "3.75 GHz",
+   "7.5 GHz",
+   "15 GHz"
+  ],
+  "question": "An air-filled rectangular waveguide has a broad-wall dimension a = 4 cm. The cutoff frequency of the dominant TE10 mode is",
+  "solution": "For the TE10 mode, fc = c / (2a) = (3 x 10^8) / (2 x 0.04) = 3.75 x 10^9 Hz = 3.75 GHz. TE10 is the dominant mode because it has the lowest cutoff frequency.",
+  "source": "GATE EC 2019",
+  "subject": "Electromagnetics",
+  "topic": "Transmission Lines and Waveguides",
+  "type": "MCQ",
+  "year": 2019,
+  "question_hi": "Air-filled rectangular waveguide का broad-wall dimension a = 4 cm है। Dominant TE10 mode की cutoff frequency है",
+  "options_hi": [
+   "1.875 GHz",
+   "3.75 GHz",
+   "7.5 GHz",
+   "15 GHz"
+  ],
+  "solution_hi": "TE10 mode के लिए, fc = c / (2a) = (3 x 10^8) / (2 x 0.04) = 3.75 x 10^9 Hz = 3.75 GHz। TE10 dominant mode है क्योंकि इसकी cutoff frequency सबसे कम होती है।"
+ },
+ {
+  "answer": 3,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": null,
+  "question": "The number of distinct eigenvalues of the matrix A = [[2, 2, 3, 3], [0, 1, 1, 1], [0, 0, 3, 3], [0, 0, 0, 2]] is equal to _____.",
+  "solution": "A is upper triangular, so its eigenvalues are the diagonal entries 2, 1, 3 and 2. The distinct values are {1, 2, 3}, so the number of distinct eigenvalues is 3.",
+  "source": "GATE EC 2019",
+  "subject": "Engineering Mathematics",
+  "topic": "Linear Algebra",
+  "type": "NAT",
+  "year": 2019,
+  "question_hi": "Matrix A = [[2, 2, 3, 3], [0, 1, 1, 1], [0, 0, 3, 3], [0, 0, 0, 2]] के भिन्न eigenvalues की संख्या _____ के बराबर है।",
+  "options_hi": [],
+  "solution_hi": "A upper triangular है, अतः इसके eigenvalues diagonal entries 2, 1, 3 और 2 हैं। भिन्न मान {1, 2, 3} हैं, अतः भिन्न eigenvalues की संख्या 3 है।"
+ },
+ {
+  "answer": 2,
+  "difficulty": 3,
+  "exam": "GATE-EC",
+  "options": [
+   "8",
+   "14",
+   "26",
+   "30"
+  ],
+  "question": "If the vectors (1, 1, 2), (7, 3, x) and (2, 3, 1) in R^3 are linearly dependent, the value of x is",
+  "solution": "Linear dependence requires the determinant to vanish: det[[1,1,2],[7,3,x],[2,3,1]] = (3 - 3x) - (7 - 2x) + 2(21 - 6) = 26 - x = 0. Hence x = 26.",
+  "source": "GATE EC 2021",
+  "subject": "Engineering Mathematics",
+  "topic": "Linear Algebra",
+  "type": "MCQ",
+  "year": 2021,
+  "question_hi": "यदि R^3 में vectors (1, 1, 2), (7, 3, x) और (2, 3, 1) linearly dependent हों, तो x का मान है",
+  "options_hi": [
+   "8",
+   "14",
+   "26",
+   "30"
+  ],
+  "solution_hi": "Linear dependence के लिए determinant का zero होना आवश्यक है: det[[1,1,2],[7,3,x],[2,3,1]] = (3 - 3x) - (7 - 2x) + 2(21 - 6) = 26 - x = 0। अतः x = 26।"
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "0"
+  ],
+  "question": "The rank of the matrix [[1, 2, 3], [2, 4, 6], [1, 1, 1]] is",
+  "solution": "The second row is twice the first row, so it adds no independent row. The first and third rows are linearly independent, hence the rank is 2.",
+  "source": "GATE EC 2017",
+  "subject": "Engineering Mathematics",
+  "topic": "Linear Algebra",
+  "type": "MCQ",
+  "year": 2017,
+  "question_hi": "Matrix [[1, 2, 3], [2, 4, 6], [1, 1, 1]] की rank है",
+  "options_hi": [
+   "1",
+   "2",
+   "3",
+   "0"
+  ],
+  "solution_hi": "दूसरी row पहली row की दोगुनी है, अतः वह कोई independent row नहीं जोड़ती। पहली और तीसरी rows linearly independent हैं, अतः rank 2 है।"
+ },
+ {
+  "answer": 2,
+  "difficulty": 2,
+  "exam": "GATE-EC",
+  "options": [
+   "-2",
+   "0",
+   "2",
+   "4"
+  ],
+  "question": "The function f(x) = x^3 - 3x has a local maximum at x = -1, and the local maximum value is",
+  "solution": "f'(x) = 3x^2 - 3 = 0 gives x = 1 and x = -1. f''(x) = 6x is negative at x = -1, so it is a local maximum, with f(-1) = -1 + 3 = 2.",
+  "source": "GATE EC 2018",
+  "subject": "Engineering Mathematics",
+  "topic": "Calculus and Differential Equations",
+  "type": "MCQ",
+  "year": 2018,
+  "question_hi": "Function f(x) = x^3 - 3x का x = -1 पर local maximum है, और local maximum मान है",
+  "options_hi": [
+   "-2",
+   "0",
+   "2",
+   "4"
+  ],
+  "solution_hi": "f'(x) = 3x^2 - 3 = 0 से x = 1 और x = -1 मिलते हैं। f''(x) = 6x, x = -1 पर ऋणात्मक है, अतः यह local maximum है, जहाँ f(-1) = -1 + 3 = 2 है।"
+ },
+ {
+  "answer": 1,
+  "difficulty": 3,
+  "exam": "GATE-EC",
+  "options": [
+   "circles and rectangular hyperbolas",
+   "rectangular hyperbolas and circles",
+   "parabolas and circles",
+   "hyperbolas and parabolas"
+  ],
+  "question": "The families of curves represented by the solution of the equation dy/dx = -(x/y)^n for n = -1 and n = 1 respectively are",
+  "solution": "For n = -1: dy/dx = -y/x gives x dy + y dx = 0, i.e. xy = constant, a family of rectangular hyperbolas. For n = 1: dy/dx = -x/y gives x dx + y dy = 0, i.e. x^2 + y^2 = constant, a family of circles.",
+  "source": "GATE EC 2019",
+  "subject": "Engineering Mathematics",
+  "topic": "Calculus and Differential Equations",
+  "type": "MCQ",
+  "year": 2019,
+  "question_hi": "समीकरण dy/dx = -(x/y)^n के हल द्वारा निरूपित curves के परिवार, क्रमशः n = -1 और n = 1 के लिए, हैं",
+  "options_hi": [
+   "वृत्त और rectangular hyperbolas",
+   "rectangular hyperbolas और वृत्त",
+   "parabolas और वृत्त",
+   "hyperbolas और parabolas"
+  ],
+  "solution_hi": "n = -1 के लिए: dy/dx = -y/x से x dy + y dx = 0 मिलता है, अर्थात xy = constant, rectangular hyperbolas का परिवार। n = 1 के लिए: dy/dx = -x/y से x dx + y dy = 0 मिलता है, अर्थात x^2 + y^2 = constant, वृत्तों का परिवार।"
+ },
+ {
+  "answer": 2,
+  "difficulty": 3,
+  "exam": "GATE-EC",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "pi"
+  ],
+  "question": "The value of the double integral over the region 0 <= y <= pi, y <= x <= pi of (sin x)/x dx dy is equal to",
+  "solution": "Swap the order of integration: the region becomes 0 <= x <= pi, 0 <= y <= x. The inner integral over y gives a factor x, so the integral is int_0^pi sin x dx = [-cos x]_0^pi = 2.",
+  "source": "GATE EC 2019",
+  "subject": "Engineering Mathematics",
+  "topic": "Calculus and Differential Equations",
+  "type": "MCQ",
+  "year": 2019,
+  "question_hi": "क्षेत्र 0 <= y <= pi, y <= x <= pi पर (sin x)/x dx dy के double integral का मान बराबर है",
+  "options_hi": [
+   "0",
+   "1",
+   "2",
+   "pi"
+  ],
+  "solution_hi": "Integration का क्रम बदलिए: क्षेत्र 0 <= x <= pi, 0 <= y <= x हो जाता है। y पर inner integral गुणक x देता है, अतः integral int_0^pi sin x dx = [-cos x]_0^pi = 2 है।"
+ },
+ {
+  "answer": 2,
+  "difficulty": 2,
+  "exam": "GATE-EC",
+  "options": [
+   "0.4",
+   "0.5",
+   "0.6",
+   "0.75"
+  ],
+  "question": "Box A contains 3 red and 2 blue balls, and box B contains 2 red and 3 blue balls. A box is chosen at random (equal probability) and a ball is drawn from it, which turns out to be red. The probability that the ball came from box A is",
+  "solution": "By Bayes' theorem, P(A | red) = P(A) P(red | A) / [P(A) P(red | A) + P(B) P(red | B)] = (0.5 x 3/5) / (0.5 x 3/5 + 0.5 x 2/5) = 3/5 = 0.6.",
+  "source": "GATE EC 2016",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability and Complex Variables",
+  "type": "MCQ",
+  "year": 2016,
+  "question_hi": "Box A में 3 लाल और 2 नीली गेंदें हैं, और box B में 2 लाल और 3 नीली गेंदें हैं। एक box यादृच्छिक रूप से (समान probability) चुना जाता है और उसमें से एक गेंद निकाली जाती है, जो लाल निकलती है। गेंद के box A से आने की probability है",
+  "options_hi": [
+   "0.4",
+   "0.5",
+   "0.6",
+   "0.75"
+  ],
+  "solution_hi": "Bayes' theorem द्वारा, P(A | red) = P(A) P(red | A) / [P(A) P(red | A) + P(B) P(red | B)] = (0.5 x 3/5) / (0.5 x 3/5 + 0.5 x 2/5) = 3/5 = 0.6।"
+ },
+ {
+  "answer": 1,
+  "difficulty": 2,
+  "exam": "GATE-EC",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "question": "Let X be a Poisson random variable such that P(X = 1) = P(X = 2). The mean of X is",
+  "solution": "For a Poisson variable with mean lambda, P(X = k) = e^(-lambda) lambda^k / k!. Setting P(X=1) = P(X=2) gives lambda = lambda^2 / 2, so lambda = 2 (lambda = 0 is trivial and excluded).",
+  "source": "GATE EC 2015",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability and Complex Variables",
+  "type": "MCQ",
+  "year": 2015,
+  "question_hi": "मान लीजिए X Poisson random variable है ऐसा कि P(X = 1) = P(X = 2)। X का mean है",
+  "options_hi": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "solution_hi": "Mean lambda वाले Poisson variable के लिए, P(X = k) = e^(-lambda) lambda^k / k!। P(X=1) = P(X=2) रखने पर lambda = lambda^2 / 2 मिलता है, अतः lambda = 2 (lambda = 0 trivial है और excluded है)।"
+ },
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-EC",
+  "options": [
+   "f(z) = 1/z",
+   "f(z) = e^z",
+   "f(z) = z_bar (conjugate of z)",
+   "f(z) = |z|^2"
+  ],
+  "question": "Which one of the following functions is analytic over the entire complex plane?",
+  "solution": "e^z satisfies the Cauchy-Riemann equations at every point of the complex plane, so it is entire. In contrast, 1/z is singular at z = 0, and z_bar and |z|^2 do not satisfy the Cauchy-Riemann equations (except at isolated points).",
+  "source": "GATE EC 2019",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability and Complex Variables",
+  "type": "MCQ",
+  "year": 2019,
+  "question_hi": "निम्नलिखित functions में से कौन-सा संपूर्ण complex plane पर analytic है?",
+  "options_hi": [
+   "f(z) = 1/z",
+   "f(z) = e^z",
+   "f(z) = z_bar (z का conjugate)",
+   "f(z) = |z|^2"
+  ],
+  "solution_hi": "e^z complex plane के प्रत्येक बिंदु पर Cauchy-Riemann equations को संतुष्ट करता है, अतः यह entire है। इसके विपरीत, 1/z, z = 0 पर singular है, और z_bar तथा |z|^2 Cauchy-Riemann equations को संतुष्ट नहीं करते (isolated points को छोड़कर)।"
+ }
+]

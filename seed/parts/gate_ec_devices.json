@@ -1,327 +1,612 @@
 [
-  {
-    "exam": "GATE-EC",
-    "subject": "Digital Circuits",
-    "topic": "Boolean Algebra and Combinational Circuits",
-    "year": 2016,
-    "type": "MCQ",
-    "question": "The minimized sum-of-products expression for the Boolean function F(A,B,C,D) = sum m(0, 2, 5, 7, 8, 10, 13, 15) is",
-    "options": ["B D + B' D'", "B D' + B' D", "A D + A' D'", "B C + B' C'"],
-    "answer": 0,
-    "difficulty": 2,
-    "solution": "On the K-map the eight minterms form two quads: one with B=1,D=1 and one with B=0,D=0. So F = B D + B' D', i.e. the XNOR of B and D.",
-    "source": "GATE EC 2016"
-  },
-  {
-    "exam": "GATE-EC",
-    "subject": "Digital Circuits",
-    "topic": "Boolean Algebra and Combinational Circuits",
-    "year": 2015,
-    "type": "MCQ",
-    "question": "The Boolean expression Y = A B + A B' + A' B simplifies to",
-    "options": ["A + B", "A B", "A' + B'", "A xor B"],
-    "answer": 0,
-    "difficulty": 1,
-    "solution": "A B + A B' = A(B + B') = A. Then A + A' B = (A + A')(A + B) = A + B. Hence Y = A + B.",
-    "source": "GATE EC 2015"
-  },
-  {
-    "exam": "GATE-EC",
-    "subject": "Digital Circuits",
-    "topic": "Boolean Algebra and Combinational Circuits",
-    "year": 2018,
-    "type": "MCQ",
-    "question": "An 8-to-1 multiplexer has select lines S2 S1 S0 = A B C (A is MSB). Its data inputs are I1 = I3 = I5 = I6 = 1 and I0 = I2 = I4 = I7 = 0. The function implemented by the multiplexer is",
-    "options": ["F = sum m(1, 3, 5, 6)", "F = sum m(0, 2, 4, 7)", "F = sum m(1, 2, 4, 6)", "F = product M(1, 3, 5, 6)"],
-    "answer": 0,
-    "difficulty": 2,
-    "solution": "A multiplexer output is 1 exactly for those select combinations whose data input is 1. Inputs I1, I3, I5 and I6 are 1, so the output is the sum of minterms 1, 3, 5 and 6.",
-    "source": "GATE EC 2018"
-  },
-  {
-    "exam": "GATE-EC",
-    "subject": "Digital Circuits",
-    "topic": "Sequential Circuits and Counters",
-    "year": 2017,
-    "type": "NAT",
-    "question": "The minimum number of flip-flops required to design a mod-12 counter is _____.",
-    "options": null,
-    "answer": 4,
-    "difficulty": 1,
-    "solution": "With n flip-flops at most 2^n states are possible. 2^3 = 8 < 12 while 2^4 = 16 >= 12, so 4 flip-flops are necessary and sufficient.",
-    "source": "GATE EC 2017"
-  },
-  {
-    "exam": "GATE-EC",
-    "subject": "Digital Circuits",
-    "topic": "Sequential Circuits and Counters",
-    "year": 2019,
-    "type": "MCQ",
-    "question": "A D flip-flop has its D input connected to its own Q' (complemented output). The flip-flop is initially reset (Q = 0) and clocked continuously. The value of Q after the 5th clock pulse is",
-    "options": ["1", "0", "Toggles only on alternate pulses, so 0", "Remains 0"],
-    "answer": 0,
-    "difficulty": 2,
-    "solution": "Since D = Q', Q toggles on every clock pulse: 0 -> 1 -> 0 -> 1 -> 0 -> 1. After the 5th pulse Q = 1.",
-    "source": "GATE EC 2019"
-  },
-  {
-    "exam": "GATE-EC",
-    "subject": "Digital Circuits",
-    "topic": "Sequential Circuits and Counters",
-    "year": 2021,
-    "type": "MCQ",
-    "question": "A 4-bit binary ripple up-counter is initially reset to 0000. After 37 clock pulses, the counter state (Q3 Q2 Q1 Q0) is",
-    "options": ["0101", "0010", "1010", "1111"],
-    "answer": 0,
-    "difficulty": 3,
-    "solution": "A 4-bit binary counter is a mod-16 counter, so after 37 pulses the count is 37 mod 16 = 5. Decimal 5 in 4-bit binary is 0101.",
-    "source": "GATE EC 2021"
-  },
-  {
-    "exam": "GATE-EC",
-    "subject": "Digital Circuits",
-    "topic": "Number Systems, ADC and DAC",
-    "year": 2014,
-    "type": "MCQ",
-    "question": "The 8-bit 2's complement representation of the decimal number -25 is",
-    "options": ["11100111", "11100110", "10011001", "11111001"],
-    "answer": 0,
-    "difficulty": 1,
-    "solution": "25 in 8-bit binary is 00011001. Inverting all bits gives 11100110 and adding 1 gives 11100111, which is the 2's complement of -25.",
-    "source": "GATE EC 2014"
-  },
-  {
-    "exam": "GATE-EC",
-    "subject": "Digital Circuits",
-    "topic": "Number Systems, ADC and DAC",
-    "year": 2020,
-    "type": "MCQ",
-    "question": "A 10-bit ADC has an input voltage range of 0 to 10 V. Its resolution is approximately",
-    "options": ["9.77 mV", "19.5 mV", "4.88 mV", "1 mV"],
-    "answer": 0,
-    "difficulty": 2,
-    "solution": "Resolution = full-scale range / (2^n - 1) = 10 V / (2^10 - 1) = 10 / 1023 V. This is approximately 9.77 mV per LSB.",
-    "source": "GATE EC 2020"
-  },
-  {
-    "exam": "GATE-EC",
-    "subject": "Digital Circuits",
-    "topic": "Number Systems, ADC and DAC",
-    "year": 2022,
-    "type": "MCQ",
-    "question": "Which of the following ADC types is the fastest?",
-    "options": ["Flash (parallel comparator) ADC", "Successive approximation ADC", "Dual-slope ADC", "Counter-type ADC"],
-    "answer": 0,
-    "difficulty": 1,
-    "solution": "A flash ADC compares the input against all reference levels simultaneously using 2^n - 1 comparators. Conversion takes a single clock/comparator delay, making it the fastest ADC type.",
-    "source": "GATE EC 2022"
-  },
-  {
-    "exam": "GATE-EC",
-    "subject": "Analog Circuits",
-    "topic": "Diode and BJT Circuits",
-    "year": 2016,
-    "type": "MCQ",
-    "question": "In a base-resistor biased BJT circuit, Vcc = 12 V, Rb = 240 kohm, Vbe = 0.7 V and beta = 100. The collector current Ic is approximately",
-    "options": ["4.71 mA", "0.47 mA", "47 mA", "2.35 mA"],
-    "answer": 0,
-    "difficulty": 2,
-    "solution": "Ib = (Vcc - Vbe) / Rb = (12 - 0.7) / 240 kohm = 47.1 microA. Then Ic = beta x Ib = 100 x 47.1 microA = 4.71 mA.",
-    "source": "GATE EC 2016"
-  },
-  {
-    "exam": "GATE-EC",
-    "subject": "Analog Circuits",
-    "topic": "Diode and BJT Circuits",
-    "year": 2015,
-    "type": "MCQ",
-    "question": "An ideal positive clamper circuit is fed with a sinusoidal input of peak value 10 V. The maximum value of the output voltage is",
-    "options": ["20 V", "10 V", "0 V", "5 V"],
-    "answer": 0,
-    "difficulty": 1,
-    "solution": "An ideal positive clamper adds a DC level equal to the peak of the input, shifting the waveform so its minimum is 0 V. The output therefore swings from 0 V to 2 x 10 = 20 V, so the maximum is 20 V.",
-    "source": "GATE EC 2015"
-  },
-  {
-    "exam": "GATE-EC",
-    "subject": "Analog Circuits",
-    "topic": "Diode and BJT Circuits",
-    "year": 2019,
-    "type": "MCQ",
-    "question": "A common-emitter BJT amplifier operates at Ic = 1 mA with a collector resistor Rc = 5 kohm. Taking Vt = 25 mV, the small-signal voltage gain is approximately",
-    "options": ["-200", "-100", "-50", "-400"],
-    "answer": 0,
-    "difficulty": 3,
-    "solution": "gm = Ic / Vt = 1 mA / 25 mV = 40 mS. The CE voltage gain is Av = -gm Rc = -0.04 x 5000 = -200, the negative sign denoting phase inversion.",
-    "source": "GATE EC 2019"
-  },
-  {
-    "exam": "GATE-EC",
-    "subject": "Analog Circuits",
-    "topic": "Op-Amp Circuits",
-    "year": 2014,
-    "type": "MCQ",
-    "question": "An ideal op-amp integrator is given a constant positive DC step input. Its output is",
-    "options": ["A linearly decreasing ramp", "A constant DC voltage", "An exponentially rising voltage", "A sinusoid"],
-    "answer": 0,
-    "difficulty": 1,
-    "solution": "For an integrator, Vout = -(1/RC) times the integral of the input. The integral of a positive step is a positive ramp, and the inverting sign makes it a linearly decreasing ramp.",
-    "source": "GATE EC 2014"
-  },
-  {
-    "exam": "GATE-EC",
-    "subject": "Analog Circuits",
-    "topic": "Op-Amp Circuits",
-    "year": 2021,
-    "type": "MCQ",
-    "question": "In an op-amp Schmitt trigger, the saturation voltages are +10 V and -10 V, and the reference (threshold) divider uses R1 = 10 kohm and R2 = 40 kohm, so the thresholds are +/- [R1/(R1+R2)] x Vsat. The upper trip point (UTP) is",
-    "options": ["+2 V", "+5 V", "+8 V", "+10 V"],
-    "answer": 0,
-    "difficulty": 3,
-    "solution": "UTP = +Vsat x R1/(R1 + R2) = 10 x 10/(10 + 40) = 10 x 0.2 = +2 V. The lower trip point is symmetrically -2 V.",
-    "source": "GATE EC 2021"
-  },
-  {
-    "exam": "GATE-EC",
-    "subject": "Analog Circuits",
-    "topic": "Op-Amp Circuits",
-    "year": 2023,
-    "type": "NAT",
-    "question": "An ideal op-amp summing amplifier has Rf = 10 kohm. Input V1 = 1 V is applied through R1 = 10 kohm and input V2 = 2 V is applied through R2 = 20 kohm to the inverting node. The output voltage (in V) is _____.",
-    "options": null,
-    "answer": -2,
-    "difficulty": 2,
-    "solution": "Vout = -Rf [V1/R1 + V2/R2] = -[ (10/10)(1) + (10/20)(2) ] = -[1 + 1] = -2 V.",
-    "source": "GATE EC 2023"
-  },
-  {
-    "exam": "GATE-EC",
-    "subject": "Analog Circuits",
-    "topic": "Feedback, Oscillators and Filters",
-    "year": 2017,
-    "type": "MCQ",
-    "question": "For sustained oscillations in a feedback oscillator, the Barkhausen criterion requires that at the oscillation frequency the loop gain A beta satisfies",
-    "options": ["|A beta| = 1 and phase of A beta = 0 degrees (or a multiple of 360 degrees)", "|A beta| = 0 and phase of A beta = 180 degrees", "|A beta| >> 1 and phase of A beta = 180 degrees", "|A beta| < 1 and phase of A beta = 0 degrees"],
-    "answer": 0,
-    "difficulty": 1,
-    "solution": "Barkhausen's criterion states the total loop phase shift must be 0 degrees (modulo 360 degrees) so feedback is positive. The loop-gain magnitude must equal exactly 1 for sustained, undistorted oscillations.",
-    "source": "GATE EC 2017"
-  },
-  {
-    "exam": "GATE-EC",
-    "subject": "Analog Circuits",
-    "topic": "Feedback, Oscillators and Filters",
-    "year": 2020,
-    "type": "MCQ",
-    "question": "An RC phase-shift oscillator uses R = 10 kohm and C = 0.01 microF in each of its three RC sections. Its frequency of oscillation is approximately",
-    "options": ["650 Hz", "1592 Hz", "325 Hz", "2600 Hz"],
-    "answer": 0,
-    "difficulty": 3,
-    "solution": "For an RC phase-shift oscillator, f = 1 / (2 pi R C sqrt(6)). Substituting R = 10 kohm and C = 0.01 microF gives f = 1 / (2 pi x 1e4 x 1e-8 x 2.449), which is approximately 650 Hz.",
-    "source": "GATE EC 2020"
-  },
-  {
-    "exam": "GATE-EC",
-    "subject": "Electronic Devices",
-    "topic": "Semiconductors and PN Junction",
-    "year": 2015,
-    "type": "MCQ",
-    "question": "The intrinsic carrier concentration of silicon at room temperature (300 K) is approximately",
-    "options": ["1.5e10 per cm^3", "1.5e6 per cm^3", "1.5e15 per cm^3", "1.5e20 per cm^3"],
-    "answer": 0,
-    "difficulty": 1,
-    "solution": "For silicon at 300 K, ni is about 1.5 x 10^10 per cm^3, the standard value used in GATE. It rises exponentially with temperature as ni^2 varies with exp(-Eg/kT).",
-    "source": "GATE EC 2015"
-  },
-  {
-    "exam": "GATE-EC",
-    "subject": "Electronic Devices",
-    "topic": "Semiconductors and PN Junction",
-    "year": 2018,
-    "type": "MCQ",
-    "question": "A silicon PN junction has Na = 1e16 per cm^3 and Nd = 1e16 per cm^3. Taking ni = 1.5e10 per cm^3 and Vt = 26 mV, the built-in potential Vbi is approximately",
-    "options": ["0.70 V", "0.35 V", "1.12 V", "0.07 V"],
-    "answer": 0,
-    "difficulty": 2,
-    "solution": "Vbi = Vt ln(Na Nd / ni^2) = 0.026 x ln(1e32 / 2.25e20) = 0.026 x ln(4.44e11). ln(4.44e11) is about 26.8, giving Vbi approximately 0.70 V.",
-    "source": "GATE EC 2018"
-  },
-  {
-    "exam": "GATE-EC",
-    "subject": "Electronic Devices",
-    "topic": "Semiconductors and PN Junction",
-    "year": 2016,
-    "type": "MCQ",
-    "question": "When the reverse-bias voltage applied to an abrupt PN junction is increased, the width of the depletion region",
-    "options": ["Increases, proportional to sqrt(Vbi + Vr)", "Decreases, proportional to 1/sqrt(Vr)", "Remains unchanged", "Increases linearly with Vr"],
-    "answer": 0,
-    "difficulty": 1,
-    "solution": "For an abrupt junction, W = sqrt[ (2 eps / q) (1/Na + 1/Nd) (Vbi + Vr) ]. Hence the depletion width grows as the square root of the total junction voltage (Vbi + Vr).",
-    "source": "GATE EC 2016"
-  },
-  {
-    "exam": "GATE-EC",
-    "subject": "Electronic Devices",
-    "topic": "MOSFET and MOS Capacitor",
-    "year": 2019,
-    "type": "MCQ",
-    "question": "An n-channel MOSFET has threshold voltage Vt = 1 V. It is biased at Vgs = 3 V and Vds = 1 V. The device operates in the",
-    "options": ["Linear (triode) region", "Saturation region", "Cutoff region", "Breakdown region"],
-    "answer": 0,
-    "difficulty": 2,
-    "solution": "The device is ON since Vgs > Vt, and the overdrive is Vgs - Vt = 2 V. Since Vds = 1 V < Vgs - Vt = 2 V, the channel is not pinched off, so the MOSFET is in the linear (triode) region.",
-    "source": "GATE EC 2019"
-  },
-  {
-    "exam": "GATE-EC",
-    "subject": "Electronic Devices",
-    "topic": "MOSFET and MOS Capacitor",
-    "year": 2022,
-    "type": "NAT",
-    "question": "An n-channel MOSFET operates in saturation with mu_n Cox = 100 microA/V^2, W/L = 10, Vgs = 3 V and Vt = 1 V. Neglecting channel-length modulation, the drain current (in mA) is _____.",
-    "options": null,
-    "answer": 2,
-    "difficulty": 3,
-    "solution": "In saturation, Id = (1/2) mu_n Cox (W/L) (Vgs - Vt)^2 = 0.5 x 100e-6 x 10 x (3 - 1)^2. This equals 0.5 x 1e-3 x 4 = 2e-3 A = 2 mA.",
-    "source": "GATE EC 2022"
-  },
-  {
-    "exam": "GATE-EC",
-    "subject": "Electronic Devices",
-    "topic": "MOSFET and MOS Capacitor",
-    "year": 2020,
-    "type": "MCQ",
-    "question": "For an n-channel MOSFET fabricated on a p-type substrate, if the substrate doping concentration Na is increased (all else remaining the same), the threshold voltage Vt",
-    "options": ["Increases", "Decreases", "Remains unchanged", "Becomes negative"],
-    "answer": 0,
-    "difficulty": 2,
-    "solution": "Higher Na raises the Fermi potential phi_F and also increases the depletion charge Qd = sqrt(2 eps q Na 2 phi_F). Both terms increase Vt = Vfb + 2 phi_F + Qd/Cox, so the threshold voltage increases.",
-    "source": "GATE EC 2020"
-  },
-  {
-    "exam": "GATE-EC",
-    "subject": "Electronic Devices",
-    "topic": "Carrier Transport and Device Physics",
-    "year": 2017,
-    "type": "NAT",
-    "question": "The electron mobility in a semiconductor is 1000 cm^2/(V s). Using the Einstein relation with Vt = 26 mV at 300 K, the electron diffusion constant Dn (in cm^2/s) is _____.",
-    "options": null,
-    "answer": 26,
-    "difficulty": 1,
-    "solution": "By the Einstein relation, D / mu = Vt (kT/q). So Dn = mu_n x Vt = 1000 x 0.026 = 26 cm^2/s.",
-    "source": "GATE EC 2017"
-  },
-  {
-    "exam": "GATE-EC",
-    "subject": "Electronic Devices",
-    "topic": "Carrier Transport and Device Physics",
-    "year": 2024,
-    "type": "MCQ",
-    "question": "An n-type semiconductor has electron concentration n = 1e16 per cm^3 and electron mobility mu_n = 1000 cm^2/(V s). Taking q = 1.6e-19 C, the drift current density when an electric field of 100 V/cm is applied is",
-    "options": ["160 A/cm^2", "16 A/cm^2", "1.6 A/cm^2", "1600 A/cm^2"],
-    "answer": 0,
-    "difficulty": 2,
-    "solution": "Drift current density J = q n mu_n E = 1.6e-19 x 1e16 x 1000 x 100. Evaluating gives J = 160 A/cm^2.",
-    "source": "GATE EC 2024"
-  }
+ {
+  "exam": "GATE-EC",
+  "subject": "Digital Circuits",
+  "topic": "Boolean Algebra and Combinational Circuits",
+  "year": 2016,
+  "type": "MCQ",
+  "question": "The minimized sum-of-products expression for the Boolean function F(A,B,C,D) = sum m(0, 2, 5, 7, 8, 10, 13, 15) is",
+  "options": [
+   "B D + B' D'",
+   "B D' + B' D",
+   "A D + A' D'",
+   "B C + B' C'"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "On the K-map the eight minterms form two quads: one with B=1,D=1 and one with B=0,D=0. So F = B D + B' D', i.e. the XNOR of B and D.",
+  "source": "GATE EC 2016",
+  "question_hi": "Boolean फलन F(A,B,C,D) = sum m(0, 2, 5, 7, 8, 10, 13, 15) के लिए न्यूनतम गुणनफलों-का-योग व्यंजक है",
+  "options_hi": [
+   "B D + B' D'",
+   "B D' + B' D",
+   "A D + A' D'",
+   "B C + B' C'"
+  ],
+  "solution_hi": "K-map पर आठ minterms दो quads बनाते हैं: एक B=1,D=1 के साथ और एक B=0,D=0 के साथ। इसलिए F = B D + B' D', अर्थात् B और D का XNOR।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Digital Circuits",
+  "topic": "Boolean Algebra and Combinational Circuits",
+  "year": 2015,
+  "type": "MCQ",
+  "question": "The Boolean expression Y = A B + A B' + A' B simplifies to",
+  "options": [
+   "A + B",
+   "A B",
+   "A' + B'",
+   "A xor B"
+  ],
+  "answer": 0,
+  "difficulty": 1,
+  "solution": "A B + A B' = A(B + B') = A. Then A + A' B = (A + A')(A + B) = A + B. Hence Y = A + B.",
+  "source": "GATE EC 2015",
+  "question_hi": "Boolean व्यंजक Y = A B + A B' + A' B सरल होकर बनता है",
+  "options_hi": [
+   "A + B",
+   "A B",
+   "A' + B'",
+   "A xor B"
+  ],
+  "solution_hi": "A B + A B' = A(B + B') = A। फिर A + A' B = (A + A')(A + B) = A + B। अतः Y = A + B।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Digital Circuits",
+  "topic": "Boolean Algebra and Combinational Circuits",
+  "year": 2018,
+  "type": "MCQ",
+  "question": "An 8-to-1 multiplexer has select lines S2 S1 S0 = A B C (A is MSB). Its data inputs are I1 = I3 = I5 = I6 = 1 and I0 = I2 = I4 = I7 = 0. The function implemented by the multiplexer is",
+  "options": [
+   "F = sum m(1, 3, 5, 6)",
+   "F = sum m(0, 2, 4, 7)",
+   "F = sum m(1, 2, 4, 6)",
+   "F = product M(1, 3, 5, 6)"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "A multiplexer output is 1 exactly for those select combinations whose data input is 1. Inputs I1, I3, I5 and I6 are 1, so the output is the sum of minterms 1, 3, 5 and 6.",
+  "source": "GATE EC 2018",
+  "question_hi": "एक 8-से-1 multiplexer की चयन लाइनें S2 S1 S0 = A B C हैं (A MSB है)। इसके डेटा निवेश I1 = I3 = I5 = I6 = 1 और I0 = I2 = I4 = I7 = 0 हैं। multiplexer द्वारा कार्यान्वित फलन है",
+  "options_hi": [
+   "F = sum m(1, 3, 5, 6)",
+   "F = sum m(0, 2, 4, 7)",
+   "F = sum m(1, 2, 4, 6)",
+   "F = product M(1, 3, 5, 6)"
+  ],
+  "solution_hi": "multiplexer का आउटपुट ठीक उन्हीं चयन संयोजनों के लिए 1 होता है जिनका डेटा निवेश 1 है। निवेश I1, I3, I5 और I6 का मान 1 है, इसलिए आउटपुट minterms 1, 3, 5 और 6 का योग है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Digital Circuits",
+  "topic": "Sequential Circuits and Counters",
+  "year": 2017,
+  "type": "NAT",
+  "question": "The minimum number of flip-flops required to design a mod-12 counter is _____.",
+  "options": null,
+  "answer": 4,
+  "difficulty": 1,
+  "solution": "With n flip-flops at most 2^n states are possible. 2^3 = 8 < 12 while 2^4 = 16 >= 12, so 4 flip-flops are necessary and sufficient.",
+  "source": "GATE EC 2017",
+  "question_hi": "mod-12 काउंटर की रचना के लिए आवश्यक flip-flops की न्यूनतम संख्या _____ है।",
+  "options_hi": [],
+  "solution_hi": "n flip-flops से अधिकतम 2^n अवस्थाएँ संभव हैं। 2^3 = 8 < 12, जबकि 2^4 = 16 >= 12 है, इसलिए 4 flip-flops आवश्यक और पर्याप्त हैं।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Digital Circuits",
+  "topic": "Sequential Circuits and Counters",
+  "year": 2019,
+  "type": "MCQ",
+  "question": "A D flip-flop has its D input connected to its own Q' (complemented output). The flip-flop is initially reset (Q = 0) and clocked continuously. The value of Q after the 5th clock pulse is",
+  "options": [
+   "1",
+   "0",
+   "Toggles only on alternate pulses, so 0",
+   "Remains 0"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "Since D = Q', Q toggles on every clock pulse: 0 -> 1 -> 0 -> 1 -> 0 -> 1. After the 5th pulse Q = 1.",
+  "source": "GATE EC 2019",
+  "question_hi": "एक D flip-flop का D निवेश उसके अपने Q' (पूरक आउटपुट) से जुड़ा है। flip-flop प्रारंभ में reset है (Q = 0) और निरंतर clock किया जाता है। 5th clock स्पंद के बाद Q का मान है",
+  "options_hi": [
+   "1",
+   "0",
+   "केवल एकांतर स्पंदों पर toggle करता है, इसलिए 0",
+   "0 ही रहता है"
+  ],
+  "solution_hi": "चूँकि D = Q' है, Q प्रत्येक clock स्पंद पर toggle करता है: 0 -> 1 -> 0 -> 1 -> 0 -> 1। 5th स्पंद के बाद Q = 1।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Digital Circuits",
+  "topic": "Sequential Circuits and Counters",
+  "year": 2021,
+  "type": "MCQ",
+  "question": "A 4-bit binary ripple up-counter is initially reset to 0000. After 37 clock pulses, the counter state (Q3 Q2 Q1 Q0) is",
+  "options": [
+   "0101",
+   "0010",
+   "1010",
+   "1111"
+  ],
+  "answer": 0,
+  "difficulty": 3,
+  "solution": "A 4-bit binary counter is a mod-16 counter, so after 37 pulses the count is 37 mod 16 = 5. Decimal 5 in 4-bit binary is 0101.",
+  "source": "GATE EC 2021",
+  "question_hi": "एक 4-bit द्विआधारी ripple up-counter प्रारंभ में 0000 पर reset है। 37 clock स्पंदों के बाद, काउंटर अवस्था (Q3 Q2 Q1 Q0) है",
+  "options_hi": [
+   "0101",
+   "0010",
+   "1010",
+   "1111"
+  ],
+  "solution_hi": "4-bit द्विआधारी काउंटर mod-16 काउंटर होता है, इसलिए 37 स्पंदों के बाद गिनती 37 mod 16 = 5 है। दशमलव 5 का 4-bit द्विआधारी रूप 0101 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Digital Circuits",
+  "topic": "Number Systems, ADC and DAC",
+  "year": 2014,
+  "type": "MCQ",
+  "question": "The 8-bit 2's complement representation of the decimal number -25 is",
+  "options": [
+   "11100111",
+   "11100110",
+   "10011001",
+   "11111001"
+  ],
+  "answer": 0,
+  "difficulty": 1,
+  "solution": "25 in 8-bit binary is 00011001. Inverting all bits gives 11100110 and adding 1 gives 11100111, which is the 2's complement of -25.",
+  "source": "GATE EC 2014",
+  "question_hi": "दशमलव संख्या -25 का 8-bit 2's complement निरूपण है",
+  "options_hi": [
+   "11100111",
+   "11100110",
+   "10011001",
+   "11111001"
+  ],
+  "solution_hi": "25 का 8-bit द्विआधारी रूप 00011001 है। सभी bits को उलटने पर 11100110 मिलता है और 1 जोड़ने पर 11100111 मिलता है, जो -25 का 2's complement है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Digital Circuits",
+  "topic": "Number Systems, ADC and DAC",
+  "year": 2020,
+  "type": "MCQ",
+  "question": "A 10-bit ADC has an input voltage range of 0 to 10 V. Its resolution is approximately",
+  "options": [
+   "9.77 mV",
+   "19.5 mV",
+   "4.88 mV",
+   "1 mV"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "Resolution = full-scale range / (2^n - 1) = 10 V / (2^10 - 1) = 10 / 1023 V. This is approximately 9.77 mV per LSB.",
+  "source": "GATE EC 2020",
+  "question_hi": "एक 10-bit ADC की निवेश वोल्टेज परास 0 से 10 V है। इसका विभेदन लगभग है",
+  "options_hi": [
+   "9.77 mV",
+   "19.5 mV",
+   "4.88 mV",
+   "1 mV"
+  ],
+  "solution_hi": "विभेदन = पूर्ण-पैमाना परास / (2^n - 1) = 10 V / (2^10 - 1) = 10 / 1023 V। यह प्रति LSB लगभग 9.77 mV है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Digital Circuits",
+  "topic": "Number Systems, ADC and DAC",
+  "year": 2022,
+  "type": "MCQ",
+  "question": "Which of the following ADC types is the fastest?",
+  "options": [
+   "Flash (parallel comparator) ADC",
+   "Successive approximation ADC",
+   "Dual-slope ADC",
+   "Counter-type ADC"
+  ],
+  "answer": 0,
+  "difficulty": 1,
+  "solution": "A flash ADC compares the input against all reference levels simultaneously using 2^n - 1 comparators. Conversion takes a single clock/comparator delay, making it the fastest ADC type.",
+  "source": "GATE EC 2022",
+  "question_hi": "निम्नलिखित ADC प्रकारों में से कौन-सा सबसे तेज़ है?",
+  "options_hi": [
+   "Flash (समांतर तुलनित्र) ADC",
+   "Successive approximation ADC",
+   "Dual-slope ADC",
+   "Counter-type ADC"
+  ],
+  "solution_hi": "Flash ADC 2^n - 1 तुलनित्रों का उपयोग करके निवेश की तुलना सभी संदर्भ स्तरों से एक साथ करता है। रूपांतरण में केवल एक clock/तुलनित्र विलंब लगता है, जिससे यह सबसे तेज़ ADC प्रकार बनता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Analog Circuits",
+  "topic": "Diode and BJT Circuits",
+  "year": 2016,
+  "type": "MCQ",
+  "question": "In a base-resistor biased BJT circuit, Vcc = 12 V, Rb = 240 kohm, Vbe = 0.7 V and beta = 100. The collector current Ic is approximately",
+  "options": [
+   "4.71 mA",
+   "0.47 mA",
+   "47 mA",
+   "2.35 mA"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "Ib = (Vcc - Vbe) / Rb = (12 - 0.7) / 240 kohm = 47.1 microA. Then Ic = beta x Ib = 100 x 47.1 microA = 4.71 mA.",
+  "source": "GATE EC 2016",
+  "question_hi": "base-resistor अभिनत BJT परिपथ में Vcc = 12 V, Rb = 240 kohm, Vbe = 0.7 V और beta = 100 है। संग्राहक धारा Ic लगभग है",
+  "options_hi": [
+   "4.71 mA",
+   "0.47 mA",
+   "47 mA",
+   "2.35 mA"
+  ],
+  "solution_hi": "Ib = (Vcc - Vbe) / Rb = (12 - 0.7) / 240 kohm = 47.1 microA। फिर Ic = beta x Ib = 100 x 47.1 microA = 4.71 mA।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Analog Circuits",
+  "topic": "Diode and BJT Circuits",
+  "year": 2015,
+  "type": "MCQ",
+  "question": "An ideal positive clamper circuit is fed with a sinusoidal input of peak value 10 V. The maximum value of the output voltage is",
+  "options": [
+   "20 V",
+   "10 V",
+   "0 V",
+   "5 V"
+  ],
+  "answer": 0,
+  "difficulty": 1,
+  "solution": "An ideal positive clamper adds a DC level equal to the peak of the input, shifting the waveform so its minimum is 0 V. The output therefore swings from 0 V to 2 x 10 = 20 V, so the maximum is 20 V.",
+  "source": "GATE EC 2015",
+  "question_hi": "एक आदर्श धनात्मक clamper परिपथ को 10 V शिखर मान वाला ज्यावक्रीय निवेश दिया जाता है। आउटपुट वोल्टेज का अधिकतम मान है",
+  "options_hi": [
+   "20 V",
+   "10 V",
+   "0 V",
+   "5 V"
+  ],
+  "solution_hi": "आदर्श धनात्मक clamper निवेश के शिखर के बराबर DC स्तर जोड़ता है, जिससे तरंगरूप इस प्रकार विस्थापित होता है कि उसका न्यूनतम मान 0 V हो जाता है। अतः आउटपुट 0 V से 2 x 10 = 20 V तक जाता है, इसलिए अधिकतम मान 20 V है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Analog Circuits",
+  "topic": "Diode and BJT Circuits",
+  "year": 2019,
+  "type": "MCQ",
+  "question": "A common-emitter BJT amplifier operates at Ic = 1 mA with a collector resistor Rc = 5 kohm. Taking Vt = 25 mV, the small-signal voltage gain is approximately",
+  "options": [
+   "-200",
+   "-100",
+   "-50",
+   "-400"
+  ],
+  "answer": 0,
+  "difficulty": 3,
+  "solution": "gm = Ic / Vt = 1 mA / 25 mV = 40 mS. The CE voltage gain is Av = -gm Rc = -0.04 x 5000 = -200, the negative sign denoting phase inversion.",
+  "source": "GATE EC 2019",
+  "question_hi": "एक उभयनिष्ठ-उत्सर्जक BJT प्रवर्धक Ic = 1 mA पर कार्य करता है और संग्राहक प्रतिरोधक Rc = 5 kohm है। Vt = 25 mV लेते हुए, लघु-संकेत वोल्टेज लाभ लगभग है",
+  "options_hi": [
+   "-200",
+   "-100",
+   "-50",
+   "-400"
+  ],
+  "solution_hi": "gm = Ic / Vt = 1 mA / 25 mV = 40 mS। CE वोल्टेज लाभ Av = -gm Rc = -0.04 x 5000 = -200 है, ऋणात्मक चिह्न कला व्युत्क्रमण को दर्शाता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Analog Circuits",
+  "topic": "Op-Amp Circuits",
+  "year": 2014,
+  "type": "MCQ",
+  "question": "An ideal op-amp integrator is given a constant positive DC step input. Its output is",
+  "options": [
+   "A linearly decreasing ramp",
+   "A constant DC voltage",
+   "An exponentially rising voltage",
+   "A sinusoid"
+  ],
+  "answer": 0,
+  "difficulty": 1,
+  "solution": "For an integrator, Vout = -(1/RC) times the integral of the input. The integral of a positive step is a positive ramp, and the inverting sign makes it a linearly decreasing ramp.",
+  "source": "GATE EC 2014",
+  "question_hi": "एक आदर्श op-amp समाकलक को नियत धनात्मक DC सोपान निवेश दिया जाता है। इसका आउटपुट है",
+  "options_hi": [
+   "रैखिक रूप से घटती हुई रैंप",
+   "नियत DC वोल्टेज",
+   "चरघातांकी रूप से बढ़ता हुआ वोल्टेज",
+   "ज्यावक्रीय तरंग"
+  ],
+  "solution_hi": "समाकलक के लिए Vout = -(1/RC) गुणा निवेश का समाकल होता है। धनात्मक सोपान का समाकल धनात्मक रैंप होता है, और व्युत्क्रमण चिह्न उसे रैखिक रूप से घटती हुई रैंप बना देता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Analog Circuits",
+  "topic": "Op-Amp Circuits",
+  "year": 2021,
+  "type": "MCQ",
+  "question": "In an op-amp Schmitt trigger, the saturation voltages are +10 V and -10 V, and the reference (threshold) divider uses R1 = 10 kohm and R2 = 40 kohm, so the thresholds are +/- [R1/(R1+R2)] x Vsat. The upper trip point (UTP) is",
+  "options": [
+   "+2 V",
+   "+5 V",
+   "+8 V",
+   "+10 V"
+  ],
+  "answer": 0,
+  "difficulty": 3,
+  "solution": "UTP = +Vsat x R1/(R1 + R2) = 10 x 10/(10 + 40) = 10 x 0.2 = +2 V. The lower trip point is symmetrically -2 V.",
+  "source": "GATE EC 2021",
+  "question_hi": "एक op-amp Schmitt trigger में संतृप्ति वोल्टेज +10 V और -10 V हैं, तथा संदर्भ (देहली) विभाजक में R1 = 10 kohm और R2 = 40 kohm हैं, इसलिए देहलियाँ +/- [R1/(R1+R2)] x Vsat हैं। ऊपरी ट्रिप बिंदु (UTP) है",
+  "options_hi": [
+   "+2 V",
+   "+5 V",
+   "+8 V",
+   "+10 V"
+  ],
+  "solution_hi": "UTP = +Vsat x R1/(R1 + R2) = 10 x 10/(10 + 40) = 10 x 0.2 = +2 V। निचला ट्रिप बिंदु सममित रूप से -2 V है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Analog Circuits",
+  "topic": "Op-Amp Circuits",
+  "year": 2023,
+  "type": "NAT",
+  "question": "An ideal op-amp summing amplifier has Rf = 10 kohm. Input V1 = 1 V is applied through R1 = 10 kohm and input V2 = 2 V is applied through R2 = 20 kohm to the inverting node. The output voltage (in V) is _____.",
+  "options": null,
+  "answer": -2,
+  "difficulty": 2,
+  "solution": "Vout = -Rf [V1/R1 + V2/R2] = -[ (10/10)(1) + (10/20)(2) ] = -[1 + 1] = -2 V.",
+  "source": "GATE EC 2023",
+  "question_hi": "एक आदर्श op-amp संकलन प्रवर्धक में Rf = 10 kohm है। निवेश V1 = 1 V, R1 = 10 kohm के माध्यम से, और निवेश V2 = 2 V, R2 = 20 kohm के माध्यम से व्युत्क्रमण नोड पर लगाया जाता है। आउटपुट वोल्टेज (V में) _____ है।",
+  "options_hi": [],
+  "solution_hi": "Vout = -Rf [V1/R1 + V2/R2] = -[ (10/10)(1) + (10/20)(2) ] = -[1 + 1] = -2 V।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Analog Circuits",
+  "topic": "Feedback, Oscillators and Filters",
+  "year": 2017,
+  "type": "MCQ",
+  "question": "For sustained oscillations in a feedback oscillator, the Barkhausen criterion requires that at the oscillation frequency the loop gain A beta satisfies",
+  "options": [
+   "|A beta| = 1 and phase of A beta = 0 degrees (or a multiple of 360 degrees)",
+   "|A beta| = 0 and phase of A beta = 180 degrees",
+   "|A beta| >> 1 and phase of A beta = 180 degrees",
+   "|A beta| < 1 and phase of A beta = 0 degrees"
+  ],
+  "answer": 0,
+  "difficulty": 1,
+  "solution": "Barkhausen's criterion states the total loop phase shift must be 0 degrees (modulo 360 degrees) so feedback is positive. The loop-gain magnitude must equal exactly 1 for sustained, undistorted oscillations.",
+  "source": "GATE EC 2017",
+  "question_hi": "पुनर्भरण दोलित्र में सतत दोलनों के लिए, Barkhausen मानदंड के अनुसार दोलन आवृत्ति पर पाश लाभ A beta को संतुष्ट करना चाहिए",
+  "options_hi": [
+   "|A beta| = 1 और A beta की कला = 0 degrees (या 360 degrees का गुणज)",
+   "|A beta| = 0 और A beta की कला = 180 degrees",
+   "|A beta| >> 1 और A beta की कला = 180 degrees",
+   "|A beta| < 1 और A beta की कला = 0 degrees"
+  ],
+  "solution_hi": "Barkhausen मानदंड के अनुसार कुल पाश कला विस्थापन 0 degrees (360 degrees के modulo में) होना चाहिए ताकि पुनर्भरण धनात्मक हो। सतत, अविकृत दोलनों के लिए पाश-लाभ का परिमाण ठीक 1 के बराबर होना चाहिए।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Analog Circuits",
+  "topic": "Feedback, Oscillators and Filters",
+  "year": 2020,
+  "type": "MCQ",
+  "question": "An RC phase-shift oscillator uses R = 10 kohm and C = 0.01 microF in each of its three RC sections. Its frequency of oscillation is approximately",
+  "options": [
+   "650 Hz",
+   "1592 Hz",
+   "325 Hz",
+   "2600 Hz"
+  ],
+  "answer": 0,
+  "difficulty": 3,
+  "solution": "For an RC phase-shift oscillator, f = 1 / (2 pi R C sqrt(6)). Substituting R = 10 kohm and C = 0.01 microF gives f = 1 / (2 pi x 1e4 x 1e-8 x 2.449), which is approximately 650 Hz.",
+  "source": "GATE EC 2020",
+  "question_hi": "एक RC कला-विस्थापन दोलित्र अपने तीनों RC खंडों में से प्रत्येक में R = 10 kohm और C = 0.01 microF का उपयोग करता है। इसकी दोलन आवृत्ति लगभग है",
+  "options_hi": [
+   "650 Hz",
+   "1592 Hz",
+   "325 Hz",
+   "2600 Hz"
+  ],
+  "solution_hi": "RC कला-विस्थापन दोलित्र के लिए f = 1 / (2 pi R C sqrt(6)) होता है। R = 10 kohm और C = 0.01 microF रखने पर f = 1 / (2 pi x 1e4 x 1e-8 x 2.449) मिलता है, जो लगभग 650 Hz है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Electronic Devices",
+  "topic": "Semiconductors and PN Junction",
+  "year": 2015,
+  "type": "MCQ",
+  "question": "The intrinsic carrier concentration of silicon at room temperature (300 K) is approximately",
+  "options": [
+   "1.5e10 per cm^3",
+   "1.5e6 per cm^3",
+   "1.5e15 per cm^3",
+   "1.5e20 per cm^3"
+  ],
+  "answer": 0,
+  "difficulty": 1,
+  "solution": "For silicon at 300 K, ni is about 1.5 x 10^10 per cm^3, the standard value used in GATE. It rises exponentially with temperature as ni^2 varies with exp(-Eg/kT).",
+  "source": "GATE EC 2015",
+  "question_hi": "कमरे के तापमान (300 K) पर silicon की नैज वाहक सांद्रता लगभग है",
+  "options_hi": [
+   "1.5e10 per cm^3",
+   "1.5e6 per cm^3",
+   "1.5e15 per cm^3",
+   "1.5e20 per cm^3"
+  ],
+  "solution_hi": "300 K पर silicon के लिए ni लगभग 1.5 x 10^10 per cm^3 होता है, जो GATE में प्रयुक्त मानक मान है। तापमान के साथ यह चरघातांकी रूप से बढ़ता है, क्योंकि ni^2, exp(-Eg/kT) के अनुसार बदलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Electronic Devices",
+  "topic": "Semiconductors and PN Junction",
+  "year": 2018,
+  "type": "MCQ",
+  "question": "A silicon PN junction has Na = 1e16 per cm^3 and Nd = 1e16 per cm^3. Taking ni = 1.5e10 per cm^3 and Vt = 26 mV, the built-in potential Vbi is approximately",
+  "options": [
+   "0.70 V",
+   "0.35 V",
+   "1.12 V",
+   "0.07 V"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "Vbi = Vt ln(Na Nd / ni^2) = 0.026 x ln(1e32 / 2.25e20) = 0.026 x ln(4.44e11). ln(4.44e11) is about 26.8, giving Vbi approximately 0.70 V.",
+  "source": "GATE EC 2018",
+  "question_hi": "एक silicon PN संधि में Na = 1e16 per cm^3 और Nd = 1e16 per cm^3 है। ni = 1.5e10 per cm^3 और Vt = 26 mV लेते हुए, अंतर्निहित विभव Vbi लगभग है",
+  "options_hi": [
+   "0.70 V",
+   "0.35 V",
+   "1.12 V",
+   "0.07 V"
+  ],
+  "solution_hi": "Vbi = Vt ln(Na Nd / ni^2) = 0.026 x ln(1e32 / 2.25e20) = 0.026 x ln(4.44e11)। ln(4.44e11) लगभग 26.8 है, जिससे Vbi लगभग 0.70 V प्राप्त होता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Electronic Devices",
+  "topic": "Semiconductors and PN Junction",
+  "year": 2016,
+  "type": "MCQ",
+  "question": "When the reverse-bias voltage applied to an abrupt PN junction is increased, the width of the depletion region",
+  "options": [
+   "Increases, proportional to sqrt(Vbi + Vr)",
+   "Decreases, proportional to 1/sqrt(Vr)",
+   "Remains unchanged",
+   "Increases linearly with Vr"
+  ],
+  "answer": 0,
+  "difficulty": 1,
+  "solution": "For an abrupt junction, W = sqrt[ (2 eps / q) (1/Na + 1/Nd) (Vbi + Vr) ]. Hence the depletion width grows as the square root of the total junction voltage (Vbi + Vr).",
+  "source": "GATE EC 2016",
+  "question_hi": "जब आकस्मिक PN संधि पर लगाए गए पश्च-अभिनति वोल्टेज को बढ़ाया जाता है, तो अवक्षय क्षेत्र की चौड़ाई",
+  "options_hi": [
+   "बढ़ती है, sqrt(Vbi + Vr) के समानुपाती",
+   "घटती है, 1/sqrt(Vr) के समानुपाती",
+   "अपरिवर्तित रहती है",
+   "Vr के साथ रैखिक रूप से बढ़ती है"
+  ],
+  "solution_hi": "आकस्मिक संधि के लिए W = sqrt[ (2 eps / q) (1/Na + 1/Nd) (Vbi + Vr) ] होता है। अतः अवक्षय चौड़ाई कुल संधि वोल्टेज (Vbi + Vr) के वर्गमूल के अनुसार बढ़ती है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Electronic Devices",
+  "topic": "MOSFET and MOS Capacitor",
+  "year": 2019,
+  "type": "MCQ",
+  "question": "An n-channel MOSFET has threshold voltage Vt = 1 V. It is biased at Vgs = 3 V and Vds = 1 V. The device operates in the",
+  "options": [
+   "Linear (triode) region",
+   "Saturation region",
+   "Cutoff region",
+   "Breakdown region"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "The device is ON since Vgs > Vt, and the overdrive is Vgs - Vt = 2 V. Since Vds = 1 V < Vgs - Vt = 2 V, the channel is not pinched off, so the MOSFET is in the linear (triode) region.",
+  "source": "GATE EC 2019",
+  "question_hi": "एक n-channel MOSFET का देहली वोल्टेज Vt = 1 V है। इसे Vgs = 3 V और Vds = 1 V पर अभिनत किया गया है। युक्ति कार्य करती है",
+  "options_hi": [
+   "रैखिक (triode) क्षेत्र में",
+   "संतृप्ति क्षेत्र में",
+   "अंतक क्षेत्र में",
+   "भंजन क्षेत्र में"
+  ],
+  "solution_hi": "युक्ति ON है क्योंकि Vgs > Vt है, और अतिचालन Vgs - Vt = 2 V है। चूँकि Vds = 1 V < Vgs - Vt = 2 V है, चैनल संकीर्ण नहीं हुआ है, इसलिए MOSFET रैखिक (triode) क्षेत्र में है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Electronic Devices",
+  "topic": "MOSFET and MOS Capacitor",
+  "year": 2022,
+  "type": "NAT",
+  "question": "An n-channel MOSFET operates in saturation with mu_n Cox = 100 microA/V^2, W/L = 10, Vgs = 3 V and Vt = 1 V. Neglecting channel-length modulation, the drain current (in mA) is _____.",
+  "options": null,
+  "answer": 2,
+  "difficulty": 3,
+  "solution": "In saturation, Id = (1/2) mu_n Cox (W/L) (Vgs - Vt)^2 = 0.5 x 100e-6 x 10 x (3 - 1)^2. This equals 0.5 x 1e-3 x 4 = 2e-3 A = 2 mA.",
+  "source": "GATE EC 2022",
+  "question_hi": "एक n-channel MOSFET संतृप्ति में कार्य करता है, जिसमें mu_n Cox = 100 microA/V^2, W/L = 10, Vgs = 3 V और Vt = 1 V है। चैनल-लंबाई मॉडुलन की उपेक्षा करते हुए, अपवाह धारा (mA में) _____ है।",
+  "options_hi": [],
+  "solution_hi": "संतृप्ति में Id = (1/2) mu_n Cox (W/L) (Vgs - Vt)^2 = 0.5 x 100e-6 x 10 x (3 - 1)^2 होता है। यह 0.5 x 1e-3 x 4 = 2e-3 A = 2 mA के बराबर है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Electronic Devices",
+  "topic": "MOSFET and MOS Capacitor",
+  "year": 2020,
+  "type": "MCQ",
+  "question": "For an n-channel MOSFET fabricated on a p-type substrate, if the substrate doping concentration Na is increased (all else remaining the same), the threshold voltage Vt",
+  "options": [
+   "Increases",
+   "Decreases",
+   "Remains unchanged",
+   "Becomes negative"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "Higher Na raises the Fermi potential phi_F and also increases the depletion charge Qd = sqrt(2 eps q Na 2 phi_F). Both terms increase Vt = Vfb + 2 phi_F + Qd/Cox, so the threshold voltage increases.",
+  "source": "GATE EC 2020",
+  "question_hi": "p-type सब्सट्रेट पर बनाए गए n-channel MOSFET के लिए, यदि सब्सट्रेट अपमिश्रण सांद्रता Na बढ़ा दी जाए (शेष सब समान रहते हुए), तो देहली वोल्टेज Vt",
+  "options_hi": [
+   "बढ़ता है",
+   "घटता है",
+   "अपरिवर्तित रहता है",
+   "ऋणात्मक हो जाता है"
+  ],
+  "solution_hi": "अधिक Na, Fermi विभव phi_F को बढ़ाता है और अवक्षय आवेश Qd = sqrt(2 eps q Na 2 phi_F) को भी बढ़ाता है। दोनों पद Vt = Vfb + 2 phi_F + Qd/Cox को बढ़ाते हैं, इसलिए देहली वोल्टेज बढ़ता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Electronic Devices",
+  "topic": "Carrier Transport and Device Physics",
+  "year": 2017,
+  "type": "NAT",
+  "question": "The electron mobility in a semiconductor is 1000 cm^2/(V s). Using the Einstein relation with Vt = 26 mV at 300 K, the electron diffusion constant Dn (in cm^2/s) is _____.",
+  "options": null,
+  "answer": 26,
+  "difficulty": 1,
+  "solution": "By the Einstein relation, D / mu = Vt (kT/q). So Dn = mu_n x Vt = 1000 x 0.026 = 26 cm^2/s.",
+  "source": "GATE EC 2017",
+  "question_hi": "किसी अर्धचालक में इलेक्ट्रॉन गतिशीलता 1000 cm^2/(V s) है। 300 K पर Vt = 26 mV के साथ Einstein संबंध का उपयोग करते हुए, इलेक्ट्रॉन विसरण नियतांक Dn (cm^2/s में) _____ है।",
+  "options_hi": [],
+  "solution_hi": "Einstein संबंध के अनुसार D / mu = Vt (kT/q) होता है। इसलिए Dn = mu_n x Vt = 1000 x 0.026 = 26 cm^2/s।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Electronic Devices",
+  "topic": "Carrier Transport and Device Physics",
+  "year": 2024,
+  "type": "MCQ",
+  "question": "An n-type semiconductor has electron concentration n = 1e16 per cm^3 and electron mobility mu_n = 1000 cm^2/(V s). Taking q = 1.6e-19 C, the drift current density when an electric field of 100 V/cm is applied is",
+  "options": [
+   "160 A/cm^2",
+   "16 A/cm^2",
+   "1.6 A/cm^2",
+   "1600 A/cm^2"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "Drift current density J = q n mu_n E = 1.6e-19 x 1e16 x 1000 x 100. Evaluating gives J = 160 A/cm^2.",
+  "source": "GATE EC 2024",
+  "question_hi": "एक n-type अर्धचालक में इलेक्ट्रॉन सांद्रता n = 1e16 per cm^3 और इलेक्ट्रॉन गतिशीलता mu_n = 1000 cm^2/(V s) है। q = 1.6e-19 C लेते हुए, 100 V/cm का विद्युत क्षेत्र लगाने पर अपवाह धारा घनत्व है",
+  "options_hi": [
+   "160 A/cm^2",
+   "16 A/cm^2",
+   "1.6 A/cm^2",
+   "1600 A/cm^2"
+  ],
+  "solution_hi": "अपवाह धारा घनत्व J = q n mu_n E = 1.6e-19 x 1e16 x 1000 x 100 होता है। गणना करने पर J = 160 A/cm^2 प्राप्त होता है।"
+ }
 ]
