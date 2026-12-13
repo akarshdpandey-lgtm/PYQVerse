@@ -1,1 +1,552 @@
-[{"answer":1,"difficulty":1,"exam":"GATE-DA","options":["45,000","49,500","51,750","54,000"],"question":"In an election, the shares of valid votes received by candidates A, B, C and D are 40%, 25%, 20% and 15% respectively. The total number of votes cast was 1,15,000, out of which 5,000 were invalid. The total number of valid votes received by candidates B and C is","solution":"Valid votes = 115000 - 5000 = 110000. B and C together have 25% + 20% = 45% of these, i.e. 0.45 x 110000 = 49,500.","source":"GATE DA 2024","subject":"General Aptitude","topic":"Data Interpretation","type":"MCQ","year":2024},{"answer":2,"difficulty":2,"exam":"GATE-DA","options":["[1, 1, 2, 3, 4]","[1, 1, 2, 3, 3]","[1, 1, 2, 1, 2]","[1, 1, 2, 1, 5]"],"question":"computeS(X) sets S[1]=1, and for i from 2 to length(X) sets S[i]=1, then if X[i-1] <= X[i] sets S[i]=S[i]+S[i-1]. It returns S. What does computeS([6,3,5,4,10]) return?","solution":"Trace: S1=1; 6>3 so S2=1; 3<=5 so S3=1+1=2; 5>4 so S4=1; 4<=10 so S5=1+1=2. Result [1,1,2,1,2].","source":"GATE DA 2024","subject":"Programming and Algorithms","topic":"Pseudocode","type":"MCQ","year":2024},{"answer":0,"difficulty":2,"exam":"GATE-DA","options":["x1-x2 pair and x4-x5 pair form; x3 then joins {x4,x5}; the two groups join at the top","x1-x2 pair forms, then x3 joins {x1,x2}; x4-x5 pair forms separately; the two groups join at the top","x1-x2 pair and x3-x4 pair form, then x5 joins {x3,x4}; the two groups join at the top","x1-x2 pair and x3-x4 pair form and merge; x5 joins last at the top"],"question":"Distances between points x1..x5: d(x1,x2)=1, d(x1,x3)=4, d(x1,x4)=3, d(x1,x5)=6, d(x2,x3)=3, d(x2,x4)=5, d(x2,x5)=3, d(x3,x4)=2, d(x3,x5)=5, d(x4,x5)=1. Single-linkage clustering is performed. Which description of the resulting dendrogram is correct?","solution":"Smallest distances 1 merge {x1,x2} and {x4,x5}. Single linkage then merges x3 with {x4,x5} at distance min(2,5)=2, before joining {x1,x2} at distance 3.","source":"GATE DA 2024","subject":"Machine Learning","topic":"Clustering","type":"MCQ","year":2024},{"answer":0,"difficulty":3,"exam":"GATE-DA","options":["p=36, q=24, r=24","p=24, q=24, r=36","p=18, q=36, r=24","p=36, q=36, r=36"],"question":"A ReLU network (zero biases) has inputs x1,x2,x3 and a first hidden layer of 3 neurons: neuron 1 receives x1,x2; neuron 2 receives x1,x3; neuron 3 receives x1,x2,x3, all with weight 1. The second hidden layer has 2 neurons, each fully connected from the first layer with all weights 2. Both second-layer neurons connect to the output with weight 3. A second network connects x1,x2,x3 directly to one output neuron with weights p,q,r. For positive x1,x2,x3, the networks are equivalent when","solution":"For positive inputs every ReLU acts as identity. First layer outputs sum to 3x1+2x2+2x3; each second-layer neuron doubles this and the output weights give 3+3 times that, i.e. 12(3x1+2x2+2x3)=36x1+24x2+24x3.","source":"GATE DA 2024","subject":"Machine Learning","topic":"Neural Networks","type":"MCQ","year":2024},{"answer":5,"difficulty":2,"exam":"GATE-DA","options":null,"question":"Training points: circles at (1,1) and (1,2); squares at (2,3), (3,3) and (3,2). Using Euclidean distance, the minimum odd value of k in k-nearest neighbours for which the query point (2,1) is assigned the label square is ______","solution":"Distances from (2,1): circle 1, circle and square sqrt(2) each, square 2, square sqrt(5). k=1 and k=3 give circle majority; only k=5 gives 3 squares vs 2 circles.","source":"GATE DA 2024","subject":"Machine Learning","topic":"k-Nearest Neighbours","type":"NAT","year":2024},{"answer":2,"difficulty":1,"exam":"GATE-DA","options":["3","8","11","9"],"question":"A 4x4 digital image has pixel intensities, row by row: [0,1,0,2], [4,7,3,3], [5,5,4,4], [6,7,3,2]. The number of pixels with intensity U <= 4 is","solution":"Count row by row: row 1 gives 4, row 2 gives 3 (4,3,3), row 3 gives 2 (the two 4s), row 4 gives 2 (3,2). Total 4+3+2+2=11.","source":"GATE DA 2025","subject":"General Aptitude","topic":"Data Interpretation","type":"MCQ","year":2025},{"answer":0,"difficulty":2,"exam":"GATE-DA","options":["P=6; Q=5; R=3","P=5; Q=6; R=3","P=3; Q=6; R=6","P=5; Q=3; R=6"],"question":"A rectangle, triangle and ellipse are associated with numbers 1, 2 and 3 respectively, and overlapping regions are labelled by a consistent rule: a region inside only the rectangle and ellipse is labelled 4, a region inside only the ellipse is labelled 3, and a region inside only the triangle is labelled 2. Point P lies inside all three shapes, Q lies inside the ellipse and triangle only, and R lies inside the rectangle and triangle only. The correct combination of labels for P, Q, R is","solution":"Each region's label is the sum of the numbers of shapes containing it (1+3=4 confirms). So P=1+2+3=6, Q=3+2=5 and R=1+2=3.","source":"GATE DA 2025","subject":"General Aptitude","topic":"Logical Reasoning","type":"MCQ","year":2025},{"answer":0,"difficulty":2,"exam":"GATE-DA","options":["3; 4","4; 3","3; 3","3; 2"],"question":"A regular dodecagon (12-sided regular polygon) is inscribed in a circle of radius r cm. Joining the centre to the vertices divides it into 12 congruent triangles. All 12 triangles are used, each only once, to form squares of side r cm. The number of squares that can be formed and the number of triangles required for each square, respectively, are","solution":"Each triangle has sides r, r with included angle 360/12=30 degrees, so its area is (1/2)r^2 sin30 = r^2/4. A square of side r has area r^2, needing 4 triangles; 12 triangles make 3 squares.","source":"GATE DA 2025","subject":"General Aptitude","topic":"Geometry","type":"MCQ","year":2025},{"answer":0,"difficulty":1,"exam":"GATE-DA","options":["6,100","6,300","6,000","6,500"],"question":"The number of patients per shift X consulting Dr. Gita in her past 100 shifts: X=5 in 20 shifts, X=6 in 40 shifts, X=7 in 30 shifts and X=8 in 10 shifts. If she earns Rs. 1000(X-0.2) per shift, her average earning per shift (in Rs.) is","solution":"Mean patients per shift = (5x20+6x40+7x30+8x10)/100 = 630/100 = 6.3. Average earning = 1000(6.3-0.2) = Rs. 6,100.","source":"GATE DA 2025","subject":"General Aptitude","topic":"Statistics","type":"MCQ","year":2025},{"answer":0,"difficulty":3,"exam":"GATE-DA","options":["dy/da = 8, dy/df = 0","dy/da = 1, dy/df = 0","dy/da = 1, dy/df = -1","dy/da = 2, dy/df = -1"],"question":"A network has inputs u,v; two hidden ReLU units R(au+bv) and R(cu+dv); and output y = R(e.R(au+bv) + f.R(cu+dv)), where R(x)=max(0,x) and there are no biases. Given u=2, v=3, a=1, b=1, c=1, d=-1, e=4, f=-1, which is correct?","solution":"Hidden units: R(2+3)=5 and R(2-3)=0, so y=R(4x5+(-1)x0)=20. dy/da = e x 1 x u = 8 by the chain rule. The second unit is off (output 0), so dy/df = 0.","source":"GATE DA 2025","subject":"Machine Learning","topic":"Neural Networks","type":"MCQ","year":2025},{"answer":2,"difficulty":3,"exam":"GATE-DA","options":["x in [1, infinity) and y in (-infinity, 2]","x in (-infinity, 2] and y in (-infinity, 5]","x in (-infinity, 2] and y in [2, infinity)","x in [1, infinity) and y in (-infinity, 5]"],"question":"Tree-1: MAX root A has left leaf 2 and right child B (MIN), whose leaves left to right are x and 1. Tree-2: MAX root C has MIN children D and E; D has leaves 5 and y (left to right), E has left leaf 2 and a right subtree. Children are examined left to right. For what ranges of x and y are the right child of B and the right child of E pruned by alpha-beta pruning?","solution":"Tree-1: alpha=2 at A; B's beta becomes x, so its right leaf is pruned when x<=2. Tree-2: D gives alpha=min(5,y) at C; E's beta becomes 2, pruned when 2<=min(5,y), i.e. y>=2.","source":"GATE DA 2025","subject":"Artificial Intelligence","topic":"Adversarial Search","type":"MCQ","year":2025},{"answer":2,"difficulty":3,"exam":"GATE-DA","options":["S,A,E,C,B,D,G","S,E,A,C,B,D,G","S,A,E,B,C,D,G","S,A,B,E,C,D,G"],"question":"A directed state graph has edges S->A (cost 4), S->E (1), A->B (2), E->B (2), E->C (2), B->C (2), C->D (3), D->G (3). Heuristics: h(A)=2, h(B)=2, h(C)=6, h(D)=2, h(E)=6, h(G)=0. S is the start and G the goal. A* search with a priority-queue frontier expands nodes in which sequence?","solution":"f=g+h: from S, A has f=6 and E f=7, so A expands, giving B f=8. E expands next and improves B to g=3, f=5 (C gets f=9), so B expands, then C, D (f=8) and G. Sequence S,A,E,B,C,D,G.","source":"GATE DA 2025","subject":"Artificial Intelligence","topic":"Heuristic Search","type":"MCQ","year":2025},{"answer":2,"difficulty":1,"exam":"GATE-DA","options":["x > y","x < y","x = y","x = log10(y)"],"question":"For distinct positive real numbers m, n with m > n, let x = n^(log10 m) and y = m^(log10 n). The relation between x and y is","solution":"log10(x) = log10(n).log10(m) and log10(y) = log10(m).log10(n). These are equal, so x = y.","source":"GATE DA 2026","subject":"General Aptitude","topic":"Logarithms","type":"MCQ","year":2026},{"answer":2,"difficulty":2,"exam":"GATE-DA","options":["4","5","6","7"],"question":"P,Q,R,S,X,Y are distinct single-digit whole numbers from 0 to 9. PQ is a two-digit number with tens digit P and units digit Q; RS is a two-digit number similarly. PQ and RS are consecutive numbers and (PQ)^2 + (RS)^2 = XYP, a three-digit number with digits X,Y,P. The value of Y is","solution":"Distinct digits force the consecutive pair to cross a tens boundary, and the sum of squares being three-digit bounds it to 19 and 20: 361+400=761. Hence P=1, X=7 and Y=6.","source":"GATE DA 2026","subject":"General Aptitude","topic":"Number Theory","type":"MCQ","year":2026},{"answer":2,"difficulty":1,"exam":"GATE-DA","options":null,"question":"In a minimax game, MAX at the root has strategies 1, 2 and 3, each leading to a MIN node; MIN then chooses among three terminal utilities. Strategy 1 leads to utilities 8, 6, -1; strategy 2 to 1, 5, 7; strategy 3 to -4, -3, -12. Both play optimally. At the root, the best strategy for MAX is ______","solution":"MIN takes the smallest utility in each branch: min values are -1, 1 and -12. MAX chooses the largest of these, 1, which comes from strategy 2.","source":"GATE DA 2026","subject":"Artificial Intelligence","topic":"Adversarial Search","type":"NAT","year":2026},{"answer":0,"difficulty":3,"exam":"GATE-DA","options":["5","8","3 and 5","3, 5 and 8"],"question":"A B+ tree allows at most 2 keys per leaf and at most 3 pointers per non-leaf node. Its root holds keys [5, 8]; its leaves left to right are [1,5], [7,8] and [9,12]. After inserting key 3, the key value(s) stored in the root node are","solution":"Key 3 enters leaf [1,5], which overflows and splits, pushing a separator into the root. The root would hold three keys with four pointers, exceeding the limit, so it splits and the middle key 5 moves up as the new root.","source":"GATE DA 2026","subject":"Databases","topic":"B+ Trees","type":"MCQ","year":2026},{"answer":0,"difficulty":2,"exam":"GATE-DA","options":["4^3","2^3","2!","4!"],"question":"Three concept hierarchies are: Year -> Month -> Day; Country -> State -> City; Item Category -> Item Type -> Item. The total number of possible data cuboids from these hierarchies is","solution":"Each dimension offers 3 hierarchy levels plus the ALL level, i.e. 4 choices. With 3 independent dimensions the number of cuboids is 4x4x4 = 4^3.","source":"GATE DA 2026","subject":"Databases","topic":"OLAP","type":"MCQ","year":2026},{"answer":8,"difficulty":2,"exam":"GATE-DA","options":null,"question":"def fun(L, i=0): if i >= len(L)-1: return 0; if L[i] > L[i+1]: swap L[i] and L[i+1]; return 1+fun(L, i+1); else: return fun(L, i+1). With data=[5,3,4,1,2], count=0, and count += fun(data) repeated len(data) times, print(count) outputs ______","solution":"Each pass bubbles larger elements rightward, counting swaps. The passes make 3, 2, 2, 1 and 0 swaps as the list sorts to [1,2,3,4,5], totalling 8 (the inversion count).","source":"GATE DA 2026","subject":"Programming and Algorithms","topic":"Python","type":"NAT","year":2026},{"answer":2,"difficulty":2,"exam":"GATE-DA","options":null,"question":"Relation X(P,Q,R) has rows (P1,Q1,R1), (P2,Q2,R2), (P3,Q3,R2). Relation Y(P,S) has rows (P1,10), (P1,15), (P2,20), (P3,1). The tuple relational calculus expression {t | t in X AND exists z in X (t[P]=z[P]) AND exists m in Y (m[P]=t[P] AND m[S]>1)} returns how many tuples? ______","solution":"The z condition is always satisfiable by z=t. An X row qualifies if Y has a row with the same P and S>1: P1 (S=10,15) and P2 (S=20) qualify, P3 (S=1) does not. So 2 tuples are returned.","source":"GATE DA 2026","subject":"Databases","topic":"Relational Calculus","type":"NAT","year":2026},{"answer":3,"difficulty":2,"exam":"GATE-DA","options":null,"question":"Account(AccNo, Balance) has rows (A1,5000), (A2,5000), (A3,10000), (A4,15000), (A5,18000). Query: SELECT AccNo FROM Account AS A WHERE (SELECT COUNT(*) FROM Account AS B WHERE A.Balance < B.Balance) >= (SELECT COUNT(*) FROM Account AS C WHERE A.Balance > C.Balance). The number of rows returned is ______","solution":"For balances 5000,5000,10000,15000,18000, counts of greater vs smaller balances are (3,0),(3,0),(2,2),(1,3),(0,4). The inequality holds for the first three rows only, so 3 rows.","source":"GATE DA 2026","subject":"Databases","topic":"SQL","type":"NAT","year":2026},{"answer":4,"difficulty":2,"exam":"GATE-DA","options":null,"question":"An ER model has entities E1(A11,A12,A13) and E2(A21,A22,A23), where A22 is multi-valued and A11, A21 are the primary keys. R12 is a many-to-many relationship between E1 and E2 with total participation of both. The minimum number of relations needed to convert this to a relational model in 3NF (no other functional dependencies) is ______","solution":"One relation each for E1 and E2 (without the multi-valued attribute), one separate relation for multi-valued A22 with key A21, and one for the many-to-many relationship R12: total 4.","source":"GATE DA 2026","subject":"Databases","topic":"ER Model","type":"NAT","year":2026},{"answer":10,"difficulty":3,"exam":"GATE-DA","options":null,"question":"For a data set {x1,...,xn} with n=100, (1/2000) sum_i sum_j (xi-xj)^2 = 99. With xbar the mean, the value of (1/99) sum_i (xi-xbar)^2 is ______","solution":"sum_i sum_j (xi-xj)^2 = 2n sum_i (xi-xbar)^2 = 200 S, where S is the sum of squared deviations. So (200/2000)S=99 gives S=990, and S/99=10.","source":"GATE DA 2026","subject":"Probability and Statistics","topic":"Variance","type":"NAT","year":2026},{"answer":0,"difficulty":2,"exam":"GATE-DA","options":null,"question":"X follows Uniform(-1,1). Given X=x, Y follows Uniform(x^2-0.1, x^2+0.1). The correlation between X and Y is ______","solution":"E[Y|X]=X^2, so E[XY]=E[X.E[Y|X]]=E[X^3]=0 by symmetry, and E[X]=0. Hence Cov(X,Y)=0 and the correlation is 0, despite the dependence.","source":"GATE DA 2026","subject":"Probability and Statistics","topic":"Correlation","type":"NAT","year":2026},{"answer":0.1,"difficulty":3,"exam":"GATE-DA","options":null,"question":"A 5x5 matrix has independent Bernoulli(p=0.5) entries. The probability that the row-sum of the second row and the column-sum of the third column are both equal to 3 is ______ (rounded off to two decimal places)","solution":"Condition on the shared entry. If it is 0 (prob 1/2), the other 4 entries of the row and of the column must each sum to 3: probability (4/16)^2. If it is 1, each must sum to 2: (6/16)^2. Total (1/2)(0.0625+0.140625)=0.1016, i.e. 0.10.","source":"GATE DA 2026","subject":"Probability and Statistics","topic":"Bernoulli Distribution","type":"NAT","year":2026},{"answer":1,"difficulty":3,"exam":"GATE-DA","options":null,"question":"Let A = I_n - (1/n)11^T, where 1=(1,1,...,1)^T in R^n and I_n is the identity matrix of order n. The value of max of x^T A x over unit vectors x (x^T x = 1) is ______","solution":"A is the centering projection matrix: its eigenvalues are 0 (along 1) and 1 (multiplicity n-1, on the subspace orthogonal to 1). The maximum of x^T A x on the unit sphere is the largest eigenvalue, 1.","source":"GATE DA 2026","subject":"Linear Algebra","topic":"Quadratic Forms","type":"NAT","year":2026}]
+[
+ {
+  "answer": 1,
+  "difficulty": 1,
+  "exam": "GATE-DA",
+  "options": [
+   "45,000",
+   "49,500",
+   "51,750",
+   "54,000"
+  ],
+  "question": "In an election, the shares of valid votes received by candidates A, B, C and D are 40%, 25%, 20% and 15% respectively. The total number of votes cast was 1,15,000, out of which 5,000 were invalid. The total number of valid votes received by candidates B and C is",
+  "solution": "Valid votes = 115000 - 5000 = 110000. B and C together have 25% + 20% = 45% of these, i.e. 0.45 x 110000 = 49,500.",
+  "source": "GATE DA 2024",
+  "subject": "General Aptitude",
+  "topic": "Data Interpretation",
+  "type": "MCQ",
+  "year": 2024,
+  "question_hi": "एक चुनाव में, उम्मीदवारों A, B, C और D को मिले वैध मतों के हिस्से क्रमशः 40%, 25%, 20% और 15% हैं। डाले गए मतों की कुल संख्या 1,15,000 थी, जिनमें से 5,000 अवैध थे। उम्मीदवारों B और C को मिले वैध मतों की कुल संख्या है",
+  "options_hi": [
+   "45,000",
+   "49,500",
+   "51,750",
+   "54,000"
+  ],
+  "solution_hi": "वैध मत = 115000 - 5000 = 110000। B और C के पास मिलाकर इनका 25% + 20% = 45% है, अर्थात् 0.45 x 110000 = 49,500।"
+ },
+ {
+  "answer": 2,
+  "difficulty": 2,
+  "exam": "GATE-DA",
+  "options": [
+   "[1, 1, 2, 3, 4]",
+   "[1, 1, 2, 3, 3]",
+   "[1, 1, 2, 1, 2]",
+   "[1, 1, 2, 1, 5]"
+  ],
+  "question": "computeS(X) sets S[1]=1, and for i from 2 to length(X) sets S[i]=1, then if X[i-1] <= X[i] sets S[i]=S[i]+S[i-1]. It returns S. What does computeS([6,3,5,4,10]) return?",
+  "solution": "Trace: S1=1; 6>3 so S2=1; 3<=5 so S3=1+1=2; 5>4 so S4=1; 4<=10 so S5=1+1=2. Result [1,1,2,1,2].",
+  "source": "GATE DA 2024",
+  "subject": "Programming and Algorithms",
+  "topic": "Pseudocode",
+  "type": "MCQ",
+  "year": 2024,
+  "question_hi": "computeS(X) में S[1]=1 रखा जाता है, और i के 2 से length(X) तक के लिए S[i]=1 रखा जाता है, फिर यदि X[i-1] <= X[i] हो तो S[i]=S[i]+S[i-1] रखा जाता है। यह S लौटाता है। computeS([6,3,5,4,10]) क्या लौटाता है?",
+  "options_hi": [
+   "[1, 1, 2, 3, 4]",
+   "[1, 1, 2, 3, 3]",
+   "[1, 1, 2, 1, 2]",
+   "[1, 1, 2, 1, 5]"
+  ],
+  "solution_hi": "ट्रेस: S1=1; 6>3 इसलिए S2=1; 3<=5 इसलिए S3=1+1=2; 5>4 इसलिए S4=1; 4<=10 इसलिए S5=1+1=2। परिणाम [1,1,2,1,2]।"
+ },
+ {
+  "answer": 0,
+  "difficulty": 2,
+  "exam": "GATE-DA",
+  "options": [
+   "x1-x2 pair and x4-x5 pair form; x3 then joins {x4,x5}; the two groups join at the top",
+   "x1-x2 pair forms, then x3 joins {x1,x2}; x4-x5 pair forms separately; the two groups join at the top",
+   "x1-x2 pair and x3-x4 pair form, then x5 joins {x3,x4}; the two groups join at the top",
+   "x1-x2 pair and x3-x4 pair form and merge; x5 joins last at the top"
+  ],
+  "question": "Distances between points x1..x5: d(x1,x2)=1, d(x1,x3)=4, d(x1,x4)=3, d(x1,x5)=6, d(x2,x3)=3, d(x2,x4)=5, d(x2,x5)=3, d(x3,x4)=2, d(x3,x5)=5, d(x4,x5)=1. Single-linkage clustering is performed. Which description of the resulting dendrogram is correct?",
+  "solution": "Smallest distances 1 merge {x1,x2} and {x4,x5}. Single linkage then merges x3 with {x4,x5} at distance min(2,5)=2, before joining {x1,x2} at distance 3.",
+  "source": "GATE DA 2024",
+  "subject": "Machine Learning",
+  "topic": "Clustering",
+  "type": "MCQ",
+  "year": 2024,
+  "question_hi": "बिंदुओं x1..x5 के बीच दूरियाँ: d(x1,x2)=1, d(x1,x3)=4, d(x1,x4)=3, d(x1,x5)=6, d(x2,x3)=3, d(x2,x4)=5, d(x2,x5)=3, d(x3,x4)=2, d(x3,x5)=5, d(x4,x5)=1। Single-linkage clustering किया जाता है। प्राप्त dendrogram का कौन-सा विवरण सही है?",
+  "options_hi": [
+   "x1-x2 युग्म और x4-x5 युग्म बनते हैं; फिर x3, {x4,x5} से जुड़ता है; दोनों समूह शीर्ष पर जुड़ते हैं",
+   "x1-x2 युग्म बनता है, फिर x3, {x1,x2} से जुड़ता है; x4-x5 युग्म अलग से बनता है; दोनों समूह शीर्ष पर जुड़ते हैं",
+   "x1-x2 युग्म और x3-x4 युग्म बनते हैं, फिर x5, {x3,x4} से जुड़ता है; दोनों समूह शीर्ष पर जुड़ते हैं",
+   "x1-x2 युग्म और x3-x4 युग्म बनते हैं और विलीन हो जाते हैं; x5 अंत में शीर्ष पर जुड़ता है"
+  ],
+  "solution_hi": "सबसे छोटी दूरियाँ 1, {x1,x2} और {x4,x5} को विलीन करती हैं। फिर single linkage, x3 को {x4,x5} के साथ दूरी min(2,5)=2 पर विलीन करता है, {x1,x2} से दूरी 3 पर जुड़ने से पहले।"
+ },
+ {
+  "answer": 0,
+  "difficulty": 3,
+  "exam": "GATE-DA",
+  "options": [
+   "p=36, q=24, r=24",
+   "p=24, q=24, r=36",
+   "p=18, q=36, r=24",
+   "p=36, q=36, r=36"
+  ],
+  "question": "A ReLU network (zero biases) has inputs x1,x2,x3 and a first hidden layer of 3 neurons: neuron 1 receives x1,x2; neuron 2 receives x1,x3; neuron 3 receives x1,x2,x3, all with weight 1. The second hidden layer has 2 neurons, each fully connected from the first layer with all weights 2. Both second-layer neurons connect to the output with weight 3. A second network connects x1,x2,x3 directly to one output neuron with weights p,q,r. For positive x1,x2,x3, the networks are equivalent when",
+  "solution": "For positive inputs every ReLU acts as identity. First layer outputs sum to 3x1+2x2+2x3; each second-layer neuron doubles this and the output weights give 3+3 times that, i.e. 12(3x1+2x2+2x3)=36x1+24x2+24x3.",
+  "source": "GATE DA 2024",
+  "subject": "Machine Learning",
+  "topic": "Neural Networks",
+  "type": "MCQ",
+  "year": 2024,
+  "question_hi": "एक ReLU network (शून्य biases) में inputs x1,x2,x3 हैं और 3 neurons की पहली hidden layer है: neuron 1 को x1,x2 मिलते हैं; neuron 2 को x1,x3 मिलते हैं; neuron 3 को x1,x2,x3 मिलते हैं, सभी weight 1 के साथ। दूसरी hidden layer में 2 neurons हैं, प्रत्येक पहली layer से पूर्णतः जुड़ा है और सभी weights 2 हैं। दोनों दूसरे-layer neurons output से weight 3 के साथ जुड़ते हैं। एक दूसरा network x1,x2,x3 को सीधे एक output neuron से weights p,q,r के साथ जोड़ता है। धनात्मक x1,x2,x3 के लिए, networks समतुल्य हैं जब",
+  "options_hi": [
+   "p=36, q=24, r=24",
+   "p=24, q=24, r=36",
+   "p=18, q=36, r=24",
+   "p=36, q=36, r=36"
+  ],
+  "solution_hi": "धनात्मक inputs के लिए प्रत्येक ReLU identity की तरह कार्य करता है। पहली layer के outputs का योग 3x1+2x2+2x3 है; दूसरा-layer का प्रत्येक neuron इसे दोगुना करता है और output weights इससे 3+3 गुना देते हैं, अर्थात् 12(3x1+2x2+2x3)=36x1+24x2+24x3।"
+ },
+ {
+  "answer": 5,
+  "difficulty": 2,
+  "exam": "GATE-DA",
+  "options": null,
+  "question": "Training points: circles at (1,1) and (1,2); squares at (2,3), (3,3) and (3,2). Using Euclidean distance, the minimum odd value of k in k-nearest neighbours for which the query point (2,1) is assigned the label square is ______",
+  "solution": "Distances from (2,1): circle 1, circle and square sqrt(2) each, square 2, square sqrt(5). k=1 and k=3 give circle majority; only k=5 gives 3 squares vs 2 circles.",
+  "source": "GATE DA 2024",
+  "subject": "Machine Learning",
+  "topic": "k-Nearest Neighbours",
+  "type": "NAT",
+  "year": 2024,
+  "question_hi": "Training points: (1,1) और (1,2) पर वृत्त (circles); (2,3), (3,3) और (3,2) पर वर्ग (squares)। Euclidean distance का उपयोग करते हुए, k-nearest neighbours में k का न्यूनतम विषम मान, जिसके लिए query point (2,1) को label square दिया जाता है, है ______",
+  "options_hi": [],
+  "solution_hi": "(2,1) से दूरियाँ: वृत्त 1, वृत्त और वर्ग प्रत्येक sqrt(2), वर्ग 2, वर्ग sqrt(5)। k=1 और k=3 से वृत्त का बहुमत मिलता है; केवल k=5 से 3 वर्ग बनाम 2 वृत्त मिलते हैं।"
+ },
+ {
+  "answer": 2,
+  "difficulty": 1,
+  "exam": "GATE-DA",
+  "options": [
+   "3",
+   "8",
+   "11",
+   "9"
+  ],
+  "question": "A 4x4 digital image has pixel intensities, row by row: [0,1,0,2], [4,7,3,3], [5,5,4,4], [6,7,3,2]. The number of pixels with intensity U <= 4 is",
+  "solution": "Count row by row: row 1 gives 4, row 2 gives 3 (4,3,3), row 3 gives 2 (the two 4s), row 4 gives 2 (3,2). Total 4+3+2+2=11.",
+  "source": "GATE DA 2025",
+  "subject": "General Aptitude",
+  "topic": "Data Interpretation",
+  "type": "MCQ",
+  "year": 2025,
+  "question_hi": "एक 4x4 digital image में pixel intensities, पंक्ति-दर-पंक्ति, हैं: [0,1,0,2], [4,7,3,3], [5,5,4,4], [6,7,3,2]। intensity U <= 4 वाले pixels की संख्या है",
+  "options_hi": [
+   "3",
+   "8",
+   "11",
+   "9"
+  ],
+  "solution_hi": "पंक्ति-दर-पंक्ति गिनें: पंक्ति 1 से 4, पंक्ति 2 से 3 (4,3,3), पंक्ति 3 से 2 (दोनों 4), पंक्ति 4 से 2 (3,2)। कुल 4+3+2+2=11।"
+ },
+ {
+  "answer": 0,
+  "difficulty": 2,
+  "exam": "GATE-DA",
+  "options": [
+   "P=6; Q=5; R=3",
+   "P=5; Q=6; R=3",
+   "P=3; Q=6; R=6",
+   "P=5; Q=3; R=6"
+  ],
+  "question": "A rectangle, triangle and ellipse are associated with numbers 1, 2 and 3 respectively, and overlapping regions are labelled by a consistent rule: a region inside only the rectangle and ellipse is labelled 4, a region inside only the ellipse is labelled 3, and a region inside only the triangle is labelled 2. Point P lies inside all three shapes, Q lies inside the ellipse and triangle only, and R lies inside the rectangle and triangle only. The correct combination of labels for P, Q, R is",
+  "solution": "Each region's label is the sum of the numbers of shapes containing it (1+3=4 confirms). So P=1+2+3=6, Q=3+2=5 and R=1+2=3.",
+  "source": "GATE DA 2025",
+  "subject": "General Aptitude",
+  "topic": "Logical Reasoning",
+  "type": "MCQ",
+  "year": 2025,
+  "question_hi": "एक आयत, त्रिभुज और दीर्घवृत्त क्रमशः संख्याओं 1, 2 और 3 से जुड़े हैं, और अतिव्यापी क्षेत्रों को एक सुसंगत नियम से चिह्नित किया गया है: केवल आयत और दीर्घवृत्त के अंदर का क्षेत्र 4 से, केवल दीर्घवृत्त के अंदर का क्षेत्र 3 से, और केवल त्रिभुज के अंदर का क्षेत्र 2 से चिह्नित है। बिंदु P तीनों आकृतियों के अंदर है, Q केवल दीर्घवृत्त और त्रिभुज के अंदर है, और R केवल आयत और त्रिभुज के अंदर है। P, Q, R के labels का सही संयोजन है",
+  "options_hi": [
+   "P=6; Q=5; R=3",
+   "P=5; Q=6; R=3",
+   "P=3; Q=6; R=6",
+   "P=5; Q=3; R=6"
+  ],
+  "solution_hi": "प्रत्येक क्षेत्र का label उसे समाहित करने वाली आकृतियों की संख्याओं का योग है (1+3=4 इसकी पुष्टि करता है)। अतः P=1+2+3=6, Q=3+2=5 और R=1+2=3।"
+ },
+ {
+  "answer": 0,
+  "difficulty": 2,
+  "exam": "GATE-DA",
+  "options": [
+   "3; 4",
+   "4; 3",
+   "3; 3",
+   "3; 2"
+  ],
+  "question": "A regular dodecagon (12-sided regular polygon) is inscribed in a circle of radius r cm. Joining the centre to the vertices divides it into 12 congruent triangles. All 12 triangles are used, each only once, to form squares of side r cm. The number of squares that can be formed and the number of triangles required for each square, respectively, are",
+  "solution": "Each triangle has sides r, r with included angle 360/12=30 degrees, so its area is (1/2)r^2 sin30 = r^2/4. A square of side r has area r^2, needing 4 triangles; 12 triangles make 3 squares.",
+  "source": "GATE DA 2025",
+  "subject": "General Aptitude",
+  "topic": "Geometry",
+  "type": "MCQ",
+  "year": 2025,
+  "question_hi": "एक सम द्वादशभुज (12-भुजाओं वाला सम बहुभुज) r cm त्रिज्या के वृत्त में अंतर्लिखित है। केंद्र को शीर्षों से जोड़ने पर यह 12 सर्वांगसम त्रिभुजों में विभाजित हो जाता है। सभी 12 त्रिभुजों का उपयोग, प्रत्येक का केवल एक बार, r cm भुजा वाले वर्ग बनाने के लिए किया जाता है। बनाए जा सकने वाले वर्गों की संख्या और प्रत्येक वर्ग के लिए आवश्यक त्रिभुजों की संख्या, क्रमशः, हैं",
+  "options_hi": [
+   "3; 4",
+   "4; 3",
+   "3; 3",
+   "3; 2"
+  ],
+  "solution_hi": "प्रत्येक त्रिभुज की भुजाएँ r, r हैं और अंतर्गत कोण 360/12=30 डिग्री है, इसलिए इसका क्षेत्रफल (1/2)r^2 sin30 = r^2/4 है। r भुजा वाले वर्ग का क्षेत्रफल r^2 है, जिसके लिए 4 त्रिभुज चाहिए; 12 त्रिभुजों से 3 वर्ग बनते हैं।"
+ },
+ {
+  "answer": 0,
+  "difficulty": 1,
+  "exam": "GATE-DA",
+  "options": [
+   "6,100",
+   "6,300",
+   "6,000",
+   "6,500"
+  ],
+  "question": "The number of patients per shift X consulting Dr. Gita in her past 100 shifts: X=5 in 20 shifts, X=6 in 40 shifts, X=7 in 30 shifts and X=8 in 10 shifts. If she earns Rs. 1000(X-0.2) per shift, her average earning per shift (in Rs.) is",
+  "solution": "Mean patients per shift = (5x20+6x40+7x30+8x10)/100 = 630/100 = 6.3. Average earning = 1000(6.3-0.2) = Rs. 6,100.",
+  "source": "GATE DA 2025",
+  "subject": "General Aptitude",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "year": 2025,
+  "question_hi": "अपनी पिछली 100 shifts में Dr. Gita से परामर्श करने वाले प्रति shift रोगियों की संख्या X: 20 shifts में X=5, 40 shifts में X=6, 30 shifts में X=7 और 10 shifts में X=8। यदि वह प्रति shift Rs. 1000(X-0.2) कमाती हैं, तो उनकी प्रति shift औसत कमाई (Rs. में) है",
+  "options_hi": [
+   "6,100",
+   "6,300",
+   "6,000",
+   "6,500"
+  ],
+  "solution_hi": "प्रति shift रोगियों का माध्य = (5x20+6x40+7x30+8x10)/100 = 630/100 = 6.3। औसत कमाई = 1000(6.3-0.2) = Rs. 6,100।"
+ },
+ {
+  "answer": 0,
+  "difficulty": 3,
+  "exam": "GATE-DA",
+  "options": [
+   "dy/da = 8, dy/df = 0",
+   "dy/da = 1, dy/df = 0",
+   "dy/da = 1, dy/df = -1",
+   "dy/da = 2, dy/df = -1"
+  ],
+  "question": "A network has inputs u,v; two hidden ReLU units R(au+bv) and R(cu+dv); and output y = R(e.R(au+bv) + f.R(cu+dv)), where R(x)=max(0,x) and there are no biases. Given u=2, v=3, a=1, b=1, c=1, d=-1, e=4, f=-1, which is correct?",
+  "solution": "Hidden units: R(2+3)=5 and R(2-3)=0, so y=R(4x5+(-1)x0)=20. dy/da = e x 1 x u = 8 by the chain rule. The second unit is off (output 0), so dy/df = 0.",
+  "source": "GATE DA 2025",
+  "subject": "Machine Learning",
+  "topic": "Neural Networks",
+  "type": "MCQ",
+  "year": 2025,
+  "question_hi": "एक network में inputs u,v हैं; दो hidden ReLU units R(au+bv) और R(cu+dv) हैं; और output y = R(e.R(au+bv) + f.R(cu+dv)) है, जहाँ R(x)=max(0,x) और कोई biases नहीं हैं। दिया है u=2, v=3, a=1, b=1, c=1, d=-1, e=4, f=-1, कौन-सा सही है?",
+  "options_hi": [
+   "dy/da = 8, dy/df = 0",
+   "dy/da = 1, dy/df = 0",
+   "dy/da = 1, dy/df = -1",
+   "dy/da = 2, dy/df = -1"
+  ],
+  "solution_hi": "Hidden units: R(2+3)=5 और R(2-3)=0, इसलिए y=R(4x5+(-1)x0)=20। chain rule से dy/da = e x 1 x u = 8। दूसरा unit बंद है (output 0), इसलिए dy/df = 0।"
+ },
+ {
+  "answer": 2,
+  "difficulty": 3,
+  "exam": "GATE-DA",
+  "options": [
+   "x in [1, infinity) and y in (-infinity, 2]",
+   "x in (-infinity, 2] and y in (-infinity, 5]",
+   "x in (-infinity, 2] and y in [2, infinity)",
+   "x in [1, infinity) and y in (-infinity, 5]"
+  ],
+  "question": "Tree-1: MAX root A has left leaf 2 and right child B (MIN), whose leaves left to right are x and 1. Tree-2: MAX root C has MIN children D and E; D has leaves 5 and y (left to right), E has left leaf 2 and a right subtree. Children are examined left to right. For what ranges of x and y are the right child of B and the right child of E pruned by alpha-beta pruning?",
+  "solution": "Tree-1: alpha=2 at A; B's beta becomes x, so its right leaf is pruned when x<=2. Tree-2: D gives alpha=min(5,y) at C; E's beta becomes 2, pruned when 2<=min(5,y), i.e. y>=2.",
+  "source": "GATE DA 2025",
+  "subject": "Artificial Intelligence",
+  "topic": "Adversarial Search",
+  "type": "MCQ",
+  "year": 2025,
+  "question_hi": "Tree-1: MAX root A का बायाँ leaf 2 है और दायाँ child B (MIN) है, जिसके leaves बाएँ से दाएँ x और 1 हैं। Tree-2: MAX root C के MIN children D और E हैं; D के leaves 5 और y हैं (बाएँ से दाएँ), E का बायाँ leaf 2 है और एक दायाँ subtree है। Children की जाँच बाएँ से दाएँ की जाती है। x और y के किन परिसरों के लिए B का दायाँ child और E का दायाँ child alpha-beta pruning द्वारा prune किए जाते हैं?",
+  "options_hi": [
+   "x in [1, infinity) and y in (-infinity, 2]",
+   "x in (-infinity, 2] and y in (-infinity, 5]",
+   "x in (-infinity, 2] and y in [2, infinity)",
+   "x in [1, infinity) and y in (-infinity, 5]"
+  ],
+  "solution_hi": "Tree-1: A पर alpha=2; B का beta x बन जाता है, इसलिए इसका दायाँ leaf तब prune होता है जब x<=2। Tree-2: D, C पर alpha=min(5,y) देता है; E का beta 2 बन जाता है, तब prune होता है जब 2<=min(5,y), अर्थात् y>=2।"
+ },
+ {
+  "answer": 2,
+  "difficulty": 3,
+  "exam": "GATE-DA",
+  "options": [
+   "S,A,E,C,B,D,G",
+   "S,E,A,C,B,D,G",
+   "S,A,E,B,C,D,G",
+   "S,A,B,E,C,D,G"
+  ],
+  "question": "A directed state graph has edges S->A (cost 4), S->E (1), A->B (2), E->B (2), E->C (2), B->C (2), C->D (3), D->G (3). Heuristics: h(A)=2, h(B)=2, h(C)=6, h(D)=2, h(E)=6, h(G)=0. S is the start and G the goal. A* search with a priority-queue frontier expands nodes in which sequence?",
+  "solution": "f=g+h: from S, A has f=6 and E f=7, so A expands, giving B f=8. E expands next and improves B to g=3, f=5 (C gets f=9), so B expands, then C, D (f=8) and G. Sequence S,A,E,B,C,D,G.",
+  "source": "GATE DA 2025",
+  "subject": "Artificial Intelligence",
+  "topic": "Heuristic Search",
+  "type": "MCQ",
+  "year": 2025,
+  "question_hi": "एक directed state graph में edges S->A (cost 4), S->E (1), A->B (2), E->B (2), E->C (2), B->C (2), C->D (3), D->G (3) हैं। Heuristics: h(A)=2, h(B)=2, h(C)=6, h(D)=2, h(E)=6, h(G)=0। S प्रारंभ है और G लक्ष्य है। priority-queue frontier के साथ A* search nodes को किस क्रम में expand करता है?",
+  "options_hi": [
+   "S,A,E,C,B,D,G",
+   "S,E,A,C,B,D,G",
+   "S,A,E,B,C,D,G",
+   "S,A,B,E,C,D,G"
+  ],
+  "solution_hi": "f=g+h: S से, A का f=6 और E का f=7 है, इसलिए A expand होता है, जिससे B को f=8 मिलता है। इसके बाद E expand होता है और B को g=3, f=5 तक सुधारता है (C को f=9 मिलता है), इसलिए B expand होता है, फिर C, D (f=8) और G। क्रम S,A,E,B,C,D,G।"
+ },
+ {
+  "answer": 2,
+  "difficulty": 1,
+  "exam": "GATE-DA",
+  "options": [
+   "x > y",
+   "x < y",
+   "x = y",
+   "x = log10(y)"
+  ],
+  "question": "For distinct positive real numbers m, n with m > n, let x = n^(log10 m) and y = m^(log10 n). The relation between x and y is",
+  "solution": "log10(x) = log10(n).log10(m) and log10(y) = log10(m).log10(n). These are equal, so x = y.",
+  "source": "GATE DA 2026",
+  "subject": "General Aptitude",
+  "topic": "Logarithms",
+  "type": "MCQ",
+  "year": 2026,
+  "question_hi": "भिन्न धनात्मक वास्तविक संख्याओं m, n के लिए, जहाँ m > n है, मान लीजिए x = n^(log10 m) और y = m^(log10 n)। x और y के बीच संबंध है",
+  "options_hi": [
+   "x > y",
+   "x < y",
+   "x = y",
+   "x = log10(y)"
+  ],
+  "solution_hi": "log10(x) = log10(n).log10(m) और log10(y) = log10(m).log10(n)। ये बराबर हैं, इसलिए x = y।"
+ },
+ {
+  "answer": 2,
+  "difficulty": 2,
+  "exam": "GATE-DA",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "question": "P,Q,R,S,X,Y are distinct single-digit whole numbers from 0 to 9. PQ is a two-digit number with tens digit P and units digit Q; RS is a two-digit number similarly. PQ and RS are consecutive numbers and (PQ)^2 + (RS)^2 = XYP, a three-digit number with digits X,Y,P. The value of Y is",
+  "solution": "Distinct digits force the consecutive pair to cross a tens boundary, and the sum of squares being three-digit bounds it to 19 and 20: 361+400=761. Hence P=1, X=7 and Y=6.",
+  "source": "GATE DA 2026",
+  "subject": "General Aptitude",
+  "topic": "Number Theory",
+  "type": "MCQ",
+  "year": 2026,
+  "question_hi": "P,Q,R,S,X,Y, 0 से 9 तक की भिन्न एकल-अंकीय पूर्ण संख्याएँ हैं। PQ एक दो-अंकीय संख्या है जिसका दहाई का अंक P और इकाई का अंक Q है; RS इसी प्रकार एक दो-अंकीय संख्या है। PQ और RS क्रमागत संख्याएँ हैं और (PQ)^2 + (RS)^2 = XYP है, जो अंकों X,Y,P वाली एक तीन-अंकीय संख्या है। Y का मान है",
+  "options_hi": [
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "solution_hi": "भिन्न अंक क्रमागत युग्म को दहाई की सीमा पार करने पर मजबूर करते हैं, और वर्गों का योग तीन-अंकीय होने से यह 19 और 20 तक सीमित हो जाता है: 361+400=761। अतः P=1, X=7 और Y=6।"
+ },
+ {
+  "answer": 2,
+  "difficulty": 1,
+  "exam": "GATE-DA",
+  "options": null,
+  "question": "In a minimax game, MAX at the root has strategies 1, 2 and 3, each leading to a MIN node; MIN then chooses among three terminal utilities. Strategy 1 leads to utilities 8, 6, -1; strategy 2 to 1, 5, 7; strategy 3 to -4, -3, -12. Both play optimally. At the root, the best strategy for MAX is ______",
+  "solution": "MIN takes the smallest utility in each branch: min values are -1, 1 and -12. MAX chooses the largest of these, 1, which comes from strategy 2.",
+  "source": "GATE DA 2026",
+  "subject": "Artificial Intelligence",
+  "topic": "Adversarial Search",
+  "type": "NAT",
+  "year": 2026,
+  "question_hi": "एक minimax game में, root पर MAX के पास strategies 1, 2 और 3 हैं, प्रत्येक एक MIN node तक ले जाती है; फिर MIN तीन terminal utilities में से चुनता है। Strategy 1 से utilities 8, 6, -1 मिलती हैं; strategy 2 से 1, 5, 7; strategy 3 से -4, -3, -12। दोनों इष्टतम रूप से खेलते हैं। Root पर, MAX के लिए सर्वोत्तम strategy है ______",
+  "options_hi": [],
+  "solution_hi": "MIN प्रत्येक शाखा में सबसे छोटी utility लेता है: min मान -1, 1 और -12 हैं। MAX इनमें से सबसे बड़ा, 1, चुनता है, जो strategy 2 से आता है।"
+ },
+ {
+  "answer": 0,
+  "difficulty": 3,
+  "exam": "GATE-DA",
+  "options": [
+   "5",
+   "8",
+   "3 and 5",
+   "3, 5 and 8"
+  ],
+  "question": "A B+ tree allows at most 2 keys per leaf and at most 3 pointers per non-leaf node. Its root holds keys [5, 8]; its leaves left to right are [1,5], [7,8] and [9,12]. After inserting key 3, the key value(s) stored in the root node are",
+  "solution": "Key 3 enters leaf [1,5], which overflows and splits, pushing a separator into the root. The root would hold three keys with four pointers, exceeding the limit, so it splits and the middle key 5 moves up as the new root.",
+  "source": "GATE DA 2026",
+  "subject": "Databases",
+  "topic": "B+ Trees",
+  "type": "MCQ",
+  "year": 2026,
+  "question_hi": "एक B+ tree प्रति leaf अधिकतम 2 keys और प्रति non-leaf node अधिकतम 3 pointers की अनुमति देता है। इसके root में keys [5, 8] हैं; इसके leaves बाएँ से दाएँ [1,5], [7,8] और [9,12] हैं। key 3 डालने के बाद, root node में संग्रहीत key मान है/हैं",
+  "options_hi": [
+   "5",
+   "8",
+   "3 और 5",
+   "3, 5 और 8"
+  ],
+  "solution_hi": "Key 3, leaf [1,5] में प्रवेश करती है, जो overflow होकर विभाजित हो जाता है और root में एक separator भेजता है। Root में चार pointers के साथ तीन keys होंगी, जो सीमा से अधिक है, इसलिए यह विभाजित हो जाता है और मध्य key 5 नए root के रूप में ऊपर चली जाती है।"
+ },
+ {
+  "answer": 0,
+  "difficulty": 2,
+  "exam": "GATE-DA",
+  "options": [
+   "4^3",
+   "2^3",
+   "2!",
+   "4!"
+  ],
+  "question": "Three concept hierarchies are: Year -> Month -> Day; Country -> State -> City; Item Category -> Item Type -> Item. The total number of possible data cuboids from these hierarchies is",
+  "solution": "Each dimension offers 3 hierarchy levels plus the ALL level, i.e. 4 choices. With 3 independent dimensions the number of cuboids is 4x4x4 = 4^3.",
+  "source": "GATE DA 2026",
+  "subject": "Databases",
+  "topic": "OLAP",
+  "type": "MCQ",
+  "year": 2026,
+  "question_hi": "तीन concept hierarchies हैं: Year -> Month -> Day; Country -> State -> City; Item Category -> Item Type -> Item। इन hierarchies से संभावित data cuboids की कुल संख्या है",
+  "options_hi": [
+   "4^3",
+   "2^3",
+   "2!",
+   "4!"
+  ],
+  "solution_hi": "प्रत्येक dimension 3 hierarchy levels के साथ ALL level भी देता है, अर्थात् 4 विकल्प। 3 स्वतंत्र dimensions के साथ cuboids की संख्या 4x4x4 = 4^3 है।"
+ },
+ {
+  "answer": 8,
+  "difficulty": 2,
+  "exam": "GATE-DA",
+  "options": null,
+  "question": "def fun(L, i=0): if i >= len(L)-1: return 0; if L[i] > L[i+1]: swap L[i] and L[i+1]; return 1+fun(L, i+1); else: return fun(L, i+1). With data=[5,3,4,1,2], count=0, and count += fun(data) repeated len(data) times, print(count) outputs ______",
+  "solution": "Each pass bubbles larger elements rightward, counting swaps. The passes make 3, 2, 2, 1 and 0 swaps as the list sorts to [1,2,3,4,5], totalling 8 (the inversion count).",
+  "source": "GATE DA 2026",
+  "subject": "Programming and Algorithms",
+  "topic": "Python",
+  "type": "NAT",
+  "year": 2026,
+  "question_hi": "def fun(L, i=0): if i >= len(L)-1: return 0; if L[i] > L[i+1]: swap L[i] and L[i+1]; return 1+fun(L, i+1); else: return fun(L, i+1). data=[5,3,4,1,2], count=0 के साथ, और count += fun(data) को len(data) बार दोहराने पर, print(count) का output है ______",
+  "options_hi": [],
+  "solution_hi": "प्रत्येक pass बड़े elements को दाईं ओर ले जाता है और swaps गिनता है। जैसे-जैसे list [1,2,3,4,5] में sort होती है, passes में 3, 2, 2, 1 और 0 swaps होते हैं, कुल 8 (inversion count)।"
+ },
+ {
+  "answer": 2,
+  "difficulty": 2,
+  "exam": "GATE-DA",
+  "options": null,
+  "question": "Relation X(P,Q,R) has rows (P1,Q1,R1), (P2,Q2,R2), (P3,Q3,R2). Relation Y(P,S) has rows (P1,10), (P1,15), (P2,20), (P3,1). The tuple relational calculus expression {t | t in X AND exists z in X (t[P]=z[P]) AND exists m in Y (m[P]=t[P] AND m[S]>1)} returns how many tuples? ______",
+  "solution": "The z condition is always satisfiable by z=t. An X row qualifies if Y has a row with the same P and S>1: P1 (S=10,15) and P2 (S=20) qualify, P3 (S=1) does not. So 2 tuples are returned.",
+  "source": "GATE DA 2026",
+  "subject": "Databases",
+  "topic": "Relational Calculus",
+  "type": "NAT",
+  "year": 2026,
+  "question_hi": "Relation X(P,Q,R) में rows (P1,Q1,R1), (P2,Q2,R2), (P3,Q3,R2) हैं। Relation Y(P,S) में rows (P1,10), (P1,15), (P2,20), (P3,1) हैं। tuple relational calculus expression {t | t in X AND exists z in X (t[P]=z[P]) AND exists m in Y (m[P]=t[P] AND m[S]>1)} कितने tuples लौटाता है? ______",
+  "options_hi": [],
+  "solution_hi": "z वाली शर्त z=t द्वारा सदैव संतुष्ट की जा सकती है। X की कोई row तभी योग्य होती है जब Y में उसी P और S>1 वाली row हो: P1 (S=10,15) और P2 (S=20) योग्य हैं, P3 (S=1) नहीं है। अतः 2 tuples लौटाए जाते हैं।"
+ },
+ {
+  "answer": 3,
+  "difficulty": 2,
+  "exam": "GATE-DA",
+  "options": null,
+  "question": "Account(AccNo, Balance) has rows (A1,5000), (A2,5000), (A3,10000), (A4,15000), (A5,18000). Query: SELECT AccNo FROM Account AS A WHERE (SELECT COUNT(*) FROM Account AS B WHERE A.Balance < B.Balance) >= (SELECT COUNT(*) FROM Account AS C WHERE A.Balance > C.Balance). The number of rows returned is ______",
+  "solution": "For balances 5000,5000,10000,15000,18000, counts of greater vs smaller balances are (3,0),(3,0),(2,2),(1,3),(0,4). The inequality holds for the first three rows only, so 3 rows.",
+  "source": "GATE DA 2026",
+  "subject": "Databases",
+  "topic": "SQL",
+  "type": "NAT",
+  "year": 2026,
+  "question_hi": "Account(AccNo, Balance) में rows (A1,5000), (A2,5000), (A3,10000), (A4,15000), (A5,18000) हैं। Query: SELECT AccNo FROM Account AS A WHERE (SELECT COUNT(*) FROM Account AS B WHERE A.Balance < B.Balance) >= (SELECT COUNT(*) FROM Account AS C WHERE A.Balance > C.Balance). लौटाई गई rows की संख्या है ______",
+  "options_hi": [],
+  "solution_hi": "balances 5000,5000,10000,15000,18000 के लिए, बड़े बनाम छोटे balances की गिनतियाँ (3,0),(3,0),(2,2),(1,3),(0,4) हैं। असमानता केवल पहली तीन rows के लिए सत्य है, इसलिए 3 rows।"
+ },
+ {
+  "answer": 4,
+  "difficulty": 2,
+  "exam": "GATE-DA",
+  "options": null,
+  "question": "An ER model has entities E1(A11,A12,A13) and E2(A21,A22,A23), where A22 is multi-valued and A11, A21 are the primary keys. R12 is a many-to-many relationship between E1 and E2 with total participation of both. The minimum number of relations needed to convert this to a relational model in 3NF (no other functional dependencies) is ______",
+  "solution": "One relation each for E1 and E2 (without the multi-valued attribute), one separate relation for multi-valued A22 with key A21, and one for the many-to-many relationship R12: total 4.",
+  "source": "GATE DA 2026",
+  "subject": "Databases",
+  "topic": "ER Model",
+  "type": "NAT",
+  "year": 2026,
+  "question_hi": "एक ER model में entities E1(A11,A12,A13) और E2(A21,A22,A23) हैं, जहाँ A22 multi-valued है और A11, A21 primary keys हैं। R12, E1 और E2 के बीच एक many-to-many relationship है जिसमें दोनों की total participation है। इसे 3NF में relational model में बदलने के लिए आवश्यक relations की न्यूनतम संख्या (कोई अन्य functional dependencies नहीं) है ______",
+  "options_hi": [],
+  "solution_hi": "E1 और E2 के लिए एक-एक relation (multi-valued attribute के बिना), multi-valued A22 के लिए key A21 के साथ एक अलग relation, और many-to-many relationship R12 के लिए एक: कुल 4।"
+ },
+ {
+  "answer": 10,
+  "difficulty": 3,
+  "exam": "GATE-DA",
+  "options": null,
+  "question": "For a data set {x1,...,xn} with n=100, (1/2000) sum_i sum_j (xi-xj)^2 = 99. With xbar the mean, the value of (1/99) sum_i (xi-xbar)^2 is ______",
+  "solution": "sum_i sum_j (xi-xj)^2 = 2n sum_i (xi-xbar)^2 = 200 S, where S is the sum of squared deviations. So (200/2000)S=99 gives S=990, and S/99=10.",
+  "source": "GATE DA 2026",
+  "subject": "Probability and Statistics",
+  "topic": "Variance",
+  "type": "NAT",
+  "year": 2026,
+  "question_hi": "एक data set {x1,...,xn} के लिए, जहाँ n=100 है, (1/2000) sum_i sum_j (xi-xj)^2 = 99 है। xbar माध्य होने पर, (1/99) sum_i (xi-xbar)^2 का मान है ______",
+  "options_hi": [],
+  "solution_hi": "sum_i sum_j (xi-xj)^2 = 2n sum_i (xi-xbar)^2 = 200 S, जहाँ S वर्ग विचलनों का योग है। अतः (200/2000)S=99 से S=990 मिलता है, और S/99=10।"
+ },
+ {
+  "answer": 0,
+  "difficulty": 2,
+  "exam": "GATE-DA",
+  "options": null,
+  "question": "X follows Uniform(-1,1). Given X=x, Y follows Uniform(x^2-0.1, x^2+0.1). The correlation between X and Y is ______",
+  "solution": "E[Y|X]=X^2, so E[XY]=E[X.E[Y|X]]=E[X^3]=0 by symmetry, and E[X]=0. Hence Cov(X,Y)=0 and the correlation is 0, despite the dependence.",
+  "source": "GATE DA 2026",
+  "subject": "Probability and Statistics",
+  "topic": "Correlation",
+  "type": "NAT",
+  "year": 2026,
+  "question_hi": "X, Uniform(-1,1) का अनुसरण करता है। X=x दिए जाने पर, Y, Uniform(x^2-0.1, x^2+0.1) का अनुसरण करता है। X और Y के बीच correlation है ______",
+  "options_hi": [],
+  "solution_hi": "E[Y|X]=X^2, इसलिए E[XY]=E[X.E[Y|X]]=E[X^3]=0 सममिति से, और E[X]=0। अतः Cov(X,Y)=0 और correlation 0 है, निर्भरता के बावजूद।"
+ },
+ {
+  "answer": 0.1,
+  "difficulty": 3,
+  "exam": "GATE-DA",
+  "options": null,
+  "question": "A 5x5 matrix has independent Bernoulli(p=0.5) entries. The probability that the row-sum of the second row and the column-sum of the third column are both equal to 3 is ______ (rounded off to two decimal places)",
+  "solution": "Condition on the shared entry. If it is 0 (prob 1/2), the other 4 entries of the row and of the column must each sum to 3: probability (4/16)^2. If it is 1, each must sum to 2: (6/16)^2. Total (1/2)(0.0625+0.140625)=0.1016, i.e. 0.10.",
+  "source": "GATE DA 2026",
+  "subject": "Probability and Statistics",
+  "topic": "Bernoulli Distribution",
+  "type": "NAT",
+  "year": 2026,
+  "question_hi": "एक 5x5 matrix में स्वतंत्र Bernoulli(p=0.5) entries हैं। प्रायिकता कि दूसरी पंक्ति का row-sum और तीसरे स्तंभ का column-sum दोनों 3 के बराबर हों, है ______ (दो दशमलव स्थानों तक पूर्णांकित)",
+  "options_hi": [],
+  "solution_hi": "साझा entry पर शर्त लगाएँ। यदि यह 0 है (प्रायिकता 1/2), तो पंक्ति और स्तंभ की अन्य 4 entries में से प्रत्येक का योग 3 होना चाहिए: प्रायिकता (4/16)^2। यदि यह 1 है, तो प्रत्येक का योग 2 होना चाहिए: (6/16)^2। कुल (1/2)(0.0625+0.140625)=0.1016, अर्थात् 0.10।"
+ },
+ {
+  "answer": 1,
+  "difficulty": 3,
+  "exam": "GATE-DA",
+  "options": null,
+  "question": "Let A = I_n - (1/n)11^T, where 1=(1,1,...,1)^T in R^n and I_n is the identity matrix of order n. The value of max of x^T A x over unit vectors x (x^T x = 1) is ______",
+  "solution": "A is the centering projection matrix: its eigenvalues are 0 (along 1) and 1 (multiplicity n-1, on the subspace orthogonal to 1). The maximum of x^T A x on the unit sphere is the largest eigenvalue, 1.",
+  "source": "GATE DA 2026",
+  "subject": "Linear Algebra",
+  "topic": "Quadratic Forms",
+  "type": "NAT",
+  "year": 2026,
+  "question_hi": "मान लीजिए A = I_n - (1/n)11^T है, जहाँ 1=(1,1,...,1)^T, R^n में है और I_n कोटि n का identity matrix है। इकाई सदिशों x (x^T x = 1) पर x^T A x के max का मान है ______",
+  "options_hi": [],
+  "solution_hi": "A centering projection matrix है: इसके eigenvalues 0 (1 की दिशा में) और 1 (बहुलता n-1, 1 के लंबवत् उपसमष्टि पर) हैं। इकाई गोले पर x^T A x का अधिकतम सबसे बड़ा eigenvalue, 1, है।"
+ }
+]
