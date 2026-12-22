@@ -1,0 +1,28 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2005,
+  "source": "GATE CSE 2005 gate-cse-2005 Q26 (ExamGOAL numbering, answer key in PDF), https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2005/en.pdf",
+  "subject": "Computer Networks",
+  "topic": "TCP and UDP routing",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Packets of the same session may be routed through different paths in",
+  "options": [
+   "TCP, but not UDP",
+   "TCP and UDP",
+   "UDP, but not TCP",
+   "Neither TCP, nor UDP"
+  ],
+  "answer": 1,
+  "solution": "IP routing is per-packet and neither TCP nor UDP pins a session to one path; packets of the same session can take different routes in both.",
+  "question_hi": "एक ही सत्र (session) के पैकेट अलग-अलग पथों से भेजे जा सकते हैं",
+  "options_hi": [
+   "TCP में, परंतु UDP में नहीं",
+   "TCP और UDP दोनों में",
+   "UDP में, परंतु TCP में नहीं",
+   "न TCP में, न UDP में"
+  ],
+  "solution_hi": "IP रूटिंग प्रति-पैकेट होती है और न TCP न UDP किसी सत्र को एक ही पथ से बाँधता है; दोनों में एक ही सत्र के पैकेट अलग-अलग मार्ग ले सकते हैं।"
+ }
+]

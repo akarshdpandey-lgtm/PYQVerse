@@ -1,0 +1,184 @@
+[
+ {
+  "exam": "GATE-CS",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Hashing",
+  "year": 2022,
+  "type": "MCQ",
+  "question": "Suppose we are given n keys, m hash table slots, and two simple uniform hash functions h1 and h2. The hashing scheme uses h1 for the odd keys and h2 for the even keys. What is the expected number of keys in a slot?",
+  "options": [
+   "m/n",
+   "n/m",
+   "2n/m",
+   "n/(2m)"
+  ],
+  "answer": 1,
+  "difficulty": 1,
+  "solution": "Each key lands in a given slot with probability 1/m under either function; by linearity of expectation the expected number is n/m. Official answer B.",
+  "source": "GATE-CS 2022 Q16 https://iaeacademy.in/study/data-structures-algorithms/searching-sorting-hashing/cs-2022-q16",
+  "question_hi": "मान लीजिए n कुंजियाँ, m हैश टेबल स्लॉट और दो सरल एकसमान हैश फलन h1 और h2 दिए गए हैं। हैशिंग योजना विषम कुंजियों के लिए h1 और सम कुंजियों के लिए h2 उपयोग करती है। एक स्लॉट में कुंजियों की अपेक्षित संख्या क्या है?",
+  "options_hi": [
+   "m/n",
+   "n/m",
+   "2n/m",
+   "n/(2m)"
+  ],
+  "solution_hi": "प्रत्येक कुंजी किसी दिए गए स्लॉट में 1/m प्रायिकता से जाती है; अपेक्षा की रैखिकता से अपेक्षित संख्या n/m है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "subject": "Operating Systems",
+  "topic": "CPU Scheduling",
+  "year": 2022,
+  "type": "MCQ",
+  "question": "Four processes P, Q, R, S are scheduled by round robin with time quantum 4. They arrive in the order P, Q, R, S, all at time 0. There is exactly one context switch from S to Q, exactly one from R to Q, exactly two from Q to R, and no context switch from S to P. Switching after termination also counts. Which CPU burst times are NOT possible?",
+  "options": [
+   "P = 4, Q = 10, R = 6, S = 2",
+   "P = 2, Q = 9, R = 5, S = 1",
+   "P = 4, Q = 12, R = 5, S = 4",
+   "P = 3, Q = 7, R = 7, S = 3"
+  ],
+  "answer": 3,
+  "difficulty": 3,
+  "solution": "Options A, B, C give slice order P Q R S Q R Q satisfying all counts. Option D gives P Q R S Q R, with no R-to-Q switch. Official answer D.",
+  "source": "GATE-CS 2022 Q42 https://iaeacademy.in/study/operating-systems/cpu-scheduling/cs-2022-q42",
+  "question_hi": "चार प्रक्रियाएँ P, Q, R, S टाइम क्वांटम 4 के साथ राउंड रॉबिन से शेड्यूल होती हैं। वे P, Q, R, S क्रम में, सभी समय 0 पर आती हैं। S से Q में ठीक एक, R से Q में ठीक एक, Q से R में ठीक दो कॉन्टेक्स्ट स्विच हैं, और S से P में कोई स्विच नहीं है। समाप्ति के बाद का स्विच भी गिना जाता है। कौन-से CPU बर्स्ट समय संभव नहीं हैं?",
+  "options_hi": [
+   "P = 4, Q = 10, R = 6, S = 2",
+   "P = 2, Q = 9, R = 5, S = 1",
+   "P = 4, Q = 12, R = 5, S = 4",
+   "P = 3, Q = 7, R = 7, S = 3"
+  ],
+  "solution_hi": "विकल्प A, B, C में स्लाइस क्रम P Q R S Q R Q सभी शर्तें पूरी करता है। विकल्प D में क्रम P Q R S Q R है, जिसमें R से Q स्विच नहीं है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "subject": "Operating Systems",
+  "topic": "Process Synchronization",
+  "year": 2022,
+  "type": "MCQ",
+  "question": "Threads T1, T2, T3 run on a single processor with binary semaphores S1, S2, S3 (standard wait/signal). T1: while(true){ wait(S3); print(\"C\"); signal(S2); }  T2: while(true){ wait(S1); print(\"B\"); signal(S3); }  T3: while(true){ wait(S2); print(\"A\"); signal(S1); } Which initialization prints BCABCABCA...?",
+  "options": [
+   "S1 = 1; S2 = 1; S3 = 1",
+   "S1 = 1; S2 = 1; S3 = 0",
+   "S1 = 1; S2 = 0; S3 = 0",
+   "S1 = 0; S2 = 1; S3 = 1"
+  ],
+  "answer": 2,
+  "difficulty": 2,
+  "solution": "B must print first, so only T2 (waiting on S1) is enabled: S1 = 1, S2 = S3 = 0. Then T2 signals S3 (C), T1 signals S2 (A), T3 signals S1, repeating BCA.",
+  "source": "GATE-CS 2022 Q19 https://questions.examside.com/past-years/gate/question/pconsider-the-following-threads-tsub1sub-tsub2s-gate-cse-theory-of-computation-finite-automata-and-regular-language-gaizilr4xitjpkzw",
+  "question_hi": "थ्रेड T1, T2, T3 एकल प्रोसेसर पर बाइनरी सेमाफोर S1, S2, S3 (मानक wait/signal) के साथ चलते हैं। T1: while(true){ wait(S3); print(\"C\"); signal(S2); }  T2: while(true){ wait(S1); print(\"B\"); signal(S3); }  T3: while(true){ wait(S2); print(\"A\"); signal(S1); } कौन-सा प्रारंभीकरण BCABCABCA... छापेगा?",
+  "options_hi": [
+   "S1 = 1; S2 = 1; S3 = 1",
+   "S1 = 1; S2 = 1; S3 = 0",
+   "S1 = 1; S2 = 0; S3 = 0",
+   "S1 = 0; S2 = 1; S3 = 1"
+  ],
+  "solution_hi": "B पहले छपना चाहिए, अतः केवल T2 (S1 पर प्रतीक्षा) सक्षम हो: S1 = 1, S2 = S3 = 0। फिर T2, S3 को signal करता है (C), T1, S2 को (A), T3, S1 को, और BCA दोहराता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "subject": "General Aptitude",
+  "topic": "Numerical Aptitude",
+  "year": 2022,
+  "type": "MCQ",
+  "question": "Let r be a root of the equation x^2 + 2x + 6 = 0. Then the value of (r + 2)(r + 3)(r + 4)(r + 5) is",
+  "options": [
+   "51",
+   "-51",
+   "126",
+   "-126"
+  ],
+  "answer": 3,
+  "difficulty": 2,
+  "solution": "r^2 + 2r = -6. (r+2)(r+3) = r^2 + 5r + 6 = 3r and (r+4)(r+5) = r^2 + 9r + 20 = 7r + 14. Product = 21(r^2 + 2r) = 21 x (-6) = -126. Official answer D.",
+  "source": "GATE-CS 2022 Q3 https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-2022/1kzy9iu5k",
+  "question_hi": "मान लीजिए r समीकरण x^2 + 2x + 6 = 0 का एक मूल है। तब (r + 2)(r + 3)(r + 4)(r + 5) का मान है",
+  "options_hi": [
+   "51",
+   "-51",
+   "126",
+   "-126"
+  ],
+  "solution_hi": "r^2 + 2r = -6। (r+2)(r+3) = 3r और (r+4)(r+5) = 7r + 14। गुणनफल = 21(r^2 + 2r) = -126।"
+ },
+ {
+  "exam": "GATE-CS",
+  "subject": "DBMS",
+  "topic": "Transactions",
+  "year": 2022,
+  "type": "MCQ",
+  "question": "Ri(z) and Wi(z) denote read and write on data element z by transaction Ti. Schedule S: R4(x), R2(x), R3(x), R1(y), W1(y), W2(x), W3(y), R4(y). Which serial schedule is conflict equivalent to S?",
+  "options": [
+   "T1 -> T3 -> T4 -> T2",
+   "T1 -> T4 -> T3 -> T2",
+   "T4 -> T1 -> T3 -> T2",
+   "T3 -> T1 -> T4 -> T2"
+  ],
+  "answer": 0,
+  "difficulty": 3,
+  "solution": "Conflicts give edges T4->T2, T3->T2 (reads of x before W2(x)), T1->T3 (W1(y) before W3(y)), T1->T4 and T3->T4 (writes of y before R4(y)). The unique topological order is T1, T3, T4, T2. Official answer A.",
+  "source": "GATE-CS 2022 Q39 https://iaeacademy.in/study/databases/transactions-concurrency/cs-2022-q39",
+  "question_hi": "Ri(z) और Wi(z) लेनदेन Ti द्वारा डेटा अवयव z पर read और write दर्शाते हैं। शेड्यूल S: R4(x), R2(x), R3(x), R1(y), W1(y), W2(x), W3(y), R4(y)। कौन-सा क्रमिक शेड्यूल S के conflict समतुल्य है?",
+  "options_hi": [
+   "T1 -> T3 -> T4 -> T2",
+   "T1 -> T4 -> T3 -> T2",
+   "T4 -> T1 -> T3 -> T2",
+   "T3 -> T1 -> T4 -> T2"
+  ],
+  "solution_hi": "संघर्षों से किनारे T4->T2, T3->T2, T1->T3, T1->T4, T3->T4 मिलते हैं। अद्वितीय topological क्रम T1, T3, T4, T2 है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "subject": "General Aptitude",
+  "topic": "Numerical Aptitude",
+  "year": 2022,
+  "type": "MCQ",
+  "question": "A function y(x) is defined on [0, 1] as y(x) = 2 if 0 <= x < 1/3; y(x) = 3 if 1/3 <= x < 3/4; y(x) = 1 if 3/4 <= x <= 1. The area under the curve on [0, 1] is",
+  "options": [
+   "5/6",
+   "6/5",
+   "13/6",
+   "6/13"
+  ],
+  "answer": 2,
+  "difficulty": 1,
+  "solution": "Area = 2(1/3) + 3(3/4 - 1/3) + 1(1/4) = 2/3 + 5/4 + 1/4 = 13/6. Official answer C.",
+  "source": "GATE-CS 2022 Q2 https://questions.examside.com/past-years/gate/question/pa-function-yx-is-defined-in-the-interval-0-1-on-the-gate-cse-general-aptitude-verbal-ability-8jgqiaaiulgmkjlf",
+  "question_hi": "फलन y(x) अंतराल [0, 1] पर परिभाषित है: y(x) = 2 यदि 0 <= x < 1/3; y(x) = 3 यदि 1/3 <= x < 3/4; y(x) = 1 यदि 3/4 <= x <= 1। [0, 1] पर वक्र के नीचे का क्षेत्रफल है",
+  "options_hi": [
+   "5/6",
+   "6/5",
+   "13/6",
+   "6/13"
+  ],
+  "solution_hi": "क्षेत्रफल = 2(1/3) + 3(3/4 - 1/3) + 1(1/4) = 2/3 + 5/4 + 1/4 = 13/6।"
+ },
+ {
+  "exam": "GATE-CS",
+  "subject": "General Aptitude",
+  "topic": "Analytical Aptitude",
+  "year": 2022,
+  "type": "MCQ",
+  "question": "Statement 1: All students are inquisitive. Statement 2: Some students are inquisitive. Statement 3: No student is inquisitive. Statement 4: Some students are not inquisitive. Assuming at least one student in the class, which two statements CANNOT be true simultaneously?",
+  "options": [
+   "Statement 1 and Statement 3",
+   "Statement 1 and Statement 2",
+   "Statement 2 and Statement 4",
+   "Statement 3 and Statement 4"
+  ],
+  "answer": 0,
+  "difficulty": 1,
+  "solution": "With at least one student, 'all inquisitive' and 'none inquisitive' contradict each other; every other pair can hold together. Official answer A.",
+  "source": "GATE-CS 2022 Q4 https://questions.examside.com/past-years/gate/question/pgiven-below-are-four-statements-p-pstatement-1--al-gate-cse-general-aptitude-verbal-ability-u03oodph0sod3vuy",
+  "question_hi": "कथन 1: सभी छात्र जिज्ञासु हैं। कथन 2: कुछ छात्र जिज्ञासु हैं। कथन 3: कोई छात्र जिज्ञासु नहीं है। कथन 4: कुछ छात्र जिज्ञासु नहीं हैं। कक्षा में कम से कम एक छात्र मानते हुए, कौन-से दो कथन एक साथ सत्य नहीं हो सकते?",
+  "options_hi": [
+   "कथन 1 और कथन 3",
+   "कथन 1 और कथन 2",
+   "कथन 2 और कथन 4",
+   "कथन 3 और कथन 4"
+  ],
+  "solution_hi": "कम से कम एक छात्र होने पर 'सभी जिज्ञासु' और 'कोई जिज्ञासु नहीं' एक-दूसरे का विरोध करते हैं; अन्य प्रत्येक युग्म साथ सत्य हो सकता है।"
+ }
+]

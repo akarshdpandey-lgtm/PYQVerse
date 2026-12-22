@@ -1,0 +1,80 @@
+[
+ {
+  "exam": "GATE-CS",
+  "subject": "Programming",
+  "topic": "Software Estimation",
+  "year": 2011,
+  "type": "MCQ",
+  "question": "A company needs to develop digital signal processing software expected to have 40000 lines of code. Using the basic COCOMO model with multiplicative factor 2.8 (embedded systems) and exponentiation factor 1.20, the estimated effort in person-months is",
+  "options": [
+   "234.25",
+   "932.50",
+   "287.80",
+   "122.40"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "Effort = 2.8 x (KLOC)^1.20 = 2.8 x 40^1.20 ≈ 2.8 x 83.65 ≈ 234.25 person-months.",
+  "source": "GATE-CS 2011 Q7 https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-2011/CI9O9nDuMxnTHzXs; official key not available, independently verified",
+  "question_hi": "एक कंपनी को 40000 पंक्तियों के कोड वाला डिजिटल सिग्नल प्रोसेसिंग सॉफ़्टवेयर बनाना है। गुणन गुणांक 2.8 (embedded systems) और घातांक गुणांक 1.20 के साथ basic COCOMO मॉडल से अनुमानित प्रयास person-months में है",
+  "options_hi": [
+   "234.25",
+   "932.50",
+   "287.80",
+   "122.40"
+  ],
+  "solution_hi": "प्रयास = 2.8 x (KLOC)^1.20 = 2.8 x 40^1.20 ≈ 234.25 person-months।"
+ },
+ {
+  "exam": "GATE-CS",
+  "subject": "Programming",
+  "topic": "Software Estimation",
+  "year": 2011,
+  "type": "MCQ",
+  "question": "A company can use language L1 or L2; LOC with L2 is twice the LOC with L1, and the product is maintained for five years. Man-years for development: LOC/10000 for both. Development cost per man-year: Rs. 10,00,000 (L1), Rs. 7,50,000 (L2). Maintenance cost per year: Rs. 1,00,000 (L1), Rs. 50,000 (L2). Total cost includes development and maintenance. For what LOC with L1 are the total costs equal?",
+  "options": [
+   "4000",
+   "5000",
+   "4333",
+   "4667"
+  ],
+  "answer": 1,
+  "difficulty": 2,
+  "solution": "With L1 LOC = x: cost L1 = 100x + 5,00,000; cost L2 = 150x + 2,50,000. Equality gives 50x = 2,50,000, x = 5000.",
+  "source": "GATE-CS 2011 Q5 https://questions.examside.com/past-years/gate/question/a-company-needs-to-develop-a-strategy-for-software-product-d-2011-marks-1-lyisw0s6j282xxfg.htm; official key not available, independently verified",
+  "question_hi": "एक कंपनी भाषा L1 या L2 उपयोग कर सकती है; L2 से LOC, L1 से LOC का दोगुना है, और उत्पाद पाँच वर्ष रखा जाएगा। विकास के man-years: दोनों के लिए LOC/10000। प्रति man-year विकास लागत: 10,00,000 रुपये (L1), 7,50,000 रुपये (L2)। प्रति वर्ष रखरखाव लागत: 1,00,000 रुपये (L1), 50,000 रुपये (L2)। कुल लागत में विकास और रखरखाव शामिल हैं। L1 के किस LOC पर कुल लागतें बराबर हैं?",
+  "options_hi": [
+   "4000",
+   "5000",
+   "4333",
+   "4667"
+  ],
+  "solution_hi": "L1 LOC = x मानें: L1 लागत = 100x + 5,00,000; L2 लागत = 150x + 2,50,000। बराबरी से 50x = 2,50,000, x = 5000।"
+ },
+ {
+  "exam": "GATE-CS",
+  "subject": "Programming",
+  "topic": "Software Testing",
+  "year": 2011,
+  "type": "MCQ",
+  "question": "Black box testing of a quadratic-roots function gives test cases (a, b, c): T1 (0.0, 0.0, 7.0), T2 (0.0, 1.0, 3.0), T3 (1.0, 2.0, 1.0), T4 (4.0, -12.0, 9.0), T5 (1.0, -2.0, -3.0), T6 (1.0, 1.0, 4.0). Which set is non-redundant using equivalence class partitioning from the input perspective?",
+  "options": [
+   "T1, T2, T3, T6",
+   "T1, T3, T4, T5",
+   "T2, T4, T5, T6",
+   "T2, T3, T4, T5"
+  ],
+  "answer": 2,
+  "difficulty": 2,
+  "solution": "Input classes: a = 0 (T1, T2); discriminant b^2-4ac > 0 (T5); = 0 (T3, T4); < 0 (T6). One test per class: T2, T4, T5, T6.",
+  "source": "GATE-CS 2011 Q47 https://questions.examside.com/past-years/gate/question/the-following-is-comment-written-for-a-c-function-t-2011-marks-2-6arttge098wumren.htm; official key not available, independently verified",
+  "question_hi": "द्विघात मूल फलन के black box परीक्षण में test case (a, b, c) हैं: T1 (0.0, 0.0, 7.0), T2 (0.0, 1.0, 3.0), T3 (1.0, 2.0, 1.0), T4 (4.0, -12.0, 9.0), T5 (1.0, -2.0, -3.0), T6 (1.0, 1.0, 4.0)। इनपुट दृष्टिकोण से equivalence class partitioning द्वारा कौन-सा समुच्चय अनावश्यकता-रहित है?",
+  "options_hi": [
+   "T1, T2, T3, T6",
+   "T1, T3, T4, T5",
+   "T2, T4, T5, T6",
+   "T2, T3, T4, T5"
+  ],
+  "solution_hi": "इनपुट वर्ग: a = 0 (T1, T2); विविक्तकर b^2-4ac > 0 (T5); = 0 (T3, T4); < 0 (T6)। प्रत्येक वर्ग से एक परीक्षण: T2, T4, T5, T6।"
+ }
+]

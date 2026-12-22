@@ -1,0 +1,626 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 Q2 — paper: https://gateforum.com/wp-content/uploads/2013/01/EC-2006.pdf ; question index: https://www.qualifygate.com/gate-previous-years-papers/ec/2006/ ; key status: no official key found, answer independently solved and checked against solved-paper sources",
+  "subject": "Engineering Mathematics",
+  "topic": "Vector calculus",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "∇ × ∇ × P, where P is a vector, is equal to",
+  "options": [
+   "P × ∇ × P − ∇²P",
+   "∇²P + ∇(∇ · P)",
+   "∇²P + ∇ × P",
+   "∇(∇ · P) − ∇²P"
+  ],
+  "answer": 3,
+  "solution": "By the vector identity ∇ × ∇ × P = ∇(∇ · P) − ∇²P. Hence option D is correct.",
+  "question_hi": "P एक सदिश है। ∇ × ∇ × P किसके बराबर है?",
+  "options_hi": [
+   "P × ∇ × P − ∇²P",
+   "∇²P + ∇(∇ · P)",
+   "∇²P + ∇ × P",
+   "∇(∇ · P) − ∇²P"
+  ],
+  "solution_hi": "सदिश सर्वसमिका ∇ × ∇ × P = ∇(∇ · P) − ∇²P होती है। अतः विकल्प D सही है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 Q3 — paper: https://gateforum.com/wp-content/uploads/2013/01/EC-2006.pdf ; question index: https://www.qualifygate.com/gate-previous-years-papers/ec/2006/ ; key status: no official key found, answer independently solved and checked against solved-paper sources",
+  "subject": "Engineering Mathematics",
+  "topic": "Stokes theorem",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "∬(∇ × P) · ds, where P is a vector, is equal to",
+  "options": [
+   "∮ P · dl",
+   "∮ ∇ × ∇ × P · dl",
+   "∮ ∇ × P · dl",
+   "∭ (∇ · P) dv"
+  ],
+  "answer": 0,
+  "solution": "By Stokes' theorem, the surface integral of ∇ × P over a surface equals the line integral of P around its boundary. Hence option A is correct.",
+  "question_hi": "P एक सदिश है। ∬(∇ × P) · ds किसके बराबर है?",
+  "options_hi": [
+   "∮ P · dl",
+   "∮ ∇ × ∇ × P · dl",
+   "∮ ∇ × P · dl",
+   "∭ (∇ · P) dv"
+  ],
+  "solution_hi": "स्टोक्स प्रमेय के अनुसार किसी पृष्ठ पर ∇ × P का पृष्ठ समाकल उसकी सीमा पर P के रेखा समाकल के बराबर होता है। अतः विकल्प A सही है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 Q5 — paper: https://gateforum.com/wp-content/uploads/2013/01/EC-2006.pdf ; question index: https://www.qualifygate.com/gate-previous-years-papers/ec/2006/ ; key status: no official key found, answer independently solved and checked against solved-paper sources",
+  "subject": "Engineering Mathematics",
+  "topic": "Differential equations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A solution for the differential equation dx(t)/dt + 2x(t) = δ(t), with initial condition x(0⁻) = 0, is",
+  "options": [
+   "e^(−2t)u(t)",
+   "e^(2t)u(t)",
+   "e^(−t)u(t)",
+   "e^t u(t)"
+  ],
+  "answer": 0,
+  "solution": "Taking Laplace transforms gives (s + 2)X(s) = 1, so X(s) = 1/(s + 2) and x(t) = e^(−2t)u(t). Hence option A is correct.",
+  "question_hi": "प्रारंभिक शर्त x(0⁻) = 0 के साथ अवकल समीकरण dx(t)/dt + 2x(t) = δ(t) का हल है",
+  "options_hi": [
+   "e^(−2t)u(t)",
+   "e^(2t)u(t)",
+   "e^(−t)u(t)",
+   "e^t u(t)"
+  ],
+  "solution_hi": "लाप्लास रूपांतरण लेने पर (s + 2)X(s) = 1 मिलता है, इसलिए X(s) = 1/(s + 2) और x(t) = e^(−2t)u(t) है। अतः विकल्प A सही है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 Q10 — paper: https://gateforum.com/wp-content/uploads/2013/01/EC-2006.pdf ; question index: https://www.qualifygate.com/gate-previous-years-papers/ec/2006/ ; key status: no official key found, answer independently solved and checked against solved-paper sources",
+  "subject": "Electronic Devices",
+  "topic": "BJT Early effect",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The phenomenon known as the 'Early effect' in a bipolar transistor refers to a reduction of the effective base width caused by",
+  "options": [
+   "electron-hole recombination at the base",
+   "the reverse biasing of the base-collector junction",
+   "the forward biasing of the emitter-base junction",
+   "the early removal of stored base charge during saturation-to-cutoff switching"
+  ],
+  "answer": 1,
+  "solution": "Reverse biasing the base-collector junction widens its depletion region into the base, reducing the effective base width. Hence option B is correct.",
+  "question_hi": "द्विध्रुवी ट्रांजिस्टर में 'अर्ली प्रभाव' प्रभावी बेस चौड़ाई में कमी को कहते हैं, जिसका कारण है",
+  "options_hi": [
+   "बेस पर इलेक्ट्रॉन-होल पुनर्संयोजन",
+   "बेस-कलेक्टर संधि का पश्च अभिनति होना",
+   "एमिटर-बेस संधि का अग्र अभिनति होना",
+   "संतृप्ति से कट-ऑफ स्विचिंग के दौरान संचित बेस आवेश का शीघ्र हटना"
+  ],
+  "solution_hi": "बेस-कलेक्टर संधि को पश्च अभिनत करने से उसका अवक्षय क्षेत्र बेस में फैलता है और प्रभावी बेस चौड़ाई घटती है। अतः विकल्प B सही है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 Q15 — paper: https://gateforum.com/wp-content/uploads/2013/01/EC-2006.pdf ; question index: https://www.qualifygate.com/gate-previous-years-papers/ec/2006/ ; key status: no official key found, answer independently solved and checked against solved-paper sources",
+  "subject": "Signals and Systems",
+  "topic": "Dirac delta function",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The Dirac delta function δ(t) is defined as",
+  "options": [
+   "δ(t) = 1 at t = 0 and 0 otherwise",
+   "δ(t) = ∞ at t = 0 and 0 otherwise",
+   "δ(t) = 1 at t = 0 and 0 otherwise, and ∫δ(t)dt over −∞ to ∞ = 1",
+   "δ(t) = ∞ at t = 0 and 0 otherwise, and ∫δ(t)dt over −∞ to ∞ = 1"
+  ],
+  "answer": 3,
+  "solution": "The unit impulse is concentrated at t = 0, is zero elsewhere, and has unit area. Hence option D is correct.",
+  "question_hi": "डिराक डेल्टा फलन δ(t) की परिभाषा है",
+  "options_hi": [
+   "t = 0 पर δ(t) = 1 और अन्यत्र 0",
+   "t = 0 पर δ(t) = ∞ और अन्यत्र 0",
+   "t = 0 पर δ(t) = 1 और अन्यत्र 0, तथा −∞ से ∞ तक ∫δ(t)dt = 1",
+   "t = 0 पर δ(t) = ∞ और अन्यत्र 0, तथा −∞ से ∞ तक ∫δ(t)dt = 1"
+  ],
+  "solution_hi": "इकाई आवेग t = 0 पर केंद्रित होता है, अन्यत्र शून्य होता है और उसका क्षेत्रफल एक होता है। अतः विकल्प D सही है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 Q16 — paper: https://gateforum.com/wp-content/uploads/2013/01/EC-2006.pdf ; question index: https://www.qualifygate.com/gate-previous-years-papers/ec/2006/ ; key status: no official key found, answer independently solved and checked against solved-paper sources",
+  "subject": "Signals and Systems",
+  "topic": "Z-transform ROC",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If the region of convergence of x1[n] + x2[n] is 1/3 < |z| < 2/3, then the region of convergence of x1[n] − x2[n] includes",
+  "options": [
+   "1/3 < |z| < 3",
+   "2/3 < |z| < 3",
+   "3/2 < |z| < 3",
+   "1/3 < |z| < 2/3"
+  ],
+  "answer": 3,
+  "solution": "The ROC of a sum or difference contains the intersection of the individual ROCs; changing the sign does not remove that common annulus. Hence option D is correct.",
+  "question_hi": "यदि x1[n] + x2[n] का अभिसरण क्षेत्र 1/3 < |z| < 2/3 है, तो x1[n] − x2[n] के अभिसरण क्षेत्र में शामिल है",
+  "options_hi": [
+   "1/3 < |z| < 3",
+   "2/3 < |z| < 3",
+   "3/2 < |z| < 3",
+   "1/3 < |z| < 2/3"
+  ],
+  "solution_hi": "योग या अंतर का अभिसरण क्षेत्र अलग-अलग अभिसरण क्षेत्रों के प्रतिच्छेदन को अवश्य रखता है; चिह्न बदलने से वह उभयनिष्ठ वलय नहीं हटता। अतः विकल्प D सही है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 Q17 — paper: https://gateforum.com/wp-content/uploads/2013/01/EC-2006.pdf ; question index: https://www.qualifygate.com/gate-previous-years-papers/ec/2006/ ; key status: no official key found, answer independently solved and checked against solved-paper sources",
+  "subject": "Control Systems",
+  "topic": "Gain margin",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The open-loop transfer function of a unity-gain feedback control system is G(s) = K/((s + 1)(s + 2)). The gain margin of the system in dB is given by",
+  "options": [
+   "0",
+   "1",
+   "20",
+   "∞"
+  ],
+  "answer": 3,
+  "solution": "The phase of G(jω) approaches −180° only as ω → ∞, where the magnitude tends to zero, so there is no finite phase-crossover frequency and the gain margin is infinite. Hence option D is correct.",
+  "question_hi": "इकाई-गेन फीडबैक नियंत्रण प्रणाली का खुला-लूप अंतरण फलन G(s) = K/((s + 1)(s + 2)) है। प्रणाली का गेन मार्जिन dB में है",
+  "options_hi": [
+   "0",
+   "1",
+   "20",
+   "∞"
+  ],
+  "solution_hi": "G(jω) का कला कोण केवल ω → ∞ पर −180° की ओर जाता है, जहाँ परिमाण शून्य की ओर जाता है, इसलिए कोई परिमित कला-क्रॉसओवर आवृत्ति नहीं है और गेन मार्जिन अनंत है। अतः विकल्प D सही है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 Q19 — paper: https://gateforum.com/wp-content/uploads/2013/01/EC-2006.pdf ; question index: https://www.qualifygate.com/gate-previous-years-papers/ec/2006/ ; key status: no official key found, answer independently solved and checked against solved-paper sources",
+  "subject": "Electromagnetics",
+  "topic": "Polarization",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The electric field of an electromagnetic wave propagating in the positive z-direction is given by E = a_x sin(ωt − βz) + a_y sin(ωt − βz + π/2). The wave is",
+  "options": [
+   "linearly polarized in the z-direction",
+   "elliptically polarized",
+   "left-hand circularly polarized",
+   "right-hand circularly polarized"
+  ],
+  "answer": 2,
+  "solution": "The x and y components have equal amplitudes and differ in phase by 90°, giving circular polarization; the field vector rotates from a_y towards a_x as time increases at fixed z, which is left-hand circular for +z propagation. Hence option C is correct.",
+  "question_hi": "धनात्मक z-दिशा में संचरित विद्युतचुंबकीय तरंग का विद्युत क्षेत्र E = a_x sin(ωt − βz) + a_y sin(ωt − βz + π/2) है। तरंग है",
+  "options_hi": [
+   "z-दिशा में रैखिक ध्रुवित",
+   "दीर्घवृत्तीय ध्रुवित",
+   "वाम-हस्त वृत्तीय ध्रुवित",
+   "दक्षिण-हस्त वृत्तीय ध्रुवित"
+  ],
+  "solution_hi": "x और y घटकों के आयाम समान हैं और कला अंतर 90° है, इसलिए ध्रुवण वृत्तीय है; नियत z पर समय बढ़ने से क्षेत्र सदिश a_y से a_x की ओर घूमता है, जो +z संचरण के लिए वाम-हस्त वृत्तीय है। अतः विकल्प C सही है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 Q24 — paper: https://gateforum.com/wp-content/uploads/2013/01/EC-2006.pdf ; question index: https://www.qualifygate.com/gate-previous-years-papers/ec/2006/ ; key status: no official key found, answer independently solved and checked against solved-paper sources",
+  "subject": "Engineering Mathematics",
+  "topic": "Definite integrals",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The integral ∫ from 0 to π of sin³θ dθ is given by",
+  "options": [
+   "1/2",
+   "2/3",
+   "4/3",
+   "8/3"
+  ],
+  "answer": 2,
+  "solution": "∫₀^π sin³θ dθ = ∫₀^π (1 − cos²θ)sinθ dθ = 4/3. Hence option C is correct.",
+  "question_hi": "0 से π तक ∫ sin³θ dθ का मान है",
+  "options_hi": [
+   "1/2",
+   "2/3",
+   "4/3",
+   "8/3"
+  ],
+  "solution_hi": "∫₀^π sin³θ dθ = ∫₀^π (1 − cos²θ)sinθ dθ = 4/3 होता है। अतः विकल्प C सही है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 Q25 — paper: https://gateforum.com/wp-content/uploads/2013/01/EC-2006.pdf ; question index: https://www.qualifygate.com/gate-previous-years-papers/ec/2006/ ; key status: no official key found, answer independently solved and checked against solved-paper sources",
+  "subject": "Engineering Mathematics",
+  "topic": "Bayes theorem",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Three companies X, Y and Z supply computers to a university. X supplies 60% of the computers with defective probability 0.01, Y supplies 30% with defective probability 0.02, and Z supplies 10% with defective probability 0.03. Given that a computer is defective, the probability that it was supplied by Y is",
+  "options": [
+   "0.1",
+   "0.2",
+   "0.3",
+   "0.4"
+  ],
+  "answer": 3,
+  "solution": "By Bayes' theorem, P(Y|defective) = (0.30 × 0.02)/((0.60 × 0.01) + (0.30 × 0.02) + (0.10 × 0.03)) = 0.006/0.015 = 0.4. Hence option D is correct.",
+  "question_hi": "तीन कंपनियाँ X, Y और Z एक विश्वविद्यालय को कंप्यूटर देती हैं। X 60% कंप्यूटर देती है और दोषपूर्ण होने की प्रायिकता 0.01 है, Y 30% देती है और प्रायिकता 0.02 है, तथा Z 10% देती है और प्रायिकता 0.03 है। यदि कंप्यूटर दोषपूर्ण है, तो उसके Y द्वारा दिए जाने की प्रायिकता है",
+  "options_hi": [
+   "0.1",
+   "0.2",
+   "0.3",
+   "0.4"
+  ],
+  "solution_hi": "बेयस प्रमेय से P(Y|दोषपूर्ण) = (0.30 × 0.02)/((0.60 × 0.01) + (0.30 × 0.02) + (0.10 × 0.03)) = 0.006/0.015 = 0.4 है। अतः विकल्प D सही है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 Q26 — paper: https://gateforum.com/wp-content/uploads/2013/01/EC-2006.pdf ; question index: https://www.qualifygate.com/gate-previous-years-papers/ec/2006/ ; key status: no official key found, answer independently solved and checked against solved-paper sources",
+  "subject": "Engineering Mathematics",
+  "topic": "Eigenvalues",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "For the matrix [[4, 2], [2, 4]], the eigenvalue corresponding to the eigenvector [101; 101] is",
+  "options": [
+   "2",
+   "4",
+   "6",
+   "8"
+  ],
+  "answer": 2,
+  "solution": "[[4, 2], [2, 4]] [101; 101] = [606; 606] = 6[101; 101], so the eigenvalue is 6. Hence option C is correct.",
+  "question_hi": "आव्यूह [[4, 2], [2, 4]] के लिए आइगेनसदिश [101; 101] के संगत आइगेनमान है",
+  "options_hi": [
+   "2",
+   "4",
+   "6",
+   "8"
+  ],
+  "solution_hi": "[[4, 2], [2, 4]] [101; 101] = [606; 606] = 6[101; 101] है, इसलिए आइगेनमान 6 है। अतः विकल्प C सही है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 Q28 — paper: https://gateforum.com/wp-content/uploads/2013/01/EC-2006.pdf ; question index: https://www.qualifygate.com/gate-previous-years-papers/ec/2006/ ; key status: no official key found, answer independently solved and checked against solved-paper sources",
+  "subject": "Signals and Systems",
+  "topic": "Laplace transform",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the function f(t) having Laplace transform F(s) = ω0/(s² + ω0²), Re(s) > 0. The final value of f(t) would be",
+  "options": [
+   "0",
+   "1",
+   "−1 ≤ f(∞) ≤ 1",
+   "∞"
+  ],
+  "answer": 2,
+  "solution": "Here f(t) = sin(ω0t)u(t), which keeps oscillating between −1 and 1 and has no single final limit. Hence option C is correct.",
+  "question_hi": "फलन f(t) का लाप्लास रूपांतरण F(s) = ω0/(s² + ω0²), Re(s) > 0 है। f(t) का अंतिम मान होगा",
+  "options_hi": [
+   "0",
+   "1",
+   "−1 ≤ f(∞) ≤ 1",
+   "∞"
+  ],
+  "solution_hi": "यहाँ f(t) = sin(ω0t)u(t) है, जो −1 और 1 के बीच दोलन करता रहता है और इसकी कोई एक अंतिम सीमा नहीं है। अतः विकल्प C सही है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 Q29 — paper: https://gateforum.com/wp-content/uploads/2013/01/EC-2006.pdf ; question index: https://www.qualifygate.com/gate-previous-years-papers/ec/2006/ ; key status: no official key found, answer independently solved and checked against solved-paper sources",
+  "subject": "Engineering Mathematics",
+  "topic": "Monotonic functions",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "As x increases from −∞ to ∞, the function f(x) = e^x/(1 + e^x)",
+  "options": [
+   "monotonically increases",
+   "monotonically decreases",
+   "increases to a maximum value and then decreases",
+   "decreases to a minimum value and then increases"
+  ],
+  "answer": 0,
+  "solution": "f'(x) = e^x/(1 + e^x)² > 0 for all x, so f increases monotonically. Hence option A is correct.",
+  "question_hi": "जब x, −∞ से ∞ तक बढ़ता है, तो फलन f(x) = e^x/(1 + e^x)",
+  "options_hi": [
+   "एकदिष्ट रूप से बढ़ता है",
+   "एकदिष्ट रूप से घटता है",
+   "अधिकतम मान तक बढ़कर फिर घटता है",
+   "न्यूनतम मान तक घटकर फिर बढ़ता है"
+  ],
+  "solution_hi": "सभी x के लिए f'(x) = e^x/(1 + e^x)² > 0 है, इसलिए f एकदिष्ट रूप से बढ़ता है। अतः विकल्प A सही है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 Q32 — paper: https://gateforum.com/wp-content/uploads/2013/01/EC-2006.pdf ; question index: https://www.qualifygate.com/gate-previous-years-papers/ec/2006/ ; key status: no official key found, answer independently solved and checked against solved-paper sources",
+  "subject": "Electric Circuits",
+  "topic": "Driving-point impedance",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The first and the last critical frequencies (singularities) of a driving-point impedance function of a passive network having two kinds of elements are a pole and a zero respectively. The above property will be satisfied by",
+  "options": [
+   "RL network only",
+   "RC network only",
+   "LC network only",
+   "RC as well as RL networks"
+  ],
+  "answer": 1,
+  "solution": "For an RC driving-point impedance, poles and zeros interlace on the negative real axis with a pole nearest the origin and a zero farthest from it. Hence option B is correct.",
+  "question_hi": "दो प्रकार के अवयवों वाले निष्क्रिय नेटवर्क के ड्राइविंग-पॉइंट प्रतिबाधा फलन की पहली और अंतिम क्रांतिक आवृत्तियाँ क्रमशः ध्रुव और शून्य हैं। यह गुण संतुष्ट होगा",
+  "options_hi": [
+   "केवल RL नेटवर्क से",
+   "केवल RC नेटवर्क से",
+   "केवल LC नेटवर्क से",
+   "RC तथा RL दोनों नेटवर्कों से"
+  ],
+  "solution_hi": "RC ड्राइविंग-पॉइंट प्रतिबाधा में ध्रुव और शून्य ऋणात्मक वास्तविक अक्ष पर एकांतर होते हैं, मूलबिंदु के सबसे निकट ध्रुव और सबसे दूर शून्य होता है। अतः विकल्प B सही है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 Q39 — paper: https://gateforum.com/wp-content/uploads/2013/01/EC-2006.pdf ; question index: https://www.qualifygate.com/gate-previous-years-papers/ec/2006/ ; key status: no official key found, answer independently solved and checked against solved-paper sources",
+  "subject": "Electronic Devices",
+  "topic": "Special diodes",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Find the correct match between Group 1 and Group 2. Group 1: E. Varactor diode, F. PIN diode, G. Zener diode, H. Schottky diode. Group 2: 1. Voltage reference, 2. High-frequency switch, 3. Tuned circuits, 4. Current-controlled attenuator.",
+  "options": [
+   "E-4, F-2, G-1, H-3",
+   "E-2, F-4, G-1, H-3",
+   "E-3, F-4, G-1, H-2",
+   "E-1, F-3, G-2, H-4"
+  ],
+  "answer": 2,
+  "solution": "A varactor is used in tuned circuits, a PIN diode as a current-controlled attenuator, a Zener diode as a voltage reference, and a Schottky diode as a high-frequency switch. Hence option C is correct.",
+  "question_hi": "समूह 1 और समूह 2 का सही मिलान चुनिए। समूह 1: E. वैरेक्टर डायोड, F. PIN डायोड, G. जेनर डायोड, H. शॉटकी डायोड। समूह 2: 1. वोल्टेज संदर्भ, 2. उच्च-आवृत्ति स्विच, 3. ट्यून्ड परिपथ, 4. धारा-नियंत्रित क्षीणक।",
+  "options_hi": [
+   "E-4, F-2, G-1, H-3",
+   "E-2, F-4, G-1, H-3",
+   "E-3, F-4, G-1, H-2",
+   "E-1, F-3, G-2, H-4"
+  ],
+  "solution_hi": "वैरेक्टर ट्यून्ड परिपथों में, PIN डायोड धारा-नियंत्रित क्षीणक के रूप में, जेनर डायोड वोल्टेज संदर्भ के रूप में और शॉटकी डायोड उच्च-आवृत्ति स्विच के रूप में प्रयुक्त होता है। अतः विकल्प C सही है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 Q40 — paper: https://gateforum.com/wp-content/uploads/2013/01/EC-2006.pdf ; question index: https://www.qualifygate.com/gate-previous-years-papers/ec/2006/ ; key status: no official key found, answer independently solved and checked against solved-paper sources",
+  "subject": "Electronic Devices",
+  "topic": "Semiconductor conductance",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A heavily doped n-type semiconductor has hole-electron mobility ratio 0.4, doping concentration 4.2 × 10^8 atoms/m³ and intrinsic concentration 1.5 × 10^4 atoms/m³. The ratio of the conductance of the n-type semiconductor to that of the intrinsic semiconductor of the same material at the same temperature is",
+  "options": [
+   "0.00005",
+   "2000",
+   "10000",
+   "20000"
+  ],
+  "answer": 3,
+  "solution": "σn/σi = ND/(ni(1 + μp/μn)) = (4.2 × 10^8)/((1.5 × 10^4)(1.4)) = 20000. Hence option D is correct.",
+  "question_hi": "एक भारी अपमिश्रित n-प्रकार अर्धचालक में होल-इलेक्ट्रॉन गतिशीलता अनुपात 0.4, अपमिश्रण सांद्रता 4.2 × 10^8 परमाणु/m³ और नैज सांद्रता 1.5 × 10^4 परमाणु/m³ है। उसी पदार्थ और उसी ताप पर n-प्रकार अर्धचालक की चालकता का नैज अर्धचालक की चालकता से अनुपात है",
+  "options_hi": [
+   "0.00005",
+   "2000",
+   "10000",
+   "20000"
+  ],
+  "solution_hi": "σn/σi = ND/(ni(1 + μp/μn)) = (4.2 × 10^8)/((1.5 × 10^4)(1.4)) = 20000 है। अतः विकल्प D सही है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 Q53 — paper: https://gateforum.com/wp-content/uploads/2013/01/EC-2006.pdf ; question index: https://www.qualifygate.com/gate-previous-years-papers/ec/2006/ ; key status: no official key found, answer independently solved and checked against solved-paper sources",
+  "subject": "Signals and Systems",
+  "topic": "System properties",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A system with input x[n] and output y[n] is given by y[n] = (sin(5πn/6))x[n]. The system is",
+  "options": [
+   "linear, stable and invertible",
+   "non-linear, stable and non-invertible",
+   "linear, stable and non-invertible",
+   "linear, unstable and invertible"
+  ],
+  "answer": 2,
+  "solution": "Multiplication by a fixed sequence is linear and bounded, so the system is linear and stable; but the multiplier is zero at n = 0, so x[0] cannot be recovered and the system is non-invertible. Hence option C is correct.",
+  "question_hi": "निवेश x[n] और निर्गम y[n] वाली प्रणाली y[n] = (sin(5πn/6))x[n] से दी गई है। प्रणाली है",
+  "options_hi": [
+   "रैखिक, स्थायी और व्युत्क्रमणीय",
+   "अरैखिक, स्थायी और अव्युत्क्रमणीय",
+   "रैखिक, स्थायी और अव्युत्क्रमणीय",
+   "रैखिक, अस्थायी और व्युत्क्रमणीय"
+  ],
+  "solution_hi": "नियत अनुक्रम से गुणा रैखिक और परिबद्ध है, इसलिए प्रणाली रैखिक और स्थायी है; परंतु n = 0 पर गुणक शून्य है, इसलिए x[0] पुनः प्राप्त नहीं किया जा सकता और प्रणाली अव्युत्क्रमणीय है। अतः विकल्प C सही है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 Q54 — paper: https://gateforum.com/wp-content/uploads/2013/01/EC-2006.pdf ; question index: https://www.qualifygate.com/gate-previous-years-papers/ec/2006/ ; key status: no official key found, answer independently solved and checked against solved-paper sources",
+  "subject": "Control Systems",
+  "topic": "Transfer function",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The unit step response of a system starting from rest is given by c(t) = 1 − e^(−2t) for t ≥ 0. The transfer function of the system is",
+  "options": [
+   "1/(1 + 2s)",
+   "2/(s + 2)",
+   "1/(s + 2)",
+   "2s/(1 + 2s)"
+  ],
+  "answer": 1,
+  "solution": "C(s) = 1/s − 1/(s + 2) = 2/(s(s + 2)); dividing by the unit-step transform 1/s gives 2/(s + 2). Hence option B is correct.",
+  "question_hi": "विराम से प्रारंभ प्रणाली की इकाई चरण अनुक्रिया t ≥ 0 के लिए c(t) = 1 − e^(−2t) है। प्रणाली का अंतरण फलन है",
+  "options_hi": [
+   "1/(1 + 2s)",
+   "2/(s + 2)",
+   "1/(s + 2)",
+   "2s/(1 + 2s)"
+  ],
+  "solution_hi": "C(s) = 1/s − 1/(s + 2) = 2/(s(s + 2)) है; इकाई चरण रूपांतरण 1/s से भाग देने पर 2/(s + 2) मिलता है। अतः विकल्प B सही है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 Q57 — paper: https://gateforum.com/wp-content/uploads/2013/01/EC-2006.pdf ; question index: https://www.qualifygate.com/gate-previous-years-papers/ec/2006/ ; key status: no official key found, answer independently solved and checked against solved-paper sources",
+  "subject": "Control Systems",
+  "topic": "Steady-state response",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The unit impulse response of a system is h(t) = e^(−t), t ≥ 0. For this system, the steady-state value of the output for unit step input is equal to",
+  "options": [
+   "−1",
+   "0",
+   "1",
+   "∞"
+  ],
+  "answer": 2,
+  "solution": "The step response is ∫₀^t e^(−τ)dτ = 1 − e^(−t), whose steady-state value is 1. Hence option C is correct.",
+  "question_hi": "किसी प्रणाली की इकाई आवेग अनुक्रिया h(t) = e^(−t), t ≥ 0 है। इस प्रणाली के लिए इकाई चरण निवेश पर निर्गम का स्थायी-अवस्था मान है",
+  "options_hi": [
+   "−1",
+   "0",
+   "1",
+   "∞"
+  ],
+  "solution_hi": "चरण अनुक्रिया ∫₀^t e^(−τ)dτ = 1 − e^(−t) है, जिसका स्थायी-अवस्था मान 1 है। अतः विकल्प C सही है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 Q59 — paper: https://gateforum.com/wp-content/uploads/2013/01/EC-2006.pdf ; question index: https://www.qualifygate.com/gate-previous-years-papers/ec/2006/ ; key status: no official key found, answer independently solved and checked against solved-paper sources",
+  "subject": "Control Systems",
+  "topic": "State transition matrix",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A linear system is described by the state equation dX(t)/dt = AX(t) + BU(t), where A = [[0, 1], [−1, 0]]. The state transition matrix of the system is",
+  "options": [
+   "[[cos t, sin t], [−sin t, cos t]]",
+   "[[−cos t, sin t], [−sin t, −cos t]]",
+   "[[−cos t, −sin t], [−sin t, cos t]]",
+   "[[cos t, −sin t], [cos t, sin t]]"
+  ],
+  "answer": 0,
+  "solution": "Since A² = −I, e^(At) = I cos t + A sin t = [[cos t, sin t], [−sin t, cos t]]. Hence option A is correct.",
+  "question_hi": "एक रैखिक प्रणाली अवस्था समीकरण dX(t)/dt = AX(t) + BU(t) से वर्णित है, जहाँ A = [[0, 1], [−1, 0]] है। प्रणाली का अवस्था संक्रमण आव्यूह है",
+  "options_hi": [
+   "[[cos t, sin t], [−sin t, cos t]]",
+   "[[−cos t, sin t], [−sin t, −cos t]]",
+   "[[−cos t, −sin t], [−sin t, cos t]]",
+   "[[cos t, −sin t], [cos t, sin t]]"
+  ],
+  "solution_hi": "चूँकि A² = −I है, e^(At) = I cos t + A sin t = [[cos t, sin t], [−sin t, cos t]] होता है। अतः विकल्प A सही है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 Q63 — paper: https://gateforum.com/wp-content/uploads/2013/01/EC-2006.pdf ; question index: https://www.qualifygate.com/gate-previous-years-papers/ec/2006/ ; key status: no official key found, answer independently solved and checked against solved-paper sources",
+  "subject": "Communications",
+  "topic": "Envelope detector",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The diagonal clipping in amplitude demodulation using an envelope detector can be avoided if the RC time constant of the envelope detector satisfies the following condition (here W is the message bandwidth and ωc is the carrier frequency, both in rad/sec):",
+  "options": [
+   "RC < 1/W",
+   "RC > 1/W",
+   "RC < 1/ωc",
+   "RC > 1/ωc"
+  ],
+  "answer": 0,
+  "solution": "To follow the falling envelope without diagonal clipping, the discharge must be fast enough compared with the message variation, giving RC < 1/W in the form stated. Hence option A is correct.",
+  "question_hi": "आवरण संसूचक द्वारा आयाम विमॉडुलन में विकर्ण कर्तन से बचा जा सकता है यदि आवरण संसूचक का RC समय नियतांक निम्न शर्त संतुष्ट करे (यहाँ W संदेश बैंडविड्थ और ωc वाहक आवृत्ति है, दोनों rad/sec में):",
+  "options_hi": [
+   "RC < 1/W",
+   "RC > 1/W",
+   "RC < 1/ωc",
+   "RC > 1/ωc"
+  ],
+  "solution_hi": "गिरते आवरण का अनुसरण करने और विकर्ण कर्तन से बचने के लिए निरावेशन संदेश परिवर्तन की तुलना में पर्याप्त तेज होना चाहिए, जिससे दिए गए रूप में RC < 1/W मिलता है। अतः विकल्प A सही है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 Q65 — paper: https://gateforum.com/wp-content/uploads/2013/01/EC-2006.pdf ; question index: https://www.qualifygate.com/gate-previous-years-papers/ec/2006/ ; key status: no official key found, answer independently solved and checked against solved-paper sources",
+  "subject": "Communications",
+  "topic": "SSB and NBFM bandwidth",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A message signal with bandwidth 10 kHz is lower-sideband SSB modulated with carrier frequency fc1 = 10^6 Hz. The resulting signal is then passed through a narrow-band frequency modulator with carrier frequency fc2 = 10^9 Hz. The bandwidth of the output would be",
+  "options": [
+   "4 × 10^4 Hz",
+   "2 × 10^6 Hz",
+   "2 × 10^9 Hz",
+   "2 × 10^10 Hz"
+  ],
+  "answer": 1,
+  "solution": "The lower-sideband signal occupies frequencies up to about 10^6 Hz, so as the modulating signal for narrow-band FM its highest frequency is about 10^6 Hz and the NBFM bandwidth is about 2 × 10^6 Hz. Hence option B is correct.",
+  "question_hi": "10 kHz बैंडविड्थ वाले संदेश संकेत को वाहक आवृत्ति fc1 = 10^6 Hz से निम्न-पार्श्वबैंड SSB मॉडुलित किया जाता है। परिणामी संकेत को फिर वाहक आवृत्ति fc2 = 10^9 Hz वाले संकीर्ण-बैंड आवृत्ति मॉडुलक से गुजारा जाता है। निर्गम की बैंडविड्थ होगी",
+  "options_hi": [
+   "4 × 10^4 Hz",
+   "2 × 10^6 Hz",
+   "2 × 10^9 Hz",
+   "2 × 10^10 Hz"
+  ],
+  "solution_hi": "निम्न-पार्श्वबैंड संकेत लगभग 10^6 Hz तक की आवृत्तियाँ रखता है, इसलिए संकीर्ण-बैंड FM के मॉडुलक संकेत के रूप में इसकी अधिकतम आवृत्ति लगभग 10^6 Hz है और NBFM बैंडविड्थ लगभग 2 × 10^6 Hz है। अतः विकल्प B सही है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 Q68 — paper: https://gateforum.com/wp-content/uploads/2013/01/EC-2006.pdf ; question index: https://www.qualifygate.com/gate-previous-years-papers/ec/2006/ ; key status: no official key found, answer independently solved and checked against solved-paper sources",
+  "subject": "Electromagnetics",
+  "topic": "Plane wave transmission",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "When a plane wave travelling in free space is incident normally on a medium having εr = 4.0, the fraction of power transmitted into the medium is given by",
+  "options": [
+   "8/9",
+   "1/2",
+   "1/3",
+   "5/6"
+  ],
+  "answer": 0,
+  "solution": "The intrinsic impedance of the medium is η0/2, so the reflection coefficient is (η0/2 − η0)/(η0/2 + η0) = −1/3 and the transmitted power fraction is 1 − |−1/3|² = 8/9. Hence option A is correct.",
+  "question_hi": "जब मुक्त आकाश में संचरित समतल तरंग εr = 4.0 वाले माध्यम पर अभिलंबवत आपतित होती है, तो माध्यम में संचरित शक्ति का अंश है",
+  "options_hi": [
+   "8/9",
+   "1/2",
+   "1/3",
+   "5/6"
+  ],
+  "solution_hi": "माध्यम की नैज प्रतिबाधा η0/2 है, इसलिए परावर्तन गुणांक (η0/2 − η0)/(η0/2 + η0) = −1/3 है और संचरित शक्ति अंश 1 − |−1/3|² = 8/9 है। अतः विकल्प A सही है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 Q70 — paper: https://gateforum.com/wp-content/uploads/2013/01/EC-2006.pdf ; question index: https://www.qualifygate.com/gate-previous-years-papers/ec/2006/ ; key status: no official key found, answer independently solved and checked against solved-paper sources ; also https://practicepaper.in/gate-ec/gate-ec-2006?page_no=14",
+  "subject": "Electromagnetics",
+  "topic": "Mast antenna",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A mast antenna consisting of a 50 metre long vertical conductor operates over a perfectly conducting ground plane. It is base-fed at a frequency of 600 kHz. The radiation resistance of the antenna in ohms is",
+  "options": [
+   "2π²/5",
+   "π²/5",
+   "4π²/5",
+   "20π²"
+  ],
+  "answer": 0,
+  "solution": "At 600 kHz, λ = 500 m, so the monopole height is λ/10. For a short monopole over a perfect ground plane, Rr = 40π²(h/λ)² = 40π²/100 = 2π²/5 Ω. Hence option A is correct.",
+  "question_hi": "पूर्ण चालक भू-तल पर कार्य करने वाला मस्तूल एंटीना 50 मीटर लंबे ऊर्ध्वाधर चालक से बना है। इसे 600 kHz आवृत्ति पर आधार से पोषित किया जाता है। एंटीना का विकिरण प्रतिरोध ओम में है",
+  "options_hi": [
+   "2π²/5",
+   "π²/5",
+   "4π²/5",
+   "20π²"
+  ],
+  "solution_hi": "600 kHz पर λ = 500 m है, इसलिए एकध्रुव की ऊँचाई λ/10 है। पूर्ण भू-तल पर लघु एकध्रुव के लिए Rr = 40π²(h/λ)² = 40π²/100 = 2π²/5 Ω है। अतः विकल्प A सही है।"
+ }
+]

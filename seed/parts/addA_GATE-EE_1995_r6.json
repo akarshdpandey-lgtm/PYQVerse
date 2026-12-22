@@ -1,0 +1,80 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 1995,
+  "source": "GATE EE 1995 Q7 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-1995/en.pdf (answer key in PDF, verified)",
+  "subject": "Control Systems",
+  "topic": "State Space",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A system is described by the state equation Xdot = AX + BU, output Y = CX, where A = [[-4,-1],[3,-1]], B = [1,1]^T, C = [1,0]. The transfer function G(s) of the system is",
+  "options": [
+   "s/(s^2+5s+7)",
+   "1/(s^2+5s+7)",
+   "s/(s^2+3s+2)",
+   "1/(s^2+3s+2)"
+  ],
+  "answer": 0,
+  "solution": "G(s)=C(sI-A)^-1 B = s/(s^2+5s+7).",
+  "question_hi": "एक प्रणाली अवस्था समीकरण Xdot = AX + BU, निर्गत Y = CX से वर्णित है, जहाँ A = [[-4,-1],[3,-1]], B = [1,1]^T, C = [1,0] है। प्रणाली का स्थानांतरण फलन G(s) है",
+  "options_hi": [
+   "s/(s^2+5s+7)",
+   "1/(s^2+5s+7)",
+   "s/(s^2+3s+2)",
+   "1/(s^2+3s+2)"
+  ],
+  "solution_hi": "G(s)=C(sI-A)^-1 B = s/(s^2+5s+7) है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1995,
+  "source": "GATE EE 1995 Q27 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-1995/en.pdf (answer key in PDF, verified)",
+  "subject": "Engineering Mathematics",
+  "topic": "Linear Algebra",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The rank of the (n+1) x (n+1) matrix whose every row is [1, a, a^2, ..., a^n], where a is a real number, is",
+  "options": [
+   "1",
+   "2",
+   "n",
+   "depends on the value of a"
+  ],
+  "answer": 0,
+  "solution": "All rows are identical and non-zero, so rank is 1.",
+  "question_hi": "उस (n+1) x (n+1) आव्यूह की रैंक, जिसकी प्रत्येक पंक्ति [1, a, a^2, ..., a^n] है और a एक वास्तविक संख्या है, है",
+  "options_hi": [
+   "1",
+   "2",
+   "n",
+   "a के मान पर निर्भर करती है"
+  ],
+  "solution_hi": "सभी पंक्तियाँ समान और अशून्य हैं, अतः रैंक 1 है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1995,
+  "source": "GATE EE 1995 Q29 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-1995/en.pdf (answer key in PDF, verified)",
+  "subject": "Engineering Mathematics",
+  "topic": "Calculus",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If f(0)=2 and f'(x)=1/(5-x^2), then the lower and upper bounds of f(1) estimated by the mean value theorem are",
+  "options": [
+   "1.9, 2.2",
+   "2.2, 2.25",
+   "2.25, 2.5",
+   "None of the above"
+  ],
+  "answer": 1,
+  "solution": "On [0,1], f' lies between 1/5 and 1/4, so f(1) lies between 2.2 and 2.25.",
+  "question_hi": "यदि f(0)=2 और f'(x)=1/(5-x^2) है, तो मध्य मान प्रमेय से f(1) की निम्न और उच्च सीमाएँ हैं",
+  "options_hi": [
+   "1.9, 2.2",
+   "2.2, 2.25",
+   "2.25, 2.5",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "[0,1] पर f' का मान 1/5 और 1/4 के बीच है, अतः f(1) 2.2 और 2.25 के बीच है।"
+ }
+]

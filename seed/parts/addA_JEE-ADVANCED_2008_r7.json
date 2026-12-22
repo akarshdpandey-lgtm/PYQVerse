@@ -1,0 +1,54 @@
+[
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2008,
+    "source": "IIT-JEE 2008 Paper 2 https://qlariity.com/pyq/jee-advanced/maths/vector-algebra/let-two-non-collinear-unit-vectors-a-and-b-mat-vector-algebra-dot-product-049",
+    "subject": "Mathematics",
+    "topic": "Matrices, Determinants and Vectors",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "Let two non-collinear unit vectors a and b form an acute angle. A point P moves so that at any time t the position vector OP (where O is the origin) is given by a cos t + b sin t. When P is farthest from origin O, let M be the length of OP and u be the unit vector along OP. Then,",
+    "options": [
+      "u = (a + b)/|a + b| and M = (1 + a.b)^(1/2)",
+      "u = (a - b)/|a - b| and M = (1 + a.b)^(1/2)",
+      "u = (a + b)/|a + b| and M = (1 + 2a.b)^(1/2)",
+      "u = (a - b)/|a - b| and M = (1 + 2a.b)^(1/2)"
+    ],
+    "answer": 0,
+    "solution": "|OP|^2 = cos^2 t + sin^2 t + 2(a.b) sin t cos t = 1 + (a.b) sin 2t. Since a.b > 0 (acute angle), this is maximum at sin 2t = 1, i.e. t = pi/4, giving M = (1 + a.b)^(1/2) and OP along a + b.",
+    "question_hi": "मान लीजिए दो असंरेख इकाई सदिश a और b न्यून कोण बनाते हैं। एक बिंदु P इस प्रकार चलता है कि किसी समय t पर स्थिति सदिश OP (जहाँ O मूलबिंदु है) a cos t + b sin t द्वारा दिया जाता है। जब P मूलबिंदु O से सबसे दूर हो, तो M को OP की लंबाई और u को OP की दिशा में इकाई सदिश मानिए। तब,",
+    "options_hi": [
+      "u = (a + b)/|a + b| और M = (1 + a.b)^(1/2)",
+      "u = (a - b)/|a - b| और M = (1 + a.b)^(1/2)",
+      "u = (a + b)/|a + b| और M = (1 + 2a.b)^(1/2)",
+      "u = (a - b)/|a - b| और M = (1 + 2a.b)^(1/2)"
+    ],
+    "solution_hi": "|OP|^2 = cos^2 t + sin^2 t + 2(a.b) sin t cos t = 1 + (a.b) sin 2t है। a.b > 0 (न्यून कोण) होने से यह sin 2t = 1 अर्थात t = pi/4 पर अधिकतम है, जिससे M = (1 + a.b)^(1/2) मिलता है और OP, a + b की दिशा में होता है।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2008,
+    "source": "IIT-JEE 2008 Paper 2 https://qlariity.com/pyq/jee-advanced/maths/sets-relations-and-functions/let-the-function-g-pi-2-pi-2-be-mat-sets-relations-functions-types-of-functions-050",
+    "subject": "Mathematics",
+    "topic": "Sets, Relations and Functions",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "Let the function g:(-infinity,infinity) -> (-pi/2,pi/2) be given by g(u) = 2 tan^-1(e^u) - pi/2. Then, g is",
+    "options": [
+      "even and is strictly increasing in (0,infinity)",
+      "odd and is strictly decreasing in (-infinity,infinity)",
+      "odd and is strictly increasing in (-infinity,infinity)",
+      "neither even nor odd, but is strictly increasing in (-infinity,infinity)"
+    ],
+    "answer": 2,
+    "solution": "g(-u) = 2 tan^-1(e^-u) - pi/2 = 2(pi/2 - tan^-1(e^u)) - pi/2 = -g(u), so g is odd. Also g'(u) = 2e^u/(1+e^(2u)) > 0 for all u, so g is strictly increasing.",
+    "question_hi": "मान लीजिए फलन g:(-infinity,infinity) -> (-pi/2,pi/2), g(u) = 2 tan^-1(e^u) - pi/2 द्वारा दिया गया है। तब g है",
+    "options_hi": [
+      "सम और (0,infinity) में निरंतर वर्धमान",
+      "विषम और (-infinity,infinity) में निरंतर ह्रासमान",
+      "विषम और (-infinity,infinity) में निरंतर वर्धमान",
+      "न सम न विषम, परंतु (-infinity,infinity) में निरंतर वर्धमान"
+    ],
+    "solution_hi": "g(-u) = 2 tan^-1(e^-u) - pi/2 = 2(pi/2 - tan^-1(e^u)) - pi/2 = -g(u) है, अतः g विषम है। साथ ही सभी u के लिए g'(u) = 2e^u/(1+e^(2u)) > 0 है, अतः g निरंतर वर्धमान है।"
+  }
+]

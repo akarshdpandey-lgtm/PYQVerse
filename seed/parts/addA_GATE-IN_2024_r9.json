@@ -1,0 +1,80 @@
+[
+  {
+    "exam": "GATE-IN",
+    "subject": "Electricity and Magnetism",
+    "topic": "Layered parallel-plate capacitor",
+    "year": 2024,
+    "type": "MCQ",
+    "question": "A parallel-plate capacitor has each plate of area A. Between the movable upper plate and the fixed lower plate there are two stacked layers filling the full plate area: an air layer of thickness d1 with relative permittivity epsilon_1 = 1, below it a solid dielectric slab of thickness d2 with relative permittivity epsilon_2 resting on the fixed plate. Fringing effects are negligible and epsilon_0 is the permittivity of free space. If d1 is decreased by delta d1, the resultant capacitance becomes",
+    "options": [
+      "epsilon_0 A / (d1 - delta d1 + d2/epsilon_2)",
+      "epsilon_0 A / (d2 + d1/epsilon_2)",
+      "epsilon_0 A / (d2 - delta d2 + d1/epsilon_2)",
+      "epsilon_0 A / (d1 + delta d1 + d2/epsilon_2)"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "The air layer and solid dielectric are stacked over the full area, so they are capacitors in series: 1/C = d1/(epsilon_0 A) + d2/(epsilon_0 epsilon_2 A). Only the air gap shrinks, d1 -> d1 - delta d1, giving C = epsilon_0 A / (d1 - delta d1 + d2/epsilon_2).",
+    "source": "GATE-IN 2024 Q15 — https://iaeacademy.in/study/electromagnetics/electrostatics/in-2024-q15 (IISc Bengaluru official answer key via IAE, independently solved; layer arrangement transcribed in stem)",
+    "question_hi": "एक समानांतर-प्लेट संधारित्र की प्रत्येक प्लेट का क्षेत्रफल A है। चल ऊपरी प्लेट और स्थिर निचली प्लेट के बीच पूर्ण प्लेट क्षेत्रफल भरने वाली दो परतें हैं: मोटाई d1 और आपेक्षिक विद्युतशीलता epsilon_1 = 1 वाली वायु परत, उसके नीचे स्थिर प्लेट पर रखी मोटाई d2 और आपेक्षिक विद्युतशीलता epsilon_2 वाली ठोस परावैद्युत पट्टी। किनारा प्रभाव नगण्य हैं और epsilon_0 मुक्त आकाश की विद्युतशीलता है। यदि d1 को delta d1 से घटाया जाए, तो परिणामी धारिता होगी",
+    "options_hi": [
+      "epsilon_0 A / (d1 - delta d1 + d2/epsilon_2)",
+      "epsilon_0 A / (d2 + d1/epsilon_2)",
+      "epsilon_0 A / (d2 - delta d2 + d1/epsilon_2)",
+      "epsilon_0 A / (d1 + delta d1 + d2/epsilon_2)"
+    ],
+    "solution_hi": "वायु परत और ठोस परावैद्युत पूर्ण क्षेत्रफल पर एक के ऊपर एक हैं, इसलिए वे श्रेणी में संधारित्र हैं: 1/C = d1/(epsilon_0 A) + d2/(epsilon_0 epsilon_2 A)। केवल वायु अंतराल घटता है, d1 -> d1 - delta d1, जिससे C = epsilon_0 A / (d1 - delta d1 + d2/epsilon_2) मिलता है।"
+  },
+  {
+    "exam": "GATE-IN",
+    "subject": "Control Systems",
+    "topic": "Polar plot identification",
+    "year": 2024,
+    "type": "MCQ",
+    "question": "A polar plot on Re-Im axes starts at the point 1 on the positive real axis when omega = 0 and runs in a straight vertical line downward, parallel to the negative imaginary axis at constant real part 1, towards -j infinity as omega tends to infinity. For T > 0, the sinusoidal transfer function corresponding to this polar plot is",
+    "options": [
+      "1 - j omega T",
+      "(1 - j omega T)/(1 + j omega T)",
+      "1 + j omega T",
+      "1/(1 + j omega T)"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "For G(j omega) = 1 - j omega T, Re G = 1 for all omega and Im G = -omega T goes from 0 to -infinity, exactly the vertical line described. The other options give an upward line or bounded circular/semicircular loci.",
+    "source": "GATE-IN 2024 Q18 — https://iaeacademy.in/study/control-systems/frequency-response/in-2024-q18 (IISc Bengaluru official answer key via IAE, independently solved; plot transcribed in stem)",
+    "question_hi": "Re-Im अक्षों पर एक ध्रुवीय आलेख omega = 0 पर धनात्मक वास्तविक अक्ष के बिंदु 1 से शुरू होता है और नियत वास्तविक भाग 1 पर ऋणात्मक काल्पनिक अक्ष के समांतर सीधी ऊर्ध्वाधर रेखा में नीचे की ओर, omega के अनंत की ओर जाने पर -j अनंत की ओर, जाता है। T > 0 के लिए, इस ध्रुवीय आलेख के अनुरूप ज्यावक्रीय स्थानांतरण फलन है",
+    "options_hi": [
+      "1 - j omega T",
+      "(1 - j omega T)/(1 + j omega T)",
+      "1 + j omega T",
+      "1/(1 + j omega T)"
+    ],
+    "solution_hi": "G(j omega) = 1 - j omega T के लिए सभी omega पर Re G = 1 और Im G = -omega T, 0 से -अनंत तक जाता है, ठीक वर्णित ऊर्ध्वाधर रेखा। अन्य विकल्प ऊपर की रेखा या परिबद्ध वृत्तीय/अर्धवृत्तीय पथ देते हैं।"
+  },
+  {
+    "exam": "GATE-IN",
+    "subject": "Analog Circuits",
+    "topic": "Op-amp offset voltage",
+    "year": 2024,
+    "type": "MCQ",
+    "question": "Op-amps A1 and A2 are ideal except that A1 has an input offset voltage V_os = 1 mV, modelled as a source in series with its inverting input with its positive terminal towards the external node N. A1 has its non-inverting input grounded; node N connects through a resistor R to V_in, through a feedback resistor R to the output V_out1 of A1, and through a resistor R to the inverting input of A2. A2 is an inverting amplifier with input resistor R (from node N), feedback resistor R, grounded non-inverting input and output V_out2. For V_in = 0 V, the values of V_out1 and V_out2 respectively are",
+    "options": [
+      "3 mV and -1 mV",
+      "1 mV and 0 mV",
+      "1 mV and -1 mV",
+      "2 mV and 0 mV"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "solution": "A1 holds its inverting terminal at ground, so node N is at V_N = V_os = 1 mV. A2 is a unity-gain inverter driven by V_N, so V_out2 = -1 mV. KCL at node N (no current into A1): (V_out1 - V_N)/R = V_N/R + V_N/R, giving V_out1 = 3 V_N = 3 mV.",
+    "source": "GATE-IN 2024 Q41 — https://questions.examside.com/past-years/gate/question/in-the-figure-shown-both-the-opamps-a1-and-a2-are-ide-gate-in-analog-electronics-qhpmkt54nmw4xnlz (official key A, independently solved; circuit transcribed in stem)",
+    "question_hi": "ऑप-एम्प A1 और A2 आदर्श हैं, सिवाय इसके कि A1 में निवेश ऑफसेट वोल्टेज V_os = 1 mV है, जिसे उसके इनवर्टिंग निवेश के श्रेणी में ऐसे स्रोत के रूप में दर्शाया गया है जिसका धनात्मक टर्मिनल बाहरी नोड N की ओर है। A1 का नॉन-इनवर्टिंग निवेश भू-संपर्कित है; नोड N प्रतिरोध R से V_in से, फीडबैक प्रतिरोध R से A1 के निर्गम V_out1 से और प्रतिरोध R से A2 के इनवर्टिंग निवेश से जुड़ा है। A2 एक इनवर्टिंग प्रवर्धक है जिसमें निवेश प्रतिरोध R (नोड N से), फीडबैक प्रतिरोध R, भू-संपर्कित नॉन-इनवर्टिंग निवेश और निर्गम V_out2 है। V_in = 0 V के लिए V_out1 और V_out2 के मान क्रमशः हैं",
+    "options_hi": [
+      "3 mV और -1 mV",
+      "1 mV और 0 mV",
+      "1 mV और -1 mV",
+      "2 mV और 0 mV"
+    ],
+    "solution_hi": "A1 अपने इनवर्टिंग टर्मिनल को भूमि पर रखता है, इसलिए नोड N पर V_N = V_os = 1 mV है। A2, V_N से चालित एकक-लाभ इनवर्टर है, इसलिए V_out2 = -1 mV। नोड N पर KCL से (V_out1 - V_N)/R = V_N/R + V_N/R, जिससे V_out1 = 3 V_N = 3 mV मिलता है।"
+  }
+]

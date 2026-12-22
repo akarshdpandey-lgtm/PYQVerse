@@ -1,0 +1,80 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 1996,
+  "source": "GATE-EC 1996 paper Q2.5; answer independently solved — https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1996/k0AyoSIpvgcAiXYQ",
+  "subject": "Electronic Devices",
+  "topic": "BJT base-emitter voltage",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In a bipolar transistor at room temperature, if the emitter current is doubled, the voltage across its base-emitter junction",
+  "options": [
+   "doubles",
+   "halves",
+   "increases by about 20 mV",
+   "decreases by about 20 mV"
+  ],
+  "answer": 2,
+  "solution": "IE varies as exp(VBE/VT), so doubling IE needs ΔVBE = VT ln 2 ≈ 26 × 0.693 ≈ 18 mV, i.e. an increase of about 20 mV.",
+  "question_hi": "कमरे के तापमान पर एक द्विध्रुवी ट्रांजिस्टर में, यदि उत्सर्जक धारा दोगुनी कर दी जाए, तो उसके आधार-उत्सर्जक संधि के सिरों पर वोल्टेज",
+  "options_hi": [
+   "दोगुना हो जाता है",
+   "आधा हो जाता है",
+   "लगभग 20 mV बढ़ जाता है",
+   "लगभग 20 mV घट जाता है"
+  ],
+  "solution_hi": "IE, exp(VBE/VT) के अनुसार बदलता है, अतः IE दोगुना करने के लिए ΔVBE = VT ln 2 ≈ 26 × 0.693 ≈ 18 mV चाहिए, अर्थात लगभग 20 mV की वृद्धि होती है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1996,
+  "source": "GATE-EC 1996 paper Q1.8; answer independently solved — https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1996/k0AyoSIpvgcAiXYQ",
+  "subject": "Electronic Devices",
+  "topic": "MOSFET threshold voltage and gate work function",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An n-channel silicon (Eg = 1.1 eV) MOSFET was fabricated using n+ poly-silicon gate and the threshold voltage was found to be 1 V. Now, if the gate is changed to p+ poly-silicon, other things remaining the same, the new threshold voltage should be",
+  "options": [
+   "-0.1 V",
+   "0 V",
+   "1.0 V",
+   "2.1 V"
+  ],
+  "answer": 3,
+  "solution": "Changing the gate from n+ to p+ poly-silicon raises the gate work function by Eg/q = 1.1 V, so VT rises by 1.1 V from 1 V to 2.1 V.",
+  "question_hi": "n+ पॉली-सिलिकॉन गेट से बनाया गया एक n-चैनल सिलिकॉन (Eg = 1.1 eV) MOSFET का देहली वोल्टेज 1 V पाया गया। अब यदि गेट को p+ पॉली-सिलिकॉन से बदल दिया जाए और अन्य बातें समान रहें, तो नया देहली वोल्टेज होना चाहिए",
+  "options_hi": [
+   "-0.1 V",
+   "0 V",
+   "1.0 V",
+   "2.1 V"
+  ],
+  "solution_hi": "गेट को n+ से p+ पॉली-सिलिकॉन में बदलने से गेट का कार्य फलन Eg/q = 1.1 V बढ़ जाता है, अतः VT, 1 V से 1.1 V बढ़कर 2.1 V हो जाता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1996,
+  "source": "GATE-EC 1996 paper Q2.7; answer independently solved — https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1996/k0AyoSIpvgcAiXYQ",
+  "subject": "Electronic Devices",
+  "topic": "MOSFET threshold implant dose",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A silicon n-channel MOSFET has a threshold voltage of 1 V and oxide thickness of 400×10^-8 cm [εr(SiO2) = 3.9, ε0 = 8.854×10^-14 F/cm, q = 1.6×10^-19 C]. The region under the gate is ion implanted for threshold voltage tailoring. The dose and type of the implant (assumed to be a sheet charge at the interface) required to shift the threshold voltage to -1 V are",
+  "options": [
+   "1.08×10^12/cm^2, p-type",
+   "1.08×10^12/cm^2, n-type",
+   "5.4×10^11/cm^2, p-type",
+   "5.4×10^11/cm^2, n-type"
+  ],
+  "answer": 1,
+  "solution": "Cox = 3.9×8.854×10^-14/(400×10^-8) = 8.63×10^-8 F/cm^2. ΔVT = -2 V = -QI/Cox gives QI = +1.73×10^-7 C/cm^2, dose = QI/q = 1.08×10^12/cm^2; positive charge means an n-type implant.",
+  "question_hi": "एक सिलिकॉन n-चैनल MOSFET का देहली वोल्टेज 1 V है और ऑक्साइड की मोटाई 400×10^-8 cm है [εr(SiO2) = 3.9, ε0 = 8.854×10^-14 F/cm, q = 1.6×10^-19 C]। देहली वोल्टेज समायोजन के लिए गेट के नीचे के क्षेत्र में आयन आरोपण किया जाता है। देहली वोल्टेज को -1 V तक बदलने के लिए आवश्यक आरोपण की मात्रा और प्रकार (इंटरफ़ेस पर शीट आवेश मानकर) हैं",
+  "options_hi": [
+   "1.08×10^12/cm^2, p-प्रकार",
+   "1.08×10^12/cm^2, n-प्रकार",
+   "5.4×10^11/cm^2, p-प्रकार",
+   "5.4×10^11/cm^2, n-प्रकार"
+  ],
+  "solution_hi": "Cox = 3.9×8.854×10^-14/(400×10^-8) = 8.63×10^-8 F/cm^2 है। ΔVT = -2 V = -QI/Cox से QI = +1.73×10^-7 C/cm^2 मिलता है, मात्रा = QI/q = 1.08×10^12/cm^2 है; धनात्मक आवेश का अर्थ n-प्रकार का आरोपण है।"
+ }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 2010,
+  "source": "GATE EE 2010 Q7 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2010/en.pdf (answer key in PDF, verified)",
+  "subject": "Control Systems",
+  "topic": "Controllability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The system Xdot = AX + BU with A = [[-1,2],[0,2]], B = [0,1]^T is",
+  "options": [
+   "stable and controllable",
+   "stable but uncontrollable",
+   "unstable but controllable",
+   "unstable and uncontrollable"
+  ],
+  "answer": 2,
+  "solution": "Eigenvalues are -1 and 2, so unstable; controllability matrix [B AB] has rank 2, so controllable.",
+  "question_hi": "प्रणाली Xdot = AX + BU, जहाँ A = [[-1,2],[0,2]], B = [0,1]^T है, है",
+  "options_hi": [
+   "स्थायी और नियंत्रणीय",
+   "स्थायी परंतु अनियंत्रणीय",
+   "अस्थायी परंतु नियंत्रणीय",
+   "अस्थायी और अनियंत्रणीय"
+  ],
+  "solution_hi": "आइगेन मान -1 और 2 हैं, अतः अस्थायी है; नियंत्रणीयता आव्यूह की रैंक 2 है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2010,
+  "source": "GATE EE 2010 Q28 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2010/en.pdf (answer key in PDF, verified)",
+  "subject": "Engineering Mathematics",
+  "topic": "Calculus",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "At t=0, the function f(t) = (sin t)/t has",
+  "options": [
+   "a minimum",
+   "a discontinuity",
+   "a point of inflection",
+   "a maximum"
+  ],
+  "answer": 3,
+  "solution": "Limit at 0 is 1 and sin t/t decreases on either side, so it is a maximum.",
+  "question_hi": "t=0 पर फलन f(t) = (sin t)/t का है",
+  "options_hi": [
+   "एक निम्नतम",
+   "एक असातत्य",
+   "एक नति-परिवर्तन बिंदु",
+   "एक उच्चतम"
+  ],
+  "solution_hi": "0 पर सीमा 1 है और दोनों ओर फलन घटता है, अतः उच्चतम है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2010,
+  "source": "GATE EE 2010 Q42 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2010/en.pdf (answer key in PDF, verified)",
+  "subject": "Electrical Machines",
+  "topic": "Synchronous Generator",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A 50 Hz synchronous generator is initially connected to a long lossless transmission line which is open circuited at the receiving end. With the field voltage held constant, the generator is disconnected from the transmission line. Which of the following may be said about the steady state terminal voltage and field current of the generator?",
+  "options": [
+   "The magnitude of terminal voltage decreases, and the field current does not change.",
+   "The magnitude of terminal voltage increases, and the field current does not change.",
+   "The magnitude of terminal voltage increases, and the field current increases.",
+   "The magnitude of terminal voltage does not change, and the field current decreases."
+  ],
+  "answer": 0,
+  "solution": "Open-ended line draws leading charging current, raising terminal voltage (Ferranti effect); disconnecting it lowers terminal voltage, field current unchanged.",
+  "question_hi": "एक 50 Hz तुल्यकालिक जनरेटर प्रारंभ में एक लंबी हानिरहित पारेषण लाइन से जुड़ा है जो अभिग्राही सिरे पर खुली है। क्षेत्र वोल्टता अचर रखते हुए जनरेटर को लाइन से अलग किया जाता है। स्थायी अवस्था टर्मिनल वोल्टता और क्षेत्र धारा के बारे में क्या कहा जा सकता है?",
+  "options_hi": [
+   "टर्मिनल वोल्टता का परिमाण घटता है, और क्षेत्र धारा नहीं बदलती।",
+   "टर्मिनल वोल्टता का परिमाण बढ़ता है, और क्षेत्र धारा नहीं बदलती।",
+   "टर्मिनल वोल्टता का परिमाण बढ़ता है, और क्षेत्र धारा बढ़ती है।",
+   "टर्मिनल वोल्टता नहीं बदलती, और क्षेत्र धारा घटती है।"
+  ],
+  "solution_hi": "खुली लाइन आवेशन धारा से टर्मिनल वोल्टता बढ़ाती है; अलग करने पर वह घटती है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2010,
+  "source": "GATE EE 2010 Q49 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2010/en.pdf (answer key in PDF, verified)",
+  "subject": "Signals and Systems",
+  "topic": "Causality",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The system represented by the input-output relationship y(t) = integral from -infinity to 5t of x(tau) dtau, t > 0, is",
+  "options": [
+   "Linear and causal",
+   "Linear but not causal",
+   "Causal but not linear",
+   "Neither linear nor causal"
+  ],
+  "answer": 1,
+  "solution": "Integration is linear, but upper limit 5t > t uses future input, so non-causal.",
+  "question_hi": "निवेश-निर्गत संबंध y(t) = -infinity से 5t तक x(tau) dtau का समाकल, t > 0, वाली प्रणाली है",
+  "options_hi": [
+   "रैखिक और कारणात्मक",
+   "रैखिक परंतु अकारणात्मक",
+   "कारणात्मक परंतु अरैखिक",
+   "न रैखिक न कारणात्मक"
+  ],
+  "solution_hi": "समाकलन रैखिक है, परंतु ऊपरी सीमा 5t भविष्य के निवेश का उपयोग करती है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2010,
+  "source": "GATE EE 2010 Q24 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2010/en.pdf (answer key in PDF, verified)",
+  "subject": "Electrical Machines",
+  "topic": "Induction Motor",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A balanced three-phase voltage is applied to a star-connected induction motor, phase-to-neutral voltage being V. Stator resistance, rotor resistance referred to stator, stator leakage reactance, rotor leakage reactance referred to stator, and magnetizing reactance are rs, rr, xs, xr and Xm respectively. Magnitude of starting current of the motor is given by",
+  "options": [
+   "V/sqrt((rs+rr)^2+(xs+xr)^2)",
+   "V/sqrt(rs^2+(xs+Xm)^2)",
+   "V/sqrt((rs+rr)^2+(Xm+xr)^2)",
+   "V/sqrt(rs^2+(Xm+xr)^2)"
+  ],
+  "answer": 0,
+  "solution": "At starting slip=1, approximate equivalent circuit impedance is (rs+rr)+j(xs+xr).",
+  "question_hi": "एक तारा-संयोजित प्रेरण मोटर पर संतुलित त्रि-कला वोल्टता लगाई जाती है, कला-से-उदासीन वोल्टता V है। स्टेटर प्रतिरोध, स्टेटर के संदर्भ में रोटर प्रतिरोध, स्टेटर क्षरण प्रतिघात, रोटर क्षरण प्रतिघात और चुंबकन प्रतिघात क्रमशः rs, rr, xs, xr और Xm हैं। मोटर की प्रारंभिक धारा का परिमाण है",
+  "options_hi": [
+   "V/sqrt((rs+rr)^2+(xs+xr)^2)",
+   "V/sqrt(rs^2+(xs+Xm)^2)",
+   "V/sqrt((rs+rr)^2+(Xm+xr)^2)",
+   "V/sqrt(rs^2+(Xm+xr)^2)"
+  ],
+  "solution_hi": "प्रारंभ में सर्पण 1 है; तुल्य प्रतिबाधा (rs+rr)+j(xs+xr) है।"
+ }
+]

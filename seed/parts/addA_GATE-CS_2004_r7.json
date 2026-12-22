@@ -1,0 +1,28 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2004,
+  "source": "GATE CSE 2004 gate-cse-2004 Q30 (ExamGOAL numbering, answer key in PDF), https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2004/en.pdf",
+  "subject": "Computer Networks",
+  "topic": "Asynchronous transmission",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "How many 8-bit characters can be transmitted per second over a 9600 baud serial communication link using asynchronous mode of transmission with one start bit, eight data bits, two stop bits, and one parity bit?",
+  "options": [
+   "600",
+   "800",
+   "876",
+   "1200"
+  ],
+  "answer": 1,
+  "solution": "Each character frame has 1 start + 8 data + 1 parity + 2 stop = 12 bits. At 9600 baud (bits/s), characters per second = 9600/12 = 800.",
+  "question_hi": "9600 बॉड सीरियल लिंक पर अतुल्यकालिक (asynchronous) संचरण में एक स्टार्ट बिट, आठ डेटा बिट, दो स्टॉप बिट और एक पैरिटी बिट के साथ प्रति सेकंड कितने 8-बिट अक्षर भेजे जा सकते हैं?",
+  "options_hi": [
+   "600",
+   "800",
+   "876",
+   "1200"
+  ],
+  "solution_hi": "प्रत्येक अक्षर फ्रेम में 1 स्टार्ट + 8 डेटा + 1 पैरिटी + 2 स्टॉप = 12 बिट होते हैं। 9600 बॉड पर प्रति सेकंड अक्षर = 9600/12 = 800।"
+ }
+]

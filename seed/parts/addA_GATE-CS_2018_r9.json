@@ -1,0 +1,314 @@
+[
+ {
+  "exam": "GATE-CS",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Dynamic Programming",
+  "year": 2018,
+  "type": "MCQ",
+  "question": "Five matrices F1..F5 have dimensions 2x25, 25x3, 3x16, 16x1, 1x1000. The optimal parenthesization is (F1(F2(F3F4)))F5 with cost 2173. Which matrix multiplications are explicitly computed in this optimal parenthesization?",
+  "options": [
+   "F1F2 and F3F4 only",
+   "F2F3 only",
+   "F3F4 only",
+   "F1F2 and F4F5 only"
+  ],
+  "answer": 2,
+  "difficulty": 2,
+  "solution": "In (F1(F2(F3F4)))F5 the only product of two original matrices computed directly is F3F4; all other multiplications involve intermediate results. Official answer C.",
+  "source": "GATE-CS 2018 Q31 https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-2018/H4ADXG2q90ceo3gJ",
+  "question_hi": "पाँच आव्यूह F1..F5 के आयाम 2x25, 25x3, 3x16, 16x1, 1x1000 हैं। इष्टतम parenthesization (F1(F2(F3F4)))F5 है जिसकी लागत 2173 है। इस इष्टतम parenthesization में कौन-से आव्यूह गुणन स्पष्ट रूप से किए जाते हैं?",
+  "options_hi": [
+   "केवल F1F2 और F3F4",
+   "केवल F2F3",
+   "केवल F3F4",
+   "केवल F1F2 और F4F5"
+  ],
+  "solution_hi": "(F1(F2(F3F4)))F5 में दो मूल आव्यूहों का सीधा गुणन केवल F3F4 है; अन्य गुणन मध्यवर्ती परिणामों से होते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "subject": "Computer Networks",
+  "topic": "Network Protocols",
+  "year": 2018,
+  "type": "MCQ",
+  "question": "Match the field lengths (in bits): P. UDP header port number, Q. Ethernet MAC address, R. IPv6 next header, S. TCP header sequence number. Lengths: I. 48, II. 8, III. 32, IV. 16.",
+  "options": [
+   "P-III, Q-IV, R-II, S-I",
+   "P-II, Q-I, R-IV, S-III",
+   "P-IV, Q-I, R-II, S-III",
+   "P-IV, Q-I, R-III, S-II"
+  ],
+  "answer": 2,
+  "difficulty": 1,
+  "solution": "UDP port = 16 bits, MAC address = 48 bits, IPv6 next header = 8 bits, TCP sequence number = 32 bits. Hence P-IV, Q-I, R-II, S-III.",
+  "source": "GATE-CS 2018 Q (field lengths) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-2018/aHIW2Ebq6WJe25AO; official key not available, independently verified",
+  "question_hi": "क्षेत्र लंबाइयों (बिट में) का मिलान कीजिए: P. UDP हेडर पोर्ट नंबर, Q. Ethernet MAC पता, R. IPv6 next header, S. TCP हेडर अनुक्रम नंबर। लंबाइयाँ: I. 48, II. 8, III. 32, IV. 16।",
+  "options_hi": [
+   "P-III, Q-IV, R-II, S-I",
+   "P-II, Q-I, R-IV, S-III",
+   "P-IV, Q-I, R-II, S-III",
+   "P-IV, Q-I, R-III, S-II"
+  ],
+  "solution_hi": "UDP पोर्ट = 16 बिट, MAC पता = 48 बिट, IPv6 next header = 8 बिट, TCP अनुक्रम नंबर = 32 बिट। अतः P-IV, Q-I, R-II, S-III।"
+ },
+ {
+  "exam": "GATE-CS",
+  "subject": "DBMS",
+  "topic": "Relational Algebra",
+  "year": 2018,
+  "type": "MCQ",
+  "question": "Relations r(A, B) and s(B, C); s.B is a primary key, r.B is a foreign key referencing s.B, and there are no nulls. Let Q = r join (sigma_{B<5}(s)) (natural join). Which expression is NOT equivalent to Q?",
+  "options": [
+   "sigma_{B<5}(r join s)",
+   "sigma_{B<5}(r left-outer-join s)",
+   "r left-outer-join (sigma_{B<5}(s))",
+   "sigma_{B<5}(r) left-outer-join s"
+  ],
+  "answer": 2,
+  "difficulty": 3,
+  "solution": "The left outer join in option C keeps every r tuple, padding C with null when B >= 5, whereas Q keeps only tuples with B < 5. The other expressions reduce to Q using the key/foreign-key constraints.",
+  "source": "GATE-CS 2018 Q (left outer join) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-2018/hGwezUJEG1VGrENU; official key not available, independently verified",
+  "question_hi": "संबंध r(A, B) और s(B, C); s.B प्राथमिक कुंजी है, r.B, s.B को संदर्भित करने वाली विदेशी कुंजी है, और कोई null नहीं है। Q = r join (sigma_{B<5}(s)) (natural join)। कौन-सा व्यंजक Q के समतुल्य नहीं है?",
+  "options_hi": [
+   "sigma_{B<5}(r join s)",
+   "sigma_{B<5}(r left-outer-join s)",
+   "r left-outer-join (sigma_{B<5}(s))",
+   "sigma_{B<5}(r) left-outer-join s"
+  ],
+  "solution_hi": "विकल्प C का left outer join प्रत्येक r टपल रखता है और B >= 5 पर C में null भरता है, जबकि Q केवल B < 5 वाले टपल रखता है। अन्य व्यंजक कुंजी बाधाओं से Q के बराबर हो जाते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "subject": "Discrete Mathematics",
+  "topic": "Set Theory",
+  "year": 2018,
+  "type": "MCQ",
+  "question": "Which of the following sets are countable? P: set of rational numbers. Q: set of functions from {0,1} to N. R: set of functions from N to {0,1}. S: set of finite subsets of N.",
+  "options": [
+   "Q and S only",
+   "P and S only",
+   "P and R only",
+   "P, Q and S only"
+  ],
+  "answer": 3,
+  "difficulty": 2,
+  "solution": "Rationals are countable; functions {0,1}->N are pairs of naturals, countable; finite subsets of N are countable. Functions N->{0,1} are uncountable by Cantor diagonalisation.",
+  "source": "GATE-CS 2018 Q (countable sets) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-2018/wDQzOX9sE0f7NcvI; official key not available, independently verified",
+  "question_hi": "निम्नलिखित में से कौन-से समुच्चय गणनीय (countable) हैं? P: परिमेय संख्याओं का समुच्चय। Q: {0,1} से N तक के फलनों का समुच्चय। R: N से {0,1} तक के फलनों का समुच्चय। S: N के परिमित उपसमुच्चयों का समुच्चय।",
+  "options_hi": [
+   "केवल Q और S",
+   "केवल P और S",
+   "केवल P और R",
+   "केवल P, Q और S"
+  ],
+  "solution_hi": "परिमेय संख्याएँ गणनीय हैं; {0,1}->N फलन प्राकृतिक संख्याओं के युग्म हैं, गणनीय; N के परिमित उपसमुच्चय गणनीय हैं। N->{0,1} फलन Cantor विकर्ण तर्क से अगणनीय हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "subject": "Discrete Mathematics",
+  "topic": "Mathematical Logic",
+  "year": 2018,
+  "type": "MCQ",
+  "question": "Let phi be a first-order formula of the form exists s exists t exists u forall v forall w forall x forall y psi(...), where psi is quantifier-free and there are no function symbols. If phi has a model with 7 elements, which is necessarily true?",
+  "options": [
+   "There exists a model with universe size at most 3.",
+   "There exists no model with universe size at most 3.",
+   "There exists no model with universe size greater than 7.",
+   "Every model has universe size exactly 7."
+  ],
+  "answer": 0,
+  "difficulty": 3,
+  "solution": "Only the three existential witnesses s, t, u matter: restricting the 7-element model to the elements interpreting s, t, u (at most 3 elements) still satisfies phi, since psi is quantifier-free and universal quantifiers only get easier on a smaller universe.",
+  "source": "GATE-CS 2018 Q (first order model) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-2018/wDQzOX9sE0f7NcvI; official key not available, independently verified",
+  "question_hi": "मान लीजिए phi प्रथम-क्रम सूत्र है: exists s exists t exists u forall v forall w forall x forall y psi(...), जहाँ psi परिमाणक-मुक्त है और कोई फलन चिह्न नहीं है। यदि phi का 7 अवयवों वाला मॉडल है, तो कौन-सा अनिवार्य रूप से सत्य है?",
+  "options_hi": [
+   "अधिकतम 3 आकार के ब्रह्मांड वाला मॉडल विद्यमान है।",
+   "अधिकतम 3 आकार के ब्रह्मांड वाला कोई मॉडल नहीं है।",
+   "7 से बड़े आकार के ब्रह्मांड वाला कोई मॉडल नहीं है।",
+   "प्रत्येक मॉडल के ब्रह्मांड का आकार ठीक 7 है।"
+  ],
+  "solution_hi": "केवल तीन अस्तित्वगत साक्षी s, t, u महत्वपूर्ण हैं: 7-अवयव मॉडल को s, t, u वाले अवयवों (अधिकतम 3) तक सीमित करने पर भी phi संतुष्ट रहता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "subject": "Operating Systems",
+  "topic": "Memory Management",
+  "year": 2018,
+  "type": "MCQ",
+  "question": "In a paging system, average memory access time is M if the page is in memory and D if there is a page fault. The measured average access time is X. The page fault rate is",
+  "options": [
+   "(D - M)/(X - M)",
+   "(X - M)/(D - M)",
+   "(D - X)/(D - M)",
+   "(X - M)/(D - X)"
+  ],
+  "answer": 1,
+  "difficulty": 1,
+  "solution": "If p is the fault rate, X = (1-p)M + pD, so p = (X - M)/(D - M).",
+  "source": "GATE-CS 2018 Q (page fault rate) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-2018/32TBxCrou4IJWZuD; official key not available, independently verified",
+  "question_hi": "पेजिंग प्रणाली में, पेज स्मृति में हो तो औसत स्मृति अभिगम समय M है और पेज फॉल्ट हो तो D है। मापा गया औसत अभिगम समय X है। पेज फॉल्ट दर है",
+  "options_hi": [
+   "(D - M)/(X - M)",
+   "(X - M)/(D - M)",
+   "(D - X)/(D - M)",
+   "(X - M)/(D - X)"
+  ],
+  "solution_hi": "यदि p फॉल्ट दर है तो X = (1-p)M + pD, अतः p = (X - M)/(D - M)।"
+ },
+ {
+  "exam": "GATE-CS",
+  "subject": "Operating Systems",
+  "topic": "Deadlock",
+  "year": 2018,
+  "type": "MCQ",
+  "question": "Resources E, F, G. Allocation: P0(1,0,1), P1(1,1,2), P2(1,0,3), P3(2,0,0). Maximum: P0(4,3,1), P1(2,1,4), P2(1,3,3), P3(5,4,1). Available: E=3, F=3, G=0. The state is",
+  "options": [
+   "safe",
+   "not safe, but safe with one more unit of E",
+   "not safe, but safe with one more unit of F",
+   "not safe, but safe with one more unit of G"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "Needs: P0(3,3,0), P1(1,0,2), P2(0,3,0), P3(3,4,1). With available (3,3,0), P0 can finish, then P2, then P1, then P3: safe sequence P0, P2, P1, P3.",
+  "source": "GATE-CS 2018 Q (safe state) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-2018/32TBxCrou4IJWZuD; official key not available, independently verified",
+  "question_hi": "संसाधन E, F, G। आवंटन: P0(1,0,1), P1(1,1,2), P2(1,0,3), P3(2,0,0)। अधिकतम: P0(4,3,1), P1(2,1,4), P2(1,3,3), P3(5,4,1)। उपलब्ध: E=3, F=3, G=0। यह अवस्था है",
+  "options_hi": [
+   "सुरक्षित",
+   "सुरक्षित नहीं, पर E की एक और इकाई से सुरक्षित",
+   "सुरक्षित नहीं, पर F की एक और इकाई से सुरक्षित",
+   "सुरक्षित नहीं, पर G की एक और इकाई से सुरक्षित"
+  ],
+  "solution_hi": "आवश्यकताएँ: P0(3,3,0), P1(1,0,2), P2(0,3,0), P3(3,4,1)। उपलब्ध (3,3,0) से P0, फिर P2, फिर P1, फिर P3 पूर्ण हो सकते हैं: सुरक्षित क्रम P0, P2, P1, P3।"
+ },
+ {
+  "exam": "GATE-CS",
+  "subject": "General Aptitude",
+  "topic": "Numerical Aptitude",
+  "year": 2018,
+  "type": "MCQ",
+  "question": "The next term in the sequence 2, 12, 60, 240, 720, 1440, _____, 0 is",
+  "options": [
+   "2880",
+   "1440",
+   "720",
+   "0"
+  ],
+  "answer": 1,
+  "difficulty": 2,
+  "solution": "Multiply successively by 6, 5, 4, 3, 2, then 1, then 0: 1440 x 1 = 1440, and 1440 x 0 = 0.",
+  "source": "GATE-CS 2018 GA Q (sequence) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-2018/ZUyIUqD1JNMiTmRT; official key not available, independently verified",
+  "question_hi": "अनुक्रम 2, 12, 60, 240, 720, 1440, _____, 0 में अगला पद है",
+  "options_hi": [
+   "2880",
+   "1440",
+   "720",
+   "0"
+  ],
+  "solution_hi": "क्रमशः 6, 5, 4, 3, 2, फिर 1, फिर 0 से गुणा करें: 1440 x 1 = 1440 और 1440 x 0 = 0।"
+ },
+ {
+  "exam": "GATE-CS",
+  "subject": "General Aptitude",
+  "topic": "Numerical Aptitude",
+  "year": 2018,
+  "type": "MCQ",
+  "question": "A philanthropist gives Rs. 750 to each male senior citizen and Rs. 1000 to each female senior citizen. There are 300 eligible senior citizens in total. 8/9 of the eligible men and 2/3 of the eligible women claimed the money. If the total amount claimed is the maximum possible, it is",
+  "options": [
+   "Rs. 1,50,000",
+   "Rs. 2,00,000",
+   "Rs. 1,75,000",
+   "Rs. 1,51,000"
+  ],
+  "answer": 1,
+  "difficulty": 2,
+  "solution": "Per eligible man the amount claimed contributes 750 x 8/9 = 2000/3 rupees, and per eligible woman 1000 x 2/3 = 2000/3 rupees. With 300 eligible senior citizens in total, the total claimed is 300 x 2000/3 = Rs. 2,00,000, regardless of the male-female split.",
+  "source": "GATE-CS 2018 GA Q (philanthropist) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-2018/ZUyIUqD1JNMiTmRT; official key not available, independently verified",
+  "question_hi": "एक परोपकारी प्रत्येक पुरुष वरिष्ठ नागरिक को 750 रुपये और प्रत्येक महिला वरिष्ठ नागरिक को 1000 रुपये देता है। कुल 300 पात्र वरिष्ठ नागरिक हैं। पात्र पुरुषों के 8/9 और पात्र महिलाओं के 2/3 ने राशि ली। ली गई कुल राशि अधिकतम संभव हो तो वह है",
+  "options_hi": [
+   "1,50,000 रुपये",
+   "2,00,000 रुपये",
+   "1,75,000 रुपये",
+   "1,51,000 रुपये"
+  ],
+  "solution_hi": "प्रति पात्र पुरुष ली गई राशि का योगदान 750 x 8/9 = 2000/3 रुपये है और प्रति पात्र महिला 1000 x 2/3 = 2000/3 रुपये है। कुल 300 पात्र वरिष्ठ नागरिकों पर कुल ली गई राशि 300 x 2000/3 = 2,00,000 रुपये है, पुरुष-महिला विभाजन चाहे जो हो।"
+ },
+ {
+  "exam": "GATE-CS",
+  "subject": "General Aptitude",
+  "topic": "Numerical Aptitude",
+  "year": 2018,
+  "type": "MCQ",
+  "question": "In a party, 60% of the invited guests are male and 40% are female. 80% of the invited guests attended, and all invited females attended. The ratio of males to females among the attendees is",
+  "options": [
+   "2 : 3",
+   "1 : 1",
+   "3 : 2",
+   "2 : 1"
+  ],
+  "answer": 1,
+  "difficulty": 1,
+  "solution": "Take 100 invited: 60 male, 40 female. 80 attended including all 40 females, so 40 males attended. Ratio 40:40 = 1:1.",
+  "source": "GATE-CS 2018 GA Q (party ratio) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-2018/MgkKVd4jGxZYOuET; official key not available, independently verified",
+  "question_hi": "एक पार्टी में आमंत्रित अतिथियों में 60% पुरुष और 40% महिलाएँ हैं। आमंत्रितों के 80% आए और सभी आमंत्रित महिलाएँ आईं। उपस्थितों में पुरुषों और महिलाओं का अनुपात है",
+  "options_hi": [
+   "2 : 3",
+   "1 : 1",
+   "3 : 2",
+   "2 : 1"
+  ],
+  "solution_hi": "100 आमंत्रित मानें: 60 पुरुष, 40 महिलाएँ। 80 आए जिनमें सभी 40 महिलाएँ हैं, अतः 40 पुरुष आए। अनुपात 40:40 = 1:1।"
+ },
+ {
+  "exam": "GATE-CS",
+  "subject": "General Aptitude",
+  "topic": "Numerical Aptitude",
+  "year": 2018,
+  "type": "MCQ",
+  "question": "A die has four green faces and two red faces. It is rolled seven times. The most likely combination of outcomes is",
+  "options": [
+   "three green and four red",
+   "four green and three red",
+   "five green and two red",
+   "six green and one red"
+  ],
+  "answer": 2,
+  "difficulty": 2,
+  "solution": "P(green) = 2/3. Number of greens is Binomial(7, 2/3), whose mode is floor((7+1)(2/3)) = 5. So five green and two red is most likely.",
+  "source": "GATE-CS 2018 GA Q (die) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-2018/MgkKVd4jGxZYOuET; official key not available, independently verified",
+  "question_hi": "एक पासे के चार फलक हरे और दो फलक लाल हैं। इसे सात बार फेंका जाता है। परिणामों का सबसे संभावित संयोजन है",
+  "options_hi": [
+   "तीन हरे और चार लाल",
+   "चार हरे और तीन लाल",
+   "पाँच हरे और दो लाल",
+   "छह हरे और एक लाल"
+  ],
+  "solution_hi": "P(हरा) = 2/3। हरे फलकों की संख्या Binomial(7, 2/3) है जिसका बहुलक 5 है। अतः पाँच हरे और दो लाल सबसे संभावित है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "subject": "Theory of Computation",
+  "topic": "Context Free Languages",
+  "year": 2018,
+  "type": "MCQ",
+  "question": "Consider the languages: I. {a^m b^n c^p d^q | m + p = n + q, m,n,p,q >= 0}  II. {a^m b^n c^p d^q | m = n and p = q, m,n,p,q >= 0}  III. {a^m b^n c^p d^q | m = n = p and p != q, m,n,p,q >= 0}  IV. {a^m b^n c^p d^q | mn = p + q, m,n,p,q >= 0}. Which of these languages are context-free?",
+  "options": [
+   "I and IV only",
+   "I and II only",
+   "II and III only",
+   "II and IV only"
+  ],
+  "answer": 1,
+  "difficulty": 3,
+  "solution": "I needs one signed counter (m+p)-(n+q)=0, and II is {a^m b^m}{c^p d^p}; both are CFLs. III intersected with a*b*c* gives {a^n b^n c^n}, not CFL. IV needs the product mn, not CFL.",
+  "source": "GATE-CS 2018 Q35 https://questions.examside.com/past-years/gate/question/consider-the-following-languages-rm-i-2018-marks-2-nwd8hlhqg4b2t05e.htm",
+  "question_hi": "भाषाएँ देखें: I. {a^m b^n c^p d^q | m + p = n + q}  II. {a^m b^n c^p d^q | m = n और p = q}  III. {a^m b^n c^p d^q | m = n = p और p != q}  IV. {a^m b^n c^p d^q | mn = p + q}, जहाँ m,n,p,q >= 0। इनमें से कौन-सी भाषाएँ संदर्भ-मुक्त हैं?",
+  "options_hi": [
+   "केवल I और IV",
+   "केवल I और II",
+   "केवल II और III",
+   "केवल II और IV"
+  ],
+  "solution_hi": "I को एक चिह्नित काउंटर चाहिए और II = {a^m b^m}{c^p d^p} है; दोनों CFL हैं। III से {a^n b^n c^n} मिलता है, CFL नहीं। IV में गुणनफल mn चाहिए, CFL नहीं।"
+ }
+]

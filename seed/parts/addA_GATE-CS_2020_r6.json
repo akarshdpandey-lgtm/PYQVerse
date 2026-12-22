@@ -1,0 +1,54 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2020,
+  "source": "GATE CS 2020 Q31, IIT Delhi official answer key via https://www.iaeacademy.in/study/papers/cs-2020",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Minimum spanning tree",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Let G = (V,E) be a weighted undirected graph and let T be a Minimum Spanning Tree (MST) of G maintained using adjacency lists. Suppose a new weighted edge (u,v) is added to G. The worst case time complexity of determining if T is still an MST of the resultant graph is",
+  "options": [
+   "Theta(|E| + |V|)",
+   "Theta(|E||V|)",
+   "Theta(|E| log |V|)",
+   "Theta(|V|)"
+  ],
+  "answer": 3,
+  "solution": "T remains an MST iff w(u,v) is at least the maximum edge weight on the unique u-v path in T; traversing the tree with |V|-1 edges costs Theta(|V|).",
+  "question_hi": "मान लीजिए G = (V,E) एक भारित अनिर्देशित ग्राफ़ है और T, adjacency lists से रखा गया G का Minimum Spanning Tree (MST) है। मान लीजिए G में एक नई भारित edge (u,v) जोड़ी जाती है। यह तय करने की worst case समय जटिलता कि T परिणामी ग्राफ़ का MST बना रहता है या नहीं, है",
+  "options_hi": [
+   "Theta(|E| + |V|)",
+   "Theta(|E||V|)",
+   "Theta(|E| log |V|)",
+   "Theta(|V|)"
+  ],
+  "solution_hi": "T तभी MST बना रहता है जब w(u,v), T में अद्वितीय u-v पथ की अधिकतम edge भार से कम न हो; |V|-1 edges वाले tree को traverse करने में Theta(|V|) समय लगता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2020,
+  "source": "GATE CS 2020 Q41, IIT Delhi official answer key via https://www.iaeacademy.in/study/papers/cs-2020",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Balanced BST range reporting",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a balanced binary search tree with n elements, what is the worst case time complexity of reporting all elements in range [a,b]? Assume that the number of reported elements is k.",
+  "options": [
+   "Theta(log n)",
+   "Theta(log n + k)",
+   "Theta(k log n)",
+   "Theta(n log k)"
+  ],
+  "answer": 1,
+  "solution": "Search for the range start costs Theta(log n) in a balanced BST, and reporting k elements costs Theta(k).",
+  "question_hi": "n अवयवों वाले balanced binary search tree में range [a,b] के सभी अवयवों को report करने की worst case समय जटिलता क्या है? मान लीजिए report किए गए अवयवों की संख्या k है।",
+  "options_hi": [
+   "Theta(log n)",
+   "Theta(log n + k)",
+   "Theta(k log n)",
+   "Theta(n log k)"
+  ],
+  "solution_hi": "Balanced BST में range की शुरुआत खोजने में Theta(log n) और k अवयव report करने में Theta(k) समय लगता है।"
+ }
+]

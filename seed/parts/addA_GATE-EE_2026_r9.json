@@ -1,0 +1,132 @@
+[
+  {
+    "exam": "GATE-EE",
+    "year": 2026,
+    "source": "GATE-EE 2026 Q22 — https://www.iaeacademy.in/study/electrical-machines/synchronous-machines/ee-2026-q22 (verified against official IIT Guwahati answer key via IAE; independently solved)",
+    "subject": "Electrical Machines",
+    "topic": "Synchronous generator excitation",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "A synchronous generator delivers P = 50 MW at unity power factor to an infinite bus. If the field excitation is increased, which one of the following options correctly describes its effect on the stator current, power factor, and load angle of the machine?",
+    "options": [
+      "Stator current increases, power factor becomes lagging, load angle remains the same",
+      "Stator current decreases, power factor becomes leading, load angle remains the same",
+      "Stator current increases, power factor becomes lagging, load angle decreases",
+      "Stator current increases, power factor becomes leading, load angle increases"
+    ],
+    "answer": 2,
+    "solution": "On an infinite bus, V and the real power P are fixed. Since P = (EV/Xs) sin(delta), increasing excitation raises E, so sin(delta) and hence the load angle delta must decrease. The machine becomes over-excited and supplies lagging reactive power, so the power factor becomes lagging and, with P fixed, the stator current magnitude increases.",
+    "question_hi": "एक तुल्यकालिक जनरेटर अनंत बस को इकाई शक्ति गुणांक पर P = 50 MW शक्ति देता है। यदि क्षेत्र उत्तेजन बढ़ाया जाए, तो निम्नलिखित में से कौन-सा विकल्प मशीन की स्टेटर धारा, शक्ति गुणांक और भार कोण पर इसके प्रभाव का सही वर्णन करता है?",
+    "options_hi": [
+      "स्टेटर धारा बढ़ती है, शक्ति गुणांक पश्चगामी हो जाता है, भार कोण वही रहता है",
+      "स्टेटर धारा घटती है, शक्ति गुणांक अग्रगामी हो जाता है, भार कोण वही रहता है",
+      "स्टेटर धारा बढ़ती है, शक्ति गुणांक पश्चगामी हो जाता है, भार कोण घटता है",
+      "स्टेटर धारा बढ़ती है, शक्ति गुणांक अग्रगामी हो जाता है, भार कोण बढ़ता है"
+    ],
+    "solution_hi": "अनंत बस पर V और वास्तविक शक्ति P स्थिर रहते हैं। चूँकि P = (EV/Xs) sin(delta) है, उत्तेजन बढ़ाने से E बढ़ता है, इसलिए sin(delta) और फलतः भार कोण delta घटना चाहिए। मशीन अति-उत्तेजित होकर पश्चगामी प्रतिक्रियाशील शक्ति देती है, इसलिए शक्ति गुणांक पश्चगामी हो जाता है और P स्थिर रहने पर स्टेटर धारा का परिमाण बढ़ता है।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 2026,
+    "source": "GATE-EE 2026 Q44 — https://www.iaeacademy.in/study/networks/theorems/ee-2026-q44 (verified against official IIT Guwahati answer key via IAE; independently solved)",
+    "subject": "Electric Circuits",
+    "topic": "Norton equivalent",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "The terminal voltage v_t (positive at the top terminal) and terminal current i_t (flowing into the network at the top terminal) of a linear electrical network are: v_t = 18 V, i_t = -0.5 A; v_t = 30 V, i_t = 0.5 A; v_t = 36 V, i_t = 1.0 A. The Norton equivalent has current source I_N directed toward the positive terminal in parallel with R_N. The correct choice for the parameters (I_N, R_N) is:",
+    "options": [
+      "I_N = 3.0 A, R_N = 24.0 ohm",
+      "I_N = 12.0 A, R_N = 2.0 ohm",
+      "I_N = 2.0 A, R_N = 12.0 ohm",
+      "I_N = 2.0 A, R_N = 24.0 ohm"
+    ],
+    "answer": 2,
+    "solution": "The terminal relation is v_t = V_th + i_t R_th. From the first two points, R_th = (30 - 18)/(0.5 - (-0.5)) = 12 ohm, and V_th = 30 - 0.5(12) = 24 V, which also satisfies the third point. Hence R_N = R_th = 12.0 ohm and I_N = V_th/R_N = 24/12 = 2.0 A.",
+    "question_hi": "एक रैखिक विद्युत नेटवर्क के टर्मिनल वोल्टेज v_t (ऊपरी टर्मिनल पर धनात्मक) और टर्मिनल धारा i_t (ऊपरी टर्मिनल से नेटवर्क के अंदर प्रवाहित) इस प्रकार हैं: v_t = 18 V, i_t = -0.5 A; v_t = 30 V, i_t = 0.5 A; v_t = 36 V, i_t = 1.0 A। नॉर्टन तुल्यांक में धारा स्रोत I_N धनात्मक टर्मिनल की ओर है और R_N के समांतर है। प्राचलों (I_N, R_N) का सही विकल्प है:",
+    "options_hi": [
+      "I_N = 3.0 A, R_N = 24.0 ओम",
+      "I_N = 12.0 A, R_N = 2.0 ओम",
+      "I_N = 2.0 A, R_N = 12.0 ओम",
+      "I_N = 2.0 A, R_N = 24.0 ओम"
+    ],
+    "solution_hi": "टर्मिनल संबंध v_t = V_th + i_t R_th है। पहले दो बिंदुओं से R_th = (30 - 18)/(0.5 - (-0.5)) = 12 ओम और V_th = 30 - 0.5(12) = 24 V मिलता है, जो तीसरे बिंदु को भी संतुष्ट करता है। अतः R_N = R_th = 12.0 ओम और I_N = V_th/R_N = 24/12 = 2.0 A है।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 2026,
+    "source": "GATE-EE 2026 Q47 — https://www.iaeacademy.in/study/power-electronics/inverters (verified against official IIT Guwahati answer key via IAE; independently solved)",
+    "subject": "Power Electronics",
+    "topic": "Single-phase voltage source inverter",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "Consider a single-phase voltage source inverter feeding an inductive load L. The power MOSFET switches are ideal. S1 and S2 are switched on during the first 10 microseconds, and S3 and S4 are switched on during the next 10 microseconds in a switching cycle; switches in the same leg are switched in a complementary fashion. Neglect dead time. The steady-state inductor current i_L is triangular with peak value 5 A, varying linearly between -5 A and +5 A during the conduction interval of S1. The rms value of the current through switch S1 is:",
+    "options": [
+      "2.88 A",
+      "2.04 A",
+      "3.54 A",
+      "2.50 A"
+    ],
+    "answer": 1,
+    "solution": "S1 carries the load current for 10 microseconds of each 20 microsecond cycle. Over its conduction interval the current is a symmetric linear ramp between -5 A and +5 A, whose mean-square value is 5^2/3. Averaged over the full cycle this is halved, giving I_rms = sqrt((1/2)(25/3)) = 5/sqrt(6) = 2.04 A.",
+    "question_hi": "प्रेरक भार L को आपूर्ति करने वाले एकल-चरण वोल्टेज स्रोत इन्वर्टर पर विचार करें। पावर MOSFET स्विच आदर्श हैं। एक स्विचन चक्र में S1 और S2 पहले 10 माइक्रोसेकंड के दौरान चालू रहते हैं, तथा S3 और S4 अगले 10 माइक्रोसेकंड के दौरान चालू रहते हैं; एक ही लेग के स्विच पूरक ढंग से स्विच होते हैं। डेड टाइम नगण्य मानें। स्थायी अवस्था में प्रेरक धारा i_L त्रिभुजाकार है, जिसका शिखर मान 5 A है, और S1 के चालन अंतराल में यह -5 A से +5 A के बीच रैखिक रूप से बदलती है। स्विच S1 से प्रवाहित धारा का rms मान है:",
+    "options_hi": [
+      "2.88 A",
+      "2.04 A",
+      "3.54 A",
+      "2.50 A"
+    ],
+    "solution_hi": "S1 प्रत्येक 20 माइक्रोसेकंड चक्र में 10 माइक्रोसेकंड तक भार धारा वहन करता है। इसके चालन अंतराल में धारा -5 A और +5 A के बीच सममित रैखिक रैंप है, जिसका माध्य-वर्ग मान 5^2/3 है। पूरे चक्र पर औसत लेने से यह आधा हो जाता है, इसलिए I_rms = sqrt((1/2)(25/3)) = 5/sqrt(6) = 2.04 A है।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 2026,
+    "source": "GATE-EE 2026 Q48 — https://collegedunia.com/news/e-60-gate-2026-electrical-engineering-question-paper-with-solution-pdf (verified; independently solved)",
+    "subject": "Power Electronics",
+    "topic": "Boost converter",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "Consider a boost converter with ideal semiconductor devices. In steady state, the inductor current rises linearly from 0 A to 6 A in the first 10 microseconds and then falls linearly from 6 A to 0 A in the next 10 microseconds of every switching cycle. The load resistance R is 10 ohm and the capacitance C is 500 microfarad. Neglect the ripple in the output voltage. What is the input voltage V_dc?",
+    "options": [
+      "10.0 V",
+      "15.0 V",
+      "7.5 V",
+      "12.5 V"
+    ],
+    "answer": 2,
+    "solution": "The switch is on for half the 20 microsecond cycle, so the duty ratio D = 0.5 and V_o = V_dc/(1 - D) = 2 V_dc. The average inductor (input) current is (0 + 6)/2 = 3 A. Power balance for ideal devices gives V_dc x 3 = V_o^2/R = (2 V_dc)^2/10, so V_dc = 7.5 V.",
+    "question_hi": "आदर्श अर्धचालक युक्तियों वाले बूस्ट कनवर्टर पर विचार करें। स्थायी अवस्था में, प्रत्येक स्विचन चक्र के पहले 10 माइक्रोसेकंड में प्रेरक धारा 0 A से 6 A तक रैखिक रूप से बढ़ती है और फिर अगले 10 माइक्रोसेकंड में 6 A से 0 A तक रैखिक रूप से घटती है। भार प्रतिरोध R = 10 ओम और धारिता C = 500 माइक्रोफैरड है। निर्गम वोल्टेज में रिपल नगण्य मानें। निवेश वोल्टेज V_dc क्या है?",
+    "options_hi": [
+      "10.0 V",
+      "15.0 V",
+      "7.5 V",
+      "12.5 V"
+    ],
+    "solution_hi": "स्विच 20 माइक्रोसेकंड चक्र के आधे समय तक चालू रहता है, इसलिए ड्यूटी अनुपात D = 0.5 है और V_o = V_dc/(1 - D) = 2 V_dc है। औसत प्रेरक (निवेश) धारा (0 + 6)/2 = 3 A है। आदर्श युक्तियों के लिए शक्ति संतुलन से V_dc x 3 = V_o^2/R = (2 V_dc)^2/10 मिलता है, इसलिए V_dc = 7.5 V है।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 2026,
+    "source": "GATE-EE 2026 Q51 — https://www.iaeacademy.in/study/electromagnetics/maxwell/ee-2026-q51 (verified against official IIT Guwahati answer key via IAE; independently solved)",
+    "subject": "Electromagnetics",
+    "topic": "Faraday's law and induced emf",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "An arbitrarily shaped planar conducting loop A lies in the XY plane. Two non-intersecting regions with areas a1 and a2 within the loop are subjected to magnetic fields B1 = (m/sqrt(2)) sin(omega t)(x-hat + z-hat) and B2 = -(n/sqrt(2)) cos(2 omega t + pi/4)(y-hat + z-hat), respectively. What is the expression for the induced rms voltage in loop A?",
+    "options": [
+      "sqrt((a1^2 omega^2 m^2 + 4 a2^2 omega^2 n^2)/4)",
+      "sqrt((a1^2 omega^2 m^2 + 4 a2^2 omega^2 n^2)/2)",
+      "sqrt((a1^2 omega^2 m^2 - 2 a2^2 omega^2 n^2)/2)",
+      "sqrt(a1^2 omega^2 m^2 + 2 a2^2 omega^2 n^2)"
+    ],
+    "answer": 0,
+    "solution": "Only the z-components link flux through the loop in the XY plane. The fluxes are (m a1/sqrt(2)) sin(omega t) and -(n a2/sqrt(2)) cos(2 omega t + pi/4). By Faraday's law the induced emf has sinusoidal terms at omega and 2 omega with peak values m omega a1/sqrt(2) and sqrt(2) n omega a2. Different-frequency terms add in mean square, so V_rms = sqrt((m omega a1)^2/4 + (2 n omega a2)^2/4) = sqrt((a1^2 omega^2 m^2 + 4 a2^2 omega^2 n^2)/4).",
+    "question_hi": "मनमाने आकार का समतलीय चालक लूप A, XY तल में स्थित है। लूप के अंदर क्षेत्रफल a1 और a2 वाले दो असंयुक्त क्षेत्र क्रमशः चुंबकीय क्षेत्रों B1 = (m/sqrt(2)) sin(omega t)(x-hat + z-hat) और B2 = -(n/sqrt(2)) cos(2 omega t + pi/4)(y-hat + z-hat) के अधीन हैं। लूप A में प्रेरित rms वोल्टेज का व्यंजक क्या है?",
+    "options_hi": [
+      "sqrt((a1^2 omega^2 m^2 + 4 a2^2 omega^2 n^2)/4)",
+      "sqrt((a1^2 omega^2 m^2 + 4 a2^2 omega^2 n^2)/2)",
+      "sqrt((a1^2 omega^2 m^2 - 2 a2^2 omega^2 n^2)/2)",
+      "sqrt(a1^2 omega^2 m^2 + 2 a2^2 omega^2 n^2)"
+    ],
+    "solution_hi": "XY तल में स्थित लूप से केवल z-घटक ही फ्लक्स जोड़ते हैं। फ्लक्स (m a1/sqrt(2)) sin(omega t) और -(n a2/sqrt(2)) cos(2 omega t + pi/4) हैं। फैराडे के नियम से प्रेरित emf में omega और 2 omega आवृत्तियों के ज्यावक्रीय पद होते हैं, जिनके शिखर मान क्रमशः m omega a1/sqrt(2) और sqrt(2) n omega a2 हैं। भिन्न आवृत्तियों के पद माध्य-वर्ग में जुड़ते हैं, इसलिए V_rms = sqrt((m omega a1)^2/4 + (2 n omega a2)^2/4) = sqrt((a1^2 omega^2 m^2 + 4 a2^2 omega^2 n^2)/4) है।"
+  }
+]

@@ -1,0 +1,80 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2024,
+  "source": "GATE-EC 2024 Q16 — https://www.qualifygate.com/gate-previous-years-papers/ec/2024/",
+  "subject": "Electromagnetics",
+  "topic": "Electrostatic fields",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let i-hat and j-hat be the unit vectors along the x and y axes, respectively, and let A be a positive constant. Which one of the following statements is true for the vector fields F1 = A(i-hat y + j-hat x) and F2 = A(i-hat y - j-hat x)?",
+  "options": [
+   "Both F1 and F2 are electrostatic fields.",
+   "Only F1 is an electrostatic field.",
+   "Only F2 is an electrostatic field.",
+   "Neither F1 nor F2 is an electrostatic field."
+  ],
+  "answer": 1,
+  "solution": "An electrostatic field has zero curl; curl of F1 is zero while curl of F2 is -2A in the z-direction, so only F1 qualifies.",
+  "question_hi": "i-hat और j-hat क्रमशः x और y अक्षों के अनुदिश इकाई सदिश हैं, और A एक धनात्मक नियतांक है। सदिश क्षेत्रों F1 = A(i-hat y + j-hat x) और F2 = A(i-hat y - j-hat x) के लिए निम्नलिखित में से कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "F1 और F2 दोनों विद्युतस्थैतिक क्षेत्र हैं।",
+   "केवल F1 विद्युतस्थैतिक क्षेत्र है।",
+   "केवल F2 विद्युतस्थैतिक क्षेत्र है।",
+   "न F1 और न F2 विद्युतस्थैतिक क्षेत्र है।"
+  ],
+  "solution_hi": "विद्युतस्थैतिक क्षेत्र का कर्ल शून्य होता है; F1 का कर्ल शून्य है, जबकि F2 का कर्ल z-दिशा में -2A है, अतः केवल F1 योग्य है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2024,
+  "source": "GATE-EC 2024 Q38 — https://www.qualifygate.com/gate-previous-years-papers/ec/2024/",
+  "subject": "Control Systems",
+  "topic": "Pole placement",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A satellite attitude control system has a plant with transfer function G(s) = 1/s^2 cascaded with a compensator C(s) = K(s + alpha)/(s + 4), where K and alpha are positive real constants. In order for the closed-loop system to have poles at -1 +/- j sqrt(3), the value of alpha must be",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": 1,
+  "solution": "The characteristic polynomial is s^3 + 4s^2 + Ks + K alpha; with poles -1 +/- j sqrt(3) the third pole is -2, giving (s+2)(s^2+2s+4) = s^3+4s^2+8s+8, so K = 8 and alpha = 1.",
+  "question_hi": "एक उपग्रह अभिवृत्ति नियंत्रण प्रणाली में अंतरण फलन G(s) = 1/s^2 वाला संयंत्र, प्रतिपूरक C(s) = K(s + alpha)/(s + 4) के साथ सोपानित है, जहाँ K और alpha धनात्मक वास्तविक नियतांक हैं। बंद-पाश प्रणाली के ध्रुव -1 +/- j sqrt(3) पर होने के लिए alpha का मान होना चाहिए",
+  "options_hi": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "solution_hi": "अभिलाक्षणिक बहुपद s^3 + 4s^2 + Ks + K alpha है; ध्रुवों -1 +/- j sqrt(3) के साथ तीसरा ध्रुव -2 है, जिससे (s+2)(s^2+2s+4) = s^3+4s^2+8s+8 मिलता है, अतः K = 8 और alpha = 1।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2024,
+  "source": "GATE-EC 2024 Q39 — https://www.qualifygate.com/gate-previous-years-papers/ec/2024/",
+  "subject": "Electromagnetics",
+  "topic": "Plane wave reflection",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A uniform plane wave with electric field E(x) = A_y a_y-hat exp(-j 2 pi x/3) V/m is travelling in air (relative permittivity epsilon_r = 1 and relative permeability mu_r = 1) in the +x direction (A_y is a positive constant, a_y-hat is the unit vector along the y axis). It is incident normally on an ideal electric conductor (conductivity sigma = infinity) at x = 0. The position of the first null of the total magnetic field in the air (measured from x = 0, in metres) is",
+  "options": [
+   "-3/4",
+   "-3/2",
+   "-6",
+   "-3"
+  ],
+  "answer": 0,
+  "solution": "Here k = 2pi/3, so lambda = 3 m; the magnetic field is maximum at the conductor and its first null is lambda/4 = 0.75 m away, at x = -3/4 m.",
+  "question_hi": "विद्युत क्षेत्र E(x) = A_y a_y-hat exp(-j 2 pi x/3) V/m वाली एकसमान समतल तरंग वायु (सापेक्ष विद्युतशीलता epsilon_r = 1 और सापेक्ष चुंबकशीलता mu_r = 1) में +x दिशा में चल रही है (A_y धनात्मक नियतांक है, a_y-hat y अक्ष के अनुदिश इकाई सदिश है)। यह x = 0 पर आदर्श विद्युत चालक (चालकता sigma = अनंत) पर अभिलंब आपतित है। वायु में कुल चुंबकीय क्षेत्र के पहले शून्य की स्थिति (x = 0 से मापी गई, मीटर में) है",
+  "options_hi": [
+   "-3/4",
+   "-3/2",
+   "-6",
+   "-3"
+  ],
+  "solution_hi": "यहाँ k = 2pi/3, अतः lambda = 3 m; चुंबकीय क्षेत्र चालक पर अधिकतम है और इसका पहला शून्य lambda/4 = 0.75 m दूर, x = -3/4 m पर है।"
+ }
+]

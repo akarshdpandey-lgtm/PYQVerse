@@ -1,0 +1,392 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 2011,
+  "source": "GATE EE 2011 Q6 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2011/en.pdf (answer key in PDF, verified)",
+  "subject": "Signals and Systems",
+  "topic": "Step Response",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The response h(t) of a linear time invariant system to an impulse delta(t), under initially relaxed condition, is h(t) = e^-t + e^-2t. The response of this system for a unit step input u(t) is",
+  "options": [
+   "u(t) + e^-t + e^-2t",
+   "(e^-t + e^-2t) u(t)",
+   "(1.5 - e^-t - 0.5 e^-2t) u(t)",
+   "e^-t delta(t) + e^-2t u(t)"
+  ],
+  "answer": 2,
+  "solution": "Step response is integral of h: (1-e^-t)+(0.5-0.5e^-2t) times u(t).",
+  "question_hi": "प्रारंभिक शिथिल अवस्था में एक रैखिक काल-अपरिवर्ती प्रणाली की आवेग delta(t) के प्रति अनुक्रिया h(t) = e^-t + e^-2t है। इकाई सोपान निवेश u(t) के लिए अनुक्रिया है",
+  "options_hi": [
+   "u(t) + e^-t + e^-2t",
+   "(e^-t + e^-2t) u(t)",
+   "(1.5 - e^-t - 0.5 e^-2t) u(t)",
+   "e^-t delta(t) + e^-2t u(t)"
+  ],
+  "solution_hi": "सोपान अनुक्रिया h का समाकल है: (1.5 - e^-t - 0.5 e^-2t) u(t)।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2011,
+  "source": "GATE EE 2011 Q7 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2011/en.pdf (answer key in PDF, verified)",
+  "subject": "Control Systems",
+  "topic": "Root Locus",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The open loop transfer function G(s) of a unity feedback control system is G(s) = k(s+2/3) / [s^2(s+2)]. From the root locus, it can be inferred that when k tends to positive infinity",
+  "options": [
+   "three roots with nearly equal real parts exist on the left half of the s-plane",
+   "one real root is found on the right half of the s-plane",
+   "the root loci cross the jw axis for a finite value of k, k not equal to 0",
+   "three real roots are found on the right half of the s-plane"
+  ],
+  "answer": 0,
+  "solution": "Asymptote centroid is at -2/3 with angles 90, 270 degrees approx; branches stay in left half plane for large k.",
+  "question_hi": "एक इकाई पुनर्भरण नियंत्रण प्रणाली का खुला-पाश स्थानांतरण फलन G(s) = k(s+2/3) / [s^2(s+2)] है। मूल पथ से निष्कर्ष निकलता है कि जब k धनात्मक अनंत की ओर जाता है",
+  "options_hi": [
+   "लगभग समान वास्तविक भाग वाले तीन मूल s-तल के बाएँ अर्धभाग में होते हैं",
+   "एक वास्तविक मूल s-तल के दाएँ अर्धभाग में होता है",
+   "मूल पथ k के किसी परिमित मान पर jw अक्ष को काटते हैं",
+   "तीन वास्तविक मूल s-तल के दाएँ अर्धभाग में होते हैं"
+  ],
+  "solution_hi": "अनंतस्पर्शियों का केंद्र -2/3 पर है; शाखाएँ बाएँ अर्धतल में रहती हैं।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2011,
+  "source": "GATE EE 2011 Q9 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2011/en.pdf (answer key in PDF, verified)",
+  "subject": "Control Systems",
+  "topic": "Minimum Phase",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "An open loop system represented by the transfer function G(s) = (s-1)/[(s+2)(s+3)] is",
+  "options": [
+   "Stable and of the minimum phase type",
+   "Stable and of the non-minimum phase type",
+   "Unstable and of the minimum phase type",
+   "Unstable and of non-minimum phase type"
+  ],
+  "answer": 1,
+  "solution": "Poles at -2,-3 give stability; zero at +1 in right half plane makes it non-minimum phase.",
+  "question_hi": "स्थानांतरण फलन G(s) = (s-1)/[(s+2)(s+3)] वाली खुली-पाश प्रणाली है",
+  "options_hi": [
+   "स्थायी और न्यूनतम-कला प्रकार की",
+   "स्थायी और अन्यूनतम-कला प्रकार की",
+   "अस्थायी और न्यूनतम-कला प्रकार की",
+   "अस्थायी और अन्यूनतम-कला प्रकार की"
+  ],
+  "solution_hi": "ध्रुव -2,-3 पर हैं, अतः स्थायी है; शून्य +1 पर है, अतः अन्यूनतम-कला है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2011,
+  "source": "GATE EE 2011 Q25 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2011/en.pdf (answer key in PDF, verified)",
+  "subject": "Electrical Machines",
+  "topic": "Induction Motor",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A three-phase 440 V, 6 pole, 50 Hz, squirrel cage induction motor is running at a slip of 5%. The speed of stator magnetic field with respect to rotor magnetic field and speed of rotor with respect to stator magnetic field are",
+  "options": [
+   "zero, -50 rpm",
+   "zero, 955 rpm",
+   "1000 rpm, -50 rpm",
+   "1000 rpm, 955 rpm"
+  ],
+  "answer": 0,
+  "solution": "Both fields rotate together at synchronous speed 1000 rpm; rotor runs at 950 rpm, i.e. -50 rpm relative to stator field.",
+  "question_hi": "एक त्रि-कला 440 V, 6 ध्रुव, 50 Hz, स्क्विरल-केज प्रेरण मोटर 5% सर्पण पर चल रही है। रोटर चुंबकीय क्षेत्र के सापेक्ष स्टेटर चुंबकीय क्षेत्र की गति और स्टेटर चुंबकीय क्षेत्र के सापेक्ष रोटर की गति है",
+  "options_hi": [
+   "शून्य, -50 rpm",
+   "शून्य, 955 rpm",
+   "1000 rpm, -50 rpm",
+   "1000 rpm, 955 rpm"
+  ],
+  "solution_hi": "दोनों क्षेत्र साथ घूमते हैं; रोटर 950 rpm पर है, अर्थात स्टेटर क्षेत्र के सापेक्ष -50 rpm।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2011,
+  "source": "GATE EE 2011 Q29 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2011/en.pdf (answer key in PDF, verified)",
+  "subject": "Engineering Mathematics",
+  "topic": "LU Decomposition",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The matrix [A] = [[2,1],[4,-1]] is decomposed into a product of lower triangular matrix [L] and upper triangular matrix [U]. The properly decomposed [L] and [U] matrices respectively are",
+  "options": [
+   "[[1,0],[4,-1]] and [[1,1],[0,-2]]",
+   "[[2,0],[4,-1]] and [[1,1],[0,1]]",
+   "[[1,0],[4,1]] and [[2,1],[0,-1]]",
+   "[[2,0],[4,-3]] and [[1,0.5],[0,1]]"
+  ],
+  "answer": 3,
+  "solution": "[[2,0],[4,-3]] x [[1,0.5],[0,1]] = [[2,1],[4,-1]].",
+  "question_hi": "आव्यूह [A] = [[2,1],[4,-1]] को निम्न त्रिभुजीय [L] और ऊपरी त्रिभुजीय [U] के गुणनफल में विघटित किया जाता है। सही [L] और [U] क्रमशः हैं",
+  "options_hi": [
+   "[[1,0],[4,-1]] और [[1,1],[0,-2]]",
+   "[[2,0],[4,-1]] और [[1,1],[0,1]]",
+   "[[1,0],[4,1]] और [[2,1],[0,-1]]",
+   "[[2,0],[4,-3]] और [[1,0.5],[0,1]]"
+  ],
+  "solution_hi": "[[2,0],[4,-3]] x [[1,0.5],[0,1]] = [[2,1],[4,-1]] है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2011,
+  "source": "GATE EE 2011 Q31 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2011/en.pdf (answer key in PDF, verified)",
+  "subject": "Engineering Mathematics",
+  "topic": "Calculus",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The function f(x) = 2x - x^2 + 3 has",
+  "options": [
+   "a maxima at x=1 and a minima at x=5",
+   "a maxima at x=1 and a minima at x=-5",
+   "only a maxima at x=1",
+   "only a minima at x=1"
+  ],
+  "answer": 2,
+  "solution": "f'(x)=2-2x=0 at x=1 and f''=-2, so only a maximum at x=1.",
+  "question_hi": "फलन f(x) = 2x - x^2 + 3 का है",
+  "options_hi": [
+   "x=1 पर उच्चतम और x=5 पर निम्नतम",
+   "x=1 पर उच्चतम और x=-5 पर निम्नतम",
+   "केवल x=1 पर उच्चतम",
+   "केवल x=1 पर निम्नतम"
+  ],
+  "solution_hi": "f'(x)=0 से x=1 मिलता है और f'' ऋणात्मक है, अतः केवल उच्चतम है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2011,
+  "source": "GATE EE 2011 Q32 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2011/en.pdf (answer key in PDF, verified)",
+  "subject": "Engineering Mathematics",
+  "topic": "Vectors",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The two vectors [1,1,1] and [1,a,a^2], where a = -1/2 + j sqrt(3)/2, are",
+  "options": [
+   "Orthonormal",
+   "Orthogonal",
+   "Parallel",
+   "Collinear"
+  ],
+  "answer": 1,
+  "solution": "Dot product 1+a+a^2=0 since a is a cube root of unity, so orthogonal (not unit norm).",
+  "question_hi": "दो सदिश [1,1,1] और [1,a,a^2], जहाँ a = -1/2 + j sqrt(3)/2 है, हैं",
+  "options_hi": [
+   "लंब-प्रसामान्य (orthonormal)",
+   "लंबकोणीय (orthogonal)",
+   "समांतर",
+   "संरेख"
+  ],
+  "solution_hi": "अदिश गुणनफल 1+a+a^2=0 है, अतः लंबकोणीय हैं।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2011,
+  "source": "GATE EE 2011 Q52 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2011/en.pdf (answer key in PDF, verified)",
+  "subject": "Signals and Systems",
+  "topic": "Convolution",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Given two continuous time signals x(t)=e^-t and y(t)=e^-2t which exist for t > 0, the convolution z(t) = x(t)*y(t) is",
+  "options": [
+   "e^-t - e^-2t",
+   "e^-3t",
+   "e^t",
+   "e^-t + e^-2t"
+  ],
+  "answer": 0,
+  "solution": "Convolution integral gives e^-2t(e^t - 1) = e^-t - e^-2t for t>0.",
+  "question_hi": "दो संतत-काल संकेत x(t)=e^-t और y(t)=e^-2t, जो t > 0 के लिए हैं, का संवलन z(t) = x(t)*y(t) है",
+  "options_hi": [
+   "e^-t - e^-2t",
+   "e^-3t",
+   "e^t",
+   "e^-t + e^-2t"
+  ],
+  "solution_hi": "संवलन समाकल से e^-t - e^-2t प्राप्त होता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2011,
+  "source": "GATE EE 2011 Q55 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2011/en.pdf (answer key in PDF, verified)",
+  "subject": "Signals and Systems",
+  "topic": "Laplace Transform",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Let the Laplace transform of f(t), t>0, be F1(s) and that of its delayed version f(t-tau) be F2(s). Let F1*(s) be the complex conjugate of F1(s) with s = sigma + jw. If G(s) = F2(s) F1*(s)/|F1(s)|^2, then the inverse Laplace transform of G(s) is",
+  "options": [
+   "An ideal impulse delta(t)",
+   "An ideal delayed impulse delta(t-tau)",
+   "An ideal step function u(t)",
+   "An ideal delayed step function u(t-tau)"
+  ],
+  "answer": 1,
+  "solution": "F2 = e^(-s tau) F1, so G(s)=e^(-s tau), whose inverse transform is delta(t-tau).",
+  "question_hi": "f(t), t>0, का लाप्लास रूपांतरण F1(s) और विलंबित रूप f(t-tau) का F2(s) है। यदि G(s) = F2(s) F1*(s)/|F1(s)|^2 है, तो G(s) का प्रतिलोम लाप्लास रूपांतरण है",
+  "options_hi": [
+   "एक आदर्श आवेग delta(t)",
+   "एक आदर्श विलंबित आवेग delta(t-tau)",
+   "एक आदर्श सोपान फलन u(t)",
+   "एक आदर्श विलंबित सोपान फलन u(t-tau)"
+  ],
+  "solution_hi": "F2 = e^(-s tau) F1 है, अतः G(s)=e^(-s tau) और प्रतिलोम delta(t-tau) है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2011,
+  "source": "GATE EE 2011 Q56 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2011/en.pdf (answer key in PDF, verified)",
+  "subject": "General Aptitude",
+  "topic": "English",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Choose the most appropriate word to complete the sentence: Under ethical guidelines recently adopted by the Indian Medical Association, human genes are to be manipulated only to correct diseases for which ________ treatments are unsatisfactory.",
+  "options": [
+   "Similar",
+   "Most",
+   "Uncommon",
+   "Available"
+  ],
+  "answer": 3,
+  "solution": "'Available treatments are unsatisfactory' is the only sensible completion (official key).",
+  "question_hi": "वाक्य पूर्ण करने के लिए सबसे उपयुक्त शब्द चुनें: Under ethical guidelines recently adopted by the Indian Medical Association, human genes are to be manipulated only to correct diseases for which ________ treatments are unsatisfactory.",
+  "options_hi": [
+   "Similar (समान)",
+   "Most (अधिकांश)",
+   "Uncommon (असामान्य)",
+   "Available (उपलब्ध)"
+  ],
+  "solution_hi": "'Available treatments' ही सार्थक पूर्ति है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2011,
+  "source": "GATE EE 2011 Q58 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2011/en.pdf (answer key in PDF, verified)",
+  "subject": "General Aptitude",
+  "topic": "Percentages",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "There are two candidates P and Q in an election. During the campaign, 40% of voters promised to vote for P and the rest for Q. On election day 15% of voters went back on their promise to vote for P and instead voted for Q, and 25% went back on their promise to vote for Q and instead voted for P. If P lost by 2 votes, the total number of voters was",
+  "options": [
+   "100",
+   "110",
+   "90",
+   "95"
+  ],
+  "answer": 0,
+  "solution": "P gets 0.85x40 + 0.25x60 = 49% and Q 51%; difference 2% equals 2 votes, so total is 100.",
+  "question_hi": "एक चुनाव में दो उम्मीदवार P और Q हैं। 40% मतदाताओं ने P को और शेष ने Q को मत देने का वादा किया। चुनाव के दिन P के 15% समर्थक Q की ओर और Q के 25% समर्थक P की ओर चले गए। यदि P 2 मतों से हारा, तो कुल मतदाता थे",
+  "options_hi": [
+   "100",
+   "110",
+   "90",
+   "95"
+  ],
+  "solution_hi": "P को 49% और Q को 51% मत मिलते हैं; 2% अंतर = 2 मत, अतः कुल 100 हैं।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2011,
+  "source": "GATE EE 2011 Q60 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2011/en.pdf (answer key in PDF, verified)",
+  "subject": "General Aptitude",
+  "topic": "English",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Choose the word most nearly opposite in meaning to the given word: Frequency",
+  "options": [
+   "periodicity",
+   "rarity",
+   "gradualness",
+   "persistency"
+  ],
+  "answer": 1,
+  "solution": "Frequency (often occurring) is opposite to rarity.",
+  "question_hi": "दिए गए शब्द के अर्थ के सबसे निकट विपरीत शब्द चुनें: Frequency",
+  "options_hi": [
+   "periodicity (आवर्तिता)",
+   "rarity (दुर्लभता)",
+   "gradualness (क्रमिकता)",
+   "persistency (दृढ़ता)"
+  ],
+  "solution_hi": "Frequency का विपरीत rarity (दुर्लभता) है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2011,
+  "source": "GATE EE 2011 Q61 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2011/en.pdf (answer key in PDF, verified)",
+  "subject": "General Aptitude",
+  "topic": "Series",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The sum of n terms of the series 4 + 44 + 444 + ... is",
+  "options": [
+   "(4/81)[10^(n+1) - 9n - 1]",
+   "(4/81)[10^n - 9n - 1]",
+   "(4/81)[10^(n+1) - 9n - 10]",
+   "(4/81)[10^n - 9n - 10]"
+  ],
+  "answer": 2,
+  "solution": "Sum = (4/9)[(10+10^2+...+10^n)-n] = (4/81)[10^(n+1)-9n-10].",
+  "question_hi": "श्रेणी 4 + 44 + 444 + ... के n पदों का योग है",
+  "options_hi": [
+   "(4/81)[10^(n+1) - 9n - 1]",
+   "(4/81)[10^n - 9n - 1]",
+   "(4/81)[10^(n+1) - 9n - 10]",
+   "(4/81)[10^n - 9n - 10]"
+  ],
+  "solution_hi": "योग = (4/81)[10^(n+1)-9n-10] है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2011,
+  "source": "GATE EE 2011 Q65 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2011/en.pdf (answer key in PDF, verified)",
+  "subject": "General Aptitude",
+  "topic": "Functions",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Given f(y) = |y|/y, and q is any non-zero real number, the value of |f(q) - f(-q)| is",
+  "options": [
+   "0",
+   "-1",
+   "1",
+   "2"
+  ],
+  "answer": 3,
+  "solution": "f(q) is 1 or -1 and f(-q) is its negative, so difference has magnitude 2.",
+  "question_hi": "f(y) = |y|/y दिया है और q कोई अशून्य वास्तविक संख्या है, तो |f(q) - f(-q)| का मान है",
+  "options_hi": [
+   "0",
+   "-1",
+   "1",
+   "2"
+  ],
+  "solution_hi": "f(q) और f(-q) विपरीत चिह्न के हैं, अतः अंतर का परिमाण 2 है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2011,
+  "source": "GATE EE 2011 Q45 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2011/en.pdf (answer key in PDF, verified)",
+  "subject": "Measurements",
+  "topic": "Capacitor Loss",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A lossy capacitor Cx rated 5 kV, 50 Hz is represented by ideal capacitor Cp in parallel with resistor Rp. Cp = 0.102 microF and Rp = 1.25 Mohm. Power loss and tan(delta) at rated voltage respectively are",
+  "options": [
+   "10 W and 0.0002",
+   "10 W and 0.0025",
+   "20 W and 0.025",
+   "20 W and 0.04"
+  ],
+  "answer": 2,
+  "solution": "Loss = V^2/Rp = 20 W; tan(delta)=1/(w Cp Rp)=0.025 approx.",
+  "question_hi": "5 kV, 50 Hz रेटिंग वाला हानियुक्त संधारित्र Cx आदर्श संधारित्र Cp और प्रतिरोधक Rp के समांतर संयोजन से दर्शाया गया है। Cp = 0.102 microF और Rp = 1.25 Mohm है। रेटेड वोल्टता पर शक्ति हानि और tan(delta) क्रमशः हैं",
+  "options_hi": [
+   "10 W और 0.0002",
+   "10 W और 0.0025",
+   "20 W और 0.025",
+   "20 W और 0.04"
+  ],
+  "solution_hi": "हानि = V^2/Rp = 20 W और tan(delta)=0.025 लगभग है।"
+ }
+]

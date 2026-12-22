@@ -1,0 +1,106 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 2016,
+  "source": "GATE-EE 2016 Set 1 Q20 — https://www.cmb-space.com/gate-ee/2016 (solved-paper key (Trishna/Pearson via CMB, not official key), independently solved)",
+  "subject": "Digital Circuits",
+  "topic": "ADC",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A temperature in the range of -40 degrees C to 55 degrees C is to be measured with a resolution of 0.1 degree C. The minimum number of ADC bits required to get a matching dynamic range of the temperature sensor is",
+  "options": [
+   "8",
+   "10",
+   "12",
+   "14"
+  ],
+  "answer": 1,
+  "solution": "The span is 95 degrees C, requiring 95/0.1 = 950 levels. Since 2^9 = 512 < 950 <= 1024 = 2^10, a minimum of 10 bits is required.",
+  "question_hi": "-40 अंश C से 55 अंश C परास का ताप 0.1 अंश C विभेदन से मापना है। ताप संवेदक की गतिक परास से मेल के लिए आवश्यक ADC बिटों की न्यूनतम संख्या है",
+  "options_hi": [
+   "8",
+   "10",
+   "12",
+   "14"
+  ],
+  "solution_hi": "विस्तार 95 अंश C है, जिसके लिए 95/0.1 = 950 स्तर चाहिए। चूँकि 2^9 = 512 < 950 <= 1024 = 2^10, न्यूनतम 10 बिट आवश्यक हैं।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2016,
+  "source": "GATE-EE 2016 Set 1 Q25 — https://www.cmb-space.com/gate-ee/2016 (solved-paper key (Trishna/Pearson via CMB, not official key), independently solved)",
+  "subject": "Electric Circuits",
+  "topic": "Network Elements",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "RA and RB are the input resistances of two infinite ladder circuits. Circuit A is an infinite ladder whose each section consists of a 2 ohm resistor in series followed by a 1 ohm resistor in shunt. Circuit B consists of a 1 ohm resistor in shunt directly across the input of a ladder identical to circuit A. Which one of the following statements is TRUE?",
+  "options": [
+   "RA = RB",
+   "RA = RB = 0",
+   "RA < RB",
+   "RB = RA/(1 + RA)"
+  ],
+  "answer": 3,
+  "solution": "Circuit B is a 1 ohm resistor in parallel with RA, so RB = 1 x RA/(1 + RA) = RA/(1 + RA).",
+  "question_hi": "RA और RB दो अनंत सीढ़ी परिपथों के इनपुट प्रतिरोध हैं। परिपथ A अनंत सीढ़ी है जिसका प्रत्येक खंड श्रेणी में 2 ohm प्रतिरोध और उसके बाद शंट में 1 ohm प्रतिरोध से बना है। परिपथ B में परिपथ A जैसी सीढ़ी के इनपुट पर सीधे शंट में 1 ohm प्रतिरोध है। निम्नलिखित में से कौन-सा कथन सत्य है",
+  "options_hi": [
+   "RA = RB",
+   "RA = RB = 0",
+   "RA < RB",
+   "RB = RA/(1 + RA)"
+  ],
+  "solution_hi": "परिपथ B, RA के समानांतर 1 ohm प्रतिरोध है, अतः RB = 1 x RA/(1 + RA) = RA/(1 + RA)।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2016,
+  "source": "GATE-EE 2016 Set 1 Q35 — https://www.cmb-space.com/gate-ee/2016 (solved-paper key (Trishna/Pearson via CMB, not official key), independently solved)",
+  "subject": "Electrical Machines",
+  "topic": "Transformers",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An ideal transformer has turns ratio n:1 from port 1 to port 2. An inductive load of inductance L is connected at port 2. The equivalent inductance seen at port 1 is",
+  "options": [
+   "nL",
+   "n^2 L",
+   "n/L",
+   "n^2/L"
+  ],
+  "answer": 1,
+  "solution": "Impedance referred across an ideal transformer scales with the square of the turns ratio, so L referred to port 1 is n^2 L.",
+  "question_hi": "एक आदर्श ट्रांसफॉर्मर का पोर्ट 1 से पोर्ट 2 तक फेरा अनुपात n:1 है। पोर्ट 2 पर प्रेरकत्व L का प्रेरणिक भार जुड़ा है। पोर्ट 1 पर देखा गया तुल्य प्रेरकत्व है",
+  "options_hi": [
+   "nL",
+   "n^2 L",
+   "n/L",
+   "n^2/L"
+  ],
+  "solution_hi": "आदर्श ट्रांसफॉर्मर के पार संदर्भित प्रतिबाधा फेरा अनुपात के वर्ग से बदलती है, अतः पोर्ट 1 पर संदर्भित L, n^2 L है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2016,
+  "source": "GATE-EE 2016 Set 1 Q48 — https://www.cmb-space.com/gate-ee/2016 (solved-paper key (Trishna/Pearson via CMB, not official key), independently solved)",
+  "subject": "Electromagnetics",
+  "topic": "Electrostatics",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Charges q and -2q are located at (0, 0) and (6, 0) respectively. The curve of zero potential (equipotential curve for zero potential) in the x-y plane is",
+  "options": [
+   "x = -2",
+   "y = 2",
+   "x^2 + y^2 = 2",
+   "(x + 2)^2 + y^2 = 16"
+  ],
+  "answer": 3,
+  "solution": "Zero potential requires distance from -2q to be twice the distance from q: (x-6)^2 + y^2 = 4(x^2 + y^2), which simplifies to (x+2)^2 + y^2 = 16.",
+  "question_hi": "आवेश q और -2q क्रमशः (0, 0) और (6, 0) पर स्थित हैं। x-y तल में शून्य विभव का वक्र (शून्य विभव के लिए समविभव वक्र) है",
+  "options_hi": [
+   "x = -2",
+   "y = 2",
+   "x^2 + y^2 = 2",
+   "(x + 2)^2 + y^2 = 16"
+  ],
+  "solution_hi": "शून्य विभव के लिए -2q से दूरी q से दूरी की दोगुनी होनी चाहिए: (x-6)^2 + y^2 = 4(x^2 + y^2), जो सरल होकर (x+2)^2 + y^2 = 16 बनता है।"
+ }
+]

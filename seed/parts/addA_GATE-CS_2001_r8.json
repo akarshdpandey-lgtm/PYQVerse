@@ -1,0 +1,106 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2001,
+  "source": "GATE-CS 2001 Q1.5 — https://gateforum.com/wp-content/uploads/2013/01/CS-2001.pdf",
+  "subject": "Theory of Computation",
+  "topic": "Context-Free Languages",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following statements is true? (a) If a language is context free it can always be accepted by a deterministic push-down automaton (b) The union of two context free languages is context free (c) The intersection of two context free languages is context free (d) The complement of a context free language is context free",
+  "options": [
+   "If a language is context free it can always be accepted by a deterministic push-down automaton",
+   "The union of two context free languages is context free",
+   "The intersection of two context free languages is context free",
+   "The complement of a context free language is context free"
+  ],
+  "answer": 1,
+  "solution": "Context-free languages are closed under union (new start symbol choosing either grammar), but not under intersection or complement, and some need nondeterministic PDAs.",
+  "question_hi": "निम्नलिखित में से कौन-सा कथन सत्य है? (a) यदि कोई भाषा context free है तो उसे सदा deterministic push-down automaton द्वारा स्वीकार किया जा सकता है (b) दो context free भाषाओं का union context free होता है (c) दो context free भाषाओं का intersection context free होता है (d) context free भाषा का complement context free होता है",
+  "options_hi": [
+   "यदि कोई भाषा context free है तो उसे सदा deterministic push-down automaton द्वारा स्वीकार किया जा सकता है",
+   "दो context free भाषाओं का union context free होता है",
+   "दो context free भाषाओं का intersection context free होता है",
+   "context free भाषा का complement context free होता है"
+  ],
+  "solution_hi": "Context-free भाषाएँ union के अंतर्गत बंद हैं (नया start symbol किसी भी grammar को चुनता है), परंतु intersection या complement के अंतर्गत नहीं, और कुछ को nondeterministic PDA चाहिए।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2001,
+  "source": "GATE-CS 2001 Q1.8 — https://gateforum.com/wp-content/uploads/2013/01/CS-2001.pdf",
+  "subject": "Operating Systems",
+  "topic": "Virtual Memory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following statements is false? (a) Virtual memory implements the translation of a program’s address space into physical memory address space (b) Virtual memory allows each program to exceed the size of the primary memory (c) Virtual memory increases the degree of multiprogramming (d) Virtual memory reduces the context switching overhead",
+  "options": [
+   "Virtual memory implements the translation of a program’s address space into physical memory address space",
+   "Virtual memory allows each program to exceed the size of the primary memory",
+   "Virtual memory increases the degree of multiprogramming",
+   "Virtual memory reduces the context switching overhead"
+  ],
+  "answer": 3,
+  "solution": "Virtual memory adds address-space switching work such as page-table and TLB handling, so it increases rather than reduces context-switch overhead. The other statements are true.",
+  "question_hi": "निम्नलिखित में से कौन-सा कथन असत्य है? (a) Virtual memory प्रोग्राम के address space का physical memory address space में अनुवाद लागू करती है (b) Virtual memory प्रत्येक प्रोग्राम को primary memory के आकार से बड़ा होने देती है (c) Virtual memory multiprogramming की degree बढ़ाती है (d) Virtual memory context switching overhead घटाती है",
+  "options_hi": [
+   "Virtual memory प्रोग्राम के address space का physical memory address space में अनुवाद लागू करती है",
+   "Virtual memory प्रत्येक प्रोग्राम को primary memory के आकार से बड़ा होने देती है",
+   "Virtual memory multiprogramming की degree बढ़ाती है",
+   "Virtual memory context switching overhead घटाती है"
+  ],
+  "solution_hi": "Virtual memory page-table और TLB handling जैसा address-space switching कार्य जोड़ती है, इसलिए context-switch overhead घटाने के बजाय बढ़ाती है। अन्य कथन सत्य हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2001,
+  "source": "GATE-CS 2001 Q1.9 — https://gateforum.com/wp-content/uploads/2013/01/CS-2001.pdf",
+  "subject": "Computer Organization",
+  "topic": "8085 Interfacing",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A low memory can be connected to 8085 by using",
+  "options": [
+   "INTER",
+   "RESET IN",
+   "HOLD",
+   "READY"
+  ],
+  "answer": 3,
+  "solution": "The READY input inserts wait states, allowing a slow memory to complete its access before the 8085 proceeds. Note: the paper prints “low memory”, meaning slow memory.",
+  "question_hi": "एक धीमी memory को 8085 से किसके द्वारा जोड़ा जा सकता है",
+  "options_hi": [
+   "INTER",
+   "RESET IN",
+   "HOLD",
+   "READY"
+  ],
+  "solution_hi": "READY input wait states डालता है, जिससे धीमी memory 8085 के आगे बढ़ने से पहले अपना access पूरा कर लेती है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2001,
+  "source": "GATE-CS 2001 Q1.18 — https://gateforum.com/wp-content/uploads/2013/01/CS-2001.pdf",
+  "subject": "Compiler Design",
+  "topic": "Parsing",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following statements is false? (a) An unambiguous grammar has same leftmost and rightmost derivation (b) An LL(1) parser is a top-down parser (c) LALR is more powerful than SLR (d) An ambiguous grammar can never be LR(k) for any k",
+  "options": [
+   "An unambiguous grammar has same leftmost and rightmost derivation",
+   "An LL(1) parser is a top-down parser",
+   "LALR is more powerful than SLR",
+   "An ambiguous grammar can never be LR(k) for any k"
+  ],
+  "answer": 0,
+  "solution": "An unambiguous grammar has a unique parse tree, but its leftmost and rightmost derivations are generally different sequences of steps. The other statements are true.",
+  "question_hi": "निम्नलिखित में से कौन-सा कथन असत्य है? (a) Unambiguous grammar के leftmost और rightmost derivation समान होते हैं (b) LL(1) parser एक top-down parser है (c) LALR, SLR से अधिक शक्तिशाली है (d) Ambiguous grammar किसी भी k के लिए LR(k) कभी नहीं हो सकती",
+  "options_hi": [
+   "Unambiguous grammar के leftmost और rightmost derivation समान होते हैं",
+   "LL(1) parser एक top-down parser है",
+   "LALR, SLR से अधिक शक्तिशाली है",
+   "Ambiguous grammar किसी भी k के लिए LR(k) कभी नहीं हो सकती"
+  ],
+  "solution_hi": "Unambiguous grammar का parse tree अद्वितीय होता है, परंतु उसके leftmost और rightmost derivations सामान्यतः चरणों के भिन्न क्रम होते हैं। अन्य कथन सत्य हैं।"
+ }
+]

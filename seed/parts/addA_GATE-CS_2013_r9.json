@@ -1,0 +1,54 @@
+[
+ {
+  "exam": "GATE-CS",
+  "subject": "Engineering Mathematics",
+  "topic": "Numerical Methods",
+  "year": 2013,
+  "type": "MCQ",
+  "question": "Function f is known at x = 0, 0.3, 0.6, 0.9, 1.2, 1.5, 1.8, 2.1, 2.4, 2.7, 3.0 with f(x) = 0, 0.09, 0.36, 0.81, 1.44, 2.25, 3.24, 4.41, 5.76, 7.29, 9.00. The value of the integral of f(x) from 0 to 3 computed using the trapezoidal rule is",
+  "options": [
+   "8.983",
+   "9.003",
+   "9.017",
+   "9.045"
+  ],
+  "answer": 3,
+  "difficulty": 2,
+  "solution": "h = 0.3. Integral ≈ (h/2)[f0 + fn + 2(sum of interior values)] = 0.15 x [9 + 2 x 25.65] = 0.15 x 60.3 = 9.045.",
+  "source": "GATE-CS 2013 Q23 https://questions.examside.com/past-years/gate/question/function-f-is-known-at-the-following-points-the-value-of-int-gate-cse-2013-marks-1-r3pv6wchogtmc4kq.htm; official key not available, independently verified",
+  "question_hi": "फलन f, x = 0, 0.3, 0.6, 0.9, 1.2, 1.5, 1.8, 2.1, 2.4, 2.7, 3.0 पर ज्ञात है, f(x) = 0, 0.09, 0.36, 0.81, 1.44, 2.25, 3.24, 4.41, 5.76, 7.29, 9.00। trapezoidal नियम से 0 से 3 तक f(x) के समाकल का मान है",
+  "options_hi": [
+   "8.983",
+   "9.003",
+   "9.017",
+   "9.045"
+  ],
+  "solution_hi": "h = 0.3। समाकल ≈ (h/2)[f0 + fn + 2(आंतरिक मानों का योग)] = 0.15 x [9 + 2 x 25.65] = 9.045।"
+ },
+ {
+  "exam": "GATE-CS",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability",
+  "year": 2013,
+  "type": "MCQ",
+  "question": "Suppose p is the number of cars per minute passing through a road junction between 5 PM and 6 PM, and p has a Poisson distribution with mean 3. The probability of observing fewer than 3 cars during any given minute in this interval is",
+  "options": [
+   "8/(2e^3)",
+   "9/(2e^3)",
+   "17/(2e^3)",
+   "26/(2e^3)"
+  ],
+  "answer": 2,
+  "difficulty": 1,
+  "solution": "P(p < 3) = e^-3 (1 + 3 + 9/2) = 17/(2e^3). Official answer C.",
+  "source": "GATE-CS 2013 Q2 https://questions.examside.com/past-years/gate/question/suppose-p-is-the-number-of-cars-per-minute-passing-through-a-gate-cse-2013-marks-1-vawa2ufil2vsegmj.htm",
+  "question_hi": "मान लीजिए p शाम 5 से 6 बजे के बीच किसी सड़क चौराहे से प्रति मिनट गुजरने वाली कारों की संख्या है, और p का Poisson बंटन माध्य 3 के साथ है। इस अंतराल के किसी दिए गए मिनट में 3 से कम कारें देखने की प्रायिकता है",
+  "options_hi": [
+   "8/(2e^3)",
+   "9/(2e^3)",
+   "17/(2e^3)",
+   "26/(2e^3)"
+  ],
+  "solution_hi": "P(p < 3) = e^-3 (1 + 3 + 9/2) = 17/(2e^3)।"
+ }
+]

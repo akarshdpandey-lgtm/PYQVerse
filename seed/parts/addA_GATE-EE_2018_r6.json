@@ -1,0 +1,210 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 2018,
+  "source": "GATE EE 2018 Q9 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2018/en.pdf (answer key in PDF, verified); official key cross-checked at https://www.iaeacademy.in/study/papers/ee-2018",
+  "subject": "Digital Circuits",
+  "topic": "Boolean Algebra",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Digital input signals A, B, C with A as MSB and C as LSB realize Boolean function F = m0+m2+m3+m5+m7, where mi denotes the ith minterm. In addition, F has a don't care for m1. The simplified expression for F is",
+  "options": [
+   "A'C' + B'C + AC",
+   "A' + C",
+   "C' + A",
+   "A'C + BC + AC'"
+  ],
+  "answer": 1,
+  "solution": "K-map grouping with don't care m1 gives F = A' + C.",
+  "question_hi": "A को MSB और C को LSB मानकर डिजिटल निवेश A, B, C बूलियन फलन F = m0+m2+m3+m5+m7 बनाते हैं, जहाँ mi iवाँ न्यूनतम पद है। F के लिए m1 डोंट-केयर है। F का सरलीकृत व्यंजक है",
+  "options_hi": [
+   "A'C' + B'C + AC",
+   "A' + C",
+   "C' + A",
+   "A'C + BC + AC'"
+  ],
+  "solution_hi": "K-मैप समूहन से F = A' + C प्राप्त होता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2018,
+  "source": "GATE EE 2018 Q26 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2018/en.pdf (answer key in PDF, verified); official key cross-checked at https://www.iaeacademy.in/study/papers/ee-2018",
+  "subject": "Electromagnetics",
+  "topic": "Electrostatics",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A positive charge of 1 nC is placed at (0,0,0.2), all dimensions in metres. The x-y plane is a conducting ground plane. Take epsilon0 = 8.85x10^-12 F/m. The z-component of the E field at (0,0,0.1) is closest to",
+  "options": [
+   "899.18 V/m",
+   "-899.18 V/m",
+   "999.09 V/m",
+   "-999.09 V/m"
+  ],
+  "answer": 3,
+  "solution": "Image charge -1 nC at (0,0,-0.2); fields of both charges at z=0.1 add in -z direction, about -999 V/m.",
+  "question_hi": "1 nC का धनात्मक आवेश (0,0,0.2) पर रखा है, सभी विमाएँ मीटर में हैं। x-y तल चालक भू-तल है। epsilon0 = 8.85x10^-12 F/m लें। (0,0,0.1) पर E क्षेत्र का z-घटक निकटतम है",
+  "options_hi": [
+   "899.18 V/m",
+   "-899.18 V/m",
+   "999.09 V/m",
+   "-999.09 V/m"
+  ],
+  "solution_hi": "प्रतिबिंब आवेश -1 nC है; दोनों क्षेत्रों का योग लगभग -999 V/m है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2018,
+  "source": "GATE EE 2018 Q29 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2018/en.pdf (answer key in PDF, verified); official key cross-checked at https://www.iaeacademy.in/study/papers/ee-2018",
+  "subject": "Engineering Mathematics",
+  "topic": "Vector Calculus",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The directional derivative of Phi(x,y,z) = xy^2 + yz^2 + zx^2 at point (2,-1,1) in the direction of vector p = i + 2j + 2k is",
+  "options": [
+   "1",
+   "0.95",
+   "0.93",
+   "0.9"
+  ],
+  "answer": 0,
+  "solution": "Gradient at the point dotted with unit vector (1,2,2)/3 equals 1.",
+  "question_hi": "Phi(x,y,z) = xy^2 + yz^2 + zx^2 का बिंदु (2,-1,1) पर सदिश p = i + 2j + 2k की दिशा में दिशात्मक अवकलज है",
+  "options_hi": [
+   "1",
+   "0.95",
+   "0.93",
+   "0.9"
+  ],
+  "solution_hi": "प्रवणता और इकाई सदिश का अदिश गुणनफल 1 है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2018,
+  "source": "GATE EE 2018 Q30 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2018/en.pdf (answer key in PDF, verified); official key cross-checked at https://www.iaeacademy.in/study/papers/ee-2018",
+  "subject": "Engineering Mathematics",
+  "topic": "Complex Variables",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The value of the contour integral of (z+1)/(z^2-4) dz in counter-clockwise direction around a circle C of radius 1 with center at z = -2 is",
+  "options": [
+   "pi i/2",
+   "2 pi i",
+   "-pi i/2",
+   "-2 pi i"
+  ],
+  "answer": 0,
+  "solution": "Only pole z=-2 is inside; residue = (-1)/(-4)=1/4, integral = 2 pi i x 1/4 = pi i/2.",
+  "question_hi": "z = -2 केंद्र और त्रिज्या 1 वाले वृत्त C के परितः वामावर्त दिशा में (z+1)/(z^2-4) dz के परिसीमा समाकल का मान है",
+  "options_hi": [
+   "pi i/2",
+   "2 pi i",
+   "-pi i/2",
+   "-2 pi i"
+  ],
+  "solution_hi": "केवल ध्रुव z=-2 अंदर है; अवशेष 1/4 है, अतः समाकल pi i/2 है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2018,
+  "source": "GATE EE 2018 Q33 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2018/en.pdf (answer key in PDF, verified); official key cross-checked at https://www.iaeacademy.in/study/papers/ee-2018",
+  "subject": "Control Systems",
+  "topic": "State Space",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider dx1/dt = x2 - x1 and dx2/dt = x1 - x2, with initial conditions x1(0) < x2(0) < infinity. Let x1f = lim(t->infinity) x1(t) and x2f = lim(t->infinity) x2(t). Which one is true?",
+  "options": [
+   "x1f < x2f",
+   "x1f > x2f",
+   "x1f = x2f",
+   "x1f = x2f = infinity"
+  ],
+  "answer": 2,
+  "solution": "Sum x1+x2 is constant and difference decays exponentially, so both converge to the same finite limit.",
+  "question_hi": "dx1/dt = x2 - x1 और dx2/dt = x1 - x2 पर विचार करें, प्रारंभिक शर्त x1(0) < x2(0) < अनंत है। x1f और x2f क्रमशः t->अनंत पर x1(t) और x2(t) की सीमाएँ हैं। कौन-सा सत्य है?",
+  "options_hi": [
+   "x1f < x2f",
+   "x1f > x2f",
+   "x1f = x2f",
+   "x1f = x2f = अनंत"
+  ],
+  "solution_hi": "x1+x2 अचर है और अंतर चरघातांकी रूप से घटता है, अतः दोनों समान सीमा पर पहुँचते हैं।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2018,
+  "source": "GATE EE 2018 Q34 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2018/en.pdf (answer key in PDF, verified); official key cross-checked at https://www.iaeacademy.in/study/papers/ee-2018",
+  "subject": "Engineering Mathematics",
+  "topic": "Complex Variables",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If C is the circle |z| = 4 and f(z) = z^2 / (z^2 - 3z + 2)^2, then the contour integral of f(z) dz around C is",
+  "options": [
+   "1",
+   "0",
+   "-1",
+   "-2"
+  ],
+  "answer": 1,
+  "solution": "Sum of all residues including at infinity is zero and both poles are inside, giving integral 0 (official key).",
+  "question_hi": "यदि C वृत्त |z| = 4 है और f(z) = z^2 / (z^2 - 3z + 2)^2 है, तो C के परितः f(z) dz का परिसीमा समाकल है",
+  "options_hi": [
+   "1",
+   "0",
+   "-1",
+   "-2"
+  ],
+  "solution_hi": "आधिकारिक उत्तर कुंजी के अनुसार समाकल का मान 0 है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2018,
+  "source": "GATE EE 2018 Q51 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2018/en.pdf (answer key in PDF, verified); official key cross-checked at https://www.iaeacademy.in/study/papers/ee-2018",
+  "subject": "Power Systems",
+  "topic": "Load Flow",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The per-unit power output of a salient-pole generator connected to an infinite bus is P = 1.4 sin(delta) + 0.15 sin(2 delta), delta being load angle. Newton-Raphson method is used to find delta for P = 0.8 pu. If initial guess is 30 degrees, its value in degrees at the end of first iteration is",
+  "options": [
+   "15 degrees",
+   "28.48 degrees",
+   "31.20 degrees",
+   "28.74 degrees"
+  ],
+  "answer": 3,
+  "solution": "One Newton step from 30 degrees gives delta = 28.74 degrees.",
+  "question_hi": "अनंत बस से जुड़े उभरे-ध्रुव जनरेटर का प्रति-इकाई शक्ति निर्गत P = 1.4 sin(delta) + 0.15 sin(2 delta) है, जहाँ delta भार कोण है। P = 0.8 pu के लिए न्यूटन-रैफसन विधि में प्रारंभिक अनुमान 30 अंश हो, तो प्रथम पुनरावृत्ति के अंत में delta अंशों में है",
+  "options_hi": [
+   "15 अंश",
+   "28.48 अंश",
+   "31.20 अंश",
+   "28.74 अंश"
+  ],
+  "solution_hi": "30 अंश से एक न्यूटन चरण देने पर delta = 28.74 अंश मिलता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2018,
+  "source": "GATE EE 2018 Q54 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2018/en.pdf (answer key in PDF, verified); official key cross-checked at https://www.iaeacademy.in/study/papers/ee-2018",
+  "subject": "Signals and Systems",
+  "topic": "Signal Energy",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The signal energy of the continuous-time signal x(t) = [(t-1)u(t-1)] - [(t-2)u(t-2)] - [(t-3)u(t-3)] + [(t-4)u(t-4)] is",
+  "options": [
+   "11/3",
+   "7/3",
+   "1/3",
+   "5/3"
+  ],
+  "answer": 3,
+  "solution": "x(t) is a trapezoidal pulse; integrating x(t)^2 gives 5/3.",
+  "question_hi": "संतत-काल संकेत x(t) = [(t-1)u(t-1)] - [(t-2)u(t-2)] - [(t-3)u(t-3)] + [(t-4)u(t-4)] की संकेत ऊर्जा है",
+  "options_hi": [
+   "11/3",
+   "7/3",
+   "1/3",
+   "5/3"
+  ],
+  "solution_hi": "x(t) समलंबाकार स्पंद है; x(t)^2 का समाकल 5/3 है।"
+ }
+]

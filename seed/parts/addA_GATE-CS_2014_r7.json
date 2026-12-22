@@ -1,0 +1,158 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2014,
+  "source": "GATE CSE 2014 gate-cse-2014-set-2 Q56 (ExamGOAL numbering, answer key in PDF), https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2014-set-2/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "English comprehension",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Choose the most appropriate phrase from the options given below to complete the following sentence. India is a post-colonial country because",
+  "options": [
+   "it was a former British colony",
+   "Indian Information Technology professionals have colonized the world",
+   "India does not follow any colonial practices",
+   "India has helped other countries gain freedom"
+  ],
+  "answer": 0,
+  "solution": "Post-colonial means formerly under colonial rule; India was a British colony.",
+  "question_hi": "नीचे दिए विकल्पों में से सबसे उपयुक्त वाक्यांश चुनकर वाक्य पूरा कीजिए। भारत एक उत्तर-औपनिवेशिक देश है क्योंकि",
+  "options_hi": [
+   "it was a former British colony",
+   "Indian Information Technology professionals have colonized the world",
+   "India does not follow any colonial practices",
+   "India has helped other countries gain freedom"
+  ],
+  "solution_hi": "उत्तर-औपनिवेशिक का अर्थ है पहले औपनिवेशिक शासन में रहा; भारत ब्रिटिश उपनिवेश था।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2014,
+  "source": "GATE CSE 2014 gate-cse-2014-set-2 Q65 (ExamGOAL numbering, answer key in PDF), https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2014-set-2/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Clock angles",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "At what time between 6 a.m. and 7 a.m. will the minute hand and hour hand of a clock make an angle closest to 60°?",
+  "options": [
+   "6:22 a.m.",
+   "6:27 a.m.",
+   "6:38 a.m.",
+   "6:45 a.m."
+  ],
+  "answer": 0,
+  "solution": "At 6:22 the angle is |180 - 5.5×22| = 59°, closest to 60° among the options (6:27 gives 31.5°, 6:38 gives 29°, 6:45 gives 67.5°).",
+  "question_hi": "सुबह 6 और 7 बजे के बीच किस समय घड़ी की मिनट और घंटे की सुई के बीच का कोण 60° के सबसे निकट होगा?",
+  "options_hi": [
+   "6:22 a.m.",
+   "6:27 a.m.",
+   "6:38 a.m.",
+   "6:45 a.m."
+  ],
+  "solution_hi": "6:22 पर कोण |180 - 5.5×22| = 59° है, जो विकल्पों में 60° के सबसे निकट है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2014,
+  "source": "GATE CSE 2014 gate-cse-2014-set-3 Q4 (ExamGOAL numbering, answer key in PDF), https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2014-set-3/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Quicksort worst case",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "You have an array of n elements. Suppose you implement quicksort by always choosing the central element of the array as the pivot. Then the tightest upper bound for the worst case performance is",
+  "options": [
+   "O(n^2)",
+   "O(n log n)",
+   "Θ(n log n)",
+   "O(n^3)"
+  ],
+  "answer": 0,
+  "solution": "Central position is not the median value: an adversarial input can make the central element always the smallest/largest remaining, giving T(n)=T(n-1)+O(n), i.e. O(n^2).",
+  "question_hi": "आपके पास n अवयवों की एक सरणी है। क्विकसॉर्ट में सदैव सरणी के केंद्रीय अवयव को पिवट चुनने पर, सबसे खराब स्थिति के प्रदर्शन की सबसे कसी ऊपरी सीमा है",
+  "options_hi": [
+   "O(n^2)",
+   "O(n log n)",
+   "Θ(n log n)",
+   "O(n^3)"
+  ],
+  "solution_hi": "केंद्रीय स्थान माध्यिका (median) मान नहीं है: प्रतिकूल इनपुट में केंद्रीय अवयव सदैव सबसे छोटा/बड़ा हो सकता है, जिससे T(n)=T(n-1)+O(n) अर्थात O(n^2) मिलता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2014,
+  "source": "GATE CSE 2014 gate-cse-2014-set-3 Q15 (ExamGOAL numbering, answer key in PDF), https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2014-set-3/en.pdf",
+  "subject": "Computer Organization",
+  "topic": "Pipelining clock frequency",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following processors (ns stands for nanoseconds). Assume that the pipeline registers have zero latency. P1: Four-stage pipeline with stage latencies 1 ns, 2 ns, 2 ns, 1 ns. P2: Four-stage pipeline with stage latencies 1 ns, 1.5 ns, 1.5 ns, 1.5 ns. P3: Five-stage pipeline with stage latencies 0.5 ns, 1 ns, 1 ns, 0.6 ns, 1 ns. P4: Five-stage pipeline with stage latencies 0.5 ns, 0.5 ns, 1 ns, 1 ns, 1.1 ns. Which processor has the highest peak clock frequency?",
+  "options": [
+   "P1",
+   "P2",
+   "P3",
+   "P4"
+  ],
+  "answer": 2,
+  "solution": "Clock period is set by the slowest stage: P1 2 ns, P2 1.5 ns, P3 1 ns, P4 1.1 ns. P3 has the smallest period, hence highest peak clock frequency.",
+  "question_hi": "निम्नलिखित प्रोसेसरों पर विचार कीजिए (ns = नैनोसेकंड)। पाइपलाइन रजिस्टरों की विलंबता शून्य मानिए। P1: चार-चरण पाइपलाइन, चरण विलंबताएँ 1, 2, 2, 1 ns। P2: चार-चरण, 1, 1.5, 1.5, 1.5 ns। P3: पाँच-चरण, 0.5, 1, 1, 0.6, 1 ns। P4: पाँच-चरण, 0.5, 0.5, 1, 1, 1.1 ns। किस प्रोसेसर की शिखर क्लॉक आवृत्ति सबसे अधिक है?",
+  "options_hi": [
+   "P1",
+   "P2",
+   "P3",
+   "P4"
+  ],
+  "solution_hi": "क्लॉक अवधि सबसे धीमे चरण से तय होती है: P1 2 ns, P2 1.5 ns, P3 1 ns, P4 1.1 ns। P3 की अवधि सबसे कम है, अतः शिखर क्लॉक आवृत्ति सबसे अधिक है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2014,
+  "source": "GATE CSE 2014 gate-cse-2014-set-3 Q22 (ExamGOAL numbering, answer key in PDF), https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2014-set-3/en.pdf",
+  "subject": "DBMS",
+  "topic": "Prime attributes",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A prime attribute of a relation scheme is an attribute that appears",
+  "options": [
+   "in all candidate keys of the relation scheme",
+   "in some candidate key of the relation scheme",
+   "in a foreign key of the relation scheme",
+   "only in the primary key of the relation scheme"
+  ],
+  "answer": 1,
+  "solution": "By definition, an attribute is prime if it belongs to at least one (some) candidate key.",
+  "question_hi": "किसी संबंध स्कीमा (relation scheme) का प्राइम गुण वह गुण है जो आता है",
+  "options_hi": [
+   "संबंध स्कीमा की सभी कैंडिडेट कुंजियों में",
+   "संबंध स्कीमा की किसी कैंडिडेट कुंजी में",
+   "संबंध स्कीमा की किसी फ़ॉरेन कुंजी में",
+   "केवल संबंध स्कीमा की प्राइमरी कुंजी में"
+  ],
+  "solution_hi": "परिभाषा से, कोई गुण प्राइम होता है यदि वह कम से कम एक (किसी) कैंडिडेट कुंजी में हो।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2014,
+  "source": "GATE CSE 2014 gate-cse-2014-set-3 Q59 (ExamGOAL numbering, answer key in PDF), https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2014-set-3/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Number series",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which number does not belong in the series below? 2, 5, 10, 17, 26, 37, 50, 64",
+  "options": [
+   "17",
+   "37",
+   "64",
+   "26"
+  ],
+  "answer": 2,
+  "solution": "The series is n^2+1: 2, 5, 10, 17, 26, 37, 50, 65. So 64 does not belong.",
+  "question_hi": "निम्नलिखित श्रृंखला में कौन-सी संख्या नहीं आती? 2, 5, 10, 17, 26, 37, 50, 64",
+  "options_hi": [
+   "17",
+   "37",
+   "64",
+   "26"
+  ],
+  "solution_hi": "श्रृंखला n^2+1 है: 2, 5, 10, 17, 26, 37, 50, 65। अतः 64 नहीं आता।"
+ }
+]

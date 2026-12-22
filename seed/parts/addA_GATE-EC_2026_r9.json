@@ -1,0 +1,158 @@
+[
+ {
+  "exam": "GATE-EC",
+  "subject": "General Aptitude",
+  "topic": "Necessarily correct statement scores",
+  "year": 2026,
+  "type": "MCQ",
+  "question": "The statements (S1), (S2), and (S3) pertain to the scores obtained by students in an exam. The maximum possible marks in the exam is 150. (S1) The highest score is 100. (S2) The fourth highest score is 76. (S3) There are at least four students whose scores are within 25 of each other. Which one of the following options is necessarily correct?",
+  "options": [
+   "(S1) and (S2) together imply (S3)",
+   "(S1) and (S3) together imply (S2)",
+   "(S2) and (S3) together imply (S1)",
+   "(S1) implies (S3)"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "Top four scores lie between 76 and 100, within 25 of each other, so S1+S2 imply S3. Official key A.",
+  "source": "GATE-EC 2026 Q2 (official key verified) — https://image-static.collegedunia.com/public/image/1784541264_gate-2026-electronics-and-communication-engineering_solutions.pdf",
+  "question_hi": "कथन (S1), (S2), और (S3) परीक्षा में छात्रों द्वारा प्राप्त अंकों से संबंधित हैं। परीक्षा में अधिकतम संभव अंक 150 हैं। (S1) उच्चतम अंक 100 है। (S2) चौथा उच्चतम अंक 76 है। (S3) कम से कम चार छात्र हैं जिनके अंक एक-दूसरे के 25 के भीतर हैं। निम्नलिखित में से कौन-सा विकल्प आवश्यक रूप से सही है?",
+  "options_hi": [
+   "(S1) और (S2) मिलकर (S3) का अर्थ देते हैं",
+   "(S1) और (S3) मिलकर (S2) का अर्थ देते हैं",
+   "(S2) और (S3) मिलकर (S1) का अर्थ देते हैं",
+   "(S1) का अर्थ (S3) है"
+  ],
+  "solution_hi": "शीर्ष चार अंक 76 और 100 के बीच हैं, एक-दूसरे के 25 के भीतर, अतः S1+S2 से S3 मिलता है। आधिकारिक कुंजी A।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Signals and Systems",
+  "topic": "Sampling aliasing samples",
+  "year": 2026,
+  "type": "MCQ",
+  "question": "Two analog signals x1(t) and x2(t) (t in second), are sampled at a rate Fs = 40 Hz, where x1(t) = cos(20 pi t), t >= 0, and x2(t) = cos(100 pi t), t >= 0. The first ten samples (starting from t = 0) are considered for the analysis. Which of the following statements is TRUE?",
+  "options": [
+   "All of the first three samples of x1(t) are greater than the corresponding samples of x2(t)",
+   "All of the last three samples of x1(t) are greater than the corresponding samples of x2(t)",
+   "All of the samples of x2(t) are greater than the corresponding samples of x1(t)",
+   "All of the fourth to seventh samples of x1(t) are equal to the corresponding samples of x2(t)"
+  ],
+  "answer": 3,
+  "difficulty": 3,
+  "solution": "Samples at t=n/40: x1=cos(pi n/2), x2=cos(5 pi n/2)=cos(pi n/2); all samples equal, so D true. Official key D.",
+  "source": "GATE-EC 2026 Q15 (official key verified) — https://www.classscribe.in/pyq/gate-ece/2026",
+  "question_hi": "दो एनालॉग संकेत x1(t) और x2(t) (t सेकंड में), Fs = 40 Hz दर पर प्रतिचयित हैं, जहाँ x1(t) = cos(20 pi t), t >= 0, और x2(t) = cos(100 pi t), t >= 0। विश्लेषण के लिए पहले दस नमूने (t = 0 से शुरू) लिए गए हैं। निम्नलिखित में से कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "x1(t) के पहले तीनों नमूने x2(t) के संगत नमूनों से बड़े हैं",
+   "x1(t) के अंतिम तीनों नमूने x2(t) के संगत नमूनों से बड़े हैं",
+   "x2(t) के सभी नमूने x1(t) के संगत नमूनों से बड़े हैं",
+   "x1(t) के चौथे से सातवें तक सभी नमूने x2(t) के संगत नमूनों के बराबर हैं"
+  ],
+  "solution_hi": "t=n/40 पर नमूने: x1=cos(pi n/2), x2=cos(5 pi n/2)=cos(pi n/2); सभी नमूने बराबर, अतः D सत्य। आधिकारिक कुंजी D।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Communications",
+  "topic": "Nyquist bandwidth multilevel",
+  "year": 2026,
+  "type": "MCQ",
+  "question": "Consider a discrete memoryless source with an alphabet of four source symbols. s(t) is a multi-level (-1, 0, +1, +2) signal representing a long sequence of random symbols from the above source which is generating 10^4 symbols per second. Which of the following options is the correct value of equivalent Nyquist bandwidth of s(t)?",
+  "options": [
+   "10 kHz",
+   "64 kHz",
+   "5 kHz",
+   "20 kHz"
+  ],
+  "answer": 2,
+  "difficulty": 2,
+  "solution": "Symbol rate 10^4/s; Nyquist bandwidth=Rs/2=5 kHz. Official key C.",
+  "source": "GATE-EC 2026 Q22 (official key verified) — https://www.classscribe.in/pyq/gate-ece/2026",
+  "question_hi": "चार स्रोत प्रतीकों वाली वर्णमाला वाले एक असतत स्मृतिहीन स्रोत पर विचार कीजिए। s(t) एक बहु-स्तरीय (-1, 0, +1, +2) संकेत है जो उपरोक्त स्रोत से यादृच्छिक प्रतीकों के लंबे अनुक्रम को दर्शाता है, जो प्रति सेकंड 10^4 प्रतीक उत्पन्न कर रहा है। s(t) की समतुल्य नाइक्विस्ट बैंडविड्थ का सही मान कौन-सा विकल्प है?",
+  "options_hi": [
+   "10 kHz",
+   "64 kHz",
+   "5 kHz",
+   "20 kHz"
+  ],
+  "solution_hi": "प्रतीक दर 10^4/s; नाइक्विस्ट बैंडविड्थ=Rs/2=5 kHz। आधिकारिक कुंजी C।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Electromagnetics",
+  "topic": "Circular polarization handedness",
+  "year": 2026,
+  "type": "MCQ",
+  "question": "The electric field of a uniform plane wave propagating in +z direction in a lossless and homogenous medium is given by E(z,t) = E0[x-hat cos(omega t-kz) + y-hat sin(omega t-kz)] in a right-handed orthogonal co-ordinate system. Which of the following is the correct polarization of the electromagnetic wave?",
+  "options": [
+   "Right-handed circularly polarized",
+   "Left-handed circularly polarized",
+   "Linearly polarized",
+   "Linearly polarized with -45 degrees angle to x-hat"
+  ],
+  "answer": 0,
+  "difficulty": 3,
+  "solution": "Equal amplitudes in quadrature; Ey phasor is -j times Ex for +z propagation, i.e. right-handed circular (IEEE). Official key A.",
+  "source": "GATE-EC 2026 Q24 (official key verified) — https://www.classscribe.in/pyq/gate-ece/2026",
+  "question_hi": "हानिरहित और समांगी माध्यम में +z दिशा में संचरित एकसमान समतल तरंग का विद्युत क्षेत्र E(z,t) = E0[x-hat cos(omega t-kz) + y-hat sin(omega t-kz)] दिया गया है, दाएँ-हाथ लंबकोणीय निर्देशांक प्रणाली में। विद्युतचुंबकीय तरंग का सही ध्रुवण कौन-सा है?",
+  "options_hi": [
+   "दाएँ-हाथ वृत्तीय ध्रुवित",
+   "बाएँ-हाथ वृत्तीय ध्रुवित",
+   "रैखिक ध्रुवित",
+   "x-hat से -45 डिग्री कोण पर रैखिक ध्रुवित"
+  ],
+  "solution_hi": "चतुर्भुज में समान आयाम; +z संचरण के लिए Ey फेज़र Ex का -j गुना है, अर्थात दाएँ-हाथ वृत्तीय (IEEE)। आधिकारिक कुंजी A।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Digital Circuits",
+  "topic": "10s complement",
+  "year": 2026,
+  "type": "MCQ",
+  "question": "What is the 10's complement of (47)_10?",
+  "options": [
+   "52",
+   "53",
+   "54",
+   "55"
+  ],
+  "answer": 1,
+  "difficulty": 1,
+  "solution": "10's complement=100-47=53. Official key B.",
+  "source": "GATE-EC 2026 Q45 (official key verified) — https://www.classscribe.in/pyq/gate-ece/2026",
+  "question_hi": "(47)_10 का 10 का पूरक क्या है?",
+  "options_hi": [
+   "52",
+   "53",
+   "54",
+   "55"
+  ],
+  "solution_hi": "10 का पूरक=100-47=53। आधिकारिक कुंजी B।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Electromagnetics",
+  "topic": "Smith chart diametrically opposite impedance",
+  "year": 2026,
+  "type": "MCQ",
+  "question": "A complex load (in ohm) is represented as Gamma_L = 0.5 angle 30 degrees on the Smith chart. A co-axial cable with a characteristic impedance of 50 ohm is connected to the load. The new input impedance of the load now moves to a diametrically opposite point on the same Gamma circle on the Smith chart. Which option is the nearest input impedance of the cable connected load (in ohm)?",
+  "options": [
+   "20.7 - j5.1",
+   "17.7 - j11.8",
+   "97.5 - j65.0",
+   "97.5 + j65.0"
+  ],
+  "answer": 1,
+  "difficulty": 3,
+  "solution": "Opposite point Gamma=0.5 angle 210 degrees; Zin=50(1+Gamma)/(1-Gamma)=17.7-j11.8 ohm. Official key B.",
+  "source": "GATE-EC 2026 Q52 (official key verified) — https://www.classscribe.in/pyq/gate-ece/2026",
+  "question_hi": "एक सम्मिश्र भार (ओम में) स्मिथ चार्ट पर Gamma_L = 0.5 कोण 30 डिग्री के रूप में दर्शाया गया है। 50 ओम अभिलाक्षणिक प्रतिबाधा वाली समाक्षीय केबल भार से जुड़ी है। भार की नई इनपुट प्रतिबाधा अब स्मिथ चार्ट पर उसी Gamma वृत्त पर व्यासतः विपरीत बिंदु पर चली जाती है। केबल-जुड़े भार की निकटतम इनपुट प्रतिबाधा (ओम में) कौन-सा विकल्प है?",
+  "options_hi": [
+   "20.7 - j5.1",
+   "17.7 - j11.8",
+   "97.5 - j65.0",
+   "97.5 + j65.0"
+  ],
+  "solution_hi": "विपरीत बिंदु Gamma=0.5 कोण 210 डिग्री; Zin=50(1+Gamma)/(1-Gamma)=17.7-j11.8 ओम। आधिकारिक कुंजी B।"
+ }
+]

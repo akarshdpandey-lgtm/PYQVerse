@@ -1,0 +1,54 @@
+[
+  {
+    "exam": "GATE-ME",
+    "year": 1995,
+    "source": "GATE ME 1995 paper + https://www.onestopgate.com/sample-papers/gate-me-1995-mechanical-questi-65 (independently solved/verified; no official key reproduced)",
+    "subject": "Engineering Mathematics",
+    "topic": "Computer Programming",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "In the following FORTRAN statements, what is the value of X at exit? X = 1; DO 10 I = 1, 3, 2; X = 2 * X ** 2 + 1; 10 CONTINUE",
+    "options": [
+      "3",
+      "5",
+      "19",
+      "101"
+    ],
+    "answer": 2,
+    "solution": "The loop runs for I=1 and I=3. First X=2(1)^2+1=3; then X=2(3)^2+1=19.",
+    "question_hi": "निम्नलिखित FORTRAN कथनों में, बाहर निकलते समय X का मान क्या है? X = 1; DO 10 I = 1, 3, 2; X = 2 * X ** 2 + 1; 10 CONTINUE",
+    "options_hi": [
+      "3",
+      "5",
+      "19",
+      "101"
+    ],
+    "solution_hi": "लूप I=1 और I=3 के लिए चलता है। पहले X=2(1)^2+1=3; फिर X=2(3)^2+1=19।"
+  },
+  {
+    "exam": "GATE-ME",
+    "year": 1995,
+    "source": "GATE ME 1995 paper + https://www.onestopgate.com/sample-papers/gate-me-1995-mechanical-questi-65 (independently solved/verified; no official key reproduced)",
+    "subject": "Thermodynamics",
+    "topic": "Refrigeration",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "Consider a refrigerator and a heat pump working on the reversed Carnot cycle between the same temperature limits. Which of the following is correct?",
+    "options": [
+      "COP of refrigerator = COP of heat pump",
+      "COP of refrigerator = COP of heat pump + 1",
+      "COP of refrigerator = COP of heat pump - 1",
+      "COP of refrigerator = inverse COP of heat pump"
+    ],
+    "answer": 2,
+    "solution": "For the same limits, COP_heat pump = Q_h/W and COP_refrigerator = Q_c/W, with Q_h=Q_c+W, so COP_refrigerator = COP_heat pump - 1.",
+    "question_hi": "समान ताप सीमाओं के बीच उत्क्रमित कार्नो चक्र पर कार्यरत प्रशीतक और ऊष्मा पंप पर विचार कीजिए। निम्न में से कौन-सा सही है?",
+    "options_hi": [
+      "प्रशीतक का COP = ऊष्मा पंप का COP",
+      "प्रशीतक का COP = ऊष्मा पंप का COP + 1",
+      "प्रशीतक का COP = ऊष्मा पंप का COP - 1",
+      "प्रशीतक का COP = ऊष्मा पंप के COP का व्युत्क्रम"
+    ],
+    "solution_hi": "समान सीमाओं हेतु COP_ऊष्मा पंप = Q_h/W और COP_प्रशीतक = Q_c/W, जहाँ Q_h=Q_c+W, अतः COP_प्रशीतक = COP_ऊष्मा पंप - 1।"
+  }
+]

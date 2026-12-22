@@ -1,0 +1,132 @@
+[
+ {
+  "exam": "GATE-EC",
+  "subject": "Control Systems",
+  "topic": "Second order second peak",
+  "year": 1991,
+  "type": "MCQ",
+  "question": "A second order system has a transfer function G(s) = 25/(s^2+8s+25). If the system, initially at rest, is subjected to a unit step input at t = 0, the second peak in response will occur at",
+  "options": [
+   "pi sec",
+   "pi/3 sec",
+   "2pi/3 sec",
+   "pi/2 sec"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "omega_n=5, zeta=0.8, omega_d=3; second peak at 3pi/omega_d=pi sec.",
+  "source": "GATE-EC 1991 Q7 ExamSIDE/source (official key not available, independently verified) — https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1991/5a0c845669c61",
+  "question_hi": "एक द्वितीय-क्रम प्रणाली का अंतरण फलन G(s) = 25/(s^2+8s+25) है। यदि प्रणाली, प्रारंभ में विराम पर, t = 0 पर इकाई चरण इनपुट के अधीन है, तो अनुक्रिया में दूसरा शिखर होगा",
+  "options_hi": [
+   "pi सेकंड पर",
+   "pi/3 सेकंड पर",
+   "2pi/3 सेकंड पर",
+   "pi/2 सेकंड पर"
+  ],
+  "solution_hi": "omega_n=5, zeta=0.8, omega_d=3; दूसरा शिखर 3pi/omega_d=pi सेकंड पर।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Control Systems",
+  "topic": "Ramp steady state error",
+  "year": 1991,
+  "type": "MCQ",
+  "question": "A unity feedback control system has the open loop transfer function G(s) = 4(1+2s)/[s^2(s+2)]. If the input to the system is a unit ramp, the steady-state error will be",
+  "options": [
+   "0",
+   "0.5",
+   "2",
+   "Infinity"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "System is type 2, so K_v is infinite and ramp steady-state error is zero.",
+  "source": "GATE-EC 1991 Q8 ExamSIDE/source (official key not available, independently verified) — https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1991/5a0c845669c61",
+  "question_hi": "एक इकाई फीडबैक नियंत्रण प्रणाली का खुला-लूप अंतरण फलन G(s) = 4(1+2s)/[s^2(s+2)] है। यदि प्रणाली का इनपुट इकाई रैंप है, तो स्थायी-अवस्था त्रुटि होगी",
+  "options_hi": [
+   "0",
+   "0.5",
+   "2",
+   "अनंत"
+  ],
+  "solution_hi": "प्रणाली टाइप 2 है, अतः K_v अनंत है और रैंप स्थायी-अवस्था त्रुटि शून्य है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Control Systems",
+  "topic": "Root locus centroid",
+  "year": 1991,
+  "type": "MCQ",
+  "question": "The characteristic equation of a feedback control system is given by s^3+5s^2+(K+6)s+K=0, where K > 0 is a scalar variable parameter. In the root loci diagram of the system the asymptotes of the root locus for large values of K meet at a point in the s-plane whose coordinates are",
+  "options": [
+   "(-3,0)",
+   "(-2,0)",
+   "(-1,0)",
+   "(2,0)"
+  ],
+  "answer": 1,
+  "difficulty": 2,
+  "solution": "Poles 0,-2,-3 and zero -1; centroid=[(0-2-3)-(-1)]/2=-2.",
+  "source": "GATE-EC 1991 Q9 ExamSIDE/source (official key not available, independently verified) — https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1991/5a0c845669c61",
+  "question_hi": "एक फीडबैक नियंत्रण प्रणाली का अभिलाक्षणिक समीकरण s^3+5s^2+(K+6)s+K=0 दिया गया है, जहाँ K > 0 एक अदिश चर प्राचल है। प्रणाली के मूल-पथ आरेख में K के बड़े मानों के लिए मूल-पथ के अनंतस्पर्शी s-तल में जिस बिंदु पर मिलते हैं उसके निर्देशांक हैं",
+  "options_hi": [
+   "(-3,0)",
+   "(-2,0)",
+   "(-1,0)",
+   "(2,0)"
+  ],
+  "solution_hi": "ध्रुव 0,-2,-3 और शून्य -1; केन्द्रक=[(0-2-3)-(-1)]/2=-2।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Control Systems",
+  "topic": "Controllability and stability",
+  "year": 1991,
+  "type": "MCQ",
+  "question": "A linear second order single input continuous-time system is described by dx1/dt = -2x1(t)+4x2(t), dx2/dt = 2x1(t)-x2(t)+u(t), where x1(t) and x2(t) are state variables and u(t) is the control variable. The system is",
+  "options": [
+   "controllable and stable",
+   "controllable but unstable",
+   "uncontrollable and unstable",
+   "uncontrollable but stable"
+  ],
+  "answer": 1,
+  "difficulty": 3,
+  "solution": "Eigenvalues from s^2+3s-6=0 include a positive root (unstable); controllability matrix determinant is nonzero.",
+  "source": "GATE-EC 1991 Q11 ExamSIDE/source (official key not available, independently verified) — https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1991/vCvGMSWhvp09O2AU",
+  "question_hi": "एक रैखिक द्वितीय-क्रम एकल-इनपुट सतत-समय प्रणाली dx1/dt = -2x1(t)+4x2(t), dx2/dt = 2x1(t)-x2(t)+u(t) द्वारा वर्णित है, जहाँ x1(t) और x2(t) अवस्था चर हैं और u(t) नियंत्रण चर है। प्रणाली है",
+  "options_hi": [
+   "नियंत्रणीय और स्थिर",
+   "नियंत्रणीय परंतु अस्थिर",
+   "अनियंत्रणीय और अस्थिर",
+   "अनियंत्रणीय परंतु स्थिर"
+  ],
+  "solution_hi": "s^2+3s-6=0 के आइगेनमानों में धनात्मक मूल है (अस्थिर); नियंत्रणीयता आव्यूह का सारणिक अशून्य है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "subject": "Electronic Devices",
+  "topic": "Compensated silicon doping",
+  "year": 1991,
+  "type": "MCQ",
+  "question": "A silicon sample is uniformly doped with 10^16 phosphorous atoms/cm3 and 2x10^16 boron atoms/cm3. If all the dopants are fully ionized, the material is",
+  "options": [
+   "n-type with carrier concentration of 10^16/cm3",
+   "p-type with carrier concentration of 10^16/cm3",
+   "p-type with carrier concentration of 2x10^16/cm3",
+   "n-type with carrier concentration of 2x10^16/cm3"
+  ],
+  "answer": 1,
+  "difficulty": 2,
+  "solution": "Net acceptor concentration=2x10^16-10^16=10^16/cm3, so p-type with that hole concentration.",
+  "source": "GATE-EC 1991 Q21 ExamSIDE/source (official key not available, independently verified) — https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1991/5a100498e667d",
+  "question_hi": "एक सिलिकॉन नमूना 10^16 फॉस्फोरस परमाणु/cm3 और 2x10^16 बोरॉन परमाणु/cm3 से समान रूप से अपमिश्रित है। यदि सभी अपमिश्रक पूर्णतः आयनित हैं, तो पदार्थ है",
+  "options_hi": [
+   "10^16/cm3 वाहक सांद्रता वाला n-प्रकार",
+   "10^16/cm3 वाहक सांद्रता वाला p-प्रकार",
+   "2x10^16/cm3 वाहक सांद्रता वाला p-प्रकार",
+   "2x10^16/cm3 वाहक सांद्रता वाला n-प्रकार"
+  ],
+  "solution_hi": "शुद्ध ग्राही सांद्रता=2x10^16-10^16=10^16/cm3, अतः उस होल सांद्रता वाला p-प्रकार।"
+ }
+]

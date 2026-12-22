@@ -1,0 +1,106 @@
+[
+  {
+    "exam": "GATE-EE",
+    "subject": "Power Systems",
+    "topic": "Directional overcurrent protection",
+    "year": 2023,
+    "type": "MCQ",
+    "question": "A generator (the only source) feeds bus 1 through breaker B9. Two parallel lines connect bus 1 to bus 2: Line 1 has breakers B1 (bus-1 end) and B3 (bus-2 end), Line 2 has B2 (bus-1 end) and B4 (bus-2 end). From bus 2, Line 3 goes through B5 to bus 3, where B7 is at the bus-3 end; B6 at bus 2 feeds an R-L load and B8 at bus 3 feeds another R-L load. Relays R1 to R9 trip breakers B1 to B9 respectively. Which statement about directional overcurrent relays is correct?",
+    "options": [
+      "R3 and R4 are directional overcurrent relays blocking faults towards bus 2",
+      "R3 and R4 are directional overcurrent relays blocking faults towards bus 2, and R7 is a directional overcurrent relay blocking faults towards bus 3",
+      "R3 and R4 block faults towards Line 1 and Line 2 respectively, R7 blocks faults towards Line 3, and R5 blocks faults towards bus 2",
+      "R3 and R4 are directional overcurrent relays blocking faults towards Line 1 and Line 2 respectively"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "solution": "The only source is behind bus 1, so beyond bus 2 the network is radial and needs no directional relays. For the parallel lines, R3 and R4 must be directional so that each trips only for a fault on its own line and blocks (does not trip) for a fault towards bus 2 / on the other line. Hence option A.",
+    "source": "GATE-EE 2023 Q20 — https://iaeacademy.in/study/power-systems/protection/ee-2023-q20 (official answer key via IAE, independently solved; figure topology transcribed in stem)",
+    "question_hi": "एक जनरेटर (एकमात्र स्रोत) ब्रेकर B9 से बस 1 को आपूर्ति देता है। बस 1 से बस 2 तक दो समानांतर लाइनें हैं: लाइन 1 में B1 (बस-1 सिरा) और B3 (बस-2 सिरा), लाइन 2 में B2 और B4 हैं। बस 2 से लाइन 3, B5 से होकर बस 3 तक जाती है, जहाँ B7 बस-3 सिरे पर है; बस 2 पर B6 और बस 3 पर B8 R-L भार को आपूर्ति देते हैं। रिले R1 से R9 क्रमशः ब्रेकर B1 से B9 को ट्रिप करते हैं। दिशात्मक अतिधारा रिले के बारे में कौन-सा कथन सही है?",
+    "options_hi": [
+      "R3 और R4 दिशात्मक अतिधारा रिले हैं जो बस 2 की ओर के दोषों को रोकते हैं",
+      "R3 और R4 बस 2 की ओर के दोष रोकते हैं, और R7 बस 3 की ओर के दोष रोकता है",
+      "R3 और R4 क्रमशः लाइन 1 और लाइन 2 की ओर, R7 लाइन 3 की ओर और R5 बस 2 की ओर के दोष रोकते हैं",
+      "R3 और R4 क्रमशः लाइन 1 और लाइन 2 की ओर के दोष रोकने वाले दिशात्मक रिले हैं"
+    ],
+    "solution_hi": "एकमात्र स्रोत बस 1 के पीछे है, इसलिए बस 2 के आगे जाल रेडियल है और वहाँ दिशात्मक रिले नहीं चाहिए। समानांतर लाइनों के लिए R3 और R4 दिशात्मक होने चाहिए ताकि प्रत्येक केवल अपनी लाइन के दोष पर ट्रिप करे और बस 2 की ओर के दोष पर न ट्रिप करे। अतः विकल्प A सही है।"
+  },
+  {
+    "exam": "GATE-EE",
+    "subject": "Power Electronics",
+    "topic": "Chopper average voltage",
+    "year": 2023,
+    "type": "MCQ",
+    "question": "A half-bridge chopper leg is connected across a 20 V DC supply. Its midpoint feeds a 5 A DC constant-current source that draws current out of the midpoint towards the negative rail. The switching frequency is 100 kHz (period 10 microsecond). Switch S1 (upper) is ON from 0 to 3 microsecond and switch S2 (lower) is ON from 5 to 8 microsecond in each period; otherwise both are OFF. All components and diodes are ideal. The average voltage at the midpoint with respect to the negative rail is",
+    "options": [
+      "10 V",
+      "6 V",
+      "12 V",
+      "20 V"
+    ],
+    "answer": 1,
+    "difficulty": 3,
+    "solution": "The midpoint is at 20 V only while S1 conducts, i.e. for 3 microsecond. At all other times the lower diode freewheels the constant current and holds the midpoint at 0 V; the S2 pulse does not change this for this current direction. Average = 20 x 3/10 = 6 V.",
+    "source": "GATE-EE 2023 Q23 — https://testbook.com/question-answer/the-chopper-circuit-shown-in-figure-i-feeds-powe--650024e7b12743b3dbc2aaac (official key B, independently solved; circuit and gate signals transcribed in stem)",
+    "question_hi": "एक हाफ-ब्रिज चॉपर लेग 20 V DC आपूर्ति से जुड़ा है। इसका मध्यबिंदु 5 A DC नियत-धारा स्रोत को देता है जो मध्यबिंदु से ऋणात्मक रेल की ओर धारा लेता है। स्विचन आवृत्ति 100 kHz (आवर्तकाल 10 माइक्रोसेकंड) है। प्रत्येक आवर्त में ऊपरी स्विच S1 0 से 3 माइक्रोसेकंड और निचला स्विच S2 5 से 8 माइक्रोसेकंड तक ON है; अन्य समय दोनों OFF हैं। सभी घटक और डायोड आदर्श हैं। ऋणात्मक रेल के सापेक्ष मध्यबिंदु का औसत वोल्टेज है",
+    "options_hi": [
+      "10 V",
+      "6 V",
+      "12 V",
+      "20 V"
+    ],
+    "solution_hi": "मध्यबिंदु केवल S1 के चालू रहने पर, अर्थात 3 माइक्रोसेकंड तक, 20 V पर रहता है। शेष समय निचला डायोड नियत धारा को फ्रीव्हील करके मध्यबिंदु को 0 V पर रखता है। औसत = 20 x 3/10 = 6 V।"
+  },
+  {
+    "exam": "GATE-EE",
+    "subject": "Analog Circuits",
+    "topic": "Op-amp diode limiter",
+    "year": 2023,
+    "type": "MCQ",
+    "question": "An op-amp has its non-inverting input grounded, supply rails of +15 V and -15 V, and output V_O. Input V_in = 10 sin(1000t) V feeds a 1 kilo-ohm resistor into the inverting input. Two parallel feedback branches connect the inverting node to the output: the top branch is a 1 kilo-ohm resistor in series with diode D1, whose anode is on the inverting-node side and cathode on the output side; the lower branch is a Zener diode DZ in series with diode D2, where DZ has its anode on the inverting-node side, its cathode faces the cathode of D2, and D2 has its anode on the output side. Ignore the conduction drops of D1 and D2; the Zener breakdown voltage is 5 V and all devices are ideal. The maximum and minimum values of V_O are respectively",
+    "options": [
+      "maximum +15 V, minimum -10 V",
+      "maximum +5 V, minimum -15 V",
+      "maximum +10 V, minimum -5 V",
+      "maximum +5 V, minimum -10 V"
+    ],
+    "answer": 3,
+    "difficulty": 3,
+    "solution": "On the positive input half-cycle, current flows through the input resistor and the D1 feedback branch, giving inverting gain -1 (1k/1k), so at the +10 V input peak V_O = -10 V. On the negative half-cycle, D2 and the Zener (in breakdown) conduct and clamp the output to +5 V. Hence maximum +5 V and minimum -10 V.",
+    "source": "GATE-EE 2023 Q37 — https://iaeacademy.in/study/analog-electronics/opamps/ee-2023-q37 (official answer key via IAE, independently solved; circuit transcribed in stem)",
+    "question_hi": "एक ऑप-एम्प का नॉन-इनवर्टिंग निवेश भू-संपर्कित है, आपूर्ति रेल +15 V और -15 V हैं और निर्गम V_O है। निवेश V_in = 10 sin(1000t) V एक 1 किलो-ओम प्रतिरोध से इनवर्टिंग निवेश में जाता है। इनवर्टिंग नोड और निर्गम के बीच दो समानांतर फीडबैक शाखाएँ हैं: ऊपरी शाखा में 1 किलो-ओम प्रतिरोध के साथ डायोड D1 है जिसका एनोड इनवर्टिंग नोड की ओर और कैथोड निर्गम की ओर है; निचली शाखा में जेनर डायोड DZ और डायोड D2 श्रेणी में हैं, DZ का एनोड इनवर्टिंग नोड की ओर है, उसका कैथोड D2 के कैथोड के सामने है और D2 का एनोड निर्गम की ओर है। D1 और D2 के चालन वोल्टेज-पात को नगण्य मानें; जेनर भंजन वोल्टेज 5 V है और सभी युक्तियाँ आदर्श हैं। V_O के अधिकतम और न्यूनतम मान क्रमशः हैं",
+    "options_hi": [
+      "अधिकतम +15 V, न्यूनतम -10 V",
+      "अधिकतम +5 V, न्यूनतम -15 V",
+      "अधिकतम +10 V, न्यूनतम -5 V",
+      "अधिकतम +5 V, न्यूनतम -10 V"
+    ],
+    "solution_hi": "धनात्मक निवेश अर्ध-चक्र में धारा निवेश प्रतिरोध और D1 फीडबैक शाखा से बहती है, लाभ -1 मिलता है, इसलिए +10 V निवेश शिखर पर V_O = -10 V होता है। ऋणात्मक अर्ध-चक्र में D2 और भंजन में जेनर चालन करके निर्गम को +5 V पर सीमित करते हैं। अतः अधिकतम +5 V और न्यूनतम -10 V है।"
+  },
+  {
+    "exam": "GATE-EE",
+    "subject": "Measurements",
+    "topic": "Wattmeter power factor",
+    "year": 2023,
+    "type": "MCQ",
+    "question": "A three-phase star-connected balanced load is supplied from a 400 V rms balanced source with phase sequence R-Y-B. A wattmeter whose current coil carries the line current I_R and whose pressure coil is connected across V_YB reads -400 W. The line current I_R is 2 A rms. The power factor of the load is",
+    "options": [
+      "Unity",
+      "0.5 leading",
+      "0.866 leading",
+      "0.707 lagging"
+    ],
+    "answer": 2,
+    "difficulty": 3,
+    "solution": "For this connection W = V_L I_L sin(phi) with the sign convention of the connection, so -400 = 400 x 2 x sin(phi), giving phi = -30 degrees. Power factor = cos(30 degrees) = 0.866, and the negative angle means the current leads, i.e. 0.866 leading.",
+    "source": "GATE-EE 2023 Q39 — https://iaeacademy.in/study/networks/three-phase/ee-2023-q39 (official answer key via IAE, independently solved; wattmeter connection transcribed in stem)",
+    "question_hi": "एक त्रि-कला स्टार-संबद्ध संतुलित भार को R-Y-B कला अनुक्रम वाले 400 V rms संतुलित स्रोत से आपूर्ति मिलती है। एक वाटमीटर, जिसकी धारा कुंडली में लाइन धारा I_R है और दाब कुंडली V_YB के पार जुड़ी है, -400 W पढ़ता है। लाइन धारा I_R = 2 A rms है। भार का शक्ति गुणांक है",
+    "options_hi": [
+      "एकक (Unity)",
+      "0.5 अग्रगामी",
+      "0.866 अग्रगामी",
+      "0.707 पश्चगामी"
+    ],
+    "solution_hi": "इस संयोजन के लिए W = V_L I_L sin(phi) होता है, इसलिए -400 = 400 x 2 x sin(phi) से phi = -30 डिग्री मिलता है। शक्ति गुणांक = cos(30 डिग्री) = 0.866 है और ऋणात्मक कोण का अर्थ है धारा अग्रगामी है, अर्थात 0.866 अग्रगामी।"
+  }
+]

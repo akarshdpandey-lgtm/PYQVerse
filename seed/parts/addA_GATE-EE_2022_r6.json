@@ -1,0 +1,184 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 2022,
+  "source": "GATE EE 2022 Q13 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2022/en.pdf (answer key in PDF, verified); official key cross-checked at https://www.iaeacademy.in/study/papers/ee-2022",
+  "subject": "Signals and Systems",
+  "topic": "Filters",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The transfer function of a real system H(s) = (As+B)/(s^2+Cs+D), where A, B, C, D are positive constants. This system cannot operate as",
+  "options": [
+   "low pass filter",
+   "high pass filter",
+   "band pass filter",
+   "an integrator"
+  ],
+  "answer": 1,
+  "solution": "As s->infinity, H(s)->0, so it cannot pass high frequencies; it is not a high pass filter.",
+  "question_hi": "एक वास्तविक प्रणाली का स्थानांतरण फलन H(s) = (As+B)/(s^2+Cs+D) है, जहाँ A, B, C, D धनात्मक नियतांक हैं। यह प्रणाली कार्य नहीं कर सकती",
+  "options_hi": [
+   "निम्न-पारक फिल्टर के रूप में",
+   "उच्च-पारक फिल्टर के रूप में",
+   "बैंड-पारक फिल्टर के रूप में",
+   "समाकलक के रूप में"
+  ],
+  "solution_hi": "s->अनंत पर H(s)->0 है, अतः यह उच्च-पारक फिल्टर नहीं हो सकती।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2022,
+  "source": "GATE EE 2022 Q28 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2022/en.pdf (answer key in PDF, verified); official key cross-checked at https://www.iaeacademy.in/study/papers/ee-2022",
+  "subject": "Electromagnetics",
+  "topic": "Magnetostatics",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If magnetic field intensity in a conducting region is H = x^2 ihat + x^2 y^2 jhat + x^2 y^2 z^2 khat A/m, the magnitude of current density in A/m^2 at x=1 m, y=2 m, z=1 m is",
+  "options": [
+   "8",
+   "12",
+   "16",
+   "20"
+  ],
+  "answer": 1,
+  "solution": "J = curl H; evaluating at (1,2,1) gives magnitude 12 A/m^2 (official key).",
+  "question_hi": "यदि चालक क्षेत्र में चुंबकीय क्षेत्र तीव्रता H = x^2 ihat + x^2 y^2 jhat + x^2 y^2 z^2 khat A/m है, तो x=1 m, y=2 m, z=1 m पर धारा घनत्व का परिमाण A/m^2 में है",
+  "options_hi": [
+   "8",
+   "12",
+   "16",
+   "20"
+  ],
+  "solution_hi": "J = curl H है; (1,2,1) पर परिमाण 12 A/m^2 है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2022,
+  "source": "GATE EE 2022 Q33 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2022/en.pdf (answer key in PDF, verified); official key cross-checked at https://www.iaeacademy.in/study/papers/ee-2022",
+  "subject": "Engineering Mathematics",
+  "topic": "Linear Algebra",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider matrix A = [[1,0,0],[0,4,-2],[0,1,1]]. Matrix A satisfies 6A^-1 = A^2 + cA + dI, where c, d are scalars and I is identity matrix. Then (c+d) is equal to",
+  "options": [
+   "5",
+   "17",
+   "-6",
+   "11"
+  ],
+  "answer": 0,
+  "solution": "Using Cayley-Hamilton / eigenvalues of A, c+d = 5 (official key).",
+  "question_hi": "आव्यूह A = [[1,0,0],[0,4,-2],[0,1,1]] पर विचार करें। A समीकरण 6A^-1 = A^2 + cA + dI संतुष्ट करता है, जहाँ c, d अदिश हैं और I तत्समक आव्यूह है। तब (c+d) बराबर है",
+  "options_hi": [
+   "5",
+   "17",
+   "-6",
+   "11"
+  ],
+  "solution_hi": "केली-हैमिल्टन प्रमेय से c+d = 5 प्राप्त होता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2022,
+  "source": "GATE EE 2022 Q34 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2022/en.pdf (answer key in PDF, verified); official key cross-checked at https://www.iaeacademy.in/study/papers/ee-2022",
+  "subject": "Engineering Mathematics",
+  "topic": "Vector Calculus",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let f(x,y,z) = 4x^2 + 7xy + 3xz^2. The direction in which f increases most rapidly at point P=(1,0,2) is",
+  "options": [
+   "20 ihat + 7 jhat",
+   "20 ihat + 7 jhat + 12 khat",
+   "20 ihat + 12 khat",
+   "20 ihat"
+  ],
+  "answer": 1,
+  "solution": "Gradient at P is (8x+7y+3z^2, 7x, 6xz) = (20,7,12).",
+  "question_hi": "f(x,y,z) = 4x^2 + 7xy + 3xz^2 है। बिंदु P=(1,0,2) पर f सबसे तेजी से किस दिशा में बढ़ता है?",
+  "options_hi": [
+   "20 ihat + 7 jhat",
+   "20 ihat + 7 jhat + 12 khat",
+   "20 ihat + 12 khat",
+   "20 ihat"
+  ],
+  "solution_hi": "P पर प्रवणता (20,7,12) है, यही सबसे तीव्र वृद्धि की दिशा है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2022,
+  "source": "GATE EE 2022 Q52 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2022/en.pdf (answer key in PDF, verified); official key cross-checked at https://www.iaeacademy.in/study/papers/ee-2022",
+  "subject": "Signals and Systems",
+  "topic": "Impulse Response",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let a causal LTI system be governed by y(t) + (1/4) dy/dt = 2x(t), where x(t) and y(t) are input and output respectively. Its impulse response is",
+  "options": [
+   "2 e^(-t/4) u(t)",
+   "2 e^(-4t) u(t)",
+   "8 e^(-t/4) u(t)",
+   "8 e^(-4t) u(t)"
+  ],
+  "answer": 3,
+  "solution": "Transfer function 2/(1+s/4)=8/(s+4), inverse Laplace transform 8e^(-4t)u(t).",
+  "question_hi": "एक कारणात्मक LTI प्रणाली y(t) + (1/4) dy/dt = 2x(t) से नियंत्रित है, जहाँ x(t) निवेश और y(t) निर्गत है। इसकी आवेग अनुक्रिया है",
+  "options_hi": [
+   "2 e^(-t/4) u(t)",
+   "2 e^(-4t) u(t)",
+   "8 e^(-t/4) u(t)",
+   "8 e^(-4t) u(t)"
+  ],
+  "solution_hi": "स्थानांतरण फलन 8/(s+4) है, जिसका प्रतिलोम 8e^(-4t)u(t) है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2022,
+  "source": "GATE EE 2022 Q55 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2022/en.pdf (answer key in PDF, verified); official key cross-checked at https://www.iaeacademy.in/study/papers/ee-2022",
+  "subject": "Signals and Systems",
+  "topic": "Fourier Series",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Discrete-time Fourier series of period-N signal x[n] is x[n] = sum_{k=0}^{N-1} a_k e^(j2k pi n/N). A period N=3 signal has non-zero coefficients a_-3 = 2 and a_4 = 1. The signal is",
+  "options": [
+   "2 + 2 e^(-j2 pi n/6) cos(2 pi n/6)",
+   "1 + 2 e^(j2 pi n/6) cos(2 pi n/6)",
+   "1 + 2 e^(j2 pi n/3) cos(2 pi n/6)",
+   "2 + 2 e^(j2 pi n/6) cos(2 pi n/6)"
+  ],
+  "answer": 1,
+  "solution": "a0=a_-3=2 and a1=a_4=1, so x[n]=2+e^(j2 pi n/3) = 1+2e^(j pi n/3)cos(pi n/3).",
+  "question_hi": "आवर्त N वाले विविक्त-काल संकेत x[n] की फूरियर श्रेणी x[n] = sum a_k e^(j2k pi n/N) है। N=3 वाले संकेत के अशून्य गुणांक a_-3 = 2 और a_4 = 1 हैं। संकेत है",
+  "options_hi": [
+   "2 + 2 e^(-j2 pi n/6) cos(2 pi n/6)",
+   "1 + 2 e^(j2 pi n/6) cos(2 pi n/6)",
+   "1 + 2 e^(j2 pi n/3) cos(2 pi n/6)",
+   "2 + 2 e^(j2 pi n/6) cos(2 pi n/6)"
+  ],
+  "solution_hi": "a0=2 और a1=1 है, अतः x[n]=2+e^(j2 pi n/3) है, जो विकल्प B के बराबर है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2022,
+  "source": "GATE EE 2022 Q27 paper with answer key, ExamSIDE/ExamGOAL https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-2022/en.pdf (answer key in PDF, verified); official key cross-checked at https://www.iaeacademy.in/study/papers/ee-2022",
+  "subject": "Electromagnetics",
+  "topic": "Magnetostatics",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A long conducting cylinder of radius b is placed along the z-axis. Current density is J = Ja r^3 zhat for r < b, r being radial distance. Magnetic field intensity H inside the conductor (r < b) is",
+  "options": [
+   "(Ja/4) r^4 phihat",
+   "(Ja/3) r^3 phihat",
+   "(Ja/5) r^4 phihat",
+   "Ja r^3 phihat"
+  ],
+  "answer": 2,
+  "solution": "Ampere's law: H_phi 2 pi r = integral Ja r^3 2 pi r dr = 2 pi Ja r^5/5, so H = (Ja/5) r^4 phihat.",
+  "question_hi": "त्रिज्या b का लंबा चालक बेलन z-अक्ष के अनुदिश रखा है। r < b के लिए धारा घनत्व J = Ja r^3 zhat है, जहाँ r त्रिज्य दूरी है। चालक के अंदर (r < b) चुंबकीय क्षेत्र तीव्रता H है",
+  "options_hi": [
+   "(Ja/4) r^4 phihat",
+   "(Ja/3) r^3 phihat",
+   "(Ja/5) r^4 phihat",
+   "Ja r^3 phihat"
+  ],
+  "solution_hi": "ऐम्पियर नियम से H = (Ja/5) r^4 phihat प्राप्त होता है।"
+ }
+]

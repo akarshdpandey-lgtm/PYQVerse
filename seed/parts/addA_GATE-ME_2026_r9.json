@@ -1,0 +1,106 @@
+[
+  {
+    "exam": "GATE-ME",
+    "subject": "Theory of Machines",
+    "topic": "Idler gear",
+    "year": 2026,
+    "type": "MCQ",
+    "question": "A gear train has five gears. Gear 1 is the driver and meshes with gear 2. Gears 2 and 3 are mounted on the same shaft, so they rotate together. Gear 3 meshes with gear 4, and gear 4 meshes with gear 5, the driven gear. The numbers of teeth are N1, N2, N3, N4 and N5 respectively. Which gear is the idler gear?",
+    "options": [
+      "Gear 4",
+      "Gear 2",
+      "Gear 3",
+      "Gear 1"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "The overall ratio is omega_1/omega_5 = (N2/N1)(N4/N3)(N5/N4) = N2 N5/(N1 N3). N4 cancels, so gear 4 does not affect the magnitude of the ratio and is the idler gear.",
+    "source": "GATE-ME 2026 Q17 — https://questions.collegedunia.com/exams/questions/a-gear-train-with-five-gears-is-shown-in-the-figur-6a672a203eb7e7188439024e (key A, independently solved; gear-train topology transcribed in stem)",
+    "question_hi": "एक गियर ट्रेन में पाँच गियर हैं। गियर 1 चालक है और गियर 2 से जुड़ता है। गियर 2 और 3 एक ही शाफ्ट पर हैं, इसलिए साथ घूमते हैं। गियर 3 गियर 4 से और गियर 4 चालित गियर 5 से जुड़ता है। दाँतों की संख्याएँ क्रमशः N1, N2, N3, N4 और N5 हैं। कौन-सा गियर आइडलर गियर है?",
+    "options_hi": [
+      "गियर 4",
+      "गियर 2",
+      "गियर 3",
+      "गियर 1"
+    ],
+    "solution_hi": "कुल अनुपात omega_1/omega_5 = (N2/N1)(N4/N3)(N5/N4) = N2 N5/(N1 N3) है। N4 कट जाता है, इसलिए गियर 4 अनुपात के परिमाण को प्रभावित नहीं करता और वही आइडलर गियर है।"
+  },
+  {
+    "exam": "GATE-ME",
+    "subject": "Heat Transfer",
+    "topic": "Natural convection between vertical plates",
+    "year": 2026,
+    "type": "MCQ",
+    "question": "A quiescent fluid at temperature T3 is confined between two vertical parallel plates. Plate 1 is at temperature T1 and plate 2 is at temperature T2. Due to heat transfer, the fluid moves upward next to plate 1 and downward next to plate 2, with zero velocity at both plates and at one point in between. The correct relations among T1, T2 and T3 are",
+    "options": [
+      "T1 > T3 and T3 > T2",
+      "T1 > T3 and T3 < T2",
+      "T1 < T3 and T3 < T2",
+      "T1 < T3 and T3 > T2"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "Heated fluid rises, so the fluid next to plate 1 rising means plate 1 is hotter than the bulk fluid: T1 > T3. Cooled fluid sinks, so the fluid next to plate 2 sinking means plate 2 is colder than the bulk: T3 > T2. Hence T1 > T3 > T2.",
+    "source": "GATE-ME 2026 Q27 — https://www.qualifygate.com/gate-previous-years-papers/me/2026/ (key A, independently solved; velocity-profile description transcribed in stem)",
+    "question_hi": "तापमान T3 पर स्थित शांत तरल दो ऊर्ध्वाधर समानांतर प्लेटों के बीच बंद है। प्लेट 1 का तापमान T1 और प्लेट 2 का तापमान T2 है। ऊष्मा स्थानांतरण के कारण तरल प्लेट 1 के पास ऊपर और प्लेट 2 के पास नीचे चलता है, दोनों प्लेटों पर तथा बीच के एक बिंदु पर वेग शून्य है। T1, T2 और T3 के बीच सही संबंध हैं",
+    "options_hi": [
+      "T1 > T3 और T3 > T2",
+      "T1 > T3 और T3 < T2",
+      "T1 < T3 और T3 < T2",
+      "T1 < T3 और T3 > T2"
+    ],
+    "solution_hi": "गर्म तरल ऊपर उठता है, इसलिए प्लेट 1 के पास तरल का ऊपर उठना दर्शाता है कि प्लेट 1 मुख्य तरल से गर्म है: T1 > T3। ठंडा तरल नीचे डूबता है, इसलिए प्लेट 2 मुख्य तरल से ठंडी है: T3 > T2। अतः T1 > T3 > T2।"
+  },
+  {
+    "exam": "GATE-ME",
+    "subject": "Engineering Mechanics",
+    "topic": "Compound beam reaction",
+    "year": 2026,
+    "type": "MCQ",
+    "question": "Two structural members are connected by an internal hinge. A and B are roller supports and C is a pin support. The left member rests on roller A, carries a downward load of 10 kN at 0.5 m from A, and ends at the hinge 1.0 m from A. The right member starts at the hinge, which is 0.2 m to the left of roller B, carries a downward load of 25 kN at 0.2 m to the right of B, and ends at pin support C, 0.8 m to the right of B. Neglecting the mass of the members, the magnitude of the vertical reaction force at C, in kN, is",
+    "options": [
+      "5",
+      "10",
+      "20",
+      "15"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "For the left member, moments about the hinge: R_A x 1.0 = 10 x 0.5, so R_A = 5 kN and the hinge force on the left member is 5 kN upward; hence the left member pushes down on the right member at the hinge with 5 kN. Moments of the right member about B: 5 x 0.2 + R_C x 0.8 = 25 x 0.2, giving R_C = 5 kN.",
+    "source": "GATE-ME 2026 Q41 — https://questions.examside.com/past-years/gate/question/ptwo-structural-members-are-connected-by-a-hinge-and-they-gate-me-engineering-mechanics-engineering-mechanics-static-and-dynamics-0qcqsaxo6k7txmz2 (key A, independently solved; geometry and loads transcribed in stem)",
+    "question_hi": "दो संरचनात्मक सदस्य आंतरिक कब्ज़े से जुड़े हैं। A और B रोलर आलंब हैं और C पिन आलंब है। बायाँ सदस्य रोलर A पर है, A से 0.5 m पर 10 kN का नीचे की ओर भार लेता है और A से 1.0 m पर कब्ज़े पर समाप्त होता है। दायाँ सदस्य कब्ज़े से शुरू होता है, जो रोलर B से 0.2 m बाएँ है, B से 0.2 m दाएँ 25 kN का नीचे की ओर भार लेता है और B से 0.8 m दाएँ पिन आलंब C पर समाप्त होता है। सदस्यों का द्रव्यमान नगण्य मानते हुए, C पर ऊर्ध्वाधर प्रतिक्रिया बल का परिमाण, kN में, है",
+    "options_hi": [
+      "5",
+      "10",
+      "20",
+      "15"
+    ],
+    "solution_hi": "बाएँ सदस्य के लिए कब्ज़े के परितः आघूर्ण: R_A x 1.0 = 10 x 0.5, इसलिए R_A = 5 kN और कब्ज़ा बल 5 kN ऊपर है; अतः बायाँ सदस्य दाएँ सदस्य को कब्ज़े पर 5 kN नीचे धकेलता है। दाएँ सदस्य के B के परितः आघूर्ण से 5 x 0.2 + R_C x 0.8 = 25 x 0.2, जिससे R_C = 5 kN मिलता है।"
+  },
+  {
+    "exam": "GATE-ME",
+    "subject": "Theory of Machines",
+    "topic": "Natural frequency of overhanging beam",
+    "year": 2026,
+    "type": "MCQ",
+    "question": "A 5 kg mass is suspended at the free end of an overhanging massless beam. The beam has a pin support, a roller support 1 m from the pin, and an overhang of 2 m beyond the roller to the free end where the mass hangs. Young's modulus of the beam material is 200 GPa and the area moment of inertia is 10^-8 m^4. The natural frequency of the beam in rad/s is",
+    "options": [
+      "10",
+      "10/3",
+      "5",
+      "20/3"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "solution": "EI = 200 x 10^9 x 10^-8 = 2000 N m^2. For a load P at the overhang end, tip deflection delta = P a^2 (L + a)/(3EI) with L = 1 m and a = 2 m, giving delta = 4P/EI = P/500. Equivalent stiffness k = 500 N/m, so omega_n = sqrt(k/m) = sqrt(500/5) = 10 rad/s.",
+    "source": "GATE-ME 2026 Q42 — https://questions.examside.com/past-years/gate/question/pa-5-kg-mass-is-suspended-at-the-free-end-of-an-overhangin-gate-me-engineering-mechanics-engineering-mechanics-static-and-dynamics-ykh1152ckqldhsms (key A, independently solved; support geometry transcribed in stem)",
+    "question_hi": "एक 5 kg द्रव्यमान अतिलंबित द्रव्यमानहीन धरन के मुक्त सिरे पर लटका है। धरन में एक पिन आलंब, पिन से 1 m पर रोलर आलंब और रोलर से आगे मुक्त सिरे तक 2 m का अतिलंब है जहाँ द्रव्यमान लटका है। धरन पदार्थ का यंग मापांक 200 GPa और क्षेत्रफल जड़त्व आघूर्ण 10^-8 m^4 है। धरन की प्राकृतिक आवृत्ति rad/s में है",
+    "options_hi": [
+      "10",
+      "10/3",
+      "5",
+      "20/3"
+    ],
+    "solution_hi": "EI = 200 x 10^9 x 10^-8 = 2000 N m^2। अतिलंब सिरे पर भार P के लिए सिरा विक्षेप delta = P a^2 (L + a)/(3EI), L = 1 m और a = 2 m, जिससे delta = P/500 मिलता है। तुल्य कठोरता k = 500 N/m, इसलिए omega_n = sqrt(500/5) = 10 rad/s।"
+  }
+]

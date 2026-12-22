@@ -1,0 +1,132 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2008,
+  "source": "GATE-EC 2008 QualifyGate-list Q25 — https://www.qualifygate.com/gate-previous-years-papers/ec/2008/",
+  "subject": "Signals and Systems",
+  "topic": "LTI sinusoidal response",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The impulse response h(t) of an LTI continuous-time system is h(t) = exp(-2t) u(t), where u(t) is the unit step. The output to the sinusoidal input x(t) = 2 cos(2t) for all time t is",
+  "options": [
+   "0",
+   "2^(-0.25) cos(2t - 0.125 pi)",
+   "2^(-0.5) cos(2t - 0.125 pi)",
+   "2^(-0.5) cos(2t - 0.25 pi)"
+  ],
+  "answer": 3,
+  "solution": "H(j2) = 1/(2+j2) has magnitude 1/(2 sqrt(2)) and phase -pi/4, so the output amplitude is 2^(-0.5) with phase lag pi/4.",
+  "question_hi": "एक LTI सतत-समय प्रणाली की आवेग अनुक्रिया h(t) = exp(-2t) u(t) है, जहाँ u(t) इकाई चरण है। सभी समय t के लिए ज्यावक्रीय निवेश x(t) = 2 cos(2t) का निर्गम है",
+  "options_hi": [
+   "0",
+   "2^(-0.25) cos(2t - 0.125 pi)",
+   "2^(-0.5) cos(2t - 0.125 pi)",
+   "2^(-0.5) cos(2t - 0.25 pi)"
+  ],
+  "solution_hi": "H(j2) = 1/(2+j2) का परिमाण 1/(2 sqrt(2)) और कला -pi/4 है, अतः निर्गम आयाम 2^(-0.5) और कला पश्चता pi/4 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2008,
+  "source": "GATE-EC 2008 QualifyGate-list Q26 — https://www.qualifygate.com/gate-previous-years-papers/ec/2008/",
+  "subject": "Signals and Systems",
+  "topic": "Frequency response",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The impulse response h(t) of an LTI continuous-time system is h(t) = exp(-2t) u(t), where u(t) is the unit step. The frequency response H(omega) is",
+  "options": [
+   "1/(1 + j2 omega)",
+   "sin(omega)/omega",
+   "1/(2 + j omega)",
+   "j omega/(2 + j omega)"
+  ],
+  "answer": 2,
+  "solution": "The Fourier transform of exp(-2t)u(t) is 1/(2+j omega).",
+  "question_hi": "एक LTI सतत-समय प्रणाली की आवेग अनुक्रिया h(t) = exp(-2t) u(t) है, जहाँ u(t) इकाई चरण है। आवृत्ति अनुक्रिया H(omega) है",
+  "options_hi": [
+   "1/(1 + j2 omega)",
+   "sin(omega)/omega",
+   "1/(2 + j omega)",
+   "j omega/(2 + j omega)"
+  ],
+  "solution_hi": "exp(-2t)u(t) का फूरिये रूपांतरण 1/(2+j omega) है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2008,
+  "source": "GATE-EC 2008 QualifyGate-list Q36 — https://www.qualifygate.com/gate-previous-years-papers/ec/2008/",
+  "subject": "Electronic Devices",
+  "topic": "MOSFET transconductance",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The drain current of a MOSFET in saturation is given by I_D = K (V_GS - V_T)^2 where K is a constant. The magnitude of the transconductance g_m is",
+  "options": [
+   "K (V_GS - V_T)^2 / V_DS",
+   "2K (V_GS - V_T)",
+   "I_D/(V_GS - V_DS)",
+   "K (V_GS - V_T)^2 / V_GS"
+  ],
+  "answer": 1,
+  "solution": "g_m = dI_D/dV_GS = 2K(V_GS - V_T).",
+  "question_hi": "संतृप्ति में MOSFET की ड्रेन धारा I_D = K (V_GS - V_T)^2 है, जहाँ K एक नियतांक है। ट्रांसकंडक्टेंस g_m का परिमाण है",
+  "options_hi": [
+   "K (V_GS - V_T)^2 / V_DS",
+   "2K (V_GS - V_T)",
+   "I_D/(V_GS - V_DS)",
+   "K (V_GS - V_T)^2 / V_GS"
+  ],
+  "solution_hi": "g_m = dI_D/dV_GS = 2K(V_GS - V_T)।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2008,
+  "source": "GATE-EC 2008 QualifyGate-list Q60 — https://www.qualifygate.com/gate-previous-years-papers/ec/2008/",
+  "subject": "Control Systems",
+  "topic": "Closed-loop stability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A certain system has transfer function G(s) = (s+8)/(s^2 + alpha s - 4), where alpha is a parameter. Consider the standard negative unity feedback configuration. Which statement is true?",
+  "options": [
+   "The closed loop system is never stable for any value of alpha",
+   "For some positive value of alpha, the closed loop system is stable, but not for all positive values",
+   "For all positive values of alpha, the closed loop system is stable",
+   "The closed loop system is stable for all values of alpha, both positive and negative"
+  ],
+  "answer": 2,
+  "solution": "The characteristic polynomial is s^2 + (alpha+1)s + 4, stable iff alpha > -1, so every positive alpha works but not every negative alpha.",
+  "question_hi": "किसी प्रणाली का अंतरण फलन G(s) = (s+8)/(s^2 + alpha s - 4) है, जहाँ alpha एक प्राचल है। मानक ऋणात्मक इकाई फीडबैक विन्यास पर विचार कीजिए। कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "alpha के किसी भी मान के लिए बंद-पाश प्रणाली कभी स्थिर नहीं है",
+   "alpha के कुछ धनात्मक मानों के लिए बंद-पाश प्रणाली स्थिर है, परंतु सभी धनात्मक मानों के लिए नहीं",
+   "alpha के सभी धनात्मक मानों के लिए बंद-पाश प्रणाली स्थिर है",
+   "alpha के सभी मानों, धनात्मक और ऋणात्मक दोनों, के लिए बंद-पाश प्रणाली स्थिर है"
+  ],
+  "solution_hi": "अभिलाक्षणिक बहुपद s^2 + (alpha+1)s + 4 है, जो तभी स्थिर है जब alpha > -1; अतः प्रत्येक धनात्मक alpha कार्य करता है, परंतु प्रत्येक ऋणात्मक alpha नहीं।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2008,
+  "source": "GATE-EC 2008 QualifyGate-list Q64 — https://www.qualifygate.com/gate-previous-years-papers/ec/2008/",
+  "subject": "Engineering Mathematics",
+  "topic": "Matrix exponential",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the matrix P = [[0, 1], [-2, -3]]. The value of exp(P) is",
+  "options": [
+   "[[2e^-2 - 3e^-1, e^-1 - e^-2], [2e^-2 - 2e^-1, 5e^-2 - e^-1]]",
+   "[[e^-2 - e^-1, 2e^-1 - e^-2], [2e^-2 - 4e^-1, 3e^-2 - 2e^-1]]",
+   "[[5e^-2 - e^-1, 3e^-1 - e^-2], [2e^-2 - 6e^-1, 4e^-2 - e^-1]]",
+   "[[2e^-1 - e^-2, e^-1 - e^-2], [-2e^-1 + 2e^-2, -e^-1 + 2e^-2]]"
+  ],
+  "answer": 3,
+  "solution": "The eigenvalues are -1 and -2; writing exp(P) = aP + bI gives a = e^-1 - e^-2 and b = 2e^-1 - e^-2, which yields the last matrix.",
+  "question_hi": "आव्यूह P = [[0, 1], [-2, -3]] पर विचार कीजिए। exp(P) का मान है",
+  "options_hi": [
+   "[[2e^-2 - 3e^-1, e^-1 - e^-2], [2e^-2 - 2e^-1, 5e^-2 - e^-1]]",
+   "[[e^-2 - e^-1, 2e^-1 - e^-2], [2e^-2 - 4e^-1, 3e^-2 - 2e^-1]]",
+   "[[5e^-2 - e^-1, 3e^-1 - e^-2], [2e^-2 - 6e^-1, 4e^-2 - e^-1]]",
+   "[[2e^-1 - e^-2, e^-1 - e^-2], [-2e^-1 + 2e^-2, -e^-1 + 2e^-2]]"
+  ],
+  "solution_hi": "आइगेनमान -1 और -2 हैं; exp(P) = aP + bI लिखने पर a = e^-1 - e^-2 और b = 2e^-1 - e^-2 मिलता है, जिससे अंतिम आव्यूह प्राप्त होता है।"
+ }
+]

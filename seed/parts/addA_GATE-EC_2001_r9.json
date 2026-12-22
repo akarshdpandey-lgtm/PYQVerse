@@ -1,0 +1,54 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2001,
+  "source": "GATE-EC 2001 paper, ExamSIDE item 22; answer independently solved — https://questions.examside.com/past-years/gate/question/given-the-gleftsrighthleftsrightfrac-kslefts1rightlefts3righ-gate-ece-2001-marks-1-5a87e28bd3dfe.htm",
+  "subject": "Control Systems",
+  "topic": "Root locus asymptotes centroid",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Given G(s)H(s) = K/[s(s+1)(s+3)], the point of intersection of the asymptotes of the root loci with the real axis is",
+  "options": [
+   "-4",
+   "1.33",
+   "-1.33",
+   "4"
+  ],
+  "answer": 2,
+  "solution": "The centroid is (sum of pole real parts - sum of zero real parts)/(P - Z) = (0 - 1 - 3)/3 = -4/3 ≈ -1.33.",
+  "question_hi": "G(s)H(s) = K/[s(s+1)(s+3)] दिया गया है। मूल पथ की अनंतस्पर्शियों का वास्तविक अक्ष से प्रतिच्छेदन बिंदु है",
+  "options_hi": [
+   "-4",
+   "1.33",
+   "-1.33",
+   "4"
+  ],
+  "solution_hi": "केन्द्रक (ध्रुवों के वास्तविक भागों का योग - शून्यों के वास्तविक भागों का योग)/(P - Z) = (0 - 1 - 3)/3 = -4/3 ≈ -1.33 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2001,
+  "source": "GATE-EC 2001 paper, ExamSIDE item 45; answer independently solved — https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-2001",
+  "subject": "Engineering Mathematics",
+  "topic": "Second-order differential equation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Solve the differential equation d^2y/dx^2 + y = x with the conditions (i) at x = 0, y = 1 and (ii) at x = 0, y' = 1. The solution y is",
+  "options": [
+   "cos x + x^2",
+   "cos x - x",
+   "cos x + x",
+   "sin x + x^2"
+  ],
+  "answer": 2,
+  "solution": "The complementary function is C1 cos x + C2 sin x and a particular integral is x, so y = C1 cos x + C2 sin x + x. y(0)=1 gives C1=1 and y'(0)=1 gives C2=0, hence y = cos x + x.",
+  "question_hi": "अवकल समीकरण d^2y/dx^2 + y = x को शर्तों (i) x = 0 पर y = 1 और (ii) x = 0 पर y' = 1 के साथ हल कीजिए। हल y है",
+  "options_hi": [
+   "cos x + x^2",
+   "cos x - x",
+   "cos x + x",
+   "sin x + x^2"
+  ],
+  "solution_hi": "पूरक फलन C1 cos x + C2 sin x है और एक विशेष समाकल x है, अतः y = C1 cos x + C2 sin x + x है। y(0)=1 से C1=1 और y'(0)=1 से C2=0 मिलता है, अतः y = cos x + x है।"
+ }
+]

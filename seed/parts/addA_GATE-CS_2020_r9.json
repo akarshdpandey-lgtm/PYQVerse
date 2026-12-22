@@ -1,0 +1,158 @@
+[
+ {
+  "exam": "GATE-CS",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Graph Algorithms",
+  "year": 2020,
+  "type": "MCQ",
+  "question": "Let G = (V, E) be a directed weighted graph with weight function w: E -> R. For a function f: V -> R, define w'(u, v) = w(u, v) + f(u) - f(v) for each edge (u, v). Which option completes the sentence so that it is TRUE? 'The shortest paths in G under w are shortest paths under w' too, __________.'",
+  "options": [
+   "for every f: V -> R",
+   "if and only if for all u in V, f(u) is positive",
+   "if and only if for all u in V, f(u) is negative",
+   "if and only if f(u) is the distance from s to u in the graph obtained by adding a new vertex s and zero-weight edges from s to every vertex"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "For any path from u to v, w' changes the total by f(u) - f(v) (telescoping), the same for all u-v paths, so shortest paths are preserved for every f. Official answer A.",
+  "source": "GATE-CS 2020 Q40 https://iaeacademy.in/study/data-structures-algorithms/graph-algorithms/cs-2020-q40",
+  "question_hi": "मान लीजिए G = (V, E) निर्देशित भारित ग्राफ़ है, भार फलन w: E -> R। f: V -> R के लिए प्रत्येक किनारे (u, v) पर w'(u, v) = w(u, v) + f(u) - f(v)। कौन-सा विकल्प वाक्य को सत्य बनाता है? 'w के अंतर्गत G के सबसे छोटे पथ w' के अंतर्गत भी सबसे छोटे पथ हैं, __________।'",
+  "options_hi": [
+   "प्रत्येक f: V -> R के लिए",
+   "यदि और केवल यदि सभी u in V के लिए f(u) धनात्मक है",
+   "यदि और केवल यदि सभी u in V के लिए f(u) ऋणात्मक है",
+   "यदि और केवल यदि f(u), नया शीर्ष s और s से प्रत्येक शीर्ष तक शून्य-भार किनारे जोड़कर बने ग्राफ़ में s से u की दूरी है"
+  ],
+  "solution_hi": "u से v के किसी भी पथ का भार w' में f(u) - f(v) से बदलता है, जो सभी u-v पथों के लिए समान है, अतः प्रत्येक f के लिए सबसे छोटे पथ बने रहते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Trees",
+  "year": 2020,
+  "type": "MCQ",
+  "question": "In a balanced binary search tree with n elements, what is the worst case time complexity of reporting all elements in the range [a, b]? Assume the number of reported elements is k.",
+  "options": [
+   "Theta(log n)",
+   "Theta(log n + k)",
+   "Theta(k log n)",
+   "Theta(n log k)"
+  ],
+  "answer": 1,
+  "difficulty": 2,
+  "solution": "Locate the first element >= a in Theta(log n), then traverse the k reported elements in Theta(k) using inorder successors. Total Theta(log n + k).",
+  "source": "GATE-CS 2020 Q (range reporting) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-2020/HNeNiNpfQVuA2ymmCC1da9i2ynkcvdgzjw; official key not available, independently verified",
+  "question_hi": "n अवयवों वाले संतुलित बाइनरी सर्च ट्री में परास [a, b] के सभी अवयव बताने की सबसे खराब स्थिति समय जटिलता क्या है? बताए गए अवयवों की संख्या k मानिए।",
+  "options_hi": [
+   "Theta(log n)",
+   "Theta(log n + k)",
+   "Theta(k log n)",
+   "Theta(n log k)"
+  ],
+  "solution_hi": "a से बड़ा या बराबर पहला अवयव Theta(log n) में खोजें, फिर k अवयव Theta(k) में बताएँ। कुल Theta(log n + k)।"
+ },
+ {
+  "exam": "GATE-CS",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Recurrence Relations",
+  "year": 2020,
+  "type": "MCQ",
+  "question": "For parameters a and b, both of which are omega(1), T(n) = T(n^(1/a)) + 1, and T(b) = 1. Then T(n) is",
+  "options": [
+   "Theta(log_a log_b n)",
+   "Theta(log_{ab} n)",
+   "Theta(log_b log_a n)",
+   "Theta(log_2 log_2 n)"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "After k steps, T(n) = T(n^(1/a^k)) + k. Setting n^(1/a^k) = b gives a^k = log_b n, so k = log_a log_b n. Official answer A.",
+  "source": "GATE-CS 2020 Q2 https://questions.examside.com/past-years/gate/question/for-parameters-a-and-b-both-of-which-are-omega-left-1-gate-cse-algorithms-complexity-analysis-and-asymptotic-notations-cnvuefii2occqozs",
+  "question_hi": "प्राचलों a और b के लिए, दोनों omega(1) हैं, T(n) = T(n^(1/a)) + 1, और T(b) = 1। तब T(n) है",
+  "options_hi": [
+   "Theta(log_a log_b n)",
+   "Theta(log_{ab} n)",
+   "Theta(log_b log_a n)",
+   "Theta(log_2 log_2 n)"
+  ],
+  "solution_hi": "k चरणों के बाद T(n) = T(n^(1/a^k)) + k। n^(1/a^k) = b रखने पर a^k = log_b n, अतः k = log_a log_b n।"
+ },
+ {
+  "exam": "GATE-CS",
+  "subject": "Discrete Mathematics",
+  "topic": "Mathematical Logic",
+  "year": 2020,
+  "type": "MCQ",
+  "question": "Which one of the following predicate formulae is NOT logically valid? Note that W is a predicate formula without any free occurrence of x.",
+  "options": [
+   "forall x (p(x) or W) is equivalent to (forall x p(x)) or W",
+   "exists x (p(x) and W) is equivalent to (exists x p(x)) and W",
+   "forall x (p(x) -> W) is equivalent to (forall x p(x)) -> W",
+   "exists x (p(x) -> W) is equivalent to (forall x p(x)) -> W"
+  ],
+  "answer": 2,
+  "difficulty": 2,
+  "solution": "forall x (p(x) -> W) is equivalent to (exists x p(x)) -> W, not to (forall x p(x)) -> W. The other three equivalences hold since x is not free in W. Official answer C.",
+  "source": "GATE-CS 2020 Q39 https://iaeacademy.in/study/discrete-mathematics/logic/cs-2020-q39",
+  "question_hi": "निम्नलिखित में से कौन-सा विधेय सूत्र तार्किक रूप से वैध नहीं है? ध्यान दें कि W ऐसा विधेय सूत्र है जिसमें x की कोई मुक्त उपस्थिति नहीं है।",
+  "options_hi": [
+   "forall x (p(x) or W), (forall x p(x)) or W के समतुल्य है",
+   "exists x (p(x) and W), (exists x p(x)) and W के समतुल्य है",
+   "forall x (p(x) -> W), (forall x p(x)) -> W के समतुल्य है",
+   "exists x (p(x) -> W), (forall x p(x)) -> W के समतुल्य है"
+  ],
+  "solution_hi": "forall x (p(x) -> W), (exists x p(x)) -> W के समतुल्य है, (forall x p(x)) -> W के नहीं। अन्य तीन समतुल्यताएँ सत्य हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "subject": "Operating Systems",
+  "topic": "Disk Scheduling",
+  "year": 2020,
+  "type": "MCQ",
+  "question": "Five disk access requests (request id, cylinder number) are in the scheduler queue: (P, 155), (Q, 85), (R, 110), (S, 30), (T, 115). The head is at cylinder 100 and the scheduler follows Shortest Seek Time First. Which statement is FALSE?",
+  "options": [
+   "T is serviced before P.",
+   "Q is serviced after S, but before T.",
+   "The head reverses its direction of movement between servicing of Q and P.",
+   "R is serviced before P."
+  ],
+  "answer": 1,
+  "difficulty": 2,
+  "solution": "SSTF order from 100: R(110), T(115), Q(85), S(30), P(155). So Q is serviced before S and after T, making the second statement false. Official answer B.",
+  "source": "GATE-CS 2020 Q35 https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-2020/VC26aaAhDhxTWxWsBc1da9i2ynkcu1q1q8",
+  "question_hi": "शेड्यूलर कतार में पाँच डिस्क अनुरोध (अनुरोध id, सिलिंडर नंबर) हैं: (P, 155), (Q, 85), (R, 110), (S, 30), (T, 115)। हेड सिलिंडर 100 पर है और शेड्यूलर Shortest Seek Time First अपनाता है। कौन-सा कथन असत्य है?",
+  "options_hi": [
+   "T की सेवा P से पहले होती है।",
+   "Q की सेवा S के बाद, पर T से पहले होती है।",
+   "Q और P की सेवा के बीच हेड अपनी गति की दिशा उलटता है।",
+   "R की सेवा P से पहले होती है।"
+  ],
+  "solution_hi": "100 से SSTF क्रम: R(110), T(115), Q(85), S(30), P(155)। अतः Q की सेवा S से पहले और T के बाद होती है, दूसरा कथन असत्य है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "subject": "General Aptitude",
+  "topic": "Numerical Aptitude",
+  "year": 2020,
+  "type": "MCQ",
+  "question": "Two straight lines are drawn perpendicular to each other in the X-Y plane. If alpha and beta are the acute angles the straight lines make with the X-axis, then alpha + beta is ______.",
+  "options": [
+   "60 degrees",
+   "90 degrees",
+   "120 degrees",
+   "180 degrees"
+  ],
+  "answer": 1,
+  "difficulty": 1,
+  "solution": "The two lines and the X-axis form a triangle whose angles are 90, alpha and beta, so alpha + beta = 90 degrees.",
+  "source": "GATE-CS 2020 GA Q9 https://questions.examside.com/past-years/gate/question/two-straight-lines-are-drawn-perpendicular-to-each-other-in-gate-cse-general-aptitude-numerical-ability-ua1czwnpsrjhmwfj",
+  "question_hi": "X-Y तल में दो सरल रेखाएँ एक-दूसरे के लंबवत खींची गई हैं। यदि alpha और beta वे न्यून कोण हैं जो रेखाएँ X-अक्ष से बनाती हैं, तो alpha + beta है ______।",
+  "options_hi": [
+   "60 डिग्री",
+   "90 डिग्री",
+   "120 डिग्री",
+   "180 डिग्री"
+  ],
+  "solution_hi": "दोनों रेखाएँ और X-अक्ष एक त्रिभुज बनाते हैं जिसके कोण 90, alpha और beta हैं, अतः alpha + beta = 90 डिग्री।"
+ }
+]

@@ -1,0 +1,28 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 2023,
+  "source": "GATE-EE 2023 Q38 — https://iaeacademy.in/study/papers/ee-2023 (official answer key via IAE, independently solved)",
+  "subject": "Control Systems",
+  "topic": "Compensators",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider a lead compensator of the form K(s) = (1 + s/a)/(1 + s/(beta a)), beta > 1, a > 0. The frequency at which this compensator produces maximum phase lead is 4 rad/s. At this frequency, the gain amplification provided by the controller, assuming asymptotic Bode-magnitude plot of K(s), is 6 dB. The values of a, beta, respectively, are",
+  "options": [
+   "1, 16",
+   "2, 4",
+   "3, 5",
+   "2.66, 2.25"
+  ],
+  "answer": 1,
+  "solution": "Maximum phase lead occurs at w_m = a sqrt(beta) = 4. The asymptotic gain there is 10 log10(beta) = 6 dB, giving beta = 4 and a = 4/2 = 2.",
+  "question_hi": "K(s) = (1 + s/a)/(1 + s/(beta a)), beta > 1, a > 0 रूप के लीड कम्पेन्सेटर पर विचार कीजिए। जिस आवृत्ति पर यह कम्पेन्सेटर अधिकतम कला अग्रता देता है वह 4 rad/s है। इस आवृत्ति पर, K(s) के असिम्प्टोटिक बोड-परिमाण आलेख को मानते हुए, नियंत्रक द्वारा दिया गया लाभ प्रवर्धन 6 dB है। a, beta के मान क्रमशः हैं",
+  "options_hi": [
+   "1, 16",
+   "2, 4",
+   "3, 5",
+   "2.66, 2.25"
+  ],
+  "solution_hi": "अधिकतम कला अग्रता w_m = a sqrt(beta) = 4 पर होती है। वहाँ असिम्प्टोटिक लाभ 10 log10(beta) = 6 dB है, जिससे beta = 4 और a = 4/2 = 2 मिलता है।"
+ }
+]

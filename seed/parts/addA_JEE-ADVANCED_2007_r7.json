@@ -1,0 +1,54 @@
+[
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2007,
+    "source": "IIT-JEE 2007 Paper 2 https://qlariity.com/pyq/jee-advanced/maths/vector-algebra/let-a-b-c-be-unit-vectors-such-that-mat-vector-algebra-cross-product-076",
+    "subject": "Mathematics",
+    "topic": "Matrices, Determinants and Vectors",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "Let a, b, c be unit vectors such that a + b + c = 0. Which one of the following is correct?",
+    "options": [
+      "a x b = b x c = c x a = 0",
+      "a x b = b x c = c x a != 0",
+      "a x b = b x c = a x c != 0",
+      "a x b, b x c, c x a are mutually perpendicular"
+    ],
+    "answer": 1,
+    "solution": "Crossing a+b+c=0 with a gives a x b = c x a, and crossing with b gives b x c = a x b. Also |a+b|=|c|=1 gives a.b = -1/2, so |a x b| = sqrt(3)/2 != 0.",
+    "question_hi": "मान लीजिए a, b, c इकाई सदिश हैं जिनके लिए a + b + c = 0 है। निम्नलिखित में से कौन-सा सही है?",
+    "options_hi": [
+      "a x b = b x c = c x a = 0",
+      "a x b = b x c = c x a != 0",
+      "a x b = b x c = a x c != 0",
+      "a x b, b x c, c x a परस्पर लंबवत हैं"
+    ],
+    "solution_hi": "a+b+c=0 का a के साथ क्रॉस गुणन करने पर a x b = c x a मिलता है और b के साथ क्रॉस गुणन करने पर b x c = a x b मिलता है। साथ ही |a+b|=|c|=1 से a.b = -1/2, अतः |a x b| = sqrt(3)/2 != 0 है।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2007,
+    "source": "IIT-JEE 2007 Paper 2 https://qlariity.com/pyq/jee-advanced/maths/probability/let-e-c-denote-the-complement-of-an-event-mat-probability-conditional-probability-024",
+    "subject": "Mathematics",
+    "topic": "Probability",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "Let E^c denote the complement of an event E. Let E, F, G be pairwise independent events with P(G) > 0 and P(E cap F cap G) = 0. Then P(E^c cap F^c | G) equals",
+    "options": [
+      "P(E^c) + P(F^c)",
+      "P(E^c) - P(F^c)",
+      "P(E^c) - P(F)",
+      "P(E) - P(F^c)"
+    ],
+    "answer": 2,
+    "solution": "P(E^c cap F^c cap G) = P(G) - P(E cap G) - P(F cap G) + P(E cap F cap G) = P(G)[1 - P(E) - P(F)] by pairwise independence. Dividing by P(G) gives 1 - P(E) - P(F) = P(E^c) - P(F).",
+    "question_hi": "मान लीजिए E^c किसी घटना E का पूरक है। E, F, G युग्मतः स्वतंत्र घटनाएँ हैं, P(G) > 0 और P(E cap F cap G) = 0 है। तब P(E^c cap F^c | G) बराबर है",
+    "options_hi": [
+      "P(E^c) + P(F^c)",
+      "P(E^c) - P(F^c)",
+      "P(E^c) - P(F)",
+      "P(E) - P(F^c)"
+    ],
+    "solution_hi": "P(E^c cap F^c cap G) = P(G) - P(E cap G) - P(F cap G) + P(E cap F cap G) = P(G)[1 - P(E) - P(F)], युग्मतः स्वतंत्रता से। P(G) से भाग देने पर 1 - P(E) - P(F) = P(E^c) - P(F) मिलता है।"
+  }
+]

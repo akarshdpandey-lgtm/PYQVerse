@@ -1,0 +1,80 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 1999,
+  "source": "GATE EE 1999 Q31, https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-1999/en.pdf, answer key in PDF, independently solved",
+  "subject": "Electrical Machines",
+  "topic": "DC Shunt Motor",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A DC shunt motor is running at 1200 rpm, when excited with 220 V DC. Neglecting the losses and saturation, the speed of the motor when connected to a 175 V DC supply is:",
+  "options": [
+   "750 RPM",
+   "900 RPM",
+   "1050 RPM",
+   "1200 RPM"
+  ],
+  "answer": 3,
+  "solution": "For a shunt motor the flux is proportional to the supply voltage (field across the supply) and speed is proportional to back emf divided by flux. With losses neglected back emf equals supply voltage, so voltage and flux change in the same ratio and speed stays 1200 rpm.",
+  "question_hi": "एक DC शंट मोटर 220 V DC से उत्तेजित होने पर 1200 rpm पर चल रही है। हानियों और संतृप्ति को नगण्य मानते हुए, 175 V DC आपूर्ति से जोड़ने पर मोटर की गति है:",
+  "options_hi": [
+   "750 RPM",
+   "900 RPM",
+   "1050 RPM",
+   "1200 RPM"
+  ],
+  "solution_hi": "शंट मोटर में फ्लक्स आपूर्ति वोल्टता के समानुपाती होता है और गति पश्च emf बटा फ्लक्स के समानुपाती होती है। हानियाँ नगण्य मानने पर पश्च emf आपूर्ति वोल्टता के बराबर है, अतः वोल्टता और फ्लक्स एक ही अनुपात में बदलते हैं और गति 1200 rpm ही रहती है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1999,
+  "source": "GATE EE 1999 Q32, https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-1999/en.pdf, answer key in PDF, independently solved",
+  "subject": "Electrical Machines",
+  "topic": "Transformer Regulation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 10 kVA, 400 V/200 V, single phase transformer with a percentage resistance of 3% and percentage reactance of 6% is supplying a current of 50 A to a resistive load. The value of the load voltage is:",
+  "options": [
+   "194 V",
+   "390 V",
+   "192 V",
+   "196 V"
+  ],
+  "answer": 0,
+  "solution": "Rated secondary current is 10000/200 = 50 A, so the transformer is at full load. For a resistive (unity power factor) load the regulation is approximately %R cos(phi) + %X sin(phi) = 3% + 0 = 3%, giving load voltage 200 x 0.97 = 194 V.",
+  "question_hi": "3% प्रतिशत प्रतिरोध और 6% प्रतिशत प्रतिघात वाला 10 kVA, 400 V/200 V एकल-कला ट्रांसफॉर्मर प्रतिरोधी भार को 50 A धारा दे रहा है। भार वोल्टता का मान है:",
+  "options_hi": [
+   "194 V",
+   "390 V",
+   "192 V",
+   "196 V"
+  ],
+  "solution_hi": "रेटेड द्वितीयक धारा 10000/200 = 50 A है, अतः ट्रांसफॉर्मर पूर्ण भार पर है। प्रतिरोधी (इकाई शक्ति गुणक) भार के लिए नियमन लगभग %R cos(phi) + %X sin(phi) = 3% है, अतः भार वोल्टता 200 x 0.97 = 194 V है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1999,
+  "source": "GATE EE 1999 Q40, https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-1999/en.pdf, answer key in PDF, independently solved",
+  "subject": "Electrical Machines",
+  "topic": "Alternator Rating",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A three phase alternator is wound with a 60 degree phase-spread armature windings and develops 300 kVA. If the armature is reconnected utilizing all the coils for single phase operation with a phase spread of 180 degrees, the new rating of the machine is",
+  "options": [
+   "100 kVA",
+   "200 kVA",
+   "250 kVA",
+   "300 kVA"
+  ],
+  "answer": 1,
+  "solution": "Distribution factor for 60 degree spread is sin(30)/(pi/6) = 0.955; for 180 degree spread it is sin(90)/(pi/2) = 0.637. Using all coils in single phase, rating scales by (2/3) x (0.637/0.955) relative to the three-phase rating, giving 300 x 2/3 = 200 kVA.",
+  "question_hi": "त्रि-कला प्रत्यावर्तक 60 अंश कला-विस्तार वाले आर्मेचर कुंडलन से कुंडलित है और 300 kVA विकसित करता है। यदि आर्मेचर को सभी कुंडलियों का उपयोग करके 180 अंश कला-विस्तार के साथ एकल-कला प्रचालन के लिए पुनः जोड़ा जाए, तो मशीन की नई रेटिंग है",
+  "options_hi": [
+   "100 kVA",
+   "200 kVA",
+   "250 kVA",
+   "300 kVA"
+  ],
+  "solution_hi": "60 अंश विस्तार के लिए वितरण गुणक sin(30)/(pi/6) = 0.955 है; 180 अंश विस्तार के लिए sin(90)/(pi/2) = 0.637 है। सभी कुंडलियों के एकल-कला उपयोग पर रेटिंग त्रि-कला रेटिंग की (2/3) x (0.637/0.955) गुना होती है, अर्थात 300 x 2/3 = 200 kVA।"
+ }
+]

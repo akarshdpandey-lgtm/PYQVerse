@@ -1,0 +1,28 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2008,
+  "source": "GATE CSE 2008 gate-cse-2008 Q29 (ExamGOAL numbering, answer key in PDF), https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2008/en.pdf",
+  "subject": "Computer Organization",
+  "topic": "Register windows",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The use of multiple register windows with overlap causes a reduction in the number of memory accesses for: I. Function locals and parameters II. Register saves and restores III. Instruction fetches",
+  "options": [
+   "I only",
+   "II only",
+   "III only",
+   "I, II and III"
+  ],
+  "answer": 0,
+  "solution": "Overlapping windows make the caller's output registers the callee's input registers, so locals/parameters pass without memory access. Register saves/restores on window overflow and instruction fetches are not reduced by overlap itself.",
+  "question_hi": "अतिव्यापी (overlap) बहु रजिस्टर विंडो के उपयोग से किनके लिए मेमोरी अभिगमों की संख्या घटती है: I. फलन के स्थानीय चर और प्राचल II. रजिस्टर सेव और रिस्टोर III. निर्देश फ़ेच",
+  "options_hi": [
+   "केवल I",
+   "केवल II",
+   "केवल III",
+   "I, II और III"
+  ],
+  "solution_hi": "अतिव्यापी विंडो में कॉलर के आउटपुट रजिस्टर ही कैली के इनपुट रजिस्टर बन जाते हैं, इसलिए स्थानीय चर/प्राचल बिना मेमोरी अभिगम के मिल जाते हैं। विंडो ओवरफ़्लो पर सेव/रिस्टोर और निर्देश फ़ेच अतिव्यापन से नहीं घटते।"
+ }
+]
