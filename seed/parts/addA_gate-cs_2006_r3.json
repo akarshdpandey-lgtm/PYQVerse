@@ -1,0 +1,314 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CSE 2006 Q11 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Shortest Path",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "To implement Dijkstra’s shortest path algorithm on unweighted graphs so that it runs in linear time, the data structure to be used is:",
+  "options": [
+   "Queue",
+   "Stack",
+   "Heap",
+   "B-Tree"
+  ],
+  "answer": 0,
+  "solution": "On unweighted graphs Dijkstra reduces to BFS, which uses a queue for linear time.",
+  "question_hi": "Unweighted graphs पर Dijkstra के shortest path algorithm को linear time में चलाने के लिए उपयोग की जाने वाली data structure है:",
+  "options_hi": [
+   "Queue",
+   "Stack",
+   "Heap",
+   "B-Tree"
+  ],
+  "solution_hi": "Unweighted graphs पर Dijkstra BFS बन जाता है, जो linear time के लिए queue उपयोग करता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CSE 2006 Q14 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "NP-Hardness",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let SHAM3 be the problem of finding a Hamiltonian cycle in a graph G = (V, E) with |V| divisible by 3 and DHAM3 be the problem of determining if a Hamiltonian cycle exists in such graphs. Which one of the following is true?",
+  "options": [
+   "Both DHAM3 and SHAM3 are NP-hard",
+   "SHAM3 is NP-hard, but DHAM3 is not",
+   "DHAM3 is NP-hard, but SHAM3 is not",
+   "Neither DHAM3 nor SHAM3 is NP-hard"
+  ],
+  "answer": 0,
+  "solution": "Both the decision and search versions of Hamiltonian cycle remain NP-hard even with |V| divisible by 3.",
+  "question_hi": "माना SHAM3 graph G = (V, E) में Hamiltonian cycle खोजने की problem है जहाँ |V| 3 से विभाज्य है, और DHAM3 यह तय करने की problem है कि ऐसे graphs में Hamiltonian cycle है या नहीं। निम्न में से कौन-सा सत्य है?",
+  "options_hi": [
+   "DHAM3 और SHAM3 दोनों NP-hard हैं",
+   "SHAM3 NP-hard है, परंतु DHAM3 नहीं",
+   "DHAM3 NP-hard है, परंतु SHAM3 नहीं",
+   "न DHAM3 न SHAM3 NP-hard है"
+  ],
+  "solution_hi": "Hamiltonian cycle के decision और search दोनों versions |V| के 3 से विभाज्य होने पर भी NP-hard रहते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CSE 2006 Q22 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf",
+  "subject": "Compiler Design",
+  "topic": "Code Optimization",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following C code segment. for (i = 0; i < n; i++) { for (j=0; j < n; j++) { if (i%2) { x += (4*j + 5*i); y += (7 + 4*j); } } } Which one of the following is false?",
+  "options": [
+   "The code contains loop invariant computation",
+   "There is scope of common sub-expression elimination in this code",
+   "There is scope of strength reduction in this code",
+   "There is scope of dead code elimination in this code"
+  ],
+  "answer": 3,
+  "solution": "There is loop-invariant computation, common subexpressions and strength-reduction scope, but no dead code.",
+  "question_hi": "C code segment: for (i = 0; i < n; i++) { for (j = 0; j < n; j++) { if (i % 2) { x += (4*j + 5*i); y += (7 + 4*j); } } } निम्न में से कौन-सा false है?",
+  "options_hi": [
+   "Code में loop invariant computation है",
+   "इस code में common sub-expression elimination की गुंजाइश है",
+   "इस code में strength reduction की गुंजाइश है",
+   "इस code में dead code elimination की गुंजाइश है"
+  ],
+  "solution_hi": "Loop-invariant computation, common subexpressions और strength-reduction की गुंजाइश है, परंतु dead code नहीं है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CSE 2006 Q42 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf",
+  "subject": "Programming",
+  "topic": "Recursion",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The following function computes the value of mCn correctly for all legal values m and n (m≥1,n≥0 and m>n) int func(int m, int n) { if (E) return 1; else return(func(m -1, n) + func(m - 1, n - 1)); } In the above function, which of the following is the correct expression for E?",
+  "options": [
+   "(n = = 0) || (m = = 1)",
+   "(n = = 0) && (m = = 1)",
+   "(n = = 0) || (m = = n)",
+   "(n = = 0) && (m = = n)"
+  ],
+  "answer": 2,
+  "solution": "Base case for mCn: n = 0 or m = n gives 1.",
+  "question_hi": "Function सभी legal मानों m और n (m >= 1, n >= 0 और m > n) के लिए mCn का मान सही compute करता है: int func(int m, int n) { if (E) return 1; else return (func(m-1, n) + func(m-1, n-1)); } E के लिए सही expression कौन-सा है?",
+  "options_hi": [
+   "(n = = 0) || (m = = 1)",
+   "(n = = 0) && (m = = 1)",
+   "(n = = 0) || (m = = n)",
+   "(n = = 0) && (m = = n)"
+  ],
+  "solution_hi": "mCn का base case: n = 0 या m = n पर 1 मिलता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CSE 2006 Q44 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Binary Tree",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a binary tree, the number of internal nodes of degree 1 is 5, and the number of internal nodes of degree 2 is 10. The number of leaf nodes in the binary tree is",
+  "options": [
+   "10",
+   "11",
+   "12",
+   "15"
+  ],
+  "answer": 1,
+  "solution": "Leaf nodes = internal nodes of degree 2 + 1 = 10 + 1 = 11.",
+  "question_hi": "Binary tree में degree 1 वाले internal nodes 5 हैं, और degree 2 वाले internal nodes 10 हैं। Binary tree में leaf nodes की संख्या है",
+  "options_hi": [
+   "10",
+   "11",
+   "12",
+   "15"
+  ],
+  "solution_hi": "Leaf nodes = degree 2 वाले internal nodes + 1 = 10 + 1 = 11।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CSE 2006 Q47 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Heap",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An array X of n distinct integers is interpreted as a complete binary tree. The index of the first element of the array is 0. The index of the parent of element X[i],i≠0 is?",
+  "options": [
+   "⌊ i/2 ⌋",
+   "⌈ (i-1)/2 ⌉",
+   "⌈ i/2 ⌉",
+   "⌈ i/2 - 1 ⌉"
+  ],
+  "answer": 3,
+  "solution": "With 0-based indexing, parent of X[i] is at index ceil(i/2) - 1.",
+  "question_hi": "n distinct integers का array X complete binary tree के रूप में समझा जाता है। Array के पहले element का index 0 है। Element X[i], i != 0, के parent का index है?",
+  "options_hi": [
+   "⌊ i/2 ⌋",
+   "⌈ (i-1)/2 ⌉",
+   "⌈ i/2 ⌉",
+   "⌈ i/2 - 1 ⌉"
+  ],
+  "solution_hi": "0-based indexing में X[i] का parent index ceil(i/2) - 1 पर होता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CSE 2006 Q48 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Heap",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An array X of n distinct integers is interpreted as a complete binary tree. The index of the first element of the array is 0. If only the root node does not satisfy the heap property, the algorithm to convert the complete binary tree into a heap has the best asymptotic time complexity of",
+  "options": [
+   "O(n)",
+   "O(log n)",
+   "O(nlog n)",
+   "O(n log log n)"
+  ],
+  "answer": 1,
+  "solution": "Only the root violates heap property, so one heapify-down pass costs O(log n).",
+  "question_hi": "n distinct integers का array X complete binary tree के रूप में समझा जाता है। पहले element का index 0 है। यदि केवल root node heap property संतुष्ट नहीं करता, तो complete binary tree को heap में बदलने वाले algorithm की सर्वोत्तम asymptotic time complexity है",
+  "options_hi": [
+   "O(n)",
+   "O(log n)",
+   "O(nlog n)",
+   "O(n log log n)"
+  ],
+  "solution_hi": "केवल root heap property तोड़ता है, इसलिए एक heapify-down pass में O(log n) लगता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CSE 2006 Q49 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Heap",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An array X of n distinct integers is interpreted as a complete binary tree. The index of the first element of the array is 0. If the root node is at level 0, the level of element X[i], i ≠ 0, is",
+  "options": [
+   "⌊log2 i⌋",
+   "⌈log2 (i + 1)⌉",
+   "⌊log2 (i + 1)⌋",
+   "⌈log2 i⌉"
+  ],
+  "answer": 2,
+  "solution": "Level of X[i] with root at level 0 is floor(log2(i+1)).",
+  "question_hi": "n distinct integers का array X complete binary tree के रूप में समझा जाता है। पहले element का index 0 है। यदि root node level 0 पर है, तो element X[i], i != 0, का level है",
+  "options_hi": [
+   "⌊log2 i⌋",
+   "⌈log2 (i + 1)⌉",
+   "⌊log2 (i + 1)⌋",
+   "⌈log2 i⌉"
+  ],
+  "solution_hi": "Root level 0 पर हो तो X[i] का level floor(log2(i+1)) है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CSE 2006 Q55 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf",
+  "subject": "DBMS",
+  "topic": "SQL Queries",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the relation account (customer, balance) where customer is a primary key and there are no null values. We would like to rank customers according to decreasing balance. The customer with the largest balance gets rank 1. Ties are not broke but ranks are skipped: if exactly two customers have the largest balance they each get rank 1 and rank 2 is not assigned. Query1: Select A.customer, count(B.customer) From account A, account B Where A.balance <=B.balance Group by A.customer Query2: Select A.customer, 1+count(B.customer) From account A, account B Where A.balance < B.balance Group by A.customer Consider these statements about Query1 and Query2. 1. Query1 will produce the same row set as Query2 for some but not all databases. 2. Both Query1 and Query2 are correct implementation of the specification 3. Query1 is a correct implementation of the specification but Query2 is not 4. Neither Query1 nor Query2 is a correct implementation of the specification 5. Assigning rank with a pure relational query takes less time than scanning in decreasing balance order assigning ranks using ODBC. Which two of the above statements are correct?",
+  "options": [
+   "2 and 5",
+   "1 and 3",
+   "1 and 4",
+   "3 and 5"
+  ],
+  "answer": 2,
+  "solution": "Both queries miscount ranks when ties occur, so statements 1 and 4 are correct.",
+  "question_hi": "Relation account (customer, balance) है जहाँ customer primary key है और null values नहीं हैं। Customers को घटते balance के अनुसार rank देना है। सबसे अधिक balance वाले को rank 1 मिलता है। Ties नहीं तोड़े जाते परंतु ranks छोड़े जाते हैं: यदि ठीक दो customers का सबसे अधिक balance है तो दोनों को rank 1 मिलता है और rank 2 नहीं दिया जाता। Query1: Select A.customer, count(B.customer) From account A, account B Where A.balance <= B.balance Group by A.customer. Query2: Select A.customer, 1 + count(B.customer) From account A, account B Where A.balance < B.balance Group by A.customer. कथन: 1. Query1 कुछ परंतु सभी databases के लिए Query2 के समान row set देगी। 2. Query1 और Query2 दोनों specification के सही implementation हैं। 3. Query1 सही है परंतु Query2 नहीं। 4. न Query1 न Query2 specification का सही implementation है। 5. Pure relational query से rank देना घटते balance क्रम में scan करके ODBC से rank देने से कम समय लेता है। इनमें से कौन-से दो कथन सही हैं?",
+  "options_hi": [
+   "2 and 5",
+   "1 and 3",
+   "1 and 4",
+   "3 and 5"
+  ],
+  "solution_hi": "Ties होने पर दोनों queries ranks गलत गिनती हैं, इसलिए कथन 1 और 4 सही हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CSE 2006 Q57 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf",
+  "subject": "DBMS",
+  "topic": "SQL Queries",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider a database with three relation instances shown below. The primary keys for the Drivers and Cars relation are Did and cid respectively and the records are stored in ascending order of these primary keys as given in the tables. No indexing is available in the database. D: Drivers Relation Did Dname rating Age 22 Karthikeyan 7 25 29 Salman 1 33 31 Boris 8 55 32 Amoldt 8 25 58 Schumacher 10 35 64 Sachin 7 35 71 Senna 10 16 74 Sachin 9 35 85 Rahul 3 25 95 Ralph 3 53 R: Reserves Relation Did cid Day 22 101 10/10/06 22 102 10/10/06 22 103 8/10/06 22 104 7/10/06 31 102 10/11/06 31 103 6/11/06 31 104 12/11/06 64 101 5/9/06 64 102 8/9/06 74 103 8/9/06 C: Cars relation cid Cname Color 101 Renault Blue 102 Renault Red 103 Ferrari Green 104 Jaguar Red What is the output of the following SQL query? Select D.dname From Drivers D Where D.did in (SELECT R.did From Cars C,Reserves R WHERE R.cid = C.cid and C.color = 'red' INTERSECT SELECT R.did From Cars C,Reserves R WHERE R.cid = C.cid and C.color = 'green')",
+  "options": [
+   "Karthikeyan, Boris",
+   "Sachin, Salman",
+   "Karthikeyan, Boris, Sachin",
+   "Schumacher, Senna"
+  ],
+  "answer": 0,
+  "solution": "Drivers who reserved both a red and a green car are Karthikeyan and Boris.",
+  "question_hi": "Database में तीन relation instances हैं। Drivers और Cars की primary keys क्रमशः Did और cid हैं। Drivers: (22,Karthikeyan,7,25), (29,Salman,1,33), (31,Boris,8,55), (32,Amoldt,8,25), (58,Schumacher,10,35), (64,Sachin,7,35), (71,Senna,10,16), (74,Sachin,9,35), (85,Rahul,3,25), (95,Ralph,3,53)। Reserves (Did,cid,Day): (22,101), (22,102), (22,103), (22,104), (31,102), (31,103), (31,104), (64,101), (64,102), (74,103)। Cars (cid,Cname,Color): (101,Renault,Blue), (102,Renault,Red), (103,Ferrari,Green), (104,Jaguar,Red)। SQL query का output क्या है? Select D.dname From Drivers D Where D.did in (SELECT R.did From Cars C, Reserves R WHERE R.cid = C.cid and C.color = 'red' INTERSECT SELECT R.did From Cars C, Reserves R WHERE R.cid = C.cid and C.color = 'green')",
+  "options_hi": [
+   "Karthikeyan, Boris",
+   "Sachin, Salman",
+   "Karthikeyan, Boris, Sachin",
+   "Schumacher, Senna"
+  ],
+  "solution_hi": "जिन drivers ने red और green दोनों cars reserve कीं, वे Karthikeyan और Boris हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CSE 2006 Q59 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf",
+  "subject": "DBMS",
+  "topic": "Relational Algebra",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the relations r1(P, Q, R) and r2(R, S, T) with primary keys P and R respectively. The relation r1 contains 2000 tuples and r2 contains 2500 tuples. The maximum size of the join is",
+  "options": [
+   "2000",
+   "2500",
+   "4500",
+   "5000"
+  ],
+  "answer": 0,
+  "solution": "Join on R, the primary key of r2, matches each r1 tuple at most once: maximum 2000 tuples.",
+  "question_hi": "Relations r1(P, Q, R) और r2(R, S, T) हैं जिनकी primary keys क्रमशः P और R हैं। r1 में 2000 tuples और r2 में 2500 tuples हैं। Join का अधिकतम size है",
+  "options_hi": [
+   "2000",
+   "2500",
+   "4500",
+   "5000"
+  ],
+  "solution_hi": "R पर join, जो r2 की primary key है, प्रत्येक r1 tuple को अधिकतम एक बार match करता है: अधिकतम 2000 tuples।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CSE 2006 Q98 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf",
+  "subject": "Operating Systems",
+  "topic": "Virtual Memory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A Computer system supports -bit virtual addresses as well as -bit physical addresses. Since the virtual address space is of the same size as the physical address space, the operating system designers decide to get rid of the virtual memory entirely. Which one of the following is true?",
+  "options": [
+   "Efficient implementation of multi-user support is no longer possible.",
+   "The processor cache organization can be made more efficient now.",
+   "Hardware support for memory management is no longer needed.",
+   "scheduling can be made more efficient now."
+  ],
+  "answer": 2,
+  "solution": "With equal virtual and physical address spaces and no virtual memory, hardware memory management support is no longer needed.",
+  "question_hi": "Computer system समान size के virtual और physical addresses का समर्थन करता है। Virtual address space physical address space के समान size का है, इसलिए operating system designers virtual memory को पूरी तरह हटाने का निर्णय लेते हैं। निम्न में से कौन-सा सत्य है?",
+  "options_hi": [
+   "Multi-user support का कुशल implementation अब संभव नहीं है",
+   "Processor cache organization अब अधिक कुशल बनाई जा सकती है",
+   "Memory management के लिए hardware support अब आवश्यक नहीं है",
+   "Scheduling अब अधिक कुशल बनाई जा सकती है"
+  ],
+  "solution_hi": "Virtual और physical address spaces समान हों और virtual memory न हो, तो hardware memory management support की आवश्यकता नहीं रहती।"
+ }
+]

@@ -1,0 +1,236 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2021,
+  "source": "GATE ECE 2021 Q7 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2021/en.pdf",
+  "subject": "Electronic Devices",
+  "topic": "MOSFET - Substrate Sensitivity",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "For an n-channel silicon MOSFET with 10 nm gate oxide thickness, the substrate sensitivity (∂V_T/∂|V_BS|) is found to be 50 mV/V at a substrate voltage |V_BS| = 2 V, where V_T is the threshold voltage of the MOSFET. Assume that |V_BS| >> 2φ_B, where qφ_B is the separation between the Fermi energy level E_F and the intrinsic level E_i in the bulk. Parameters given are: Electron charge (q) = 1.6 × 10⁻¹⁹ C, Vacuum permittivity (ε_o) = 8.85 × 10⁻¹² F/m, Relative permittivity of silicon (ε_Si) = 12, Relative permittivity of oxide (ε_ox) = 4. The doping concentration of the substrate is",
+  "options": [
+   "2.37 × 10¹⁵ cm⁻³",
+   "4.37 × 10¹⁵ cm⁻³",
+   "9.37 × 10¹⁵ cm⁻³",
+   "7.37 × 10¹⁵ cm⁻³"
+  ],
+  "answer": 3,
+  "solution": "∂V_T/∂|V_BS| = (1/(2C_ox))√(2qε_Si N_A/|V_BS|) with C_ox = ε_ox/t_ox; solving with 50 mV/V at |V_BS| = 2 V gives N_A ≈ 7.37 × 10¹⁵ cm⁻³.",
+  "question_hi": "10 nm गेट ऑक्साइड मोटाई वाले n-चैनल सिलिकॉन MOSFET के लिए, सब्सट्रेट संवेदनशीलता (∂V_T/∂|V_BS|) सब्सट्रेट वोल्टेज |V_BS| = 2 V पर 50 mV/V पाई जाती है, जहाँ V_T MOSFET का देहली वोल्टेज है। मान लें |V_BS| >> 2φ_B, जहाँ qφ_B बल्क में Fermi ऊर्जा स्तर E_F और आंतरिक स्तर E_i के बीच अंतर है। दिए गए प्राचल: इलेक्ट्रॉन आवेश (q) = 1.6 × 10⁻¹⁹ C, निर्वात विद्युतशीलता (ε_o) = 8.85 × 10⁻¹² F/m, सिलिकॉन की आपेक्षिक विद्युतशीलता (ε_Si) = 12, ऑक्साइड की आपेक्षिक विद्युतशीलता (ε_ox) = 4। सब्सट्रेट की डोपिंग सांद्रता है",
+  "options_hi": [
+   "2.37 × 10¹⁵ cm⁻³",
+   "4.37 × 10¹⁵ cm⁻³",
+   "9.37 × 10¹⁵ cm⁻³",
+   "7.37 × 10¹⁵ cm⁻³"
+  ],
+  "solution_hi": "∂V_T/∂|V_BS| = (1/(2C_ox))√(2qε_Si N_A/|V_BS|), जहाँ C_ox = ε_ox/t_ox; |V_BS| = 2 V पर 50 mV/V से हल करने पर N_A ≈ 7.37 × 10¹⁵ cm⁻³ मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2021,
+  "source": "GATE ECE 2021 Q21 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2021/en.pdf",
+  "subject": "Communications",
+  "topic": "Hamming Code - Linear Block Code",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A digital transmission system uses a (7,4) systematic linear Hamming code for transmitting data over a noisy channel. If three of the message-code word pairs in this code (m_i; c_i), where c_i is the codeword corresponding to the i-th message m_i, are known to be (1100; 0101100), (1110; 0011110) and (0110; 1000110), then which of the following is a valid codeword in this code?",
+  "options": [
+   "1101001",
+   "1011010",
+   "0110100",
+   "0001011"
+  ],
+  "answer": 0,
+  "solution": "By linearity, XOR of the three codewords 0101100 ⊕ 0011110 ⊕ 1000110 = 1111000, and XOR with known codewords yields 1101001 as a codeword; the other options violate the parity relations derived from the given pairs.",
+  "question_hi": "एक डिजिटल संचरण तंत्र शोरयुक्त चैनल पर डेटा भेजने के लिए (7,4) व्यवस्थित रैखिक Hamming कोड का उपयोग करता है। यदि इस कोड के तीन संदेश-कोडवर्ड युग्म (m_i; c_i), जहाँ c_i i-वें संदेश m_i का कोडवर्ड है, (1100; 0101100), (1110; 0011110) और (0110; 1000110) ज्ञात हैं, तो निम्नलिखित में से कौन-सा इस कोड का मान्य कोडवर्ड है?",
+  "options_hi": [
+   "1101001",
+   "1011010",
+   "0110100",
+   "0001011"
+  ],
+  "solution_hi": "रैखिकता से, तीनों कोडवर्डों का XOR और ज्ञात कोडवर्डों के साथ XOR करने पर 1101001 कोडवर्ड मिलता है; अन्य विकल्प दिए गए युग्मों से प्राप्त पैरिटी संबंधों का उल्लंघन करते हैं।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2021,
+  "source": "GATE ECE 2021 Q25 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2021/en.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Plane Wave - Reflection Coefficient",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider a rectangular coordinate system (x, y, z) with unit vectors a_x, a_y and a_z. A plane wave traveling in the region z ≥ 0 with electric field vector E = 10 cos(2 × 10⁸ t + βz) a_y is incident normally on the plane at z = 0, where β is the phase constant. The region z ≥ 0 is in free space and the region z < 0 is filled with a lossless medium (permittivity ε = ε_0, permeability μ = 4μ_0, where ε_0 = 8.85 × 10⁻¹² F/m and μ_0 = 4π × 10⁻⁷ H/m). The value of the reflection coefficient is",
+  "options": [
+   "2/3",
+   "3/5",
+   "1/3",
+   "2/5"
+  ],
+  "answer": 2,
+  "solution": "Intrinsic impedance of medium 2 is √(4μ_0/ε_0) = 2η_0, so Γ = (2η_0 - η_0)/(2η_0 + η_0) = 1/3.",
+  "question_hi": "आयताकार निर्देशांक तंत्र (x, y, z) पर विचार करें, जिसके इकाई सदिश a_x, a_y और a_z हैं। क्षेत्र z ≥ 0 में चलती समतल तरंग, जिसका विद्युत क्षेत्र सदिश E = 10 cos(2 × 10⁸ t + βz) a_y है, z = 0 तल पर अभिलंबवत आपतित होती है, जहाँ β कला नियतांक है। क्षेत्र z ≥ 0 मुक्त आकाश है और क्षेत्र z < 0 हानिरहित माध्यम से भरा है (विद्युतशीलता ε = ε_0, पारगम्यता μ = 4μ_0, जहाँ ε_0 = 8.85 × 10⁻¹² F/m और μ_0 = 4π × 10⁻⁷ H/m)। परावर्तन गुणांक का मान है",
+  "options_hi": [
+   "2/3",
+   "3/5",
+   "1/3",
+   "2/5"
+  ],
+  "solution_hi": "माध्यम 2 की आंतरिक प्रतिबाधा √(4μ_0/ε_0) = 2η_0 है, अतः Γ = (2η_0 - η_0)/(2η_0 + η_0) = 1/3।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2021,
+  "source": "GATE ECE 2021 Q34 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2021/en.pdf",
+  "subject": "Electronic Devices",
+  "topic": "Excess Carriers - Steady State",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A bar of silicon is doped with boron concentration of 10¹⁶ cm⁻³ and assumed to be fully ionized. It is exposed to light such that electron-hole pairs are generated throughout the volume of the bar at the rate of 10²⁰ cm⁻³ s⁻¹. If the recombination lifetime is 100 μs, intrinsic carrier concentration of silicon is 10¹⁰ cm⁻³ and assuming 100% ionization of boron, then the approximate product of steady-state electron and hole concentrations due to this light exposure is",
+  "options": [
+   "10²⁰ cm⁻⁶",
+   "2 × 10³² cm⁻⁶",
+   "10³² cm⁻⁶",
+   "2 × 10²⁰ cm⁻⁶"
+  ],
+  "answer": 1,
+  "solution": "Excess Δn = Δp = Gτ = 10²⁰ × 100×10⁻⁶ = 10¹⁶ cm⁻³. So n ≈ 10¹⁶ and p ≈ 10¹⁶ + 10¹⁶ = 2×10¹⁶, product ≈ 2 × 10³² cm⁻⁶.",
+  "question_hi": "सिलिकॉन की छड़ में बोरॉन सांद्रता 10¹⁶ cm⁻³ है और पूर्ण आयनन माना गया है। इसे प्रकाश में रखा जाता है जिससे छड़ के पूरे आयतन में इलेक्ट्रॉन-होल युग्म 10²⁰ cm⁻³ s⁻¹ की दर से उत्पन्न होते हैं। यदि पुनर्संयोजन जीवनकाल 100 μs है, सिलिकॉन की आंतरिक वाहक सांद्रता 10¹⁰ cm⁻³ है और बोरॉन का 100% आयनन मानते हुए, प्रकाश के कारण स्थायी-अवस्था इलेक्ट्रॉन और होल सांद्रताओं का सन्निकट गुणनफल है",
+  "options_hi": [
+   "10²⁰ cm⁻⁶",
+   "2 × 10³² cm⁻⁶",
+   "10³² cm⁻⁶",
+   "2 × 10²⁰ cm⁻⁶"
+  ],
+  "solution_hi": "अतिरिक्त Δn = Δp = Gτ = 10²⁰ × 100×10⁻⁶ = 10¹⁶ cm⁻³। अतः n ≈ 10¹⁶ और p ≈ 2×10¹⁶, गुणनफल ≈ 2 × 10³² cm⁻⁶।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2021,
+  "source": "GATE ECE 2021 Q36 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2021/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Differential Equation - Integrating Factor",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the differential equation dy/dx + (x/(1-x²)) y = x√y. The integrating factor of the differential equation is",
+  "options": [
+   "(1-x²)^(-1/2)",
+   "(1-x²)^(-3/4)",
+   "(1-x²)^(-3/2)",
+   "(1-x²)^(-1/4)"
+  ],
+  "answer": 3,
+  "solution": "This is Bernoulli's equation; with v = √y it becomes dv/dx + (x/(2(1-x²))) v = x/2, whose integrating factor is exp(∫ x/(2(1-x²)) dx) = (1-x²)^(-1/4).",
+  "question_hi": "अवकल समीकरण dy/dx + (x/(1-x²)) y = x√y पर विचार करें। इस अवकल समीकरण का समाकल गुणक है",
+  "options_hi": [
+   "(1-x²)^(-1/2)",
+   "(1-x²)^(-3/4)",
+   "(1-x²)^(-3/2)",
+   "(1-x²)^(-1/4)"
+  ],
+  "solution_hi": "यह Bernoulli समीकरण है; v = √y रखने पर dv/dx + (x/(2(1-x²))) v = x/2 बनता है, जिसका समाकल गुणक exp(∫ x/(2(1-x²)) dx) = (1-x²)^(-1/4) है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2021,
+  "source": "GATE ECE 2021 Q39 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2021/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Complex Integration - Residue Theorem",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the integral ∮ sin(x)/(x²(x²+4)) dx, where C is counter-clockwise oriented circle defined as |x - i| = 2. The value of the integral is",
+  "options": [
+   "(π/4) sin(2i)",
+   "-(π/8) sin(2i) + πi/4",
+   "(π/8) sin(2i)",
+   "-(π/4) sin(2i)"
+  ],
+  "answer": 1,
+  "solution": "Poles inside |x-i|=2 are x=0 (double) and x=2i. Summing residues and multiplying by 2πi gives -(π/8) sin(2i) + πi/4.",
+  "question_hi": "समाकल ∮ sin(x)/(x²(x²+4)) dx पर विचार करें, जहाँ C वामावर्त दिशा वाला वृत्त |x - i| = 2 है। समाकल का मान है",
+  "options_hi": [
+   "(π/4) sin(2i)",
+   "-(π/8) sin(2i) + πi/4",
+   "(π/8) sin(2i)",
+   "-(π/4) sin(2i)"
+  ],
+  "solution_hi": "|x-i|=2 के अंदर पोल x=0 (द्विक) और x=2i हैं। अवशेषों का योग लेकर 2πi से गुणा करने पर -(π/8) sin(2i) + πi/4 मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2021,
+  "source": "GATE ECE 2021 Q43 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2021/en.pdf",
+  "subject": "Microprocessors",
+  "topic": "Stack - PUSH POP",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The content of the registers are R1 = 25H, R2 = 30H and R3 = 40H. The following machine instructions are executed: PUSH {R1}, PUSH {R2}, PUSH {R3}, POP {R1}, POP {R2}, POP {R3}. After execution, the content of registers R1, R2, R3 are",
+  "options": [
+   "R1 = 40H, R2 = 30H, R3 = 25H",
+   "R1 = 40H, R2 = 25H, R3 = 30H",
+   "R1 = 25H, R2 = 30H, R3 = 40H",
+   "R1 = 30H, R2 = 40H, R3 = 25H"
+  ],
+  "answer": 0,
+  "solution": "Stack is LIFO: pops retrieve 40H, 30H, 25H in that order into R1, R2, R3 respectively.",
+  "question_hi": "रजिस्टरों की सामग्री R1 = 25H, R2 = 30H और R3 = 40H है। निम्नलिखित मशीन निर्देश निष्पादित होते हैं: PUSH {R1}, PUSH {R2}, PUSH {R3}, POP {R1}, POP {R2}, POP {R3}। निष्पादन के बाद रजिस्टरों R1, R2, R3 की सामग्री है",
+  "options_hi": [
+   "R1 = 40H, R2 = 30H, R3 = 25H",
+   "R1 = 40H, R2 = 25H, R3 = 30H",
+   "R1 = 25H, R2 = 30H, R3 = 40H",
+   "R1 = 30H, R2 = 40H, R3 = 25H"
+  ],
+  "solution_hi": "स्टैक LIFO होता है: POP से 40H, 30H, 25H इसी क्रम में R1, R2, R3 में आते हैं।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2021,
+  "source": "GATE ECE 2021 Q56 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2021/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Logical Reasoning - Statements and Conclusions",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Given below are two statements and two conclusions. Statement 1: All purple are green. Statement 2: All black are green. Conclusion I: Some black are purple. Conclusion II: No black is purple. Based on the above statements and conclusions, which one of the following options is logically CORRECT?",
+  "options": [
+   "Both conclusion I and II are correct.",
+   "Only conclusion I is correct.",
+   "Only conclusion II is correct.",
+   "Either conclusion I or II is correct."
+  ],
+  "answer": 3,
+  "solution": "Black and purple may or may not overlap within green, so neither conclusion alone follows, but exactly one of I and II must hold.",
+  "question_hi": "नीचे दो कथन और दो निष्कर्ष दिए हैं। कथन 1: सभी बैंगनी हरे हैं। कथन 2: सभी काले हरे हैं। निष्कर्ष I: कुछ काले बैंगनी हैं। निष्कर्ष II: कोई काला बैंगनी नहीं है। उपरोक्त कथनों और निष्कर्षों के आधार पर निम्नलिखित में से कौन-सा विकल्प तार्किक रूप से सही है?",
+  "options_hi": [
+   "निष्कर्ष I और II दोनों सही हैं।",
+   "केवल निष्कर्ष I सही है।",
+   "केवल निष्कर्ष II सही है।",
+   "या तो निष्कर्ष I या II सही है।"
+  ],
+  "solution_hi": "हरे के भीतर काले और बैंगनी अतिव्यापित हो भी सकते हैं और नहीं भी, अतः कोई एक निष्कर्ष अकेले नहीं निकलता, परंतु I और II में से ठीक एक अवश्य सत्य है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2021,
+  "source": "GATE ECE 2021 Q62 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2021/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Analogy - Word Relation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Nostalgia is to anticipation as ____ is to ____. Which one of the following options maintains a similar logical relation in the above sentence?",
+  "options": [
+   "Past, future",
+   "Future, past",
+   "Future, present",
+   "Present, past"
+  ],
+  "answer": 0,
+  "solution": "Nostalgia relates to the past and anticipation to the future, so past is to future.",
+  "question_hi": "Nostalgia का संबंध anticipation से है, जैसे ____ का ____ से। निम्नलिखित में से कौन-सा विकल्प उपरोक्त वाक्य में समान तार्किक संबंध बनाए रखता है?",
+  "options_hi": [
+   "Past, future",
+   "Future, past",
+   "Future, present",
+   "Present, past"
+  ],
+  "solution_hi": "Nostalgia अतीत से और anticipation भविष्य से संबंधित है, अतः past का संबंध future से है।"
+ }
+]

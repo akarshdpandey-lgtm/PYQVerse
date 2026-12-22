@@ -1,0 +1,80 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 1996,
+  "source": "GATE EC 1996 QQ19; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-1996/en.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Transmission lines",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The capacitance per unit length and the characteristic impedance of a lossless transmission line are C and Z0 respectively. The velocity of a travelling wave on the transmission line is",
+  "options": [
+   "Z0 C",
+   "1/(Z0 C)",
+   "C/Z0",
+   "Z0/C"
+  ],
+  "answer": 1,
+  "solution": "For a lossless line Z0 = sqrt(L/C) and v = 1/sqrt(LC); eliminating L gives v = 1/(Z0 C).",
+  "question_hi": "हानिरहित संचरण लाइन की प्रति इकाई लंबाई धारिता C और अभिलाक्षणिक प्रतिबाधा Z0 है। लाइन पर चलती तरंग का वेग है",
+  "options_hi": [
+   "Z0 C",
+   "1/(Z0 C)",
+   "C/Z0",
+   "Z0/C"
+  ],
+  "solution_hi": "हानिरहित लाइन के लिए Z0 = sqrt(L/C) और v = 1/sqrt(LC) है; L हटाने पर v = 1/(Z0 C) मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1996,
+  "source": "GATE EC 1996 QQ22; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-1996/en.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Gauss law",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A metal sphere with 1 m radius and a surface charge density of 10 coulombs/m^2 is enclosed in a cube of 10 m side. The total outward electric displacement flux normal to the surface of the cube is",
+  "options": [
+   "40 pi coulombs",
+   "10 coulombs",
+   "5 coulombs",
+   "None of the above"
+  ],
+  "answer": 0,
+  "solution": "By Gauss law the flux equals enclosed charge = 10 x 4 pi (1)^2 = 40 pi coulombs, independent of the cube.",
+  "question_hi": "1 m त्रिज्या और 10 coulombs/m^2 पृष्ठ आवेश घनत्व वाला धातु गोला 10 m भुजा वाले घन में बंद है। घन की सतह से कुल बाहरी विद्युत विस्थापन फ्लक्स है",
+  "options_hi": [
+   "40 pi coulombs",
+   "10 coulombs",
+   "5 coulombs",
+   "None of the above"
+  ],
+  "solution_hi": "Gauss नियम से फ्लक्स परिबद्ध आवेश के बराबर है = 10 x 4 pi (1)^2 = 40 pi coulombs, घन से स्वतंत्र।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1996,
+  "source": "GATE EC 1996 QQ28; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-1996/en.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Inverse Laplace transform",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The inverse Laplace transform of the function (s+5)/((s+1)(s+3)) is",
+  "options": [
+   "(2e^-t - e^-3t) u(t)",
+   "(2e^-t + e^-3t) u(t)",
+   "(e^-t - 2e^-3t) u(t)",
+   "(e^-t + 2e^-3t) u(t)"
+  ],
+  "answer": 0,
+  "solution": "Partial fractions give 2/(s+1) - 1/(s+3), whose inverse transform is (2e^-t - e^-3t) u(t).",
+  "question_hi": "फलन (s+5)/((s+1)(s+3)) का व्युत्क्रम Laplace transform है",
+  "options_hi": [
+   "(2e^-t - e^-3t) u(t)",
+   "(2e^-t + e^-3t) u(t)",
+   "(e^-t - 2e^-3t) u(t)",
+   "(e^-t + 2e^-3t) u(t)"
+  ],
+  "solution_hi": "आंशिक भिन्नों से 2/(s+1) - 1/(s+3) मिलता है, जिसका व्युत्क्रम transform (2e^-t - e^-3t) u(t) है।"
+ }
+]

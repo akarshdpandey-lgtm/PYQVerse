@@ -1,0 +1,158 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2002,
+  "source": "GATE CSE 2002 Q1 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2002/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Linked List Search",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In the worst case, the number of comparisons needed to search a singly linked list of length n for a given element is",
+  "options": [
+   "log n",
+   "n/2",
+   "Log2 n - 1",
+   "n"
+  ],
+  "answer": 3,
+  "solution": "Searching a singly linked list may scan all n elements in the worst case.",
+  "question_hi": "Worst case में, लंबाई n की singly linked list में दिए गए element को खोजने के लिए आवश्यक comparisons की संख्या है",
+  "options_hi": [
+   "log n",
+   "n/2",
+   "Log2 n - 1",
+   "n"
+  ],
+  "solution_hi": "Singly linked list की search worst case में सभी n elements scan कर सकती है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2002,
+  "source": "GATE CSE 2002 Q20 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2002/en.pdf",
+  "subject": "DBMS",
+  "topic": "Relational Query Languages",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "With regard to the expressive power of the formal relational query languages, which of the following statements is true?",
+  "options": [
+   "Relational algebra is more powerful than relational calculus.",
+   "Relational algebra has the same power as relational calculus.",
+   "Relational algebra has the same power as safe relational calculus.",
+   "None of the above"
+  ],
+  "answer": 2,
+  "solution": "Relational algebra and safe relational calculus have the same expressive power.",
+  "question_hi": "Formal relational query languages की expressive power के संबंध में निम्न में से कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "Relational algebra, relational calculus से अधिक शक्तिशाली है",
+   "Relational algebra की शक्ति relational calculus के समान है",
+   "Relational algebra की शक्ति safe relational calculus के समान है",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "Relational algebra और safe relational calculus की expressive power समान है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2002,
+  "source": "GATE CSE 2002 Q33 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2002/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Four fair coins are tossed simultaneously. The probability that at least one head and one tail turn up is",
+  "options": [
+   "1/16",
+   "1/8",
+   "7/8",
+   "15/16"
+  ],
+  "answer": 2,
+  "solution": "P(at least one head and one tail) = 1 - 2/16 = 7/8.",
+  "question_hi": "चार fair coins एक साथ उछाले जाते हैं। कम से कम एक head और एक tail आने की प्रायिकता है",
+  "options_hi": [
+   "1/16",
+   "1/8",
+   "7/8",
+   "15/16"
+  ],
+  "solution_hi": "P(कम से कम एक head और एक tail) = 1 - 2/16 = 7/8।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2002,
+  "source": "GATE CSE 2002 Q34 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2002/en.pdf",
+  "subject": "Discrete Mathematics",
+  "topic": "Relations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The binary relation (emply set) on set A = {1, 2, 3} is",
+  "options": [
+   "Neither reflexive nor symmetric",
+   "Symmetric and reflexive",
+   "Transitive and reflexive",
+   "Transitive and symmetric"
+  ],
+  "answer": 3,
+  "solution": "The empty relation is vacuously symmetric and transitive, but not reflexive.",
+  "question_hi": "समुच्चय A = {1, 2, 3} पर binary relation (empty set) है",
+  "options_hi": [
+   "न reflexive न symmetric",
+   "Symmetric और reflexive",
+   "Transitive और reflexive",
+   "Transitive और symmetric"
+  ],
+  "solution_hi": "Empty relation vacuously symmetric और transitive है, परंतु reflexive नहीं है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2002,
+  "source": "GATE CSE 2002 Q53 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2002/en.pdf",
+  "subject": "Programming",
+  "topic": "Activation Records",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In the C language",
+  "options": [
+   "At most one activation record exists between the current activation record and the activation record for the main",
+   "The number of activation records between the current activation record and the activation record of the main depends on the actual function calling sequence.",
+   "The visibility of global variables depends on the actual function calling sequence.",
+   "Recursion requires the activation record for the recursive function to be saved on a different stack before the recursive fraction can be called."
+  ],
+  "answer": 1,
+  "solution": "In C, activation records on the stack depend on the actual function calling sequence.",
+  "question_hi": "C language में",
+  "options_hi": [
+   "Current activation record और main के activation record के बीच अधिकतम एक activation record होता है",
+   "Current activation record और main के activation record के बीच activation records की संख्या वास्तविक function calling sequence पर निर्भर करती है",
+   "Global variables की visibility वास्तविक function calling sequence पर निर्भर करती है",
+   "Recursion के लिए recursive function का activation record अलग stack पर save करना पड़ता है"
+  ],
+  "solution_hi": "C में stack पर activation records वास्तविक function calling sequence पर निर्भर करते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2002,
+  "source": "GATE CSE 2002 Q54 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2002/en.pdf",
+  "subject": "Programming",
+  "topic": "Arrays in C",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the following declaration of a two-dimensional array in C: char a[100][100]; Assuming that the main memory is byte-addressable and that the array is stored starting from memory address 0, the address of a[40][50] is",
+  "options": [
+   "4040",
+   "4050",
+   "5040",
+   "5050"
+  ],
+  "answer": 1,
+  "solution": "Row-major: address = 40*100 + 50 = 4050.",
+  "question_hi": "C में two-dimensional array की declaration char a[100][100]; पर विचार कीजिए। Main memory byte-addressable है और array memory address 0 से शुरू होता है, तो a[40][50] का address है",
+  "options_hi": [
+   "4040",
+   "4050",
+   "5040",
+   "5050"
+  ],
+  "solution_hi": "Row-major: address = 40*100 + 50 = 4050।"
+ }
+]

@@ -1,0 +1,210 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2002,
+  "source": "GATE EC 2002 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2002/; key independently verified by solving (unofficial archive)",
+  "subject": "Signals and Systems",
+  "topic": "Convolution",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Convolution of x(t + 5) with impulse function delta(t - 7) is equal to:",
+  "options": [
+   "x(t - 12)",
+   "x(t + 12)",
+   "x(t - 2)",
+   "x(t + 2)"
+  ],
+  "answer": 2,
+  "solution": "Convolution with delta(t - 7) delays the signal by 7: x(t + 5) becomes x((t - 7) + 5) = x(t - 2).",
+  "question_hi": "x(t + 5) का आवेग फलन delta(t - 7) के साथ संवलन बराबर है:",
+  "options_hi": [
+   "x(t - 12)",
+   "x(t + 12)",
+   "x(t - 2)",
+   "x(t + 2)"
+  ],
+  "solution_hi": "delta(t - 7) के साथ संवलन संकेत को 7 से विलंबित करता है: x(t + 5) x((t - 7) + 5) = x(t - 2) बन जाता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2002,
+  "source": "GATE EC 2002 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2002/; key independently verified by solving (unofficial archive)",
+  "subject": "Signals and Systems",
+  "topic": "Linear phase channel",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A linear phase channel with phase delay Tp and group delay Tg must have:",
+  "options": [
+   "Tp = Tg = constant",
+   "Tp proportional to f and Tg proportional to f",
+   "Tp = constant and Tg proportional to f",
+   "Tp proportional to f and Tg = constant"
+  ],
+  "answer": 0,
+  "solution": "Linear phase means phase is proportional to frequency with a constant slope, so both phase delay and group delay equal that constant slope.",
+  "question_hi": "कला विलंब Tp और समूह विलंब Tg वाले रैखिक कला चैनल में होना चाहिए:",
+  "options_hi": [
+   "Tp = Tg = नियतांक",
+   "Tp f के समानुपाती और Tg f के समानुपाती",
+   "Tp = नियतांक और Tg f के समानुपाती",
+   "Tp f के समानुपाती और Tg = नियतांक"
+  ],
+  "solution_hi": "रैखिक कला का अर्थ है कला नियत ढाल के साथ आवृत्ति के समानुपाती है, इसलिए कला विलंब और समूह विलंब दोनों उसी नियत ढाल के बराबर होते हैं।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2002,
+  "source": "GATE EC 2002 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2002/; key independently verified by solving (unofficial archive)",
+  "subject": "Signals and Systems",
+  "topic": "Laplace transform and ROC",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The Laplace transform of a continuous-time signal x(t) is X(s) = (5 - s)/(s^2 - s - 2). If the Fourier transform of this signal exists, then x(t) is:",
+  "options": [
+   "e^(2t)u(t) - 2e^(-t)u(t)",
+   "-e^(2t)u(-t) + 2e^(-t)u(t)",
+   "-e^(2t)u(-t) - 2e^(-t)u(t)",
+   "e^(2t)u(-t) - 2e^(-t)u(t)"
+  ],
+  "answer": 2,
+  "solution": "Partial fractions: X(s) = 1/(s - 2) - 2/(s + 1). Fourier transform exists only if the ROC includes the jw axis, i.e. -1 < Re(s) < 2. The pole at s = 2 is then left-sided, giving -e^(2t)u(-t), and the pole at s = -1 is right-sided, giving -2e^(-t)u(t).",
+  "question_hi": "सतत-समय संकेत x(t) का लाप्लास रूपांतरण X(s) = (5 - s)/(s^2 - s - 2) है। यदि इस संकेत का फूरियर रूपांतरण विद्यमान है, तो x(t) है:",
+  "options_hi": [
+   "e^(2t)u(t) - 2e^(-t)u(t)",
+   "-e^(2t)u(-t) + 2e^(-t)u(t)",
+   "-e^(2t)u(-t) - 2e^(-t)u(t)",
+   "e^(2t)u(-t) - 2e^(-t)u(t)"
+  ],
+  "solution_hi": "आंशिक भिन्नों से X(s) = 1/(s - 2) - 2/(s + 1) मिलता है। फूरियर रूपांतरण तभी विद्यमान है जब अभिसरण क्षेत्र में jw अक्ष शामिल हो, अर्थात -1 < Re(s) < 2 हो। तब s = 2 का ध्रुव बायाँ-पक्षीय होकर -e^(2t)u(-t) देता है और s = -1 का ध्रुव दायाँ-पक्षीय होकर -2e^(-t)u(t) देता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2002,
+  "source": "GATE EC 2002 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2002/; key independently verified by solving (unofficial archive)",
+  "subject": "Analog Circuits",
+  "topic": "Zener regulator",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A zener diode regulator with a series resistor R feeding a shunt zener diode and load is to be designed for load current IL = 10 mA, output voltage Vo = 10 V, and input voltage Vin varying from 30 V to 50 V. The zener diode has Vz = 10 V and knee current IZK = 1 mA. For satisfactory operation:",
+  "options": [
+   "R <= 1800 ohm",
+   "2000 ohm <= R <= 2200 ohm",
+   "3700 ohm <= R <= 4000 ohm",
+   "R > 4000 ohm"
+  ],
+  "answer": 0,
+  "solution": "Worst case is minimum input, Vin = 30 V. Current through R must supply IL + IZK = 11 mA: (30 - 10)/R >= 11 mA, so R <= 20/0.011 = 1818 ohm, i.e. R <= 1800 ohm from the options.",
+  "question_hi": "श्रेणी प्रतिरोधक R द्वारा शंट ज़ेनर डायोड और लोड को पोषित करने वाला ज़ेनर डायोड नियामक लोड धारा IL = 10 mA, निर्गत वोल्टेज Vo = 10 V और 30 V से 50 V तक बदलते निवेश वोल्टेज Vin के लिए डिज़ाइन करना है। ज़ेनर डायोड का Vz = 10 V और नी धारा IZK = 1 mA है। संतोषजनक संचालन के लिए:",
+  "options_hi": [
+   "R <= 1800 ohm",
+   "2000 ohm <= R <= 2200 ohm",
+   "3700 ohm <= R <= 4000 ohm",
+   "R > 4000 ohm"
+  ],
+  "solution_hi": "सबसे खराब स्थिति न्यूनतम निवेश Vin = 30 V है। R से धारा IL + IZK = 11 mA देनी चाहिए: (30 - 10)/R >= 11 mA, इसलिए R <= 20/0.011 = 1818 ohm है, अर्थात विकल्पों से R <= 1800 ohm है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2002,
+  "source": "GATE EC 2002 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2002/; key independently verified by solving (unofficial archive)",
+  "subject": "Analog Circuits",
+  "topic": "Op-amp bandwidth",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A 741-type op-amp has a gain-bandwidth product of 1 MHz. A non-inverting amplifier using this op-amp and having a voltage gain of 20 dB will exhibit a 3-dB bandwidth of:",
+  "options": [
+   "50 kHz",
+   "100 kHz",
+   "1000/17 kHz",
+   "1000/7.07 kHz"
+  ],
+  "answer": 1,
+  "solution": "20 dB voltage gain is 10. Bandwidth = gain-bandwidth product/gain = 1 MHz/10 = 100 kHz.",
+  "question_hi": "741-प्रकार के ऑप-एम्प का लाभ-बैंडविड्थ गुणनफल 1 MHz है। इस ऑप-एम्प का उपयोग करने वाला और 20 dB वोल्टेज लाभ वाला अनुत्क्रमक प्रवर्धक 3-dB बैंडविड्थ दर्शाएगा:",
+  "options_hi": [
+   "50 kHz",
+   "100 kHz",
+   "1000/17 kHz",
+   "1000/7.07 kHz"
+  ],
+  "solution_hi": "20 dB वोल्टेज लाभ 10 होता है। बैंडविड्थ = लाभ-बैंडविड्थ गुणनफल/लाभ = 1 MHz/10 = 100 kHz है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2002,
+  "source": "GATE EC 2002 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2002/; key independently verified by solving (unofficial archive)",
+  "subject": "Control Systems",
+  "topic": "Settling time",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The transfer function of a system is G(s) = 100/[(s + 1)(s + 100)]. For a unit step input to the system, the approximate settling time for the 2% criterion is:",
+  "options": [
+   "100 sec",
+   "4 sec",
+   "1 sec",
+   "0.01 sec"
+  ],
+  "answer": 1,
+  "solution": "The pole at s = -1 dominates over the pole at s = -100, giving time constant 1 sec. Settling time for 2% is about 4 time constants, i.e. 4 sec.",
+  "question_hi": "एक तंत्र का स्थानांतरण फलन G(s) = 100/[(s + 1)(s + 100)] है। तंत्र को एकांक चरण निवेश देने पर 2% मानदंड के लिए अनुमानित स्थायीकरण समय है:",
+  "options_hi": [
+   "100 sec",
+   "4 sec",
+   "1 sec",
+   "0.01 sec"
+  ],
+  "solution_hi": "s = -1 का ध्रुव s = -100 के ध्रुव पर प्रभावी है, जिससे समय नियतांक 1 sec मिलता है। 2% के लिए स्थायीकरण समय लगभग 4 समय नियतांक, अर्थात 4 sec है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2002,
+  "source": "GATE EC 2002 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2002/; key independently verified by solving (unofficial archive)",
+  "subject": "Communications",
+  "topic": "Angle modulation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An angle modulated signal is given by s(t) = cos[2*pi*(2 x 10^6*t + 30 sin 150t + 40 cos 150t)]. The maximum frequency and phase deviations of s(t) are:",
+  "options": [
+   "10.5 kHz, 140*pi rad",
+   "6 kHz, 80*pi rad",
+   "10.5 kHz, 100*pi rad",
+   "7.5 kHz, 100*pi rad"
+  ],
+  "answer": 3,
+  "solution": "Phase deviation amplitude is 2*pi*sqrt(30^2 + 40^2) = 100*pi rad. Instantaneous frequency deviation is the derivative of (30 sin 150t + 40 cos 150t), with maximum 150 x 50 = 7500 Hz = 7.5 kHz.",
+  "question_hi": "कोण मॉडुलित संकेत s(t) = cos[2*pi*(2 x 10^6*t + 30 sin 150t + 40 cos 150t)] दिया गया है। s(t) के अधिकतम आवृत्ति और कला विचलन हैं:",
+  "options_hi": [
+   "10.5 kHz, 140*pi rad",
+   "6 kHz, 80*pi rad",
+   "10.5 kHz, 100*pi rad",
+   "7.5 kHz, 100*pi rad"
+  ],
+  "solution_hi": "कला विचलन आयाम 2*pi*sqrt(30^2 + 40^2) = 100*pi rad है। तात्क्षणिक आवृत्ति विचलन (30 sin 150t + 40 cos 150t) का अवकलज है, जिसका अधिकतम 150 x 50 = 7500 Hz = 7.5 kHz है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2002,
+  "source": "GATE EC 2002 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2002/; key independently verified by solving (unofficial archive)",
+  "subject": "Electromagnetics",
+  "topic": "Surface charge density",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The electric field on the surface of a perfect conductor is 2 V/m. The conductor is immersed in water with epsilon = 80*epsilon0. The surface charge density on the conductor is (epsilon0 = 10^-9/(36*pi) F/m):",
+  "options": [
+   "0 C/m^2",
+   "2 C/m^2",
+   "1.8 x 10^-11 C/m^2",
+   "1.41 x 10^-9 C/m^2"
+  ],
+  "answer": 3,
+  "solution": "Surface charge density rho_s = D_normal = epsilon*E = 80 x (10^-9/(36*pi)) x 2 = 1.41 x 10^-9 C/m^2.",
+  "question_hi": "पूर्ण चालक की सतह पर विद्युत क्षेत्र 2 V/m है। चालक epsilon = 80*epsilon0 वाले जल में डूबा है। चालक पर सतह आवेश घनत्व है (epsilon0 = 10^-9/(36*pi) F/m):",
+  "options_hi": [
+   "0 C/m^2",
+   "2 C/m^2",
+   "1.8 x 10^-11 C/m^2",
+   "1.41 x 10^-9 C/m^2"
+  ],
+  "solution_hi": "सतह आवेश घनत्व rho_s = D_normal = epsilon*E = 80 x (10^-9/(36*pi)) x 2 = 1.41 x 10^-9 C/m^2 है।"
+ }
+]

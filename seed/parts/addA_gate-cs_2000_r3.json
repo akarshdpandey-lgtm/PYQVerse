@@ -1,0 +1,158 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2000,
+  "source": "GATE CSE 2000 Q3 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2000/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Minimum Spanning Tree",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let G be an undirected connected graph with distinct edge weight. Let emax be the edge with maximum weight and emin the edge with minimum weight. Which of the following statements is false?",
+  "options": [
+   "Every minimum spanning tree of G must contain emin",
+   "If emax is in a minimum spanning tree, then its removal must disconnect G",
+   "No minimum spanning tree contains emax",
+   "G has a unique minimum spanning tree"
+  ],
+  "answer": 2,
+  "solution": "The maximum-weight edge can be in an MST if it is a bridge; 'no MST contains emax' is false.",
+  "question_hi": "माना G distinct edge weights वाला undirected connected graph है। emax अधिकतम weight वाली और emin न्यूनतम weight वाली edge है। निम्न में से कौन-सा कथन false है?",
+  "options_hi": [
+   "G के प्रत्येक minimum spanning tree में emin अवश्य होगा",
+   "यदि emax किसी minimum spanning tree में है, तो उसे हटाने से G disconnect अवश्य होगा",
+   "कोई minimum spanning tree emax नहीं रखता",
+   "G का unique minimum spanning tree है"
+  ],
+  "solution_hi": "Maximum-weight edge यदि bridge हो तो MST में हो सकता है; 'कोई MST emax नहीं रखता' false है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2000,
+  "source": "GATE CSE 2000 Q16 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2000/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Tree Traversals",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let LASTPOST, LASTIN and LASTPRE denote the last vertex visited in a postorder, inorder and preorder traversal, respectively, of a complete binary tree. Which of the following is always true?",
+  "options": [
+   "LASTIN = LASTPOST",
+   "LASTIN = LASTPRE",
+   "LASTPRE = LASTPOST",
+   "None of the above"
+  ],
+  "answer": 3,
+  "solution": "In a complete binary tree none of LASTIN, LASTPOST, LASTPRE need coincide always.",
+  "question_hi": "माना LASTPOST, LASTIN और LASTPRE क्रमशः complete binary tree के postorder, inorder और preorder traversal में अंतिम visited vertex हैं। निम्न में से कौन-सा हमेशा सत्य है?",
+  "options_hi": [
+   "LASTIN = LASTPOST",
+   "LASTIN = LASTPRE",
+   "LASTPRE = LASTPOST",
+   "None of the above"
+  ],
+  "solution_hi": "Complete binary tree में LASTIN, LASTPOST, LASTPRE का हमेशा बराबर होना आवश्यक नहीं है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2000,
+  "source": "GATE CSE 2000 Q40 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2000/en.pdf",
+  "subject": "Programming",
+  "topic": "C Programming",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The value of j at the end of the execution of the following C program int incr (int i) { static int count = 0; count = count + i; return (count); } main () { int i,j; for (i = 0; i <= 4; i++) j = incr(i); } is",
+  "options": [
+   "10",
+   "4",
+   "6",
+   "7"
+  ],
+  "answer": 0,
+  "solution": "Static count accumulates 0+1+2+3+4 = 10, so j ends as 10.",
+  "question_hi": "निम्न C program के execution के अंत में j का मान: int incr(int i) { static int count = 0; count = count + i; return(count); } main() { int i, j; for (i = 0; i <= 4; i++) j = incr(i); }",
+  "options_hi": [
+   "10",
+   "4",
+   "6",
+   "7"
+  ],
+  "solution_hi": "Static count में 0+1+2+3+4 = 10 जमा होता है, इसलिए j अंत में 10 है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2000,
+  "source": "GATE CSE 2000 Q42 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2000/en.pdf",
+  "subject": "Programming",
+  "topic": "Pointers",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The most appropriate matching for the following pairs X: m=malloc(5); m= NULL; Y: free(n); n->value = 5; Z: char *p; *p='a'; 1: using dangling 2: using uninitialized pointers 3. lost memory is:",
+  "options": [
+   "X – 1 Y – 3 Z – 2",
+   "X – 2 Y – 1 Z – 3",
+   "X – 3 Y – 2 Z – 1",
+   "X – 3 Y – 1 Z – 2"
+  ],
+  "answer": 3,
+  "solution": "X loses the malloc'ed block (lost memory), Y uses freed memory (dangling), Z dereferences an uninitialized pointer.",
+  "question_hi": "निम्न जोड़ों का सबसे उपयुक्त matching: X: m = malloc(5); m = NULL; Y: free(n); n->value = 5; Z: char *p; *p = 'a'; 1: dangling का उपयोग 2: uninitialized pointers का उपयोग 3: lost memory",
+  "options_hi": [
+   "X – 1 Y – 3 Z – 2",
+   "X – 2 Y – 1 Z – 3",
+   "X – 3 Y – 2 Z – 1",
+   "X – 3 Y – 1 Z – 2"
+  ],
+  "solution_hi": "X में malloc किया block खो जाता है (lost memory), Y में freed memory का उपयोग है (dangling), Z में uninitialized pointer dereference है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2000,
+  "source": "GATE CSE 2000 Q43 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2000/en.pdf",
+  "subject": "Programming",
+  "topic": "C Programming",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following C declaration struct { short s[5]; union { float y; long z; } u; }t; Assume that objects of the type short, float and long occupy 2 bytes, 4 bytes and 8 bytes, respectively. The memory requirement for variable t, ignoring alignment considerations, is",
+  "options": [
+   "22 bytes",
+   "14 bytes",
+   "18 bytes",
+   "10 bytes"
+  ],
+  "answer": 2,
+  "solution": "short s[5] takes 10 bytes and the union takes max(4,8)=8 bytes, total 18 bytes.",
+  "question_hi": "C declaration struct { short s[5]; union { float y; long z; } u; } t; पर विचार कीजिए। short, float और long क्रमशः 2, 4 और 8 bytes लेते हैं। Alignment छोड़कर variable t की memory आवश्यकता है",
+  "options_hi": [
+   "22 bytes",
+   "14 bytes",
+   "18 bytes",
+   "10 bytes"
+  ],
+  "solution_hi": "short s[5] 10 bytes और union max(4,8)=8 bytes लेता है, कुल 18 bytes।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2000,
+  "source": "GATE CSE 2000 Q44 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2000/en.pdf",
+  "subject": "Programming",
+  "topic": "Programming Language Concepts",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Aliasing in the context of programming languages refers to",
+  "options": [
+   "Multiple variables having the same memory location",
+   "Multiple variables having the same value",
+   "Multiple variables having the same identifier",
+   "Multiple uses of the same variable"
+  ],
+  "answer": 0,
+  "solution": "Aliasing means two names/variables refer to the same memory location.",
+  "question_hi": "Programming languages के संदर्भ में aliasing का अर्थ है",
+  "options_hi": [
+   "कई variables का एक ही memory location होना",
+   "कई variables का एक ही मान होना",
+   "कई variables का एक ही identifier होना",
+   "एक ही variable का कई बार उपयोग"
+  ],
+  "solution_hi": "Aliasing का अर्थ है दो नाम/variables एक ही memory location को refer करते हैं।"
+ }
+]

@@ -1,0 +1,522 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 2003,
+  "source": "GATE EE 2003 Q7 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Electrical Machines",
+  "topic": "Motor Applications Matching",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Group I lists applications and Group II lists motors. P: Food mixer, Q: Cassette tape recorder, R: Domestic water pump, S: Escalator. Group II: 1 Permanent magnet dc motor, 2 Single phase induction motor, 3 Universal motor, 4 Three phase induction motor, 5 DC series motor, 6 Stepper motor. The correct combination is",
+  "options": [
+   "P-3, Q-6, R-4, S-5",
+   "P-1, Q-3, R-2, S-4",
+   "P-3, Q-1, R-2, S-4",
+   "P-3, Q-2, R-1, S-4"
+  ],
+  "answer": 2,
+  "solution": "Mixer needs universal motor, tape recorder a small PM dc motor, domestic pump single-phase induction motor, escalator three-phase induction motor.",
+  "question_hi": "समूह I में अनुप्रयोग और समूह II में मोटर हैं। P: खाद्य मिक्सर, Q: कैसेट टेप रिकॉर्डर, R: घरेलू जल पंप, S: एस्केलेटर। समूह II: 1 स्थायी चुंबक dc मोटर, 2 एकल-कला प्रेरण मोटर, 3 यूनिवर्सल मोटर, 4 त्रि-कला प्रेरण मोटर, 5 DC श्रेणी मोटर, 6 स्टेपर मोटर। सही संयोजन है",
+  "options_hi": [
+   "P-3, Q-6, R-4, S-5",
+   "P-1, Q-3, R-2, S-4",
+   "P-3, Q-1, R-2, S-4",
+   "P-3, Q-2, R-1, S-4"
+  ],
+  "solution_hi": "मिक्सर को यूनिवर्सल मोटर, टेप रिकॉर्डर को छोटी PM dc मोटर, घरेलू पंप को एकल-कला प्रेरण मोटर और एस्केलेटर को त्रि-कला प्रेरण मोटर चाहिए।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2003,
+  "source": "GATE EE 2003 Q22 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Control Systems",
+  "topic": "Lead Compensator",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A lead compensator used for a closed loop controller has transfer function K(1+s/a)/(1+s/b). For such a lead compensator",
+  "options": [
+   "a < b",
+   "b < a",
+   "a > K b",
+   "a < K b"
+  ],
+  "answer": 0,
+  "solution": "Lead compensation needs the zero at lower frequency than the pole, i.e. a < b.",
+  "question_hi": "बंद-पाश नियंत्रक के लिए प्रयुक्त लीड क्षतिपूरक का स्थानांतरण फलन K(1+s/a)/(1+s/b) है। ऐसे लीड क्षतिपूरक के लिए",
+  "options_hi": [
+   "a < b",
+   "b < a",
+   "a > K b",
+   "a < K b"
+  ],
+  "solution_hi": "लीड क्षतिपूर्ति में शून्य ध्रुव से कम आवृत्ति पर चाहिए, अर्थात a < b।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2003,
+  "source": "GATE EE 2003 Q23 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Control Systems",
+  "topic": "State Transition Matrix",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A second order system starts with initial condition [2,3]^T without any external input. The state transition matrix is diag(e^-2t, e^-t). The state of the system at the end of 1 second is",
+  "options": [
+   "[0.271, 1.100]^T",
+   "[0.135, 0.368]^T",
+   "[0.271, 0.736]^T",
+   "[0.135, 1.100]^T"
+  ],
+  "answer": 0,
+  "solution": "x(1)=[2e^-2, 3e^-1]=[0.271, 1.104] approx [0.271,1.100].",
+  "question_hi": "द्वितीय-क्रम तंत्र बिना बाहरी इनपुट के प्रारंभिक अवस्था [2,3]^T से शुरू होता है। अवस्था संक्रमण मैट्रिक्स diag(e^-2t, e^-t) है। 1 सेकंड के अंत में तंत्र की अवस्था है",
+  "options_hi": [
+   "[0.271, 1.100]^T",
+   "[0.135, 0.368]^T",
+   "[0.271, 0.736]^T",
+   "[0.135, 1.100]^T"
+  ],
+  "solution_hi": "x(1)=[2e^-2, 3e^-1]=[0.271, 1.104] लगभग [0.271,1.100]।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2003,
+  "source": "GATE EE 2003 Q27 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Electronics",
+  "topic": "Thyristor Junctions",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A thyristor has anode (A), cathode (K), gate (G) and junctions J1, J2 and J3. When the thyristor is turned on and conducting",
+  "options": [
+   "J1 and J2 are forward biased and J3 is reverse biased",
+   "J1 and J3 are forward biased and J2 is reverse biased",
+   "J1 is forward biased and J2 and J3 are reverse biased",
+   "J1, J2 and J3 are all forward biased"
+  ],
+  "answer": 3,
+  "solution": "In the on-state regenerative saturation, all three junctions J1, J2 and J3 are forward biased.",
+  "question_hi": "थायरिस्टर में एनोड (A), कैथोड (K), गेट (G) और संधियाँ J1, J2, J3 हैं। जब थायरिस्टर चालू होकर चालन करता है",
+  "options_hi": [
+   "J1 और J2 अग्र अभिनत हैं और J3 पश्च अभिनत है",
+   "J1 और J3 अग्र अभिनत हैं और J2 पश्च अभिनत है",
+   "J1 अग्र अभिनत है और J2, J3 पश्च अभिनत हैं",
+   "J1, J2 और J3 सभी अग्र अभिनत हैं"
+  ],
+  "solution_hi": "चालू अवस्था की पुनर्योजी संतृप्ति में तीनों संधियाँ J1, J2, J3 अग्र अभिनत होती हैं।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2003,
+  "source": "GATE EE 2003 Q29 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Electrical Machines",
+  "topic": "DC Motor Speed Control",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Field control and armature control of a dc motor are suitable respectively for which speed regimes?",
+  "options": [
+   "Field: below base speed; Armature: above base torque",
+   "Field: above base speed; Armature: below base speed",
+   "Field: above base speed; Armature: above base torque",
+   "Field: below base speed; Armature: below base torque"
+  ],
+  "answer": 1,
+  "solution": "Armature voltage control works below base speed at constant torque; field weakening works above base speed.",
+  "question_hi": "dc मोटर का क्षेत्र नियंत्रण और आर्मेचर नियंत्रण क्रमशः किन गति क्षेत्रों के लिए उपयुक्त हैं?",
+  "options_hi": [
+   "क्षेत्र: आधार गति से नीचे; आर्मेचर: आधार बलाघूर्ण से ऊपर",
+   "क्षेत्र: आधार गति से ऊपर; आर्मेचर: आधार गति से नीचे",
+   "क्षेत्र: आधार गति से ऊपर; आर्मेचर: आधार बलाघूर्ण से ऊपर",
+   "क्षेत्र: आधार गति से नीचे; आर्मेचर: आधार बलाघूर्ण से नीचे"
+  ],
+  "solution_hi": "आर्मेचर वोल्टेज नियंत्रण स्थिर बलाघूर्ण पर आधार गति से नीचे और क्षेत्र दुर्बलीकरण आधार गति से ऊपर कार्य करता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2003,
+  "source": "GATE EE 2003 Q35 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Systems",
+  "topic": "Power Factor Correction",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A balanced delta connected load of (8+j6) ohm per phase is connected to a 400 V, 50 Hz, 3-phase supply. If the input power factor is to be improved to 0.9 by connecting a bank of star connected capacitors, the required kVAR of the bank is",
+  "options": [
+   "42.7",
+   "10.2",
+   "28.8",
+   "38.4"
+  ],
+  "answer": 1,
+  "solution": "P=3x400^2x8/100=38.4 kW, load Q=28.8 kVAR; at pf 0.9 net Q=38.4 tan(cos^-1 0.9)=18.6, so capacitor=28.8-18.6=10.2 kVAR.",
+  "question_hi": "(8+j6) ohm प्रति कला का संतुलित डेल्टा भार 400 V, 50 Hz त्रि-कला आपूर्ति से जुड़ा है। स्टार-जुड़े संधारित्र बैंक से इनपुट शक्ति गुणक 0.9 करने हेतु आवश्यक kVAR है",
+  "options_hi": [
+   "42.7",
+   "10.2",
+   "28.8",
+   "38.4"
+  ],
+  "solution_hi": "P=3x400^2x8/100=38.4 kW, भार Q=28.8 kVAR; pf 0.9 पर निवल Q=38.4 tan(cos^-1 0.9)=18.6, अतः संधारित्र=28.8-18.6=10.2 kVAR।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2003,
+  "source": "GATE EE 2003 Q42 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Electrical Machines",
+  "topic": "DC Shunt Motor Load Test",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "To conduct load test on a dc shunt motor, it is coupled to an identical generator whose field is connected to the same supply and armature to a load resistance. Armature resistance is 0.02 p.u.; armature reaction and mechanical losses are neglected. With rated voltage across the motor, load resistance is adjusted to obtain rated armature current in both machines. The p.u. value of this load resistance is",
+  "options": [
+   "1.0",
+   "0.98",
+   "0.96",
+   "0.94"
+  ],
+  "answer": 2,
+  "solution": "Motor back emf=1-0.02=0.98 p.u.; generator terminal voltage=0.98-0.02=0.96, so R=0.96/1=0.96 p.u.",
+  "question_hi": "dc शंट मोटर के भार परीक्षण हेतु वह समान जनित्र से युग्मित है जिसका क्षेत्र उसी आपूर्ति से और आर्मेचर भार प्रतिरोध से जुड़ा है। आर्मेचर प्रतिरोध 0.02 p.u. है; आर्मेचर प्रतिक्रिया और यांत्रिक हानियाँ नगण्य हैं। मोटर पर निर्धारित वोल्टेज पर दोनों मशीनों में निर्धारित आर्मेचर धारा हेतु भार प्रतिरोध समायोजित है। इस भार प्रतिरोध का p.u. मान है",
+  "options_hi": [
+   "1.0",
+   "0.98",
+   "0.96",
+   "0.94"
+  ],
+  "solution_hi": "मोटर पश्च emf=1-0.02=0.98 p.u.; जनित्र टर्मिनल वोल्टेज=0.98-0.02=0.96, अतः R=0.96/1=0.96 p.u.।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2003,
+  "source": "GATE EE 2003 Q45 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Electrical Machines",
+  "topic": "Machine Properties Matching",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Properties: P Stator current dc, rotor current ac; Q Stator ac, rotor dc; R Stator ac, rotor ac; S Stator salient poles and rotor commutator; T Rotor salient poles and sliprings, stator cylindrical; U Both stator and rotor poly-phase windings. DC, synchronous and induction machines exhibit respectively",
+  "options": [
+   "P,S ; Q,T ; R,U",
+   "Q,U ; P,T ; R,S",
+   "P,S ; R,U ; Q,T",
+   "R,S ; Q,U ; P,T"
+  ],
+  "answer": 0,
+  "solution": "DC machine: dc stator field, ac rotor via commutator (P,S). Synchronous: ac stator, dc salient rotor with sliprings (Q,T). Induction: ac both, poly-phase both (R,U).",
+  "question_hi": "गुण: P स्टेटर धारा dc, रोटर धारा ac; Q स्टेटर ac, रोटर dc; R स्टेटर ac, रोटर ac; S स्टेटर सैलियंट ध्रुव और रोटर कम्यूटेटर; T रोटर सैलियंट ध्रुव व स्लिपरिंग, स्टेटर बेलनाकार; U दोनों में बहु-कला कुंडलन। DC, तुल्यकालिक और प्रेरण मशीनें क्रमशः दर्शाती हैं",
+  "options_hi": [
+   "P,S ; Q,T ; R,U",
+   "Q,U ; P,T ; R,S",
+   "P,S ; R,U ; Q,T",
+   "R,S ; Q,U ; P,T"
+  ],
+  "solution_hi": "DC मशीन: dc स्टेटर क्षेत्र, कम्यूटेटर से ac रोटर (P,S)। तुल्यकालिक: ac स्टेटर, स्लिपरिंग सहित dc सैलियंट रोटर (Q,T)। प्रेरण: दोनों ac, दोनों बहु-कला (R,U)।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2003,
+  "source": "GATE EE 2003 Q52 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Systems",
+  "topic": "Surge Junction Voltage",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A surge of 20 kV travels along a lossless cable towards its junction with two identical lossless overhead lines. Cable inductance and capacitance are 0.4 mH and 0.5 microF per km; overhead line values are 1.5 mH and 0.015 microF per km. The magnitude of voltage at the junction due to the surge is",
+  "options": [
+   "36.72 kV",
+   "18.36 kV",
+   "6.07 kV",
+   "33.93 kV"
+  ],
+  "answer": 3,
+  "solution": "Zc cable=sqrt(0.4m/0.5u)=28.3 ohm; overhead Z=316 ohm, two in parallel 158 ohm. Junction voltage=2x158/(158+28.3)x20=33.93 kV.",
+  "question_hi": "20 kV सर्ज हानिरहित केबल से दो समान हानिरहित ऊपरी लाइनों के संगम की ओर जाता है। केबल प्रेरकत्व व धारिता 0.4 mH और 0.5 microF प्रति km; ऊपरी लाइन मान 1.5 mH और 0.015 microF प्रति km हैं। सर्ज के कारण संगम पर वोल्टेज का परिमाण है",
+  "options_hi": [
+   "36.72 kV",
+   "18.36 kV",
+   "6.07 kV",
+   "33.93 kV"
+  ],
+  "solution_hi": "केबल Zc=sqrt(0.4m/0.5u)=28.3 ohm; ऊपरी Z=316 ohm, दो समानांतर 158 ohm। संगम वोल्टेज=2x158/(158+28.3)x20=33.93 kV।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2003,
+  "source": "GATE EE 2003 Q54 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Systems",
+  "topic": "Reactive Power Injection",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 3-phase, 11 kV generator feeds a constant power unity power factor load of 100 MW through a transmission line of per unit positive sequence impedance j0.2 on 100 MVA, 11 kV base. Generator terminal line voltage is held at 11 kV. Total reactive power to be injected at load terminals to raise load line voltage to 11 kV is",
+  "options": [
+   "100 MVAR",
+   "10.1 MVAR",
+   "-100 MVAR",
+   "-10.1 MVAR"
+  ],
+  "answer": 1,
+  "solution": "P=1 p.u., sin(delta)=PX/(VsVr)=0.2, cos(delta)=0.98. Injected Q=(Vr^2-VsVr cos delta)/X=(1-0.98)/0.2=0.101 p.u.=10.1 MVAR.",
+  "question_hi": "3-कला, 11 kV जनित्र 100 MVA, 11 kV आधार पर j0.2 p.u. धनात्मक अनुक्रम प्रतिबाधा वाली लाइन से 100 MW एकक शक्ति गुणक भार को देता है। जनित्र टर्मिनल लाइन वोल्टेज 11 kV पर स्थिर है। भार लाइन वोल्टेज 11 kV तक उठाने हेतु भार टर्मिनलों पर कुल प्रतिक्रियाशील शक्ति अंतःक्षेपण है",
+  "options_hi": [
+   "100 MVAR",
+   "10.1 MVAR",
+   "-100 MVAR",
+   "-10.1 MVAR"
+  ],
+  "solution_hi": "P=1 p.u., sin(delta)=PX/(VsVr)=0.2, cos(delta)=0.98। अंतःक्षेपित Q=(Vr^2-VsVr cos delta)/X=(1-0.98)/0.2=0.101 p.u.=10.1 MVAR।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2003,
+  "source": "GATE EE 2003 Q55 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Systems",
+  "topic": "Zbus Modification",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 4-bus system Zbus (p.u., all entries j times) has row2: 0.2860, 0.3408, 0.2586, 0.2414 and Z32=j0.2586. A branch of impedance j0.2 is connected between bus 2 and reference. New Z22 and Z23 are respectively",
+  "options": [
+   "j0.5408 and j0.4586",
+   "j0.1260 and j0.0956",
+   "j0.5408 and j0.0956",
+   "j0.1260 and j0.1630"
+  ],
+  "answer": 1,
+  "solution": "Z22new=j[0.3408-0.3408^2/(0.3408+0.2)]=j0.1260; Z23new=j[0.2586-0.3408x0.2586/0.5408]=j0.0956.",
+  "question_hi": "4-बस तंत्र Zbus (p.u., सभी प्रविष्टियाँ j गुना) की पंक्ति2: 0.2860, 0.3408, 0.2586, 0.2414 और Z32=j0.2586 है। बस 2 और संदर्भ के बीच j0.2 प्रतिबाधा शाखा जुड़ती है। नए Z22 और Z23 क्रमशः हैं",
+  "options_hi": [
+   "j0.5408 और j0.4586",
+   "j0.1260 और j0.0956",
+   "j0.5408 और j0.0956",
+   "j0.1260 और j0.1630"
+  ],
+  "solution_hi": "Z22new=j[0.3408-0.3408^2/(0.3408+0.2)]=j0.1260; Z23new=j[0.2586-0.3408x0.2586/0.5408]=j0.0956।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2003,
+  "source": "GATE EE 2003 Q57 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Systems",
+  "topic": "Economic Load Dispatch",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Incremental fuel costs for three units are IC1=20+0.3P1, IC2=30+0.4P2, IC3=30, P in MW. Each unit limits are 50 to 300 MW, all units operating. For economic dispatch supplying 700 MW, generation of each unit is",
+  "options": [
+   "P1=242.86 MW, P2=157.14 MW, P3=300 MW",
+   "P1=157.14 MW, P2=242.86 MW, P3=300 MW",
+   "P1=300 MW, P2=300 MW, P3=100 MW",
+   "P1=233.3 MW, P2=233.3 MW, P3=233.4 MW"
+  ],
+  "answer": 0,
+  "solution": "Unit 3 has constant IC 30, so it runs at max 300 MW; remaining 400 MW with equal IC gives P1=242.86, P2=157.14 MW.",
+  "question_hi": "तीन इकाइयों की वृद्धिशील ईंधन लागत IC1=20+0.3P1, IC2=30+0.4P2, IC3=30 है, P MW में। प्रत्येक इकाई सीमा 50 से 300 MW, सभी चालू हैं। 700 MW हेतु आर्थिक प्रेषण में प्रत्येक इकाई का उत्पादन है",
+  "options_hi": [
+   "P1=242.86 MW, P2=157.14 MW, P3=300 MW",
+   "P1=157.14 MW, P2=242.86 MW, P3=300 MW",
+   "P1=300 MW, P2=300 MW, P3=100 MW",
+   "P1=233.3 MW, P2=233.3 MW, P3=233.4 MW"
+  ],
+  "solution_hi": "इकाई 3 की IC स्थिर 30 है, अतः वह अधिकतम 300 MW पर चलती है; शेष 400 MW समान IC पर P1=242.86, P2=157.14 MW देता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2003,
+  "source": "GATE EE 2003 Q58 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Systems",
+  "topic": "Relay Matching",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Match relays to protected components. P Distance relay, Q Under frequency relay, R Differential relay, S Buchholz relay. Components: 1 Transformers, 2 Turbines, 3 Busbars, 4 Shunt capacitors, 5 Alternators, 6 Transmission lines.",
+  "options": [
+   "P-6, Q-5, R-3, S-1",
+   "P-4, Q-3, R-2, S-1",
+   "P-5, Q-2, R-1, S-6",
+   "P-6, Q-4, R-5, S-3"
+  ],
+  "answer": 0,
+  "solution": "Distance relay protects transmission lines, under-frequency relay alternators, differential relay busbars, Buchholz relay transformers.",
+  "question_hi": "रिले का संरक्षित घटकों से मिलान करें। P दूरी रिले, Q निम्न-आवृत्ति रिले, R अवकल रिले, S बुकोल्ज़ रिले। घटक: 1 ट्रांसफॉर्मर, 2 टर्बाइन, 3 बसबार, 4 शंट संधारित्र, 5 अल्टरनेटर, 6 पारेषण लाइनें।",
+  "options_hi": [
+   "P-6, Q-5, R-3, S-1",
+   "P-4, Q-3, R-2, S-1",
+   "P-5, Q-2, R-1, S-6",
+   "P-6, Q-4, R-5, S-3"
+  ],
+  "solution_hi": "दूरी रिले पारेषण लाइनें, निम्न-आवृत्ति रिले अल्टरनेटर, अवकल रिले बसबार और बुकोल्ज़ रिले ट्रांसफॉर्मर की रक्षा करता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2003,
+  "source": "GATE EE 2003 Q59 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Systems",
+  "topic": "Equal Area Criterion",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A generator delivers 1.0 p.u. to an infinite bus through a purely reactive network; maximum deliverable power is 2.0 p.u. A three-phase fault at generator terminals reduces output to zero and is cleared at tc, restoring the original network. Maximum rotor swing is 110 electrical degrees. Rotor angle at t=tc is (electrical degrees)",
+  "options": [
+   "55",
+   "70",
+   "69.14",
+   "72.4"
+  ],
+  "answer": 2,
+  "solution": "Initial angle=asin(1/2)=30 deg. Equal-area: accelerating area up to clearing equals decelerating area up to 110 deg, giving clearing angle 69.14 deg.",
+  "question_hi": "जनित्र विशुद्ध प्रतिक्रियाशील नेटवर्क से अनंत बस को 1.0 p.u. देता है; अधिकतम देय शक्ति 2.0 p.u. है। जनित्र टर्मिनलों पर त्रि-कला दोष आउटपुट शून्य कर देता है और tc पर साफ होकर मूल नेटवर्क बहाल होता है। अधिकतम रोटर झूलन 110 विद्युत डिग्री है। t=tc पर रोटर कोण (विद्युत डिग्री) है",
+  "options_hi": [
+   "55",
+   "70",
+   "69.14",
+   "72.4"
+  ],
+  "solution_hi": "प्रारंभिक कोण=asin(1/2)=30 डिग्री। समान-क्षेत्रफल: साफ होने तक त्वरण क्षेत्र 110 डिग्री तक मंदन क्षेत्र के बराबर है, जिससे साफ कोण 69.14 डिग्री मिलता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2003,
+  "source": "GATE EE 2003 Q65 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Digital Circuits",
+  "topic": "Dual Slope ADC",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 10-bit dual-slope A/D converter counter is clocked by a 1 MHz clock. Assuming negligible timing overhead, the maximum frequency of analog signal that can be converted is approximately",
+  "options": [
+   "2 kHz",
+   "1 kHz",
+   "500 Hz",
+   "250 Hz"
+  ],
+  "answer": 3,
+  "solution": "Conversion takes about 2x1024 clock periods=2.048 ms; sampling at that rate gives Nyquist limit near 250 Hz.",
+  "question_hi": "10-बिट द्वि-ढलान A/D परिवर्तक काउंटर 1 MHz क्लॉक से चलता है। समय उपरिव्यय नगण्य मानकर, परिवर्तित किए जा सकने वाले एनालॉग संकेत की अधिकतम आवृत्ति लगभग है",
+  "options_hi": [
+   "2 kHz",
+   "1 kHz",
+   "500 Hz",
+   "250 Hz"
+  ],
+  "solution_hi": "रूपांतरण में लगभग 2x1024 क्लॉक अवधि=2.048 ms लगती है; उस दर पर प्रतिचयन से नाइक्विस्ट सीमा लगभग 250 Hz है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2003,
+  "source": "GATE EE 2003 Q75 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Control Systems",
+  "topic": "Routh Stability Limit",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Loop gain GH of a closed system is K/[s(s+2)(s+4)]. The value of K for which the system just becomes unstable is",
+  "options": [
+   "K = 6",
+   "K = 8",
+   "K = 48",
+   "K = 96"
+  ],
+  "answer": 2,
+  "solution": "Characteristic s^3+6s^2+8s+K; Routh condition 6x8>K, so marginal K=48.",
+  "question_hi": "बंद तंत्र का पाश लाभ GH = K/[s(s+2)(s+4)] है। K का वह मान जिस पर तंत्र ठीक अस्थिर होता है",
+  "options_hi": [
+   "K = 6",
+   "K = 8",
+   "K = 48",
+   "K = 96"
+  ],
+  "solution_hi": "अभिलक्षणिक s^3+6s^2+8s+K; राउथ शर्त 6x8>K, अतः सीमांत K=48।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2003,
+  "source": "GATE EE 2003 Q78 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Measurements",
+  "topic": "Bridge Matching",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Match measurements to bridges. P Resistance in milli-ohm range, Q Low values of capacitance, R Comparison of nearly equal resistances, S Inductance of a coil with large time constant. Bridges: 1 Wheatstone, 2 Kelvin Double, 3 Schering, 4 Wien, 5 Hay, 6 Carey-Foster.",
+  "options": [
+   "P-2, Q-3, R-6, S-5",
+   "P-2, Q-6, R-4, S-5",
+   "P-2, Q-3, R-5, S-4",
+   "P-1, Q-3, R-2, S-6"
+  ],
+  "answer": 0,
+  "solution": "Kelvin double bridge for milli-ohm, Schering for low capacitance, Carey-Foster for nearly equal resistances, Hay for high-Q (large time constant) inductance.",
+  "question_hi": "मापन का ब्रिजों से मिलान करें। P मिली-ohm परास में प्रतिरोध, Q धारिता के निम्न मान, R लगभग समान प्रतिरोधों की तुलना, S बड़े समय स्थिरांक वाली कुंडली का प्रेरकत्व। ब्रिज: 1 व्हीटस्टोन, 2 केल्विन डबल, 3 शेरिंग, 4 वीन, 5 हे, 6 कैरी-फॉस्टर।",
+  "options_hi": [
+   "P-2, Q-3, R-6, S-5",
+   "P-2, Q-6, R-4, S-5",
+   "P-2, Q-3, R-5, S-4",
+   "P-1, Q-3, R-2, S-6"
+  ],
+  "solution_hi": "मिली-ohm हेतु केल्विन डबल, निम्न धारिता हेतु शेरिंग, लगभग समान प्रतिरोध हेतु कैरी-फॉस्टर, उच्च-Q प्रेरकत्व हेतु हे ब्रिज।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2003,
+  "source": "GATE EE 2003 Q80 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Measurements",
+  "topic": "Wattmeter Connection",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A wattmeter reads 400 W with current coil in R phase and pressure coil between R phase and neutral of a symmetrical 3-phase system supplying balanced star load of 0.8 p.f. inductive, phase sequence RYB. Reading if pressure coil alone is reconnected between B and Y phases is",
+  "options": [
+   "400.0 W",
+   "519.6 W",
+   "300.0 W",
+   "692.8 W"
+  ],
+  "answer": 1,
+  "solution": "Vph I=400/0.8=500. V_BY=sqrt(3)Vph at -90 deg, current lags R voltage by 36.87 deg, angle between them 53.13 deg, cos=0.6. Reading=sqrt(3)x500x0.6=519.6 W.",
+  "question_hi": "सममित त्रि-कला तंत्र में 0.8 p.f. प्रेरकीय संतुलित स्टार भार पर, धारा कुंडली R कला में और दाब कुंडली R कला व न्यूट्रल के बीच होने पर वाटमीटर 400 W पढ़ता है, कला अनुक्रम RYB है। दाब कुंडली अकेले B और Y कलाओं के बीच पुनः जोड़ने पर पाठ्यांक है",
+  "options_hi": [
+   "400.0 W",
+   "519.6 W",
+   "300.0 W",
+   "692.8 W"
+  ],
+  "solution_hi": "Vph I=400/0.8=500। V_BY=sqrt(3)Vph -90 डिग्री पर, धारा R वोल्टेज से 36.87 डिग्री पीछे, बीच का कोण 53.13 डिग्री, cos=0.6। पाठ्यांक=sqrt(3)x500x0.6=519.6 W।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2003,
+  "source": "GATE EE 2003 Q83 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Measurements",
+  "topic": "Energy Meter Phase Error",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Voltage flux adjustment of a 1-phase 220 V induction watt-hour meter is altered so phase angle between applied voltage and flux due to it is 85 degrees instead of 90 degrees. Errors in meter reading at current 5 A at power factors unity and 0.5 lagging are respectively",
+  "options": [
+   "3.8 mW, 77.4 mW",
+   "-3.8 mW, -77.4 mW",
+   "-4.2 W, -85.1 W",
+   "4.2 W, 85.1 W"
+  ],
+  "answer": 3,
+  "solution": "With 5 degree phase defect, reading proportional to cos(phi-5 deg) instead of cos phi: at unity 1100(cos5-1) magnitude 4.2 W excess; at pf 0.5, 1100(cos55-cos60)=85.1 W excess.",
+  "question_hi": "1-कला 220 V प्रेरण वाट-घंटा मीटर का वोल्टेज फ्लक्स समायोजन बदलकर आरोपित वोल्टेज और उसके फ्लक्स के बीच कला कोण 90 के बजाय 85 डिग्री कर दिया गया है। 5 A धारा पर एकक और 0.5 पश्चगामी शक्ति गुणक पर मीटर पाठ्यांक त्रुटियाँ क्रमशः हैं",
+  "options_hi": [
+   "3.8 mW, 77.4 mW",
+   "-3.8 mW, -77.4 mW",
+   "-4.2 W, -85.1 W",
+   "4.2 W, 85.1 W"
+  ],
+  "solution_hi": "5 डिग्री कला दोष से पाठ्यांक cos phi के बजाय cos(phi-5 डिग्री) के समानुपाती है: एकक पर 1100(cos5-1) परिमाण 4.2 W अधिक; pf 0.5 पर 1100(cos55-cos60)=85.1 W अधिक।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2003,
+  "source": "GATE EE 2003 Q64 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Analog Circuits",
+  "topic": "555 Astable Multivibrator",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 555 timer astable multivibrator has capacitor C=10 nF. Resistors RA and RB for frequency 10 kHz and duty cycle 0.75 are",
+  "options": [
+   "RA=3.62 kohm, RB=3.62 kohm",
+   "RA=3.62 kohm, RB=7.25 kohm",
+   "RA=7.25 kohm, RB=3.62 kohm",
+   "RA=7.25 kohm, RB=7.25 kohm"
+  ],
+  "answer": 2,
+  "solution": "Duty=(RA+RB)/(RA+2RB)=0.75 gives RA=2RB; f=1.44/[(RA+2RB)C]=10kHz gives RA+2RB=14.4 kohm, so RA=7.25k, RB=3.62k approx.",
+  "question_hi": "555 टाइमर अस्थायी बहुकंपित्र में संधारित्र C=10 nF है। 10 kHz आवृत्ति और 0.75 ड्यूटी चक्र हेतु प्रतिरोध RA और RB हैं",
+  "options_hi": [
+   "RA=3.62 kohm, RB=3.62 kohm",
+   "RA=3.62 kohm, RB=7.25 kohm",
+   "RA=7.25 kohm, RB=3.62 kohm",
+   "RA=7.25 kohm, RB=7.25 kohm"
+  ],
+  "solution_hi": "ड्यूटी=(RA+RB)/(RA+2RB)=0.75 से RA=2RB; f=1.44/[(RA+2RB)C]=10kHz से RA+2RB=14.4 kohm, अतः RA=7.25k, RB=3.62k लगभग।"
+ }
+]

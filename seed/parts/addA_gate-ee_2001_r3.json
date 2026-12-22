@@ -1,0 +1,132 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 2001,
+  "source": "GATE EE 2001 2.1 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Electromagnetics",
+  "topic": "Point Charge Field",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The electric field E (in volts/metre) at the point (1,1,0) due to a point charge of +1 microC located at (-1,1,1) (coordinates in metres) is",
+  "options": [
+   "10^-6/(20 sqrt(5) pi epsilon0) (2i - k)",
+   "10^-6/(20 pi epsilon0) (2i - k)",
+   "-10^-6/(20 sqrt(5) pi epsilon0) (2i - k)",
+   "-10^-6/(20 pi epsilon0) (2i - k)"
+  ],
+  "answer": 0,
+  "solution": "Displacement is (2,0,-1), |r|=sqrt(5). E=q r/(4 pi epsilon0 |r|^3)=10^-6(2i-k)/(20 sqrt(5) pi epsilon0).",
+  "question_hi": "बिंदु (1,1,0) पर +1 microC बिंदु आवेश, जो (-1,1,1) पर है (निर्देशांक मीटर में), के कारण विद्युत क्षेत्र E (वोल्ट/मीटर में) है",
+  "options_hi": [
+   "10^-6/(20 sqrt(5) pi epsilon0) (2i - k)",
+   "10^-6/(20 pi epsilon0) (2i - k)",
+   "-10^-6/(20 sqrt(5) pi epsilon0) (2i - k)",
+   "-10^-6/(20 pi epsilon0) (2i - k)"
+  ],
+  "solution_hi": "विस्थापन (2,0,-1) है, |r|=sqrt(5)। E=q r/(4 pi epsilon0 |r|^3)=10^-6(2i-k)/(20 sqrt(5) pi epsilon0)।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2001,
+  "source": "GATE EE 2001 2.2 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Electric Circuits",
+  "topic": "Graph Theory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A connected network of N>2 nodes has at most one branch directly connecting any pair of nodes. The graph of the network",
+  "options": [
+   "must have at least N branches for one or more closed paths to exist",
+   "can have an unlimited number of branches",
+   "can only have at most N branches",
+   "can have a minimum number of branches not decided by N"
+  ],
+  "answer": 0,
+  "solution": "A tree on N nodes has N-1 branches and no closed path; one more branch, i.e. N branches, is needed for a closed path.",
+  "question_hi": "N>2 नोड वाले संबद्ध नेटवर्क में किसी भी नोड-युग्म के बीच अधिकतम एक शाखा है। नेटवर्क का ग्राफ़",
+  "options_hi": [
+   "एक या अधिक बंद पथों के अस्तित्व के लिए कम से कम N शाखाएँ होनी चाहिए",
+   "असीमित संख्या में शाखाएँ हो सकती हैं",
+   "अधिकतम केवल N शाखाएँ हो सकती हैं",
+   "शाखाओं की न्यूनतम संख्या N से तय नहीं होती"
+  ],
+  "solution_hi": "N नोड के ट्री में N-1 शाखाएँ होती हैं और बंद पथ नहीं होता; बंद पथ के लिए एक और शाखा, अर्थात N शाखाएँ, चाहिए।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2001,
+  "source": "GATE EE 2001 2.21 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Analog Circuits",
+  "topic": "Sample and Hold",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A sample-and-hold circuit, having a holding capacitor of 0.1 nF, is used at the input of an ADC. The conversion time of the ADC is 1 microsec, and during this time the capacitor should not lose more than 0.5% of the charge put across it during the sampling time. The maximum value of the input signal is 5 V. The leakage current of the S/H circuit should be less than",
+  "options": [
+   "2.5 mA",
+   "0.25 mA",
+   "25.0 microA",
+   "2.5 microA"
+  ],
+  "answer": 3,
+  "solution": "Charge=0.1nF x 5V=0.5 nC; 0.5% is 2.5 pC, lost in 1 microsec gives 2.5 microA.",
+  "question_hi": "0.1 nF धारण संधारित्र वाला सैंपल-एंड-होल्ड परिपथ ADC के इनपुट पर है। ADC का रूपांतरण समय 1 microsec है और इस समय में संधारित्र अपने आवेश का 0.5% से अधिक न खोए। इनपुट संकेत का अधिकतम मान 5 V है। S/H परिपथ की क्षरण धारा इससे कम होनी चाहिए",
+  "options_hi": [
+   "2.5 mA",
+   "0.25 mA",
+   "25.0 microA",
+   "2.5 microA"
+  ],
+  "solution_hi": "आवेश=0.1nF x 5V=0.5 nC; 0.5% अर्थात 2.5 pC, 1 microsec में खोने पर 2.5 microA।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2001,
+  "source": "GATE EE 2001 2.22 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Analog Circuits",
+  "topic": "Slew Rate",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An op-amp, having a slew rate of 62.8 V/microsec, is connected in a voltage follower configuration. If the maximum amplitude of the input sinusoid is 10 V, then the minimum frequency at which slew-rate-limited distortion would set in at the output is",
+  "options": [
+   "1.0 MHz",
+   "6.28 MHz",
+   "10.0 MHz",
+   "62.8 MHz"
+  ],
+  "answer": 0,
+  "solution": "Slew rate=2 pi f Vm, so f=62.8x10^6/(2 pi x 10)=1.0 MHz.",
+  "question_hi": "62.8 V/microsec स्लू दर वाला op-amp वोल्टेज फॉलोअर विन्यास में है। यदि इनपुट ज्यावक्रीय का अधिकतम आयाम 10 V है, तो आउटपुट पर स्लू-दर-सीमित विरूपण शुरू होने की न्यूनतम आवृत्ति है",
+  "options_hi": [
+   "1.0 MHz",
+   "6.28 MHz",
+   "10.0 MHz",
+   "62.8 MHz"
+  ],
+  "solution_hi": "स्लू दर=2 pi f Vm, अतः f=62.8x10^6/(2 pi x 10)=1.0 MHz।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2001,
+  "source": "GATE EE 2001 2.23 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Analog Circuits",
+  "topic": "JFET Transconductance",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An n-channel JFET, having a pinch-off voltage Vp of -5 V, shows a transconductance gm of 1 mA/V when the applied gate-to-source voltage VGS is -3 V. Its maximum transconductance (in mA/V) is",
+  "options": [
+   "1.5",
+   "2.0",
+   "2.5",
+   "3.0"
+  ],
+  "answer": 2,
+  "solution": "gm=gm0(1-VGS/Vp)=gm0(1-3/5)=0.4 gm0=1, so gm0=2.5 mA/V.",
+  "question_hi": "-5 V पिंच-ऑफ़ वोल्टेज Vp वाला n-चैनल JFET, VGS=-3 V पर gm=1 mA/V दर्शाता है। इसकी अधिकतम ट्रांसकंडक्टेंस (mA/V में) है",
+  "options_hi": [
+   "1.5",
+   "2.0",
+   "2.5",
+   "3.0"
+  ],
+  "solution_hi": "gm=gm0(1-VGS/Vp)=gm0(1-3/5)=0.4 gm0=1, अतः gm0=2.5 mA/V।"
+ }
+]

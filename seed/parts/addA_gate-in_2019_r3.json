@@ -1,0 +1,80 @@
+[
+ {
+  "exam": "GATE-IN",
+  "year": 2019,
+  "source": "GATE IN 2019 Q20 — https://www.qualifygate.com/gate-previous-years-papers/in/2019/ ; self-solved from paper text",
+  "subject": "Analog Circuits",
+  "topic": "Log amplifier output",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a logarithmic amplifier using an ideal op-amp and a diode with I = I0 e^(V/VT) in the feedback path, with positive input voltage Vin applied through a resistor, the output voltage is proportional to",
+  "options": [
+   "log_e(Vin/VT)",
+   "2 Vin",
+   "e^(Vin/VT)",
+   "Vin^2"
+  ],
+  "answer": 0,
+  "solution": "Diode voltage is VT ln(I/I0) and diode current is proportional to Vin, so output magnitude is proportional to log of Vin, i.e. log_e(Vin/VT) form.",
+  "question_hi": "आदर्श op-amp और फीडबैक पथ में I = I0 e^(V/VT) वाले डायोड का उपयोग करने वाले लघुगणकीय प्रवर्धक में, प्रतिरोधक द्वारा धनात्मक निवेश वोल्टेज Vin देने पर निर्गत वोल्टेज किसके समानुपाती है",
+  "options_hi": [
+   "log_e(Vin/VT)",
+   "2 Vin",
+   "e^(Vin/VT)",
+   "Vin^2"
+  ],
+  "solution_hi": "डायोड वोल्टेज VT ln(I/I0) है और डायोड धारा Vin के समानुपाती है, अतः निर्गत परिमाण Vin के लघुगणक, अर्थात log_e(Vin/VT) रूप, के समानुपाती है।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2019,
+  "source": "GATE IN 2019 Q24 — https://www.qualifygate.com/gate-previous-years-papers/in/2019/ ; self-solved from paper text",
+  "subject": "Measurements",
+  "topic": "Instrumentation amplifier CMRR",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Four strain gauges in a Wheatstone bridge are connected to an instrumentation amplifier. The preferred CMRR of the instrumentation amplifier is",
+  "options": [
+   "-20 dB",
+   "0 dB",
+   "3 dB",
+   "100 dB"
+  ],
+  "answer": 3,
+  "solution": "Bridge output is a small differential signal with large common-mode voltage, so a high CMRR, about 100 dB, is preferred.",
+  "question_hi": "Wheatstone सेतु में चार विकृति गेज एक यंत्रीकरण प्रवर्धक से जुड़े हैं। यंत्रीकरण प्रवर्धक का वांछित CMRR है",
+  "options_hi": [
+   "-20 dB",
+   "0 dB",
+   "3 dB",
+   "100 dB"
+  ],
+  "solution_hi": "सेतु निर्गत बड़े उभयनिष्ठ-विधा वोल्टेज के साथ छोटा अवकल संकेत है, अतः उच्च CMRR, लगभग 100 dB, वांछित है।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2019,
+  "source": "GATE IN 2019 Q42 — https://www.qualifygate.com/gate-previous-years-papers/in/2019/ ; self-solved, cross-checked",
+  "subject": "Control Systems",
+  "topic": "PID steady state error",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A unity feedback system has plant P(s) = 3/s and PID controller C(s) = KP + KI/s + KD s with KP = 10, KI = 1, KD = 2. For reference r(t) = t^2, the steady-state error is",
+  "options": [
+   "0",
+   "2/3",
+   "1",
+   "infinite"
+  ],
+  "answer": 1,
+  "solution": "Open loop is type 2 with acceleration constant Ka = limit s^2 C(s)P(s) = 3 KI = 3. For r(t)=t^2, ess = 2/Ka = 2/3.",
+  "question_hi": "इकाई फीडबैक प्रणाली में संयंत्र P(s) = 3/s और PID नियंत्रक C(s) = KP + KI/s + KD s है, जहाँ KP = 10, KI = 1, KD = 2। संदर्भ r(t) = t^2 हेतु स्थायी-अवस्था त्रुटि है",
+  "options_hi": [
+   "0",
+   "2/3",
+   "1",
+   "अनंत"
+  ],
+  "solution_hi": "खुला लूप प्रकार 2 है, त्वरण नियतांक Ka = सीमा s^2 C(s)P(s) = 3 KI = 3। r(t)=t^2 हेतु ess = 2/Ka = 2/3।"
+ }
+]

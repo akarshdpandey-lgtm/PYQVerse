@@ -1,0 +1,106 @@
+[
+ {
+  "exam": "GATE-IN",
+  "year": 2000,
+  "source": "GATE IN 2000 Q1.2 — http://media.careerlauncher.com.s3.amazonaws.com/acads_download_section/gate/GATE%20IN%202000%20Actual%20Paper.pdf ; answer self-solved, no key in source",
+  "subject": "Engineering Mathematics",
+  "topic": "Uniform distribution",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A real-valued random variable lying between 0 and 100 has a uniform probability density function. The probability that the value of the variable is greater than 20 is",
+  "options": [
+   "1/5",
+   "1/2",
+   "4/5",
+   "1"
+  ],
+  "answer": 2,
+  "solution": "For a uniform variable on [0,100], P(X>20)=(100-20)/100=4/5.",
+  "question_hi": "0 और 100 के बीच स्थित वास्तविक यादृच्छिक चर का प्रायिकता घनत्व फलन एकसमान है। चर का मान 20 से अधिक होने की प्रायिकता है",
+  "options_hi": [
+   "1/5",
+   "1/2",
+   "4/5",
+   "1"
+  ],
+  "solution_hi": "[0,100] पर एकसमान चर हेतु P(X>20)=(100-20)/100=4/5।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2000,
+  "source": "GATE IN 2000 Q1.3 — http://media.careerlauncher.com.s3.amazonaws.com/acads_download_section/gate/GATE%20IN%202000%20Actual%20Paper.pdf ; answer self-solved, no key in source",
+  "subject": "Control Systems",
+  "topic": "Damping ratio",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For a unity-feedback system with open-loop transfer function G(s)=9/[s(s+2)], the damping ratio is",
+  "options": [
+   "1/3",
+   "1/2",
+   "1",
+   "2"
+  ],
+  "answer": 0,
+  "solution": "Characteristic equation s^2+2s+9=0, so omega_n=3 and 2*zeta*omega_n=2, giving zeta=1/3.",
+  "question_hi": "खुले-लूप स्थानांतरण फलन G(s)=9/[s(s+2)] वाले इकाई-फीडबैक तंत्र हेतु अवमंदन अनुपात है",
+  "options_hi": [
+   "1/3",
+   "1/2",
+   "1",
+   "2"
+  ],
+  "solution_hi": "अभिलाक्षणिक समीकरण s^2+2s+9=0 है, अतः omega_n=3 और 2*zeta*omega_n=2 से zeta=1/3।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2000,
+  "source": "GATE IN 2000 Q1.5 — http://media.careerlauncher.com.s3.amazonaws.com/acads_download_section/gate/GATE%20IN%202000%20Actual%20Paper.pdf ; answer self-solved, no key in source",
+  "subject": "Signals and Systems",
+  "topic": "All-pass filter",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The transfer function of a second-order all-pass filter is",
+  "options": [
+   "s^2/(s^2+as+b)",
+   "cs/(s^2+as+b)",
+   "(s^2+d)/(s^2+as+b)",
+   "(s^2-as+b)/(s^2+as+b)"
+  ],
+  "answer": 3,
+  "solution": "An all-pass transfer function has numerator the mirror image of the denominator, (s^2-as+b)/(s^2+as+b), giving unit magnitude at all frequencies.",
+  "question_hi": "द्वितीय-क्रम ऑल-पास फ़िल्टर का स्थानांतरण फलन है",
+  "options_hi": [
+   "s^2/(s^2+as+b)",
+   "cs/(s^2+as+b)",
+   "(s^2+d)/(s^2+as+b)",
+   "(s^2-as+b)/(s^2+as+b)"
+  ],
+  "solution_hi": "ऑल-पास स्थानांतरण फलन में अंश हर का दर्पण-प्रतिबिंब (s^2-as+b)/(s^2+as+b) होता है, जिससे हर आवृत्ति पर परिमाण इकाई रहता है।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2000,
+  "source": "GATE IN 2000 Q1.19 — http://media.careerlauncher.com.s3.amazonaws.com/acads_download_section/gate/GATE%20IN%202000%20Actual%20Paper.pdf ; answer self-solved, no key in source",
+  "subject": "Digital Circuits",
+  "topic": "Truth table",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a truth table with inputs A, B, C in binary order 000, 001, 010, 011, 100, 101, 110, 111, the output D is respectively 0, 0, 0, 1, 0, 1, 1, 1. The correct logical expression for D is",
+  "options": [
+   "AB+BC+CA",
+   "A+B+C",
+   "A+B'+C'",
+   "A'+B'+C'"
+  ],
+  "answer": 0,
+  "solution": "D is 1 exactly when at least two of A, B, C are 1, which is the majority function AB+BC+CA.",
+  "question_hi": "सत्य सारणी में इनपुट A, B, C द्विआधारी क्रम 000, 001, 010, 011, 100, 101, 110, 111 में हैं और निर्गम D क्रमशः 0, 0, 0, 1, 0, 1, 1, 1 है। D का सही तार्किक व्यंजक है",
+  "options_hi": [
+   "AB+BC+CA",
+   "A+B+C",
+   "A+B'+C'",
+   "A'+B'+C'"
+  ],
+  "solution_hi": "D तभी 1 है जब A, B, C में से कम-से-कम दो 1 हों, अर्थात बहुमत फलन AB+BC+CA।"
+ }
+]

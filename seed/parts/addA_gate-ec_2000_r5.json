@@ -1,0 +1,366 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2000,
+  "source": "GATE EC 2000 Q1.3; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-2000.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Convolution and Laplace transform",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Given L[f(t)] = (s+2)/(s^2+1) and L[g(t)] = (s^2+1)/((s+3)(s+2)), and h(t) is the convolution of f(t) and g(t), then L[h(t)] is",
+  "options": [
+   "(s^2+1)/(s+3)",
+   "1/(s+3)",
+   "(s^2+1)/((s+3)(s+2)) + (s+2)/(s^2+1)",
+   "None of the above"
+  ],
+  "answer": 1,
+  "solution": "Convolution in time is multiplication in s: ((s+2)/(s^2+1)) x ((s^2+1)/((s+3)(s+2))) = 1/(s+3).",
+  "question_hi": "L[f(t)] = (s+2)/(s^2+1), L[g(t)] = (s^2+1)/((s+3)(s+2)) और h(t), f व g का convolution है, तो L[h(t)] है",
+  "options_hi": [
+   "(s^2+1)/(s+3)",
+   "1/(s+3)",
+   "(s^2+1)/((s+3)(s+2)) + (s+2)/(s^2+1)",
+   "उपरोक्त कोई नहीं"
+  ],
+  "solution_hi": "समय में convolution, s में गुणन है: गुणनफल 1/(s+3) मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2000,
+  "source": "GATE EC 2000 Q1.4; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-2000.pdf",
+  "subject": "Analog Circuits",
+  "topic": "Differential amplifier",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a differential amplifier, if the source resistance of the tail current source IEE is infinite, then the common-mode gain is",
+  "options": [
+   "zero",
+   "infinite",
+   "indeterminate",
+   "(Vin1+Vin2)/(2VT)"
+  ],
+  "answer": 0,
+  "solution": "An ideal tail current source forces the sum of collector currents constant, so a pure common-mode input produces no output change: common-mode gain is zero.",
+  "question_hi": "विभेदक प्रवर्धक में यदि पुच्छ धारा स्रोत IEE का स्रोत प्रतिरोध अनंत हो, तो उभयनिष्ठ-विधा लाभ है",
+  "options_hi": [
+   "शून्य",
+   "अनंत",
+   "अनिर्धारित",
+   "(Vin1+Vin2)/(2VT)"
+  ],
+  "solution_hi": "आदर्श पुच्छ धारा स्रोत कलेक्टर धाराओं का योग नियत रखता है, इसलिए शुद्ध उभयनिष्ठ निवेश से निर्गम नहीं बदलता: लाभ शून्य है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2000,
+  "source": "GATE EC 2000 Q1.14; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-2000.pdf",
+  "subject": "Communications",
+  "topic": "Envelope detector",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The amplitude modulated wave s(t) = Ac[1 + Ka m(t)] cos(omega_c t) is fed to an ideal envelope detector. The maximum magnitude of Ka m(t) is greater than 1. The detector output could be",
+  "options": [
+   "Ac m(t)",
+   "Ac^2 [1 + Ka m(t)]^2",
+   "|Ac[1 + Ka m(t)]|",
+   "Ac[1 + Ka m(t)]"
+  ],
+  "answer": 2,
+  "solution": "An envelope detector follows the magnitude of the envelope, |Ac[1+Ka m(t)]|, which folds over when overmodulated.",
+  "question_hi": "आयाम मॉडुलित तरंग s(t) = Ac[1 + Ka m(t)] cos(omega_c t) आदर्श आवरण संसूचक को दी जाती है और |Ka m(t)| का अधिकतम 1 से अधिक है। संसूचक निर्गम हो सकता है",
+  "options_hi": [
+   "Ac m(t)",
+   "Ac^2 [1 + Ka m(t)]^2",
+   "|Ac[1 + Ka m(t)]|",
+   "Ac[1 + Ka m(t)]"
+  ],
+  "solution_hi": "आवरण संसूचक आवरण के परिमाण |Ac[1+Ka m(t)]| का अनुसरण करता है, जो अतिमॉडुलन पर मुड़ जाता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2000,
+  "source": "GATE EC 2000 Q1.15; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-2000.pdf",
+  "subject": "Digital Circuits",
+  "topic": "ADC conversion time",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "An 8-bit successive approximation ADC has full scale reading of 2.55 V and its conversion time for an analog input of 1 V is 20 microseconds. The conversion time for a 2 V input will be",
+  "options": [
+   "10 microseconds",
+   "20 microseconds",
+   "40 microseconds",
+   "50 microseconds"
+  ],
+  "answer": 1,
+  "solution": "Successive approximation always takes one clock per bit (8 clocks), independent of input voltage.",
+  "question_hi": "8-bit क्रमिक सन्निकटन ADC का पूर्ण पैमाना 2.55 V है और 1 V निवेश पर रूपांतरण समय 20 माइक्रोसेकंड है। 2 V निवेश पर रूपांतरण समय होगा",
+  "options_hi": [
+   "10 microseconds",
+   "20 microseconds",
+   "40 microseconds",
+   "50 microseconds"
+  ],
+  "solution_hi": "क्रमिक सन्निकटन में सदैव प्रति bit एक clock लगता है (8 clock), निवेश वोल्टेज से स्वतंत्र।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2000,
+  "source": "GATE EC 2000 Q1.23; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-2000.pdf",
+  "subject": "Communications",
+  "topic": "Satellite communication",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The frequency range for satellite communication is",
+  "options": [
+   "1 kHz to 100 kHz",
+   "100 kHz to 10 MHz",
+   "10 MHz to 30 MHz",
+   "1 GHz to 30 GHz"
+  ],
+  "answer": 3,
+  "solution": "Satellite links operate in microwave bands, roughly 1 GHz to 30 GHz (L through Ka bands).",
+  "question_hi": "उपग्रह संचार के लिए आवृत्ति परास है",
+  "options_hi": [
+   "1 kHz to 100 kHz",
+   "100 kHz to 10 MHz",
+   "10 MHz to 30 MHz",
+   "1 GHz to 30 GHz"
+  ],
+  "solution_hi": "उपग्रह लिंक माइक्रोवेव बैंडों में, लगभग 1 GHz से 30 GHz तक, कार्य करते हैं।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2000,
+  "source": "GATE EC 2000 Q1.24; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-2000.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Dipole antenna",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If the diameter of a half-wave dipole antenna is increased from lambda/100 to lambda/50, then its",
+  "options": [
+   "bandwidth increases",
+   "bandwidth decreases",
+   "gain increases",
+   "gain decreases"
+  ],
+  "answer": 0,
+  "solution": "A thicker dipole has lower Q and hence larger bandwidth, with little change in gain.",
+  "question_hi": "अर्ध-तरंग द्विध्रुव एंटीना का व्यास lambda/100 से lambda/50 बढ़ाया जाए तो उसकी",
+  "options_hi": [
+   "बैंडविड्थ बढ़ती है",
+   "बैंडविड्थ घटती है",
+   "लाभ बढ़ता है",
+   "लाभ घटता है"
+  ],
+  "solution_hi": "मोटे द्विध्रुव का Q कम होता है, इसलिए बैंडविड्थ अधिक होती है, लाभ में विशेष परिवर्तन नहीं होता।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2000,
+  "source": "GATE EC 2000 Q2.1; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-2000.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Eigenvalues",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The eigenvalues of the matrix [[2,-1,0,0],[0,3,0,0],[0,0,-2,0],[0,0,-1,4]] are",
+  "options": [
+   "2, -2, 1, -1",
+   "2, 3, -2, 4",
+   "2, 3, 1, 4",
+   "None of the above"
+  ],
+  "answer": 1,
+  "solution": "The matrix is block triangular, so eigenvalues are its diagonal entries 2, 3, -2 and 4.",
+  "question_hi": "आव्यूह [[2,-1,0,0],[0,3,0,0],[0,0,-2,0],[0,0,-1,4]] के आइगेनमान हैं",
+  "options_hi": [
+   "2, -2, 1, -1",
+   "2, 3, -2, 4",
+   "2, 3, 1, 4",
+   "उपरोक्त कोई नहीं"
+  ],
+  "solution_hi": "आव्यूह block त्रिभुजाकार है, इसलिए आइगेनमान उसके विकर्ण अवयव 2, 3, -2 और 4 हैं।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2000,
+  "source": "GATE EC 2000 Q2.6; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-2000.pdf",
+  "subject": "Analog Circuits",
+  "topic": "Op-amp saturation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An op-amp with input offset voltage of 5 mV and open-loop voltage gain of 10,000 is connected with its inputs grounded (open loop). Its output vo will be",
+  "options": [
+   "0 V",
+   "5 mV",
+   "+15 V or -15 V (saturation)",
+   "+50 V or -50 V"
+  ],
+  "answer": 2,
+  "solution": "Offset times open-loop gain is 5 mV x 10000 = 50 V, beyond the supplies, so the output saturates at about +15 V or -15 V.",
+  "question_hi": "5 mV निवेश ऑफसेट और 10,000 खुले-लूप लाभ वाला op-amp खुले लूप में जुड़ा है। उसका निर्गम vo होगा",
+  "options_hi": [
+   "0 V",
+   "5 mV",
+   "+15 V या -15 V (संतृप्ति)",
+   "+50 V या -50 V"
+  ],
+  "solution_hi": "ऑफसेट गुणा खुला-लूप लाभ = 5 mV x 10000 = 50 V है, जो आपूर्ति से अधिक है, इसलिए निर्गम लगभग +15 V या -15 V पर संतृप्त होता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2000,
+  "source": "GATE EC 2000 Q2.18; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-2000.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Phase and group delay",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A system has phase response phi(omega), where omega is angular frequency. The phase delay and group delay at omega = omega_0 are respectively",
+  "options": [
+   "-phi(omega_0)/omega_0 and -d phi/d omega at omega_0",
+   "phi(omega_0) and -d2phi/d omega2 at omega_0",
+   "omega_0/phi(omega_0) and -d phi/d omega at omega_0",
+   "omega_0 phi(omega_0) and integral of phi"
+  ],
+  "answer": 0,
+  "solution": "Phase delay is -phi(omega)/omega and group delay is -d phi/d omega, evaluated at omega_0.",
+  "question_hi": "तंत्र की कला अनुक्रिया phi(omega) है। omega = omega_0 पर कला विलंब और समूह विलंब क्रमशः हैं",
+  "options_hi": [
+   "-phi(omega_0)/omega_0 and -d phi/d omega at omega_0",
+   "phi(omega_0) and -d2phi/d omega2 at omega_0",
+   "omega_0/phi(omega_0) and -d phi/d omega at omega_0",
+   "omega_0 phi(omega_0) and integral of phi"
+  ],
+  "solution_hi": "कला विलंब -phi(omega)/omega और समूह विलंब -d phi/d omega होता है, omega_0 पर मूल्यांकित।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2000,
+  "source": "GATE EC 2000 Q2.19; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-2000.pdf",
+  "subject": "Control Systems",
+  "topic": "Routh-Hurwitz stability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A system described by transfer function H(s) = 1/(s^3 + alpha s^2 + k s + 3) is stable. The constraints on alpha and k are",
+  "options": [
+   "alpha > 0, alpha k < 3",
+   "alpha > 0, alpha k > 3",
+   "alpha > 0, alpha k > 0",
+   "alpha > 0, alpha k < 0"
+  ],
+  "answer": 1,
+  "solution": "Routh-Hurwitz for a cubic requires all coefficients positive and alpha k > 3.",
+  "question_hi": "स्थानांतरण फलन H(s) = 1/(s^3 + alpha s^2 + k s + 3) वाला तंत्र स्थिर है। alpha और k पर प्रतिबंध हैं",
+  "options_hi": [
+   "alpha > 0, alpha k < 3",
+   "alpha > 0, alpha k > 3",
+   "alpha > 0, alpha k > 0",
+   "alpha > 0, alpha k < 0"
+  ],
+  "solution_hi": "घनीय के लिए Routh-Hurwitz शर्त है कि सभी गुणांक धनात्मक हों और alpha k > 3 हो।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2000,
+  "source": "GATE EC 2000 Q2.21; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-2000.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Refraction",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A uniform plane wave in air impinges at 45 degrees angle on a lossless dielectric material with dielectric constant epsilon_r. The transmitted wave propagates at 30 degrees with respect to the normal. The value of epsilon_r is",
+  "options": [
+   "1.5",
+   "sqrt(1.5)",
+   "2",
+   "sqrt(2)"
+  ],
+  "answer": 2,
+  "solution": "Snell's law: sin45 = sqrt(epsilon_r) sin30, so sqrt(epsilon_r) = sqrt(2) and epsilon_r = 2.",
+  "question_hi": "वायु में एकसमान समतल तरंग परावैद्युतांक epsilon_r वाले पदार्थ पर 45 डिग्री पर आपतित होती है और पारगमित तरंग अभिलंब से 30 डिग्री पर जाती है। epsilon_r का मान है",
+  "options_hi": [
+   "1.5",
+   "sqrt(1.5)",
+   "2",
+   "sqrt(2)"
+  ],
+  "solution_hi": "Snell नियम से sin45 = sqrt(epsilon_r) sin30, इसलिए sqrt(epsilon_r) = sqrt(2) और epsilon_r = 2।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2000,
+  "source": "GATE EC 2000 Q2.24; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-2000.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Waveguide cut-off",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A rectangular waveguide has dimensions 1 cm x 0.5 cm. Its (dominant mode) cut-off frequency is",
+  "options": [
+   "5 GHz",
+   "10 GHz",
+   "15 GHz",
+   "20 GHz"
+  ],
+  "answer": 2,
+  "solution": "For TE10, fc = c/(2a) = 3x10^8/(2x0.01) = 15 GHz.",
+  "question_hi": "1 cm x 0.5 cm आयताकार तरंगपथक की (प्रधान विधा) कट-ऑफ आवृत्ति है",
+  "options_hi": [
+   "5 GHz",
+   "10 GHz",
+   "15 GHz",
+   "20 GHz"
+  ],
+  "solution_hi": "TE10 के लिए fc = c/(2a) = 3x10^8/(2x0.01) = 15 GHz।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2000,
+  "source": "GATE EC 2000 Q2.25; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-2000.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Coaxial cable wavelength",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Two coaxial cables 1 and 2 are filled with dielectrics of relative permittivity epsilon_r1 and epsilon_r2 respectively. The ratio of wavelengths in the two cables, lambda1/lambda2, is",
+  "options": [
+   "sqrt(epsilon_r1/epsilon_r2)",
+   "sqrt(epsilon_r2/epsilon_r1)",
+   "epsilon_r1/epsilon_r2",
+   "epsilon_r2/epsilon_r1"
+  ],
+  "answer": 1,
+  "solution": "Wavelength in a dielectric scales as 1/sqrt(epsilon_r), so lambda1/lambda2 = sqrt(epsilon_r2/epsilon_r1).",
+  "question_hi": "दो समाक्षीय केबल क्रमशः epsilon_r1 और epsilon_r2 परावैद्युत से भरी हैं। उनमें तरंगदैर्घ्यों का अनुपात lambda1/lambda2 है",
+  "options_hi": [
+   "sqrt(epsilon_r1/epsilon_r2)",
+   "sqrt(epsilon_r2/epsilon_r1)",
+   "epsilon_r1/epsilon_r2",
+   "epsilon_r2/epsilon_r1"
+  ],
+  "solution_hi": "परावैद्युत में तरंगदैर्घ्य 1/sqrt(epsilon_r) के अनुसार बदलती है, इसलिए lambda1/lambda2 = sqrt(epsilon_r2/epsilon_r1)।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2000,
+  "source": "GATE EC 2000 Q2.20; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-2000.pdf",
+  "subject": "Communications",
+  "topic": "FM bandwidth",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "In an FM system, a carrier of 100 MHz is modulated by a sinusoidal signal of 5 kHz. The bandwidth by Carson's approximation is 1 MHz. If y(t) = (modulated waveform)^3, then by Carson's approximation, the bandwidth of y(t) around 300 MHz and the spacing of spectral components are respectively",
+  "options": [
+   "3 MHz, 5 kHz",
+   "1 MHz, 15 kHz",
+   "3 MHz, 15 kHz",
+   "1 MHz, 5 kHz"
+  ],
+  "answer": 0,
+  "solution": "Cubing triples carrier and frequency deviation, so Carson bandwidth triples to 3 MHz; spectral lines remain spaced by the 5 kHz modulating frequency.",
+  "question_hi": "FM तंत्र में 100 MHz वाहक 5 kHz ज्यावक्रीय संकेत से मॉडुलित है और Carson बैंडविड्थ 1 MHz है। y(t) = (मॉडुलित तरंग)^3 हो तो 300 MHz के आसपास y(t) की बैंडविड्थ और वर्णक्रम घटकों का अंतराल क्रमशः है",
+  "options_hi": [
+   "3 MHz, 5 kHz",
+   "1 MHz, 15 kHz",
+   "3 MHz, 15 kHz",
+   "1 MHz, 5 kHz"
+  ],
+  "solution_hi": "घन करने से वाहक और आवृत्ति विचलन तीन गुना होते हैं, इसलिए Carson बैंडविड्थ 3 MHz हो जाती है; वर्णक्रम रेखाओं का अंतराल 5 kHz ही रहता है।"
+ }
+]

@@ -1,0 +1,184 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2002,
+  "source": "GATE EC 2002 Q1.9; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-2002.pdf",
+  "subject": "Digital Circuits",
+  "topic": "Two's complement",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The 4-bit 2's complement representation of a decimal number is 1000. The number is",
+  "options": [
+   "+8",
+   "0",
+   "-7",
+   "-8"
+  ],
+  "answer": 3,
+  "solution": "In 4-bit 2's complement, 1000 represents -8, the most negative value.",
+  "question_hi": "किसी दशमलव संख्या का 4-bit 2's complement निरूपण 1000 है। संख्या है",
+  "options_hi": [
+   "+8",
+   "0",
+   "-7",
+   "-8"
+  ],
+  "solution_hi": "4-bit 2's complement में 1000, -8 को दर्शाता है, जो सबसे ऋणात्मक मान है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2002,
+  "source": "GATE EC 2002 Q1.13; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-2002.pdf",
+  "subject": "Control Systems",
+  "topic": "Damping ratio",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider a system with transfer function G(s) = (s+6)/(k s^2 + s + 6). Its damping ratio will be 0.5 when the value of k is",
+  "options": [
+   "2/6",
+   "3",
+   "1/6",
+   "6"
+  ],
+  "answer": 2,
+  "solution": "omega_n = sqrt(6/k) and 2 zeta omega_n = 1/k; with zeta = 0.5 this gives k = 1/6.",
+  "question_hi": "स्थानांतरण फलन G(s) = (s+6)/(k s^2 + s + 6) वाले तंत्र का अवमंदन अनुपात 0.5 होगा जब k का मान है",
+  "options_hi": [
+   "2/6",
+   "3",
+   "1/6",
+   "6"
+  ],
+  "solution_hi": "omega_n = sqrt(6/k) और 2 zeta omega_n = 1/k है; zeta = 0.5 पर k = 1/6 मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2002,
+  "source": "GATE EC 2002 Q1.14; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-2002.pdf",
+  "subject": "Control Systems",
+  "topic": "Root locus",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following points is NOT on the root locus of a system with open-loop transfer function G(s)H(s) = k/(s(s+1)(s+3))?",
+  "options": [
+   "s = -j3",
+   "s = -1.5",
+   "s = -3",
+   "s = -infinity (asymptote direction)"
+  ],
+  "answer": 0,
+  "solution": "At s = -j3 the angle condition is not satisfied (sum of pole angles is not an odd multiple of 180 degrees), while -1.5 lies on the real-axis segment between -1 and -3.",
+  "question_hi": "खुले-लूप स्थानांतरण फलन G(s)H(s) = k/(s(s+1)(s+3)) के मूल बिंदुपथ पर निम्न में से कौन-सा बिंदु नहीं है?",
+  "options_hi": [
+   "s = -j3",
+   "s = -1.5",
+   "s = -3",
+   "s = -infinity (asymptote direction)"
+  ],
+  "solution_hi": "s = -j3 पर कोण शर्त संतुष्ट नहीं होती, जबकि -1.5, -1 और -3 के बीच वास्तविक अक्ष खंड पर है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2002,
+  "source": "GATE EC 2002 Q1.15; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-2002.pdf",
+  "subject": "Control Systems",
+  "topic": "Phase margin",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The phase margin of a system with open-loop transfer function G(s)H(s) = (1-s)/((1+s)(2+s)) is",
+  "options": [
+   "0 degrees",
+   "63.4 degrees",
+   "90 degrees",
+   "infinity"
+  ],
+  "answer": 3,
+  "solution": "|G(jw)H(jw)| is below 1 for all w (maximum 0.5 at w=0), so there is no gain crossover and phase margin is infinite.",
+  "question_hi": "खुले-लूप स्थानांतरण फलन G(s)H(s) = (1-s)/((1+s)(2+s)) वाले तंत्र का कला मार्जिन है",
+  "options_hi": [
+   "0 डिग्री",
+   "63.4 डिग्री",
+   "90 डिग्री",
+   "अनंत"
+  ],
+  "solution_hi": "|G(jw)H(jw)| सभी w पर 1 से कम है (w=0 पर अधिकतम 0.5), इसलिए लाभ प्रतिच्छेदन नहीं है और कला मार्जिन अनंत है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2002,
+  "source": "GATE EC 2002 Q1.16; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-2002.pdf",
+  "subject": "Control Systems",
+  "topic": "State-space transfer function",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The transfer function Y(s)/U(s) of a system described by state equations x-dot = -2x + 2u and y = 0.5x is",
+  "options": [
+   "0.5/(s-2)",
+   "1/(s-2)",
+   "0.5/(s+2)",
+   "1/(s+2)"
+  ],
+  "answer": 3,
+  "solution": "Y(s)/U(s) = 0.5 x 2/(s+2) = 1/(s+2).",
+  "question_hi": "अवस्था समीकरण x-dot = -2x + 2u और y = 0.5x वाले तंत्र का स्थानांतरण फलन Y(s)/U(s) है",
+  "options_hi": [
+   "0.5/(s-2)",
+   "1/(s-2)",
+   "0.5/(s+2)",
+   "1/(s+2)"
+  ],
+  "solution_hi": "Y(s)/U(s) = 0.5 x 2/(s+2) = 1/(s+2)।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2002,
+  "source": "GATE EC 2002 Q1.22; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-2002.pdf",
+  "subject": "Communications",
+  "topic": "Antenna polarization",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Line-of-sight communication requires the transmit and receive antennas to face each other. If the transmit antenna is vertically polarized, for best reception the receive antenna should be",
+  "options": [
+   "horizontally polarized",
+   "vertically polarized",
+   "at 45 degrees with respect to horizontal polarization",
+   "at 45 degrees with respect to vertical polarization"
+  ],
+  "answer": 1,
+  "solution": "Polarization matching maximizes received power, so the receive antenna should also be vertically polarized.",
+  "question_hi": "दृष्टि-रेखा संचार में यदि प्रेषक एंटीना ऊर्ध्वाधर ध्रुवित है, तो सर्वोत्तम अभिग्रहण के लिए अभिग्राही एंटीना होना चाहिए",
+  "options_hi": [
+   "क्षैतिज ध्रुवित",
+   "ऊर्ध्वाधर ध्रुवित",
+   "क्षैतिज ध्रुवण से 45 डिग्री पर",
+   "ऊर्ध्वाधर ध्रुवण से 45 डिग्री पर"
+  ],
+  "solution_hi": "ध्रुवण मिलान से अभिग्रहित शक्ति अधिकतम होती है, इसलिए अभिग्राही एंटीना भी ऊर्ध्वाधर ध्रुवित होना चाहिए।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2002,
+  "source": "GATE EC 2002 Q2.20; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-2002.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Sampling and aliasing",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A signal x(t) = 100 cos(24 pi x 10^3 t) is ideally sampled with a sampling period of 50 microseconds and then passed through an ideal low-pass filter with cutoff frequency of 15 kHz. Which frequencies are present at the filter output?",
+  "options": [
+   "12 kHz only",
+   "8 kHz only",
+   "12 kHz and 9 kHz",
+   "12 kHz and 8 kHz"
+  ],
+  "answer": 3,
+  "solution": "Signal frequency is 12 kHz and sampling frequency is 20 kHz; replicas at 12 kHz and |12-20| = 8 kHz both pass the 15 kHz filter.",
+  "question_hi": "संकेत x(t) = 100 cos(24 pi x 10^3 t) को 50 माइक्रोसेकंड प्रतिचयन अंतराल से प्रतिचयित करके 15 kHz कटऑफ वाले आदर्श निम्न-पास फिल्टर से गुजारा जाता है। निर्गम में कौन-सी आवृत्तियाँ हैं?",
+  "options_hi": [
+   "केवल 12 kHz",
+   "केवल 8 kHz",
+   "12 kHz और 9 kHz",
+   "12 kHz और 8 kHz"
+  ],
+  "solution_hi": "संकेत आवृत्ति 12 kHz और प्रतिचयन आवृत्ति 20 kHz है; 12 kHz और |12-20| = 8 kHz दोनों प्रतिकृतियाँ 15 kHz फिल्टर से गुजरती हैं।"
+ }
+]

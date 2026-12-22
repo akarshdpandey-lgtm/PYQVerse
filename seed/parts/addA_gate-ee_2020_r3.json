@@ -1,0 +1,366 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 2020,
+  "source": "GATE EE 2020 QQ26 paper+official key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Engineering Mathematics",
+  "topic": "Maxima Minima",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "For real x,y with y=3x^2+3x+1, maximum and minimum values of y for x in [-2,0] are respectively",
+  "options": [
+   "7 and 1/4",
+   "7 and 1",
+   "-2 and -1/2",
+   "1 and 1/4"
+  ],
+  "answer": 0,
+  "solution": "Vertex at x=-1/2 gives y=1/4 minimum; endpoints y(-2)=7, y(0)=1, maximum 7.",
+  "question_hi": "वास्तविक x,y, y=3x^2+3x+1 के लिए x in [-2,0] में y के अधिकतम और न्यूनतम मान क्रमशः हैं",
+  "options_hi": [
+   "7 और 1/4",
+   "7 और 1",
+   "-2 और -1/2",
+   "1 और 1/4"
+  ],
+  "solution_hi": "शीर्ष x=-1/2 पर y=1/4 न्यूनतम; सिरों पर y(-2)=7, y(0)=1, अधिकतम 7।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2020,
+  "source": "GATE EE 2020 QQ27 paper+official key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Engineering Mathematics",
+  "topic": "Conservative Field",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Vector function F = ax(5y-k1 z)+ay(3z+k2 x)+az(k3 y-4x) represents conservative field. Values of k1,k2,k3 are",
+  "options": [
+   "k1=3,k2=3,k3=7",
+   "k1=3,k2=8,k3=5",
+   "k1=4,k2=5,k3=3",
+   "k1=0,k2=0,k3=0"
+  ],
+  "answer": 2,
+  "solution": "curl F=0 gives k3-3=0, 4-k1=0, k2-5=0, so k1=4,k2=5,k3=3.",
+  "question_hi": "सदिश फलन F = ax(5y-k1 z)+ay(3z+k2 x)+az(k3 y-4x) संरक्षी क्षेत्र दर्शाता है। k1,k2,k3 के मान हैं",
+  "options_hi": [
+   "k1=3,k2=3,k3=7",
+   "k1=3,k2=8,k3=5",
+   "k1=4,k2=5,k3=3",
+   "k1=0,k2=0,k3=0"
+  ],
+  "solution_hi": "curl F=0 से k3=3, k1=4, k2=5 मिलता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2020,
+  "source": "GATE EE 2020 QQ28 paper+official key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Electrical Machines",
+  "topic": "DC Shunt Motor Speed",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "250 V d.c. shunt motor has armature resistance 0.2 ohm and field resistance 100 ohm. On no-load at rated voltage it draws armature current 5 A and runs 1200 rpm. Loaded, total line current 50 A at rated voltage, air-gap flux reduced 5% by armature reaction, brush drop 1 V per brush. Loaded speed closest to",
+  "options": [
+   "1200 rpm",
+   "1000 rpm",
+   "1220 rpm",
+   "900 rpm"
+  ],
+  "answer": 2,
+  "solution": "Field current 2.5 A, load armature current 47.5 A. E_nl=247 V, E_load=238.5 V; N=1200x(238.5/247)/0.95=1220 rpm.",
+  "question_hi": "250 V d.c. शंट मोटर का आर्मेचर प्रतिरोध 0.2 ओम और क्षेत्र प्रतिरोध 100 ओम है। रेटेड वोल्टेज पर निर्भार में आर्मेचर धारा 5 A और गति 1200 rpm है। भारित, कुल लाइन धारा 50 A, वायु-अंतराल फ्लक्स 5% कम, ब्रश पतन 1 V प्रति ब्रश। भारित गति निकटतम है",
+  "options_hi": [
+   "1200 rpm",
+   "1000 rpm",
+   "1220 rpm",
+   "900 rpm"
+  ],
+  "solution_hi": "क्षेत्र धारा 2.5 A, भार आर्मेचर धारा 47.5 A। E_nl=247 V, E_load=238.5 V; N=1220 rpm।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2020,
+  "source": "GATE EE 2020 QQ29 paper+official key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Systems",
+  "topic": "Bus Admittance Matrix",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Buses i and j connected by line admittance Y with ideal transformers at ends: at bus i ratio 1:ti (bus:line), at bus j ratio tj:1 (line:bus). Bus admittance matrix is",
+  "options": [
+   "[[-ti tj Y, tj^2 Y],[ti^2 Y, -ti tj Y]]",
+   "[[ti tj Y, -tj^2 Y],[-ti^2 Y, ti tj Y]]",
+   "[[ti^2 Y, -ti tj Y],[-ti tj Y, tj^2 Y]]",
+   "[[ti tj Y, -(ti-tj)^2 Y],[-(ti-tj)^2 Y, ti tj Y]]"
+  ],
+  "answer": 2,
+  "solution": "Referring line admittance through ideal transformers scales self terms by ti^2 and tj^2 and mutual term by -ti tj.",
+  "question_hi": "बस i और j लाइन प्रवेश्यता Y से जुड़ी हैं, सिरों पर आदर्श ट्रांसफार्मर: बस i पर अनुपात 1:ti, बस j पर tj:1। बस प्रवेश्यता आव्यूह है",
+  "options_hi": [
+   "[[-ti tj Y, tj^2 Y],[ti^2 Y, -ti tj Y]]",
+   "[[ti tj Y, -tj^2 Y],[-ti^2 Y, ti tj Y]]",
+   "[[ti^2 Y, -ti tj Y],[-ti tj Y, tj^2 Y]]",
+   "[[ti tj Y, -(ti-tj)^2 Y],[-(ti-tj)^2 Y, ti tj Y]]"
+  ],
+  "solution_hi": "आदर्श ट्रांसफार्मरों से लाइन प्रवेश्यता संदर्भित करने पर स्व पद ti^2, tj^2 और अन्योन्य पद -ti tj से मापित होते हैं।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2020,
+  "source": "GATE EE 2020 QQ31 paper+official key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Analog Circuits",
+  "topic": "Diode Reverse Bias",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Non-ideal diode biased at -0.03 V has measured current I1. Thermal voltage 26 mV, ideality factor 15/13. Voltage at which measured current increases to 1.5 I1 (magnitude) is closest to",
+  "options": [
+   "-0.02 V",
+   "-0.09 V",
+   "-1.50 V",
+   "-4.50 V"
+  ],
+  "answer": 1,
+  "solution": "nVT=30 mV. I1 proportional to (exp(-1)-1)=-0.632; 1.5 times gives exp(V/0.03)=0.052, V=-0.089 V.",
+  "question_hi": "अआदर्श डायोड -0.03 V पर अभिनत है, मापी धारा I1 है। तापीय वोल्टेज 26 mV, आदर्शता गुणांक 15/13। वह वोल्टेज जिस पर मापी धारा 1.5 I1 (परिमाण) हो जाती है, निकटतम है",
+  "options_hi": [
+   "-0.02 V",
+   "-0.09 V",
+   "-1.50 V",
+   "-4.50 V"
+  ],
+  "solution_hi": "nVT=30 mV। 1.5 गुना से exp(V/0.03)=0.052, V=-0.089 V।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2020,
+  "source": "GATE EE 2020 QQ33 paper+official key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Electromagnetics",
+  "topic": "Volume Charge Density",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Static electric field in dielectric epsilon_r=2.25, in cylindrical coordinates, is E = ar 2r + aphi(3/r) + az 6. Volume charge density in terms of epsilon0 is",
+  "options": [
+   "3 epsilon0",
+   "4 epsilon0",
+   "5 epsilon0",
+   "9 epsilon0"
+  ],
+  "answer": 3,
+  "solution": "div E=(1/r)d(2r^2)/dr=4; rho=epsilon_r epsilon0 div E=2.25x4 epsilon0=9 epsilon0.",
+  "question_hi": "परावैद्युत epsilon_r=2.25 में स्थिर विद्युत क्षेत्र, बेलनाकार निर्देशांकों में, E = ar 2r + aphi(3/r) + az 6 है। epsilon0 के पदों में आयतन आवेश घनत्व है",
+  "options_hi": [
+   "3 epsilon0",
+   "4 epsilon0",
+   "5 epsilon0",
+   "9 epsilon0"
+  ],
+  "solution_hi": "div E=4; rho=epsilon_r epsilon0 div E=9 epsilon0।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2020,
+  "source": "GATE EE 2020 QQ34 paper+official key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Control Systems",
+  "topic": "PMDC Motor Transfer Function",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "PMDC motor initially at rest, 5 V d.c. applied at t=0. Speed rises monotonically 0 to 6.32 rad/s in 0.5 s and settles to 10 rad/s. Armature inductance negligible. Transfer function speed/voltage is",
+  "options": [
+   "10/(0.5s+1)",
+   "2/(0.5s+1)",
+   "2/(s+0.5)",
+   "10/(s+0.5)"
+  ],
+  "answer": 1,
+  "solution": "D.C. gain=10/5=2; 63.2% of final reached at 0.5 s gives time constant 0.5 s, so 2/(0.5s+1).",
+  "question_hi": "PMDC मोटर प्रारंभतः विराम में, t=0 पर 5 V d.c. लगाया जाता है। गति 0.5 s में 0 से 6.32 rad/s और अंततः 10 rad/s होती है। आर्मेचर प्रेरकत्व नगण्य। गति/वोल्टेज स्थानांतरण फलन है",
+  "options_hi": [
+   "10/(0.5s+1)",
+   "2/(0.5s+1)",
+   "2/(s+0.5)",
+   "10/(s+0.5)"
+  ],
+  "solution_hi": "D.C. लाभ=10/5=2; 0.5 s में अंतिम का 63.2% समय नियतांक 0.5 s देता है, अतः 2/(0.5s+1)।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2020,
+  "source": "GATE EE 2020 QQ35 paper+official key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Control Systems",
+  "topic": "System Order Stability",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Feedback system: forward path 1/(s+1) in series with 1/s^2, feedback path 20/(s+20), negative feedback. System is",
+  "options": [
+   "4th order and stable",
+   "3rd order and stable",
+   "4th order and unstable",
+   "3rd order and unstable"
+  ],
+  "answer": 2,
+  "solution": "Characteristic s^2(s+1)(s+20)+20=s^4+21s^3+20s^2+20; missing s term / Routh sign change indicates unstable, order 4.",
+  "question_hi": "पुनर्भरण प्रणाली: अग्र पथ 1/(s+1) श्रेणी में 1/s^2, पुनर्भरण पथ 20/(s+20), ऋणात्मक पुनर्भरण। प्रणाली है",
+  "options_hi": [
+   "4th क्रम और स्थिर",
+   "3rd क्रम और स्थिर",
+   "4th क्रम और अस्थिर",
+   "3rd क्रम और अस्थिर"
+  ],
+  "solution_hi": "अभिलाक्षणिक s^4+21s^3+20s^2+20; s पद अनुपस्थित/राउथ चिह्न परिवर्तन अस्थिर, क्रम 4 दर्शाता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2020,
+  "source": "GATE EE 2020 QQ37 paper+official key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Signals and Systems",
+  "topic": "Convolution Inequality",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "LTI system impulse response h(t), input x(t), output y(t)=x(t)*h(t). If z(t)=|x(t)|*|h(t)|, true statement is",
+  "options": [
+   "for all t, z(t) <= y(t)",
+   "for some but not all t, z(t) <= y(t)",
+   "for all t, z(t) >= y(t)",
+   "for some but not all t, z(t) >= y(t)"
+  ],
+  "answer": 2,
+  "solution": "Triangle inequality for convolution integral gives |y(t)|<=z(t), hence z(t)>=y(t) for all t.",
+  "question_hi": "LTI प्रणाली आवेग अनुक्रिया h(t), निवेश x(t), निर्गम y(t)=x(t)*h(t)। यदि z(t)=|x(t)|*|h(t)|, तो सत्य कथन है",
+  "options_hi": [
+   "सभी t के लिए z(t) <= y(t)",
+   "कुछ परंतु सभी t के लिए नहीं z(t) <= y(t)",
+   "सभी t के लिए z(t) >= y(t)",
+   "कुछ परंतु सभी t के लिए नहीं z(t) >= y(t)"
+  ],
+  "solution_hi": "संवलन समाकल त्रिभुज असमानता |y(t)|<=z(t) देती है, अतः सभी t के लिए z(t)>=y(t)।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2020,
+  "source": "GATE EE 2020 QQ38 paper+official key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Signals and Systems",
+  "topic": "Allpass System",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Causal realization of H(s) having poles at (2,-1),(-2,1) and zeroes at (2,1),(-2,-1) in (real,imaginary) coordinates will be",
+  "options": [
+   "stable, real, allpass",
+   "unstable, complex, allpass",
+   "unstable, real, highpass",
+   "stable, complex, lowpass"
+  ],
+  "answer": 1,
+  "solution": "Causal ROC is right of pole at Re=2, excluding jw axis, so unstable; poles/zeroes are complex mirror images giving allpass magnitude.",
+  "question_hi": "H(s) का कारणात्मक निरूपण, ध्रुव (2,-1),(-2,1) और शून्य (2,1),(-2,-1) (वास्तविक,काल्पनिक) निर्देशांकों में, होगा",
+  "options_hi": [
+   "स्थिर, वास्तविक, सर्वपारक",
+   "अस्थिर, सम्मिश्र, सर्वपारक",
+   "अस्थिर, वास्तविक, उच्चपारक",
+   "स्थिर, सम्मिश्र, निम्नपारक"
+  ],
+  "solution_hi": "कारणात्मक ROC, Re=2 ध्रुव के दाएँ है, jw अक्ष बाहर, अतः अस्थिर; ध्रुव/शून्य सम्मिश्र दर्पण प्रतिबिंब सर्वपारक परिमाण देते हैं।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2020,
+  "source": "GATE EE 2020 QQ39 paper+official key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Signals and Systems",
+  "topic": "Difference Equation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "True for LTI discrete-time system obeying y[n]-a y[n-1]=b0 x[n]-b1 x[n-1] is",
+  "options": [
+   "y[n] unaffected by x[n-k], k>2",
+   "system is necessarily causal",
+   "impulse response is non-zero at infinitely many instants",
+   "when x[n]=0 for n<0, y[n] for n>0 solely determined by x[n]"
+  ],
+  "answer": 2,
+  "solution": "Recursive IIR system impulse response generally continues indefinitely (a^n terms).",
+  "question_hi": "y[n]-a y[n-1]=b0 x[n]-b1 x[n-1] मानने वाली LTI विविक्त-काल प्रणाली के लिए सत्य है",
+  "options_hi": [
+   "y[n], x[n-k], k>2 से अप्रभावित है",
+   "प्रणाली आवश्यकतः कारणात्मक है",
+   "आवेग अनुक्रिया अनंत क्षणों पर अशून्य है",
+   "जब n<0 के लिए x[n]=0, n>0 के लिए y[n] केवल x[n] से निर्धारित है"
+  ],
+  "solution_hi": "पुनरावर्ती IIR प्रणाली आवेग अनुक्रिया सामान्यतः अनिश्चितकाल तक चलती है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2020,
+  "source": "GATE EE 2020 QQ40 paper+official key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Electromagnetics",
+  "topic": "Electric Flux Divergence",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In cylindrical coordinates D=(ar 15 + aphi 2r - az 3rz) C/m^2. Total electric flux emanating from solid cylinder radius 3 m, height 5 m along z-axis, base at origin, is",
+  "options": [
+   "54 pi C",
+   "90 pi C",
+   "108 pi C",
+   "180 pi C"
+  ],
+  "answer": 3,
+  "solution": "div D=15/r-3r. Flux=integral div D dV=5x2pi integral0^3(15-3r^2)dr=180 pi C.",
+  "question_hi": "बेलनाकार निर्देशांकों में D=(ar 15 + aphi 2r - az 3rz) C/m^2। त्रिज्या 3 m, ऊँचाई 5 m, z-अक्ष अनुदिश ठोस बेलन, आधार मूलबिंदु पर, से निकलने वाला कुल विद्युत फ्लक्स है",
+  "options_hi": [
+   "54 pi C",
+   "90 pi C",
+   "108 pi C",
+   "180 pi C"
+  ],
+  "solution_hi": "div D=15/r-3r। फ्लक्स=180 pi C।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2020,
+  "source": "GATE EE 2020 QQ41 paper+official key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Signals and Systems",
+  "topic": "Unity Gain Frequency",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Stable real LTI system single pole at p has H(s)=(s^2+100)/(s-p) with d.c. gain 5. Smallest positive frequency rad/s at unity gain closest to",
+  "options": [
+   "8.84",
+   "11.08",
+   "78.13",
+   "122.87"
+  ],
+  "answer": 0,
+  "solution": "D.C. gain 100/(-p)=5 gives p=-20. |H(jw)|=1 gives (100-w^2)^2=w^2+400, smallest w=8.84 rad/s.",
+  "question_hi": "स्थिर वास्तविक LTI प्रणाली एकल ध्रुव p पर, H(s)=(s^2+100)/(s-p), d.c. लाभ 5। इकाई लाभ पर न्यूनतम धनात्मक आवृत्ति rad/s निकटतम है",
+  "options_hi": [
+   "8.84",
+   "11.08",
+   "78.13",
+   "122.87"
+  ],
+  "solution_hi": "D.C. लाभ से p=-20। |H(jw)|=1 से न्यूनतम w=8.84 rad/s।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2020,
+  "source": "GATE EE 2020 QQ30 paper+official key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Analog Circuits",
+  "topic": "Diode Circuit Power Transfer",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Current source I1 in parallel with diode D and resistor R2; resistor R1 in series from that node to output terminal, output voltage V>0 and output current I<0 (supplying). To transfer maximum power from current source to resistive load at output, choose",
+  "options": [
+   "large R1 and large R2",
+   "small R1 and small R2",
+   "large R1 and small R2",
+   "small R1 and large R2"
+  ],
+  "answer": 3,
+  "solution": "Small series R1 minimizes series loss and large shunt R2 minimizes current diverted from load.",
+  "question_hi": "धारा स्रोत I1 डायोड D और प्रतिरोध R2 के समानांतर है; प्रतिरोध R1 उस नोड से निर्गम टर्मिनल तक श्रेणी में, निर्गम वोल्टेज V>0 और निर्गम धारा I<0 (आपूर्ति)। धारा स्रोत से निर्गम प्रतिरोधी भार को अधिकतम शक्ति स्थानांतरण हेतु चुनें",
+  "options_hi": [
+   "बड़ा R1 और बड़ा R2",
+   "छोटा R1 और छोटा R2",
+   "बड़ा R1 और छोटा R2",
+   "छोटा R1 और बड़ा R2"
+  ],
+  "solution_hi": "छोटा श्रेणी R1 श्रेणी हानि और बड़ा शंट R2 भार से विचलित धारा न्यूनतम करता है।"
+ }
+]

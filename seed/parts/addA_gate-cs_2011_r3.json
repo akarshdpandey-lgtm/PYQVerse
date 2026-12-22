@@ -1,0 +1,132 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2011,
+  "source": "GATE CSE 2011 Q10 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2011/en.pdf",
+  "subject": "Computer Networks",
+  "topic": "Distance Vector Routing",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider a network with five nodes, N1 to N5, as shown below. The network uses a Distance Vector Routing protocol. Once the routes have stabilized, the distance vectors at different nodes are as following. N1: (0, 1, 7, 8, 4) N2: (1, 0, 6, 7, 3) N3: (7, 6, 0, 2, 6) N4: (8, 7, 2, 0, 4) N5: (4, 3, 6, 4, 0) Each distance vector is the distance of the best known path at that instance to nodes, N1 to N5, where the distance to itself is 0. Also, all links are symmetric and the cost is identical in both directions. In each round, all nodes exchange their distance vectors with their respective neighbors. Then all nodes update their distance vectors. In between two rounds, any change in cost of a link will cause the two incident nodes to change only that entry in their distance vectors. The cost of link N2-N3 reduces to 2 (in both directions). After the next round of updates, what will be the new distance vector at node, N3?",
+  "options": [
+   "(3, 2, 0, 2, 5)",
+   "(3, 2, 0, 2, 6)",
+   "(7, 2, 0, 2, 5)",
+   "(7, 2, 0, 2, 6)"
+  ],
+  "answer": 0,
+  "solution": "After N2-N3 cost drops to 2, N3 updates via N2: distance vector (3, 2, 0, 2, 5).",
+  "question_hi": "पाँच nodes N1 से N5 वाला network Distance Vector Routing protocol उपयोग करता है। Routes stabilize होने के बाद distance vectors: N1: (0,1,7,8,4), N2: (1,0,6,7,3), N3: (7,6,0,2,6), N4: (8,7,2,0,4), N5: (4,3,6,4,0)। प्रत्येक distance vector nodes N1 से N5 तक best known path की दूरी है, स्वयं तक दूरी 0 है। सभी links symmetric हैं और दोनों दिशाओं में cost समान है। प्रत्येक round में सभी nodes अपने neighbours से distance vectors exchange करते हैं, फिर update करते हैं। दो rounds के बीच, link cost में बदलाव से दो incident nodes केवल वह entry बदलते हैं। Link N2-N3 की cost घटकर 2 हो जाती है (दोनों दिशाओं में)। अगले round के updates के बाद, node N3 पर नया distance vector क्या होगा?",
+  "options_hi": [
+   "(3, 2, 0, 2, 5)",
+   "(3, 2, 0, 2, 6)",
+   "(7, 2, 0, 2, 5)",
+   "(7, 2, 0, 2, 6)"
+  ],
+  "solution_hi": "N2-N3 cost 2 होने के बाद N3, N2 के माध्यम से update करता है: distance vector (3, 2, 0, 2, 5)।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2011,
+  "source": "GATE CSE 2011 Q12 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2011/en.pdf",
+  "subject": "Computer Networks",
+  "topic": "Email Protocols",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider different activities related to email: m1: Send an email from a mail client to a mail server m2: Download an email from mailbox server to a mail client m3: Checking email in a web browser Which is the application level protocol used in each activity?",
+  "options": [
+   "m1: HTTP m2: SMTP m3: POP",
+   "m1: SMTP m2: FTP m3: HTTP",
+   "m1: SMTP m2: POP m3: HTTP",
+   "m1: POP m2: SMTP m3: IMAP"
+  ],
+  "answer": 2,
+  "solution": "Sending mail uses SMTP, downloading uses POP, webmail uses HTTP.",
+  "question_hi": "Email से संबंधित गतिविधियों पर विचार कीजिए: m1: Mail client से mail server को email भेजना; m2: Mailbox server से mail client पर email download करना; m3: Web browser में email check करना। प्रत्येक गतिविधि में उपयोग होने वाला application level protocol कौन-सा है?",
+  "options_hi": [
+   "m1: HTTP m2: SMTP m3: POP",
+   "m1: SMTP m2: FTP m3: HTTP",
+   "m1: SMTP m2: POP m3: HTTP",
+   "m1: POP m2: SMTP m3: IMAP"
+  ],
+  "solution_hi": "Mail भेजने में SMTP, download में POP, webmail में HTTP उपयोग होता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2011,
+  "source": "GATE CSE 2011 Q17 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2011/en.pdf",
+  "subject": "Computer Organization",
+  "topic": "Interrupts",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A computer handles several interrupt sources of which the following are relevant for this question. • Interrupt from CPU temperature sensor (raises interrupt if CPU temperature is too high) • Interrupt from Mouse (raises interrupt if the mouse is moved or a button is pressed) • Interrupt from Keyboard (raises interrupt when a key is pressed or released) • Interrupt from Hard Disk (raises interrupt when a disk read is completed) Which one of these will be handled at the HIGHEST priority?",
+  "options": [
+   "Interrupt from Hard Disk",
+   "Interrupt from Mouse",
+   "Interrupt from Keyboard",
+   "Interrupt from temperature sensor"
+  ],
+  "answer": 3,
+  "solution": "CPU temperature sensor interrupt is critical for hardware safety, so it gets highest priority.",
+  "question_hi": "Computer कई interrupt sources संभालता है: CPU temperature sensor से interrupt (CPU temperature बहुत अधिक हो तो), Mouse से interrupt, Keyboard से interrupt, Hard Disk से interrupt (disk read पूरा होने पर)। इनमें से कौन-सा सर्वोच्च priority पर संभाला जाएगा?",
+  "options_hi": [
+   "Hard Disk से interrupt",
+   "Mouse से interrupt",
+   "Keyboard से interrupt",
+   "Temperature sensor से interrupt"
+  ],
+  "solution_hi": "CPU temperature sensor interrupt hardware safety के लिए critical है, इसलिए उसे सर्वोच्च priority मिलती है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2011,
+  "source": "GATE CSE 2011 Q58 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2011/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "English Grammar",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Choose the most appropriate word(s) from the options given below to complete the following sentence. I contemplated __________ Singapore for my vacation but decided against it.",
+  "options": [
+   "to visit",
+   "having to visit",
+   "visiting",
+   "for a visit"
+  ],
+  "answer": 2,
+  "solution": "'Contemplated visiting' is the correct gerund construction.",
+  "question_hi": "Sentence पूरा करने के लिए सबसे उपयुक्त शब्द चुनिए: I contemplated __________ Singapore for my vacation but decided against it.",
+  "options_hi": [
+   "to visit",
+   "having to visit",
+   "visiting",
+   "for a visit"
+  ],
+  "solution_hi": "'Contemplated visiting' सही gerund construction है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2011,
+  "source": "GATE CSE 2011 Q61 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2011/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Reading Comprehension",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Few school curricula include a unit on how to deal with bereavement and grief, and yet all students at some point in their lives suffer from losses through death and parting. Based on the above passage which topic would not be included in a unit on bereavement?",
+  "options": [
+   "how to write a letter of condolence",
+   "what emotional stages are passed through in the healing process",
+   "what the leading causes of death are",
+   "how to give support to a grieving friend"
+  ],
+  "answer": 2,
+  "solution": "Leading causes of death are not part of a bereavement/grief unit.",
+  "question_hi": "Few school curricula include a unit on how to deal with bereavement and grief, and yet all students at some point in their lives suffer from losses through death and parting. Passage के आधार पर bereavement पर unit में कौन-सा topic शामिल नहीं होगा?",
+  "options_hi": [
+   "Condolence letter कैसे लिखें",
+   "Healing process में कौन-से emotional stages आते हैं",
+   "मृत्यु के प्रमुख कारण क्या हैं",
+   "Grieving friend को support कैसे दें"
+  ],
+  "solution_hi": "मृत्यु के प्रमुख कारण bereavement/grief unit का भाग नहीं हैं।"
+ }
+]

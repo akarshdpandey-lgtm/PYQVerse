@@ -1,0 +1,288 @@
+[
+ {
+  "exam": "GATE-IN",
+  "year": 2007,
+  "source": "GATE IN 2007 Q3 — https://www.mywbut.com/gate/gate%20solved%20papers/in/2007.pdf ; solved source, answer C cross-checked",
+  "subject": "Instrumentation Engineering",
+  "topic": "Solar cell Thevenin resistance",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In full sunlight, a solar cell has a short-circuit current of 75 mA and a current of 70 mA for a terminal voltage of 0.6 V with a given load. The Thevenin resistance of the solar cell is",
+  "options": [
+   "8 Ω",
+   "8.6 Ω",
+   "120 Ω",
+   "240 Ω"
+  ],
+  "answer": 2,
+  "solution": "Norton equivalent: 70 mA flows in the load and 75-70=5 mA in the parallel Thevenin resistance at 0.6 V, so R=0.6/0.005=120 Ω.",
+  "question_hi": "पूर्ण सूर्यप्रकाश में एक सौर सेल की लघु-परिपथ धारा 75 mA है और दिए गए भार के साथ 0.6 V टर्मिनल वोल्टेज पर धारा 70 mA है। सौर सेल का थेवेनिन प्रतिरोध है",
+  "options_hi": [
+   "8 Ω",
+   "8.6 Ω",
+   "120 Ω",
+   "240 Ω"
+  ],
+  "solution_hi": "Norton तुल्यांक में भार में 70 mA और समांतर थेवेनिन प्रतिरोध में 75-70=5 mA बहती है, अतः R=0.6/0.005=120 Ω।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2007,
+  "source": "GATE IN 2007 Q12 — https://www.mywbut.com/gate/gate%20solved%20papers/in/2007.pdf ; solved paper key C",
+  "subject": "Signals and Systems",
+  "topic": "Nyquist sampling rate",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let x(t) be a continuous-time, real-valued signal band-limited to F Hz. The Nyquist sampling rate, in Hz, for y(t) = x(0.5t) + x(t) - x(2t) is",
+  "options": [
+   "F",
+   "2F",
+   "4F",
+   "8F"
+  ],
+  "answer": 2,
+  "solution": "x(2t) compresses time by 2, so its highest frequency is 2F; the other terms are lower. Nyquist rate = 2 x 2F = 4F.",
+  "question_hi": "मान लें x(t) एक सतत-समय, वास्तविक-मान संकेत है जो F Hz तक बैंड-सीमित है। y(t) = x(0.5t) + x(t) - x(2t) के लिए Nyquist नमूना दर, Hz में, है",
+  "options_hi": [
+   "F",
+   "2F",
+   "4F",
+   "8F"
+  ],
+  "solution_hi": "x(2t) समय को 2 गुना संकुचित करता है, अतः इसकी अधिकतम आवृत्ति 2F है; अन्य पद निम्न हैं। Nyquist दर = 2 x 2F = 4F।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2007,
+  "source": "GATE IN 2007 Q16 — https://www.mywbut.com/gate/gate%20solved%20papers/in/2007.pdf ; solved paper key C",
+  "subject": "Control Systems",
+  "topic": "Feedback sensitivity",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A feedback control system has a forward path G(s), feedback path H(s) and high loop gain K. Then the closed-loop transfer function is",
+  "options": [
+   "sensitive to perturbations in G(s) and H(s)",
+   "sensitive to perturbations in G(s) but not to perturbations in H(s)",
+   "sensitive to perturbations in H(s) but not to perturbations in G(s)",
+   "insensitive to perturbations in G(s) and H(s)"
+  ],
+  "answer": 2,
+  "solution": "With high loop gain the closed-loop transfer function approaches 1/H(s), so it depends on H(s) but is insensitive to G(s).",
+  "question_hi": "एक फीडबैक नियंत्रण प्रणाली में अग्र पथ G(s), फीडबैक पथ H(s) और उच्च लूप गेन K है। तब बंद-लूप स्थानांतरण फलन है",
+  "options_hi": [
+   "G(s) और H(s) में विक्षोभों के प्रति संवेदनशील",
+   "G(s) में विक्षोभों के प्रति संवेदनशील पर H(s) के प्रति नहीं",
+   "H(s) में विक्षोभों के प्रति संवेदनशील पर G(s) के प्रति नहीं",
+   "G(s) और H(s) में विक्षोभों के प्रति असंवेदनशील"
+  ],
+  "solution_hi": "उच्च लूप गेन पर बंद-लूप स्थानांतरण फलन 1/H(s) के निकट होता है, अतः यह H(s) पर निर्भर है पर G(s) के प्रति असंवेदनशील है।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2007,
+  "source": "GATE IN 2007 Q24 — https://www.mywbut.com/gate/gate%20solved%20papers/in/2007.pdf ; solved paper key C",
+  "subject": "Engineering Mathematics",
+  "topic": "Differentiability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the function f(x) = |x|^3, where x is real. Then the function f(x) at x = 0 is",
+  "options": [
+   "continuous but not differentiable",
+   "once differentiable but not twice",
+   "twice differentiable but not thrice",
+   "thrice differentiable"
+  ],
+  "answer": 2,
+  "solution": "f'(x)=3x|x| and f''(x)=6|x| are continuous at 0, but f'' is not differentiable at 0, so f is twice but not thrice differentiable.",
+  "question_hi": "फलन f(x) = |x|^3 पर विचार करें, जहाँ x वास्तविक है। तब x = 0 पर फलन f(x) है",
+  "options_hi": [
+   "सतत पर अवकलनीय नहीं",
+   "एक बार अवकलनीय पर दो बार नहीं",
+   "दो बार अवकलनीय पर तीन बार नहीं",
+   "तीन बार अवकलनीय"
+  ],
+  "solution_hi": "f'(x)=3x|x| और f''(x)=6|x| शून्य पर सतत हैं, पर f'' शून्य पर अवकलनीय नहीं है, अतः f दो बार अवकलनीय है, तीन बार नहीं।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2007,
+  "source": "GATE IN 2007 Q26 — https://www.mywbut.com/gate/gate%20solved%20papers/in/2007.pdf ; solved paper key B",
+  "subject": "Engineering Mathematics",
+  "topic": "Singularity of complex function",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For the function sin z / z^3 of a complex variable z, the point z = 0 is",
+  "options": [
+   "a pole of order 3",
+   "a pole of order 2",
+   "a pole of order 1",
+   "not a singularity"
+  ],
+  "answer": 1,
+  "solution": "sin z = z - z^3/6 + ..., so sin z / z^3 = 1/z^2 - 1/6 + ...; the most negative power is z^-2, a pole of order 2.",
+  "question_hi": "सम्मिश्र चर z के फलन sin z / z^3 के लिए, बिंदु z = 0 है",
+  "options_hi": [
+   "कोटि 3 का ध्रुव",
+   "कोटि 2 का ध्रुव",
+   "कोटि 1 का ध्रुव",
+   "कोई विलक्षणता नहीं"
+  ],
+  "solution_hi": "sin z = z - z^3/6 + ..., अतः sin z / z^3 = 1/z^2 - 1/6 + ...; सबसे ऋणात्मक घात z^-2 है, अर्थात कोटि 2 का ध्रुव।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2007,
+  "source": "GATE IN 2007 Q31 — https://www.mywbut.com/gate/gate%20solved%20papers/in/2007.pdf ; solved paper key C",
+  "subject": "Measurements",
+  "topic": "Voltmeter loading error",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A non-ideal voltage source of voltage Vs and source resistance Rs is measured by a non-ideal voltmeter of resistance Rm. Let Ve be the difference between Vs and the measured voltage. Then Ve/Vs is a function of",
+  "options": [
+   "Rm only",
+   "Rs only",
+   "Rs/Rm",
+   "Rm - Rs"
+  ],
+  "answer": 2,
+  "solution": "Measured voltage = Vs x Rm/(Rs+Rm), so Ve/Vs = Rs/(Rs+Rm), which depends only on the ratio Rs/Rm.",
+  "question_hi": "Vs वोल्टेज और Rs स्रोत प्रतिरोध वाले एक गैर-आदर्श वोल्टेज स्रोत को Rm प्रतिरोध वाले गैर-आदर्श वोल्टमीटर से मापा जाता है। मान लें Ve, Vs और मापे गए वोल्टेज का अंतर है। तब Ve/Vs किसका फलन है",
+  "options_hi": [
+   "केवल Rm",
+   "केवल Rs",
+   "Rs/Rm",
+   "Rm - Rs"
+  ],
+  "solution_hi": "मापा गया वोल्टेज = Vs x Rm/(Rs+Rm), अतः Ve/Vs = Rs/(Rs+Rm), जो केवल अनुपात Rs/Rm पर निर्भर है।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2007,
+  "source": "GATE IN 2007 Q32 — https://www.mywbut.com/gate/gate%20solved%20papers/in/2007.pdf ; solved source answer A cross-checked",
+  "subject": "Measurements",
+  "topic": "Weighted average of sensors",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Two sensors have measurement errors that are Gaussian distributed with zero means and variances σ1^2 and σ2^2, respectively. The two sensor measurements x1 and x2 are combined to form the weighted average x = α x1 + (1-α) x2, 0 ≤ α ≤ 1. Assuming the measurement errors are uncorrelated, the weighting factor α that yields the smallest error variance of x is",
+  "options": [
+   "σ2^2/(σ1^2+σ2^2)",
+   "σ1^2/(σ1^2+σ2^2)",
+   "σ2/(σ1+σ2)",
+   "0.5"
+  ],
+  "answer": 0,
+  "solution": "Error variance = α^2 σ1^2 + (1-α)^2 σ2^2. Setting its derivative to zero gives α = σ2^2/(σ1^2+σ2^2).",
+  "question_hi": "दो संवेदकों की मापन त्रुटियाँ शून्य माध्य और क्रमशः σ1^2 व σ2^2 प्रसरण वाली गाउसीय हैं। दोनों माप x1 और x2 को भारित औसत x = α x1 + (1-α) x2, 0 ≤ α ≤ 1, में जोड़ा जाता है। त्रुटियाँ असहसंबंधित मानते हुए, x के न्यूनतम त्रुटि प्रसरण हेतु भार गुणक α है",
+  "options_hi": [
+   "σ2^2/(σ1^2+σ2^2)",
+   "σ1^2/(σ1^2+σ2^2)",
+   "σ2/(σ1+σ2)",
+   "0.5"
+  ],
+  "solution_hi": "त्रुटि प्रसरण = α^2 σ1^2 + (1-α)^2 σ2^2। इसका अवकलज शून्य रखने पर α = σ2^2/(σ1^2+σ2^2) मिलता है।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2007,
+  "source": "GATE IN 2007 Q37 — https://www.mywbut.com/gate/gate%20solved%20papers/in/2007.pdf ; solved paper key D",
+  "subject": "Analog Circuits",
+  "topic": "Feedback in source follower",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The nature of feedback in a FET source follower circuit is",
+  "options": [
+   "positive current",
+   "negative current",
+   "positive voltage",
+   "negative voltage"
+  ],
+  "answer": 3,
+  "solution": "The output voltage at the source is fed back in series opposing the input, i.e. negative voltage (series-shunt) feedback.",
+  "question_hi": "FET स्रोत अनुगामी परिपथ में फीडबैक की प्रकृति है",
+  "options_hi": [
+   "धनात्मक धारा",
+   "ऋणात्मक धारा",
+   "धनात्मक वोल्टेज",
+   "ऋणात्मक वोल्टेज"
+  ],
+  "solution_hi": "स्रोत पर निर्गत वोल्टेज निवेश का विरोध करते हुए श्रेणी में वापस आता है, अर्थात ऋणात्मक वोल्टेज (श्रेणी-शंट) फीडबैक।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2007,
+  "source": "GATE IN 2007 Q44 — https://www.mywbut.com/gate/gate%20solved%20papers/in/2007.pdf ; solved paper key D",
+  "subject": "Instrumentation Engineering",
+  "topic": "Motor speed photodetector",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A measurement system for the rotational speed of a motor consists of an opaque disk attached to the motor shaft with a small hole in it. A light source and a photodetector are placed on two sides of the disk so that whenever the hole crosses the light path, the photodetector receives light through the hole. The output of the photodetector is a",
+  "options": [
+   "triangular wave",
+   "square wave with 50% duty cycle",
+   "rectangular wave with duty cycle close to unity",
+   "rectangular wave with duty cycle close to zero"
+  ],
+  "answer": 3,
+  "solution": "Light passes only during the brief interval when the small hole crosses the beam, so the output is a narrow pulse train: rectangular wave with duty cycle close to zero.",
+  "question_hi": "मोटर की घूर्णन गति मापने की प्रणाली में मोटर शाफ्ट से जुड़ी एक अपारदर्शी डिस्क है जिसमें छोटा छिद्र है। डिस्क के दो ओर प्रकाश स्रोत और फोटोडिटेक्टर हैं, ताकि जब छिद्र प्रकाश पथ को पार करे तो फोटोडिटेक्टर को प्रकाश मिले। फोटोडिटेक्टर का निर्गत है",
+  "options_hi": [
+   "त्रिकोणीय तरंग",
+   "50% ड्यूटी चक्र वाली वर्ग तरंग",
+   "इकाई के निकट ड्यूटी चक्र वाली आयताकार तरंग",
+   "शून्य के निकट ड्यूटी चक्र वाली आयताकार तरंग"
+  ],
+  "solution_hi": "प्रकाश केवल उस संक्षिप्त अवधि में गुजरता है जब छोटा छिद्र किरण को पार करता है, अतः निर्गत संकीर्ण स्पंद श्रेणी है: शून्य के निकट ड्यूटी चक्र वाली आयताकार तरंग।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2007,
+  "source": "GATE IN 2007 Q62 — https://www.mywbut.com/gate/gate%20solved%20papers/in/2007.pdf ; solved paper key A",
+  "subject": "Measurements",
+  "topic": "Counter pulse width error",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The pulse width T of an asynchronous pulse is measured by a counter with an edge-triggered clock of known frequency fc. The pulse is applied to the Enable pin of the counter, which counts while Enable is high and is held reset to zero otherwise. The measured pulse width is taken to be N times the clock period, where N is the count reached. Assuming no overflow, the measurement error will be limited to x% of T if",
+  "options": [
+   "T > 100/(x fc)",
+   "T < 100/(x fc)",
+   "T > 200/(x fc)",
+   "T < 200/(x fc)"
+  ],
+  "answer": 0,
+  "solution": "The count error is at most one clock period, 1/fc. Relative error ≤ 100/(fc T) percent; requiring this ≤ x gives T ≥ 100/(x fc).",
+  "question_hi": "एक अतुल्यकालिक स्पंद की चौड़ाई T को ज्ञात आवृत्ति fc वाली एज-ट्रिगर्ड क्लॉक के काउंटर से मापा जाता है। स्पंद काउंटर के Enable पिन पर दिया जाता है, जो Enable उच्च रहने पर गिनता है और अन्यथा शून्य पर रीसेट रहता है। मापी गई चौड़ाई क्लॉक अवधि की N गुनी ली जाती है, जहाँ N पहुँची हुई गणना है। अतिप्रवाह न मानते हुए, मापन त्रुटि T के x% तक सीमित रहेगी यदि",
+  "options_hi": [
+   "T > 100/(x fc)",
+   "T < 100/(x fc)",
+   "T > 200/(x fc)",
+   "T < 200/(x fc)"
+  ],
+  "solution_hi": "गणना त्रुटि अधिकतम एक क्लॉक अवधि, 1/fc, है। सापेक्ष त्रुटि ≤ 100/(fc T) प्रतिशत; इसे ≤ x रखने पर T ≥ 100/(x fc) मिलता है।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2007,
+  "source": "GATE IN 2007 Q66 — https://www.mywbut.com/gate/gate%20solved%20papers/in/2007.pdf ; self-solved, no key in source extraction",
+  "subject": "Control Systems",
+  "topic": "Proportional controller chamber",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A chamber is heated with a heater of maximum power rating of 1000 W. The process transfer relationship between the steady-state heater power and chamber temperature is assumed to be linear with a slope of 2 Watts/°C. The heater power is the sum of the output of a proportional controller having a proportional band of 200% and a constant offset of 500 W. The temperature achieved for a set point of 300°C is approximately",
+  "options": [
+   "260°C",
+   "60°C",
+   "275°C",
+   "150°C"
+  ],
+  "answer": 2,
+  "solution": "Proportional gain = 1000/(2 x 300) = 1.67 W/°C. Heater power = 500 + 1.67(300-T) and process power = 2T; equating gives T ≈ 273°C, closest to 275°C.",
+  "question_hi": "एक कक्ष को 1000 W अधिकतम शक्ति रेटिंग वाले हीटर से गर्म किया जाता है। स्थायी-अवस्था हीटर शक्ति और कक्ष ताप के बीच प्रक्रिया संबंध 2 Watts/°C ढाल के साथ रैखिक माना गया है। हीटर शक्ति 200% आनुपातिक बैंड वाले आनुपातिक नियंत्रक के निर्गत और 500 W नियत ऑफसेट का योग है। 300°C सेट बिंदु पर प्राप्त ताप लगभग है",
+  "options_hi": [
+   "260°C",
+   "60°C",
+   "275°C",
+   "150°C"
+  ],
+  "solution_hi": "आनुपातिक गेन = 1000/(2 x 300) = 1.67 W/°C। हीटर शक्ति = 500 + 1.67(300-T) और प्रक्रिया शक्ति = 2T; बराबर रखने पर T ≈ 273°C, 275°C के निकटतम।"
+ }
+]

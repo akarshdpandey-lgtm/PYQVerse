@@ -1,0 +1,132 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CSE 2003 Q8 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "NP-Completeness",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Ram and Shyam have been asked to show that a certain problem Π is NP-complete. Ram shows a polynomial time reduction from the 3-SAT problem to Π, and Shyam shows a polynomial time reduction from Π to 3-SAT. Which of the following can be inferred from these reductions ?",
+  "options": [
+   "Π is NP-hard but not NP-complete",
+   "Π is in NP, but is not NP-complete",
+   "Π is NP-complete",
+   "Π is neither NP-hard, nor in NP"
+  ],
+  "answer": 2,
+  "solution": "Reduction from 3-SAT shows NP-hardness and reduction to 3-SAT shows membership in NP, so the problem is NP-complete.",
+  "question_hi": "Ram और Shyam को दिखाना है कि कोई problem Π NP-complete है। Ram 3-SAT से Π तक polynomial time reduction दिखाता है, और Shyam Π से 3-SAT तक polynomial time reduction दिखाता है। इन reductions से क्या निष्कर्ष निकाला जा सकता है?",
+  "options_hi": [
+   "Π NP-hard है परंतु NP-complete नहीं",
+   "Π NP में है, परंतु NP-complete नहीं",
+   "Π NP-complete है",
+   "Π न NP-hard है, न NP में"
+  ],
+  "solution_hi": "3-SAT से reduction NP-hardness और 3-SAT को reduction NP में membership दिखाता है, इसलिए problem NP-complete है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CSE 2003 Q59 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Linear Algebra",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The system of equations represented by Ax = 0, where x is a column vector of unknowns and A is a square matrix containing coefficients, has a non-trivial solution when A is",
+  "options": [
+   "non-singular",
+   "singular",
+   "symmetric",
+   "Hermitian"
+  ],
+  "answer": 1,
+  "solution": "Ax = 0 has a non-trivial solution exactly when A is singular (determinant zero).",
+  "question_hi": "Ax = 0 द्वारा दर्शाई गई समीकरण प्रणाली, जहाँ x अज्ञातों का column vector है और A गुणांकों वाला square matrix है, का non-trivial solution तब होता है जब A है",
+  "options_hi": [
+   "Non-singular",
+   "Singular",
+   "Symmetric",
+   "Hermitian"
+  ],
+  "solution_hi": "Ax = 0 का non-trivial solution तभी होता है जब A singular हो (determinant शून्य)।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CSE 2003 Q79 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf",
+  "subject": "Programming",
+  "topic": "Object Oriented Programming",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following class definitions in a hypothetical Object Oriented language that supports inheritance and uses dynamic binding. The language should not be assumed to be either Java or C++, though the syntax is similar. Class P { void f(int i) { print(i); } } Class Q subclass of P { void f(int i) { print(2*i); } } Now consider the following program fragment: Px = new Q(); Qy = new Q(); Pz = new Q(); x.f(1); ((P)y).f(1); z.f(1); Here ((P)y) denotes a typecast of y to P. The output produced by executing the above program fragment will be",
+  "options": [
+   "1 2 1",
+   "2 1 1",
+   "2 1 2",
+   "2 2 2"
+  ],
+  "answer": 2,
+  "solution": "Dynamic binding means the object's class Q method runs in all three calls, printing 2 2 2.",
+  "question_hi": "Inheritance और dynamic binding वाले hypothetical Object Oriented language की class definitions पर विचार कीजिए। Class P { void f(int i) { print(i); } } Class Q subclass of P { void f(int i) { print(2*i); } } अब program fragment: P x = new Q(); Q y = new Q(); P z = new Q(); x.f(1); ((P)y).f(1); z.f(1); यहाँ ((P)y) का अर्थ y का P में typecast है। Output होगा",
+  "options_hi": [
+   "1 2 1",
+   "2 1 1",
+   "2 1 2",
+   "2 2 2"
+  ],
+  "solution_hi": "Dynamic binding के कारण तीनों calls में object की class Q की method चलती है, 2 2 2 print होता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CSE 2003 Q81 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf",
+  "subject": "Programming",
+  "topic": "C Programming",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the C program shown below. #include < stdio.h > #define print(x) printf(\"%d \", x) int x; void Q(int z) { z += x; print(z); } void P(int *y) { int x = *y+2; Q(x); *y = x-1; print(x); } main(void) { x = 5; P(&x); print(x); } The output of this program is",
+  "options": [
+   "12 7 6",
+   "22 12 11",
+   "14 6 6",
+   "7 6 6"
+  ],
+  "answer": 0,
+  "solution": "Q(7) prints 7+5=12; then P prints x=7; main prints x=6. Output: 12 7 6.",
+  "question_hi": "C program पर विचार कीजिए: #include <stdio.h> #define print(x) printf(\"%d \", x) int x; void Q(int z) { z += x; print(z); } void P(int *y) { int x = *y+2; Q(x); *y = x-1; print(x); } main(void) { x = 5; P(&x); print(x); } इस program का output है",
+  "options_hi": [
+   "12 7 6",
+   "22 12 11",
+   "14 6 6",
+   "7 6 6"
+  ],
+  "solution_hi": "Q(7) 7+5=12 print करता है; फिर P, x=7 print करता है; main, x=6 print करता है। Output: 12 7 6।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CSE 2003 Q87 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf",
+  "subject": "Theory of Computation",
+  "topic": "Decidability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If the strings of a language can be effectively enumerated in lexicographic (i.e., alphabetic order, which of the following statements is true?",
+  "options": [
+   "is necessarily finite",
+   "is regular but not necessarily finite",
+   "is context free but not necessarily regular",
+   "is recursive but not necessarily context free"
+  ],
+  "answer": 3,
+  "solution": "If strings of a language can be effectively enumerated in lexicographic order, membership is decidable: the language is recursive.",
+  "question_hi": "यदि किसी language की strings lexicographic (अर्थात alphabetic) क्रम में effectively enumerate की जा सकें, तो निम्न में से कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "Language अवश्य finite है",
+   "Language regular है परंतु अवश्य finite नहीं",
+   "Language context free है परंतु अवश्य regular नहीं",
+   "Language recursive है परंतु अवश्य context free नहीं"
+  ],
+  "solution_hi": "यदि किसी language की strings lexicographic क्रम में effectively enumerate की जा सकें, तो membership decidable है: language recursive है।"
+ }
+]

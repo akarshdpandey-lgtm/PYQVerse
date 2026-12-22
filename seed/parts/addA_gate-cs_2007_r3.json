@@ -1,0 +1,418 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2007,
+  "source": "GATE CSE 2007 Q3 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2007/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Sorting",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following sorting algorithms has the lowest worst-case complexity?",
+  "options": [
+   "Merge sort",
+   "Bubble sort",
+   "Quick sort",
+   "Selection sort"
+  ],
+  "answer": 0,
+  "solution": "Merge sort has O(n log n) worst case; bubble, quick and selection are O(n^2) worst case.",
+  "question_hi": "निम्न sorting algorithms में से किसकी worst-case complexity सबसे कम है?",
+  "options_hi": [
+   "Merge sort",
+   "Bubble sort",
+   "Quick sort",
+   "Selection sort"
+  ],
+  "solution_hi": "Merge sort का worst case O(n log n) है; bubble, quick और selection का worst case O(n^2) है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2007,
+  "source": "GATE CSE 2007 Q12 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2007/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Shortest Path",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In an unweighted, undirected connected graph, the shortest path from a node S to every other node is computed most efficiently, in terms of time complexity by",
+  "options": [
+   "Dijkstra’s algorithm starting from S.",
+   "Warshall’s algorithm",
+   "Performing a DFS starting from S.",
+   "Performing a BFS starting from S."
+  ],
+  "answer": 3,
+  "solution": "BFS from S gives shortest paths to all nodes in an unweighted undirected connected graph most efficiently.",
+  "question_hi": "Unweighted, undirected connected graph में, node S से प्रत्येक अन्य node तक shortest path time complexity की दृष्टि से सबसे कुशलता से compute होता है",
+  "options_hi": [
+   "S से शुरू Dijkstra के algorithm द्वारा",
+   "Warshall के algorithm द्वारा",
+   "S से शुरू DFS करके",
+   "S से शुरू BFS करके"
+  ],
+  "solution_hi": "Unweighted undirected connected graph में S से BFS सभी nodes तक shortest paths सबसे कुशलता से देता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2007,
+  "source": "GATE CSE 2007 Q17 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2007/en.pdf",
+  "subject": "Computer Networks",
+  "topic": "Encoding",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In Ethernet when Manchester encoding is used, the bit rate is:",
+  "options": [
+   "Half the baud rate.",
+   "Twice the baud rate.",
+   "Same as the baud rate.",
+   "None of the above"
+  ],
+  "answer": 0,
+  "solution": "Manchester encoding uses two signal transitions per bit, so bit rate is half the baud rate.",
+  "question_hi": "Ethernet में जब Manchester encoding उपयोग होती है, bit rate है:",
+  "options_hi": [
+   "Baud rate का आधा",
+   "Baud rate का दोगुना",
+   "Baud rate के समान",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "Manchester encoding प्रति bit दो signal transitions उपयोग करता है, इसलिए bit rate baud rate का आधा है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2007,
+  "source": "GATE CSE 2007 Q19 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2007/en.pdf",
+  "subject": "Computer Networks",
+  "topic": "CRC",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The message 11001001 is to be transmitted using the CRC polynomial x3 + 1 to protect it from errors. The message that should be transmitted is:",
+  "options": [
+   "11001001000",
+   "11001001011",
+   "11001010",
+   "110010010011"
+  ],
+  "answer": 1,
+  "solution": "Dividing 11001001 appended with 3 zeros by x^3+1 gives remainder 011, so transmitted message is 11001001011.",
+  "question_hi": "Message 11001001 को errors से बचाने के लिए CRC polynomial x^3 + 1 का उपयोग करके transmit किया जाना है। Transmit किया जाने वाला message है:",
+  "options_hi": [
+   "11001001000",
+   "11001001011",
+   "11001010",
+   "110010010011"
+  ],
+  "solution_hi": "11001001 के पीछे 3 zeros जोड़कर x^3+1 से भाग देने पर remainder 011 मिलता है, इसलिए transmitted message 11001001011 है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2007,
+  "source": "GATE CSE 2007 Q23 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2007/en.pdf",
+  "subject": "Computer Networks",
+  "topic": "Protocol Layers",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Match the following: List - I (P) SMTP (Q) BGP (R) TCP (S) PPP List - II (1) Application layer (2) Transport layer (3) Data link layer (4) Network layer (5) Physical layer",
+  "options": [
+   "P - 2 Q - 1 R - 3 S - 5",
+   "P - 1 Q - 4 R - 2 S - 3",
+   "P - 1 Q - 4 R - 2 S - 5",
+   "P - 2 Q - 4 R - 1 S - 3"
+  ],
+  "answer": 1,
+  "solution": "SMTP is application, BGP network, TCP transport and PPP data link layer.",
+  "question_hi": "Match कीजिए: List-I (P) SMTP (Q) BGP (R) TCP (S) PPP; List-II (1) Application layer (2) Transport layer (3) Data link layer (4) Network layer (5) Physical layer",
+  "options_hi": [
+   "P - 2 Q - 1 R - 3 S - 5",
+   "P - 1 Q - 4 R - 2 S - 3",
+   "P - 1 Q - 4 R - 2 S - 5",
+   "P - 2 Q - 4 R - 1 S - 3"
+  ],
+  "solution_hi": "SMTP application, BGP network, TCP transport और PPP data link layer है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2007,
+  "source": "GATE CSE 2007 Q30 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2007/en.pdf",
+  "subject": "Computer Organization",
+  "topic": "Memory References",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the following program segment. Here R1, R2 and R3 are the general purpose registers. Instruction Operation Instruction size (no. of words) MOV R1, (3000) R1 ← M[3000] 2 LOOP: MOV R2, (R3) R2 ← M[R3] 1 ADD R2, R1 R2 ← R1 + R2 1 MOV (R3), R2 M[R3] ← R2 1 INC R3 R3 ← R3 + 1 1 DEC R1 R1 ← R1 − 1 1 BNZ LOOP Branch on not zero 2 HALT Stop 1 Assume that the content of memory location 3000 is 10 and the content of the register R3 is 2000. The content of each of the memory locations from 2000 to 2010 is 100. The program is loaded from the memory location 1000. All the numbers are in decimal. Assume that the memory is word addressable. The number of memory references for accessing the data in executing the program completely is",
+  "options": [
+   "10",
+   "11",
+   "20",
+   "21"
+  ],
+  "answer": 3,
+  "solution": "One data reference for MOV R1 plus 2 per loop iteration for 10 iterations gives 21 data memory references.",
+  "question_hi": "Program segment: R1, R2, R3 general purpose registers हैं। MOV R1, (3000) [R1 <- M[3000], size 2]; LOOP: MOV R2, (R3) [R2 <- M[R3], 1]; ADD R2, R1 [R2 <- R1 + R2, 1]; MOV (R3), R2 [M[R3] <- R2, 1]; INC R3 [R3 <- R3 + 1, 1]; DEC R1 [R1 <- R1 - 1, 1]; BNZ LOOP [2]; HALT [1]। Memory location 3000 की सामग्री 10 और R3 की सामग्री 2000 है। Locations 2000 से 2010 तक प्रत्येक की सामग्री 100 है। Program location 1000 से loaded है। सभी संख्याएँ decimal हैं। Memory word addressable है। Program पूरी तरह execute करने में data access के लिए memory references की संख्या है",
+  "options_hi": [
+   "10",
+   "11",
+   "20",
+   "21"
+  ],
+  "solution_hi": "MOV R1 के लिए एक data reference और 10 iterations में प्रति iteration 2, कुल 21 data memory references।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2007,
+  "source": "GATE CSE 2007 Q31 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2007/en.pdf",
+  "subject": "Computer Organization",
+  "topic": "Assembly Language",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following program segment. Here R1, R2 and R3 are the general purpose registers. Instruction Operation Instruction size (no. of words) MOV R1, (3000) R1 ← M[3000] 2 LOOP: MOV R2, (R3) R2 ← M[R3] 1 ADD R2, R1 R2 ← R1 + R2 1 MOV (R3), R2 M[R3] ← R2 1 INC R3 R3 ← R3 + 1 1 DEC R1 R1 ← R1 − 1 1 BNZ LOOP Branch on not zero 2 HALT Stop 1 Assume that the content of memory location 3000 is 10 and the content of the register R3 is 2000. The content of each of the memory locations from 2000 to 2010 is 100. The program is loaded from the memory location 1000. All the numbers are in decimal. Assume that the memory is word addressable. After the execution of this program, the content of memory location 2010 is",
+  "options": [
+   "100",
+   "101",
+   "102",
+   "110"
+  ],
+  "answer": 0,
+  "solution": "Loop runs 10 times updating locations 2000-2009; location 2010 stays 100.",
+  "question_hi": "Program segment: R1, R2, R3 general purpose registers हैं। MOV R1, (3000) [R1 <- M[3000], size 2]; LOOP: MOV R2, (R3) [R2 <- M[R3], 1]; ADD R2, R1 [R2 <- R1 + R2, 1]; MOV (R3), R2 [M[R3] <- R2, 1]; INC R3 [R3 <- R3 + 1, 1]; DEC R1 [R1 <- R1 - 1, 1]; BNZ LOOP [2]; HALT [1]। Memory location 3000 की सामग्री 10 और R3 की सामग्री 2000 है। Locations 2000 से 2010 तक प्रत्येक की सामग्री 100 है। Program location 1000 से loaded है। सभी संख्याएँ decimal हैं। Memory word addressable है। Program execution के बाद memory location 2010 की सामग्री है",
+  "options_hi": [
+   "100",
+   "101",
+   "102",
+   "110"
+  ],
+  "solution_hi": "Loop 10 बार चलकर locations 2000-2009 update करता है; location 2010, 100 ही रहता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2007,
+  "source": "GATE CSE 2007 Q33 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2007/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Stack",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The following postfix expression with single digit operands is evaluated using a stack: 8 2 3 ^ / 2 3 * + 5 1 * - Note that ^ is the exponentiation operator. The top two elements of the stack after the first * is evaluated are:",
+  "options": [
+   "6, 1",
+   "5, 7",
+   "3, 2",
+   "1, 5"
+  ],
+  "answer": 0,
+  "solution": "Evaluating 8 2 3 ^ / 2 3 * + 5 1 * - , after the first * the top two stack elements are 6 and 1.",
+  "question_hi": "Single digit operands वाला postfix expression stack से evaluate होता है: 8 2 3 ^ / 2 3 * + 5 1 * - . Note ^ exponentiation operator है। पहले * के evaluate होने के बाद stack के शीर्ष दो elements हैं:",
+  "options_hi": [
+   "6, 1",
+   "5, 7",
+   "3, 2",
+   "1, 5"
+  ],
+  "solution_hi": "8 2 3 ^ / 2 3 * + 5 1 * - evaluate करने पर, पहले * के बाद stack के शीर्ष दो elements 6 और 1 हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2007,
+  "source": "GATE CSE 2007 Q35 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2007/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Binary Tree",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The maximum number of binary trees that can be formed with three unlabeled nodes is:",
+  "options": [
+   "1",
+   "5",
+   "4",
+   "3"
+  ],
+  "answer": 1,
+  "solution": "Catalan number C3 = 5 binary trees with three unlabeled nodes.",
+  "question_hi": "तीन unlabeled nodes से बन सकने वाले binary trees की अधिकतम संख्या है:",
+  "options_hi": [
+   "1",
+   "5",
+   "4",
+   "3"
+  ],
+  "solution_hi": "Catalan number C3 = 5, तीन unlabeled nodes से 5 binary trees बनते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2007,
+  "source": "GATE CSE 2007 Q36 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2007/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Tree Traversals",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The inorder and preorder traversal of a binary tree are d b e a f c g and a b d e c f g, respectively. The postorder traversal of the binary tree is:",
+  "options": [
+   "d e b f g c a",
+   "e d b g f c a",
+   "e d b f g c a",
+   "d e f g b c a"
+  ],
+  "answer": 0,
+  "solution": "From inorder d b e a f c g and preorder a b d e c f g, postorder is d e b f g c a.",
+  "question_hi": "Binary tree के inorder और preorder traversal क्रमशः d b e a f c g और a b d e c f g हैं। Binary tree का postorder traversal है:",
+  "options_hi": [
+   "d e b f g c a",
+   "e d b g f c a",
+   "e d b f g c a",
+   "d e f g b c a"
+  ],
+  "solution_hi": "Inorder d b e a f c g और preorder a b d e c f g से postorder d e b f g c a है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2007,
+  "source": "GATE CSE 2007 Q38 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2007/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Binary Tree",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following C program segment where CellNode represents a node in a binary tree: struct CellNode { struct CellNode *leftChild; int element; struct CellNode *rightChild; }; int GetValue(struct CellNode *ptr) { int value = 0; if (ptr != NULL) { if ((ptr->leftChild == NULL) && (ptr->rightChild == NULL)) value = 1; else value = value + GetValue(ptr->leftChild) + GetValue(ptr->rightChild); } return(value); } The value returned by GetValue when a pointer to the root of a binary tree is passed as its argument is:",
+  "options": [
+   "the number of nodes in the tree",
+   "the number of internal nodes in the tree",
+   "the number of leaf nodes in the tree",
+   "the height of the tree"
+  ],
+  "answer": 2,
+  "solution": "GetValue returns 1 for each leaf and sums them: number of leaf nodes.",
+  "question_hi": "C program segment जहाँ CellNode binary tree के node को दर्शाता है: struct CellNode { struct CellNode *leftChild; int element; struct CellNode *rightChild; }; int GetValue(struct CellNode *ptr) { int value = 0; if (ptr != NULL) { if ((ptr->leftChild == NULL) && (ptr->rightChild == NULL)) value = 1; else value = value + GetValue(ptr->leftChild) + GetValue(ptr->rightChild); } return(value); } Binary tree के root का pointer देने पर GetValue द्वारा लौटाया गया मान है:",
+  "options_hi": [
+   "Tree में nodes की संख्या",
+   "Tree में internal nodes की संख्या",
+   "Tree में leaf nodes की संख्या",
+   "Tree की height"
+  ],
+  "solution_hi": "GetValue प्रत्येक leaf के लिए 1 लौटाकर जोड़ता है: leaf nodes की संख्या।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2007,
+  "source": "GATE CSE 2007 Q41 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2007/en.pdf",
+  "subject": "DBMS",
+  "topic": "SQL Queries",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the table employee(empId, name, department, salary) and the two queries Q1, Q2 below. Assuming that department 5 has more than one employee, and we want to find the employees who get higher salary than anyone in the department 5, which one of the statements is TRUE for any arbitrary employee table? Q1: Select e.empId From employee e Where not exists (Select * From employee s Where s.department = \"5\" and s.salary >= e.salary) Q2: Select e.empId From employee e Where e.salary > Any (Select distinct salary From employee s Where s.department = \"5\")",
+  "options": [
+   "Q1 is the correct query.",
+   "Q2 is the correct query.",
+   "Both Q1 and Q2 produce the same answer.",
+   "Neither Q1 nor Q2 is the correct query."
+  ],
+  "answer": 0,
+  "solution": "Q1 with NOT EXISTS correctly finds employees earning more than everyone in department 5; Q2 uses ANY, which is weaker.",
+  "question_hi": "Table employee(empId, name, department, salary) और दो queries Q1, Q2 पर विचार कीजिए। Department 5 में एक से अधिक employee हैं, और हम वे employees खोजना चाहते हैं जिन्हें department 5 के किसी भी व्यक्ति से अधिक salary मिलती है, तो किसी भी employee table के लिए कौन-सा कथन सत्य है? Q1: Select e.empId From employee e Where not exists (Select * From employee s Where s.department = \"5\" and s.salary >= e.salary) Q2: Select e.empId From employee e Where e.salary > Any (Select distinct salary From employee s Where s.department = \"5\")",
+  "options_hi": [
+   "Q1 सही query है",
+   "Q2 सही query है",
+   "Q1 और Q2 दोनों समान उत्तर देते हैं",
+   "न Q1 न Q2 सही query है"
+  ],
+  "solution_hi": "Q1 NOT EXISTS के साथ department 5 के सभी से अधिक salary वालों को सही खोजता है; Q2 ANY उपयोग करता है, जो कमज़ोर है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2007,
+  "source": "GATE CSE 2007 Q62 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2007/en.pdf",
+  "subject": "Discrete Mathematics",
+  "topic": "Eulerian Graph",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Which of the following graphs has an Eulerian circuit?",
+  "options": [
+   "Any -regular graph where is an even number.",
+   "A complete graph on 90 vertices.",
+   "The complement of a cycle on 25 vertices.",
+   "None of the above."
+  ],
+  "answer": 2,
+  "solution": "Complement of C25 is 22-regular on 25 vertices, all even degrees and connected, so it has an Eulerian circuit.",
+  "question_hi": "निम्न graphs में से किसमें Eulerian circuit है?",
+  "options_hi": [
+   "कोई भी k-regular graph जहाँ k even संख्या है",
+   "90 vertices पर complete graph",
+   "25 vertices पर cycle का complement",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "C25 का complement 25 vertices पर 22-regular है, सभी degrees even और connected, इसलिए Eulerian circuit है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2007,
+  "source": "GATE CSE 2007 Q68 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2007/en.pdf",
+  "subject": "Operating Systems",
+  "topic": "Threads",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements about user level threads and kernel level threads. Which one of the following statements is FALSE?",
+  "options": [
+   "Context switch time is longer for kernel level threads than for user level threads.",
+   "User level threads do not need any hardware support.",
+   "Related kernel level threads can be scheduled on different processors in a multi-processor system.",
+   "Blocking one kernel level thread blocks all related threads."
+  ],
+  "answer": 3,
+  "solution": "Blocking one kernel-level thread does not block other related threads; that statement is false.",
+  "question_hi": "User level threads और kernel level threads के बारे में कथनों पर विचार कीजिए। निम्न में से कौन-सा कथन FALSE है?",
+  "options_hi": [
+   "Kernel level threads के लिए context switch time user level threads से अधिक होता है",
+   "User level threads को किसी hardware support की आवश्यकता नहीं होती",
+   "संबंधित kernel level threads multi-processor system में अलग processors पर schedule हो सकते हैं",
+   "एक kernel level thread को block करना सभी संबंधित threads को block करता है"
+  ],
+  "solution_hi": "एक kernel-level thread का block होना अन्य संबंधित threads को block नहीं करता; वह कथन false है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2007,
+  "source": "GATE CSE 2007 Q71 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2007/en.pdf",
+  "subject": "Operating Systems",
+  "topic": "Page Replacement",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A virtual memory system uses First In First Out (FIFO) page replacement policy and allocates a fixed number of frames to a process. Consider the following statements: Increasing the number of page frames allocated to a process sometimes increases the page fault rate. Some programs do not exhibit locality of reference. Which one of the following is TRUE?",
+  "options": [
+   "Both P and Q are true, and Q is the reason for P",
+   "Both P and Q are true, but Q is not the reason for P.",
+   "P is false, but Q is true",
+   "Both P and Q are false."
+  ],
+  "answer": 1,
+  "solution": "Belady's anomaly (P) and lack of locality (Q) are both true, but Q is not the reason for P.",
+  "question_hi": "Virtual memory system First In First Out (FIFO) page replacement policy उपयोग करता है और process को fixed संख्या में frames allocate करता है। कथन P: Process को allocate किए गए page frames बढ़ाने से कभी-कभी page fault rate बढ़ जाता है। Q: कुछ programs locality of reference नहीं दिखाते। निम्न में से कौन-सा सत्य है?",
+  "options_hi": [
+   "P और Q दोनों सत्य हैं, और Q, P का कारण है",
+   "P और Q दोनों सत्य हैं, परंतु Q, P का कारण नहीं है",
+   "P false है, परंतु Q सत्य है",
+   "P और Q दोनों false हैं"
+  ],
+  "solution_hi": "Belady's anomaly (P) और locality का अभाव (Q) दोनों सत्य हैं, परंतु Q, P का कारण नहीं है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2007,
+  "source": "GATE CSE 2007 Q74 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2007/en.pdf",
+  "subject": "Operating Systems",
+  "topic": "Disk Storage",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider a disk pack with 16 surfaces, 128 tracks per surface and 256 sectors per track. 512 bytes of data are stored in a bit serial manner in a sector. The capacity of the disk pack and the number of bits required to specify a particular sector in the disk are respectively:",
+  "options": [
+   "256 Mbytes, 19 bits",
+   "256 Mbytes, 28 bits",
+   "512 Mbytes, 20 bits",
+   "64 Gbyte, 28 bits"
+  ],
+  "answer": 0,
+  "solution": "Capacity = 16 x 128 x 256 x 512 bytes = 256 Mbytes; sector address needs 4+7+8 = 19 bits.",
+  "question_hi": "Disk pack में 16 surfaces, प्रति surface 128 tracks और प्रति track 256 sectors हैं। Sector में 512 bytes data bit serial manner में store होता है। Disk pack की capacity और किसी particular sector को specify करने के लिए आवश्यक bits क्रमशः हैं:",
+  "options_hi": [
+   "256 Mbytes, 19 bits",
+   "256 Mbytes, 28 bits",
+   "512 Mbytes, 20 bits",
+   "64 Gbyte, 28 bits"
+  ],
+  "solution_hi": "Capacity = 16 x 128 x 256 x 512 bytes = 256 Mbytes; sector address के लिए 4+7+8 = 19 bits चाहिए।"
+ }
+]

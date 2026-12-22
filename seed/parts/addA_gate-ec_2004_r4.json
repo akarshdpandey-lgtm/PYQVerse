@@ -1,0 +1,288 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2004,
+  "source": "GATE EC 2004 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2004/; key independently verified by solving (unofficial archive)",
+  "subject": "Electric Circuits",
+  "topic": "Resonance and Q factor",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the statements S1 and S2. S1: At the resonant frequency the impedance of a series RLC circuit is zero. S2: In a parallel GLC circuit, increasing the conductance G results in increase in its Q factor. Which one of the following is correct?",
+  "options": [
+   "S1 is FALSE and S2 is TRUE",
+   "Both S1 and S2 are TRUE",
+   "S1 is TRUE and S2 is FALSE",
+   "Both S1 and S2 are FALSE"
+  ],
+  "answer": 3,
+  "solution": "At series resonance the impedance is R, not zero, so S1 is false. For a parallel GLC circuit Q = (1/G)*sqrt(C/L), so increasing G decreases Q and S2 is also false.",
+  "question_hi": "कथनों S1 और S2 पर विचार करें। S1: अनुनाद आवृत्ति पर श्रेणी RLC परिपथ की प्रतिबाधा शून्य होती है। S2: समानांतर GLC परिपथ में चालकता G बढ़ाने से उसका Q गुणक बढ़ता है। निम्न में से कौन-सा सही है?",
+  "options_hi": [
+   "S1 असत्य है और S2 सत्य है",
+   "S1 और S2 दोनों सत्य हैं",
+   "S1 सत्य है और S2 असत्य है",
+   "S1 और S2 दोनों असत्य हैं"
+  ],
+  "solution_hi": "श्रेणी अनुनाद पर प्रतिबाधा R होती है, शून्य नहीं, इसलिए S1 असत्य है। समानांतर GLC परिपथ के लिए Q = (1/G)*sqrt(C/L) होता है, इसलिए G बढ़ाने से Q घटता है और S2 भी असत्य है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2004,
+  "source": "GATE EC 2004 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2004/; key independently verified by solving (unofficial archive)",
+  "subject": "Signals and Systems",
+  "topic": "Even and odd parts of sequences",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the sequence x[n] = [-4 - j5, 1 + j2, 4], where 1 + j2 is the sample at n = 0. The conjugate anti-symmetric part of the sequence is:",
+  "options": [
+   "[-4 - j2.5, j2, 4 - j2.5]",
+   "[-j2.5, 1, j2.5]",
+   "[-j5, j2, 0]",
+   "[-4, 1, 4]"
+  ],
+  "answer": 0,
+  "solution": "x_ca[n] = (x[n] - x*[-n])/2. At n = -1: (-4 - j5 - 4)/2 = -4 - j2.5; at n = 0: (1 + j2 - (1 - j2))/2 = j2; at n = 1: (4 - (-4 + j5))/2 = 4 - j2.5.",
+  "question_hi": "अनुक्रम x[n] = [-4 - j5, 1 + j2, 4] पर विचार करें, जहाँ 1 + j2 n = 0 पर नमूना है। अनुक्रम का संयुग्मी प्रति-सममित भाग है:",
+  "options_hi": [
+   "[-4 - j2.5, j2, 4 - j2.5]",
+   "[-j2.5, 1, j2.5]",
+   "[-j5, j2, 0]",
+   "[-4, 1, 4]"
+  ],
+  "solution_hi": "x_ca[n] = (x[n] - x*[-n])/2 होता है। n = -1 पर: (-4 - j5 - 4)/2 = -4 - j2.5; n = 0 पर: (1 + j2 - (1 - j2))/2 = j2; n = 1 पर: (4 - (-4 + j5))/2 = 4 - j2.5।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2004,
+  "source": "GATE EC 2004 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2004/; key independently verified by solving (unofficial archive)",
+  "subject": "Signals and Systems",
+  "topic": "Stability of discrete-time systems",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A causal LTI system is described by the difference equation 2y[n] = alpha*y[n-2] - 2x[n] + beta*x[n-1]. The system is stable only if:",
+  "options": [
+   "|alpha| = 2, |beta| < 2",
+   "|alpha| > 2, |beta| > 2",
+   "|alpha| < 2, any value of beta",
+   "|beta| < 2, any value of alpha"
+  ],
+  "answer": 2,
+  "solution": "The poles satisfy 2 - alpha*z^(-2) = 0, i.e. |z| = sqrt(|alpha|/2). Stability needs |z| < 1, so |alpha| < 2. Beta affects only the zeros, so it can take any value.",
+  "question_hi": "एक कारणात्मक LTI तंत्र अंतर समीकरण 2y[n] = alpha*y[n-2] - 2x[n] + beta*x[n-1] से वर्णित है। तंत्र तभी स्थिर है जब:",
+  "options_hi": [
+   "|alpha| = 2, |beta| < 2",
+   "|alpha| > 2, |beta| > 2",
+   "|alpha| < 2, beta का कोई भी मान",
+   "|beta| < 2, alpha का कोई भी मान"
+  ],
+  "solution_hi": "ध्रुव 2 - alpha*z^(-2) = 0 को संतुष्ट करते हैं, अर्थात |z| = sqrt(|alpha|/2)। स्थिरता के लिए |z| < 1 चाहिए, इसलिए |alpha| < 2। Beta केवल शून्यों को प्रभावित करता है, इसलिए उसका कोई भी मान हो सकता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2004,
+  "source": "GATE EC 2004 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2004/; key independently verified by solving (unofficial archive)",
+  "subject": "Electronic Devices",
+  "topic": "BJT base transport",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The neutral base width of a bipolar transistor, biased in the active region, is 0.5 micrometre. The maximum electron concentration and the diffusion constant in the base are 10^14/cm^3 and Dn = 25 cm^2/sec respectively. Assuming negligible recombination in the base, the collector current density is (electron charge = 1.6 x 10^-19 coulomb):",
+  "options": [
+   "800 A/cm^2",
+   "8 A/cm^2",
+   "200 A/cm^2",
+   "2 A/cm^2"
+  ],
+  "answer": 1,
+  "solution": "With negligible recombination the electron concentration falls linearly from 10^14/cm^3 to zero across 0.5 micrometre = 5 x 10^-5 cm, so |dn/dx| = 2 x 10^18/cm^4. Jn = q*Dn*|dn/dx| = 1.6e-19 x 25 x 2e18 = 8 A/cm^2.",
+  "question_hi": "सक्रिय क्षेत्र में अभिनत द्विध्रुवी ट्रांजिस्टर की उदासीन बेस चौड़ाई 0.5 माइक्रोमीटर है। बेस में अधिकतम इलेक्ट्रॉन सांद्रता और विसरण नियतांक क्रमशः 10^14/cm^3 और Dn = 25 cm^2/sec हैं। बेस में नगण्य पुनर्संयोजन मानते हुए, कलेक्टर धारा घनत्व है (इलेक्ट्रॉन आवेश = 1.6 x 10^-19 कूलॉम):",
+  "options_hi": [
+   "800 A/cm^2",
+   "8 A/cm^2",
+   "200 A/cm^2",
+   "2 A/cm^2"
+  ],
+  "solution_hi": "नगण्य पुनर्संयोजन के साथ इलेक्ट्रॉन सांद्रता 0.5 माइक्रोमीटर = 5 x 10^-5 cm में 10^14/cm^3 से शून्य तक रैखिक रूप से घटती है, इसलिए |dn/dx| = 2 x 10^18/cm^4 है। Jn = q*Dn*|dn/dx| = 1.6e-19 x 25 x 2e18 = 8 A/cm^2 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2004,
+  "source": "GATE EC 2004 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2004/; key independently verified by solving (unofficial archive)",
+  "subject": "Electronic Devices",
+  "topic": "Bandgap and absorption wavelength",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The longest wavelength that can be absorbed by silicon, which has a bandgap of 1.12 eV, is 1.1 micrometre. If the longest wavelength that can be absorbed by another material is 0.87 micrometre, then the bandgap of this material is:",
+  "options": [
+   "1.416 eV",
+   "0.886 eV",
+   "0.854 eV",
+   "0.706 eV"
+  ],
+  "answer": 0,
+  "solution": "Bandgap is inversely proportional to the longest absorbed wavelength: Eg2 = 1.12 x (1.1/0.87) = 1.416 eV.",
+  "question_hi": "सिलिकॉन, जिसका बैंडगैप 1.12 eV है, द्वारा अवशोषित की जा सकने वाली सबसे लंबी तरंगदैर्घ्य 1.1 माइक्रोमीटर है। यदि किसी अन्य पदार्थ द्वारा अवशोषित की जा सकने वाली सबसे लंबी तरंगदैर्घ्य 0.87 माइक्रोमीटर है, तो इस पदार्थ का बैंडगैप है:",
+  "options_hi": [
+   "1.416 eV",
+   "0.886 eV",
+   "0.854 eV",
+   "0.706 eV"
+  ],
+  "solution_hi": "बैंडगैप सबसे लंबी अवशोषित तरंगदैर्घ्य के व्युत्क्रमानुपाती होता है: Eg2 = 1.12 x (1.1/0.87) = 1.416 eV।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2004,
+  "source": "GATE EC 2004 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2004/; key independently verified by solving (unofficial archive)",
+  "subject": "Electronic Devices",
+  "topic": "PN junction capacitance",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider an abrupt p-n junction. Let Vbi be the built-in potential and VR the applied reverse bias. If the junction capacitance Cj is 1 pF for Vbi + VR = 1 V, then for Vbi + VR = 4 V, Cj will be:",
+  "options": [
+   "4 pF",
+   "2 pF",
+   "0.25 pF",
+   "0.5 pF"
+  ],
+  "answer": 3,
+  "solution": "For an abrupt junction Cj is proportional to 1/sqrt(Vbi + VR). Increasing the voltage from 1 V to 4 V halves the capacitance: Cj = 0.5 pF.",
+  "question_hi": "एक आकस्मिक p-n जंक्शन पर विचार करें। Vbi अंतर्निर्मित विभव और VR लागू पश्च अभिनति है। यदि Vbi + VR = 1 V के लिए जंक्शन धारिता Cj 1 pF है, तो Vbi + VR = 4 V के लिए Cj होगी:",
+  "options_hi": [
+   "4 pF",
+   "2 pF",
+   "0.25 pF",
+   "0.5 pF"
+  ],
+  "solution_hi": "आकस्मिक जंक्शन के लिए Cj 1/sqrt(Vbi + VR) के समानुपाती होती है। वोल्टेज 1 V से 4 V करने पर धारिता आधी हो जाती है: Cj = 0.5 pF।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2004,
+  "source": "GATE EC 2004 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2004/; key independently verified by solving (unofficial archive)",
+  "subject": "Electronic Devices",
+  "topic": "Depletion region",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In an abrupt p-n junction, the doping concentrations on the p-side and n-side are NA = 9 x 10^16/cm^3 and ND = 1 x 10^16/cm^3 respectively. The junction is reverse biased and the total depletion width is 3 micrometre. The depletion width on the p-side is:",
+  "options": [
+   "2.7 micrometre",
+   "0.3 micrometre",
+   "2.25 micrometre",
+   "0.75 micrometre"
+  ],
+  "answer": 1,
+  "solution": "Charge equality gives NA*xp = ND*xn with xp + xn = 3 micrometre. Hence xp = 3 x ND/(NA + ND) = 3 x 1/10 = 0.3 micrometre.",
+  "question_hi": "एक आकस्मिक p-n जंक्शन में p-पक्ष और n-पक्ष पर डोपिंग सांद्रताएँ क्रमशः NA = 9 x 10^16/cm^3 और ND = 1 x 10^16/cm^3 हैं। जंक्शन पश्च अभिनत है और कुल अवक्षय चौड़ाई 3 माइक्रोमीटर है। p-पक्ष पर अवक्षय चौड़ाई है:",
+  "options_hi": [
+   "2.7 माइक्रोमीटर",
+   "0.3 माइक्रोमीटर",
+   "2.25 माइक्रोमीटर",
+   "0.75 माइक्रोमीटर"
+  ],
+  "solution_hi": "आवेश समानता से NA*xp = ND*xn मिलता है, जहाँ xp + xn = 3 माइक्रोमीटर है। अतः xp = 3 x ND/(NA + ND) = 3 x 1/10 = 0.3 माइक्रोमीटर है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2004,
+  "source": "GATE EC 2004 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2004/; key independently verified by solving (unofficial archive)",
+  "subject": "Electronic Devices",
+  "topic": "BJT current gain",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the statements S1 and S2. S1: The beta of a bipolar transistor reduces if the base width is increased. S2: The beta of a bipolar transistor increases if the doping concentration in the base is increased. Which of the following is correct?",
+  "options": [
+   "S1 is FALSE and S2 is TRUE",
+   "Both S1 and S2 are TRUE",
+   "Both S1 and S2 are FALSE",
+   "S1 is TRUE and S2 is FALSE"
+  ],
+  "answer": 3,
+  "solution": "A wider base increases recombination, reducing beta, so S1 is true. Higher base doping reduces emitter injection efficiency, reducing beta, so S2 is false.",
+  "question_hi": "कथनों S1 और S2 पर विचार करें। S1: बेस चौड़ाई बढ़ाने पर द्विध्रुवी ट्रांजिस्टर का beta घटता है। S2: बेस में डोपिंग सांद्रता बढ़ाने पर द्विध्रुवी ट्रांजिस्टर का beta बढ़ता है। निम्न में से कौन-सा सही है?",
+  "options_hi": [
+   "S1 असत्य है और S2 सत्य है",
+   "S1 और S2 दोनों सत्य हैं",
+   "S1 और S2 दोनों असत्य हैं",
+   "S1 सत्य है और S2 असत्य है"
+  ],
+  "solution_hi": "चौड़ा बेस पुनर्संयोजन बढ़ाता है, जिससे beta घटता है, इसलिए S1 सत्य है। अधिक बेस डोपिंग उत्सर्जक अंतःक्षेपण दक्षता घटाती है, जिससे beta घटता है, इसलिए S2 असत्य है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2004,
+  "source": "GATE EC 2004 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2004/; key independently verified by solving (unofficial archive)",
+  "subject": "Digital Circuits",
+  "topic": "Boolean algebra",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The Boolean expression AC + B(NOT C) is equivalent to:",
+  "options": [
+   "(NOT A)C + B(NOT C) + AC",
+   "(NOT B)C + AC + B(NOT C) + (NOT A)C(NOT B)",
+   "AC + B(NOT C) + (NOT B)C + ABC",
+   "ABC + (NOT A)B(NOT C) + AB(NOT C) + A(NOT B)C"
+  ],
+  "answer": 3,
+  "solution": "Expanding the last option: ABC + A(NOT B)C = AC and (NOT A)B(NOT C) + AB(NOT C) = B(NOT C), giving AC + B(NOT C). The other options add extra minterms.",
+  "question_hi": "बूलियन व्यंजक AC + B(NOT C) किसके समतुल्य है?",
+  "options_hi": [
+   "(NOT A)C + B(NOT C) + AC",
+   "(NOT B)C + AC + B(NOT C) + (NOT A)C(NOT B)",
+   "AC + B(NOT C) + (NOT B)C + ABC",
+   "ABC + (NOT A)B(NOT C) + AB(NOT C) + A(NOT B)C"
+  ],
+  "solution_hi": "अंतिम विकल्प का विस्तार करने पर ABC + A(NOT B)C = AC और (NOT A)B(NOT C) + AB(NOT C) = B(NOT C) मिलता है, जिससे AC + B(NOT C) प्राप्त होता है। अन्य विकल्प अतिरिक्त मिनटर्म जोड़ते हैं।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2004,
+  "source": "GATE EC 2004 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2004/; key independently verified by solving (unofficial archive)",
+  "subject": "Control Systems",
+  "topic": "Stability and Routh-Hurwitz",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The open-loop transfer function of a unity feedback system is G(s) = K/[s(s^2 + s + 2)(s + 3)]. The range of K for which the system is stable is:",
+  "options": [
+   "21/4 > K > 0",
+   "13 > K > 0",
+   "21/4 < K < infinity",
+   "-6 < K < infinity"
+  ],
+  "answer": 0,
+  "solution": "Characteristic equation: s^4 + 4s^3 + 5s^2 + 6s + K = 0. Routh array gives the s^2 row coefficient (20 - 6)/4 = 3.5 and the s^1 condition (3.5 x 6 - 4K)/3.5 > 0, i.e. K < 21/4, with K > 0.",
+  "question_hi": "एकांक पुनर्निवेश तंत्र का खुला-पाश स्थानांतरण फलन G(s) = K/[s(s^2 + s + 2)(s + 3)] है। K का वह परिसर जिसके लिए तंत्र स्थिर है:",
+  "options_hi": [
+   "21/4 > K > 0",
+   "13 > K > 0",
+   "21/4 < K < अनंत",
+   "-6 < K < अनंत"
+  ],
+  "solution_hi": "अभिलाक्षणिक समीकरण s^4 + 4s^3 + 5s^2 + 6s + K = 0 है। राउथ सरणी से s^2 पंक्ति का गुणांक (20 - 6)/4 = 3.5 और s^1 शर्त (3.5 x 6 - 4K)/3.5 > 0 मिलती है, अर्थात K < 21/4, साथ ही K > 0।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2004,
+  "source": "GATE EC 2004 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2004/; key independently verified by solving (unofficial archive)",
+  "subject": "Control Systems",
+  "topic": "Frequency response",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A system has poles at 0.1 Hz, 1 Hz and 80 Hz; zeros at 5 Hz, 100 Hz and 200 Hz. The approximate phase of the system response at 20 Hz is:",
+  "options": [
+   "-90 degrees",
+   "0 degrees",
+   "90 degrees",
+   "-180 degrees"
+  ],
+  "answer": 0,
+  "solution": "At 20 Hz the poles at 0.1 and 1 Hz contribute about -90 degrees each, the zero at 5 Hz about +90 degrees, and the remaining pole/zeros contribute little net phase. Total is approximately -90 degrees.",
+  "question_hi": "एक तंत्र के ध्रुव 0.1 Hz, 1 Hz और 80 Hz पर हैं; शून्य 5 Hz, 100 Hz और 200 Hz पर हैं। 20 Hz पर तंत्र अनुक्रिया की अनुमानित कला है:",
+  "options_hi": [
+   "-90 डिग्री",
+   "0 डिग्री",
+   "90 डिग्री",
+   "-180 डिग्री"
+  ],
+  "solution_hi": "20 Hz पर 0.1 और 1 Hz के ध्रुव प्रत्येक लगभग -90 डिग्री देते हैं, 5 Hz का शून्य लगभग +90 डिग्री देता है, और शेष ध्रुव/शून्य नेट कला में बहुत कम योगदान देते हैं। कुल लगभग -90 डिग्री है।"
+ }
+]

@@ -1,0 +1,236 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2009,
+  "source": "GATE CS 2009 (examside listing Q17) — https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-2009/mvlh3szf — community-verified key (no official key published)",
+  "subject": "Computer Networks",
+  "topic": "RSA cryptography",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In the RSA public key cryptosystem, the private and public keys are (e, n) and (d, n) respectively, where n = p x q and p and q are large primes. Besides, n is public and p, q are private. Let M be an integer such that 0 < M < n and let phi(n) = (p-1)(q-1). Now consider the following equations. I. C = M^e mod n and M = C^d mod n. II. ed = 1 mod n. III. ed = 1 mod phi(n). IV. C = M^e mod phi(n) and M = C^d mod phi(n). Which of the above equations correctly represent the RSA cryptosystem?",
+  "options": [
+   "I and II",
+   "I and III",
+   "II and IV",
+   "III and IV"
+  ],
+  "answer": 1,
+  "solution": "RSA encrypts/decrypts modulo n, so I is correct and IV (modulo phi(n)) is wrong. The exponents must satisfy ed = 1 mod phi(n) by Euler's theorem, so III is correct and II is wrong.",
+  "question_hi": "RSA सार्वजनिक कुंजी क्रिप्टोसिस्टम में निजी और सार्वजनिक कुंजियाँ क्रमशः (e, n) और (d, n) हैं, जहाँ n = p x q और p, q बड़ी अभाज्य संख्याएँ हैं। n सार्वजनिक है और p, q निजी हैं। M एक पूर्णांक है, 0 < M < n, और phi(n) = (p-1)(q-1) है। समीकरण देखें: I. C = M^e mod n और M = C^d mod n. II. ed = 1 mod n. III. ed = 1 mod phi(n). IV. C = M^e mod phi(n) और M = C^d mod phi(n). कौन-से समीकरण RSA को सही दर्शाते हैं?",
+  "options_hi": [
+   "I और II",
+   "I और III",
+   "II और IV",
+   "III और IV"
+  ],
+  "solution_hi": "RSA में एन्क्रिप्शन/डिक्रिप्शन modulo n होता है, इसलिए I सही है और IV गलत है। घातांकों के लिए ed = 1 mod phi(n) होना चाहिए, इसलिए III सही है और II गलत है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2009,
+  "source": "GATE CS 2009 (examside listing Q20) — https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-2009/mvlh3szf — community-verified key (no official key published)",
+  "subject": "Computer Organization",
+  "topic": "Pipelining",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider a 4-stage pipeline processor. The number of cycles needed by the four instructions I1, I2, I3, I4 in stages S1, S2, S3, S4 is: I1: 2,1,1,1; I2: 1,3,2,2; I3: 2,1,1,3; I4: 1,2,2,2. What is the number of cycles needed to execute the loop: for (i = 1 to 2) { I1; I2; I3; I4; } ?",
+  "options": [
+   "21",
+   "23",
+   "25",
+   "27"
+  ],
+  "answer": 1,
+  "solution": "Simulating the 8 instructions with each stage occupied for the given cycles and an instruction entering a stage only after it finished the previous stage and the previous instruction left that stage, the last instruction leaves S4 at the end of cycle 23.",
+  "question_hi": "4-चरण पाइपलाइन प्रोसेसर पर विचार करें। निर्देशों I1, I2, I3, I4 को चरणों S1, S2, S3, S4 में लगने वाले चक्र हैं: I1: 2,1,1,1; I2: 1,3,2,2; I3: 2,1,1,3; I4: 1,2,2,2। लूप for (i = 1 to 2) { I1; I2; I3; I4; } को चलाने में कितने चक्र लगेंगे?",
+  "options_hi": [
+   "21",
+   "23",
+   "25",
+   "27"
+  ],
+  "solution_hi": "8 निर्देशों का अनुकरण करने पर, जहाँ कोई निर्देश किसी चरण में तभी जाता है जब वह पिछला चरण पूरा कर ले और पिछला निर्देश उस चरण को छोड़ दे, अंतिम निर्देश चक्र 23 के अंत में S4 से निकलता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2009,
+  "source": "GATE CS 2009 (examside listing Q25) — https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-2009/mvlh3szf — community-verified key (no official key published)",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Hashing",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The keys 12, 18, 13, 2, 3, 23, 5 and 15 are inserted into an initially empty hash table of length 10 using open addressing with hash function h(k) = k mod 10 and linear probing. What is the resultant hash table (slot: key, '-' = empty)?",
+  "options": [
+   "0:-, 1:-, 2:2, 3:23, 4:-, 5:15, 6:-, 7:-, 8:18, 9:-",
+   "0:-, 1:-, 2:12, 3:13, 4:-, 5:5, 6:-, 7:-, 8:18, 9:-",
+   "0:-, 1:-, 2:12, 3:13, 4:2, 5:3, 6:23, 7:5, 8:18, 9:15",
+   "0:-, 1:-, 2:12,2, 3:13,3,23, 4:-, 5:5,15, 6:-, 7:-, 8:18, 9:-"
+  ],
+  "answer": 2,
+  "solution": "Insert in order, probing the next slot on collision: 12->2, 18->8, 13->3, 2->4, 3->5, 23->6, 5->7, 15->9. Slots 0 and 1 stay empty.",
+  "question_hi": "कुंजियाँ 12, 18, 13, 2, 3, 23, 5 और 15 को लंबाई 10 की खाली हैश तालिका में open addressing, हैश फलन h(k) = k mod 10 और linear probing से डाला जाता है। परिणामी हैश तालिका क्या है (slot: key, '-' = खाली)?",
+  "options_hi": [
+   "0:-, 1:-, 2:2, 3:23, 4:-, 5:15, 6:-, 7:-, 8:18, 9:-",
+   "0:-, 1:-, 2:12, 3:13, 4:-, 5:5, 6:-, 7:-, 8:18, 9:-",
+   "0:-, 1:-, 2:12, 3:13, 4:2, 5:3, 6:23, 7:5, 8:18, 9:15",
+   "0:-, 1:-, 2:12,2, 3:13,3,23, 4:-, 5:5,15, 6:-, 7:-, 8:18, 9:-"
+  ],
+  "solution_hi": "क्रम से डालें और टकराव पर अगला slot आज़माएँ: 12->2, 18->8, 13->3, 2->4, 3->5, 23->6, 5->7, 15->9। Slot 0 और 1 खाली रहते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2009,
+  "source": "GATE CS 2009 (examside listing Q39) — https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-2009/mvlh3szf — community-verified key (no official key published)",
+  "subject": "Discrete Mathematics",
+  "topic": "Propositional logic",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The binary operation (square) is defined as follows: P=T,Q=T gives T; P=T,Q=F gives T; P=F,Q=T gives F; P=F,Q=F gives T. Which one of the following is equivalent to P OR Q (P ∨ Q)?",
+  "options": [
+   "Q (square) P",
+   "P (square) (not Q)",
+   "(not P) (square) Q",
+   "P (square) Q"
+  ],
+  "answer": 1,
+  "solution": "P OR Q is false only when P=F and Q=F. For P (square) (not Q): (T,T) gives T (square) F = T; (T,F) gives T (square) T = T; (F,T) gives F (square) F = T; (F,F) gives F (square) T = F. The table is T,T,T,F, exactly P OR Q.",
+  "question_hi": "द्विआधारी संक्रिया (square) इस प्रकार परिभाषित है: P=T,Q=T पर T; P=T,Q=F पर T; P=F,Q=T पर F; P=F,Q=F पर T। निम्न में से कौन P OR Q (P ∨ Q) के समतुल्य है?",
+  "options_hi": [
+   "Q (square) P",
+   "P (square) (not Q)",
+   "(not P) (square) Q",
+   "P (square) Q"
+  ],
+  "solution_hi": "P OR Q केवल तब असत्य है जब P=F और Q=F हो। P (square) (not Q) के लिए: (T,T) पर T (square) F = T; (T,F) पर T (square) T = T; (F,T) पर F (square) F = T; (F,F) पर F (square) T = F। तालिका T,T,T,F है, जो ठीक P OR Q है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2009,
+  "source": "GATE CS 2009 Q19 — https://samagracs.com/gate-cse-2009-pyq/ — community-verified key (no official key published)",
+  "subject": "Programming",
+  "topic": "Module coupling",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The coupling between different modules of a software is categorized as follows: I. Content coupling, II. Common coupling, III. Control coupling, IV. Stamp coupling, V. Data coupling. Coupling between modules can be ranked in the order of strongest (least desirable) to weakest (most desirable) as follows:",
+  "options": [
+   "I-II-III-IV-V",
+   "V-IV-III-II-I",
+   "I-III-V-II-IV",
+   "IV-II-V-III-I"
+  ],
+  "answer": 0,
+  "solution": "From strongest to weakest: content (uses another module's internals), common (shared global data), control (a flag steers the callee), stamp (a whole structure is passed), data (only needed values are passed).",
+  "question_hi": "सॉफ़्टवेयर के विभिन्न मॉड्यूलों के बीच coupling इस प्रकार वर्गीकृत है: I. Content coupling, II. Common coupling, III. Control coupling, IV. Stamp coupling, V. Data coupling। Coupling को सबसे मज़बूत (सबसे कम वांछनीय) से सबसे कमज़ोर (सबसे वांछनीय) के क्रम में रखा जा सकता है:",
+  "options_hi": [
+   "I-II-III-IV-V",
+   "V-IV-III-II-I",
+   "I-III-V-II-IV",
+   "IV-II-V-III-I"
+  ],
+  "solution_hi": "सबसे मज़बूत से सबसे कमज़ोर तक: content (दूसरे मॉड्यूल के आंतरिक भाग का उपयोग), common (साझा global data), control (flag दूसरे का प्रवाह तय करता है), stamp (पूरी संरचना भेजी जाती है), data (केवल आवश्यक मान भेजे जाते हैं)।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2009,
+  "source": "GATE CS 2009 (examside listing Q56) — https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-2009/mvlh3szf — community-verified key (no official key published)",
+  "subject": "Theory of Computation",
+  "topic": "Language classes",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Let L = L1 intersection L2, where L1 = { a^m b^m c a^n b^n | m, n >= 0 } and L2 = { a^i b^j c^k | i, j, k >= 0 }. Then L is",
+  "options": [
+   "not recursive",
+   "regular",
+   "context-free but not regular",
+   "recursively enumerable but not context-free"
+  ],
+  "answer": 2,
+  "solution": "A string of L2 has all a's, then b's, then only c's, so a string of L1 in L2 must have nothing after the c, i.e. n = 0. Hence L = { a^m b^m c | m >= 0 }, which is context-free but not regular (the a/b counts must match).",
+  "question_hi": "मान लें L = L1 ∩ L2, जहाँ L1 = { a^m b^m c a^n b^n | m, n >= 0 } और L2 = { a^i b^j c^k | i, j, k >= 0 } है। तब L है",
+  "options_hi": [
+   "not recursive (पुनरावर्ती नहीं)",
+   "regular (नियमित)",
+   "context-free but not regular (संदर्भ-मुक्त परंतु नियमित नहीं)",
+   "recursively enumerable but not context-free"
+  ],
+  "solution_hi": "L2 की स्ट्रिंग में पहले सभी a, फिर b, फिर केवल c होते हैं, इसलिए L1 की जो स्ट्रिंग L2 में है उसमें c के बाद कुछ नहीं हो सकता, अर्थात n = 0। अतः L = { a^m b^m c | m >= 0 }, जो context-free है परंतु regular नहीं है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2009,
+  "source": "GATE CSE 2009 Question 20 — https://gateoverflow.in/1312/gate-cse-2009-question-20 — gateoverflow solved (no official key published)",
+  "subject": "Programming",
+  "topic": "HTML tables",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the HTML table definition given below:\n<table border=1>\n<tr> <td rowspan=2> ab </td> <td colspan=2> cd </td> </tr>\n<tr> <td> ef </td> <td rowspan=2> gh </td> </tr>\n<tr> <td colspan=2> ik </td> </tr>\n</table>\nThe number of rows in each column and the number of columns in each row are:",
+  "options": [
+   "(2, 2, 3) and (2, 3, 2)",
+   "(2, 2, 3) and (2, 2, 3)",
+   "(2, 3, 2) and (2, 3, 2)",
+   "(2, 3, 2) and (2, 2, 3)"
+  ],
+  "answer": 2,
+  "solution": "Counting cells column-wise gives 2, 3, 2 rows in the three columns; counting column-spans row-wise gives 2, 3, 2 columns in the three rows.",
+  "question_hi": "नीचे दी गई HTML table परिभाषा पर विचार करें:\n<table border=1>\n<tr> <td rowspan=2> ab </td> <td colspan=2> cd </td> </tr>\n<tr> <td> ef </td> <td rowspan=2> gh </td> </tr>\n<tr> <td colspan=2> ik </td> </tr>\n</table>\nप्रत्येक column में rows की संख्या और प्रत्येक row में columns की संख्या है:",
+  "options_hi": [
+   "(2, 2, 3) और (2, 3, 2)",
+   "(2, 2, 3) और (2, 2, 3)",
+   "(2, 3, 2) और (2, 3, 2)",
+   "(2, 3, 2) और (2, 2, 3)"
+  ],
+  "solution_hi": "Column-wise cells गिनने पर तीन columns में 2, 3, 2 rows मिलती हैं; row-wise column-spans गिनने पर तीन rows में 2, 3, 2 columns मिलते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2009,
+  "source": "GATE CS 2009 (examside listing Q50) — https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-2009/mvlh3szf — community-verified key (no official key published)",
+  "subject": "Operating Systems",
+  "topic": "Deadlock",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider a system with 4 types of resources R1 (3 units), R2 (2 units), R3 (3 units), R4 (2 units). A non-preemptive resource allocation policy is used. At any given instance, a request is not entertained if it cannot be completely satisfied. Three processes request resources as follows if executed independently. P1: t=0 requests 2 units of R2; t=1 requests 1 unit of R3; t=3 requests 2 units of R1; t=5 releases 1 unit of R2 and 1 unit of R1; t=7 releases 1 unit of R3; t=8 requests 2 units of R4; t=10 finishes. P2: t=0 requests 2 units of R3; t=2 requests 1 unit of R4; t=4 requests 1 unit of R1; t=6 releases 1 unit of R3; t=8 finishes. P3: t=0 requests 1 unit of R4; t=2 requests 2 units of R1; t=5 releases 2 units of R1; t=7 requests 1 unit of R2; t=8 requests 1 unit of R3; t=9 finishes. Which one of the following statements is TRUE if all three processes run concurrently starting at time t = 0?",
+  "options": [
+   "All processes will finish without any deadlock",
+   "Only P1 and P2 will be in deadlock",
+   "Only P1 and P3 will be in deadlock",
+   "All three processes will be in deadlock"
+  ],
+  "answer": 0,
+  "solution": "Simulating with free units (R1,R2,R3,R4) starting at (3,2,3,2): the only wait is P1 for 2 units of R1 during t=3 to 5, ended when P3 releases R1. No circular wait forms, so all processes finish.",
+  "question_hi": "4 प्रकार के resources R1 (3 इकाई), R2 (2 इकाई), R3 (3 इकाई), R4 (2 इकाई) वाले system पर विचार करें। Non-preemptive resource allocation नीति उपयोग होती है। किसी भी समय, यदि request पूरी तरह संतुष्ट नहीं हो सकती तो उसे स्वीकार नहीं किया जाता। तीन processes स्वतंत्र रूप से चलने पर इस प्रकार resources माँगते हैं। P1: t=0 पर R2 की 2 इकाई; t=1 पर R3 की 1; t=3 पर R1 की 2; t=5 पर R2 की 1 और R1 की 1 छोड़ता है; t=7 पर R3 की 1 छोड़ता है; t=8 पर R4 की 2; t=10 पर समाप्त। P2: t=0 पर R3 की 2; t=2 पर R4 की 1; t=4 पर R1 की 1; t=6 पर R3 की 1 छोड़ता है; t=8 पर समाप्त। P3: t=0 पर R4 की 1; t=2 पर R1 की 2; t=5 पर R1 की 2 छोड़ता है; t=7 पर R2 की 1; t=8 पर R3 की 1; t=9 पर समाप्त। यदि तीनों processes t = 0 से साथ-साथ चलें तो कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "सभी processes बिना deadlock के समाप्त होंगे",
+   "केवल P1 और P2 deadlock में होंगे",
+   "केवल P1 और P3 deadlock में होंगे",
+   "तीनों processes deadlock में होंगे"
+  ],
+  "solution_hi": "Free units (R1,R2,R3,R4) = (3,2,3,2) से अनुकरण करने पर एकमात्र प्रतीक्षा P1 की R1 की 2 इकाइयों के लिए t=3 से 5 तक है, जो P3 के R1 छोड़ने पर समाप्त होती है। कोई circular wait नहीं बनता, इसलिए सभी processes समाप्त होते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2009,
+  "source": "GATE CS 2009 (examside listing Q33) — https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-2009/mvlh3szf — community-verified key (no official key published)",
+  "subject": "Digital Circuits",
+  "topic": "Finite state machines",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Given the state table of an FSM with two states A and B, one input and one output. Rows (present A, present B, input) -> (next A, next B, output): (0,0,0)->(0,0,1); (0,1,0)->(1,0,0); (1,0,0)->(0,1,0); (1,1,0)->(1,0,0); (0,0,1)->(0,1,0); (0,1,1)->(0,0,1); (1,0,1)->(0,1,1); (1,1,1)->(0,0,1). If the initial state is A = 0, B = 0, what is the minimum length of an input string which will take the machine to the state A = 0, B = 1 with Output = 1?",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 0,
+  "solution": "Next state 01 with output 1 occurs only from state 10 on input 1. State 10 is reached from 01 on input 0, and 01 from the start 00 on input 1. So input 101, length 3, works and nothing shorter does.",
+  "question_hi": "दो states A और B, एक input और एक output वाले FSM की state table दी गई है। पंक्तियाँ (present A, present B, input) -> (next A, next B, output): (0,0,0)->(0,0,1); (0,1,0)->(1,0,0); (1,0,0)->(0,1,0); (1,1,0)->(1,0,0); (0,0,1)->(0,1,0); (0,1,1)->(0,0,1); (1,0,1)->(0,1,1); (1,1,1)->(0,0,1)। यदि प्रारंभिक state A = 0, B = 0 है, तो machine को Output = 1 के साथ state A = 0, B = 1 तक ले जाने वाली input string की न्यूनतम लंबाई क्या है?",
+  "options_hi": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "solution_hi": "Output 1 के साथ next state 01 केवल state 10 से input 1 पर मिलती है। State 10, 01 से input 0 पर मिलती है, और 01 प्रारंभ 00 से input 1 पर मिलती है। इसलिए input 101, लंबाई 3, काम करती है और इससे छोटी कोई नहीं।"
+ }
+]

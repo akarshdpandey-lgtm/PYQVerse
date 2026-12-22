@@ -1,0 +1,106 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 2022,
+  "source": "GATE EE 2022 QQ21 paper+official key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Electric Circuits",
+  "topic": "Unbalanced Star Load",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A three-phase star-connected unbalanced load is connected to balanced three-phase supply 100 sqrt3 V, phase sequence ABC. Star load has ZA=10 ohm and ZB=20 angle 60 ohm. Value of ZC in ohm for which voltage difference across load neutral and supply neutral is zero is",
+  "options": [
+   "20 angle -30",
+   "20 angle 30",
+   "20 angle -60",
+   "20 angle 60"
+  ],
+  "answer": 2,
+  "solution": "Zero neutral displacement needs YA VA+YB VB+YC VC=0. With VA=100 angle0, VB=100 angle-120: (1/10)(100)+(1/(20 angle60))(100 angle-120)=10+5 angle-180=5, so YC VC=-5, YC=0.05 angle60, ZC=20 angle-60 ohm.",
+  "question_hi": "त्रिकला स्टार-जुड़ा असंतुलित भार संतुलित त्रिकला आपूर्ति 100 sqrt3 V, कला अनुक्रम ABC से जुड़ा है। स्टार भार में ZA=10 ओम और ZB=20 कोण 60 ओम है। ZC का ओम में मान जिसके लिए भार उदासीन और आपूर्ति उदासीन के बीच वोल्टेज अंतर शून्य हो",
+  "options_hi": [
+   "20 कोण -30",
+   "20 कोण 30",
+   "20 कोण -60",
+   "20 कोण 60"
+  ],
+  "solution_hi": "शून्य उदासीन विस्थापन के लिए YA VA+YB VB+YC VC=0 चाहिए। इससे YC=0.05 कोण60, ZC=20 कोण-60 ओम मिलता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2022,
+  "source": "GATE EE 2022 QQ23 paper+official key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Electromagnetics",
+  "topic": "Ampere Law",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Long conducting cylinder radius b along z-axis has current density J=J0 r^2 a_z for r<b. Magnetic field intensity H inside conductor (r<b) is",
+  "options": [
+   "(J0 r^3/4) a_phi",
+   "(J0 r^3/3) a_phi",
+   "(J0 r^3/5) a_phi",
+   "J0 r^3 a_phi"
+  ],
+  "answer": 0,
+  "solution": "Ampere: H_phi 2pi r = integral0^r J0 r'^2 2pi r' dr' = 2pi J0 r^4/4, so H=J0 r^3/4 a_phi.",
+  "question_hi": "z-अक्ष के अनुदिश त्रिज्या b वाले लंबे चालक बेलन में r<b के लिए धारा घनत्व J=J0 r^2 a_z है। चालक के अंदर (r<b) चुंबकीय क्षेत्र तीव्रता H है",
+  "options_hi": [
+   "(J0 r^3/4) a_phi",
+   "(J0 r^3/3) a_phi",
+   "(J0 r^3/5) a_phi",
+   "J0 r^3 a_phi"
+  ],
+  "solution_hi": "ऐम्पियर: H_phi 2pi r = समाकल J0 r'^2 2pi r' dr' = 2pi J0 r^4/4, अतः H=J0 r^3/4 a_phi।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2022,
+  "source": "GATE EE 2022 QQ14 paper+official key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Systems",
+  "topic": "Geometric Mean Radius",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Geometric mean radius of a conductor having four equal strands, each of radius r, arranged at corners of a square with adjacent strands touching, is",
+  "options": [
+   "4r",
+   "1.414r",
+   "2r",
+   "1.723r"
+  ],
+  "answer": 3,
+  "solution": "GMR = [product of distances]^(1/16) with self GMR 0.7788r gives 1.723r for four-strand bundle.",
+  "question_hi": "चार समान लड़ियों वाले चालक, प्रत्येक त्रिज्या r, वर्ग के कोनों पर निकटवर्ती लड़ियाँ छूती हुई व्यवस्थित, का ज्यामितीय माध्य त्रिज्या है",
+  "options_hi": [
+   "4r",
+   "1.414r",
+   "2r",
+   "1.723r"
+  ],
+  "solution_hi": "स्व GMR 0.7788r सहित दूरियों के गुणनफल से चार-लड़ी बंडल के लिए 1.723r मिलता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2022,
+  "source": "GATE EE 2022 QQ44 paper+official key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Analog Circuits",
+  "topic": "Current Amplifier Gain",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Ideal op-amp has current source Iin into inverting node, feedback capacitor Cf between output and inverting node, non-inverting node grounded, and capacitor Cc from output to ground carrying Iout. Current gain Iout/Iin is",
+  "options": [
+   "Cf/Cc",
+   "-Cf/Cc",
+   "Cc/Cf",
+   "-Cc/Cf"
+  ],
+  "answer": 3,
+  "solution": "Virtual ground: Iin flows through Cf, Vout=-(1/(sCf))Iin; Iout=sCc Vout=-(Cc/Cf)Iin.",
+  "question_hi": "आदर्श op-amp में प्रतिलोम नोड में धारा स्रोत Iin, निर्गम और प्रतिलोम नोड के बीच पुनर्भरण संधारित्र Cf, अप्रतिलोम नोड भू-संपर्कित, और निर्गम से भू तक संधारित्र Cc जिसमें Iout है। धारा लाभ Iout/Iin है",
+  "options_hi": [
+   "Cf/Cc",
+   "-Cf/Cc",
+   "Cc/Cf",
+   "-Cc/Cf"
+  ],
+  "solution_hi": "आभासी भू: Iin, Cf से बहती है, Vout=-(1/(sCf))Iin; Iout=sCc Vout=-(Cc/Cf)Iin।"
+ }
+]

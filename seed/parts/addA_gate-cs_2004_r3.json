@@ -1,0 +1,730 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2004,
+  "source": "GATE CSE 2004 Q6 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2004/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Heap",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The elements 32, 15, 20, 30, 12, 25, 16, are inserted one by one in the given order into a max Heap. The resultant max Heap is",
+  "options": [
+   "32, 30, 25, 15, 12, 20, 16",
+   "32, 25, 30, 12, 15, 20, 16",
+   "32, 30, 25, 15, 12, 16, 20",
+   "32, 25, 30, 12, 15, 16, 20"
+  ],
+  "answer": 0,
+  "solution": "Inserting 32,15,20,30,12,25,16 into a max-heap gives level order 32,30,25,15,12,20,16.",
+  "question_hi": "Elements 32, 15, 20, 30, 12, 25, 16 दिए गए क्रम में एक-एक करके max Heap में डाले जाते हैं। परिणामी max Heap है",
+  "options_hi": [
+   "32, 30, 25, 15, 12, 20, 16",
+   "32, 25, 30, 12, 15, 20, 16",
+   "32, 30, 25, 15, 12, 16, 20",
+   "32, 25, 30, 12, 15, 16, 20"
+  ],
+  "solution_hi": "32,15,20,30,12,25,16 को max-heap में डालने पर level order 32,30,25,15,12,20,16 बनता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2004,
+  "source": "GATE CSE 2004 Q9 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2004/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "NP-Completeness",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The problems 3-SAT and 2-SAT are",
+  "options": [
+   "both in P",
+   "both NP-complete",
+   "NP-complete and in P respectively",
+   "undecidable and NP-complete respectively"
+  ],
+  "answer": 2,
+  "solution": "3-SAT is NP-complete whereas 2-SAT is solvable in polynomial time.",
+  "question_hi": "Problems 3-SAT और 2-SAT हैं",
+  "options_hi": [
+   "दोनों P में",
+   "दोनों NP-complete",
+   "क्रमशः NP-complete और P में",
+   "क्रमशः undecidable और NP-complete"
+  ],
+  "solution_hi": "3-SAT NP-complete है जबकि 2-SAT polynomial time में हल होता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2004,
+  "source": "GATE CSE 2004 Q13 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2004/en.pdf",
+  "subject": "Computer Networks",
+  "topic": "Network Layers",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Choose the best matching between Group 1 and Group 2 : Group –1 P. Data link layer Q. Network layer R. Transport layer Group – 2 1. Ensures reliable transport of data over a physical point-to-point link 2. Encodes/decodes data for physical transimission 3. Allows end-to-end communication between two processes 4. Routes data from one network node to the next",
+  "options": [
+   "P – 1, Q – 4, R - 3",
+   "P – 2, Q – 4, R - 1",
+   "P – 2, Q – 3, R - 1",
+   "P – 1, Q – 3, R - 2"
+  ],
+  "answer": 0,
+  "solution": "Data link ensures reliable point-to-point transport, network routes between nodes, transport gives end-to-end process communication.",
+  "question_hi": "Group-1 और Group-2 के बीच सर्वोत्तम matching चुनिए: Group-1 P. Data link layer Q. Network layer R. Transport layer; Group-2 1. Physical point-to-point link पर data का reliable transport सुनिश्चित करता है 2. Physical transmission के लिए data encode/decode करता है 3. दो processes के बीच end-to-end communication देता है 4. Data को एक network node से अगले तक route करता है",
+  "options_hi": [
+   "P – 1, Q – 4, R - 3",
+   "P – 2, Q – 4, R - 1",
+   "P – 2, Q – 3, R - 1",
+   "P – 1, Q – 3, R - 2"
+  ],
+  "solution_hi": "Data link reliable point-to-point transport सुनिश्चित करता है, network nodes के बीच route करता है, transport end-to-end process communication देता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2004,
+  "source": "GATE CSE 2004 Q14 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2004/en.pdf",
+  "subject": "Computer Networks",
+  "topic": "Ethernet Backoff",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A and B are the only two stations on an Ethernet. Each has a steady queue of frames to send. Both A and B attempt to transmit a frame, collide, and A wins the first backoff race. At the end of this successful transmission by A, both A and B attempt to transmit and collide. The probability that A wins the second backoff race is",
+  "options": [
+   "0.5",
+   "0.625",
+   "0.75",
+   "1.0"
+  ],
+  "answer": 1,
+  "solution": "A chooses from {0,1} and B, having collided twice, from {0,1,2,3}; P(A wins) = 0.625.",
+  "question_hi": "A और B Ethernet पर केवल दो stations हैं। दोनों के पास भेजने के लिए frames की steady queue है। दोनों frame transmit करने का प्रयास करते हैं, collide होते हैं, और A पहली backoff race जीतता है। A के इस सफल transmission के अंत में, दोनों फिर transmit का प्रयास करते हैं और collide होते हैं। A के दूसरी backoff race जीतने की प्रायिकता है",
+  "options_hi": [
+   "0.5",
+   "0.625",
+   "0.75",
+   "1.0"
+  ],
+  "solution_hi": "A {0,1} से और B, दो बार collide होकर, {0,1,2,3} से चुनता है; P(A जीतता है) = 0.625।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2004,
+  "source": "GATE CSE 2004 Q17 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2004/en.pdf",
+  "subject": "Computer Networks",
+  "topic": "IP Fragmentation",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider three IP networks A, B and C. Host HA in network A sends messages each containing 180 bytes of application data to a host HC in network C. The TCP layer prefixes a 20 byte header to the message. This passes through an intermediate network B. the maximum packet size, including 20 byte IP header, in each network is: A : 1000 bytes B : 100 bytes C : 1000 bytes The network A and B are connected through a 1 Mbps link, while B and C are connected by a 512 Kbps link (bps = bits per second). Assuming that the packets are correctly delivered, how many bytes, including headers, are delivered to the IP layer at the destination for one application message, in the best case? Consider only data packets.",
+  "options": [
+   "200",
+   "220",
+   "240",
+   "260"
+  ],
+  "answer": 3,
+  "solution": "200-byte IP packet is fragmented into 3 fragments over network B, adding 2 extra 20-byte IP headers: 260 bytes delivered to IP layer.",
+  "question_hi": "तीन IP networks A, B और C पर विचार कीजिए। Network A में host HA, network C में host HC को 180 bytes application data वाले messages भेजता है। TCP layer 20 byte header जोड़ता है। यह intermediate network B से गुजरता है। प्रत्येक network में अधिकतम packet size, 20 byte IP header सहित: A: 1000 bytes, B: 100 bytes, C: 1000 bytes। A और B 1 Mbps link से, B और C 512 Kbps link से जुड़े हैं। Packets सही deliver हों तो, एक application message के लिए destination पर IP layer को headers सहित कितने bytes deliver होते हैं, best case में? केवल data packets लें।",
+  "options_hi": [
+   "200",
+   "220",
+   "240",
+   "260"
+  ],
+  "solution_hi": "200-byte IP packet network B पर 3 fragments में बँटता है, 2 अतिरिक्त 20-byte IP headers जुड़ते हैं: IP layer को 260 bytes मिलते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2004,
+  "source": "GATE CSE 2004 Q18 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2004/en.pdf",
+  "subject": "Computer Networks",
+  "topic": "IP Fragmentation",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider three IP networks A, B and C. Host HA in networks A sends messages each containing 180 bytes of application data to a host HC in network C. The TCP layer prefixes a 20 byte header to the message. This passes through an intermediate network B. the maximum packet size, including 20 byte IP header, in each network is: A : 1000 bytes B : 100 bytes C : 1000 bytes The network A and B are connected through a 1 Mbps link, while B and C are connected by a 512 Kbps link (bps = bits per second). What is the rate at which application data is transferred to host HC? Ignore errors, acknowledgements, and other overheads.",
+  "options": [
+   "325.5 Kbps",
+   "354.5 Kbps",
+   "409.6 Kbps",
+   "512.0 Kbps"
+  ],
+  "answer": 1,
+  "solution": "Bottleneck link carries 260 bytes per 180 bytes of data at 512 Kbps, giving 512 x 180/260 = 354.5 Kbps.",
+  "question_hi": "तीन IP networks A, B और C पर विचार कीजिए। Network A में host HA, network C में host HC को 180 bytes application data वाले messages भेजता है। TCP layer 20 byte header जोड़ता है। यह intermediate network B से गुजरता है। अधिकतम packet size, 20 byte IP header सहित: A: 1000 bytes, B: 100 bytes, C: 1000 bytes। A-B link 1 Mbps, B-C link 512 Kbps है। Application data host HC तक किस दर से transfer होता है? Errors, acknowledgements और अन्य overheads छोड़ दें।",
+  "options_hi": [
+   "325.5 Kbps",
+   "354.5 Kbps",
+   "409.6 Kbps",
+   "512.0 Kbps"
+  ],
+  "solution_hi": "Bottleneck link 180 bytes data के लिए 260 bytes 512 Kbps पर ले जाता है, दर 512 x 180/260 = 354.5 Kbps।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2004,
+  "source": "GATE CSE 2004 Q33 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2004/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Stack",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A single array A[1..MAXSIZE] is used to implement two stacks. The two stacks grow from opposite ends of the array. Variables top1 and top2 (top1 < top2) point to the location of the topmost element in each of the stacks. If the space is to be used efficiently, the condition for \"stack full\" is",
+  "options": [
+   "(top 1 = MAXSIZE/2) AND (top 2 = MAXSIZE/2 + 1)",
+   "top 1 + top 2 = MAXSIZE",
+   "(top 1 = MAXSIZE/2) or (top 2 = MAXSIZE)",
+   "top 1 = top 2 - 1"
+  ],
+  "answer": 3,
+  "solution": "The two stacks are full exactly when their tops become adjacent: top1 = top2 - 1.",
+  "question_hi": "एक ही array A[1..MAXSIZE] दो stacks implement करने के लिए उपयोग होता है। दोनों stacks array के विपरीत सिरों से बढ़ते हैं। Variables top1 और top2 (top1 < top2) प्रत्येक stack के topmost element की location बताते हैं। Space का कुशल उपयोग हो तो 'stack full' की शर्त है",
+  "options_hi": [
+   "(top 1 = MAXSIZE/2) AND (top 2 = MAXSIZE/2 + 1)",
+   "top 1 + top 2 = MAXSIZE",
+   "(top 1 = MAXSIZE/2) or (top 2 = MAXSIZE)",
+   "top 1 = top 2 - 1"
+  ],
+  "solution_hi": "दोनों stacks तभी full होते हैं जब उनके tops adjacent हो जाएँ: top1 = top2 - 1।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2004,
+  "source": "GATE CSE 2004 Q34 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2004/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Matrix Multiplication",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Two matrices M1 and M2 are to be stored in arrays A and B respectively. Each array can be stored either in row-major or column-major order in contiguous memory locations. The time complexity of an algorithm to compute M1 M2 will be",
+  "options": [
+   "Best if A is in row-major and B is in column-major order",
+   "Best if both are in row-major order",
+   "Best if both are in column-major order",
+   "Independent of the storage scheme"
+  ],
+  "answer": 3,
+  "solution": "Matrix multiplication is Theta(n^3) regardless of row-major or column-major storage scheme.",
+  "question_hi": "दो matrices M1 और M2 क्रमशः arrays A और B में store किए जाने हैं। प्रत्येक array contiguous memory में row-major या column-major order में store हो सकता है। M1 M2 compute करने वाले algorithm की time complexity होगी",
+  "options_hi": [
+   "सर्वोत्तम यदि A row-major और B column-major हो",
+   "सर्वोत्तम यदि दोनों row-major हों",
+   "सर्वोत्तम यदि दोनों column-major हों",
+   "Storage scheme से स्वतंत्र"
+  ],
+  "solution_hi": "Matrix multiplication storage scheme row-major हो या column-major, Theta(n^3) ही रहता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2004,
+  "source": "GATE CSE 2004 Q36 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2004/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Expression Conversion",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Assume that the operators +, -, ×, are left associative and ^ is right associative. The order of precedence (from highest to lowest) is ^, ×, +, -. The postfix expression corresponding to the infix expression a + b×c-d^e^f is",
+  "options": [
+   "abc×+def^^-",
+   "abc×+de^f^-",
+   "ab+c×d-e^f^",
+   "- + a×bc^^def"
+  ],
+  "answer": 0,
+  "solution": "a + b x c - d^e^f with ^ right-associative gives postfix abc×+def^^-.",
+  "question_hi": "माना operators +, -, × left associative और ^ right associative हैं। Precedence का क्रम (उच्चतम से निम्नतम) ^, ×, +, - है। Infix expression a + b×c-d^e^f का postfix expression है",
+  "options_hi": [
+   "abc×+def^^-",
+   "abc×+de^f^-",
+   "ab+c×d-e^f^",
+   "- + a×bc^^def"
+  ],
+  "solution_hi": "a + b x c - d^e^f में ^ right-associative है, postfix abc×+def^^- बनता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2004,
+  "source": "GATE CSE 2004 Q39 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2004/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Queue",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A circularly linked list is used to represent a Queue. A single variable p is used to access the Queue. To which node should p point such that both the operations enQueue and deQueue can be performed in constant time?",
+  "options": [
+   "rear node",
+   "front node",
+   "not possible with a single pointer",
+   "node next to front"
+  ],
+  "answer": 0,
+  "solution": "Pointing p to the rear node gives O(1) enqueue at rear and dequeue via rear's next (front).",
+  "question_hi": "Circularly linked list Queue को दर्शाने के लिए उपयोग होती है। Queue को access करने के लिए एक ही variable p है। p किस node की ओर इशारा करे ताकि enQueue और deQueue दोनों constant time में हों?",
+  "options_hi": [
+   "Rear node",
+   "Front node",
+   "एक pointer से संभव नहीं",
+   "Front के अगले node"
+  ],
+  "solution_hi": "p को rear node पर रखने से rear पर O(1) enqueue और rear के next (front) से dequeue होता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2004,
+  "source": "GATE CSE 2004 Q42 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2004/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Binary Tree",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following C program segment struct CellNode{ struct CellNode *leftChild; int element; struct CellNode *rightChild; }; int DoSomething (struct CellNode *ptr) { int value = 0; if (ptr != NULL) { if (ptr -> leftChild != NULL) value = 1 + DoSomething (ptr -> leftChild); if (ptr -> rightChild != NULL) value = max(value,1 + DoSomething (ptr -> rightChild)); } return (value); } The value returned by the function DoSomething when a pointer to the root of a non-empty tree is passed as argument is",
+  "options": [
+   "The number of leaf nodes in the tree",
+   "The number of nodes in the tree",
+   "The number of internal nodes in the tree",
+   "The height of the tree"
+  ],
+  "answer": 3,
+  "solution": "DoSomething returns 1 plus the larger subtree value, i.e. the height of the tree.",
+  "question_hi": "C program segment पर विचार कीजिए: struct CellNode { struct CellNode *leftChild; int element; struct CellNode *rightChild; }; int DoSomething(struct CellNode *ptr) { int value = 0; if (ptr != NULL) { if (ptr->leftChild != NULL) value = 1 + DoSomething(ptr->leftChild); if (ptr->rightChild != NULL) value = max(value, 1 + DoSomething(ptr->rightChild)); } return(value); } Non-empty tree के root का pointer देने पर DoSomething द्वारा लौटाया गया मान है",
+  "options_hi": [
+   "Tree में leaf nodes की संख्या",
+   "Tree में nodes की संख्या",
+   "Tree में internal nodes की संख्या",
+   "Tree की height"
+  ],
+  "solution_hi": "DoSomething बड़े subtree के मान से 1 अधिक लौटाता है, अर्थात tree की height।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2004,
+  "source": "GATE CSE 2004 Q44 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2004/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Graph Traversal",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a depth-first traversal of a graph G with n vertices,k edges are marked as tree edges. The number of connected components in G is",
+  "options": [
+   "k",
+   "k + 1",
+   "n-k-1",
+   "n-k"
+  ],
+  "answer": 3,
+  "solution": "Each tree edge reduces component count by one: components = n - k.",
+  "question_hi": "n vertices वाले graph G के depth-first traversal में k edges tree edges के रूप में marked हैं। G के connected components की संख्या है",
+  "options_hi": [
+   "k",
+   "k + 1",
+   "n-k-1",
+   "n-k"
+  ],
+  "solution_hi": "प्रत्येक tree edge component count एक घटाती है: components = n - k।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2004,
+  "source": "GATE CSE 2004 Q47 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2004/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Linked List Sets",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Suppose each set is represented as a linked list with elements in arbitrary order. Which of the operations among union, intersection, membership, cardinality will be the slowest?",
+  "options": [
+   "union only",
+   "intersection, membership",
+   "membership, cardinality",
+   "union, intersection"
+  ],
+  "answer": 3,
+  "solution": "Union and intersection need comparing elements of both lists, O(n^2), slowest among the operations.",
+  "question_hi": "माना प्रत्येक set arbitrary order में elements वाली linked list से दर्शाया गया है। Union, intersection, membership, cardinality में से कौन-से operations सबसे धीमे होंगे?",
+  "options_hi": [
+   "केवल union",
+   "Intersection, membership",
+   "Membership, cardinality",
+   "Union, intersection"
+  ],
+  "solution_hi": "Union और intersection में दोनों lists के elements की तुलना करनी पड़ती है, O(n^2), सबसे धीमा।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2004,
+  "source": "GATE CSE 2004 Q52 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2004/en.pdf",
+  "subject": "DBMS",
+  "topic": "SQL Queries",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The employee information in a company is stored in the relation Employee (name, sex, salary, deptName) Consider the following SQL query Select deptName From Employee Where sex = ‘M’ Group by deptName Having avg(salary) > (Select avg (salary) From Employee); It returns the names of the department in which",
+  "options": [
+   "the average salary is more than the average salary in the company",
+   "the average salary of male employees is more than the average salary of all male employees in the company",
+   "the average salary of male employees is more than the average salary of employees in the same department.",
+   "the average salary of male employees is more than the average salary in the company"
+  ],
+  "answer": 3,
+  "solution": "The subquery is uncorrelated over all employees, so it compares male average per department with the company average.",
+  "question_hi": "Employee information relation Employee (name, sex, salary, deptName) में store है। SQL query: Select deptName From Employee Where sex = 'M' Group by deptName Having avg(salary) > (Select avg(salary) From Employee); यह उन departments के नाम लौटाती है जिनमें",
+  "options_hi": [
+   "Average salary company की average salary से अधिक है",
+   "Male employees की average salary company के सभी male employees की average salary से अधिक है",
+   "Male employees की average salary उसी department के employees की average salary से अधिक है",
+   "Male employees की average salary company की average salary से अधिक है"
+  ],
+  "solution_hi": "Subquery सभी employees पर uncorrelated है, इसलिए यह प्रति department male average की तुलना company average से करती है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2004,
+  "source": "GATE CSE 2004 Q54 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2004/en.pdf",
+  "subject": "DBMS",
+  "topic": "Referential Integrity",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider two tables in a relational database with columns and rows as follows: Table: Student Roll_no Name Dept_id 1 ABC 1 2 DEF 1 3 GHI 2 4 JKL 3 Table: Department Dept_id Dept_name 1 A 2 B 3 C Roll_no is the primary key of the Student table, Dept_id is the primary key of the Department table and Studetn.Dept_id is a foreign key from Department. Dept_id. What will happen if we try to execute the following two SQL statements? (i) update Student set Dept_id = Null where Roll_no =1 (ii) update Department set Dept_id = Null where Dept_id =1",
+  "options": [
+   "Both (i) and (ii) will fail",
+   "(i) will fail but (ii) will succeed",
+   "(i) will succeed but (ii) will fail",
+   "Both (i) and (ii) will succeed"
+  ],
+  "answer": 2,
+  "solution": "Student.Dept_id is a foreign key and may be NULL, but Department.Dept_id is a primary key and cannot be NULL.",
+  "question_hi": "Relational database की दो tables: Student (Roll_no, Name, Dept_id) पंक्तियाँ (1,ABC,1), (2,DEF,1), (3,GHI,2), (4,JKL,3); Department (Dept_id, Dept_name) पंक्तियाँ (1,A), (2,B), (3,C)। Roll_no Student की primary key, Dept_id Department की primary key और Student.Dept_id, Department.Dept_id से foreign key है। दो SQL statements चलाने पर क्या होगा? (i) update Student set Dept_id = Null where Roll_no = 1 (ii) update Department set Dept_id = Null where Dept_id = 1",
+  "options_hi": [
+   "दोनों (i) और (ii) fail होंगे",
+   "(i) fail होगा परंतु (ii) सफल होगा",
+   "(i) सफल होगा परंतु (ii) fail होगा",
+   "दोनों (i) और (ii) सफल होंगे"
+  ],
+  "solution_hi": "Student.Dept_id foreign key है और NULL हो सकता है, परंतु Department.Dept_id primary key है और NULL नहीं हो सकता।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2004,
+  "source": "GATE CSE 2004 Q57 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2004/en.pdf",
+  "subject": "DBMS",
+  "topic": "Locking",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which level of locking provides the highest degree of concurrency in a relational database?",
+  "options": [
+   "Page.",
+   "Table.",
+   "Row.",
+   "Page, table and row level locking allow the same degree of concurrency."
+  ],
+  "answer": 2,
+  "solution": "Row-level locking locks the smallest unit, allowing the highest concurrency.",
+  "question_hi": "Relational database में locking का कौन-सा level सबसे अधिक concurrency देता है?",
+  "options_hi": [
+   "Page",
+   "Table",
+   "Row",
+   "Page, table और row level locking समान concurrency देते हैं"
+  ],
+  "solution_hi": "Row-level locking सबसे छोटी unit lock करता है, सबसे अधिक concurrency देता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2004,
+  "source": "GATE CSE 2004 Q60 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2004/en.pdf",
+  "subject": "DBMS",
+  "topic": "B-Tree Index",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider a table T in a relational database with a key field K. A B-tree of order p is used as an access structure on K, where p denotes the maximum number of tree pointers in a B-tree index node. Assume that K is 10 bytes long; disk block size is 512 bytes; each data pointer PD is 8 bytes long and each block pointer PB is 5 bytes long. In order for each B-tree node to fit in a single disk block, the maximum value of p is",
+  "options": [
+   "20",
+   "22",
+   "23",
+   "32"
+  ],
+  "answer": 2,
+  "solution": "Node fits: p block pointers, (p-1) keys and data pointers within 512 bytes gives maximum p = 23.",
+  "question_hi": "Table T में key field K है। K पर access structure के रूप में order p का B-tree उपयोग होता है, जहाँ p B-tree index node में tree pointers की अधिकतम संख्या है। K 10 bytes लंबा है; disk block size 512 bytes; प्रत्येक data pointer PD 8 bytes और block pointer PB 5 bytes है। प्रत्येक B-tree node एक disk block में समाए, इसके लिए p का अधिकतम मान है",
+  "options_hi": [
+   "20",
+   "22",
+   "23",
+   "32"
+  ],
+  "solution_hi": "Node में p block pointers, (p-1) keys और data pointers 512 bytes में समाते हैं, अधिकतम p = 23।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2004,
+  "source": "GATE CSE 2004 Q76 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2004/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An examination paper has 150 multiple-choice questions of one mark each, with each question having four choices. Each incorrect answer fetches-0.25 mark. Suppose 1000 students choose all their answers randomly with uniform probability. The sum total of the expected marks obtained all these students is",
+  "options": [
+   "0",
+   "2550",
+   "7525",
+   "9375"
+  ],
+  "answer": 3,
+  "solution": "Expected marks per student = 150 x (0.25 - 0.75 x 0.25) = 9.375; for 1000 students, 9375.",
+  "question_hi": "Examination paper में एक-एक mark के 150 multiple-choice questions हैं, प्रत्येक के चार choices हैं। प्रत्येक गलत उत्तर पर -0.25 mark मिलता है। माना 1000 students सभी उत्तर uniform probability से randomly चुनते हैं। इन सभी students के अपेक्षित अंकों का कुल योग है",
+  "options_hi": [
+   "0",
+   "2550",
+   "7525",
+   "9375"
+  ],
+  "solution_hi": "प्रति student अपेक्षित अंक = 150 x (0.25 - 0.75 x 0.25) = 9.375; 1000 students के लिए 9375।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2004,
+  "source": "GATE CSE 2004 Q79 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2004/en.pdf",
+  "subject": "Discrete Mathematics",
+  "topic": "Lattice",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The inclusion of which of the following sets into S = { {1, 2}, {1, 2, 3}, {1, 3, 5}, {1, 2, 4}, {1, 2, 3, 4, 5} } Is necessary and sufficient to make S a complete lattice under the partial order defined by set containment?",
+  "options": [
+   "{1}",
+   "{1}, {2, 3}",
+   "{1}, {1, 3}",
+   "{1}, {1, 3}, {1, 2, 3, 4}, {1, 2, 3, 5}"
+  ],
+  "answer": 0,
+  "solution": "Adding {1} gives a unique least element and meets/joins for all pairs, making S a complete lattice.",
+  "question_hi": "S = {{1,2}, {1,2,3}, {1,3,5}, {1,2,4}, {1,2,3,4,5}} में निम्न में से किसे शामिल करना आवश्यक और पर्याप्त है ताकि S set containment के partial order में complete lattice बने?",
+  "options_hi": [
+   "{1}",
+   "{1}, {2, 3}",
+   "{1}, {1, 3}",
+   "{1}, {1, 3}, {1, 2, 3, 4}, {1, 2, 3, 5}"
+  ],
+  "solution_hi": "{1} जोड़ने से unique least element और सभी जोड़ों के meets/joins मिलते हैं, S complete lattice बनता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2004,
+  "source": "GATE CSE 2004 Q99 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2004/en.pdf",
+  "subject": "Operating Systems",
+  "topic": "Threads",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements with respect to user-level threads and kernel-supported threads. i) Context switch is faster with kernel- supported threads ii) For user-level threads, a system call can block the entire process iii) Kernel-supported threads can be scheduled independently iv) Use-level threads are transparent to the kernel Which of the above statements are true?",
+  "options": [
+   "(ii), (iii) & (iv) only",
+   "(ii) & (iii) only",
+   "(i) & (iii) only",
+   "(i) & (ii) only"
+  ],
+  "answer": 0,
+  "solution": "User threads are transparent to the kernel, a blocking system call blocks the whole process, and kernel threads schedule independently.",
+  "question_hi": "User-level threads और kernel-supported threads के संबंध में कथन: i) Kernel-supported threads से context switch तेज़ होता है ii) User-level threads के लिए system call पूरे process को block कर सकता है iii) Kernel-supported threads स्वतंत्र रूप से schedule हो सकते हैं iv) User-level threads kernel के लिए transparent हैं। इनमें से कौन-से सत्य हैं?",
+  "options_hi": [
+   "(ii), (iii) & (iv) only",
+   "(ii) & (iii) only",
+   "(i) & (iii) only",
+   "(i) & (ii) only"
+  ],
+  "solution_hi": "User threads kernel के लिए transparent हैं, blocking system call पूरे process को block करता है, और kernel threads स्वतंत्र रूप से schedule होते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2004,
+  "source": "GATE CSE 2004 Q101 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2004/en.pdf (answer self-verified, no official key in source)",
+  "subject": "Compiler Design",
+  "topic": "Linking",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider a program that consists of two source modules and contained in two different files. If contains a reference to a function defined in , the reference will be resolved at.",
+  "options": [
+   "Edit-time",
+   "Compile-time",
+   "Link-time",
+   "Load-time"
+  ],
+  "answer": 2,
+  "solution": "References between separately compiled modules are resolved by the linker at link-time.",
+  "question_hi": "Program में दो source modules दो अलग files में हैं। यदि एक में दूसरे में defined function का reference है, तो reference resolve होगा",
+  "options_hi": [
+   "Edit-time पर",
+   "Compile-time पर",
+   "Link-time पर",
+   "Load-time पर"
+  ],
+  "solution_hi": "अलग-अलग compile हुए modules के बीच references linker द्वारा link-time पर resolve होते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2004,
+  "source": "GATE CSE 2004 Q103 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2004/en.pdf (answer self-verified, no official key in source)",
+  "subject": "Operating Systems",
+  "topic": "Virtual Memory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The minimum number of page frames that must be allocated to a running process in a virtual memory environment is determined by.",
+  "options": [
+   "the instruction set architecture",
+   "page size",
+   "physical memory size",
+   "number of processes in memory"
+  ],
+  "answer": 0,
+  "solution": "The minimum frames a process needs is set by the instruction set architecture (longest instruction / addressing).",
+  "question_hi": "Virtual memory environment में running process को allocate किए जाने वाले page frames की न्यूनतम संख्या किससे तय होती है?",
+  "options_hi": [
+   "Instruction set architecture",
+   "Page size",
+   "Physical memory size",
+   "Memory में processes की संख्या"
+  ],
+  "solution_hi": "Process को आवश्यक न्यूनतम frames instruction set architecture से तय होते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2004,
+  "source": "GATE CSE 2004 Q108 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2004/en.pdf (answer self-verified, no official key in source)",
+  "subject": "Programming",
+  "topic": "Structured Programming",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The goal of structured programming is to",
+  "options": [
+   "have well indented programs",
+   "be able to infer the flow of control from the compiled code",
+   "be able to infer the flow of control from the program text",
+   "avoid the use of GOTO statements"
+  ],
+  "answer": 2,
+  "solution": "Structured programming aims at making control flow inferable from the program text.",
+  "question_hi": "Structured programming का लक्ष्य है",
+  "options_hi": [
+   "अच्छे indented programs होना",
+   "Compiled code से flow of control समझ सकना",
+   "Program text से flow of control समझ सकना",
+   "GOTO statements के उपयोग से बचना"
+  ],
+  "solution_hi": "Structured programming का लक्ष्य control flow को program text से समझने योग्य बनाना है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2004,
+  "source": "GATE CSE 2004 Q110 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2004/en.pdf (answer self-verified, no official key in source)",
+  "subject": "Programming",
+  "topic": "C Programming",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following C function: int f(int n) { static int i = 1; if(n>=5) return n; n = n+i; i++; return f(n); } The value returned by f(1) is",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "answer": 2,
+  "solution": "f(1): n becomes 2, then 4, then 7 with static i incrementing; returns 7.",
+  "question_hi": "C function: int f(int n) { static int i = 1; if (n >= 5) return n; n = n + i; i++; return f(n); } f(1) द्वारा लौटाया गया मान है",
+  "options_hi": [
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "solution_hi": "f(1): static i बढ़ने के साथ n पहले 2, फिर 4, फिर 7 होता है; 7 लौटता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2004,
+  "source": "GATE CSE 2004 Q111 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2004/en.pdf (answer self-verified, no official key in source)",
+  "subject": "Programming",
+  "topic": "C Programming",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the following C program main ( ) { int x, y, m, n; scanf(\"%d %d\", &x, &y); /* Assume x > 0 and y > 0 */ m=x; n=y; while(m!=n) { if(m>n) m=m-n; else n=n-m; } printf(\"%d\", n); } The program computes",
+  "options": [
+   "x ÷ y using repeated subtraction",
+   "x mod y using repeated subtraction",
+   "the greatest common divisor of x and y",
+   "the least common multiple of x and y"
+  ],
+  "answer": 2,
+  "solution": "Repeated subtraction loop computes the greatest common divisor of x and y.",
+  "question_hi": "C program: main() { int x, y, m, n; scanf(\"%d %d\", &x, &y); /* माना x > 0 और y > 0 */ m = x; n = y; while (m != n) { if (m > n) m = m - n; else n = n - m; } printf(\"%d\", n); } Program compute करता है",
+  "options_hi": [
+   "Repeated subtraction से x ÷ y",
+   "Repeated subtraction से x mod y",
+   "x और y का greatest common divisor",
+   "x और y का least common multiple"
+  ],
+  "solution_hi": "Repeated subtraction loop x और y का greatest common divisor compute करता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2004,
+  "source": "GATE CSE 2004 Q112 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2004/en.pdf (answer self-verified, no official key in source)",
+  "subject": "Programming",
+  "topic": "Parameter Passing",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the following C function: void swap (int a, int b) { int temp; temp = a; a = b; b = temp; } In order to exchange the values of two variables x and y.",
+  "options": [
+   "call swap (x, y)",
+   "call swap (&x, &y)",
+   "swap (x, y) cannot be used as it does return any value",
+   "swap (x, y) cannot be used as the parameters are passed by value"
+  ],
+  "answer": 3,
+  "solution": "swap takes parameters by value, so it cannot exchange x and y.",
+  "question_hi": "C function: void swap(int a, int b) { int temp; temp = a; a = b; b = temp; } दो variables x और y के मान exchange करने के लिए",
+  "options_hi": [
+   "swap(x, y) call करें",
+   "swap(&x, &y) call करें",
+   "swap(x, y) उपयोग नहीं हो सकता क्योंकि यह कोई मान return नहीं करता",
+   "swap(x, y) उपयोग नहीं हो सकता क्योंकि parameters by value pass होते हैं"
+  ],
+  "solution_hi": "swap parameters by value लेता है, इसलिए x और y को exchange नहीं कर सकता।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2004,
+  "source": "GATE CSE 2004 Q113 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2004/en.pdf (answer self-verified, no official key in source)",
+  "subject": "Programming",
+  "topic": "C Programming",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following C program segment: char p[20]; char *s = \"string\"; int length = strlen(s); for(i=0; i < length; i++) p[i] = s[length-i]; printf(\"%s\",p); The output of the program is",
+  "options": [
+   "gnirts",
+   "string",
+   "gnirt",
+   "no output is printed"
+  ],
+  "answer": 3,
+  "solution": "p[0] = s[6] = '\\0', so p is an empty string and nothing is printed.",
+  "question_hi": "C program segment: char p[20]; char *s = \"string\"; int length = strlen(s); for (i = 0; i < length; i++) p[i] = s[length - i]; printf(\"%s\", p); Program का output है",
+  "options_hi": [
+   "gnirts",
+   "string",
+   "gnirt",
+   "कोई output print नहीं होता"
+  ],
+  "solution_hi": "p[0] = s[6] = '\\0', इसलिए p empty string है और कुछ print नहीं होता।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2004,
+  "source": "GATE CSE 2004 Q114 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2004/en.pdf (answer self-verified, no official key in source)",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Loop Invariant",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following program fragment for reversing the digits in a given integer to obtain a new integer. Let n = D1D2…Dm int n, rev; rev = 0; while (n > 0) { rev = rev*10 + n%10; n = n/10; } The loop invariant condition at the end of the ith iteration is:",
+  "options": [
+   "n = D1D2….Dm-i and rev = DmDm-1…Dm-i+1",
+   "n = Dm-i+1…Dm-1Dm or rev = Dm-1….D2D1",
+   "n != rev",
+   "n = D1D2….Dm or rev = DmDm-1…D2D1"
+  ],
+  "answer": 0,
+  "solution": "After i iterations, n holds the first m-i digits and rev holds the reversed last i digits.",
+  "question_hi": "दिए गए integer के अंकों को उलटने का program fragment: माना n = D1D2…Dm; int n, rev; rev = 0; while (n > 0) { rev = rev*10 + n%10; n = n/10; } i-th iteration के अंत में loop invariant शर्त है:",
+  "options_hi": [
+   "n = D1D2….Dm-i and rev = DmDm-1…Dm-i+1",
+   "n = Dm-i+1…Dm-1Dm or rev = Dm-1….D2D1",
+   "n != rev",
+   "n = D1D2….Dm or rev = DmDm-1…D2D1"
+  ],
+  "solution_hi": "i iterations के बाद n में पहले m-i अंक और rev में अंतिम i अंकों का उल्टा क्रम होता है।"
+ }
+]

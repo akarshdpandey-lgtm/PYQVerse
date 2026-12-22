@@ -1,0 +1,210 @@
+[
+  {
+    "exam": "GATE-EE",
+    "year": 2000,
+    "source": "GATE EE 2000 Q1.7; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-2000.pdf",
+    "subject": "Electrical Machines",
+    "topic": "Induction motor",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "A three-phase, 4-pole squirrel-cage induction motor has 36 stator slots and 28 rotor slots. The number of phases in the rotor is:",
+    "options": [
+      "3",
+      "9",
+      "7",
+      "8"
+    ],
+    "answer": 2,
+    "solution": "Number of rotor phases = rotor slots / number of poles = 28/4 = 7.",
+    "question_hi": "त्रि-कला, 4-ध्रुव स्क्विरल-केज प्रेरण मोटर में 36 स्टेटर खाँचे और 28 रोटर खाँचे हैं। रोटर में कलाओं की संख्या है:",
+    "options_hi": [
+      "3",
+      "9",
+      "7",
+      "8"
+    ],
+    "solution_hi": "रोटर कलाओं की संख्या = रोटर खाँचे / ध्रुवों की संख्या = 28/4 = 7।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 2000,
+    "source": "GATE EE 2000 Q1.25; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-2000.pdf",
+    "subject": "Signals and Systems",
+    "topic": "Transfer function",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "A linear time-invariant system initially at rest, when subjected to a unit-step input, gives a response y(t) = t e^(-t). The transfer function of the system is:",
+    "options": [
+      "1/(s+1)^2",
+      "s/(s+1)",
+      "s/(s+1)^2",
+      "1/s(s+1)^2"
+    ],
+    "answer": 2,
+    "solution": "Y(s) = 1/(s+1)^2 and step input transform is 1/s, so H(s) = Y(s)/(1/s) = s/(s+1)^2.",
+    "question_hi": "प्रारंभ में विरामावस्था में रैखिक समय-अपरिवर्ती तंत्र इकाई-चरण निवेश पर अनुक्रिया y(t) = t e^(-t) देता है। तंत्र का स्थानांतरण फलन है:",
+    "options_hi": [
+      "1/(s+1)^2",
+      "s/(s+1)",
+      "s/(s+1)^2",
+      "1/s(s+1)^2"
+    ],
+    "solution_hi": "Y(s) = 1/(s+1)^2 और चरण निवेश का रूपांतरण 1/s है, अतः H(s) = Y(s)/(1/s) = s/(s+1)^2।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 2000,
+    "source": "GATE EE 2000 Q2.13; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-2000.pdf",
+    "subject": "Power Systems",
+    "topic": "Power transfer",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "A transmission line has equal voltages at the two ends, maintained constant by two sources. A third source is to be provided to maintain the same constant voltage at either the midpoint of the line or at 75% of the distance from the sending end. The maximum power transfer capabilities in the three cases (original : midpoint source : 75% source) are in the ratio:",
+    "options": [
+      "1 : 2 : 2",
+      "1 : 2 : 1/0.75",
+      "1 : 1.5 : 1.25",
+      "1 : 2 : 4"
+    ],
+    "answer": 1,
+    "solution": "Maximum power varies inversely with the longest section reactance. Midpoint support halves it (ratio 2); support at 75% leaves a 75% section (ratio 1/0.75).",
+    "question_hi": "पारेषण लाइन के दोनों सिरों पर दो स्रोतों द्वारा नियत समान वोल्टेज हैं। तीसरा स्रोत लाइन के मध्यबिंदु पर अथवा प्रेषण सिरे से 75% दूरी पर वही नियत वोल्टेज रखने हेतु दिया जाना है। तीनों स्थितियों (मूल : मध्यबिंदु स्रोत : 75% स्रोत) में अधिकतम शक्ति स्थानांतरण क्षमताओं का अनुपात है:",
+    "options_hi": [
+      "1 : 2 : 2",
+      "1 : 2 : 1/0.75",
+      "1 : 1.5 : 1.25",
+      "1 : 2 : 4"
+    ],
+    "solution_hi": "अधिकतम शक्ति सबसे लंबे खंड के प्रतिघात के व्युत्क्रमानुपाती होती है। मध्यबिंदु समर्थन उसे आधा करता है (अनुपात 2); 75% पर समर्थन 75% खंड छोड़ता है (अनुपात 1/0.75)।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 2000,
+    "source": "GATE EE 2000 Q2.14; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-2000.pdf",
+    "subject": "Power Systems",
+    "topic": "Protective relaying",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "The plug setting of a negative-sequence relay is 0.2 A. The current transformer ratio is 5:1. The minimum value of line-to-line fault current for the operation of the relay is:",
+    "options": [
+      "0.2 A",
+      "1.0 A",
+      "1.732 A",
+      "3.464 A"
+    ],
+    "answer": 2,
+    "solution": "Primary negative-sequence pickup = 0.2 x 5 = 1 A. For a line-to-line fault I2 = If/sqrt(3), so If = sqrt(3) x 1 = 1.732 A.",
+    "question_hi": "ऋणात्मक-अनुक्रम रिले की प्लग सेटिंग 0.2 A है। धारा ट्रांसफॉर्मर अनुपात 5:1 है। रिले के प्रचालन हेतु लाइन-से-लाइन दोष धारा का न्यूनतम मान है:",
+    "options_hi": [
+      "0.2 A",
+      "1.0 A",
+      "1.732 A",
+      "3.464 A"
+    ],
+    "solution_hi": "प्राथमिक ऋणात्मक-अनुक्रम पिकअप = 0.2 x 5 = 1 A। लाइन-से-लाइन दोष हेतु I2 = If/sqrt(3), अतः If = sqrt(3) x 1 = 1.732 A।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 2000,
+    "source": "GATE EE 2000 Q2.20; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-2000.pdf",
+    "subject": "Electrical Machines",
+    "topic": "Slip energy recovery",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "A three-phase wound-rotor induction motor is to be operated with slip energy recovery in the constant torque mode, when it delivers an output power P0 at slip s. Theoretically, the maximum power that is available for recovery at the rotor terminals is equal to:",
+    "options": [
+      "s P0",
+      "(1-s) P0",
+      "P0/(1-s)",
+      "s P0/(1-s)"
+    ],
+    "answer": 3,
+    "solution": "Air-gap power Pg = P0/(1-s). Rotor slip power available for recovery is s Pg = s P0/(1-s).",
+    "question_hi": "त्रि-कला कुंडलित-रोटर प्रेरण मोटर को नियत बलाघूर्ण विधा में स्लिप ऊर्जा पुनर्प्राप्ति सहित चलाना है, जब वह स्लिप s पर निर्गत शक्ति P0 देती है। सैद्धांतिक रूप से रोटर टर्मिनलों पर पुनर्प्राप्ति हेतु उपलब्ध अधिकतम शक्ति बराबर है:",
+    "options_hi": [
+      "s P0",
+      "(1-s) P0",
+      "P0/(1-s)",
+      "s P0/(1-s)"
+    ],
+    "solution_hi": "वायु-अंतराल शक्ति Pg = P0/(1-s)। पुनर्प्राप्ति हेतु उपलब्ध रोटर स्लिप शक्ति s Pg = s P0/(1-s) है।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 2000,
+    "source": "GATE EE 2000 Q2.1; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-2000.pdf",
+    "subject": "Electric Circuits",
+    "topic": "Two-port parameters",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "A two-port device is defined by the equations i1 = 2v1 + v2 and i2 = v1 + v2. Its impedance parameters (z11, z12, z21, z22) are given by:",
+    "options": [
+      "(2, 1, 1, 1)",
+      "(1, -1, -1, 2)",
+      "(1, 1, 1, 2)",
+      "(2, -1, -1, 1)"
+    ],
+    "answer": 1,
+    "solution": "The admittance matrix is [[2,1],[1,1]]; its inverse, the impedance matrix, is [[1,-1],[-1,2]].",
+    "question_hi": "द्वि-पोर्ट युक्ति समीकरणों i1 = 2v1 + v2 और i2 = v1 + v2 द्वारा परिभाषित है। इसके प्रतिबाधा प्राचल (z11, z12, z21, z22) हैं:",
+    "options_hi": [
+      "(2, 1, 1, 1)",
+      "(1, -1, -1, 2)",
+      "(1, 1, 1, 2)",
+      "(2, -1, -1, 1)"
+    ],
+    "solution_hi": "प्रवेश्यता आव्यूह [[2,1],[1,1]] है; इसका व्युत्क्रम, प्रतिबाधा आव्यूह, [[1,-1],[-1,2]] है।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 2000,
+    "source": "GATE EE 2000 Q2.15; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-2000.pdf",
+    "subject": "Power Systems",
+    "topic": "Economic dispatch",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "The incremental cost characteristics of two generators delivering 200 MW are dF1/dP1 = 2.0 + 0.01 P1 and dF2/dP2 = 1.6 + 0.02 P2. For economic operation, the generations P1 and P2 should be:",
+    "options": [
+      "P1 = P2 = 100 MW",
+      "P1 = 80 MW, P2 = 120 MW",
+      "P1 = 200 MW, P2 = 0 MW",
+      "P1 = 120 MW, P2 = 80 MW"
+    ],
+    "answer": 3,
+    "solution": "Economic operation needs equal incremental costs: 2.0+0.01P1 = 1.6+0.02P2 with P1+P2=200, giving P1=120 MW and P2=80 MW.",
+    "question_hi": "200 MW देने वाले दो जनित्रों के वृद्धिशील लागत अभिलक्षण dF1/dP1 = 2.0 + 0.01 P1 और dF2/dP2 = 1.6 + 0.02 P2 हैं। आर्थिक प्रचालन हेतु जनन P1 और P2 होने चाहिए:",
+    "options_hi": [
+      "P1 = P2 = 100 MW",
+      "P1 = 80 MW, P2 = 120 MW",
+      "P1 = 200 MW, P2 = 0 MW",
+      "P1 = 120 MW, P2 = 80 MW"
+    ],
+    "solution_hi": "आर्थिक प्रचालन हेतु वृद्धिशील लागतें समान चाहिए: 2.0+0.01P1 = 1.6+0.02P2 तथा P1+P2=200, जिससे P1=120 MW और P2=80 MW।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 2000,
+    "source": "GATE EE 2000 Q1.16; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-2000.pdf",
+    "subject": "Power Systems",
+    "topic": "HVDC transmission",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "Considerations: (i) no distance limitation related to steady-state stability, (ii) no reactive power requirement from the system at the two terminals, (iii) no substantial effect on fault level of the two systems at the terminals in spite of the interconnection, (iv) no corona problems. The considerations which constitute advantages of HVDC transmission are:",
+    "options": [
+      "all of the above",
+      "(i) and (iii)",
+      "(iii) and (iv)",
+      "(ii) and (iv)"
+    ],
+    "answer": 1,
+    "solution": "HVDC has no steady-state stability distance limit and does not raise fault levels, so (i) and (iii) are advantages. Converters do need reactive power and corona still occurs.",
+    "question_hi": "विचार: (i) स्थायी-अवस्था स्थायित्व संबंधी दूरी सीमा नहीं, (ii) दोनों टर्मिनलों पर तंत्र से प्रतिघाती शक्ति आवश्यकता नहीं, (iii) अंतःसंबंध के बावजूद टर्मिनलों पर दोनों तंत्रों के दोष स्तर पर विशेष प्रभाव नहीं, (iv) कोरोना समस्या नहीं। HVDC पारेषण के लाभ दर्शाने वाले विचार हैं:",
+    "options_hi": [
+      "उपरोक्त सभी",
+      "(i) और (iii)",
+      "(iii) और (iv)",
+      "(ii) और (iv)"
+    ],
+    "solution_hi": "HVDC में स्थायी-अवस्था स्थायित्व दूरी सीमा नहीं होती और दोष स्तर नहीं बढ़ता, अतः (i) और (iii) लाभ हैं। परिवर्तकों को प्रतिघाती शक्ति चाहिए और कोरोना भी होता है।"
+  }
+]

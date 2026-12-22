@@ -1,0 +1,236 @@
+[
+  {
+    "exam": "GATE-EE",
+    "year": 1998,
+    "source": "GATE EE 1998 Q2.4; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-1998.pdf",
+    "subject": "Electric Circuits",
+    "topic": "Resistance",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "A wire of resistance R is uniformly stretched to n times its original length. Its new resistance is:",
+    "options": [
+      "R/n",
+      "nR",
+      "n^2 R",
+      "R/n^2"
+    ],
+    "answer": 2,
+    "solution": "Stretching to n times the length reduces cross-sectional area to 1/n (volume constant). Resistance = rho L/A therefore rises by n x n = n^2.",
+    "question_hi": "प्रतिरोध R वाले तार को उसकी मूल लंबाई के n गुना तक एकसमान खींचा जाता है। उसका नया प्रतिरोध है:",
+    "options_hi": [
+      "R/n",
+      "nR",
+      "n^2 R",
+      "R/n^2"
+    ],
+    "solution_hi": "लंबाई n गुना करने से अनुप्रस्थ क्षेत्रफल 1/n हो जाता है (आयतन नियत)। अतः प्रतिरोध = rho L/A, n x n = n^2 गुना बढ़ जाता है।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 1998,
+    "source": "GATE EE 1998 Q2.7; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-1998.pdf",
+    "subject": "Electrical Machines",
+    "topic": "Alternator winding",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "The armature of a single-phase alternator is completely wound with T single-turn coils distributed uniformly. The induced voltage in each turn is 2 V (rms). The emf of the whole winding is:",
+    "options": [
+      "2T volt",
+      "0 volt",
+      "sqrt(2) T volt",
+      "1.273T volt"
+    ],
+    "answer": 3,
+    "solution": "Turns spread uniformly over 180 electrical degrees have distribution factor 2/pi. Whole-winding emf = (2/pi) x T x 2 = 1.273T volt.",
+    "question_hi": "एकल-कला अल्टरनेटर का आर्मेचर T एकल-फेरा कुंडलियों से पूर्णतः एकसमान वितरित रूप में लिपटा है। प्रत्येक फेरे में प्रेरित वोल्टेज 2 V (rms) है। संपूर्ण कुंडली का emf है:",
+    "options_hi": [
+      "2T volt",
+      "0 volt",
+      "sqrt(2) T volt",
+      "1.273T volt"
+    ],
+    "solution_hi": "180 विद्युत अंशों में एकसमान फैले फेरों का वितरण गुणांक 2/pi होता है। संपूर्ण कुंडली emf = (2/pi) x T x 2 = 1.273T volt।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 1998,
+    "source": "GATE EE 1998 Q2.10; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-1998.pdf",
+    "subject": "Power Systems",
+    "topic": "Inertia constant",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "A power station consists of two synchronous generators A and B of ratings 250 MVA and 500 MVA with inertia constants 1.6 p.u. and 1.0 p.u. respectively on their own base MVA ratings. The equivalent p.u. inertia constant for the system on 100 MVA common base is:",
+    "options": [
+      "2.6",
+      "9.0",
+      "4.0",
+      "1.6"
+    ],
+    "answer": 1,
+    "solution": "Equivalent H on 100 MVA base = (250 x 1.6 + 500 x 1.0)/100 = 900/100 = 9.0 p.u.",
+    "question_hi": "एक शक्ति केंद्र में 250 MVA और 500 MVA निर्धारित दो तुल्यकालिक जनित्र A और B हैं, जिनके अपने आधार MVA पर जड़त्व नियतांक क्रमशः 1.6 p.u. और 1.0 p.u. हैं। 100 MVA उभयनिष्ठ आधार पर तंत्र का तुल्य p.u. जड़त्व नियतांक है:",
+    "options_hi": [
+      "2.6",
+      "9.0",
+      "4.0",
+      "1.6"
+    ],
+    "solution_hi": "100 MVA आधार पर तुल्य H = (250 x 1.6 + 500 x 1.0)/100 = 900/100 = 9.0 p.u.।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 1998,
+    "source": "GATE EE 1998 Q2.12; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-1998.pdf",
+    "subject": "Signals and Systems",
+    "topic": "Laplace transform",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "The Laplace transform of (t^2 - 2t) u(t-1) is:",
+    "options": [
+      "e^(-s)(2/s^3 - 2/s^2)",
+      "2/s^3 - 2/s^2",
+      "e^(-s)(2/s^3 - 1/s)",
+      "e^(-s)(1/s^3 - 1/s)"
+    ],
+    "answer": 2,
+    "solution": "Put tau = t-1: t^2-2t = tau^2-1. Transform of (tau^2-1)u(tau) is 2/s^3 - 1/s, and the delay of 1 multiplies by e^(-s).",
+    "question_hi": "(t^2 - 2t) u(t-1) का लाप्लास रूपांतरण है:",
+    "options_hi": [
+      "e^(-s)(2/s^3 - 2/s^2)",
+      "2/s^3 - 2/s^2",
+      "e^(-s)(2/s^3 - 1/s)",
+      "e^(-s)(1/s^3 - 1/s)"
+    ],
+    "solution_hi": "tau = t-1 रखने पर t^2-2t = tau^2-1। (tau^2-1)u(tau) का रूपांतरण 2/s^3 - 1/s है और 1 के विलंब से e^(-s) गुणा होता है।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 1998,
+    "source": "GATE EE 1998 Q2.14; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-1998.pdf",
+    "subject": "Control Systems",
+    "topic": "Routh-Hurwitz",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "The number of roots of the equation 2s^4 + s^3 + 3s^2 + 5s + 7 = 0 that lie in the right half of the s-plane is:",
+    "options": [
+      "zero",
+      "one",
+      "two",
+      "three"
+    ],
+    "answer": 2,
+    "solution": "The Routh array first column is 2, 1, -7, 6, 7 with signs +, +, -, +, +. There are two sign changes, hence two right-half-plane roots.",
+    "question_hi": "समीकरण 2s^4 + s^3 + 3s^2 + 5s + 7 = 0 के उन मूलों की संख्या, जो s-समतल के दाहिने अर्ध में हैं:",
+    "options_hi": [
+      "शून्य",
+      "एक",
+      "दो",
+      "तीन"
+    ],
+    "solution_hi": "राउथ सारणी का प्रथम स्तंभ 2, 1, -7, 6, 7 है, चिह्न +, +, -, +, +। दो चिह्न परिवर्तन हैं, अतः दाहिने अर्ध-समतल में दो मूल हैं।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 1998,
+    "source": "GATE EE 1998 Q2.15; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-1998.pdf",
+    "subject": "Engineering Mathematics",
+    "topic": "Matrix inverse",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "The inverse of the matrix A = [[5,0,2],[0,3,0],[2,0,1]] is:",
+    "options": [
+      "[[1,0,-2],[0,1/3,0],[-2,0,5]]",
+      "[[1,0,2],[0,1/3,0],[2,0,5]]",
+      "[[5,0,-2],[0,3,0],[-2,0,1]]",
+      "[[1/5,0,1/2],[0,1/3,0],[1/2,0,1]]"
+    ],
+    "answer": 0,
+    "solution": "The middle row/column separates with 1/3. The remaining 2x2 block [[5,2],[2,1]] has determinant 1 and inverse [[1,-2],[-2,5]], giving the matrix in option (a).",
+    "question_hi": "आव्यूह A = [[5,0,2],[0,3,0],[2,0,1]] का व्युत्क्रम है:",
+    "options_hi": [
+      "[[1,0,-2],[0,1/3,0],[-2,0,5]]",
+      "[[1,0,2],[0,1/3,0],[2,0,5]]",
+      "[[5,0,-2],[0,3,0],[-2,0,1]]",
+      "[[1/5,0,1/2],[0,1/3,0],[1/2,0,1]]"
+    ],
+    "solution_hi": "मध्य पंक्ति/स्तंभ 1/3 के साथ अलग होता है। शेष 2x2 खंड [[5,2],[2,1]] का सारणिक 1 और व्युत्क्रम [[1,-2],[-2,5]] है, जिससे विकल्प (a) का आव्यूह मिलता है।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 1998,
+    "source": "GATE EE 1998 Q2.16; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-1998.pdf",
+    "subject": "Engineering Mathematics",
+    "topic": "Numerical integration",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "The value of the integral of (1/x) dx from x=1 to x=2, computed using Simpson's rule with a step size of h = 0.25, is:",
+    "options": [
+      "0.69430",
+      "0.69385",
+      "0.69325",
+      "0.69415"
+    ],
+    "answer": 2,
+    "solution": "Simpson's rule: (0.25/3)[1 + 0.5 + 4(0.8 + 0.5714) + 2(0.6667)] = 0.69325.",
+    "question_hi": "x=1 से x=2 तक (1/x) dx के समाकल का मान, h = 0.25 चरण आकार से सिम्पसन नियम द्वारा परिकलित, है:",
+    "options_hi": [
+      "0.69430",
+      "0.69385",
+      "0.69325",
+      "0.69415"
+    ],
+    "solution_hi": "सिम्पसन नियम: (0.25/3)[1 + 0.5 + 4(0.8 + 0.5714) + 2(0.6667)] = 0.69325।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 1998,
+    "source": "GATE EE 1998 Q2.19; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-1998.pdf",
+    "subject": "Power Electronics",
+    "topic": "Controlled rectifier",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "When the firing angle of a single-phase, fully controlled rectifier feeding constant current into a load is 30 degrees, the displacement power factor of the rectifier is:",
+    "options": [
+      "0.5",
+      "1.0",
+      "1/sqrt(2)",
+      "sqrt(3)/2"
+    ],
+    "answer": 3,
+    "solution": "With constant DC current the fundamental supply current is displaced by the firing angle, so displacement power factor = cos(30 degrees) = sqrt(3)/2.",
+    "question_hi": "जब भार में नियत धारा देने वाले एकल-कला पूर्ण-नियंत्रित दिष्टकारी का फायरिंग कोण 30 अंश है, तो दिष्टकारी का विस्थापन शक्ति गुणांक है:",
+    "options_hi": [
+      "0.5",
+      "1.0",
+      "1/sqrt(2)",
+      "sqrt(3)/2"
+    ],
+    "solution_hi": "नियत DC धारा पर आपूर्ति धारा का मूल घटक फायरिंग कोण से विस्थापित होता है, अतः विस्थापन शक्ति गुणांक = cos(30 अंश) = sqrt(3)/2।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 1998,
+    "source": "GATE EE 1998 Q2.20; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-1998.pdf",
+    "subject": "Power Electronics",
+    "topic": "Controlled converter",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "A three-phase, fully controlled converter is feeding power into a load at a constant current of 150 A. The rms current through each thyristor of the converter is:",
+    "options": [
+      "150 A",
+      "75 A",
+      "50 A",
+      "150/sqrt(3) A"
+    ],
+    "answer": 3,
+    "solution": "Each thyristor conducts for 120 degrees per cycle carrying 150 A, so its rms current is 150 x sqrt(120/360) = 150/sqrt(3) A.",
+    "question_hi": "त्रि-कला पूर्ण-नियंत्रित परिवर्तक भार को 150 A नियत धारा पर शक्ति दे रहा है। परिवर्तक के प्रत्येक थायरिस्टर से rms धारा है:",
+    "options_hi": [
+      "150 A",
+      "75 A",
+      "50 A",
+      "150/sqrt(3) A"
+    ],
+    "solution_hi": "प्रत्येक थायरिस्टर प्रति चक्र 120 अंश तक 150 A वहन करता है, अतः rms धारा = 150 x sqrt(120/360) = 150/sqrt(3) A।"
+  }
+]

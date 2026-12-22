@@ -1,0 +1,470 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 2 Q8 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-2/en.pdf",
+  "subject": "Communications",
+  "topic": "FSK - Bit Error Probability",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Coherent orthogonal binary FSK modulation is used to transmit two equiprobable symbol waveforms s1(t) = α cos 2πf1t and s2(t) = α cos 2πf2t, where α = 4 mV. Assume an AWGN channel with two-sided noise power spectral density N0/2 = 0.5 × 10⁻¹² W/Hz. Using an optimal receiver and the relation Q(v) = (1/√(2π)) ∫(v to ∞) e^(-u²/2) du, the bit error probability for a data rate of 500 kbps is",
+  "options": [
+   "Q(2)",
+   "Q(2√2)",
+   "Q(4)",
+   "Q(4√2)"
+  ],
+  "answer": 2,
+  "solution": "Eb = (α²/2)Tb = (16×10⁻⁶/2)(2×10⁻⁶) = 16×10⁻¹² J and N0 = 10⁻¹², so coherent orthogonal FSK BER = Q(√(Eb/N0)) = Q(4).",
+  "question_hi": "दो समान-प्रायिकता प्रतीक तरंगरूपों s1(t) = α cos 2πf1t और s2(t) = α cos 2πf2t को भेजने के लिए सुसंगत लंबकोणीय द्विआधारी FSK मॉडुलन का उपयोग होता है, जहाँ α = 4 mV है। द्विपक्षीय शोर शक्ति वर्णक्रमीय घनत्व N0/2 = 0.5 × 10⁻¹² W/Hz वाला AWGN चैनल मानें। इष्टतम अभिग्राही और संबंध Q(v) = (1/√(2π)) ∫(v से ∞) e^(-u²/2) du का उपयोग करके, 500 kbps डेटा दर के लिए बिट त्रुटि प्रायिकता है",
+  "options_hi": [
+   "Q(2)",
+   "Q(2√2)",
+   "Q(4)",
+   "Q(4√2)"
+  ],
+  "solution_hi": "Eb = (α²/2)Tb = (16×10⁻⁶/2)(2×10⁻⁶) = 16×10⁻¹² J और N0 = 10⁻¹², अतः सुसंगत लंबकोणीय FSK BER = Q(√(Eb/N0)) = Q(4)।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 2 Q14 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-2/en.pdf",
+  "subject": "Control Systems",
+  "topic": "State Space - Solution of State Equation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "An unforced linear time invariant (LTI) system is represented by [dx1/dt, dx2/dt]ᵀ = [[-1, 0], [0, -2]] [x1, x2]ᵀ. If the initial conditions are x1(0) = 1 and x2(0) = -1, the solution of the state equation is",
+  "options": [
+   "x1(t) = -1, x2(t) = 2",
+   "x1(t) = -e^(-t), x2(t) = 2e^(-t)",
+   "x1(t) = e^(-t), x2(t) = -e^(-2t)",
+   "x1(t) = -e^(-t), x2(t) = -2e^(-t)"
+  ],
+  "answer": 2,
+  "solution": "The decoupled equations give x1(t) = x1(0)e^(-t) = e^(-t) and x2(t) = x2(0)e^(-2t) = -e^(-2t).",
+  "question_hi": "एक अबलित रैखिक समय-अपरिवर्ती (LTI) तंत्र [dx1/dt, dx2/dt]ᵀ = [[-1, 0], [0, -2]] [x1, x2]ᵀ द्वारा दर्शाया गया है। यदि प्रारंभिक शर्तें x1(0) = 1 और x2(0) = -1 हैं, तो अवस्था समीकरण का हल है",
+  "options_hi": [
+   "x1(t) = -1, x2(t) = 2",
+   "x1(t) = -e^(-t), x2(t) = 2e^(-t)",
+   "x1(t) = e^(-t), x2(t) = -e^(-2t)",
+   "x1(t) = -e^(-t), x2(t) = -2e^(-t)"
+  ],
+  "solution_hi": "वियुग्मित समीकरणों से x1(t) = x1(0)e^(-t) = e^(-t) और x2(t) = x2(0)e^(-2t) = -e^(-2t) मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 2 Q17 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-2/en.pdf",
+  "subject": "Digital Circuits",
+  "topic": "Prime Implicants - Maximum Number",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For an n-variable Boolean function, the maximum number of prime implicants is",
+  "options": [
+   "2(n-1)",
+   "n/2",
+   "2ⁿ",
+   "2^(n-1)"
+  ],
+  "answer": 3,
+  "solution": "The maximum occurs for functions like XOR/parity type, giving 2^(n-1) prime implicants.",
+  "question_hi": "n-चर Boolean फलन के लिए प्राइम इम्प्लिकेंटों की अधिकतम संख्या है",
+  "options_hi": [
+   "2(n-1)",
+   "n/2",
+   "2ⁿ",
+   "2^(n-1)"
+  ],
+  "solution_hi": "अधिकतम संख्या XOR/पैरिटी प्रकार के फलनों में होती है, जिससे 2^(n-1) प्राइम इम्प्लिकेंट मिलते हैं।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 2 Q18 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-2/en.pdf",
+  "subject": "Digital Circuits",
+  "topic": "Half Subtractor",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In a half-subtractor circuit with X and Y as inputs, the Borrow (M) and Difference (N = X - Y) are given by",
+  "options": [
+   "M = X⊕Y, N = XY",
+   "M = XY, N = X⊕Y",
+   "M = X̄Y, N = X⊕Y",
+   "M = XȲ, N = X⊕Y (complemented)"
+  ],
+  "answer": 2,
+  "solution": "Difference is X⊕Y and borrow is 1 only when X=0, Y=1, i.e. M = X̄Y.",
+  "question_hi": "X और Y इनपुट वाले अर्ध-व्यवकलक परिपथ में, उधार (M) और अंतर (N = X - Y) दिए जाते हैं",
+  "options_hi": [
+   "M = X⊕Y, N = XY",
+   "M = XY, N = X⊕Y",
+   "M = X̄Y, N = X⊕Y",
+   "M = XȲ, N = X⊕Y का पूरक"
+  ],
+  "solution_hi": "अंतर X⊕Y है और उधार केवल तब 1 होता है जब X=0, Y=1, अर्थात M = X̄Y।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 2 Q22 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-2/en.pdf",
+  "subject": "Electromagnetics",
+  "topic": "TEM Wave - Field Pattern",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following field patterns represents a TEM wave traveling in the positive x direction?",
+  "options": [
+   "E = +8ŷ, H = -4ẑ",
+   "E = -2ŷ, H = -3ẑ",
+   "E = +2ẑ, H = +2ŷ",
+   "E = -3ŷ, H = +4ẑ"
+  ],
+  "answer": 1,
+  "solution": "Propagation direction is E×H; (-ŷ)×(-ẑ) = +x̂, so option B travels in +x direction.",
+  "question_hi": "निम्नलिखित में से कौन-सा क्षेत्र प्रतिरूप धनात्मक x दिशा में चलती TEM तरंग को दर्शाता है?",
+  "options_hi": [
+   "E = +8ŷ, H = -4ẑ",
+   "E = -2ŷ, H = -3ẑ",
+   "E = +2ẑ, H = +2ŷ",
+   "E = -3ŷ, H = +4ẑ"
+  ],
+  "solution_hi": "संचरण दिशा E×H होती है; (-ŷ)×(-ẑ) = +x̂, अतः विकल्प B +x दिशा में चलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 2 Q32 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-2/en.pdf",
+  "subject": "Electronic Devices",
+  "topic": "Equilibrium Carrier Concentration",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A silicon bar is doped with donor impurities N_D = 2.25 × 10¹⁵ atoms/cm³. Given the intrinsic carrier concentration of silicon at T = 300 K is n_i = 1.5 × 10¹⁰ cm⁻³. Assuming complete impurity ionization, the equilibrium electron and hole concentrations are",
+  "options": [
+   "n0 = 1.5 × 10¹⁶ cm⁻³, p0 = 1.5 × 10⁵ cm⁻³",
+   "n0 = 1.5 × 10¹⁰ cm⁻³, p0 = 1.5 × 10¹⁵ cm⁻³",
+   "n0 = 2.25 × 10¹⁵ cm⁻³, p0 = 1.5 × 10¹⁰ cm⁻³",
+   "n0 = 2.25 × 10¹⁵ cm⁻³, p0 = 1 × 10⁵ cm⁻³"
+  ],
+  "answer": 3,
+  "solution": "n0 ≈ N_D = 2.25 × 10¹⁵ cm⁻³ and p0 = n_i²/n0 = (2.25×10²⁰)/(2.25×10¹⁵) = 1 × 10⁵ cm⁻³.",
+  "question_hi": "सिलिकॉन छड़ में दाता अशुद्धियाँ N_D = 2.25 × 10¹⁵ परमाणु/cm³ हैं। T = 300 K पर सिलिकॉन की आंतरिक वाहक सांद्रता n_i = 1.5 × 10¹⁰ cm⁻³ दी है। पूर्ण अशुद्धि आयनन मानते हुए, साम्य इलेक्ट्रॉन और होल सांद्रताएँ हैं",
+  "options_hi": [
+   "n0 = 1.5 × 10¹⁶ cm⁻³, p0 = 1.5 × 10⁵ cm⁻³",
+   "n0 = 1.5 × 10¹⁰ cm⁻³, p0 = 1.5 × 10¹⁵ cm⁻³",
+   "n0 = 2.25 × 10¹⁵ cm⁻³, p0 = 1.5 × 10¹⁰ cm⁻³",
+   "n0 = 2.25 × 10¹⁵ cm⁻³, p0 = 1 × 10⁵ cm⁻³"
+  ],
+  "solution_hi": "n0 ≈ N_D = 2.25 × 10¹⁵ cm⁻³ और p0 = n_i²/n0 = 1 × 10⁵ cm⁻³।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 2 Q33 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-2/en.pdf",
+  "subject": "Electronic Devices",
+  "topic": "PN Junction - Depletion Width and Maximum Field",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "When a silicon diode having a doping concentration of N_A = 9 × 10¹⁶ cm⁻³ on p-side and N_D = 1 × 10¹⁶ cm⁻³ on n-side is reverse biased, the total depletion width is found to be 3 μm. Given that the permittivity of silicon is 1.04 × 10⁻¹² F/cm, the depletion width on the p-side and the maximum electric field in the depletion region, respectively, are",
+  "options": [
+   "2.7 μm and 2.3 × 10⁵ V/cm",
+   "0.3 μm and 4.15 × 10⁵ V/cm",
+   "0.3 μm and 0.42 × 10⁵ V/cm",
+   "2.1 μm and 0.42 × 10⁵ V/cm"
+  ],
+  "answer": 1,
+  "solution": "x_p = W·N_D/(N_A+N_D) = 3 × 1/10 = 0.3 μm; E_max = qN_A x_p/ε ≈ (1.6×10⁻¹⁹ × 9×10¹⁶ × 0.3×10⁻⁴)/(1.04×10⁻¹²) ≈ 4.15 × 10⁵ V/cm.",
+  "question_hi": "जब p-पक्ष पर N_A = 9 × 10¹⁶ cm⁻³ और n-पक्ष पर N_D = 1 × 10¹⁶ cm⁻³ डोपिंग सांद्रता वाला सिलिकॉन डायोड पश्च बायसित होता है, तो कुल अवक्षय चौड़ाई 3 μm पाई जाती है। सिलिकॉन की विद्युतशीलता 1.04 × 10⁻¹² F/cm दी है, तो p-पक्ष पर अवक्षय चौड़ाई और अवक्षय क्षेत्र में अधिकतम विद्युत क्षेत्र क्रमशः हैं",
+  "options_hi": [
+   "2.7 μm और 2.3 × 10⁵ V/cm",
+   "0.3 μm और 4.15 × 10⁵ V/cm",
+   "0.3 μm और 0.42 × 10⁵ V/cm",
+   "2.1 μm और 0.42 × 10⁵ V/cm"
+  ],
+  "solution_hi": "x_p = W·N_D/(N_A+N_D) = 3 × 1/10 = 0.3 μm; E_max = qN_A x_p/ε ≈ 4.15 × 10⁵ V/cm।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 2 Q37 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-2/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Maxima and Minima of Function",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "For 0 ≤ t < ∞, the maximum value of the function f(t) = e^(-t) - 2e^(-2t) occurs at",
+  "options": [
+   "t = log_e 4",
+   "t = log_e 2",
+   "t = 0",
+   "t = log_e 8"
+  ],
+  "answer": 0,
+  "solution": "f'(t) = -e^(-t) + 4e^(-2t) = 0 gives e^t = 4, i.e. t = log_e 4, which is the maximum.",
+  "question_hi": "0 ≤ t < ∞ के लिए, फलन f(t) = e^(-t) - 2e^(-2t) का अधिकतम मान होता है",
+  "options_hi": [
+   "t = log_e 4 पर",
+   "t = log_e 2 पर",
+   "t = 0 पर",
+   "t = log_e 8 पर"
+  ],
+  "solution_hi": "f'(t) = -e^(-t) + 4e^(-2t) = 0 से e^t = 4, अर्थात t = log_e 4 मिलता है, जो अधिकतम है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 2 Q38 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-2/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Limits",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The value of lim (x→∞) (1 + 1/x)^x is",
+  "options": [
+   "ln 2",
+   "1.0",
+   "e",
+   "∞"
+  ],
+  "answer": 2,
+  "solution": "This is the standard limit defining e.",
+  "question_hi": "lim (x→∞) (1 + 1/x)^x का मान है",
+  "options_hi": [
+   "ln 2",
+   "1.0",
+   "e",
+   "∞"
+  ],
+  "solution_hi": "यह e को परिभाषित करने वाली मानक सीमा है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 2 Q41 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-2/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Differential Equation - Equal Roots",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If the characteristic equation of the differential equation d²y/dx² + 2α dy/dx + y = 0 has two equal roots, then the values of α are",
+  "options": [
+   "±1",
+   "0, 0",
+   "±j",
+   "±1/2"
+  ],
+  "answer": 0,
+  "solution": "Characteristic equation m² + 2αm + 1 = 0 has equal roots when discriminant 4α² - 4 = 0, i.e. α = ±1.",
+  "question_hi": "यदि अवकल समीकरण d²y/dx² + 2α dy/dx + y = 0 के अभिलाक्षणिक समीकरण के दो समान मूल हैं, तो α के मान हैं",
+  "options_hi": [
+   "±1",
+   "0, 0",
+   "±j",
+   "±1/2"
+  ],
+  "solution_hi": "अभिलाक्षणिक समीकरण m² + 2αm + 1 = 0 के समान मूल तब होते हैं जब विविक्तकर 4α² - 4 = 0, अर्थात α = ±1।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 2 Q42 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-2/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Analytic Function - Cauchy Riemann",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The real part of an analytic function f(z) where z = x + jy is given by e^(-y) cos(x). The imaginary part of f(z) is",
+  "options": [
+   "e^y cos(x)",
+   "e^(-y) sin(x)",
+   "-e^y sin(x)",
+   "-e^(-y) sin(x)"
+  ],
+  "answer": 1,
+  "solution": "f(z) = e^(jz) = e^(-y)(cos x + j sin x), so imaginary part is e^(-y) sin(x) (up to constant).",
+  "question_hi": "विश्लेषिक फलन f(z), जहाँ z = x + jy है, का वास्तविक भाग e^(-y) cos(x) दिया है। f(z) का काल्पनिक भाग है",
+  "options_hi": [
+   "e^y cos(x)",
+   "e^(-y) sin(x)",
+   "-e^y sin(x)",
+   "-e^(-y) sin(x)"
+  ],
+  "solution_hi": "f(z) = e^(jz) = e^(-y)(cos x + j sin x), अतः काल्पनिक भाग e^(-y) sin(x) है (नियतांक तक)।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 2 Q52 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-2/en.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Z-Transform - Zeros of Even Sequence",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let x[n] = x[-n]. Let X(z) be the z-transform of x[n]. If 0.5 + j0.25 is a zero of X(z), which one of the following must also be a zero of X(z)?",
+  "options": [
+   "0.5 - j0.25",
+   "1/(0.5 + j0.25)",
+   "1/(0.5 - j0.25)",
+   "2 + j4"
+  ],
+  "answer": 1,
+  "solution": "For even x[n], X(z) = X(1/z), so zeros occur in reciprocal pairs: 1/(0.5 + j0.25) must also be a zero.",
+  "question_hi": "मान लें x[n] = x[-n]। X(z), x[n] का z-रूपांतरण है। यदि 0.5 + j0.25, X(z) का शून्यक है, तो निम्नलिखित में से कौन-सा X(z) का शून्यक भी अवश्य होगा?",
+  "options_hi": [
+   "0.5 - j0.25",
+   "1/(0.5 + j0.25)",
+   "1/(0.5 - j0.25)",
+   "2 + j4"
+  ],
+  "solution_hi": "सम x[n] के लिए X(z) = X(1/z), अतः शून्यक व्युत्क्रम युग्मों में आते हैं: 1/(0.5 + j0.25) भी शून्यक होगा।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 2 Q53 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-2/en.pdf",
+  "subject": "Signals and Systems",
+  "topic": "LTI System - Impulse Response Sum",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The input-output relationship of a causal stable LTI system is given as y[n] = α y[n-1] + β x[n]. If the impulse response h[n] of this system satisfies the condition Σ(n=0 to ∞) h[n] = 2, the relationship between α and β is",
+  "options": [
+   "α = 1 - β/2",
+   "α = 1 + β/2",
+   "α = 2β",
+   "α = -2β"
+  ],
+  "answer": 0,
+  "solution": "h[n] = β αⁿ u[n], sum = β/(1-α) = 2, so α = 1 - β/2.",
+  "question_hi": "कारणात्मक स्थिर LTI तंत्र का इनपुट-आउटपुट संबंध y[n] = α y[n-1] + β x[n] दिया है। यदि इस तंत्र की आवेग प्रतिक्रिया h[n] शर्त Σ(n=0 से ∞) h[n] = 2 संतुष्ट करती है, तो α और β के बीच संबंध है",
+  "options_hi": [
+   "α = 1 - β/2",
+   "α = 1 + β/2",
+   "α = 2β",
+   "α = -2β"
+  ],
+  "solution_hi": "h[n] = β αⁿ u[n], योग = β/(1-α) = 2, अतः α = 1 - β/2।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 2 Q56 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-2/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "English Grammar",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Choose the most appropriate word from the options given below to complete the following sentence. Communication and interpersonal skills are __________ important in their own ways.",
+  "options": [
+   "each",
+   "both",
+   "all",
+   "either"
+  ],
+  "answer": 1,
+  "solution": "Two skills are referred to, so 'both' is correct.",
+  "question_hi": "निम्नलिखित वाक्य को पूरा करने के लिए नीचे दिए विकल्पों में से सबसे उपयुक्त शब्द चुनें। Communication and interpersonal skills are __________ important in their own ways.",
+  "options_hi": [
+   "each",
+   "both",
+   "all",
+   "either"
+  ],
+  "solution_hi": "दो कौशलों का उल्लेख है, अतः 'both' सही है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 2 Q57 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-2/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "English Grammar - Conditional",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the options given below best completes the following sentence? She will feel much better if she __________.",
+  "options": [
+   "will get some rest",
+   "gets some rest",
+   "will be getting some rest",
+   "is getting some rest"
+  ],
+  "answer": 1,
+  "solution": "First conditional uses present simple in the if-clause: 'if she gets some rest'.",
+  "question_hi": "नीचे दिए विकल्पों में से कौन-सा निम्नलिखित वाक्य को सर्वोत्तम रूप से पूरा करता है? She will feel much better if she __________.",
+  "options_hi": [
+   "will get some rest",
+   "gets some rest",
+   "will be getting some rest",
+   "is getting some rest"
+  ],
+  "solution_hi": "प्रथम सशर्त वाक्य में if-उपवाक्य में present simple आता है: 'if she gets some rest'।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 2 Q58 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-2/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "English Vocabulary - Homophones",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Choose the most appropriate pair of words from the options given below to complete the following sentence. She could not ____ the thought of ________ the election to her bitter rival.",
+  "options": [
+   "bear, loosing",
+   "bare, loosing",
+   "bear, losing",
+   "bare, losing"
+  ],
+  "answer": 2,
+  "solution": "'Bear' means tolerate and 'losing' is the correct spelling for the opposite of winning.",
+  "question_hi": "निम्नलिखित वाक्य को पूरा करने के लिए नीचे दिए विकल्पों में से शब्दों का सबसे उपयुक्त युग्म चुनें। She could not ____ the thought of ________ the election to her bitter rival.",
+  "options_hi": [
+   "bear, loosing",
+   "bare, loosing",
+   "bear, losing",
+   "bare, losing"
+  ],
+  "solution_hi": "'Bear' का अर्थ सहन करना है और जीतने के विपरीत के लिए सही वर्तनी 'losing' है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 2 Q60 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-2/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Probability - Biased Die",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A regular die has six sides with numbers 1 to 6 marked on its sides. If a very large number of throws show the following frequencies of occurrence: 1 → 0.167; 2 → 0.167; 3 → 0.152; 4 → 0.166; 5 → 0.168; 6 → 0.180. We call this die",
+  "options": [
+   "irregular",
+   "biased",
+   "Gaussian",
+   "insufficient"
+  ],
+  "answer": 1,
+  "solution": "Frequencies deviate clearly from uniform 1/6 ≈ 0.167 (3 is low, 6 is high), so the die is biased.",
+  "question_hi": "नियमित पासे के छह फलकों पर 1 से 6 अंक हैं। यदि बहुत बड़ी संख्या में फेंकने पर आवृत्तियाँ इस प्रकार मिलती हैं: 1 → 0.167; 2 → 0.167; 3 → 0.152; 4 → 0.166; 5 → 0.168; 6 → 0.180, तो इस पासे को कहते हैं",
+  "options_hi": [
+   "अनियमित",
+   "अभिनत (biased)",
+   "Gaussian",
+   "अपर्याप्त"
+  ],
+  "solution_hi": "आवृत्तियाँ समान 1/6 ≈ 0.167 से स्पष्ट रूप से भिन्न हैं (3 कम, 6 अधिक), अतः पासा अभिनत है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 2 Q65 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-2/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Time and Work - Tank Filling",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "It takes 30 minutes to empty a half-full tank by draining it at a constant rate. It is decided to simultaneously pump water into the half-full tank while draining it. What is the rate at which water has to be pumped in so that it gets fully filled in 10 minutes?",
+  "options": [
+   "4 times the draining rate",
+   "3 times the draining rate",
+   "2.5 times the draining rate",
+   "2 times the draining rate"
+  ],
+  "answer": 0,
+  "solution": "Draining rate empties half tank in 30 min. To fill half tank in 10 min net rate must be 3× draining rate, so pumping rate = net + draining = 4× draining rate.",
+  "question_hi": "आधी भरी टंकी को नियत दर से खाली करने में 30 मिनट लगते हैं। खाली करते समय साथ-साथ आधी भरी टंकी में पानी पंप करने का निर्णय लिया जाता है। पानी किस दर से पंप करना होगा ताकि टंकी 10 मिनट में पूरी भर जाए?",
+  "options_hi": [
+   "खाली करने की दर का 4 गुना",
+   "खाली करने की दर का 3 गुना",
+   "खाली करने की दर का 2.5 गुना",
+   "खाली करने की दर का 2 गुना"
+  ],
+  "solution_hi": "आधी टंकी 10 मिनट में भरने के लिए शुद्ध दर खाली करने की दर की 3 गुना चाहिए, अतः पंप दर = शुद्ध + खाली दर = खाली दर की 4 गुना।"
+ }
+]

@@ -1,0 +1,106 @@
+[
+  {
+    "exam": "GATE-EE",
+    "year": 1995,
+    "source": "GATE EE 1995 Q1.17; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-1995.pdf",
+    "subject": "Measurements",
+    "topic": "ADC",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "A 3.5-digit, 2 V full-scale dual-slope ADC has its integration time set to 300 ms. If the input to the ADC is (1 + sin 314t) V, the ADC output will be:",
+    "options": [
+      "1.000",
+      "0.707",
+      "2.000",
+      "1.414"
+    ],
+    "answer": 0,
+    "solution": "300 ms contains 15 complete cycles of the 50 Hz sine term, so its average over the integration time is zero. The ADC therefore reads the average input, 1 V, displaying 1.000.",
+    "question_hi": "3.5-अंक, 2 V पूर्ण-स्केल द्वि-ढलान ADC का समाकलन समय 300 ms रखा गया है। यदि ADC का निवेश (1 + sin 314t) V है, तो ADC निर्गत होगा:",
+    "options_hi": [
+      "1.000",
+      "0.707",
+      "2.000",
+      "1.414"
+    ],
+    "solution_hi": "300 ms में 50 Hz ज्या पद के 15 पूर्ण चक्र आते हैं, अतः समाकलन समय पर उसका औसत शून्य है। इसलिए ADC औसत निवेश 1 V पढ़कर 1.000 दर्शाता है।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 1995,
+    "source": "GATE EE 1995 Q1.18; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-1995.pdf",
+    "subject": "Measurements",
+    "topic": "Instrument error",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "Four ammeters are available: M1 (3.5-digit dual slope, 20 A full scale, accuracy +/-0.10% of FS), M2 (PMMC, 10 A FS, +/-0.20% of FS), M3 (electrodynamic, 5 A FS, +/-0.50% of FS) and M4 (moving iron, 1 A FS, +/-1.00% of FS). A current of 1 A is to be measured. To obtain minimum error in the reading, one should select meter:",
+    "options": [
+      "M1",
+      "M2",
+      "M3",
+      "M4"
+    ],
+    "answer": 3,
+    "solution": "Absolute errors are M1: 0.02 A, M2: 0.02 A, M3: 0.025 A and M4: 0.01 A. M4 gives the smallest absolute error at 1 A.",
+    "question_hi": "चार ऐमीटर उपलब्ध हैं: M1 (3.5-अंक द्वि-ढलान, 20 A पूर्ण स्केल, शुद्धता FS की +/-0.10%), M2 (PMMC, 10 A FS, +/-0.20%), M3 (विद्युतगतिक, 5 A FS, +/-0.50%) और M4 (चल-लोह, 1 A FS, +/-1.00%)। 1 A धारा मापनी है। न्यूनतम त्रुटि हेतु चुनना चाहिए:",
+    "options_hi": [
+      "M1",
+      "M2",
+      "M3",
+      "M4"
+    ],
+    "solution_hi": "निरपेक्ष त्रुटियाँ हैं M1: 0.02 A, M2: 0.02 A, M3: 0.025 A और M4: 0.01 A। 1 A पर M4 सबसे छोटी निरपेक्ष त्रुटि देता है।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 1995,
+    "source": "GATE EE 1995 Q1.7; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-1995.pdf",
+    "subject": "Electromagnetics",
+    "topic": "Plane waves",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "A monochromatic plane electromagnetic wave travels in vacuum in the positive x-direction. The electric and magnetic fields can be expressed as:",
+    "options": [
+      "E = E0 cos(kx - wt) ay, H = H0 cos(kx - wt) az",
+      "E = E0 cos(kx - wt) ay, H = H0 cos(kx - wt - pi/2) az",
+      "E = E0 cos(kx - wt) ay, H = -H0 cos(kx - wt) az",
+      "E = E0 cos(kx - wt) ay, H = -H0 cos(kx - wt - pi/2) az"
+    ],
+    "answer": 0,
+    "solution": "For a wave travelling in +x, E, H and propagation direction form a right-handed triad and E and H are in phase in vacuum. With E along +y, H must be along +z in phase.",
+    "question_hi": "एकवर्णी समतल विद्युतचुंबकीय तरंग निर्वात में धनात्मक x-दिशा में चलती है। विद्युत और चुंबकीय क्षेत्र व्यक्त किए जा सकते हैं:",
+    "options_hi": [
+      "E = E0 cos(kx - wt) ay, H = H0 cos(kx - wt) az",
+      "E = E0 cos(kx - wt) ay, H = H0 cos(kx - wt - pi/2) az",
+      "E = E0 cos(kx - wt) ay, H = -H0 cos(kx - wt) az",
+      "E = E0 cos(kx - wt) ay, H = -H0 cos(kx - wt - pi/2) az"
+    ],
+    "solution_hi": "+x दिशा में चलती तरंग हेतु E, H और संचरण दिशा दक्षिण-हस्त त्रिक बनाते हैं तथा निर्वात में E और H समान कला में होते हैं। E के +y दिशा में होने पर H समान कला में +z दिशा में होगा।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 1995,
+    "source": "GATE EE 1995 Q1.25; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-1995.pdf",
+    "subject": "Engineering Mathematics",
+    "topic": "Matrix inverse",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "The inverse of the matrix S = [[1,-1,0],[1,1,1],[0,0,1]] is:",
+    "options": [
+      "[[1,0,1],[0,0,0],[0,1,1]]",
+      "[[0,1,1],[-1,-1,1],[1,0,0]]",
+      "[[2,2,-2],[-2,2,-2],[0,0,2]]",
+      "[[1/2,1/2,-1/2],[-1/2,1/2,-1/2],[0,0,1]]"
+    ],
+    "answer": 3,
+    "solution": "Multiplying S by the matrix in option (d) gives the identity matrix, so that matrix is S inverse.",
+    "question_hi": "आव्यूह S = [[1,-1,0],[1,1,1],[0,0,1]] का व्युत्क्रम है:",
+    "options_hi": [
+      "[[1,0,1],[0,0,0],[0,1,1]]",
+      "[[0,1,1],[-1,-1,1],[1,0,0]]",
+      "[[2,2,-2],[-2,2,-2],[0,0,2]]",
+      "[[1/2,1/2,-1/2],[-1/2,1/2,-1/2],[0,0,1]]"
+    ],
+    "solution_hi": "S को विकल्प (d) के आव्यूह से गुणा करने पर तत्समक आव्यूह मिलता है, अतः वही आव्यूह S का व्युत्क्रम है।"
+  }
+]

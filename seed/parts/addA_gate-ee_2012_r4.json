@@ -1,0 +1,132 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 2012,
+  "source": "GATE EE 2012, 12 Feb 2012, IIT Delhi, Q26 https://www.qualifygate.com/gate-previous-years-papers/ee/2012/",
+  "subject": "Electrical Machines",
+  "topic": "Transformer scaling",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A transformer core's linear dimensions are scaled by sqrt(2), same material, lamination and turns. First transformer draws 0.5 A and 55 W no-load at 1 kV, 50 Hz. Second at 2 kV, 50 Hz draws approximately",
+  "options": [
+   "0.5 A, 110 W",
+   "0.7 A, 155.6 W",
+   "1.0 A, 220 W",
+   "0.7 A, 110 W"
+  ],
+  "answer": 1,
+  "solution": "Core area doubles, so at double voltage flux density is same. Volume scales by (sqrt2)^3=2.828, core loss=55x2.828=155.6 W. Magnetising current scales by sqrt2: 0.7 A.",
+  "question_hi": "ट्रांसफॉर्मर कोर के रैखिक आयाम sqrt(2) गुना किए जाते हैं, पदार्थ व फेरे वही हैं। पहला 1 kV, 50 Hz पर 0.5 A, 55 W लेता है। दूसरा 2 kV, 50 Hz पर लगभग लेगा",
+  "options_hi": [
+   "0.5 A, 110 W",
+   "0.7 A, 155.6 W",
+   "1.0 A, 220 W",
+   "0.7 A, 110 W"
+  ],
+  "solution_hi": "क्षेत्रफल दोगुना, आयतन 2.828 गुना; कोर हानि 155.6 W, चुंबकन धारा 0.7 A।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2012,
+  "source": "GATE EE 2012, 12 Feb 2012, IIT Delhi, Q28 https://www.qualifygate.com/gate-previous-years-papers/ee/2012/",
+  "subject": "Electrical Machines",
+  "topic": "Induction motor locked rotor",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Locked-rotor current of an induction motor is 50 A at 230 V, 50 Hz. Neglecting losses and magnetising current, approximate locked-rotor current at 236 V, 57 Hz is",
+  "options": [
+   "50.0 A",
+   "45.0 A",
+   "57.0 A",
+   "40.0 A"
+  ],
+  "answer": 1,
+  "solution": "Locked-rotor impedance is mainly inductive, I proportional to V/f: 50x(236/230)x(50/57)=45.0 A.",
+  "question_hi": "प्रेरण मोटर की बद्ध-रोटर धारा 230 V, 50 Hz पर 50 A है। हानियाँ व चुंबकन धारा नगण्य मानकर 236 V, 57 Hz पर धारा लगभग है",
+  "options_hi": [
+   "50.0 A",
+   "45.0 A",
+   "57.0 A",
+   "40.0 A"
+  ],
+  "solution_hi": "I, V/f के समानुपाती है: 50x(236/230)x(50/57)=45.0 A।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2012,
+  "source": "GATE EE 2012, 12 Feb 2012, IIT Delhi, Q30 https://www.qualifygate.com/gate-previous-years-papers/ee/2012/",
+  "subject": "Power Systems",
+  "topic": "Economic dispatch",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Load at bus 2 is 40 MW. Generator costs are 10000 and 12500 Rs/MWh. Line loss P_loss(pu)=0.5 P_G1(pu)^2 on 100 MVA base. Economic schedule is",
+  "options": [
+   "P_G1=20 MW, P_G2=22 MW",
+   "P_G1=40 MW, P_G2=8 MW",
+   "P_G1=10 MW, P_G2=30.5 MW",
+   "P_G1=25 MW, P_G2=18 MW"
+  ],
+  "answer": 0,
+  "solution": "Penalty factor: 10000/(1-dPloss/dPG1)=12500. dPloss/dPG1=PG1(pu), so 1-PG1=0.8, PG1=0.2 pu=20 MW. Loss=0.5x0.04x100=2 MW, PG2=40+2-20=22 MW.",
+  "question_hi": "बस 2 पर भार 40 MW है। जनित्र लागत 10000 व 12500 Rs/MWh, लाइन हानि P_loss(pu)=0.5P_G1(pu)^2 (100 MVA आधार)। आर्थिक अनुसूची है",
+  "options_hi": [
+   "P_G1=20 MW, P_G2=22 MW",
+   "P_G1=40 MW, P_G2=8 MW",
+   "P_G1=10 MW, P_G2=30.5 MW",
+   "P_G1=25 MW, P_G2=18 MW"
+  ],
+  "solution_hi": "दंड गुणक से P_G1=20 MW, हानि 2 MW, अतः P_G2=22 MW।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2012,
+  "source": "GATE EE 2012, 12 Feb 2012, IIT Delhi, Q34 https://www.qualifygate.com/gate-previous-years-papers/ee/2012/",
+  "subject": "Power Systems",
+  "topic": "Transient stability",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A cylindrical-rotor generator with Pm=0.5 pu, E=1.5 pu, infinite bus 1 pu, generator reactance 1 pu and line reactance 0.5 pu suffers a 3-phase fault at its terminal. Critical clearing angle is",
+  "options": [
+   "30 degrees",
+   "60 degrees",
+   "90 degrees",
+   "79.6 degrees"
+  ],
+  "answer": 3,
+  "solution": "Pmax=1.5x1/1.5=1 pu, delta0=30 degrees, delta_max=150 degrees. Equal-area criterion gives cos(delta_c)=cos150+0.5(150-30 in rad)=0.18, delta_c=79.6 degrees.",
+  "question_hi": "Pm=0.5 pu, E=1.5 pu, अनंत बस 1 pu, जनित्र प्रतिघात 1 pu, लाइन प्रतिघात 0.5 pu वाले जनित्र के सिरे पर 3-फेज़ फॉल्ट होता है। क्रांतिक निवारण कोण है",
+  "options_hi": [
+   "30 degrees",
+   "60 degrees",
+   "90 degrees",
+   "79.6 degrees"
+  ],
+  "solution_hi": "Pmax=1 pu, delta0=30 degree; समान-क्षेत्र मापदंड से delta_c=79.6 degree।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2012,
+  "source": "GATE EE 2012, 12 Feb 2012, IIT Delhi, Q43 https://www.qualifygate.com/gate-previous-years-papers/ee/2012/",
+  "subject": "Measurements",
+  "topic": "Wattmeter harmonics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "v=E1 sin(wt)+E3 sin(3wt), i=I1 sin(wt-phi1)+I3 sin(3wt-phi3)+I5 sin(5wt). Average power measured by wattmeter is",
+  "options": [
+   "(1/2)E1I1cos(phi1)",
+   "(1/2)E3I3cos(phi3)",
+   "(1/2)[E1I1cos(phi1)+E3I3cos(phi3)]",
+   "(1/2)[E1I1+E3I3]"
+  ],
+  "answer": 2,
+  "solution": "Only same-frequency voltage and current products have non-zero average: (1/2)E1I1cosphi1+(1/2)E3I3cosphi3.",
+  "question_hi": "v=E1 sin(wt)+E3 sin(3wt), i=I1 sin(wt-phi1)+I3 sin(3wt-phi3)+I5 sin(5wt)। वाटमीटर द्वारा मापी औसत शक्ति है",
+  "options_hi": [
+   "(1/2)E1I1cos(phi1)",
+   "(1/2)E3I3cos(phi3)",
+   "(1/2)[E1I1cos(phi1)+E3I3cos(phi3)]",
+   "(1/2)[E1I1+E3I3]"
+  ],
+  "solution_hi": "केवल समान आवृत्ति के पद औसत शक्ति देते हैं: (1/2)[E1I1cosphi1+E3I3cosphi3]।"
+ }
+]

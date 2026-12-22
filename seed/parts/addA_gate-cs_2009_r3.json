@@ -1,0 +1,132 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2009,
+  "source": "GATE CSE 2009 Q10 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2009/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "NP-Completeness",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let be a problem that belongs to the class NP. Then which one of the following is TRUE?",
+  "options": [
+   "There is no polynomial time algorithm for",
+   "If can be solved deterministically in polynomial time, then P = NP",
+   "If is NP-hard, then it is NP-complete.",
+   "may be undecidable."
+  ],
+  "answer": 2,
+  "solution": "A problem in NP that is also NP-hard is by definition NP-complete.",
+  "question_hi": "माना कोई problem class NP से संबंधित है। तो निम्न में से कौन-सा सत्य है?",
+  "options_hi": [
+   "Problem के लिए कोई polynomial time algorithm नहीं है",
+   "यदि problem deterministically polynomial time में हल हो सके, तो P = NP",
+   "यदि problem NP-hard है, तो वह NP-complete है",
+   "Problem undecidable हो सकता है"
+  ],
+  "solution_hi": "NP में कोई problem जो NP-hard भी है, परिभाषा से NP-complete है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2009,
+  "source": "GATE CSE 2009 Q26 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2009/en.pdf",
+  "subject": "DBMS",
+  "topic": "SQL Queries",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the following relational schema: Suppliers(sid: integer, sname: string, city: string, street: string) Parts(pid: integer, pname: string, color: string) Catalog(sid: integer, pid: integer, cost: real) Consider the following relational query on the above database: SELECT S.sname FROM Suppliers S WHERE S.sid NOT IN ( SELECT C.sid FROM Catalog C WHERE C.pid NOT IN ( SELECT P.pid FROM Parts P WHERE P.color <> 'blue')) Assume that relations corresponding to the above schema are not empty. Which one of the following is the correct interpretation of the above query?",
+  "options": [
+   "Find the names of all suppliers who have supplied a non-blue part.",
+   "Find the names of all suppliers who have not supplied a non-blue part.",
+   "Find the names of all suppliers who have supplied only blue parts.",
+   "Find the names of all suppliers who have not supplied only blue parts."
+  ],
+  "answer": 0,
+  "solution": "The nested NOT IN query finds suppliers who have supplied a non-blue part.",
+  "question_hi": "Relational schema: Suppliers(sid: integer, sname: string, city: string, street: string), Parts(pid: integer, pname: string, color: string), Catalog(sid: integer, pid: integer, cost: real)। Query: SELECT S.sname FROM Suppliers S WHERE S.sid NOT IN (SELECT C.sid FROM Catalog C WHERE C.pid NOT IN (SELECT P.pid FROM Parts P WHERE P.color <> 'blue')) माना schema के relations खाली नहीं हैं। Query की सही व्याख्या कौन-सी है?",
+  "options_hi": [
+   "उन सभी suppliers के नाम खोजें जिन्होंने non-blue part supply किया है",
+   "उन सभी suppliers के नाम खोजें जिन्होंने non-blue part supply नहीं किया है",
+   "उन सभी suppliers के नाम खोजें जिन्होंने केवल blue parts supply किए हैं",
+   "उन सभी suppliers के नाम खोजें जिन्होंने केवल blue parts supply नहीं किए हैं"
+  ],
+  "solution_hi": "Nested NOT IN query उन suppliers को खोजती है जिन्होंने non-blue part supply किया है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2009,
+  "source": "GATE CSE 2009 Q40 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2009/en.pdf",
+  "subject": "Discrete Mathematics",
+  "topic": "Group Theory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For the composition table of a cyclic group shown below * a b c d a a b c d b b a d c c c d b a d d c a b Which one of the following choices is correct?",
+  "options": [
+   "a, b are generators",
+   "b, c are generators",
+   "c, d are generators",
+   "d, a are generators"
+  ],
+  "answer": 2,
+  "solution": "In the composition table, c and d each generate the whole cyclic group.",
+  "question_hi": "Cyclic group की composition table: * | a b c d; a | a b c d; b | b a d c; c | c d b a; d | d c a b। निम्न में से कौन-सा विकल्प सही है?",
+  "options_hi": [
+   "a, b generators हैं",
+   "b, c generators हैं",
+   "c, d generators हैं",
+   "d, a generators हैं"
+  ],
+  "solution_hi": "Composition table में c और d प्रत्येक पूरे cyclic group को generate करते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2009,
+  "source": "GATE CSE 2009 Q51 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2009/en.pdf",
+  "subject": "Programming",
+  "topic": "C Programming",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the program below: #include <stdio.h> int fun(int n, int *f_p) { int t, f; if (n <= 1) { *f_p = 1 ; return 1 ; } t = fun (n-1, f_p) ; f = t + *f_p ; *f_p = t ; return f ; } int main() { int x = 15; printf (\"%d\\n\", fun(5, &x)); return 0; } The value printed is :",
+  "options": [
+   "6",
+   "8",
+   "14",
+   "15"
+  ],
+  "answer": 1,
+  "solution": "fun computes Fibonacci numbers: fun(5) returns 8.",
+  "question_hi": "Program: #include <stdio.h> int fun(int n, int *f_p) { int t, f; if (n <= 1) { *f_p = 1; return 1; } t = fun(n-1, f_p); f = t + *f_p; *f_p = t; return f; } int main() { int x = 15; printf(\"%d\\n\", fun(5, &x)); return 0; } Print किया गया मान है:",
+  "options_hi": [
+   "6",
+   "8",
+   "14",
+   "15"
+  ],
+  "solution_hi": "fun Fibonacci numbers compute करता है: fun(5) 8 लौटाता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2009,
+  "source": "GATE CSE 2009 Q54 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2009/en.pdf",
+  "subject": "Programming",
+  "topic": "Software Engineering",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following statements are TRUE? I. The context diagram should depict the system as a single bubble. II. External entities should be identified clearly at all levels of DFDs. III. Control information should not be represented in a DFD. IV. A data store can be connected either to another data store or to an external entity.",
+  "options": [
+   "II and III",
+   "I, II and IV",
+   "I and III",
+   "I, II and III"
+  ],
+  "answer": 2,
+  "solution": "Context diagram is a single bubble and control information is not shown in a DFD: I and III.",
+  "question_hi": "निम्न कथनों में से कौन-से सत्य हैं? I. Context diagram को system को single bubble के रूप में दिखाना चाहिए। II. External entities DFDs के सभी levels पर स्पष्ट रूप से पहचानी जानी चाहिए। III. Control information DFD में नहीं दर्शाया जाना चाहिए। IV. Data store या तो दूसरे data store से या external entity से जुड़ सकता है।",
+  "options_hi": [
+   "II and III",
+   "I, II and IV",
+   "I and III",
+   "I, II and III"
+  ],
+  "solution_hi": "Context diagram एक single bubble है और DFD में control information नहीं दिखाया जाता: I और III।"
+ }
+]

@@ -1,0 +1,236 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 1998,
+  "source": "GATE-CS 1998 | https://gateforum.com/wp-content/uploads/2013/01/CS-1998.pdf (solved source; answer independently verified, not official key)",
+  "subject": "Digital Circuits",
+  "topic": "Boolean Algebra",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What happens when a bit-string is XORed with itself n times as shown: [B xor (B xor (B xor (B ..... n times)))]?",
+  "options": [
+   "The result remains unchanged",
+   "The result becomes zero",
+   "The result remains unchanged when n is even",
+   "The result remains unchanged when n is odd"
+  ],
+  "answer": 2,
+  "solution": "There are n+1 copies of B; XOR of an even number of copies is zero and of an odd number is B. So the result is B (unchanged) when n is even.",
+  "question_hi": "जब bit-string को स्वयं से n बार XOR किया जाता है: [B xor (B xor (B xor (B ..... n times)))] तो क्या होता है?",
+  "options_hi": [
+   "परिणाम अपरिवर्तित रहता है",
+   "परिणाम zero हो जाता है",
+   "n even होने पर परिणाम अपरिवर्तित रहता है",
+   "n odd होने पर परिणाम अपरिवर्तित रहता है"
+  ],
+  "solution_hi": "B की n+1 प्रतियाँ हैं; सम संख्या की प्रतियों का XOR zero और विषम का B होता है। इसलिए n even होने पर परिणाम B (अपरिवर्तित) है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1998,
+  "source": "GATE-CS 1998 | https://gateforum.com/wp-content/uploads/2013/01/CS-1998.pdf (solved source; answer independently verified, not official key)",
+  "subject": "Engineering Mathematics",
+  "topic": "Calculus",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the function y = |x| in the interval [-1, 1]. In this interval, the function is",
+  "options": [
+   "continuous and differentiable",
+   "continuous but not differentiable",
+   "differentiable but not continuous",
+   "neither continuous nor differentiable"
+  ],
+  "answer": 1,
+  "solution": "|x| is continuous everywhere but has a corner at x=0, so it is not differentiable there.",
+  "question_hi": "Interval [-1, 1] में function y = |x| पर विचार करें। इस interval में function है",
+  "options_hi": [
+   "continuous और differentiable",
+   "continuous परंतु differentiable नहीं",
+   "differentiable परंतु continuous नहीं",
+   "न continuous न differentiable"
+  ],
+  "solution_hi": "|x| हर जगह continuous है परंतु x=0 पर corner है, इसलिए वहाँ differentiable नहीं है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1998,
+  "source": "GATE-CS 1998 Q1.7 | https://gateforum.com/wp-content/uploads/2013/01/CS-1998.pdf (solved source; answer independently verified, not official key)",
+  "subject": "Discrete Mathematics",
+  "topic": "Relations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let R1 and R2 be two equivalence relations on a set. Consider the following assertions: (i) R1 union R2 is an equivalence relation (ii) R1 intersection R2 is an equivalence relation. Which of the following is correct?",
+  "options": [
+   "Both assertions are true",
+   "Assertion (i) is true but assertion (ii) is not true",
+   "Assertion (ii) is true but assertion (i) is not true",
+   "Neither (i) nor (ii) is true"
+  ],
+  "answer": 2,
+  "solution": "Intersection of equivalence relations preserves reflexivity, symmetry and transitivity; union need not be transitive.",
+  "question_hi": "मान लीजिए R1 और R2 किसी set पर दो equivalence relations हैं। कथनों पर विचार करें: (i) R1 union R2 equivalence relation है (ii) R1 intersection R2 equivalence relation है। कौन-सा सही है?",
+  "options_hi": [
+   "दोनों कथन सत्य हैं",
+   "कथन (i) सत्य है परंतु (ii) नहीं",
+   "कथन (ii) सत्य है परंतु (i) नहीं",
+   "न (i) न (ii) सत्य है"
+  ],
+  "solution_hi": "Equivalence relations का intersection reflexivity, symmetry और transitivity बनाए रखता है; union transitive होना आवश्यक नहीं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1998,
+  "source": "GATE-CS 1998 Q1.9 | https://gateforum.com/wp-content/uploads/2013/01/CS-1998.pdf (solved source; answer independently verified, not official key)",
+  "subject": "Theory of Computation",
+  "topic": "Regular Languages",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If the regular set A is represented by A = (01 + 1)* and the regular set B is represented by B = ((01)* 1*)*, which of the following is true?",
+  "options": [
+   "A is a proper subset of B",
+   "B is a proper subset of A",
+   "A and B are incomparable",
+   "A = B"
+  ],
+  "answer": 3,
+  "solution": "Both expressions generate exactly the strings over {0,1} in which every 0 is followed by a 1, so A = B.",
+  "question_hi": "यदि regular set A, A = (01 + 1)* से और regular set B, B = ((01)* 1*)* से represented है, तो निम्नलिखित में से कौन-सा सत्य है?",
+  "options_hi": [
+   "A, B का proper subset है",
+   "B, A का proper subset है",
+   "A और B incomparable हैं",
+   "A = B"
+  ],
+  "solution_hi": "दोनों expressions ठीक वे strings उत्पन्न करते हैं जिनमें हर 0 के बाद 1 आता है, इसलिए A = B।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1998,
+  "source": "GATE-CS 1998 | https://gateforum.com/wp-content/uploads/2013/01/CS-1998.pdf (solved source; answer independently verified, not official key)",
+  "subject": "Theory of Computation",
+  "topic": "Finite Automata",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let L be the set of all binary strings whose last two symbols are the same. The number of states in the minimum state deterministic finite-state automaton accepting L is",
+  "options": [
+   "2",
+   "5",
+   "8",
+   "3"
+  ],
+  "answer": 1,
+  "solution": "States must distinguish: start, ending in single 0, ending in 00, ending in single 1, ending in 11: 5 states, all distinguishable.",
+  "question_hi": "मान लीजिए L उन सभी binary strings का set है जिनके अंतिम दो symbols समान हैं। L को स्वीकार करने वाले minimum state deterministic finite-state automaton में states की संख्या है:",
+  "options_hi": [
+   "2",
+   "5",
+   "8",
+   "3"
+  ],
+  "solution_hi": "States को अलग करना होगा: start, एकल 0 पर समाप्त, 00 पर समाप्त, एकल 1 पर समाप्त, 11 पर समाप्त: 5 states, सभी distinguishable।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1998,
+  "source": "GATE-CS 1998 Q2.2 | https://gateforum.com/wp-content/uploads/2013/01/CS-1998.pdf (solved source; answer independently verified, not official key)",
+  "subject": "Engineering Mathematics",
+  "topic": "Linear Algebra",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the determinant Delta = |1 a bc; 1 b ca; 1 c ab|. Which of the following is a factor of Delta?",
+  "options": [
+   "a + b",
+   "a - b",
+   "a + b + c",
+   "abc"
+  ],
+  "answer": 1,
+  "solution": "Setting a=b makes two rows equal, so Delta=0; hence (a-b) is a factor.",
+  "question_hi": "Determinant Delta = |1 a bc; 1 b ca; 1 c ab| पर विचार करें। निम्नलिखित में से कौन-सा Delta का factor है?",
+  "options_hi": [
+   "a + b",
+   "a - b",
+   "a + b + c",
+   "abc"
+  ],
+  "solution_hi": "a=b रखने पर दो rows समान हो जाती हैं, इसलिए Delta=0; अतः (a-b) factor है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1998,
+  "source": "GATE-CS 1998 Q2.17 | https://gateforum.com/wp-content/uploads/2013/01/CS-1998.pdf (solved source; answer independently verified, not official key)",
+  "subject": "Operating Systems",
+  "topic": "CPU Scheduling",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider n processes sharing the CPU in a round-robin fashion. Assuming that each process switch takes s seconds, what must be the quantum size q such that the overhead resulting from process switching is minimized but at the same time each process is guaranteed to get its turn at the CPU at least every t seconds?",
+  "options": [
+   "q <= (t - n s) / (n - 1)",
+   "q >= (t - n s) / (n - 1)",
+   "q <= (t - n s) / (n + 1)",
+   "q >= (t - n s) / (n + 1)"
+  ],
+  "answer": 0,
+  "solution": "A process waits through n switches and n-1 quanta of others: ns + (n-1)q <= t, giving q <= (t-ns)/(n-1); taking the largest such q minimizes switching overhead.",
+  "question_hi": "n processes CPU को round-robin ढंग से साझा करते हैं। प्रत्येक process switch में s seconds लगते हैं। Quantum size q क्या होना चाहिए ताकि switching overhead न्यूनतम हो परंतु हर process को कम से कम हर t seconds में CPU मिले?",
+  "options_hi": [
+   "q <= (t - n s) / (n - 1)",
+   "q >= (t - n s) / (n - 1)",
+   "q <= (t - n s) / (n + 1)",
+   "q >= (t - n s) / (n + 1)"
+  ],
+  "solution_hi": "Process n switches और दूसरों के n-1 quanta तक प्रतीक्षा करता है: ns + (n-1)q <= t, इसलिए q <= (t-ns)/(n-1); सबसे बड़ा ऐसा q overhead न्यूनतम करता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1998,
+  "source": "GATE-CS 1998 | https://gateforum.com/wp-content/uploads/2013/01/CS-1998.pdf (solved source; answer independently verified, not official key)",
+  "subject": "Compiler Design",
+  "topic": "Parsing",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following statements about LR parsers is true?",
+  "options": [
+   "SLR parser is more powerful than LALR parser",
+   "LALR parser is more powerful than Canonical LR parser",
+   "Canonical LR parser is more powerful than LALR parser",
+   "The parsers SLR, Canonical LR, and LALR have the same power"
+  ],
+  "answer": 2,
+  "solution": "Grammar classes are properly nested: SLR(1) subset LALR(1) subset Canonical LR(1).",
+  "question_hi": "निम्नलिखित में से कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "SLR parser LALR parser से अधिक शक्तिशाली है",
+   "LALR parser Canonical LR parser से अधिक शक्तिशाली है",
+   "Canonical LR parser LALR parser से अधिक शक्तिशाली है",
+   "SLR, Canonical LR और LALR parsers की शक्ति समान है"
+  ],
+  "solution_hi": "Grammar classes properly nested हैं: SLR(1) subset LALR(1) subset Canonical LR(1)।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1998,
+  "source": "GATE-CS 1998 | https://gateforum.com/wp-content/uploads/2013/01/CS-1998.pdf (solved source; answer independently verified, not official key)",
+  "subject": "Computer Organization",
+  "topic": "Interrupts",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following is true about interrupt handling in a processor?",
+  "options": [
+   "Unless enabled, a CPU will not be able to process interrupts",
+   "Loop instructions cannot be interrupted till they complete",
+   "A processor checks for interrupts before executing a new instruction",
+   "Only level triggered interrupts are possible on microprocessors"
+  ],
+  "answer": 2,
+  "solution": "Interrupt checking is part of the instruction cycle, done before fetching/executing the next instruction; non-maskable interrupts need no enabling and edge-triggered inputs exist.",
+  "question_hi": "निम्नलिखित में से कौन-सा सत्य है?",
+  "options_hi": [
+   "Enabled न होने पर CPU interrupts process नहीं कर पाएगा",
+   "Loop instructions पूर्ण होने तक interrupted नहीं हो सकते",
+   "Processor नया instruction execute करने से पहले interrupts जाँचता है",
+   "Microprocessors पर केवल level triggered interrupts संभव हैं"
+  ],
+  "solution_hi": "Interrupt जाँच instruction cycle का भाग है, अगले instruction से पहले होती है; non-maskable interrupts को enabling नहीं चाहिए और edge-triggered inputs मौजूद हैं।"
+ }
+]

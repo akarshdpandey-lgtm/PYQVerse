@@ -1,0 +1,158 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 2011,
+  "source": "GATE EE 2011, 13 Feb 2011, IIT Madras, Q4 https://www.qualifygate.com/gate-previous-years-papers/ee/2011/",
+  "subject": "Engineering Mathematics",
+  "topic": "Polynomial roots",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The roots of x^3+x^2+x+1=0 are",
+  "options": [
+   "-1, 1, 1",
+   "-1, j, -j",
+   "1, j, -j",
+   "-1, -1, 1"
+  ],
+  "answer": 1,
+  "solution": "x^3+x^2+x+1=(x+1)(x^2+1), roots -1, j, -j.",
+  "question_hi": "x^3+x^2+x+1=0 के मूल हैं",
+  "options_hi": [
+   "-1, 1, 1",
+   "-1, j, -j",
+   "1, j, -j",
+   "-1, -1, 1"
+  ],
+  "solution_hi": "(x+1)(x^2+1)=0 से मूल -1, j, -j।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2011,
+  "source": "GATE EE 2011, 13 Feb 2011, IIT Madras, Q6 https://www.qualifygate.com/gate-previous-years-papers/ee/2011/",
+  "subject": "Engineering Mathematics",
+  "topic": "LU decomposition",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An LU decomposition of A=[[2,1],[4,-1]] is",
+  "options": [
+   "L=[[1,0],[2,1]], U=[[2,1],[0,-3]]",
+   "L=[[2,0],[4,1]], U=[[1,0.5],[0,-3]]",
+   "L=[[1,0],[2,1]], U=[[2,1],[0,3]]",
+   "L=[[2,0],[4,-3]], U=[[1,0.5],[0,1]]"
+  ],
+  "answer": 3,
+  "solution": "Multiplying option D: [[2,0],[4,-3]] [[1,0.5],[0,1]] = [[2,1],[4,-1]] = A.",
+  "question_hi": "A=[[2,1],[4,-1]] का एक LU विघटन है",
+  "options_hi": [
+   "L=[[1,0],[2,1]], U=[[2,1],[0,-3]]",
+   "L=[[2,0],[4,1]], U=[[1,0.5],[0,-3]]",
+   "L=[[1,0],[2,1]], U=[[2,1],[0,3]]",
+   "L=[[2,0],[4,-3]], U=[[1,0.5],[0,1]]"
+  ],
+  "solution_hi": "विकल्प D के आव्यूहों का गुणनफल A देता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2011,
+  "source": "GATE EE 2011, 13 Feb 2011, IIT Madras, Q7 https://www.qualifygate.com/gate-previous-years-papers/ee/2011/",
+  "subject": "Engineering Mathematics",
+  "topic": "Newton-Raphson",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Equations are 10 x2 sin x1 - 0.8 = 0 and 10 x2^2 - 10 x2 cos x1 - 0.6 = 0. At initial guess x1=0, x2=1, the Jacobian matrix is",
+  "options": [
+   "[[0,10],[10,0]]",
+   "[[10,0],[0,10]]",
+   "[[10,0],[0,-10]]",
+   "[[0,0],[10,10]]"
+  ],
+  "answer": 1,
+  "solution": "Partials: df1/dx1=10x2 cosx1=10, df1/dx2=10 sinx1=0, df2/dx1=10x2 sinx1=0, df2/dx2=20x2-10cosx1=10.",
+  "question_hi": "समीकरण 10x2 sinx1-0.8=0 और 10x2^2-10x2 cosx1-0.6=0 हैं। x1=0, x2=1 पर जैकोबियन आव्यूह है",
+  "options_hi": [
+   "[[0,10],[10,0]]",
+   "[[10,0],[0,10]]",
+   "[[10,0],[0,-10]]",
+   "[[0,0],[10,10]]"
+  ],
+  "solution_hi": "आंशिक अवकलजों से जैकोबियन [[10,0],[0,10]] मिलता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2011,
+  "source": "GATE EE 2011, 13 Feb 2011, IIT Madras, Q19 https://www.qualifygate.com/gate-previous-years-papers/ee/2011/",
+  "subject": "Electrical Machines",
+  "topic": "DC shunt motor",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A 220 V DC shunt motor runs at 1440 rpm with armature resistance 1 ohm and armature current 10 A. Excitation is reduced by 10%. Extra armature resistance needed to maintain same speed and torque is",
+  "options": [
+   "1.79 ohm",
+   "0.79 ohm",
+   "2.79 ohm",
+   "9.79 ohm"
+  ],
+  "answer": 0,
+  "solution": "Same torque with 0.9 flux requires Ia=10/0.9=11.11 A. Same speed requires Eb proportional to flux: Eb_new=0.9(220-10)=189 V. Total Ra=(220-189)/11.11=2.79 ohm, extra=1.79 ohm.",
+  "question_hi": "220 V DC शंट मोटर आर्मेचर प्रतिरोध 1 ohm, धारा 10 A पर 1440 rpm चलती है। उत्तेजन 10% घटाया जाता है। वही गति व बलाघूर्ण हेतु अतिरिक्त आर्मेचर प्रतिरोध है",
+  "options_hi": [
+   "1.79 ohm",
+   "0.79 ohm",
+   "2.79 ohm",
+   "9.79 ohm"
+  ],
+  "solution_hi": "नई धारा 11.11 A, आवश्यक Eb=189 V; कुल प्रतिरोध 2.79 ohm, अतिरिक्त 1.79 ohm।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2011,
+  "source": "GATE EE 2011, 13 Feb 2011, IIT Madras, Q33 https://www.qualifygate.com/gate-previous-years-papers/ee/2011/",
+  "subject": "Control Systems",
+  "topic": "Steady-state error",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A unity-feedback system has steady-state error 0.1 for unit step input. For a pulse of magnitude 10 and duration 1 s, steady-state error after the pulse ends is",
+  "options": [
+   "0",
+   "0.1",
+   "1",
+   "10"
+  ],
+  "answer": 0,
+  "solution": "After pulse, input returns to zero; stable system output settles to zero, so error settles to zero.",
+  "question_hi": "इकाई पुनर्भरण तंत्र की इकाई सोपान हेतु स्थायी त्रुटि 0.1 है। परिमाण 10, अवधि 1 s के स्पंद के बाद स्थायी त्रुटि है",
+  "options_hi": [
+   "0",
+   "0.1",
+   "1",
+   "10"
+  ],
+  "solution_hi": "स्पंद के बाद निवेश शून्य हो जाता है और निर्गम शून्य पर स्थिर होता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2011,
+  "source": "GATE EE 2011, 13 Feb 2011, IIT Madras, Q36 https://www.qualifygate.com/gate-previous-years-papers/ee/2011/",
+  "subject": "Control Systems",
+  "topic": "Root locus",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "For G(s)=k(s+2/3)/[s^2(s+2)] in unity feedback, as k tends to +infinity, the closed-loop roots",
+  "options": [
+   "have nearly equal real parts in LHP",
+   "all tend to origin",
+   "two tend to RHP",
+   "one tends to -2/3 and others to infinity in RHP"
+  ],
+  "answer": 0,
+  "solution": "Asymptote centroid = [(0+0-2)-(-2/3)]/2 = -2/3. Branches approach asymptotes at 90 and 270 degrees plus finite zero, giving roots with real parts near -2/3 in LHP.",
+  "question_hi": "G(s)=k(s+2/3)/[s^2(s+2)] इकाई पुनर्भरण में, k के +अनंत की ओर जाने पर बंद-पाश मूल",
+  "options_hi": [
+   "LHP में लगभग बराबर वास्तविक भाग रखते हैं",
+   "सभी मूलबिंदु की ओर जाते हैं",
+   "दो RHP की ओर जाते हैं",
+   "एक -2/3 की ओर, अन्य RHP में अनंत की ओर"
+  ],
+  "solution_hi": "अनंतस्पर्शी केंद्रक -2/3 है, अतः मूलों के वास्तविक भाग LHP में लगभग बराबर रहते हैं।"
+ }
+]

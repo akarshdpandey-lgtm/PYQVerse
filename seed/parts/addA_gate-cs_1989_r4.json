@@ -1,0 +1,28 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 1989,
+  "source": "GATE-CS 1989 | https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1989/ZF0XA7K3dIrVfE9E (solved source; answer independently verified, not official key)",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Hashing",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A hash table has 10 buckets numbered 0 to 9 and uses linear probing. Its contents are: bucket 0: S7, 1: S1, 2: empty, 3: S4, 4: S2, 5: empty, 6: S5, 7: empty, 8: S6, 9: S3. What is the maximum number of comparisons needed in searching for an item that is not present in the table?",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "3"
+  ],
+  "answer": 1,
+  "solution": "An unsuccessful search probes until an empty bucket. The longest occupied run, wrapping around, is buckets 8,9,0,1 (4 items), so the worst case compares 4 occupied buckets and then the empty bucket 2: 5 comparisons.",
+  "question_hi": "एक hash table में 10 buckets (0 से 9) हैं और linear probing उपयोग होता है। सामग्री: bucket 0: S7, 1: S1, 2: खाली, 3: S4, 4: S2, 5: खाली, 6: S5, 7: खाली, 8: S6, 9: S3। तालिका में मौजूद न होने वाले item को खोजने में अधिकतम कितनी comparisons चाहिए?",
+  "options_hi": [
+   "4",
+   "5",
+   "6",
+   "3"
+  ],
+  "solution_hi": "असफल खोज खाली bucket तक जाती है। सबसे लंबी भरी शृंखला buckets 8,9,0,1 (4 items) है, फिर खाली bucket 2 आता है, इसलिए कुल 5 comparisons होते हैं।"
+ }
+]

@@ -1,0 +1,158 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2001,
+  "source": "GATE EC 2001 Q1.3; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-2001.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Impulse response",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The transfer function of a system is H(s) = 1/(s^2 (s-2)). The impulse response of the system is (* denotes convolution and u(t) is unit step)",
+  "options": [
+   "(t^2 * e^-2t) u(t)",
+   "(t * e^{2t}) u(t)",
+   "(t e^-2t) u(t)",
+   "(e^{2t} - t) u(t)"
+  ],
+  "answer": 1,
+  "solution": "1/s^2 corresponds to t u(t) and 1/(s-2) to e^{2t} u(t); product in s is convolution in time.",
+  "question_hi": "तंत्र का स्थानांतरण फलन H(s) = 1/(s^2 (s-2)) है। तंत्र की आवेग अनुक्रिया है (* convolution दर्शाता है)",
+  "options_hi": [
+   "(t^2 * e^-2t) u(t)",
+   "(t * e^{2t}) u(t)",
+   "(t e^-2t) u(t)",
+   "(e^{2t} - t) u(t)"
+  ],
+  "solution_hi": "1/s^2 का संगत t u(t) और 1/(s-2) का e^{2t} u(t) है; s में गुणन समय में convolution है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2001,
+  "source": "GATE EC 2001 Q1.22; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-2001.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Distortionless line",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A transmission line is distortion-less if",
+  "options": [
+   "R L = 1/(G C)",
+   "R L = G C",
+   "L G = R C",
+   "R G = L C"
+  ],
+  "answer": 2,
+  "solution": "Distortionless condition is R/L = G/C, i.e. R C = L G.",
+  "question_hi": "संचरण लाइन विरूपणरहित होती है यदि",
+  "options_hi": [
+   "R L = 1/(G C)",
+   "R L = G C",
+   "L G = R C",
+   "R G = L C"
+  ],
+  "solution_hi": "विरूपणरहित शर्त R/L = G/C है, अर्थात R C = L G।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2001,
+  "source": "GATE EC 2001 Q2.19; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-2001.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Nyquist sampling",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The Nyquist sampling interval for the signal sinc(700t) + sinc(500t) is",
+  "options": [
+   "1/350 sec",
+   "pi/350 sec",
+   "1/700 sec",
+   "pi/175 sec"
+  ],
+  "answer": 2,
+  "solution": "sinc(700t) is bandlimited to 350 Hz, so Nyquist rate is 700 Hz and the sampling interval is 1/700 sec.",
+  "question_hi": "संकेत sinc(700t) + sinc(500t) के लिए Nyquist प्रतिचयन अंतराल है",
+  "options_hi": [
+   "1/350 sec",
+   "pi/350 sec",
+   "1/700 sec",
+   "pi/175 sec"
+  ],
+  "solution_hi": "sinc(700t) 350 Hz तक बैंड-सीमित है, इसलिए Nyquist दर 700 Hz और प्रतिचयन अंतराल 1/700 sec है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2001,
+  "source": "GATE EC 2001 Q2.21; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-2001.pdf",
+  "subject": "Communications",
+  "topic": "Power spectral density",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The PSD and power of a signal g(t) are respectively Sg(omega) and Pg. The PSD and power of the signal a g(t) are respectively",
+  "options": [
+   "a^2 Sg(omega) and a^2 Pg",
+   "a^2 Sg(omega) and a Pg",
+   "a Sg(omega) and a^2 Pg",
+   "a Sg(omega) and a Pg"
+  ],
+  "answer": 0,
+  "solution": "Scaling amplitude by a scales power and PSD by a^2.",
+  "question_hi": "संकेत g(t) का PSD और शक्ति क्रमशः Sg(omega) और Pg है। a g(t) का PSD और शक्ति क्रमशः हैं",
+  "options_hi": [
+   "a^2 Sg(omega) and a^2 Pg",
+   "a^2 Sg(omega) and a Pg",
+   "a Sg(omega) and a^2 Pg",
+   "a Sg(omega) and a Pg"
+  ],
+  "solution_hi": "आयाम को a से बढ़ाने पर शक्ति और PSD a^2 से बढ़ते हैं।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2001,
+  "source": "GATE EC 2001 Q2.23; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-2001.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Reflection and VSWR",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A uniform plane electromagnetic wave incident normally on a plane surface of a dielectric material is reflected with a VSWR of 3. The percentage of incident power that is reflected is",
+  "options": [
+   "10%",
+   "25%",
+   "50%",
+   "75%"
+  ],
+  "answer": 1,
+  "solution": "VSWR 3 gives |Gamma| = (3-1)/(3+1) = 0.5; reflected power fraction is |Gamma|^2 = 0.25, i.e. 25%.",
+  "question_hi": "परावैद्युत सतह पर अभिलंब आपतित तरंग VSWR 3 के साथ परावर्तित होती है। आपतित शक्ति का परावर्तित प्रतिशत है",
+  "options_hi": [
+   "10%",
+   "25%",
+   "50%",
+   "75%"
+  ],
+  "solution_hi": "VSWR 3 से |Gamma| = (3-1)/(3+1) = 0.5 मिलता है; परावर्तित शक्ति अंश |Gamma|^2 = 0.25 अर्थात 25% है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2001,
+  "source": "GATE EC 2001 Q2.25; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-2001.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Antenna arrays",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "In a uniform linear array, four isotropic radiating elements are spaced lambda/4 apart. The progressive phase shift between elements required for forming the main beam at 60 degrees off the end-fire direction is",
+  "options": [
+   "-pi radians",
+   "-pi/2 radians",
+   "-pi/4 radians",
+   "-pi/8 radians"
+  ],
+  "answer": 2,
+  "solution": "Main beam condition beta = -k d cos(theta) with d = lambda/4 and theta = 60 degrees from end-fire gives beta = -(pi/2)(0.5) = -pi/4.",
+  "question_hi": "एकसमान रैखिक सरणी में चार समदैशिक तत्व lambda/4 दूरी पर हैं। मुख्य किरण को end-fire दिशा से 60 डिग्री पर बनाने के लिए आवश्यक क्रमिक कला विस्थापन है",
+  "options_hi": [
+   "-pi radians",
+   "-pi/2 radians",
+   "-pi/4 radians",
+   "-pi/8 radians"
+  ],
+  "solution_hi": "मुख्य किरण शर्त beta = -k d cos(theta) है; d = lambda/4 और theta = 60 डिग्री पर beta = -(pi/2)(0.5) = -pi/4।"
+ }
+]

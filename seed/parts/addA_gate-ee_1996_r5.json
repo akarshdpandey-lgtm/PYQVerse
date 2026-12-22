@@ -1,0 +1,54 @@
+[
+  {
+    "exam": "GATE-EE",
+    "year": 1996,
+    "source": "GATE EE 1996 QQ19; unofficial key, independently verified; https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-1996/en.pdf",
+    "subject": "Measurements",
+    "topic": "Induction ammeter",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "For a given frequency, the deflecting torque of an induction ammeter is directly proportional to:",
+    "options": [
+      "current^2",
+      "current^3",
+      "sqrt(current)",
+      "current"
+    ],
+    "answer": 0,
+    "solution": "In an induction instrument both fluxes producing the torque are proportional to the current, so torque is proportional to current squared.",
+    "question_hi": "दी गई आवृत्ति पर प्रेरण ऐमीटर का विक्षेपक बलाघूर्ण सीधे समानुपाती होता है:",
+    "options_hi": [
+      "धारा^2 के",
+      "धारा^3 के",
+      "sqrt(धारा) के",
+      "धारा के"
+    ],
+    "solution_hi": "प्रेरण यंत्र में बलाघूर्ण उत्पन्न करने वाले दोनों फ्लक्स धारा के समानुपाती होते हैं, अतः बलाघूर्ण धारा के वर्ग के समानुपाती होता है।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 1996,
+    "source": "GATE EE 1996 QQ6; unofficial key, independently verified; https://pdf.questions.examgoal.com/download/paper/gate/gate-ee/gate-ee-1996/en.pdf",
+    "subject": "Control Systems",
+    "topic": "Transfer function",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "The unit-impulse response of a unity-feedback control system is given by c(t) = 2e^(-t) - t e^(-t), t >= 0. The open-loop transfer function is equal to:",
+    "options": [
+      "(s+2)/(s+1)^2",
+      "2s/((s+1)(s+2))",
+      "(2s+1)/(s+1)^2",
+      "(2s+1)/s^2"
+    ],
+    "answer": 3,
+    "solution": "Closed-loop transfer function T(s) = 2/(s+1) - 1/(s+1)^2 = (2s+1)/(s+1)^2. Open-loop G = T/(1-T) = (2s+1)/s^2.",
+    "question_hi": "इकाई-पुनर्भरण नियंत्रण तंत्र की इकाई-आवेग अनुक्रिया c(t) = 2e^(-t) - t e^(-t), t >= 0 दी गई है। विवृत-पाश स्थानांतरण फलन बराबर है:",
+    "options_hi": [
+      "(s+2)/(s+1)^2",
+      "2s/((s+1)(s+2))",
+      "(2s+1)/(s+1)^2",
+      "(2s+1)/s^2"
+    ],
+    "solution_hi": "संवृत-पाश स्थानांतरण फलन T(s) = 2/(s+1) - 1/(s+1)^2 = (2s+1)/(s+1)^2। विवृत-पाश G = T/(1-T) = (2s+1)/s^2।"
+  }
+]

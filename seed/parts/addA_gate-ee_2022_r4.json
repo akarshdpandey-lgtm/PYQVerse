@@ -1,0 +1,210 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 2022,
+  "source": "GATE EE 2022, 5 Feb 2022, IIT Kharagpur, Q19 https://www.qualifygate.com/gate-previous-years-papers/ee/2022/",
+  "subject": "Control Systems",
+  "topic": "Stability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The open-loop transfer function is G(s) = k/(s^2+4s-5) with unity negative feedback. The closed-loop system is stable for",
+  "options": [
+   "k < 5",
+   "k = 5",
+   "k > 5",
+   "all k"
+  ],
+  "answer": 2,
+  "solution": "Characteristic equation s^2+4s+(k-5)=0. For stability all coefficients must be positive, so k-5 > 0, i.e. k > 5.",
+  "question_hi": "खुला-पाश अंतरण फलन G(s)=k/(s^2+4s-5) इकाई ऋणात्मक पुनर्भरण के साथ है। बंद-पाश तंत्र स्थिर होगा जब",
+  "options_hi": [
+   "k < 5",
+   "k = 5",
+   "k > 5",
+   "all k"
+  ],
+  "solution_hi": "अभिलक्षणिक समीकरण s^2+4s+(k-5)=0 के सभी गुणांक धनात्मक हों, अतः k>5।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2022,
+  "source": "GATE EE 2022, 5 Feb 2022, IIT Kharagpur, Q42 https://www.qualifygate.com/gate-previous-years-papers/ee/2022/",
+  "subject": "Engineering Mathematics",
+  "topic": "Matrix inverse",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "For A = [[1,0,0],[0,4,-2],[0,1,1]], if 6 A^(-1) = A^2 + cA + dI, then c+d equals",
+  "options": [
+   "5",
+   "-5",
+   "17",
+   "-17"
+  ],
+  "answer": 0,
+  "solution": "Eigenvalues are 1, 2, 3, so characteristic polynomial is lambda^3-6lambda^2+11lambda-6=0. By Cayley-Hamilton, 6A^(-1)=A^2-6A+11I, hence c=-6, d=11 and c+d=5.",
+  "question_hi": "A=[[1,0,0],[0,4,-2],[0,1,1]] के लिए यदि 6A^(-1)=A^2+cA+dI हो, तो c+d बराबर है",
+  "options_hi": [
+   "5",
+   "-5",
+   "17",
+   "-17"
+  ],
+  "solution_hi": "आइगेनमान 1,2,3 हैं; कैले-हैमिल्टन से c=-6, d=11, अतः c+d=5।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2022,
+  "source": "GATE EE 2022, 5 Feb 2022, IIT Kharagpur, Q45 https://www.qualifygate.com/gate-previous-years-papers/ee/2022/",
+  "subject": "Electromagnetics",
+  "topic": "Curl and current density",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Given H = x^2 i + x^2 y^2 j + x^2 y^2 z^2 k A/m, the magnitude of current density at point (1,2,1) is",
+  "options": [
+   "8 A/m^2",
+   "12 A/m^2",
+   "16 A/m^2",
+   "20 A/m^2"
+  ],
+  "answer": 1,
+  "solution": "J = curl H = 4i - 8j + 8k at (1,2,1). Magnitude = sqrt(16+64+64)=12 A/m^2.",
+  "question_hi": "H = x^2 i + x^2 y^2 j + x^2 y^2 z^2 k A/m दिया है। बिंदु (1,2,1) पर धारा घनत्व का परिमाण है",
+  "options_hi": [
+   "8 A/m^2",
+   "12 A/m^2",
+   "16 A/m^2",
+   "20 A/m^2"
+  ],
+  "solution_hi": "J=curl H=4i-8j+8k, परिमाण sqrt(16+64+64)=12 A/m^2।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2022,
+  "source": "GATE EE 2022, 5 Feb 2022, IIT Kharagpur, Q46 https://www.qualifygate.com/gate-previous-years-papers/ee/2022/",
+  "subject": "Signals and Systems",
+  "topic": "Impulse response",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A causal LTI system satisfies y(t) + (1/4) dy(t)/dt = 2x(t). Its impulse response is",
+  "options": [
+   "2 e^(-4t) u(t)",
+   "4 e^(-4t) u(t)",
+   "8 e^(-t/4) u(t)",
+   "8 e^(-4t) u(t)"
+  ],
+  "answer": 3,
+  "solution": "H(s)=2/(s/4+1)=8/(s+4), so h(t)=8 e^(-4t) u(t) for the causal system.",
+  "question_hi": "एक कारणात्मक LTI तंत्र y(t)+(1/4)dy/dt=2x(t) को संतुष्ट करता है। इसका आवेग अनुक्रिया है",
+  "options_hi": [
+   "2 e^(-4t) u(t)",
+   "4 e^(-4t) u(t)",
+   "8 e^(-t/4) u(t)",
+   "8 e^(-4t) u(t)"
+  ],
+  "solution_hi": "H(s)=8/(s+4), अतः h(t)=8 e^(-4t) u(t)।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2022,
+  "source": "GATE EE 2022, 5 Feb 2022, IIT Kharagpur, Q47 https://www.qualifygate.com/gate-previous-years-papers/ee/2022/",
+  "subject": "Signals and Systems",
+  "topic": "Filtering",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Input x(t)=2 sin(10 pi t)+5 cos(15 pi t)+7 sin(42 pi t)+4 cos(45 pi t) is applied to an LTI system with h(t)=2[sin(10 pi t)/(pi t)] cos(40 pi t). The output is",
+  "options": [
+   "2 sin(10 pi t)+5 cos(15 pi t)",
+   "7 sin(42 pi t)",
+   "7 sin(42 pi t)+4 cos(45 pi t)",
+   "all four terms unchanged"
+  ],
+  "answer": 2,
+  "solution": "h(t) is an ideal band-pass filter centred at 40 pi rad/s with passband 30 pi to 50 pi rad/s. Only 42 pi and 45 pi components pass unchanged.",
+  "question_hi": "निवेश x(t)=2 sin(10 pi t)+5 cos(15 pi t)+7 sin(42 pi t)+4 cos(45 pi t), h(t)=2[sin(10 pi t)/(pi t)]cos(40 pi t) वाले तंत्र को दिया जाता है। निर्गम है",
+  "options_hi": [
+   "2 sin(10 pi t)+5 cos(15 pi t)",
+   "7 sin(42 pi t)",
+   "7 sin(42 pi t)+4 cos(45 pi t)",
+   "चारों पद अपरिवर्तित"
+  ],
+  "solution_hi": "h(t) 30 pi से 50 pi rad/s का बैंड-पास फ़िल्टर है; केवल 42 pi व 45 pi घटक निकलते हैं।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2022,
+  "source": "GATE EE 2022, 5 Feb 2022, IIT Kharagpur, Q49 https://www.qualifygate.com/gate-previous-years-papers/ee/2022/",
+  "subject": "Signals and Systems",
+  "topic": "DTFS",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A discrete-time periodic signal with period N=3 has DTFS coefficients a_(-3)=2 and a_4=1, all other coefficients in one period being zero. The signal x[n] is",
+  "options": [
+   "1 + e^(j2pi n/3)",
+   "1 + 2 e^(j pi n/3) cos(pi n/3)",
+   "1 + 2 cos(2pi n/3)",
+   "2 + cos(2pi n/3)"
+  ],
+  "answer": 1,
+  "solution": "Coefficients repeat with period 3: a0=a(-3)=2 and a1=a4=1, so x[n]=2+e^(j2pi n/3). Option B equals this since 1+2e^(j pi n/3)cos(pi n/3)=1+(1+e^(j2pi n/3)).",
+  "question_hi": "आवर्त N=3 के असतत-समय आवर्ती संकेत के DTFS गुणांक a_(-3)=2 और a_4=1 हैं, एक आवर्त में अन्य गुणांक शून्य हैं। संकेत x[n] है",
+  "options_hi": [
+   "1 + e^(j2pi n/3)",
+   "1 + 2 e^(j pi n/3) cos(pi n/3)",
+   "1 + 2 cos(2pi n/3)",
+   "2 + cos(2pi n/3)"
+  ],
+  "solution_hi": "DTFS गुणांक आवर्त 3 से आवर्ती होते हैं; संश्लेषण x[n]=sum a_k e^(j2pi kn/3) से सही रूप मिलता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2022,
+  "source": "GATE EE 2022, 5 Feb 2022, IIT Kharagpur, Q50 https://www.qualifygate.com/gate-previous-years-papers/ee/2022/",
+  "subject": "Engineering Mathematics",
+  "topic": "Gradient",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For f(x,y,z)=4x^2+7xy+3xz^2, the direction of fastest increase at (1,0,2) is along",
+  "options": [
+   "20i+7j-12k",
+   "20i+7j+12k (unit vector in this direction)",
+   "8i+7j+12k",
+   "20i+7j"
+  ],
+  "answer": 1,
+  "solution": "Gradient = (8x+7y+3z^2)i + 7x j + 6xz k. At (1,0,2) this is 20i+7j+12k; direction is the unit vector along it.",
+  "question_hi": "f(x,y,z)=4x^2+7xy+3xz^2 के लिए (1,0,2) पर सबसे तेज़ वृद्धि की दिशा है",
+  "options_hi": [
+   "20i+7j-12k",
+   "20i+7j+12k (unit vector in this direction)",
+   "8i+7j+12k",
+   "20i+7j"
+  ],
+  "solution_hi": "ग्रेडिएंट (1,0,2) पर 20i+7j+12k है; दिशा इसी के अनुदिश इकाई सदिश है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2022,
+  "source": "GATE EE 2022, 5 Feb 2022, IIT Kharagpur, Q53 https://www.qualifygate.com/gate-previous-years-papers/ee/2022/",
+  "subject": "Electromagnetics",
+  "topic": "Potential between shells",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Two concentric conducting spherical shells have radii c and d (c<d) with potentials V1 at r=c and V2 at r=d. For c<r<d, the potential V(r) is",
+  "options": [
+   "[cd(V2-V1)/((d-c)r)] + (V2d-V1c)/(d-c)",
+   "[cd(V1-V2)/((d-c)r)] + (V2d-V1c)/(d-c)",
+   "V1 + (V2-V1)(r-c)/(d-c)",
+   "[cd(V1-V2)/((d-c)r)] + (V1d-V2c)/(d-c)"
+  ],
+  "answer": 1,
+  "solution": "General solution V=A/r+B. Applying V(c)=V1 and V(d)=V2 gives A=cd(V1-V2)/(d-c) and B=(V2d-V1c)/(d-c).",
+  "question_hi": "त्रिज्या c व d (c<d) के संकेंद्रित चालक गोलीय कोशों के विभव r=c पर V1 और r=d पर V2 हैं। c<r<d के लिए V(r) है",
+  "options_hi": [
+   "[cd(V2-V1)/((d-c)r)] + (V2d-V1c)/(d-c)",
+   "[cd(V1-V2)/((d-c)r)] + (V2d-V1c)/(d-c)",
+   "V1 + (V2-V1)(r-c)/(d-c)",
+   "[cd(V1-V2)/((d-c)r)] + (V1d-V2c)/(d-c)"
+  ],
+  "solution_hi": "सामान्य हल V=A/r+B पर सीमा शर्तें लगाने से A=cd(V1-V2)/(d-c), B=(V2d-V1c)/(d-c)।"
+ }
+]

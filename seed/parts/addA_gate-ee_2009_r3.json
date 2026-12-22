@@ -1,0 +1,54 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 2009,
+  "source": "GATE EE 2009 EE Q.31 paper+official key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Systems",
+  "topic": "Generator Load Sharing",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Three generators are feeding a load of 100 MW. Generator-1: Rating 100 MW, Efficiency 20%, Regulation 0.02 p.u. on 100 MVA base. Generator-2: Rating 100 MW, Efficiency 30%, Regulation 0.04 p.u. Generator-3: Rating 100 MW, Efficiency 40%, Regulation 0.03 p.u. In the event of increased load power demand, which of the following will happen?",
+  "options": [
+   "All the generators will share equal power",
+   "Generator-3 will share more power compared to Generator-1",
+   "Generator-1 will share more power compared to Generator-2",
+   "Generator-2 will share more power compared to Generator-3"
+  ],
+  "answer": 2,
+  "solution": "Load sharing is inverse to regulation (droop). Generator-1 has smallest regulation 0.02, so it shares more than Generator-2 (0.04).",
+  "question_hi": "तीन जनित्र 100 MW भार को दे रहे हैं। जनित्र-1: निर्धारण 100 MW, दक्षता 20%, 100 MVA आधार पर नियमन 0.02 p.u.। जनित्र-2: निर्धारण 100 MW, दक्षता 30%, नियमन 0.04 p.u.। जनित्र-3: निर्धारण 100 MW, दक्षता 40%, नियमन 0.03 p.u.। भार शक्ति माँग बढ़ने पर निम्न में से क्या होगा?",
+  "options_hi": [
+   "सभी जनित्र समान शक्ति साझा करेंगे",
+   "जनित्र-3, जनित्र-1 की तुलना में अधिक शक्ति साझा करेगा",
+   "जनित्र-1, जनित्र-2 की तुलना में अधिक शक्ति साझा करेगा",
+   "जनित्र-2, जनित्र-3 की तुलना में अधिक शक्ति साझा करेगा"
+  ],
+  "solution_hi": "भार साझेदारी नियमन (ड्रूप) के व्युत्क्रमानुपाती होती है। जनित्र-1 का नियमन सबसे छोटा 0.02 है, अतः यह जनित्र-2 (0.04) से अधिक साझा करता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2009,
+  "source": "GATE EE 2009 EE Q.18 paper+official key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Control Systems",
+  "topic": "Routh Array",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The first two rows of Routh's tabulation of a third order equation are as follows: s^3 row: 2, 2; s^2 row: 4, 4. This means there are",
+  "options": [
+   "two roots at s = +/-j and one root in right half s-plane",
+   "two roots at s = +/-j2 and one root in left half s-plane",
+   "two roots at s = +/-j2 and one root in right half s-plane",
+   "two roots at s = +/-j and one root in left half s-plane"
+  ],
+  "answer": 3,
+  "solution": "Polynomial 2s^3+4s^2+2s+4 = 2(s+2)(s^2+1), roots -2 and +/-j.",
+  "question_hi": "तृतीय क्रम समीकरण की राउथ सारणी की पहली दो पंक्तियाँ इस प्रकार हैं: s³ पंक्ति: 2, 2; s² पंक्ति: 4, 4। इसका अर्थ है वहाँ हैं",
+  "options_hi": [
+   "s = ±j पर दो मूल और दाएँ अर्ध s-तल में एक मूल",
+   "s = ±j2 पर दो मूल और बाएँ अर्ध s-तल में एक मूल",
+   "s = ±j2 पर दो मूल और दाएँ अर्ध s-तल में एक मूल",
+   "s = ±j पर दो मूल और बाएँ अर्ध s-तल में एक मूल"
+  ],
+  "solution_hi": "बहुपद 2s³+4s²+2s+4 = 2(s+2)(s²+1), मूल −2 और ±j।"
+ }
+]

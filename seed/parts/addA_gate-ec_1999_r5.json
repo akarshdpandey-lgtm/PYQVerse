@@ -1,0 +1,210 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 1999,
+  "source": "GATE EC 1999 Q1.3; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1999.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Laplace transform properties",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If L[f(t)] = F(s), then L[f(t-T)] (for T > 0, f causal) is equal to",
+  "options": [
+   "e^{sT} F(s)",
+   "e^{-sT} F(s)",
+   "F(s)/(1+e^{sT})",
+   "F(s)/(1-e^{-sT})"
+  ],
+  "answer": 1,
+  "solution": "Time delay by T multiplies the Laplace transform by e^{-sT}.",
+  "question_hi": "यदि L[f(t)] = F(s) हो, तो L[f(t-T)] (T > 0) बराबर है",
+  "options_hi": [
+   "e^{sT} F(s)",
+   "e^{-sT} F(s)",
+   "F(s)/(1+e^{sT})",
+   "F(s)/(1-e^{-sT})"
+  ],
+  "solution_hi": "T विलंब से Laplace transform e^{-sT} से गुणा हो जाता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1999,
+  "source": "GATE EC 1999 Q1.15; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1999.pdf",
+  "subject": "Control Systems",
+  "topic": "Gain margin",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The gain margin (in dB) of a system having loop transfer function G(s)H(s) = 2/(s(s+1)) is",
+  "options": [
+   "0",
+   "3",
+   "6",
+   "infinity"
+  ],
+  "answer": 3,
+  "solution": "Phase reaches -180 degrees only as frequency tends to infinity, where magnitude tends to zero, so gain margin is infinite.",
+  "question_hi": "लूप स्थानांतरण फलन G(s)H(s) = 2/(s(s+1)) वाले तंत्र का लाभ मार्जिन (dB में) है",
+  "options_hi": [
+   "0",
+   "3",
+   "6",
+   "अनंत"
+  ],
+  "solution_hi": "कला -180 डिग्री केवल आवृत्ति के अनंत की ओर जाने पर पहुँचती है, जहाँ परिमाण शून्य की ओर जाता है, इसलिए लाभ मार्जिन अनंत है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1999,
+  "source": "GATE EC 1999 Q1.16; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1999.pdf",
+  "subject": "Control Systems",
+  "topic": "Controllability and observability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The system described by state equations x-dot = [[0,1],[2,-3]] x + [0,1]^T u, y = [1 1] x is",
+  "options": [
+   "controllable and observable",
+   "controllable, but not observable",
+   "observable, but not controllable",
+   "neither controllable nor observable"
+  ],
+  "answer": 0,
+  "solution": "Controllability matrix [B, AB] = [[0,1],[1,-3]] and observability matrix [C; CA] = [[1,1],[2,-2]] both have rank 2.",
+  "question_hi": "अवस्था समीकरण x-dot = [[0,1],[2,-3]] x + [0,1]^T u, y = [1 1] x वाला तंत्र है",
+  "options_hi": [
+   "नियंत्रणीय और प्रेक्षणीय",
+   "नियंत्रणीय, पर प्रेक्षणीय नहीं",
+   "प्रेक्षणीय, पर नियंत्रणीय नहीं",
+   "न नियंत्रणीय न प्रेक्षणीय"
+  ],
+  "solution_hi": "नियंत्रणीयता आव्यूह [B, AB] और प्रेक्षणीयता आव्यूह [C; CA] दोनों की कोटि 2 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1999,
+  "source": "GATE EC 1999 Q1.20; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1999.pdf",
+  "subject": "Communications",
+  "topic": "Modulation bandwidth",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A modulated signal is given by s(t) = m1(t) cos(2 pi fc t) + m2(t) sin(2 pi fc t), where baseband signals m1(t) and m2(t) have bandwidths of 10 kHz and 15 kHz respectively. The bandwidth of the modulated signal, in kHz, is",
+  "options": [
+   "10",
+   "15",
+   "25",
+   "30"
+  ],
+  "answer": 3,
+  "solution": "The wider baseband (15 kHz) sets the extent on each side of fc, so total bandwidth is 2 x 15 = 30 kHz.",
+  "question_hi": "s(t) = m1(t) cos(2 pi fc t) + m2(t) sin(2 pi fc t) में m1 और m2 की बैंडविड्थ क्रमशः 10 kHz और 15 kHz है। मॉडुलित संकेत की बैंडविड्थ (kHz में) है",
+  "options_hi": [
+   "10",
+   "15",
+   "25",
+   "30"
+  ],
+  "solution_hi": "अधिक चौड़ा आधार बैंड (15 kHz) fc के दोनों ओर विस्तार तय करता है, इसलिए कुल बैंडविड्थ 2 x 15 = 30 kHz है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1999,
+  "source": "GATE EC 1999 Q1.21; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1999.pdf",
+  "subject": "Communications",
+  "topic": "Complex envelope",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A modulated signal is given by s(t) = e^{-at} cos[(omega_c + delta omega) t] u(t), where a, omega_c and delta omega are positive constants and omega_c >> delta omega. The complex envelope of s(t) with respect to carrier omega_c is",
+  "options": [
+   "exp(-at) exp[j(omega_c + delta omega)t] u(t)",
+   "exp(-at) exp(j delta omega t) u(t)",
+   "exp[j delta omega t] u(t)",
+   "exp[(j omega_c + delta omega)t] u(t)"
+  ],
+  "answer": 1,
+  "solution": "Removing the carrier e^{j omega_c t} leaves e^{-at} e^{j delta omega t} u(t).",
+  "question_hi": "s(t) = e^{-at} cos[(omega_c + delta omega) t] u(t) का वाहक omega_c के सापेक्ष सम्मिश्र आवरण है",
+  "options_hi": [
+   "exp(-at) exp[j(omega_c + delta omega)t] u(t)",
+   "exp(-at) exp(j delta omega t) u(t)",
+   "exp[j delta omega t] u(t)",
+   "exp[(j omega_c + delta omega)t] u(t)"
+  ],
+  "solution_hi": "वाहक e^{j omega_c t} हटाने पर e^{-at} e^{j delta omega t} u(t) शेष रहता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1999,
+  "source": "GATE EC 1999 Q1.24; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1999.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Cavity modes",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following will NOT exist in a rectangular resonant cavity?",
+  "options": [
+   "TE110",
+   "TE011",
+   "TM110",
+   "TM111"
+  ],
+  "answer": 0,
+  "solution": "In a cavity TE modes need p >= 1 for the axial index; TE110 has p = 0 and cannot exist, unlike the others.",
+  "question_hi": "आयताकार अनुनाद गुहिका में निम्न में से कौन-सी विधा विद्यमान नहीं होगी?",
+  "options_hi": [
+   "TE110",
+   "TE011",
+   "TM110",
+   "TM111"
+  ],
+  "solution_hi": "गुहिका में TE विधाओं के लिए अक्षीय सूचकांक p >= 1 चाहिए; TE110 में p = 0 है, इसलिए यह विद्यमान नहीं हो सकती।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1999,
+  "source": "GATE EC 1999 Q1.25; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1999.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Wave equation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following will NOT satisfy the wave equation?",
+  "options": [
+   "50 e^{j(omega t - 3z)}",
+   "sin[omega(10z + 5t)]",
+   "cos(y^2 + 5t)",
+   "sin(x) cos(t)"
+  ],
+  "answer": 2,
+  "solution": "cos(y^2+5t) has a y-dependent spatial frequency and does not satisfy the linear wave equation with constant wave speed.",
+  "question_hi": "निम्न में से कौन-सा तरंग समीकरण को संतुष्ट नहीं करेगा?",
+  "options_hi": [
+   "50 e^{j(omega t - 3z)}",
+   "sin[omega(10z + 5t)]",
+   "cos(y^2 + 5t)",
+   "sin(x) cos(t)"
+  ],
+  "solution_hi": "cos(y^2+5t) की स्थानिक आवृत्ति y पर निर्भर है और यह नियत तरंग चाल वाले रैखिक तरंग समीकरण को संतुष्ट नहीं करता।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1999,
+  "source": "GATE EC 1999 Q2.1; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1999.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Fourier series",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The Fourier series representation of an impulse train s(t) = sum over n of delta(t - nT0) is",
+  "options": [
+   "(1/T0) sum over n of exp(-j pi n t/T0)",
+   "(1/T0) sum over n of exp(j pi n t/T0)",
+   "(1/T0) sum over n of exp(j 2 pi n t/T0)",
+   "(2/T0) sum over n of exp(j 2 pi n t/T0)"
+  ],
+  "answer": 2,
+  "solution": "All Fourier coefficients of an impulse train equal 1/T0, with fundamental frequency 2 pi/T0.",
+  "question_hi": "आवेग श्रेणी s(t) = delta(t - nT0) के योग का Fourier श्रेणी निरूपण है",
+  "options_hi": [
+   "(1/T0) sum over n of exp(-j pi n t/T0)",
+   "(1/T0) sum over n of exp(j pi n t/T0)",
+   "(1/T0) sum over n of exp(j 2 pi n t/T0)",
+   "(2/T0) sum over n of exp(j 2 pi n t/T0)"
+  ],
+  "solution_hi": "आवेग श्रेणी के सभी Fourier गुणांक 1/T0 होते हैं और मूल आवृत्ति 2 pi/T0 होती है।"
+ }
+]

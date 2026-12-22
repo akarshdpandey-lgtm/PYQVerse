@@ -1,0 +1,210 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 1994,
+  "source": "GATE-CS 1994 | https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1994/OFKqoJ1obi99ehBX (solved source; answer independently verified, not official key)",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Graph Traversal",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following statements about optimal binary search trees and graph traversals is false?",
+  "options": [
+   "Optimal binary search tree construction can be performed efficiently using dynamic programming.",
+   "Breadth-first search cannot be used to find connected components of a graph",
+   "Given the prefix and postfix walks over a binary tree, the binary tree cannot be uniquely constructed.",
+   "Depth-first search can be used to find connected components of a graph."
+  ],
+  "answer": 1,
+  "solution": "BFS from an unvisited vertex visits exactly its connected component; repeating from unvisited vertices finds all components. So the BFS statement is false.",
+  "question_hi": "निम्नलिखित में से कौन-सा कथन असत्य है?",
+  "options_hi": [
+   "Optimal binary search tree का निर्माण dynamic programming से कुशलतापूर्वक किया जा सकता है।",
+   "Breadth-first search से graph के connected components नहीं खोजे जा सकते।",
+   "Binary tree के prefix और postfix walks से tree अद्वितीय रूप से नहीं बनाया जा सकता।",
+   "Depth-first search से graph के connected components खोजे जा सकते हैं।"
+  ],
+  "solution_hi": "BFS किसी unvisited vertex से ठीक उसका connected component घूमता है; unvisited vertices से दोहराने पर सभी components मिलते हैं। अतः BFS वाला कथन असत्य है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1994,
+  "source": "GATE-CS 1994 | https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1994/OFKqoJ1obi99ehBX (solved source; answer independently verified, not official key)",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Recurrence Relations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The recurrence relation that arises in relation with the complexity of binary search is:",
+  "options": [
+   "T(n) = 2T(n/2) + 1",
+   "T(n) = T(n/2) + 1",
+   "T(n) = T(n/2) + log n",
+   "T(n) = T(n/2) + n"
+  ],
+  "answer": 1,
+  "solution": "Binary search does constant work at the middle element and recurses on only one half, giving T(n)=T(n/2)+1.",
+  "question_hi": "Binary search की complexity से संबंधित recurrence relation है:",
+  "options_hi": [
+   "T(n) = 2T(n/2) + 1",
+   "T(n) = T(n/2) + 1",
+   "T(n) = T(n/2) + log n",
+   "T(n) = T(n/2) + n"
+  ],
+  "solution_hi": "Binary search मध्य element पर constant कार्य करके केवल एक आधे भाग पर recurse करता है, इसलिए T(n)=T(n/2)+1 होता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1994,
+  "source": "GATE-CS 1994 Q1 | https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1994/OFKqoJ1obi99ehBX (solved source; answer independently verified, not official key)",
+  "subject": "Discrete Mathematics",
+  "topic": "Combinatorics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The number of substrings (of all lengths inclusive) that can be formed from a character string of length n is",
+  "options": [
+   "n",
+   "n^2",
+   "n(n-1)/2",
+   "n(n+1)/2"
+  ],
+  "answer": 3,
+  "solution": "For each starting position i there are n-i+1 choices of end position; summing gives n(n+1)/2.",
+  "question_hi": "लंबाई n की character string से बनने वाले substrings (सभी लंबाइयों सहित) की संख्या है:",
+  "options_hi": [
+   "n",
+   "n^2",
+   "n(n-1)/2",
+   "n(n+1)/2"
+  ],
+  "solution_hi": "प्रत्येक प्रारंभिक स्थिति i के लिए अंत की n-i+1 पसंदें हैं; योग करने पर n(n+1)/2 मिलता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1994,
+  "source": "GATE-CS 1994 | https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1994/OFKqoJ1obi99ehBX (solved source; answer independently verified, not official key)",
+  "subject": "Engineering Mathematics",
+  "topic": "Linear Algebra",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If A and B are real symmetric matrices of size n x n, then which one of the following is true?",
+  "options": [
+   "A A' = I",
+   "A = A^-1",
+   "AB = BA",
+   "(AB)' = BA"
+  ],
+  "answer": 3,
+  "solution": "(AB)' = B'A' = BA since A'=A and B'=B for symmetric matrices.",
+  "question_hi": "यदि A और B आकार n x n की real symmetric matrices हैं, तो निम्नलिखित में से कौन-सा सत्य है?",
+  "options_hi": [
+   "A A' = I",
+   "A = A^-1",
+   "AB = BA",
+   "(AB)' = BA"
+  ],
+  "solution_hi": "(AB)' = B'A' = BA, क्योंकि symmetric matrices के लिए A'=A और B'=B होता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1994,
+  "source": "GATE-CS 1994 | https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1994/OFKqoJ1obi99ehBX (solved source; answer independently verified, not official key)",
+  "subject": "Discrete Mathematics",
+  "topic": "Group Theory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Some group (G, o) is known to be abelian. Then, which one of the following is true for G?",
+  "options": [
+   "g = g^-1 for all g in G",
+   "g = g^2 for all g in G",
+   "(g o h)^2 = g^2 o h^2 for all g, h in G",
+   "G is finite"
+  ],
+  "answer": 2,
+  "solution": "In an abelian group (gh)^2 = ghgh = gghh = g^2h^2 by commutativity. The other statements need not hold.",
+  "question_hi": "कोई group (G, o) abelian ज्ञात है। तब G के लिए निम्नलिखित में से कौन-सा सत्य है?",
+  "options_hi": [
+   "सभी g in G के लिए g = g^-1",
+   "सभी g in G के लिए g = g^2",
+   "सभी g, h in G के लिए (g o h)^2 = g^2 o h^2",
+   "G finite है"
+  ],
+  "solution_hi": "Abelian group में commutativity से (gh)^2 = ghgh = gghh = g^2h^2 होता है। अन्य कथन आवश्यक नहीं हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1994,
+  "source": "GATE-CS 1994 | https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1994/OFKqoJ1obi99ehBX (solved source; answer independently verified, not official key)",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Let A and B be any two arbitrary events, then which one of the following is true?",
+  "options": [
+   "P(A union B) = P(A) + P(B)",
+   "P(A intersection B) = P(A) P(B)",
+   "P(A | B) = P(A) / P(B)",
+   "P(A union B) = P(A) + P(B) - P(A intersection B)"
+  ],
+  "answer": 3,
+  "solution": "The addition rule P(A union B)=P(A)+P(B)-P(A intersection B) holds for all events; the others need extra assumptions.",
+  "question_hi": "मान लीजिए A और B कोई दो arbitrary events हैं, तो निम्नलिखित में से कौन-सा सत्य है?",
+  "options_hi": [
+   "P(A union B) = P(A) + P(B)",
+   "P(A intersection B) = P(A) P(B)",
+   "P(A | B) = P(A) / P(B)",
+   "P(A union B) = P(A) + P(B) - P(A intersection B)"
+  ],
+  "solution_hi": "योग नियम P(A union B)=P(A)+P(B)-P(A intersection B) सभी events के लिए सत्य है; अन्य के लिए अतिरिक्त मान्यताएँ चाहिए।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1994,
+  "source": "GATE-CS 1994 | https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1994/OFKqoJ1obi99ehBX (solved source; answer independently verified, not official key)",
+  "subject": "Engineering Mathematics",
+  "topic": "Linear Algebra",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The rank of the matrix [[0, 0, -3], [9, 3, 5], [3, 1, 1]] is",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": 2,
+  "solution": "The determinant is 0, while the 2x2 minor from rows 1-2 and columns 2-3 equals 9, which is non-zero; hence the rank is 2.",
+  "question_hi": "Matrix [[0, 0, -3], [9, 3, 5], [3, 1, 1]] की rank है:",
+  "options_hi": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "solution_hi": "सारणिक शून्य है, जबकि पंक्तियों 1-2 और स्तंभों 2-3 से बना 2x2 उपसारणिक 9 है, जो अशून्य है; अतः rank 2 है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1994,
+  "source": "GATE-CS 1994 | https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1994/OFKqoJ1obi99ehBX (solved source; answer independently verified, not official key)",
+  "subject": "Theory of Computation",
+  "topic": "Automata Conversions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following conversions is not possible (algorithmically)?",
+  "options": [
+   "Regular grammar to context-free grammar",
+   "Non-deterministic finite automaton to deterministic finite automaton",
+   "Non-deterministic pushdown automaton to deterministic pushdown automaton",
+   "Non-deterministic Turing machine to deterministic Turing machine"
+  ],
+  "answer": 2,
+  "solution": "NPDA are strictly more powerful than DPDA (e.g. even palindromes), so no algorithmic conversion exists. The other conversions are standard.",
+  "question_hi": "निम्नलिखित में से कौन-सा conversion (algorithmically) संभव नहीं है?",
+  "options_hi": [
+   "Regular grammar से context-free grammar",
+   "Non-deterministic finite automaton से deterministic finite automaton",
+   "Non-deterministic pushdown automaton से deterministic pushdown automaton",
+   "Non-deterministic Turing machine से deterministic Turing machine"
+  ],
+  "solution_hi": "NPDA, DPDA से strictly अधिक शक्तिशाली हैं (जैसे even palindromes), इसलिए कोई algorithmic conversion नहीं है। अन्य conversions मानक हैं।"
+ }
+]

@@ -1,0 +1,106 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 1989,
+  "source": "GATE ECE 1989 Q8 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-1989/en.pdf",
+  "subject": "Communications",
+  "topic": "Gaussian Noise - Half Wave Rectifier",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Zero mean Gaussian noise of variance N is applied to a half wave rectifier. The mean squared value of the rectifier output will be:",
+  "options": [
+   "Zero",
+   "N/2",
+   "N/√2",
+   "N"
+  ],
+  "answer": 1,
+  "solution": "The rectifier passes only the positive half, which carries half the total mean-square value N, so the output mean square is N/2.",
+  "question_hi": "प्रसरण N वाला शून्य-माध्य Gaussian शोर एक अर्ध-तरंग दिष्टकारी को दिया जाता है। दिष्टकारी आउटपुट का माध्य-वर्ग मान होगा:",
+  "options_hi": [
+   "शून्य",
+   "N/2",
+   "N/√2",
+   "N"
+  ],
+  "solution_hi": "दिष्टकारी केवल धनात्मक अर्ध भाग को जाने देता है, जिसमें कुल माध्य-वर्ग मान N का आधा होता है, अतः आउटपुट माध्य-वर्ग N/2 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1989,
+  "source": "GATE ECE 1989 Q17 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-1989/en.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Skin Depth",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The skin-depth of copper at a frequency of 3 GHz is 1 micron (10⁻⁶ metre). At 12 GHz, for a non-magnetic conductor whose conductivity is 1/9 times that of copper, the skin-depth would be",
+  "options": [
+   "√(9×4) microns",
+   "√(9/4) microns",
+   "√(4/9) microns",
+   "1/√(9×4) microns"
+  ],
+  "answer": 1,
+  "solution": "Skin depth δ ∝ 1/√(fσ). Frequency ×4 and conductivity ×(1/9) give δ factor √(9/4), so δ = √(9/4) microns.",
+  "question_hi": "3 GHz आवृत्ति पर ताँबे की स्किन-गहराई 1 माइक्रोन (10⁻⁶ मीटर) है। 12 GHz पर, एक अचुंबकीय चालक के लिए जिसकी चालकता ताँबे की 1/9 गुना है, स्किन-गहराई होगी",
+  "options_hi": [
+   "√(9×4) माइक्रोन",
+   "√(9/4) माइक्रोन",
+   "√(4/9) माइक्रोन",
+   "1/√(9×4) माइक्रोन"
+  ],
+  "solution_hi": "स्किन गहराई δ ∝ 1/√(fσ)। आवृत्ति ×4 और चालकता ×(1/9) से δ का गुणक √(9/4) होता है, अतः δ = √(9/4) माइक्रोन।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1989,
+  "source": "GATE ECE 1989 Q18 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-1989/en.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Transmission Line - VSWR",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A 50 ohm lossless transmission line has a pure reactance of (j100) ohms as its load. The VSWR in the line is:",
+  "options": [
+   "1/2",
+   "2",
+   "4",
+   "∞"
+  ],
+  "answer": 3,
+  "solution": "A purely reactive load reflects all incident power, |Γ| = 1, so VSWR = (1+|Γ|)/(1-|Γ|) = ∞.",
+  "question_hi": "50 ohm की हानिरहित संचरण लाइन का लोड (j100) ohm का शुद्ध प्रतिघात है। लाइन में VSWR है:",
+  "options_hi": [
+   "1/2",
+   "2",
+   "4",
+   "∞"
+  ],
+  "solution_hi": "शुद्ध प्रतिघाती लोड सारी आपतित शक्ति परावर्तित करता है, |Γ| = 1, अतः VSWR = (1+|Γ|)/(1-|Γ|) = ∞।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1989,
+  "source": "GATE ECE 1989 Q25 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-1989/en.pdf",
+  "subject": "Electric Circuits",
+  "topic": "Maximum Power Transfer - Ideal Transformer",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A load, Z_L = R_L + jX_L is to be matched, using an ideal transformer, to a generator of internal impedance, Z_S = R_S + jX_S. The turns ratio of the transformer required is",
+  "options": [
+   "√|Z_S/Z_L|",
+   "√|R_L/R_S|",
+   "√|R_L/Z_S|",
+   "√|Z_L/R_S|"
+  ],
+  "answer": 0,
+  "solution": "An ideal transformer scales impedance by the square of the turns ratio; matching magnitudes requires ratio = √|Z_S/Z_L|.",
+  "question_hi": "एक लोड Z_L = R_L + jX_L को आदर्श ट्रांसफॉर्मर द्वारा आंतरिक प्रतिबाधा Z_S = R_S + jX_S वाले जनरेटर से मैच करना है। आवश्यक ट्रांसफॉर्मर का फेरा अनुपात है",
+  "options_hi": [
+   "√|Z_S/Z_L|",
+   "√|R_L/R_S|",
+   "√|R_L/Z_S|",
+   "√|Z_L/R_S|"
+  ],
+  "solution_hi": "आदर्श ट्रांसफॉर्मर प्रतिबाधा को फेरा अनुपात के वर्ग से बदलता है; परिमाण मैच करने के लिए अनुपात = √|Z_S/Z_L| चाहिए।"
+ }
+]

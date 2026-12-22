@@ -1,0 +1,210 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2013,
+  "source": "GATE CS 2013 GA (tourist average speed) — https://turingprep.com/gate/cse/2013/ — official key IIT Bombay (booklet code A numbering)",
+  "subject": "General Aptitude",
+  "topic": "Average speed",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A tourist covers half of his journey by train at 60 km/h, half of the remainder by bus at 30 km/h and the rest by cycle at 10 km/h. The average speed of the tourist in km/h during his entire journey is",
+  "options": [
+   "36",
+   "30",
+   "24",
+   "18"
+  ],
+  "answer": 2,
+  "solution": "Let the journey be 4 units: 2 by train (1/30 h), 1 by bus (1/30 h), 1 by cycle (1/10 h). Total time = 1/6 h for 4 units, so average speed = 4 / (1/6) = 24 km/h.",
+  "question_hi": "एक पर्यटक अपनी यात्रा का आधा भाग train से 60 km/h पर, शेष का आधा भाग bus से 30 km/h पर और बाकी cycle से 10 km/h पर तय करता है। पूरी यात्रा के दौरान पर्यटक की औसत चाल km/h में है",
+  "options_hi": [
+   "36",
+   "30",
+   "24",
+   "18"
+  ],
+  "solution_hi": "यात्रा को 4 इकाई मानें: 2 train से (1/30 घंटा), 1 bus से (1/30 घंटा), 1 cycle से (1/10 घंटा)। कुल समय = 1/6 घंटा, इसलिए औसत चाल = 4 / (1/6) = 24 km/h।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2013,
+  "source": "GATE CS 2013 Q1 — https://turingprep.com/gate/cse/2013/ — official key IIT Bombay (booklet code A numbering)",
+  "subject": "Discrete Mathematics",
+  "topic": "Binary operations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A binary operation (oplus) on a set of integers is defined as x (oplus) y = x^2 + y^2. Which one of the following statements is TRUE about (oplus)?",
+  "options": [
+   "Commutative but not associative",
+   "Both commutative and associative",
+   "Associative but not commutative",
+   "Neither commutative nor associative"
+  ],
+  "answer": 0,
+  "solution": "x (oplus) y = x^2 + y^2 = y^2 + x^2 = y (oplus) x, so it is commutative. But (x (oplus) y) (oplus) z = (x^2+y^2)^2 + z^2 while x (oplus) (y (oplus) z) = x^2 + (y^2+z^2)^2, which differ in general, so it is not associative.",
+  "question_hi": "पूर्णांकों के समुच्चय पर द्विआधारी संक्रिया (oplus) इस प्रकार परिभाषित है: x (oplus) y = x^2 + y^2। (oplus) के बारे में कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "Commutative परंतु associative नहीं",
+   "Commutative और associative दोनों",
+   "Associative परंतु commutative नहीं",
+   "न commutative, न associative"
+  ],
+  "solution_hi": "x (oplus) y = x^2 + y^2 = y^2 + x^2 = y (oplus) x, इसलिए यह commutative है। परंतु (x (oplus) y) (oplus) z = (x^2+y^2)^2 + z^2 जबकि x (oplus) (y (oplus) z) = x^2 + (y^2+z^2)^2, जो सामान्यतः भिन्न हैं, इसलिए यह associative नहीं है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2013,
+  "source": "GATE CS 2013 Q8 — https://turingprep.com/gate/cse/2013/ — official key IIT Bombay (booklet code A numbering)",
+  "subject": "Theory of Computation",
+  "topic": "Regular languages",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the languages L1 = phi (the empty language) and L2 = {a}. Which one of the following represents L1 L2* union L1* ?",
+  "options": [
+   "{epsilon}",
+   "phi",
+   "a*",
+   "{epsilon, a}"
+  ],
+  "answer": 0,
+  "solution": "L1 L2* = phi concatenated with anything = phi. L1* = phi* = {epsilon}. Their union is {epsilon}.",
+  "question_hi": "Languages L1 = phi (रिक्त language) और L2 = {a} पर विचार करें। निम्न में से कौन L1 L2* union L1* को दर्शाता है?",
+  "options_hi": [
+   "{epsilon}",
+   "phi",
+   "a*",
+   "{epsilon, a}"
+  ],
+  "solution_hi": "L1 L2* = phi का किसी से भी concatenation = phi। L1* = phi* = {epsilon}। इनका union {epsilon} है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2013,
+  "source": "GATE CS 2013 (continuity at x = 3) — https://turingprep.com/gate/cse/2013/ — official key IIT Bombay (booklet code A numbering)",
+  "subject": "Engineering Mathematics",
+  "topic": "Continuity",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following functions is continuous at x = 3?",
+  "options": [
+   "f(x) = 2 if x = 3; x - 1 if x > 3; (x + 3)/3 if x < 3",
+   "f(x) = 4 if x = 3; 8 - x if x != 3",
+   "f(x) = x + 3 if x <= 3; x - 4 if x > 3",
+   "f(x) = 1/(x^3 - 27) if x != 3"
+  ],
+  "answer": 0,
+  "solution": "For the first function, left limit = (3+3)/3 = 2, right limit = 3-1 = 2, and f(3) = 2, so it is continuous at x = 3. The others have a jump or are undefined at x = 3.",
+  "question_hi": "निम्न में से कौन-सा फलन x = 3 पर सतत (continuous) है?",
+  "options_hi": [
+   "f(x) = 2 यदि x = 3; x - 1 यदि x > 3; (x + 3)/3 यदि x < 3",
+   "f(x) = 4 यदि x = 3; 8 - x यदि x != 3",
+   "f(x) = x + 3 यदि x <= 3; x - 4 यदि x > 3",
+   "f(x) = 1/(x^3 - 27) यदि x != 3"
+  ],
+  "solution_hi": "पहले फलन के लिए बाईं सीमा = (3+3)/3 = 2, दाईं सीमा = 3-1 = 2, और f(3) = 2 है, इसलिए यह x = 3 पर सतत है। अन्य में jump है या वे x = 3 पर अपरिभाषित हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2013,
+  "source": "GATE CS 2013 Q31 — https://turingprep.com/gate/cse/2013/ — official key IIT Bombay (booklet code A numbering)",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Time complexity",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following function:\nint unknown(int n) { int i, j, k = 0; for (i = n/2; i <= n; i++) for (j = 2; j <= n; j = j*2) k = k + n/2; return (k); }\nThe return value of the function is",
+  "options": [
+   "Theta(n^2)",
+   "Theta(n^2 log n)",
+   "Theta(n^3)",
+   "Theta(n^3 log n)"
+  ],
+  "answer": 1,
+  "solution": "The outer loop runs Theta(n) times, the inner loop Theta(log n) times, and each inner iteration adds n/2 = Theta(n). So k = Theta(n x log n x n) = Theta(n^2 log n).",
+  "question_hi": "निम्न function पर विचार करें:\nint unknown(int n) { int i, j, k = 0; for (i = n/2; i <= n; i++) for (j = 2; j <= n; j = j*2) k = k + n/2; return (k); }\nFunction का return value है",
+  "options_hi": [
+   "Theta(n^2)",
+   "Theta(n^2 log n)",
+   "Theta(n^3)",
+   "Theta(n^3 log n)"
+  ],
+  "solution_hi": "बाहरी loop Theta(n) बार, आंतरिक loop Theta(log n) बार चलता है, और प्रत्येक आंतरिक iteration n/2 = Theta(n) जोड़ता है। इसलिए k = Theta(n x log n x n) = Theta(n^2 log n)।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2013,
+  "source": "GATE CS 2013 Q40 — https://turingprep.com/gate/cse/2013/ — official key IIT Bombay (booklet code A numbering)",
+  "subject": "Operating Systems",
+  "topic": "Semaphores",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A computation generates arrays a and b with a[i] = f(i) and b[i] = g(a[i]) for 0 <= i < n. It is decomposed into concurrent processes X (computes a) and Y (computes b), using two binary semaphores R and S, both initialized to zero. Array a is shared. Process X: for (i=0; i<n; i++) { a[i] = f(i); ExitX(R, S); } Process Y: for (i=0; i<n; i++) { EntryY(R, S); b[i] = g(a[i]); } Which one of the following represents the CORRECT implementations of ExitX and EntryY?",
+  "options": [
+   "ExitX: P(R); V(S);  EntryY: P(S); V(R);",
+   "ExitX: V(R); V(S);  EntryY: P(R); P(S);",
+   "ExitX: P(S); V(R);  EntryY: V(S); P(R);",
+   "ExitX: V(R); P(S);  EntryY: V(S); P(R);"
+  ],
+  "answer": 2,
+  "solution": "Y must wait until X has produced a[i], and X must not overwrite a[i] before Y has consumed it. The hand-shaking pair ExitX: P(S); V(R) with EntryY: V(S); P(R) enforces this alternation with both semaphores starting at 0.",
+  "question_hi": "एक computation arrays a और b बनाती है, जहाँ 0 <= i < n के लिए a[i] = f(i) और b[i] = g(a[i]) है। इसे concurrent processes X (a बनाता है) और Y (b बनाता है) में बाँटा गया है, जिनमें दो binary semaphores R और S हैं, दोनों शून्य से शुरू होते हैं। Array a साझा है। Process X: for (i=0; i<n; i++) { a[i] = f(i); ExitX(R, S); } Process Y: for (i=0; i<n; i++) { EntryY(R, S); b[i] = g(a[i]); } ExitX और EntryY के सही implementations कौन-से हैं?",
+  "options_hi": [
+   "ExitX: P(R); V(S);  EntryY: P(S); V(R);",
+   "ExitX: V(R); V(S);  EntryY: P(R); P(S);",
+   "ExitX: P(S); V(R);  EntryY: V(S); P(R);",
+   "ExitX: V(R); P(S);  EntryY: V(S); P(R);"
+  ],
+  "solution_hi": "Y को तब तक प्रतीक्षा करनी चाहिए जब तक X a[i] न बना दे, और X को a[i] तब तक नहीं बदलना चाहिए जब तक Y उसे उपयोग न कर ले। ExitX: P(S); V(R) और EntryY: V(S); P(R) की जोड़ी दोनों semaphores के शून्य से शुरू होने पर यह alternation सुनिश्चित करती है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2013,
+  "source": "GATE CS 2013 Q32 — https://turingprep.com/gate/cse/2013/ — official key IIT Bombay (booklet code A numbering)",
+  "subject": "Theory of Computation",
+  "topic": "Language classes",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the languages L1 = { 0^p 1^q 0^r | p, q, r >= 0 } and L2 = { 0^p 1^q 0^r | p, q, r >= 0, p != r }. Which one of the following statements is FALSE?",
+  "options": [
+   "L2 is context-free.",
+   "L1 intersection L2 is context-free.",
+   "Complement of L2 is recursive.",
+   "Complement of L1 is context-free but not regular."
+  ],
+  "answer": 3,
+  "solution": "L1 is regular (0*1*0*), so its complement is also regular, hence context-free but regular. The statement claiming it is not regular is false. L2 and L1 intersection L2 = L2 are context-free, and CFLs are recursive, so complements are recursive.",
+  "question_hi": "Languages L1 = { 0^p 1^q 0^r | p, q, r >= 0 } और L2 = { 0^p 1^q 0^r | p, q, r >= 0, p != r } पर विचार करें। कौन-सा कथन असत्य (FALSE) है?",
+  "options_hi": [
+   "L2 context-free है।",
+   "L1 intersection L2 context-free है।",
+   "L2 का complement recursive है।",
+   "L1 का complement context-free है परंतु regular नहीं है।"
+  ],
+  "solution_hi": "L1 regular है (0*1*0*), इसलिए इसका complement भी regular है। यह दावा कि वह regular नहीं है, असत्य है। L2 और L1 intersection L2 = L2 context-free हैं, और CFL recursive होते हैं, इसलिए complements recursive हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2013,
+  "source": "GATE CS 2013 (smallest 8-bit 2's complement integer) — https://turingprep.com/gate/cse/2013/ — official key IIT Bombay",
+  "subject": "Digital Circuits",
+  "topic": "Number representation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The smallest integer that can be represented by an 8-bit number in 2's complement form is",
+  "options": [
+   "-256",
+   "-128",
+   "-127",
+   "0"
+  ],
+  "answer": 1,
+  "solution": "An n-bit 2's complement number ranges from -2^(n-1) to 2^(n-1)-1. For n = 8 the range is -128 to 127, so the smallest integer is -128.",
+  "question_hi": "8-bit संख्या द्वारा 2's complement रूप में दर्शाया जा सकने वाला सबसे छोटा पूर्णांक है",
+  "options_hi": [
+   "-256",
+   "-128",
+   "-127",
+   "0"
+  ],
+  "solution_hi": "n-bit 2's complement संख्या का परिसर -2^(n-1) से 2^(n-1)-1 तक होता है। n = 8 के लिए परिसर -128 से 127 है, इसलिए सबसे छोटा पूर्णांक -128 है।"
+ }
+]

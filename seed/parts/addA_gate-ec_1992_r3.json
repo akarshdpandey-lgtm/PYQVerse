@@ -1,0 +1,54 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 1992,
+  "source": "GATE ECE 1992 Q9 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-1992/en.pdf",
+  "subject": "Communications",
+  "topic": "DPSK - Differential Encoding",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The bit stream 01001 is differentially encoded using 'Delay and Ex-OR' scheme for DPSK transmission. Assuming the reference bit as a '1' and assigning phases of '0' and 'π' for 1's and 0's respectively, in the encoded sequence, the transmitted phase sequence becomes",
+  "options": [
+   "π 0 π π 0",
+   "0 π π 0 0",
+   "0 π π π 0",
+   "π π 0 π π"
+  ],
+  "answer": 2,
+  "solution": "Delay-and-XOR encoding with reference 1 gives encoded bits 1,0,0,0,1, whose phases (1→0, 0→π) are 0, π, π, π, 0.",
+  "question_hi": "बिट स्ट्रीम 01001 को DPSK संचरण के लिए 'Delay and Ex-OR' योजना से विभेदक रूप से कूटबद्ध किया जाता है। संदर्भ बिट '1' मानते हुए और 1 तथा 0 के लिए क्रमशः '0' और 'π' कला देते हुए, कूटबद्ध अनुक्रम में संचरित कला अनुक्रम बनता है",
+  "options_hi": [
+   "π 0 π π 0",
+   "0 π π 0 0",
+   "0 π π π 0",
+   "π π 0 π π"
+  ],
+  "solution_hi": "संदर्भ 1 के साथ Delay-and-XOR कूटबद्धन से बिट 1,0,0,0,1 मिलते हैं, जिनकी कलाएँ (1→0, 0→π) 0, π, π, π, 0 हैं।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1992,
+  "source": "GATE ECE 1992 Q30 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-1992/en.pdf",
+  "subject": "Electronic Devices",
+  "topic": "Excess Carriers - Generation Rate",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A semiconductor is irradiated with light such that carriers are uniformly generated throughout its volume. The semiconductor is n-type with N_D = 10¹⁹/cm³. If the excess electron concentration in the steady state is Δn = 10¹⁵/cm³ and if τ_p = 10 μsec [minority carrier life time], the generation rate due to irradiation",
+  "options": [
+   "is 10²⁰ e-h pairs/cm³/sec",
+   "is 10²⁴ e-h pairs/cm³/sec",
+   "is 10¹⁰ e-h pairs/cm³/sec",
+   "cannot be determined as the given data is insufficient"
+  ],
+  "answer": 0,
+  "solution": "In steady state G = Δp/τ_p = Δn/τ_p = 10¹⁵/(10×10⁻⁶) = 10²⁰ e-h pairs/cm³/sec.",
+  "question_hi": "एक अर्धचालक को प्रकाश से इस प्रकार विकिरित किया जाता है कि वाहक उसके पूरे आयतन में समान रूप से उत्पन्न होते हैं। अर्धचालक n-प्रकार का है, N_D = 10¹⁹/cm³। यदि स्थायी अवस्था में अतिरिक्त इलेक्ट्रॉन सांद्रता Δn = 10¹⁵/cm³ है और τ_p = 10 μsec [अल्पसंख्यक वाहक जीवनकाल] है, तो विकिरण के कारण उत्पादन दर",
+  "options_hi": [
+   "10²⁰ e-h युग्म/cm³/sec है",
+   "10²⁴ e-h युग्म/cm³/sec है",
+   "10¹⁰ e-h युग्म/cm³/sec है",
+   "निर्धारित नहीं की जा सकती क्योंकि दिया गया डेटा अपर्याप्त है"
+  ],
+  "solution_hi": "स्थायी अवस्था में G = Δp/τ_p = Δn/τ_p = 10¹⁵/(10×10⁻⁶) = 10²⁰ e-h युग्म/cm³/sec।"
+ }
+]

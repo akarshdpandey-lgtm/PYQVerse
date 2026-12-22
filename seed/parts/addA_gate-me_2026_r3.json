@@ -1,0 +1,184 @@
+[
+ {
+  "exam": "GATE-ME",
+  "year": 2026,
+  "source": "GATE ME 2026 https://docs.aglasem.com/view/535d8244-8047-11f1-a83b-0aa932765c8b",
+  "subject": "Machine Design",
+  "topic": "Welded Joints",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A rectangular plate is perfectly welded to a gusset plate with two parallel fillet weld joints. The length of each weld is l and the fillet weld leg size is h. The allowable shear strength of the weldment is τall. A tensile force P is applied on the plate in a direction parallel to the length of the weld. Assuming the throat of the weld as the weakest section, the critical load is",
+  "options": [
+   "√2 h l τall",
+   "h l τall",
+   "h l τall/√2",
+   "h l τall/2"
+  ],
+  "answer": 0,
+  "solution": "Throat thickness of each fillet is h/√2. Two welds give throat area 2×(h/√2)×l = √2 h l, so critical load = √2 h l τall.",
+  "question_hi": "एक आयताकार प्लेट दो समांतर फिलेट वेल्ड जोड़ों से गसेट प्लेट से पूर्णतः वेल्ड की गई है। प्रत्येक वेल्ड की लंबाई l और फिलेट वेल्ड लेग आकार h है। वेल्डमेंट की अनुमेय अपरूपण सामर्थ्य τall है। प्लेट पर वेल्ड की लंबाई के समांतर दिशा में तनन बल P लगाया जाता है। वेल्ड के थ्रोट को सबसे दुर्बल काट मानते हुए क्रांतिक भार है",
+  "options_hi": [
+   "√2 h l τall",
+   "h l τall",
+   "h l τall/√2",
+   "h l τall/2"
+  ],
+  "solution_hi": "प्रत्येक फिलेट की थ्रोट मोटाई h/√2 है। दो वेल्डों से थ्रोट क्षेत्रफल 2×(h/√2)×l = √2 h l मिलता है, अतः क्रांतिक भार = √2 h l τall है।"
+ },
+ {
+  "exam": "GATE-ME",
+  "year": 2026,
+  "source": "GATE ME 2026 https://docs.aglasem.com/view/535d8244-8047-11f1-a83b-0aa932765c8b",
+  "subject": "Engineering Mathematics",
+  "topic": "Laplace Transform",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The Laplace transform of f(t) = sin 2t sin 4t is",
+  "options": [
+   "16s/[(s² + 4)(s² + 36)]",
+   "32s/[(s² + 4)(s² + 36)]",
+   "16/[(s² + 4)(s² + 36)]",
+   "32/[(s² + 4)(s² + 36)]"
+  ],
+  "answer": 0,
+  "solution": "sin2t sin4t = (1/2)(cos2t - cos6t). Its Laplace transform is (1/2)[s/(s²+4) - s/(s²+36)] = 16s/[(s²+4)(s²+36)].",
+  "question_hi": "f(t) = sin 2t sin 4t का लाप्लास रूपांतरण है",
+  "options_hi": [
+   "16s/[(s² + 4)(s² + 36)]",
+   "32s/[(s² + 4)(s² + 36)]",
+   "16/[(s² + 4)(s² + 36)]",
+   "32/[(s² + 4)(s² + 36)]"
+  ],
+  "solution_hi": "sin2t sin4t = (1/2)(cos2t - cos6t) है। इसका लाप्लास रूपांतरण (1/2)[s/(s²+4) - s/(s²+36)] = 16s/[(s²+4)(s²+36)] है।"
+ },
+ {
+  "exam": "GATE-ME",
+  "year": 2026,
+  "source": "GATE ME 2026 https://docs.aglasem.com/view/535d8244-8047-11f1-a83b-0aa932765c8b",
+  "subject": "Manufacturing",
+  "topic": "CAD and Euler Law",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider polyhedral objects P1, P2, P3 and P4 with (Faces F, Edges E, Vertices V, Faces' inner loops L, Bodies B, Genus G) as follows: P1 (6, 12, 8, 0, 1, 0), P2 (5, 8, 5, 0, 1, 0), P3 (5, 12, 8, 0, 1, 0), P4 (10, 24, 16, 0, 1, 0). Which one is NOT a topologically valid closed polyhedral object as per Euler's law?",
+  "options": [
+   "P3",
+   "P1",
+   "P4",
+   "P2"
+  ],
+  "answer": 0,
+  "solution": "Euler's law requires V - E + F = 2(B - G) + L = 2. P1: 8-12+6=2, P2: 5-8+5=2, P4: 16-24+10=2, but P3: 8-12+5=1, so P3 is invalid.",
+  "question_hi": "बहुफलकीय वस्तुओं P1, P2, P3 और P4 पर विचार करें जिनके (फलक F, किनारे E, शीर्ष V, फलकों के आंतरिक लूप L, पिंड B, जीनस G) इस प्रकार हैं: P1 (6, 12, 8, 0, 1, 0), P2 (5, 8, 5, 0, 1, 0), P3 (5, 12, 8, 0, 1, 0), P4 (10, 24, 16, 0, 1, 0)। ऑयलर नियम के अनुसार कौन-सी स्थलाकृतिक रूप से मान्य बंद बहुफलकीय वस्तु नहीं है?",
+  "options_hi": [
+   "P3",
+   "P1",
+   "P4",
+   "P2"
+  ],
+  "solution_hi": "ऑयलर नियम के अनुसार V - E + F = 2(B - G) + L = 2 होना चाहिए। P1: 8-12+6=2, P2: 5-8+5=2, P4: 16-24+10=2, परंतु P3: 8-12+5=1 है, अतः P3 अमान्य है।"
+ },
+ {
+  "exam": "GATE-ME",
+  "year": 2026,
+  "source": "GATE ME 2026 https://docs.aglasem.com/view/535d8244-8047-11f1-a83b-0aa932765c8b",
+  "subject": "Industrial Engineering",
+  "topic": "Scheduling",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Four jobs are on order in a factory. As on day 20 of the production calendar, the due dates and work remaining (in days) are: Job M due 26, remaining 5; Job N due 24, remaining 10; Job O due 28, remaining 10; Job P due 31, remaining 5. Which job(s) has/have critical ratio less than unity?",
+  "options": [
+   "Job N and Job O",
+   "Job M and Job N",
+   "Job P",
+   "Job O and Job P"
+  ],
+  "answer": 0,
+  "solution": "Critical ratio = (due date - today)/work remaining. M: 6/5, N: 4/10, O: 8/10, P: 11/5. Only N and O are below unity.",
+  "question_hi": "एक कारखाने में चार कार्य आदेश पर हैं। उत्पादन कैलेंडर के दिन 20 पर देय तिथियाँ और शेष कार्य (दिनों में) हैं: कार्य M देय 26, शेष 5; कार्य N देय 24, शेष 10; कार्य O देय 28, शेष 10; कार्य P देय 31, शेष 5। किन कार्यों का क्रांतिक अनुपात इकाई से कम है?",
+  "options_hi": [
+   "कार्य N और कार्य O",
+   "कार्य M और कार्य N",
+   "कार्य P",
+   "कार्य O और कार्य P"
+  ],
+  "solution_hi": "क्रांतिक अनुपात = (देय तिथि - आज)/शेष कार्य है। M: 6/5, N: 4/10, O: 8/10, P: 11/5 है। केवल N और O इकाई से कम हैं।"
+ },
+ {
+  "exam": "GATE-ME",
+  "year": 2026,
+  "source": "GATE ME 2026 https://docs.aglasem.com/view/535d8244-8047-11f1-a83b-0aa932765c8b",
+  "subject": "General Aptitude",
+  "topic": "Verbal Aptitude",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "'The team ______ more than 300 runs in 20 overs ___________ rains. However, some players needed to improve their batting skills.' Choose the option with the correct sequence of words to fill the blanks.",
+  "options": [
+   "a score; despite",
+   "scoring; instead of",
+   "scored; despite",
+   "scoring; in spite of"
+  ],
+  "answer": 2,
+  "solution": "The past-tense verb 'scored' fits the completed action, and 'despite rains' correctly conveys the contrast.",
+  "question_hi": "'The team ______ more than 300 runs in 20 overs ___________ rains. However, some players needed to improve their batting skills.' रिक्त स्थानों को भरने के लिए शब्दों के सही क्रम वाला विकल्प चुनें।",
+  "options_hi": [
+   "a score; despite",
+   "scoring; instead of",
+   "scored; despite",
+   "scoring; in spite of"
+  ],
+  "solution_hi": "भूतकाल क्रिया 'scored' पूर्ण क्रिया के लिए उपयुक्त है और 'despite rains' विरोधाभास को सही दर्शाता है।"
+ },
+ {
+  "exam": "GATE-ME",
+  "year": 2026,
+  "source": "GATE ME 2026 https://docs.aglasem.com/view/535d8244-8047-11f1-a83b-0aa932765c8b",
+  "subject": "General Aptitude",
+  "topic": "Verbal Aptitude",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "'People are crowding around ___ pit into which ___ elephant has fallen. I have never seen an elephant looking more bewildered ___ miserable. Here it is in a most undignified position, thrust into a pit and made to look up ___ a vast, curiosity-stricken crowd.' Choose the option with the correct sequence of words to fill the blanks.",
+  "options": [
+   "an; a; at; and",
+   "a; an; and; at",
+   "and; a; an; at",
+   "at; a; an; and"
+  ],
+  "answer": 1,
+  "solution": "The correct articles and connectors are 'a pit', 'an elephant', 'bewildered and miserable' and 'look up at a crowd'.",
+  "question_hi": "'People are crowding around ___ pit into which ___ elephant has fallen. I have never seen an elephant looking more bewildered ___ miserable. Here it is in a most undignified position, thrust into a pit and made to look up ___ a vast, curiosity-stricken crowd.' रिक्त स्थानों को भरने के लिए शब्दों के सही क्रम वाला विकल्प चुनें।",
+  "options_hi": [
+   "an; a; at; and",
+   "a; an; and; at",
+   "and; a; an; at",
+   "at; a; an; and"
+  ],
+  "solution_hi": "सही आर्टिकल और संयोजक 'a pit', 'an elephant', 'bewildered and miserable' और 'look up at a crowd' हैं।"
+ },
+ {
+  "exam": "GATE-ME",
+  "year": 2026,
+  "source": "GATE ME 2026 https://docs.aglasem.com/view/535d8244-8047-11f1-a83b-0aa932765c8b",
+  "subject": "Fluid Mechanics",
+  "topic": "Fluid Statics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A hydraulic crane supports a mass of 500 kg with its piston-cylinder actuator, inclined at 60° with the horizontal. The diameter of the piston is 30 cm and gravitational acceleration is 10 m/s². Neglecting the mass of the piston, the reading of the pressure gage in kPa (gage) is",
+  "options": [
+   "61.26",
+   "6.13",
+   "35.35",
+   "70.71"
+  ],
+  "answer": 0,
+  "solution": "Axial force = mg sin60° = 500×10×0.866 = 4330 N. Piston area = π(0.30)²/4 = 0.0707 m², so pressure = 4330/0.0707 = 61.26 kPa.",
+  "question_hi": "एक हाइड्रोलिक क्रेन 500 kg द्रव्यमान को अपने पिस्टन-बेलन एक्चुएटर से सहारा देती है, जो क्षैतिज से 60° पर झुका है। पिस्टन का व्यास 30 cm और गुरुत्वीय त्वरण 10 m/s² है। पिस्टन के द्रव्यमान की उपेक्षा करते हुए दाब गेज का पाठ्यांक kPa (गेज) में है",
+  "options_hi": [
+   "61.26",
+   "6.13",
+   "35.35",
+   "70.71"
+  ],
+  "solution_hi": "अक्षीय बल = mg sin60° = 500×10×0.866 = 4330 N है। पिस्टन क्षेत्रफल = π(0.30)²/4 = 0.0707 m² है, अतः दाब = 4330/0.0707 = 61.26 kPa है।"
+ }
+]

@@ -1,0 +1,418 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 2017,
+  "source": "GATE EE 2017 Set 1 EE Q.33 paper+official key https://www.iaeacademy.in/files/papers/gate-2017-ee-1-question-paper.pdf",
+  "subject": "Control Systems",
+  "topic": "State Space Transfer Function",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The transfer function of the system Y(s)/U(s) whose state-space equations are given below is: [x1_dot; x2_dot] = [[1,2],[2,0]] [x1;x2] + [1;2] u(t), y(t) = [1 0] [x1;x2].",
+  "options": [
+   "(s+2)/(s^2-2s-2)",
+   "(s-2)/(s^2+s-4)",
+   "(s-4)/(s^2+s-4)",
+   "(s+4)/(s^2-s-4)"
+  ],
+  "answer": 3,
+  "solution": "det(sI-A) = s^2 - s - 4. First row of adj(sI-A) is [s, 2]; dot with B=[1,2] gives s+4. So Y/U = (s+4)/(s^2-s-4).",
+  "question_hi": "तंत्र Y(s)/U(s) का अंतरण फलन, जिसके अवस्था-समष्टि समीकरण नीचे दिए हैं, है: [ẋ1; ẋ2] = [[1,2],[2,0]] [x1;x2] + [1;2] u(t), y(t) = [1 0] [x1;x2]।",
+  "options_hi": [
+   "(s+2)/(s²−2s−2)",
+   "(s−2)/(s²+s−4)",
+   "(s−4)/(s²+s−4)",
+   "(s+4)/(s²−s−4)"
+  ],
+  "solution_hi": "det(sI−A) = s² − s − 4। adj(sI−A) की पहली पंक्ति [s, 2] है; B=[1,2] से डॉट गुणन s+4 देता है। अतः Y/U = (s+4)/(s²−s−4)।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2017,
+  "source": "GATE EE 2017 Set 1 EE Q.38 paper+official key https://www.iaeacademy.in/files/papers/gate-2017-ee-1-question-paper.pdf",
+  "subject": "Power Electronics",
+  "topic": "Buck-Boost Converter",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The input voltage V_DC of a buck-boost converter varies from 32 V to 72 V. Assume that all components are ideal, inductor current is continuous, and output voltage is ripple free. The range of duty ratio D of the converter for which the magnitude of the steady-state output voltage remains constant at 48 V is",
+  "options": [
+   "2/5 <= D <= 3/5",
+   "2/3 <= D <= 3/4",
+   "0 <= D <= 1",
+   "1/3 <= D <= 2/3"
+  ],
+  "answer": 0,
+  "solution": "|Vo| = [D/(1-D)] Vin = 48. Vin=32 gives D=0.6=3/5; Vin=72 gives D=0.4=2/5. So 2/5 <= D <= 3/5.",
+  "question_hi": "बक-बूस्ट परिवर्तक का निवेश वोल्टेज V_DC 32 V से 72 V तक बदलता है। माना सभी घटक आदर्श हैं, प्रेरक धारा सतत है और निर्गम वोल्टेज ऊर्मिका-रहित है। परिवर्तक के ड्यूटी अनुपात D की वह परास जिसके लिए स्थायी निर्गम वोल्टेज का परिमाण 48 V पर स्थिर रहता है",
+  "options_hi": [
+   "2/5 ≤ D ≤ 3/5",
+   "2/3 ≤ D ≤ 3/4",
+   "0 ≤ D ≤ 1",
+   "1/3 ≤ D ≤ 2/3"
+  ],
+  "solution_hi": "|Vo| = [D/(1−D)] Vin = 48। Vin=32 पर D=0.6=3/5; Vin=72 पर D=0.4=2/5। अतः 2/5 ≤ D ≤ 3/5।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2017,
+  "source": "GATE EE 2017 Set 1 EE Q.39 paper+official key https://www.iaeacademy.in/files/papers/gate-2017-ee-1-question-paper.pdf",
+  "subject": "Power Systems",
+  "topic": "Power Factor Correction",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A load is supplied by a 230 V, 50 Hz source. The active power P and the reactive power Q consumed by the load are such that 1 kW <= P <= 2 kW and 1 kVAR <= Q <= 2 kVAR. A capacitor connected across the load for power factor correction generates 1 kVAR reactive power. The worst case power factor after power factor correction is",
+  "options": [
+   "0.447 lag",
+   "0.707 lag",
+   "0.894 lag",
+   "1"
+  ],
+  "answer": 1,
+  "solution": "Net reactive power after correction is Q-1, between 0 and 1 kVAR lagging. Worst case is P=1 kW, Qnet=1 kVAR: pf = 1/sqrt(2) = 0.707 lag.",
+  "question_hi": "एक लोड को 230 V, 50 Hz स्रोत से आपूर्ति मिलती है। लोड द्वारा उपभोग की गई सक्रिय शक्ति P और प्रतिघाती शक्ति Q इस प्रकार हैं कि 1 kW ≤ P ≤ 2 kW और 1 kVAR ≤ Q ≤ 2 kVAR। शक्ति गुणक सुधार के लिए लोड के समानांतर जुड़ा संधारित्र 1 kVAR प्रतिघाती शक्ति उत्पन्न करता है। शक्ति गुणक सुधार के बाद सबसे खराब स्थिति का शक्ति गुणक है",
+  "options_hi": [
+   "0.447 पश्चगामी",
+   "0.707 पश्चगामी",
+   "0.894 पश्चगामी",
+   "1"
+  ],
+  "solution_hi": "सुधार के बाद शुद्ध प्रतिघाती शक्ति Q−1 है, जो 0 से 1 kVAR पश्चगामी के बीच है। सबसे खराब स्थिति P=1 kW, Qnet=1 kVAR है: pf = 1/√2 = 0.707 पश्चगामी।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2017,
+  "source": "GATE EE 2017 Set 1 EE Q.40 paper+official key https://www.iaeacademy.in/files/papers/gate-2017-ee-1-question-paper.pdf",
+  "subject": "Power Systems",
+  "topic": "Bus Admittance Matrix",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The bus admittance matrix for a power system network is [[-j39.9, j20, j20],[j20, -j39.9, j20],[j20, j20, -j39.9]] pu. There is a transmission line, connected between buses 1 and 3, represented by a nominal-pi circuit with series reactance 0.05 pu and shunt susceptance 0.05 pu at each end. If this transmission line is removed from service, what is the modified bus admittance matrix?",
+  "options": [
+   "[[-j19.9, j20, 0],[j20, -j39.9, j20],[0, j20, -j19.9]] pu",
+   "[[-j39.95, j20, 0],[j20, -j39.9, j20],[0, j20, -j39.95]] pu",
+   "[[-j19.95, j20, 0],[j20, -j39.9, j20],[0, j20, -j19.95]] pu",
+   "[[-j19.95, j20, j20],[j20, -j39.9, j20],[j20, j20, -j19.95]] pu"
+  ],
+  "answer": 2,
+  "solution": "Series admittance of line = 1/(j0.05) = -j20, shunt j0.05 each end. Removing it: Y13 becomes 0; Y11 and Y33 increase by -(-j20+j0.05) i.e. become -j19.95.",
+  "question_hi": "एक शक्ति तंत्र नेटवर्क का बस प्रवेश्यता आव्यूह [[−j39.9, j20, j20],[j20, −j39.9, j20],[j20, j20, −j39.9]] pu है। बस 1 और 3 के बीच जुड़ी एक संचरण लाइन है जो नाममात्र-π परिपथ द्वारा दर्शाई गई है, जिसका श्रेणी प्रतिघात 0.05 pu और प्रत्येक सिरे पर शंट ससेप्टेंस 0.05 pu है। यदि यह संचरण लाइन सेवा से हटाई जाए, तो संशोधित बस प्रवेश्यता आव्यूह क्या होगा?",
+  "options_hi": [
+   "[[−j19.9, j20, 0],[j20, −j39.9, j20],[0, j20, −j19.9]] pu",
+   "[[−j39.95, j20, 0],[j20, −j39.9, j20],[0, j20, −j39.95]] pu",
+   "[[−j19.95, j20, 0],[j20, −j39.9, j20],[0, j20, −j19.95]] pu",
+   "[[−j19.95, j20, j20],[j20, −j39.9, j20],[j20, j20, −j19.95]] pu"
+  ],
+  "solution_hi": "लाइन की श्रेणी प्रवेश्यता = 1/(j0.05) = −j20, शंट प्रत्येक सिरे पर j0.05। हटाने पर Y13 शून्य हो जाता है; Y11 और Y33, −(−j20+j0.05) से बढ़कर −j19.95 हो जाते हैं।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2017,
+  "source": "GATE EE 2017 Set 2 EE Q.26 paper+official key https://www.iaeacademy.in/files/papers/gate-2017-ee-2-question-paper.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Function Composition",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let g(x) = -x for x <= 1, and g(x) = x+1 for x >= 1; and f(x) = 1-x for x <= 0, and f(x) = x^2 for x > 0. Consider the composition of f and g, i.e., (f o g)(x) = f(g(x)). The number of discontinuities in (f o g)(x) present in the interval (-infinity, 0) is",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "4"
+  ],
+  "answer": 0,
+  "solution": "For x<0, g(x) = -x > 0, so (f o g)(x) = (-x)^2 = x^2, which is continuous. Number of discontinuities is 0.",
+  "question_hi": "माना x ≤ 1 के लिए g(x) = −x और x ≥ 1 के लिए g(x) = x+1; तथा x ≤ 0 के लिए f(x) = 1−x और x > 0 के लिए f(x) = x²। f और g के संयोजन (f ∘ g)(x) = f(g(x)) पर विचार करें। अंतराल (−∞, 0) में (f ∘ g)(x) की असातत्यों की संख्या है",
+  "options_hi": [
+   "0",
+   "1",
+   "2",
+   "4"
+  ],
+  "solution_hi": "x<0 के लिए g(x) = −x > 0, अतः (f ∘ g)(x) = (−x)² = x², जो सतत है। असातत्यों की संख्या 0 है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2017,
+  "source": "GATE EE 2017 Set 2 EE Q.27 paper+official key https://www.iaeacademy.in/files/papers/gate-2017-ee-2-question-paper.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Complex Integration",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The value of the contour integral in the complex-plane, integral of (z^3 - 2z + 3)/(z - 2) dz along the contour |z| = 3, taken counter-clockwise is",
+  "options": [
+   "-18 pi i",
+   "0",
+   "14 pi i",
+   "48 pi i"
+  ],
+  "answer": 2,
+  "solution": "Residue at z=2 is 8-4+3 = 7. Integral = 2 pi i * 7 = 14 pi i.",
+  "question_hi": "सम्मिश्र तल में परिरेखा समाकल, |z| = 3 परिरेखा के अनुदिश वामावर्त लिया गया (z³ − 2z + 3)/(z − 2) dz का समाकल, का मान है",
+  "options_hi": [
+   "−18 π i",
+   "0",
+   "14 π i",
+   "48 π i"
+  ],
+  "solution_hi": "z=2 पर अवशेष 8−4+3 = 7 है। समाकल = 2πi × 7 = 14πi।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2017,
+  "source": "GATE EE 2017 Set 2 EE Q.29 paper+official key https://www.iaeacademy.in/files/papers/gate-2017-ee-2-question-paper.pdf",
+  "subject": "Electric Circuits",
+  "topic": "Three-Phase Circuits",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For a balanced Y-Y connected 3-phase circuit, the line-line voltage is 208 V rms and the total power absorbed by the load is 432 W at a power factor of 0.6 leading. The approximate value of the per-phase load impedance Z is",
+  "options": [
+   "33 angle -53.1 degree ohm",
+   "60 angle 53.1 degree ohm",
+   "60 angle -53.1 degree ohm",
+   "180 angle -53.1 degree ohm"
+  ],
+  "answer": 2,
+  "solution": "Phase voltage = 208/sqrt(3) = 120 V. Power per phase = 144 W = (120^2/|Z|)*0.6, so |Z| = 60 ohm. Leading pf means capacitive angle -53.1 degree.",
+  "question_hi": "संतुलित Y-Y जुड़े त्रि-कला परिपथ के लिए लाइन-लाइन वोल्टेज 208 V rms है और लोड द्वारा अवशोषित कुल शक्ति 0.6 अग्रगामी शक्ति गुणक पर 432 W है। प्रति-कला लोड प्रतिबाधा Z का सन्निकट मान है",
+  "options_hi": [
+   "33 ∠ −53.1° Ω",
+   "60 ∠ 53.1° Ω",
+   "60 ∠ −53.1° Ω",
+   "180 ∠ −53.1° Ω"
+  ],
+  "solution_hi": "कला वोल्टेज = 208/√3 = 120 V। प्रति-कला शक्ति = 144 W = (120²/|Z|)×0.6, अतः |Z| = 60 Ω। अग्रगामी pf का अर्थ धारितीय कोण −53.1° है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2017,
+  "source": "GATE EE 2017 Set 2 EE Q.32 paper+official key https://www.iaeacademy.in/files/papers/gate-2017-ee-2-question-paper.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Discrete Convolution",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A cascade system having the impulse responses h1(n) = {1, -1} and h2(n) = {1, 1} (first sample at n=0 in each) is given. The input sequence x(n) for which the cascade system produces an output sequence y(n) = {1, 2, 1, -1, -2, -1} (first sample at n=0) is",
+  "options": [
+   "x(n) = {1, 2, 1, 1}",
+   "x(n) = {1, 1, 2, 2}",
+   "x(n) = {1, 1, 1, 1}",
+   "x(n) = {1, 2, 2, 1}"
+  ],
+  "answer": 3,
+  "solution": "Overall impulse response h = h1 * h2 = {1, 0, -1}. Convolving x={1,2,2,1} with h gives y={1,2,1,-1,-2,-1}.",
+  "question_hi": "आवेग प्रतिक्रियाओं h1(n) = {1, −1} और h2(n) = {1, 1} (प्रत्येक में पहला प्रतिदर्श n=0 पर) वाला कैस्केड तंत्र दिया है। वह निवेश अनुक्रम x(n) जिसके लिए कैस्केड तंत्र निर्गम अनुक्रम y(n) = {1, 2, 1, −1, −2, −1} (पहला प्रतिदर्श n=0 पर) उत्पन्न करता है",
+  "options_hi": [
+   "x(n) = {1, 2, 1, 1}",
+   "x(n) = {1, 1, 2, 2}",
+   "x(n) = {1, 1, 1, 1}",
+   "x(n) = {1, 2, 2, 1}"
+  ],
+  "solution_hi": "समग्र आवेग प्रतिक्रिया h = h1 * h2 = {1, 0, −1}। x={1,2,2,1} का h से संवलन y={1,2,1,−1,−2,−1} देता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2017,
+  "source": "GATE EE 2017 Set 2 EE Q.34 paper+official key https://www.iaeacademy.in/files/papers/gate-2017-ee-2-question-paper.pdf",
+  "subject": "Control Systems",
+  "topic": "Root Locus",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The root locus of the feedback control system having the characteristic equation s^2 + 6K s + 2s + 5 = 0 where K > 0, enters into the real axis at",
+  "options": [
+   "s = -1",
+   "s = -sqrt(5)",
+   "s = -5",
+   "s = sqrt(5)"
+  ],
+  "answer": 1,
+  "solution": "K = -(s^2+2s+5)/(6s). dK/ds = 0 gives s^2 = 5; the valid break-in point on the locus is s = -sqrt(5).",
+  "question_hi": "अभिलाक्षणिक समीकरण s² + 6K s + 2s + 5 = 0 (K > 0) वाले फीडबैक नियंत्रण तंत्र का रूट लोकस वास्तविक अक्ष में प्रवेश करता है",
+  "options_hi": [
+   "s = −1",
+   "s = −√5",
+   "s = −5",
+   "s = √5"
+  ],
+  "solution_hi": "K = −(s²+2s+5)/(6s)। dK/ds = 0 से s² = 5 मिलता है; लोकस पर वैध ब्रेक-इन बिंदु s = −√5 है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2017,
+  "source": "GATE EE 2017 Set 2 EE Q.35 paper+official key https://www.iaeacademy.in/files/papers/gate-2017-ee-2-question-paper.pdf",
+  "subject": "Control Systems",
+  "topic": "Routh Stability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The range of K for which all the roots of the equation s^3 + 3s^2 + 2s + K = 0 are in the left half of the complex s-plane is",
+  "options": [
+   "0 < K < 6",
+   "0 < K < 16",
+   "6 < K < 36",
+   "6 < K < 16"
+  ],
+  "answer": 0,
+  "solution": "Routh array requires K > 0 and 3*2 > K, i.e. 0 < K < 6.",
+  "question_hi": "K की वह परास जिसके लिए समीकरण s³ + 3s² + 2s + K = 0 के सभी मूल सम्मिश्र s-तल के बाएँ अर्धभाग में हैं",
+  "options_hi": [
+   "0 < K < 6",
+   "0 < K < 16",
+   "6 < K < 36",
+   "6 < K < 16"
+  ],
+  "solution_hi": "राउथ सरणी के लिए K > 0 और 3×2 > K आवश्यक है, अर्थात 0 < K < 6।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2017,
+  "source": "GATE EE 2017 Set 2 EE Q.39 paper+official key https://www.iaeacademy.in/files/papers/gate-2017-ee-2-question-paper.pdf",
+  "subject": "Power Electronics",
+  "topic": "SPWM Inverter",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A half-bridge voltage source inverter supplies an RL-load with R = 40 ohm and L = (0.3/pi) H. The desired fundamental frequency of the load voltage is 50 Hz. The switch control signals of the converter are generated using sinusoidal pulse width modulation with modulation index, M = 0.6. At 50 Hz, the RL-load draws an active power of 1.44 kW. The value of DC source voltage V_DC (each of the two split sources) in volts is",
+  "options": [
+   "300 sqrt(2)",
+   "500",
+   "500 sqrt(2)",
+   "1000 sqrt(2)"
+  ],
+  "answer": 2,
+  "solution": "XL = 2*pi*50*(0.3/pi) = 30 ohm, |Z| = 50 ohm. P = I^2 R = 1440 gives I = 6 A rms, so fundamental load voltage = 300 V rms. Peak = 300 sqrt(2) = M * V_DC, hence V_DC = 500 sqrt(2) V.",
+  "question_hi": "अर्ध-ब्रिज वोल्टेज स्रोत इन्वर्टर R = 40 Ω और L = (0.3/π) H वाले RL-लोड को आपूर्ति करता है। लोड वोल्टेज की वांछित मूलभूत आवृत्ति 50 Hz है। परिवर्तक के स्विच नियंत्रण संकेत मॉडुलन सूचकांक M = 0.6 के साथ ज्यावक्रीय स्पंद चौड़ाई मॉडुलन द्वारा उत्पन्न होते हैं। 50 Hz पर RL-लोड 1.44 kW सक्रिय शक्ति लेता है। DC स्रोत वोल्टेज V_DC (दो विभाजित स्रोतों में से प्रत्येक) का मान वोल्ट में है",
+  "options_hi": [
+   "300 √2",
+   "500",
+   "500 √2",
+   "1000 √2"
+  ],
+  "solution_hi": "XL = 2π×50×(0.3/π) = 30 Ω, |Z| = 50 Ω। P = I²R = 1440 से I = 6 A rms, अतः मूलभूत लोड वोल्टेज = 300 V rms। शिखर = 300√2 = M × V_DC, इसलिए V_DC = 500√2 V।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2017,
+  "source": "GATE EE 2017 Set 2 EE Q.40 paper+official key https://www.iaeacademy.in/files/papers/gate-2017-ee-2-question-paper.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A person decides to toss a fair coin repeatedly until he gets a head. He will make at most 3 tosses. Let the random variable Y denote the number of heads. The value of var{Y}, where var{.} denotes the variance, equals",
+  "options": [
+   "7/8",
+   "49/64",
+   "7/64",
+   "105/64"
+  ],
+  "answer": 2,
+  "solution": "Y is 1 unless all three tosses are tails: P(Y=1) = 7/8, P(Y=0) = 1/8. var{Y} = (7/8)(1/8) = 7/64.",
+  "question_hi": "एक व्यक्ति निष्पक्ष सिक्के को तब तक बार-बार उछालने का निर्णय करता है जब तक उसे चित न मिले। वह अधिकतम 3 उछाल करेगा। माना यादृच्छिक चर Y चितों की संख्या दर्शाता है। var{Y} का मान, जहाँ var{.} प्रसरण दर्शाता है, बराबर है",
+  "options_hi": [
+   "7/8",
+   "49/64",
+   "7/64",
+   "105/64"
+  ],
+  "solution_hi": "Y का मान 1 है जब तक तीनों उछाल पट न हों: P(Y=1) = 7/8, P(Y=0) = 1/8। var{Y} = (7/8)(1/8) = 7/64।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2017,
+  "source": "GATE EE 2017 Set 2 EE Q.6 paper+official key https://www.iaeacademy.in/files/papers/gate-2017-ee-2-question-paper.pdf",
+  "subject": "Control Systems",
+  "topic": "Steady State Error",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "When a unit ramp input is applied to the unity feedback system having closed loop transfer function C(s)/R(s) = (K s + b)/(s^2 + a s + b), (a > 0, b > 0, K > 0), the steady state error will be",
+  "options": [
+   "0",
+   "a/b",
+   "(a+K)/b",
+   "(a-K)/b"
+  ],
+  "answer": 3,
+  "solution": "E(s)/R(s) = (s^2+(a-K)s)/(s^2+as+b). For ramp R=1/s^2, ess = limit s->0 sE(s) = (a-K)/b.",
+  "question_hi": "जब एकांक रैंप निवेश एकांक फीडबैक तंत्र पर लगाया जाता है जिसका बंद लूप अंतरण फलन C(s)/R(s) = (K s + b)/(s² + a s + b), (a > 0, b > 0, K > 0) है, स्थायी अवस्था त्रुटि होगी",
+  "options_hi": [
+   "0",
+   "a/b",
+   "(a+K)/b",
+   "(a−K)/b"
+  ],
+  "solution_hi": "E(s)/R(s) = (s²+(a−K)s)/(s²+as+b)। रैंप R=1/s² के लिए ess = lim s→0 sE(s) = (a−K)/b।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2017,
+  "source": "GATE EE 2017 Set 2 EE Q.7 paper+official key https://www.iaeacademy.in/files/papers/gate-2017-ee-2-question-paper.pdf",
+  "subject": "Control Systems",
+  "topic": "Lead Compensator",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The transfer function C(s) of a compensator is given below. C(s) = [(1 + s/0.1)(1 + s/100)]/[(1 + s)(1 + s/10)]. The frequency range in which the phase (lead) introduced by the compensator reaches the maximum is",
+  "options": [
+   "0.1 < w < 1",
+   "1 < w < 10",
+   "10 < w < 100",
+   "w > 100"
+  ],
+  "answer": 0,
+  "solution": "First section is lead (zero 0.1, pole 1), second is lag (zero 100, pole 10). Maximum lead occurs between 0.1 and 1 rad/s.",
+  "question_hi": "प्रतिपूरक का अंतरण फलन C(s) नीचे दिया है। C(s) = [(1 + s/0.1)(1 + s/100)]/[(1 + s)(1 + s/10)]। वह आवृत्ति परास जिसमें प्रतिपूरक द्वारा प्रस्तुत कला (अग्र) अधिकतम पहुँचती है, है",
+  "options_hi": [
+   "0.1 < ω < 1",
+   "1 < ω < 10",
+   "10 < ω < 100",
+   "ω > 100"
+  ],
+  "solution_hi": "पहला खंड अग्र है (शून्य 0.1, ध्रुव 1), दूसरा पश्च है (शून्य 100, ध्रुव 10)। अधिकतम अग्र 0.1 और 1 rad/s के बीच होता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2017,
+  "source": "GATE EE 2017 Set 2 EE Q.9 paper+official key https://www.iaeacademy.in/files/papers/gate-2017-ee-2-question-paper.pdf",
+  "subject": "Measurements",
+  "topic": "Lissajous Pattern",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A stationary closed Lissajous pattern on an oscilloscope has 3 horizontal tangencies and 2 vertical tangencies for a horizontal input with frequency 3 kHz. The frequency of the vertical input is",
+  "options": [
+   "1.5 kHz",
+   "2 kHz",
+   "3 kHz",
+   "4.5 kHz"
+  ],
+  "answer": 3,
+  "solution": "fy/fx = horizontal tangencies/vertical tangencies = 3/2, so fy = 4.5 kHz.",
+  "question_hi": "दोलनदर्शी पर स्थिर बंद लिसाजू प्रतिरूप में 3 kHz आवृत्ति वाले क्षैतिज निवेश के लिए 3 क्षैतिज स्पर्शरेखाएँ और 2 ऊर्ध्वाधर स्पर्शरेखाएँ हैं। ऊर्ध्वाधर निवेश की आवृत्ति है",
+  "options_hi": [
+   "1.5 kHz",
+   "2 kHz",
+   "3 kHz",
+   "4.5 kHz"
+  ],
+  "solution_hi": "fy/fx = क्षैतिज स्पर्शरेखाएँ/ऊर्ध्वाधर स्पर्शरेखाएँ = 3/2, अतः fy = 4.5 kHz।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2017,
+  "source": "GATE EE 2017 Set 2 EE Q.11 paper+official key https://www.iaeacademy.in/files/papers/gate-2017-ee-2-question-paper.pdf",
+  "subject": "Power Electronics",
+  "topic": "Full Bridge Converter Ripple",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A phase-controlled, single-phase, full-bridge converter is supplying a highly inductive DC load. The converter is fed from a 230 V, 50 Hz, AC source. The fundamental frequency in Hz of the voltage ripple on the DC side is",
+  "options": [
+   "25",
+   "50",
+   "100",
+   "300"
+  ],
+  "answer": 2,
+  "solution": "Single-phase full bridge output repeats every half cycle, ripple fundamental = 2 x 50 = 100 Hz.",
+  "question_hi": "कला-नियंत्रित, एकल-कला, पूर्ण-ब्रिज परिवर्तक अत्यधिक प्रेरणिक DC भार को दे रहा है। परिवर्तक 230 V, 50 Hz, AC स्रोत से दिया गया है। DC पक्ष पर वोल्टेज तरंग की मूल आवृत्ति Hz में है",
+  "options_hi": [
+   "25",
+   "50",
+   "100",
+   "300"
+  ],
+  "solution_hi": "एकल-कला पूर्ण ब्रिज निर्गम प्रत्येक अर्ध-चक्र में दोहराता है, तरंग मूल = 2 × 50 = 100 Hz।"
+ }
+]

@@ -1,0 +1,210 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2013,
+  "source": "GATE ECE 2013 Q10 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2013/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Entropy of Sum of Random Variables",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let U and V be two independent and identically distributed random variables such that P(U = +1) = P(U = -1) = 1/2. The entropy H(U+V) in bits is",
+  "options": [
+   "3/4",
+   "1",
+   "3/2",
+   "log2 3"
+  ],
+  "answer": 2,
+  "solution": "U+V takes -2, 0, 2 with probabilities 1/4, 1/2, 1/4, so H = -(1/4 log2 1/4 + 1/2 log2 1/2 + 1/4 log2 1/4) = 3/2 bits.",
+  "question_hi": "U और V दो स्वतंत्र और समान रूप से वितरित यादृच्छिक चर हैं, जिनके लिए P(U = +1) = P(U = -1) = 1/2 है। एन्ट्रॉपी H(U+V) बिटों में है",
+  "options_hi": [
+   "3/4",
+   "1",
+   "3/2",
+   "log2 3"
+  ],
+  "solution_hi": "U+V के मान -2, 0, 2 प्रायिकताओं 1/4, 1/2, 1/4 के साथ आते हैं, अतः H = 3/2 बिट।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2013,
+  "source": "GATE ECE 2013 Q28 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2013/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Eigenvalues of Matrix",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The minimum eigenvalue of the following matrix is [[3, 5, 2], [5, 12, 7], [2, 7, 5]]",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": 0,
+  "solution": "The determinant is 3(60-49) - 5(25-14) + 2(35-24) = 0, so 0 is an eigenvalue; the matrix is positive semidefinite, hence minimum eigenvalue is 0.",
+  "question_hi": "निम्नलिखित आव्यूह का न्यूनतम आइगेनमान है [[3, 5, 2], [5, 12, 7], [2, 7, 5]]",
+  "options_hi": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "solution_hi": "सारणिक 3(60-49) - 5(25-14) + 2(35-24) = 0 है, अतः 0 एक आइगेनमान है; आव्यूह धनात्मक अर्ध-निश्चित है, इसलिए न्यूनतम आइगेनमान 0 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2013,
+  "source": "GATE ECE 2013 Q29 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2013/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Determinant of Matrix",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let A be an m × n matrix and B an n × m matrix. It is given that determinant (I_m + AB) = determinant (I_n + BA), where I_k is the k × k identity matrix. Using the above property, the determinant of the matrix [[2,1,1,1],[1,2,1,1],[1,1,2,1],[1,1,1,2]] is",
+  "options": [
+   "2",
+   "5",
+   "8",
+   "16"
+  ],
+  "answer": 1,
+  "solution": "The matrix is I + J (J all-ones 4×4) with eigenvalues 5,1,1,1, so determinant = 5.",
+  "question_hi": "A एक m × n आव्यूह और B एक n × m आव्यूह है। दिया है कि determinant (I_m + AB) = determinant (I_n + BA), जहाँ I_k, k × k तत्समक आव्यूह है। उपरोक्त गुण का उपयोग करके आव्यूह [[2,1,1,1],[1,2,1,1],[1,1,2,1],[1,1,1,2]] का सारणिक है",
+  "options_hi": [
+   "2",
+   "5",
+   "8",
+   "16"
+  ],
+  "solution_hi": "आव्यूह I + J है (J सभी-एक वाला 4×4), जिसके आइगेनमान 5,1,1,1 हैं, अतः सारणिक = 5।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2013,
+  "source": "GATE ECE 2013 Q31 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2013/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Divergence of Vector Field",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The divergence of the vector field A = x â_x + y â_y + z â_z is",
+  "options": [
+   "0",
+   "1/3",
+   "1",
+   "3"
+  ],
+  "answer": 3,
+  "solution": "∇·A = ∂x/∂x + ∂y/∂y + ∂z/∂z = 1+1+1 = 3.",
+  "question_hi": "सदिश क्षेत्र A = x â_x + y â_y + z â_z का अपसरण (divergence) है",
+  "options_hi": [
+   "0",
+   "1/3",
+   "1",
+   "3"
+  ],
+  "solution_hi": "∇·A = ∂x/∂x + ∂y/∂y + ∂z/∂z = 1+1+1 = 3।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2013,
+  "source": "GATE ECE 2013 Q33 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2013/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Cumulative Distribution Function",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider two identically distributed zero-mean random variables U and V. Let the cumulative distribution functions of U and 2V be F(x) and G(x) respectively. Then for all values of x",
+  "options": [
+   "F(x) - G(x) ≤ 0",
+   "F(x) - G(x) ≥ 0",
+   "(F(x) - G(x))·x ≤ 0",
+   "(F(x) - G(x))·x ≥ 0"
+  ],
+  "answer": 3,
+  "solution": "G(x) = P(2V ≤ x) = F(x/2). For x ≥ 0, F(x) ≥ F(x/2); for x ≤ 0, F(x) ≤ F(x/2); hence (F(x)-G(x))·x ≥ 0.",
+  "question_hi": "दो समान रूप से वितरित शून्य-माध्य यादृच्छिक चरों U और V पर विचार करें। U और 2V के संचयी वितरण फलन क्रमशः F(x) और G(x) हैं। तब x के सभी मानों के लिए",
+  "options_hi": [
+   "F(x) - G(x) ≤ 0",
+   "F(x) - G(x) ≥ 0",
+   "(F(x) - G(x))·x ≤ 0",
+   "(F(x) - G(x))·x ≥ 0"
+  ],
+  "solution_hi": "G(x) = P(2V ≤ x) = F(x/2)। x ≥ 0 पर F(x) ≥ F(x/2) और x ≤ 0 पर F(x) ≤ F(x/2), अतः (F(x)-G(x))·x ≥ 0।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2013,
+  "source": "GATE ECE 2013 Q35 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2013/en.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Linear System - Scaling",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A system described by a linear, constant coefficient, ordinary, first order differential equation has an exact solution given by y(t) for t > 0, when the forcing function is x(t) and the initial condition is y(0). If one wishes to modify the system so that the solution becomes -2y(t) for t > 0, we need to",
+  "options": [
+   "change the initial condition to -y(0) and the forcing function to 2x(t)",
+   "change the initial condition to 2y(0) and the forcing function to -x(t)",
+   "change the initial condition to j√2 y(0) and the forcing function to j√2 x(t)",
+   "change the initial condition to -2y(0) and the forcing function to -2x(t)"
+  ],
+  "answer": 3,
+  "solution": "By linearity, scaling both initial condition and forcing function by -2 scales the whole solution by -2.",
+  "question_hi": "रैखिक, नियत गुणांक, साधारण, प्रथम-क्रम अवकल समीकरण द्वारा वर्णित तंत्र का यथार्थ हल t > 0 के लिए y(t) है, जब बल फलन x(t) और प्रारंभिक शर्त y(0) है। यदि हल को t > 0 के लिए -2y(t) बनाना हो, तो हमें चाहिए",
+  "options_hi": [
+   "प्रारंभिक शर्त -y(0) और बल फलन 2x(t) करना",
+   "प्रारंभिक शर्त 2y(0) और बल फलन -x(t) करना",
+   "प्रारंभिक शर्त j√2 y(0) और बल फलन j√2 x(t) करना",
+   "प्रारंभिक शर्त -2y(0) और बल फलन -2x(t) करना"
+  ],
+  "solution_hi": "रैखिकता से, प्रारंभिक शर्त और बल फलन दोनों को -2 से गुणा करने पर पूरा हल -2 गुना हो जाता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2013,
+  "source": "GATE ECE 2013 Q47 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2013/en.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Laplace Transform - Rectangular Pulse",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A system is described by the differential equation d²y/dt² + 5 dy/dt + 6y(t) = x(t). Let x(t) be a rectangular pulse given by x(t) = 1 for 0 < t < 2, 0 otherwise. Assuming that y(0) = 0 and dy/dt = 0 at t = 0, the Laplace transform of y(t) is",
+  "options": [
+   "e^(-2s)/(s(s+2)(s+3))",
+   "(1 - e^(-2s))/(s(s+2)(s+3))",
+   "e^(-2s)/((s+2)(s+3))",
+   "(1 - e^(-2s))/((s+2)(s+3))"
+  ],
+  "answer": 1,
+  "solution": "X(s) = (1 - e^(-2s))/s and Y(s) = X(s)/((s+2)(s+3)), giving (1 - e^(-2s))/(s(s+2)(s+3)).",
+  "question_hi": "एक तंत्र अवकल समीकरण d²y/dt² + 5 dy/dt + 6y(t) = x(t) द्वारा वर्णित है। x(t) आयताकार स्पंद है: x(t) = 1, 0 < t < 2 के लिए, अन्यथा 0। y(0) = 0 और t = 0 पर dy/dt = 0 मानते हुए, y(t) का Laplace रूपांतरण है",
+  "options_hi": [
+   "e^(-2s)/(s(s+2)(s+3))",
+   "(1 - e^(-2s))/(s(s+2)(s+3))",
+   "e^(-2s)/((s+2)(s+3))",
+   "(1 - e^(-2s))/((s+2)(s+3))"
+  ],
+  "solution_hi": "X(s) = (1 - e^(-2s))/s और Y(s) = X(s)/((s+2)(s+3)), जिससे (1 - e^(-2s))/(s(s+2)(s+3)) मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2013,
+  "source": "GATE ECE 2013 Q48 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2013/en.pdf",
+  "subject": "Signals and Systems",
+  "topic": "DFT - Circular Convolution",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The DFT of a vector [a b c d] is the vector [α β γ δ]. Consider the product [p q r s] = [a b c d] × [[a,b,c,d],[d,a,b,c],[c,d,a,b],[b,c,d,a]]. The DFT of the vector [p q r s] is a scaled version of",
+  "options": [
+   "[α² β² γ² δ²]",
+   "[√α √β √γ √δ]",
+   "[α+β β+δ δ+γ γ+α]",
+   "[α β γ δ]"
+  ],
+  "answer": 0,
+  "solution": "The product is the circular convolution of [a b c d] with itself, whose DFT is the element-wise square [α² β² γ² δ²] (up to scale).",
+  "question_hi": "सदिश [a b c d] का DFT सदिश [α β γ δ] है। गुणनफल [p q r s] = [a b c d] × [[a,b,c,d],[d,a,b,c],[c,d,a,b],[b,c,d,a]] पर विचार करें। सदिश [p q r s] का DFT किसका मापित रूप है",
+  "options_hi": [
+   "[α² β² γ² δ²]",
+   "[√α √β √γ √δ]",
+   "[α+β β+δ δ+γ γ+α]",
+   "[α β γ δ]"
+  ],
+  "solution_hi": "यह गुणनफल [a b c d] का स्वयं के साथ वृत्तीय कन्वोल्यूशन है, जिसका DFT अवयव-वार वर्ग [α² β² γ² δ²] होता है (मापक तक)।"
+ }
+]

@@ -1,0 +1,470 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 2015,
+  "source": "GATE EE 2015 Session 1, 7 Feb 2015, IIT Kanpur, Q31 https://www.qualifygate.com/gate-previous-years-papers/ee/2015-1/",
+  "subject": "Electrical Machines",
+  "topic": "DC generator transient",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Separately excited DC generator, armature resistance 0.1 ohm, open-circuit voltage 200 V at rated field and speed. At half speed and half field current, uncharged 1000 microF capacitor is connected across armature. Time for capacitor voltage to reach 25 V is",
+  "options": [
+   "62.25 microsecond",
+   "69.3 microsecond",
+   "73.25 microsecond",
+   "77.3 microsecond"
+  ],
+  "answer": 1,
+  "solution": "Generated EMF at half speed and half flux is 50 V. RC=0.1x1000u=100 us. 25=50(1-e^(-t/100)) gives t=100 ln2=69.3 us.",
+  "question_hi": "पृथक उत्तेजित DC जनित्र, आर्मेचर प्रतिरोध 0.1 ohm, रेटेड क्षेत्र व गति पर खुला-परिपथ वोल्टेज 200 V। आधी गति व आधे क्षेत्र धारा पर 1000 microF अनावेशित संधारित्र जोड़ा जाता है। वोल्टेज 25 V होने का समय है",
+  "options_hi": [
+   "62.25 microsecond",
+   "69.3 microsecond",
+   "73.25 microsecond",
+   "77.3 microsecond"
+  ],
+  "solution_hi": "EMF 50 V, RC=100 us; 25=50(1-e^(-t/100)) से t=69.3 us।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2015,
+  "source": "GATE EE 2015 Session 1, 7 Feb 2015, IIT Kanpur, Q32 https://www.qualifygate.com/gate-previous-years-papers/ee/2015-1/",
+  "subject": "Electrical Machines",
+  "topic": "Transformer inductance",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Primary self-inductance 800 mH, secondary 600 mH, mutual inductance 480 mH. Secondary short-circuited, winding resistances neglected. Effective inductance seen by source is",
+  "options": [
+   "416 mH",
+   "440 mH",
+   "200 mH",
+   "920 mH"
+  ],
+  "answer": 0,
+  "solution": "Leff=L1-M^2/L2=800-480^2/600=800-384=416 mH.",
+  "question_hi": "प्राथमिक स्व-प्रेरकत्व 800 mH, द्वितीयक 600 mH, अन्योन्य प्रेरकत्व 480 mH। द्वितीयक लघु-परिपथित, प्रतिरोध नगण्य। स्रोत द्वारा देखा प्रभावी प्रेरकत्व है",
+  "options_hi": [
+   "416 mH",
+   "440 mH",
+   "200 mH",
+   "920 mH"
+  ],
+  "solution_hi": "Leff=L1-M^2/L2=800-384=416 mH।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2015,
+  "source": "GATE EE 2015 Session 1, 7 Feb 2015, IIT Kanpur, Q45 https://www.qualifygate.com/gate-previous-years-papers/ee/2015-1/",
+  "subject": "Signals and Systems",
+  "topic": "Z-transform ROC",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "x[n]=(-0.25)^n u[n]+(0.5)^n u[-n-1]. ROC of its Z-transform is",
+  "options": [
+   "inside circle radius 0.5",
+   "outside circle radius 0.25",
+   "annular region between radii 0.25 and 0.5",
+   "entire Z plane"
+  ],
+  "answer": 2,
+  "solution": "First term ROC |z|>0.25, second |z|<0.5; intersection is annulus 0.25<|z|<0.5.",
+  "question_hi": "x[n]=(-0.25)^n u[n]+(0.5)^n u[-n-1] के Z-रूपांतरण का ROC है",
+  "options_hi": [
+   "त्रिज्या 0.5 वृत्त के अंदर",
+   "त्रिज्या 0.25 वृत्त के बाहर",
+   "त्रिज्याओं 0.25 व 0.5 के बीच वलय क्षेत्र",
+   "संपूर्ण Z तल"
+  ],
+  "solution_hi": "पहले पद का ROC |z|>0.25, दूसरे का |z|<0.5; प्रतिच्छेदन वलय क्षेत्र है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2015,
+  "source": "GATE EE 2015 Session 2, 7 Feb 2015, IIT Kanpur, Q11 https://www.qualifygate.com/gate-previous-years-papers/ee/2015-2/",
+  "subject": "Engineering Mathematics",
+  "topic": "Complex functions",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Given f(z)=g(z)+h(z), complex-valued functions of complex variable z. Which statement is TRUE?",
+  "options": [
+   "If f is differentiable at z0, then g and h are differentiable at z0",
+   "If g and h are differentiable at z0, then f is differentiable at z0",
+   "If f is continuous at z0, then it is differentiable at z0",
+   "If f is differentiable at z0, then so are its real and imaginary parts as complex functions"
+  ],
+  "answer": 1,
+  "solution": "Sum of differentiable functions is differentiable. Converse and continuity implications are false in general.",
+  "question_hi": "f(z)=g(z)+h(z), सम्मिश्र चर z के सम्मिश्र-मान फलन हैं। सही कथन है",
+  "options_hi": [
+   "f, z0 पर अवकलनीय हो तो g व h भी अवकलनीय हैं",
+   "g व h, z0 पर अवकलनीय हों तो f भी अवकलनीय है",
+   "f, z0 पर सतत हो तो अवकलनीय है",
+   "f अवकलनीय हो तो उसके वास्तविक व काल्पनिक भाग भी सम्मिश्र फलन के रूप में अवकलनीय हैं"
+  ],
+  "solution_hi": "अवकलनीय फलनों का योग अवकलनीय होता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2015,
+  "source": "GATE EE 2015 Session 2, 7 Feb 2015, IIT Kanpur, Q12 https://www.qualifygate.com/gate-previous-years-papers/ee/2015-2/",
+  "subject": "Engineering Mathematics",
+  "topic": "Linear equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For 3 linear equations in 3 unknowns: P unique solution, Q equations linearly independent, R all eigenvalues of coefficient matrix nonzero, S determinant nonzero. Which is TRUE?",
+  "options": [
+   "P, Q, R, S all equivalent",
+   "P equivalent R, not equivalent Q equivalent S",
+   "P equivalent Q, not equivalent R equivalent S",
+   "None equivalent"
+  ],
+  "answer": 0,
+  "solution": "Unique solution iff coefficient matrix is nonsingular iff determinant nonzero iff no zero eigenvalue iff rows independent.",
+  "question_hi": "3 अज्ञातों में 3 रैखिक समीकरणों हेतु: P अद्वितीय हल, Q समीकरण रैखिक स्वतंत्र, R गुणांक आव्यूह के सभी आइगेनमान अशून्य, S सारणिक अशून्य। सही है",
+  "options_hi": [
+   "P, Q, R, S सभी तुल्य",
+   "P तुल्य R, Q तुल्य S से अतुल्य",
+   "P तुल्य Q, R तुल्य S से अतुल्य",
+   "कोई तुल्य नहीं"
+  ],
+  "solution_hi": "अद्वितीय हल तभी जब गुणांक आव्यूह व्युत्क्रमणीय हो, सभी कथन तुल्य हैं।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2015,
+  "source": "GATE EE 2015 Session 2, 7 Feb 2015, IIT Kanpur, Q14 https://www.qualifygate.com/gate-previous-years-papers/ee/2015-2/",
+  "subject": "Signals and Systems",
+  "topic": "Laplace transform",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Laplace transform of f(t)=2 sqrt(t/pi) is s^(-3/2). Laplace transform of g(t)=1/sqrt(pi t) is",
+  "options": [
+   "(3/2)s^(-5/2)",
+   "s^(-1/2)",
+   "s^(1/2)",
+   "s^(3/2)"
+  ],
+  "answer": 1,
+  "solution": "g(t) is derivative-related: f'(t)=1/sqrt(pi t)=g(t), and L{f'}=s s^(-3/2)-f(0)=s^(-1/2).",
+  "question_hi": "f(t)=2 sqrt(t/pi) का लाप्लास रूपांतरण s^(-3/2) है। g(t)=1/sqrt(pi t) का लाप्लास रूपांतरण है",
+  "options_hi": [
+   "(3/2)s^(-5/2)",
+   "s^(-1/2)",
+   "s^(1/2)",
+   "s^(3/2)"
+  ],
+  "solution_hi": "g(t)=f'(t), अतः रूपांतरण s x s^(-3/2)=s^(-1/2)।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2015,
+  "source": "GATE EE 2015 Session 2, 7 Feb 2015, IIT Kanpur, Q19 https://www.qualifygate.com/gate-previous-years-papers/ee/2015-2/",
+  "subject": "Electromagnetics",
+  "topic": "Dielectric boundary",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Two semi-infinite dielectrics separated by plane y=0: region 1 (y<0) epsilon_r=2, region 2 (y>0) epsilon_r=5. Region 1 field E=3ax+4ay+2az. Field in region 2 is",
+  "options": [
+   "3ax+1.6ay+2az",
+   "1.2ax+4ay+2az",
+   "1.2ax+4ay+0.8az",
+   "3ax+10ay+0.8az"
+  ],
+  "answer": 0,
+  "solution": "Tangential E (x,z) continuous; normal D continuous: 2x4=5 Ey2, Ey2=1.6.",
+  "question_hi": "y=0 तल से पृथक दो अर्ध-अनंत परावैद्युत: क्षेत्र 1 epsilon_r=2, क्षेत्र 2 epsilon_r=5। क्षेत्र 1 में E=3ax+4ay+2az। क्षेत्र 2 में क्षेत्र है",
+  "options_hi": [
+   "3ax+1.6ay+2az",
+   "1.2ax+4ay+2az",
+   "1.2ax+4ay+0.8az",
+   "3ax+10ay+0.8az"
+  ],
+  "solution_hi": "स्पर्शरेखीय E सतत, अभिलंब D सतत: Ey2=8/5=1.6।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2015,
+  "source": "GATE EE 2015 Session 2, 7 Feb 2015, IIT Kanpur, Q23 https://www.qualifygate.com/gate-previous-years-papers/ee/2015-2/",
+  "subject": "Digital Circuits",
+  "topic": "Boolean algebra",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "F=ABC+A'B'C+AB'C+A'BC+A'B'C'. Equivalent product-of-sums expression is",
+  "options": [
+   "F=(A+B'+C)(A'+B+C)(A'+B'+C)",
+   "F=(A+B'+C')(A+B+C)(A'+B'+C')",
+   "F=(A+B'+C')(A+B'+C')(A+B+C)",
+   "F=(A+B'+C')(A+B+C')(A+B+C)"
+  ],
+  "answer": 0,
+  "solution": "Minterms present: 0,1,3,5,7. Missing 2,4,6 give maxterms (A+B'+C), (A'+B+C), (A'+B'+C).",
+  "question_hi": "F=ABC+A'B'C+AB'C+A'BC+A'B'C' का तुल्य गुणनफल-योग व्यंजक है",
+  "options_hi": [
+   "F=(A+B'+C)(A'+B+C)(A'+B'+C)",
+   "F=(A+B'+C')(A+B+C)(A'+B'+C')",
+   "F=(A+B'+C')(A+B'+C')(A+B+C)",
+   "F=(A+B'+C')(A+B+C')(A+B+C)"
+  ],
+  "solution_hi": "उपस्थित मिनटर्म 0,1,3,5,7; अनुपस्थित 2,4,6 से मैक्सटर्म बनते हैं।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2015,
+  "source": "GATE EE 2015 Session 2, 7 Feb 2015, IIT Kanpur, Q25 https://www.qualifygate.com/gate-previous-years-papers/ee/2015-2/",
+  "subject": "Analog Circuits",
+  "topic": "BJT operation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "When BJT operates in saturation mode, collector-base (CB) and base-emitter (BE) junctions are",
+  "options": [
+   "CB forward, BE reverse",
+   "CB reverse, BE forward",
+   "both forward biased",
+   "both reverse biased"
+  ],
+  "answer": 2,
+  "solution": "In saturation both emitter-base and collector-base junctions are forward biased.",
+  "question_hi": "BJT संतृप्ति विधा में हो तो संग्राहक-आधार (CB) व आधार-उत्सर्जक (BE) संधियाँ हैं",
+  "options_hi": [
+   "CB अग्र, BE पश्च",
+   "CB पश्च, BE अग्र",
+   "दोनों अग्र अभिनत",
+   "दोनों पश्च अभिनत"
+  ],
+  "solution_hi": "संतृप्ति में दोनों संधियाँ अग्र अभिनत होती हैं।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2015,
+  "source": "GATE EE 2015 Session 2, 7 Feb 2015, IIT Kanpur, Q27 https://www.qualifygate.com/gate-previous-years-papers/ee/2015-2/",
+  "subject": "Power Systems",
+  "topic": "Bus admittance matrix",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "3-bus Ybus (pu) is [[-j6,j3,j4],[j3,-j7,j5],[j4,j5,-j8]]. If shunt capacitance of all lines is 50% compensated, imaginary part of Y33 after compensation is",
+  "options": [
+   "-j7.0",
+   "-j8.5",
+   "-j7.5",
+   "-j9.0"
+  ],
+  "answer": 1,
+  "solution": "At bus 3, series branches contribute -j(4+5)=-j9; diagonal -j8 implies shunt +j1. Halving shunt gives -j9+j0.5=-j8.5.",
+  "question_hi": "3-बस Ybus (pu) [[-j6,j3,j4],[j3,-j7,j5],[j4,j5,-j8]] है। सभी लाइनों की शंट धारिता 50% क्षतिपूरित हो तो Y33 का काल्पनिक भाग है",
+  "options_hi": [
+   "-j7.0",
+   "-j8.5",
+   "-j7.5",
+   "-j9.0"
+  ],
+  "solution_hi": "बस 3 पर श्रेणी योगदान -j9, शंट +j1; आधा शंट देने पर -j8.5।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2015,
+  "source": "GATE EE 2015 Session 2, 7 Feb 2015, IIT Kanpur, Q28 https://www.qualifygate.com/gate-previous-years-papers/ee/2015-2/",
+  "subject": "Electric Circuits",
+  "topic": "RL transient",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Series RL circuit with source V is excited at t=0 by closing switch, zero initial current. d2i/dt2 at t=0+ is",
+  "options": [
+   "V/L",
+   "-V/R",
+   "0",
+   "-RV/L^2"
+  ],
+  "answer": 3,
+  "solution": "L di/dt+Ri=V. At 0+, di/dt=V/L. Differentiating: L d2i/dt2+R di/dt=0, so d2i/dt2=-RV/L^2.",
+  "question_hi": "स्रोत V वाला श्रेणी RL परिपथ t=0 पर स्विच बंद कर उत्तेजित किया जाता है, प्रारंभिक धारा शून्य। t=0+ पर d2i/dt2 है",
+  "options_hi": [
+   "V/L",
+   "-V/R",
+   "0",
+   "-RV/L^2"
+  ],
+  "solution_hi": "di/dt=V/L और अवकलन से d2i/dt2=-RV/L^2।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2015,
+  "source": "GATE EE 2015 Session 2, 7 Feb 2015, IIT Kanpur, Q37 https://www.qualifygate.com/gate-previous-years-papers/ee/2015-2/",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Coins R and S tossed: P(HR HS)=0.28, P(TR TS)=0.18, P(HR TS)=0.30, P(TR HS)=0.24. Which is TRUE?",
+  "options": [
+   "Tosses are independent",
+   "R is fair, S is not",
+   "S is fair, R is not",
+   "Tosses are dependent"
+  ],
+  "answer": 3,
+  "solution": "P(HR)=0.58, P(HS)=0.52, product=0.3016 not equal 0.28, so dependent; neither coin is fair.",
+  "question_hi": "सिक्के R व S उछाले जाते हैं: P(HR HS)=0.28, P(TR TS)=0.18, P(HR TS)=0.30, P(TR HS)=0.24। सही है",
+  "options_hi": [
+   "उछाल स्वतंत्र हैं",
+   "R निष्पक्ष, S नहीं",
+   "S निष्पक्ष, R नहीं",
+   "उछाल परतंत्र हैं"
+  ],
+  "solution_hi": "P(HR)P(HS)=0.58x0.52=0.3016, जो 0.28 नहीं, अतः परतंत्र।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2015,
+  "source": "GATE EE 2015 Session 2, 7 Feb 2015, IIT Kanpur, Q44 https://www.qualifygate.com/gate-previous-years-papers/ee/2015-2/",
+  "subject": "Signals and Systems",
+  "topic": "BIBO stability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For BIBO stable LTI systems, which statement is TRUE?",
+  "options": [
+   "Impulse response integrable but may not be absolutely integrable",
+   "Unit impulse response has finite support",
+   "Unit step response is absolutely integrable",
+   "Unit step response is bounded"
+  ],
+  "answer": 3,
+  "solution": "BIBO stability requires absolutely integrable impulse response; bounded step input then gives bounded step response.",
+  "question_hi": "BIBO स्थिर LTI तंत्रों हेतु सही कथन है",
+  "options_hi": [
+   "आवेग अनुक्रिया समाकलनीय परंतु निरपेक्ष समाकलनीय आवश्यक नहीं",
+   "इकाई आवेग अनुक्रिया का परिमित आधार है",
+   "इकाई सोपान अनुक्रिया निरपेक्ष समाकलनीय है",
+   "इकाई सोपान अनुक्रिया परिबद्ध है"
+  ],
+  "solution_hi": "BIBO स्थिरता हेतु आवेग अनुक्रिया निरपेक्ष समाकलनीय होती है, सोपान अनुक्रिया परिबद्ध रहती है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2015,
+  "source": "GATE EE 2015 Session 2, 7 Feb 2015, IIT Kanpur, Q48 https://www.qualifygate.com/gate-previous-years-papers/ee/2015-2/",
+  "subject": "Digital Circuits",
+  "topic": "Multiplexer",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "f(A,B,C,D)=Pi M(1,5,12,15) implemented with 8x1 multiplexer, ABC as select S2S1S0. Inputs to pins 0-7 in order are",
+  "options": [
+   "D,0,D,0,0,0,D',D",
+   "D',1,D',1,1,1,D,D'",
+   "D,1,D,1,1,1,D',D",
+   "D',0,D',0,0,0,D',D"
+  ],
+  "answer": 1,
+  "solution": "Zero minterms 0001,0101,1100,1111 give pin inputs D',1,D',1,1,1,D,D'.",
+  "question_hi": "f(A,B,C,D)=Pi M(1,5,12,15) 8x1 मल्टीप्लेक्सर से, ABC चयन S2S1S0 है। पिन 0-7 के निवेश क्रमशः हैं",
+  "options_hi": [
+   "D,0,D,0,0,0,D',D",
+   "D',1,D',1,1,1,D,D'",
+   "D,1,D,1,1,1,D',D",
+   "D',0,D',0,0,0,D',D"
+  ],
+  "solution_hi": "शून्य मिनटर्मों से पिन निवेश D',1,D',1,1,1,D,D' मिलते हैं।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2015,
+  "source": "GATE EE 2015 Session 2, 7 Feb 2015, IIT Kanpur, Q57 https://www.qualifygate.com/gate-previous-years-papers/ee/2015-2/",
+  "subject": "Electrical Machines",
+  "topic": "Three-winding transformer",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Three-winding transformer N1=100, N2=50, N3=50, magnetizing current neglected, I2=2 angle30 A, I3=2 angle150 A. I1 is",
+  "options": [
+   "1 angle90 A",
+   "1 angle270 A",
+   "4 angle90 A",
+   "4 angle270 A"
+  ],
+  "answer": 1,
+  "solution": "MMF balance N1I1+N2I2+N3I3=0. I2+I3=2j, so I1=-(50/100)(2j)=-j=1 angle270 A.",
+  "question_hi": "त्रि-कुंडली ट्रांसफॉर्मर N1=100, N2=50, N3=50, चुंबकन धारा नगण्य, I2=2 angle30 A, I3=2 angle150 A। I1 है",
+  "options_hi": [
+   "1 angle90 A",
+   "1 angle270 A",
+   "4 angle90 A",
+   "4 angle270 A"
+  ],
+  "solution_hi": "MMF संतुलन से I1=-(50/100)(2j)=1 angle270 A।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2015,
+  "source": "GATE EE 2015 Session 2, 7 Feb 2015, IIT Kanpur, Q62 https://www.qualifygate.com/gate-previous-years-papers/ee/2015-2/",
+  "subject": "Control Systems",
+  "topic": "Discrete-time stability",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Numerical integration of undamped oscillator: (x_{k+1}-x_k)/h=y_k, (y_{k+1}-y_k)/h=-x_k, step h>0. System is",
+  "options": [
+   "not stable for h>0",
+   "stable for h>1/pi",
+   "stable for 0<h<1/(2pi)",
+   "stable for 1/(2pi)<h<1/pi"
+  ],
+  "answer": 0,
+  "solution": "State matrix [[1,h],[-h,1]] has eigenvalues 1+/-jh with magnitude sqrt(1+h^2)>1, unstable for all h>0.",
+  "question_hi": "अवमंदन-रहित दोलक का संख्यात्मक समाकलन: (x_{k+1}-x_k)/h=y_k, (y_{k+1}-y_k)/h=-x_k, चरण h>0। तंत्र है",
+  "options_hi": [
+   "h>0 हेतु स्थिर नहीं",
+   "h>1/pi हेतु स्थिर",
+   "0<h<1/(2pi) हेतु स्थिर",
+   "1/(2pi)<h<1/pi हेतु स्थिर"
+  ],
+  "solution_hi": "आइगेनमान 1+/-jh, परिमाण sqrt(1+h^2)>1, अतः अस्थिर।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2015,
+  "source": "GATE EE 2015 Session 2, 7 Feb 2015, IIT Kanpur, Q64 https://www.qualifygate.com/gate-previous-years-papers/ee/2015-2/",
+  "subject": "Control Systems",
+  "topic": "Root locus",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "G(s)=K/[s(s+1)(s+2)], unity feedback. Breakaway point of root locus on real axis is at",
+  "options": [
+   "-0.42",
+   "-1.58",
+   "-0.42 and -1.58",
+   "none"
+  ],
+  "answer": 0,
+  "solution": "dK/ds=0 gives s=-0.42 and -1.58; only -0.42 lies on root-locus segment between 0 and -1.",
+  "question_hi": "G(s)=K/[s(s+1)(s+2)], इकाई पुनर्भरण। वास्तविक अक्ष पर मूल-पथ का विच्छेद बिंदु है",
+  "options_hi": [
+   "-0.42",
+   "-1.58",
+   "-0.42 and -1.58",
+   "none"
+  ],
+  "solution_hi": "dK/ds=0 से -0.42 व -1.58; केवल -0.42 मूल-पथ खंड पर है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2015,
+  "source": "GATE EE 2015 Session 2, 7 Feb 2015, IIT Kanpur, Q65 https://www.qualifygate.com/gate-previous-years-papers/ee/2015-2/",
+  "subject": "Control Systems",
+  "topic": "Transfer function",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "dx1/dt=2x1+x2+u, dx2/dt=-2x1+u, y=3x1. Transfer function Y(s)/U(s) is",
+  "options": [
+   "3(s+1)/(s^2-2s+2)",
+   "3(2s+1)/(s^2-2s+1)",
+   "(s+1)/(s^2-2s+2)",
+   "3(2s+1)/(s^2-2s+2)"
+  ],
+  "answer": 0,
+  "solution": "Solving Laplace equations, X1=(s+1)U/(s^2-2s+2), Y=3X1.",
+  "question_hi": "dx1/dt=2x1+x2+u, dx2/dt=-2x1+u, y=3x1। अंतरण फलन Y(s)/U(s) है",
+  "options_hi": [
+   "3(s+1)/(s^2-2s+2)",
+   "3(2s+1)/(s^2-2s+1)",
+   "(s+1)/(s^2-2s+2)",
+   "3(2s+1)/(s^2-2s+2)"
+  ],
+  "solution_hi": "लाप्लास समीकरणों से X1=(s+1)U/(s^2-2s+2), Y=3X1।"
+ }
+]

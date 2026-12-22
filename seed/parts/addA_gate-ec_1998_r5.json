@@ -1,0 +1,548 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 1998,
+  "source": "GATE EC 1998 Q1.2; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1998.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Eigenvalues",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The eigenvalues of the matrix [[0,1],[1,0]] are",
+  "options": [
+   "1, 1",
+   "-1, -1",
+   "j, -j",
+   "1, -1"
+  ],
+  "answer": 3,
+  "solution": "The characteristic equation is lambda^2 - 1 = 0, giving eigenvalues 1 and -1.",
+  "question_hi": "आव्यूह [[0,1],[1,0]] के आइगेनमान हैं",
+  "options_hi": [
+   "1, 1",
+   "-1, -1",
+   "j, -j",
+   "1, -1"
+  ],
+  "solution_hi": "अभिलाक्षणिक समीकरण lambda^2 - 1 = 0 है, इसलिए आइगेनमान 1 और -1 हैं।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1998,
+  "source": "GATE EC 1998 Q1.3; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1998.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Final value theorem",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If F(s) = omega/(s^2 + omega^2), then the value of lim f(t) as t tends to infinity",
+  "options": [
+   "cannot be determined",
+   "is zero",
+   "is unity",
+   "is infinite"
+  ],
+  "answer": 0,
+  "solution": "f(t) = sin(omega t) u(t) keeps oscillating, so the limit as t tends to infinity does not exist; the final value theorem does not apply because of poles on the jw axis.",
+  "question_hi": "यदि F(s) = omega/(s^2 + omega^2) हो, तो t के अनंत की ओर जाने पर lim f(t) का मान",
+  "options_hi": [
+   "निर्धारित नहीं किया जा सकता",
+   "शून्य है",
+   "इकाई है",
+   "अनंत है"
+  ],
+  "solution_hi": "f(t) = sin(omega t) u(t) दोलन करता रहता है, इसलिए सीमा विद्यमान नहीं है; jw अक्ष पर ध्रुवों के कारण अंतिम मान प्रमेय लागू नहीं होता।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1998,
+  "source": "GATE EC 1998 Q1.10; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1998.pdf",
+  "subject": "Electric Circuits",
+  "topic": "Two-port networks",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The short-circuit admittance matrix of a two-port network is [[0, -1/2],[1/2, 0]]. The two-port network is",
+  "options": [
+   "non-reciprocal and passive",
+   "non-reciprocal and active",
+   "reciprocal and passive",
+   "reciprocal and active"
+  ],
+  "answer": 0,
+  "solution": "y12 is not equal to y21, so it is non-reciprocal (a gyrator); it absorbs no average power, so it is passive.",
+  "question_hi": "द्वि-पोर्ट नेटवर्क का लघु-परिपथ प्रवेश्यता आव्यूह [[0, -1/2],[1/2, 0]] है। नेटवर्क है",
+  "options_hi": [
+   "अप्रत्यागामी और निष्क्रिय",
+   "अप्रत्यागामी और सक्रिय",
+   "प्रत्यागामी और निष्क्रिय",
+   "प्रत्यागामी और सक्रिय"
+  ],
+  "solution_hi": "y12, y21 के बराबर नहीं है, इसलिए यह अप्रत्यागामी (gyrator) है; यह औसत शक्ति अवशोषित नहीं करता, इसलिए निष्क्रिय है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1998,
+  "source": "GATE EC 1998 Q1.12; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1998.pdf",
+  "subject": "Electronic Devices",
+  "topic": "Mass action law",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The electron and hole concentrations in an intrinsic semiconductor are ni and pi respectively. When doped with a p-type material, these change to n and p respectively. Then",
+  "options": [
+   "n + p = ni + pi",
+   "n + ni = p + pi",
+   "n pi = ni p",
+   "n p = ni pi"
+  ],
+  "answer": 3,
+  "solution": "Mass action law: np = ni^2, and ni = pi, so np = ni pi.",
+  "question_hi": "नैज अर्धचालक में इलेक्ट्रॉन और छिद्र सांद्रताएँ क्रमशः ni और pi हैं। p-प्रकार अपमिश्रण पर ये n और p हो जाती हैं। तब",
+  "options_hi": [
+   "n + p = ni + pi",
+   "n + ni = p + pi",
+   "n pi = ni p",
+   "n p = ni pi"
+  ],
+  "solution_hi": "द्रव्यमान क्रिया नियम से np = ni^2 और ni = pi है, इसलिए np = ni pi।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1998,
+  "source": "GATE EC 1998 Q1.13; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1998.pdf",
+  "subject": "Electronic Devices",
+  "topic": "BJT cut-off frequency",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If fT of a BJT is related to its gm, C-pi and C-mu, the correct relation is",
+  "options": [
+   "fT = (C-pi + C-mu)/gm",
+   "fT = gm/(C-pi + C-mu)",
+   "fT = gm/(2 pi (C-pi + C-mu))",
+   "fT = 2 pi gm/(C-pi + C-mu)"
+  ],
+  "answer": 2,
+  "solution": "Unity current-gain frequency fT = gm / (2 pi (C-pi + C-mu)).",
+  "question_hi": "BJT की fT का gm, C-pi और C-mu से सही संबंध है",
+  "options_hi": [
+   "fT = (C-pi + C-mu)/gm",
+   "fT = gm/(C-pi + C-mu)",
+   "fT = gm/(2 pi (C-pi + C-mu))",
+   "fT = 2 pi gm/(C-pi + C-mu)"
+  ],
+  "solution_hi": "इकाई धारा-लाभ आवृत्ति fT = gm / (2 pi (C-pi + C-mu)) होती है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1998,
+  "source": "GATE EC 1998 Q1.15; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1998.pdf",
+  "subject": "Electronic Devices",
+  "topic": "Semiconductor neutrality",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A long specimen of p-type semiconductor material",
+  "options": [
+   "is positively charged",
+   "is electrically neutral",
+   "has an electric field directed along its length",
+   "acts as a dipole"
+  ],
+  "answer": 1,
+  "solution": "Ionized acceptors balance the holes, so the specimen as a whole is electrically neutral.",
+  "question_hi": "p-प्रकार अर्धचालक पदार्थ का लंबा नमूना",
+  "options_hi": [
+   "धनात्मक आवेशित है",
+   "विद्युत रूप से उदासीन है",
+   "अपनी लंबाई के अनुदिश विद्युत क्षेत्र रखता है",
+   "द्विध्रुव की तरह कार्य करता है"
+  ],
+  "solution_hi": "आयनित ग्राही छिद्रों को संतुलित करते हैं, इसलिए नमूना समग्र रूप से विद्युत उदासीन है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1998,
+  "source": "GATE EC 1998 Q1.19; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1998.pdf",
+  "subject": "Control Systems",
+  "topic": "Steady-state error",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider a unity feedback control system with open-loop transfer function G(s) = K/(s(s+1)). The steady state error of the system due to a unit step input is",
+  "options": [
+   "zero",
+   "K",
+   "1/K",
+   "infinite"
+  ],
+  "answer": 0,
+  "solution": "The system is type 1 (one integrator), so steady-state error to a step input is zero.",
+  "question_hi": "इकाई पुनर्भरण तंत्र का खुला-लूप स्थानांतरण फलन G(s) = K/(s(s+1)) है। इकाई चरण निवेश पर स्थायी अवस्था त्रुटि है",
+  "options_hi": [
+   "शून्य",
+   "K",
+   "1/K",
+   "अनंत"
+  ],
+  "solution_hi": "तंत्र type 1 है (एक समाकलक), इसलिए चरण निवेश पर स्थायी त्रुटि शून्य है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1998,
+  "source": "GATE EC 1998 Q1.20; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1998.pdf",
+  "subject": "Control Systems",
+  "topic": "Zero-order hold",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The transfer function of a zero-order-hold system is",
+  "options": [
+   "(1/s)(1 + e^-sT)",
+   "(1/s)(1 - e^-sT)",
+   "1 - (1/s)e^-sT",
+   "1 + (1/s)e^-sT"
+  ],
+  "answer": 1,
+  "solution": "A zero-order hold holds each sample for period T; its transfer function is (1 - e^-sT)/s.",
+  "question_hi": "शून्य-क्रम धारण (zero-order hold) तंत्र का स्थानांतरण फलन है",
+  "options_hi": [
+   "(1/s)(1 + e^-sT)",
+   "(1/s)(1 - e^-sT)",
+   "1 - (1/s)e^-sT",
+   "1 + (1/s)e^-sT"
+  ],
+  "solution_hi": "शून्य-क्रम धारण प्रत्येक नमूने को T अवधि तक रखता है; इसका स्थानांतरण फलन (1 - e^-sT)/s है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1998,
+  "source": "GATE EC 1998 Q1.22; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1998.pdf",
+  "subject": "Control Systems",
+  "topic": "System type",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider a feedback control system with loop transfer function G(s)H(s) = K(1 + 0.5s)/(s(1+s)(1+2s)). The type of the closed loop system is",
+  "options": [
+   "zero",
+   "one",
+   "two",
+   "three"
+  ],
+  "answer": 1,
+  "solution": "There is one pole at the origin, so the system type is one.",
+  "question_hi": "लूप स्थानांतरण फलन G(s)H(s) = K(1 + 0.5s)/(s(1+s)(1+2s)) वाले तंत्र का type है",
+  "options_hi": [
+   "शून्य",
+   "एक",
+   "दो",
+   "तीन"
+  ],
+  "solution_hi": "मूल बिंदु पर एक ध्रुव है, इसलिए तंत्र का type एक है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1998,
+  "source": "GATE EC 1998 Q1.23; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1998.pdf",
+  "subject": "Control Systems",
+  "topic": "Phase lead compensator",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The transfer function of a phase lead controller is (1 + 3Ts)/(1 + Ts). The maximum value of phase provided by this controller is",
+  "options": [
+   "90 degrees",
+   "60 degrees",
+   "45 degrees",
+   "30 degrees"
+  ],
+  "answer": 3,
+  "solution": "Here alpha = 1/3, and sin(phi_max) = (1-alpha)/(1+alpha) = 0.5, so phi_max = 30 degrees.",
+  "question_hi": "कला अग्र नियंत्रक का स्थानांतरण फलन (1 + 3Ts)/(1 + Ts) है। इस नियंत्रक द्वारा दी जाने वाली अधिकतम कला है",
+  "options_hi": [
+   "90 degrees",
+   "60 degrees",
+   "45 degrees",
+   "30 degrees"
+  ],
+  "solution_hi": "यहाँ alpha = 1/3 है और sin(phi_max) = (1-alpha)/(1+alpha) = 0.5 है, इसलिए phi_max = 30 डिग्री।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1998,
+  "source": "GATE EC 1998 Q1.27; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1998.pdf",
+  "subject": "Analog Circuits",
+  "topic": "FET in parallel",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Two identical FETs, each characterised by parameters gm and rd, are connected in parallel. The composite FET is then characterised by the parameters",
+  "options": [
+   "gm/2 and 2rd",
+   "gm/2 and rd/2",
+   "2gm and rd/2",
+   "2gm and 2rd"
+  ],
+  "answer": 2,
+  "solution": "In parallel the drain currents add, doubling gm, while the output resistances in parallel give rd/2.",
+  "question_hi": "समान gm और rd वाले दो FET समानांतर जुड़े हैं। संयुक्त FET के प्राचल होंगे",
+  "options_hi": [
+   "gm/2 and 2rd",
+   "gm/2 and rd/2",
+   "2gm and rd/2",
+   "2gm and 2rd"
+  ],
+  "solution_hi": "समानांतर में ड्रेन धाराएँ जुड़ती हैं, इसलिए gm दोगुना होता है, और निर्गम प्रतिरोध समानांतर होकर rd/2 हो जाता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1998,
+  "source": "GATE EC 1998 Q1.35; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1998.pdf",
+  "subject": "Analog Circuits",
+  "topic": "Crystal oscillator",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A high Q quartz crystal exhibits series resonance at frequency omega_s and parallel resonance at frequency omega_p. Then",
+  "options": [
+   "omega_s is very close to, but less than, omega_p",
+   "omega_s = omega_p",
+   "omega_s is very close to, but greater than, omega_p",
+   "omega_s is much greater than omega_p"
+  ],
+  "answer": 0,
+  "solution": "For a quartz crystal the series resonant frequency lies slightly below the parallel resonant frequency, very close to it.",
+  "question_hi": "उच्च Q क्वार्ट्ज क्रिस्टल में श्रेणी अनुनाद omega_s और समानांतर अनुनाद omega_p पर होता है। तब",
+  "options_hi": [
+   "omega_s, omega_p के बहुत निकट पर उससे कम है",
+   "omega_s = omega_p",
+   "omega_s, omega_p के बहुत निकट पर उससे अधिक है",
+   "omega_s, omega_p से बहुत अधिक है"
+  ],
+  "solution_hi": "क्वार्ट्ज क्रिस्टल में श्रेणी अनुनाद आवृत्ति समानांतर अनुनाद आवृत्ति से थोड़ी कम और उसके बहुत निकट होती है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1998,
+  "source": "GATE EC 1998 Q2.21; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1998.pdf",
+  "subject": "Communications",
+  "topic": "DSB-SC envelope",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A DSB-SC signal is generated using the carrier cos(omega_c t + theta) and modulating signal x(t). The envelope of the DSB-SC signal is",
+  "options": [
+   "x(t)",
+   "|x(t)|",
+   "only positive portion of x(t)",
+   "x(t) cos theta"
+  ],
+  "answer": 1,
+  "solution": "The DSB-SC waveform is x(t) cos(omega_c t + theta); its envelope magnitude is |x(t)|, with phase reversals where x(t) changes sign.",
+  "question_hi": "वाहक cos(omega_c t + theta) और मॉडुलन संकेत x(t) से बना DSB-SC संकेत का आवरण है",
+  "options_hi": [
+   "x(t)",
+   "|x(t)|",
+   "x(t) का केवल धनात्मक भाग",
+   "x(t) cos theta"
+  ],
+  "solution_hi": "DSB-SC तरंग x(t) cos(omega_c t + theta) है; उसके आवरण का परिमाण |x(t)| है और x(t) का चिह्न बदलने पर कला उलटती है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1998,
+  "source": "GATE EC 1998 Q2.23; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1998.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Fourier transform units",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The Fourier transform of a voltage signal x(t) is X(f). The unit of X(f) is",
+  "options": [
+   "volt",
+   "volt-sec",
+   "volt/sec",
+   "volt^2"
+  ],
+  "answer": 1,
+  "solution": "X(f) is the integral of x(t) over time, so its unit is volt multiplied by second.",
+  "question_hi": "वोल्टेज संकेत x(t) का Fourier transform X(f) है। X(f) की इकाई है",
+  "options_hi": [
+   "volt",
+   "volt-sec",
+   "volt/sec",
+   "volt^2"
+  ],
+  "solution_hi": "X(f), x(t) का समय पर समाकल है, इसलिए इसकी इकाई volt गुणा second है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1998,
+  "source": "GATE EC 1998 Q2.26; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1998.pdf",
+  "subject": "Communications",
+  "topic": "Power spectral density",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The spectral density of a real valued random process has",
+  "options": [
+   "an even symmetry",
+   "an odd symmetry",
+   "a conjugate symmetry",
+   "no symmetry"
+  ],
+  "answer": 0,
+  "solution": "The autocorrelation of a real process is real and even, so its Fourier transform, the spectral density, is real and even.",
+  "question_hi": "वास्तविक मान वाले यादृच्छिक प्रक्रम के वर्णक्रम घनत्व में",
+  "options_hi": [
+   "सम सममिति होती है",
+   "विषम सममिति होती है",
+   "संयुग्मी सममिति होती है",
+   "कोई सममिति नहीं होती"
+  ],
+  "solution_hi": "वास्तविक प्रक्रम का स्वसहसंबंध वास्तविक और सम होता है, इसलिए उसका Fourier transform अर्थात वर्णक्रम घनत्व वास्तविक और सम होता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1998,
+  "source": "GATE EC 1998 Q2.29; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1998.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Maxwell equations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The Maxwell equation curl H = J + dD/dt is based on",
+  "options": [
+   "Ampere's law",
+   "Gauss' law",
+   "Faraday's law",
+   "Coulomb's law"
+  ],
+  "answer": 0,
+  "solution": "It is Ampere's circuital law extended by Maxwell's displacement current term dD/dt.",
+  "question_hi": "Maxwell समीकरण curl H = J + dD/dt किस पर आधारित है?",
+  "options_hi": [
+   "Ampere का नियम",
+   "Gauss का नियम",
+   "Faraday का नियम",
+   "Coulomb का नियम"
+  ],
+  "solution_hi": "यह Maxwell के विस्थापन धारा पद dD/dt से विस्तारित Ampere का परिपथ नियम है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1998,
+  "source": "GATE EC 1998 Q2.32; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1998.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Propagation constant",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The wavelength of a wave with propagation constant (0.1 pi + j0.2 pi) per metre is",
+  "options": [
+   "2/0.05 m",
+   "10 m",
+   "20 m",
+   "30 m"
+  ],
+  "answer": 1,
+  "solution": "beta = 0.2 pi rad/m, so wavelength = 2 pi / beta = 10 m.",
+  "question_hi": "(0.1 pi + j0.2 pi) प्रति मीटर संचरण नियतांक वाली तरंग की तरंगदैर्घ्य है",
+  "options_hi": [
+   "2/0.05 m",
+   "10 m",
+   "20 m",
+   "30 m"
+  ],
+  "solution_hi": "beta = 0.2 pi rad/m है, इसलिए तरंगदैर्घ्य = 2 pi / beta = 10 m।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1998,
+  "source": "GATE EC 1998 Q2.34; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1998.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Polarization",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The polarization of a wave with electric field vector E = E0 e^{j(omega t + beta z)} (ax + ay) is",
+  "options": [
+   "linear",
+   "elliptical",
+   "left hand circular",
+   "right hand circular"
+  ],
+  "answer": 0,
+  "solution": "The x and y components are in phase with equal amplitude, so the resultant field keeps a fixed direction: linear polarization at 45 degrees.",
+  "question_hi": "विद्युत क्षेत्र E = E0 e^{j(omega t + beta z)} (ax + ay) वाली तरंग का ध्रुवण है",
+  "options_hi": [
+   "रैखिक",
+   "दीर्घवृत्तीय",
+   "वाम हस्त वृत्तीय",
+   "दक्षिण हस्त वृत्तीय"
+  ],
+  "solution_hi": "x और y घटक समान आयाम और समान कला में हैं, इसलिए परिणामी क्षेत्र की दिशा स्थिर रहती है: 45 डिग्री पर रैखिक ध्रुवण।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1998,
+  "source": "GATE EC 1998 Q2.38; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1998.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Ionospheric propagation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The maximum usable frequency of an ionospheric layer at 60 degrees incidence and with 8 MHz critical frequency is",
+  "options": [
+   "16 MHz",
+   "16/3 MHz",
+   "8 MHz",
+   "about 6.93 MHz"
+  ],
+  "answer": 0,
+  "solution": "MUF = fc sec(i) = 8 / cos(60 degrees) = 16 MHz.",
+  "question_hi": "60 डिग्री आपतन और 8 MHz क्रांतिक आवृत्ति वाली आयनमंडलीय परत की अधिकतम उपयोगी आवृत्ति है",
+  "options_hi": [
+   "16 MHz",
+   "16/3 MHz",
+   "8 MHz",
+   "about 6.93 MHz"
+  ],
+  "solution_hi": "MUF = fc sec(i) = 8 / cos(60 डिग्री) = 16 MHz।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1998,
+  "source": "GATE EC 1998 Q2.40; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1998.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Antenna far field",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The far field of an antenna varies with distance r as",
+  "options": [
+   "1/r",
+   "1/r^2",
+   "1/r^3",
+   "1/sqrt(r)"
+  ],
+  "answer": 0,
+  "solution": "Radiation (far) field amplitude falls as 1/r, so power density falls as 1/r^2.",
+  "question_hi": "एंटीना का दूर क्षेत्र दूरी r के साथ किस प्रकार बदलता है?",
+  "options_hi": [
+   "1/r",
+   "1/r^2",
+   "1/r^3",
+   "1/sqrt(r)"
+  ],
+  "solution_hi": "विकिरण (दूर) क्षेत्र का आयाम 1/r से घटता है, इसलिए शक्ति घनत्व 1/r^2 से घटता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1998,
+  "source": "GATE EC 1998 Q1.8; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1998.pdf",
+  "subject": "Signals and Systems",
+  "topic": "DC component",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A periodic signal x(t) of period T0 is given by x(t) = 1 for |t| < T1 and x(t) = 0 for T1 < |t| < T0/2 within one period. The d.c. component of x(t) is",
+  "options": [
+   "T1/T0",
+   "T1/(2T0)",
+   "2T1/T0",
+   "T0/T1"
+  ],
+  "answer": 2,
+  "solution": "DC component is the average over a period: (2T1 x 1)/T0 = 2T1/T0.",
+  "question_hi": "आवर्ती संकेत x(t) का आवर्तकाल T0 है और एक आवर्त में |t| < T1 पर x(t) = 1 तथा T1 < |t| < T0/2 पर x(t) = 0 है। x(t) का d.c. घटक है",
+  "options_hi": [
+   "T1/T0",
+   "T1/(2T0)",
+   "2T1/T0",
+   "T0/T1"
+  ],
+  "solution_hi": "d.c. घटक एक आवर्त पर औसत है: (2T1 x 1)/T0 = 2T1/T0।"
+ }
+]

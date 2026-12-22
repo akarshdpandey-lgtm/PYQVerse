@@ -1,0 +1,106 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 2023,
+  "source": "GATE EE 2023 QQ10 paper+official key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "General Aptitude",
+  "topic": "Geometry Area",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A square with sides of length 6 cm is given. Boundary of shaded region is defined by two semi-circles whose diameters are sides of square. Area of shaded region is",
+  "options": [
+   "6 pi cm^2",
+   "18 cm^2",
+   "20 cm^2",
+   "9 pi cm^2"
+  ],
+  "answer": 1,
+  "solution": "Shaded area equals half area of square by symmetry of two semicircles: 36/2=18 cm^2.",
+  "question_hi": "6 cm भुजा वाला वर्ग दिया है। छायांकित क्षेत्र की सीमा दो अर्धवृत्तों से परिभाषित है जिनके व्यास वर्ग की भुजाएँ हैं। छायांकित क्षेत्र का क्षेत्रफल है",
+  "options_hi": [
+   "6 pi cm^2",
+   "18 cm^2",
+   "20 cm^2",
+   "9 pi cm^2"
+  ],
+  "solution_hi": "दो अर्धवृत्तों की सममिति से छायांकित क्षेत्रफल वर्ग क्षेत्रफल का आधा है: 36/2=18 cm^2।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2023,
+  "source": "GATE EE 2023 QQ13 paper+official key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Control Systems",
+  "topic": "Nyquist Plot",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In Nyquist plot of open-loop transfer function G(s)H(s)=(3s+5)/(s-1), infinite semi-circular arc of Nyquist contour in s-plane is mapped into a point at",
+  "options": [
+   "G(s)H(s)=infinity",
+   "G(s)H(s)=0",
+   "G(s)H(s)=3",
+   "G(s)H(s)=-5"
+  ],
+  "answer": 2,
+  "solution": "As |s| tends to infinity, (3s+5)/(s-1) tends to 3.",
+  "question_hi": "खुला-पाश स्थानांतरण फलन G(s)H(s)=(3s+5)/(s-1) के नाइक्विस्ट आलेख में, s-तल में नाइक्विस्ट परिरेखा का अनंत अर्धवृत्ताकार चाप किस बिंदु पर प्रतिचित्रित होता है?",
+  "options_hi": [
+   "G(s)H(s)=अनंत",
+   "G(s)H(s)=0",
+   "G(s)H(s)=3",
+   "G(s)H(s)=-5"
+  ],
+  "solution_hi": "|s| अनंत की ओर जाने पर (3s+5)/(s-1), 3 की ओर जाता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2023,
+  "source": "GATE EE 2023 QQ25 paper+official key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Engineering Mathematics",
+  "topic": "Statistics Estimation",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Random numbers from Gaussian process mean zero, standard deviation sigma0. From 10000 samples, estimates sigma1^2=(1/10000)sum x_n^2 and sigma2^2=(1/9999)sum x_n^2. Which statement is true?",
+  "options": [
+   "E(sigma2^2)=sigma0^2",
+   "E(sigma2)=sigma0",
+   "E(sigma1^2)=sigma0^2",
+   "E(sigma1)=E(sigma2)"
+  ],
+  "answer": 2,
+  "solution": "E[x_n^2]=sigma0^2 (zero mean), so E[sigma1^2]=sigma0^2; sigma2^2 is scaled up by 10000/9999.",
+  "question_hi": "शून्य माध्य, मानक विचलन sigma0 वाली गाउसीय प्रक्रिया से यादृच्छिक संख्याएँ। 10000 नमूनों से अनुमान sigma1^2=(1/10000)योग x_n^2 और sigma2^2=(1/9999)योग x_n^2। कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "E(sigma2^2)=sigma0^2",
+   "E(sigma2)=sigma0",
+   "E(sigma1^2)=sigma0^2",
+   "E(sigma1)=E(sigma2)"
+  ],
+  "solution_hi": "E[x_n^2]=sigma0^2 (शून्य माध्य), अतः E[sigma1^2]=sigma0^2।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2023,
+  "source": "GATE EE 2023 QQ40 paper+official key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Digital Circuits",
+  "topic": "ADC Conversion",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An 8-bit ADC converts analog voltage 0 to +5 V to digital code, with code 00H below 9.8 mV, 01H from 9.8 to 19.6 mV, 02H from 19.6 to 39.2 mV, 03H from 39.2 to 58.8 mV (step 19.6 mV after first). For Vin=1.9922 V, digital output in hex is",
+  "options": [
+   "64H",
+   "65H",
+   "66H",
+   "67H"
+  ],
+  "answer": 2,
+  "solution": "LSB=5/256=19.53 mV approx; code = floor((1992.2-9.8)/19.6)+1 = 102 = 66H.",
+  "question_hi": "8-बिट ADC एनालॉग वोल्टेज 0 से +5 V को डिजिटल कोड में बदलता है, 9.8 mV से नीचे 00H, 9.8 से 19.6 mV 01H, 19.6 से 39.2 mV 02H, 39.2 से 58.8 mV 03H। Vin=1.9922 V के लिए हेक्स में डिजिटल निर्गम है",
+  "options_hi": [
+   "64H",
+   "65H",
+   "66H",
+   "67H"
+  ],
+  "solution_hi": "LSB लगभग 19.6 mV है; कोड = 102 = 66H।"
+ }
+]

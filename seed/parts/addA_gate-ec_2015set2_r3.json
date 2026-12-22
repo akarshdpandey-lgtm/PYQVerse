@@ -1,0 +1,366 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 2 Q12 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-2/en.pdf",
+  "subject": "Control Systems",
+  "topic": "Transfer Function Realization",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "By performing cascading and/or summing/differencing operations using transfer function blocks G1(s) and G2(s), one CANNOT realize a transfer function of the form",
+  "options": [
+   "G1(s)G2(s)",
+   "G1(s)/G2(s)",
+   "G1(s)(1/G1(s) + G2(s))",
+   "G1(s)(1/G1(s) - G2(s))"
+  ],
+  "answer": 1,
+  "solution": "Cascading gives products and summing/differencing gives sums/differences, but division G1(s)/G2(s) cannot be obtained without feedback or inverse blocks.",
+  "question_hi": "स्थानांतरण फलन ब्लॉक G1(s) और G2(s) का उपयोग करके कैस्केडिंग और/या योग/अंतर संक्रियाएँ करके, किस रूप का स्थानांतरण फलन प्राप्त नहीं किया जा सकता?",
+  "options_hi": [
+   "G1(s)G2(s)",
+   "G1(s)/G2(s)",
+   "G1(s)(1/G1(s) + G2(s))",
+   "G1(s)(1/G1(s) - G2(s))"
+  ],
+  "solution_hi": "कैस्केडिंग से गुणनफल और योग/अंतर से योग/अंतर मिलते हैं, परंतु भाग G1(s)/G2(s) फीडबैक या व्युत्क्रम ब्लॉक के बिना प्राप्त नहीं हो सकता।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 2 Q15 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-2/en.pdf",
+  "subject": "Control Systems",
+  "topic": "Second Order System - Transfer Function",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The output of a standard second-order system for a unit step input is given as y(t) = 1 - (2/√3)e^(-t) cos(√3 t - π/6). The transfer function of the system is",
+  "options": [
+   "2/((s+2)(s+√3))",
+   "1/(s²+2s+1)",
+   "3/(s²+2s+3)",
+   "4/(s²+2s+4)"
+  ],
+  "answer": 3,
+  "solution": "Damped frequency √3 and decay rate ζω_n = 1 give ω_n = 2, so transfer function is ω_n²/(s²+2ζω_n s+ω_n²) = 4/(s²+2s+4).",
+  "question_hi": "इकाई चरण इनपुट के लिए मानक द्वितीय-क्रम तंत्र का आउटपुट y(t) = 1 - (2/√3)e^(-t) cos(√3 t - π/6) दिया है। तंत्र का स्थानांतरण फलन है",
+  "options_hi": [
+   "2/((s+2)(s+√3))",
+   "1/(s²+2s+1)",
+   "3/(s²+2s+3)",
+   "4/(s²+2s+4)"
+  ],
+  "solution_hi": "अवमंदित आवृत्ति √3 और क्षय दर ζω_n = 1 से ω_n = 2, अतः स्थानांतरण फलन 4/(s²+2s+4) है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 2 Q18 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-2/en.pdf",
+  "subject": "Digital Circuits",
+  "topic": "Boolean Function - Product of Sums",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A function of Boolean variables X, Y and Z is expressed in terms of the min-terms as F(X, Y, Z) = Σ(1, 2, 5, 6, 7). Which one of the product of sums given below is equal to the function F(X, Y, Z)?",
+  "options": [
+   "(X̄ + Ȳ + Z̄)·(X̄ + Y + Z)·(X + Ȳ + Z̄)",
+   "(X + Y + Z)·(X + Ȳ + Z̄)·(X̄ + Y + Z)",
+   "(X̄ + Ȳ + Z)·(X̄ + Y + Z̄)·(X + Ȳ + Z)·(X + Y + Z̄)·(X + Y + Z)",
+   "(X + Y + Z̄)·(X̄ + Y + Z)·(X̄ + Y + Z̄)·(X̄ + Ȳ + Z)·(X̄ + Ȳ + Z̄)"
+  ],
+  "answer": 1,
+  "solution": "Zero min-terms are 0, 3, 4, giving max-terms (X+Y+Z), (X+Ȳ+Z̄), (X̄+Y+Z).",
+  "question_hi": "बूलियन चर X, Y और Z का फलन min-terms के रूप में F(X, Y, Z) = Σ(1, 2, 5, 6, 7) व्यक्त है। नीचे दिए योगों के गुणनफल में से कौन-सा फलन F(X, Y, Z) के बराबर है?",
+  "options_hi": [
+   "(X̄ + Ȳ + Z̄)·(X̄ + Y + Z)·(X + Ȳ + Z̄)",
+   "(X + Y + Z)·(X + Ȳ + Z̄)·(X̄ + Y + Z)",
+   "(X̄ + Ȳ + Z)·(X̄ + Y + Z̄)·(X + Ȳ + Z)·(X + Y + Z̄)·(X + Y + Z)",
+   "(X + Y + Z̄)·(X̄ + Y + Z)·(X̄ + Y + Z̄)·(X̄ + Ȳ + Z)·(X̄ + Ȳ + Z̄)"
+  ],
+  "solution_hi": "शून्य min-terms 0, 3, 4 हैं, जिनसे max-terms (X+Y+Z), (X+Ȳ+Z̄), (X̄+Y+Z) मिलते हैं।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 2 Q33 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-2/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Eigenvalues - Hermitian Matrix",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The value of 'x' for which all the eigenvalues of the matrix [[10, 5+j, 4], [x, 20, 2], [4, 2, -10]] are real is",
+  "options": [
+   "5 + j",
+   "5 - j",
+   "1 - 5j",
+   "1 + 5j"
+  ],
+  "answer": 1,
+  "solution": "All eigenvalues real if matrix is Hermitian; this needs x = conjugate of (5+j) = 5-j.",
+  "question_hi": "'x' का वह मान जिसके लिए आव्यूह [[10, 5+j, 4], [x, 20, 2], [4, 2, -10]] के सभी अभिलाक्षणिक मान वास्तविक हैं, है",
+  "options_hi": [
+   "5 + j",
+   "5 - j",
+   "1 - 5j",
+   "1 + 5j"
+  ],
+  "solution_hi": "सभी अभिलाक्षणिक मान वास्तविक होंगे यदि आव्यूह Hermitian हो; इसके लिए x = (5+j) का संयुग्मी = 5-j चाहिए।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 2 Q36 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-2/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability - Binary Random Variables",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Let X ∈ {0, 1} and Y ∈ {0, 1} be two independent binary random variables. If P(X = 0) = p and P(Y = 0) = q, then P(X + Y ≥ 1) is equal to",
+  "options": [
+   "pq + (1-p)(1-q)",
+   "pq",
+   "p(1-q)",
+   "1 - pq"
+  ],
+  "answer": 3,
+  "solution": "P(X+Y ≥ 1) = 1 - P(X=0, Y=0) = 1 - pq by independence.",
+  "question_hi": "मान लें X ∈ {0, 1} और Y ∈ {0, 1} दो स्वतंत्र द्विआधारी यादृच्छिक चर हैं। यदि P(X = 0) = p और P(Y = 0) = q है, तो P(X + Y ≥ 1) बराबर है",
+  "options_hi": [
+   "pq + (1-p)(1-q)",
+   "pq",
+   "p(1-q)",
+   "1 - pq"
+  ],
+  "solution_hi": "P(X+Y ≥ 1) = 1 - P(X=0, Y=0) = 1 - pq, स्वतंत्रता से।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 2 Q37 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-2/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Differential Equation - Separable",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The general solution of the differential equation dy/dx = (1+cos 2y)/(1-cos 2x) is",
+  "options": [
+   "tan y - cot x = C",
+   "tan x - cot y = C",
+   "tan y + cot x = C",
+   "tan x + cot y = C"
+  ],
+  "answer": 2,
+  "solution": "dy/(1+cos2y) = dx/(1-cos2x), i.e. (1/2)sec²y dy = (1/2)cosec²x dx; integrating, tan y = -cot x + C.",
+  "question_hi": "अवकल समीकरण dy/dx = (1+cos 2y)/(1-cos 2x) का सामान्य हल है",
+  "options_hi": [
+   "tan y - cot x = C",
+   "tan x - cot y = C",
+   "tan y + cot x = C",
+   "tan x + cot y = C"
+  ],
+  "solution_hi": "dy/(1+cos2y) = dx/(1-cos2x), अर्थात (1/2)sec²y dy = (1/2)cosec²x dx; समाकलन से tan y = -cot x + C।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 2 Q38 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-2/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Differential Equation - First Order Linear",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the differential equation dx/dt = 10 - 0.2x with initial condition x(0) = 1. The response x(t) for t > 0 is",
+  "options": [
+   "2 - e^(-0.2t)",
+   "2 - e^(0.2t)",
+   "50 - 49e^(-0.2t)",
+   "50 - 49e^(0.2t)"
+  ],
+  "answer": 2,
+  "solution": "Steady state x=50; x(t)=50+(1-50)e^(-0.2t)=50-49e^(-0.2t).",
+  "question_hi": "प्रारंभिक शर्त x(0) = 1 के साथ अवकल समीकरण dx/dt = 10 - 0.2x पर विचार करें। t > 0 के लिए प्रतिक्रिया x(t) है",
+  "options_hi": [
+   "2 - e^(-0.2t)",
+   "2 - e^(0.2t)",
+   "50 - 49e^(-0.2t)",
+   "50 - 49e^(0.2t)"
+  ],
+  "solution_hi": "स्थायी अवस्था x=50; x(t)=50+(1-50)e^(-0.2t)=50-49e^(-0.2t)।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 2 Q48 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-2/en.pdf",
+  "subject": "Electric Circuits",
+  "topic": "LC Tank Circuit - Resonant Frequency",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An LC tank circuit consists of an ideal capacitor C connected in parallel with a coil of inductance L having an internal resistance R. The resonant frequency of the tank circuit is",
+  "options": [
+   "1/(2π√(LC))",
+   "(1/(2π√(LC)))√(1 - R²C/L)",
+   "(1/(2π√(LC)))√(1 - L/(R²C))",
+   "(1/(2π√(LC)))(1 - R²C/L)"
+  ],
+  "answer": 1,
+  "solution": "Parallel resonance (unity power factor) gives ω0 = (1/√(LC))√(1 - R²C/L), so f0 = ω0/(2π).",
+  "question_hi": "LC टैंक परिपथ में आदर्श संधारित्र C आंतरिक प्रतिरोध R वाली प्रेरकत्व L की कुंडली के समांतर जुड़ा है। टैंक परिपथ की अनुनादी आवृत्ति है",
+  "options_hi": [
+   "1/(2π√(LC))",
+   "(1/(2π√(LC)))√(1 - R²C/L)",
+   "(1/(2π√(LC)))√(1 - L/(R²C))",
+   "(1/(2π√(LC)))(1 - R²C/L)"
+  ],
+  "solution_hi": "समांतर अनुनाद (इकाई शक्ति गुणांक) से ω0 = (1/√(LC))√(1 - R²C/L), अतः f0 = ω0/(2π)।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 2 Q52 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-2/en.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Impulse Response - Causality and Stability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Input x(t) and output y(t) of an LTI system are related by the differential equation y''(t) - y'(t) - 6y(t) = x(t). If the system is neither causal nor stable, the impulse response h(t) of the system is",
+  "options": [
+   "(1/5)e^(3t)u(-t) + (1/5)e^(-2t)u(-t)",
+   "-(1/5)e^(3t)u(-t) + (1/5)e^(-2t)u(-t)",
+   "(1/5)e^(3t)u(-t) - (1/5)e^(-2t)u(t)",
+   "-(1/5)e^(3t)u(-t) - (1/5)e^(-2t)u(t)"
+  ],
+  "answer": 1,
+  "solution": "H(s)=1/((s-3)(s+2))=(1/5)/(s-3)-(1/5)/(s+2). Neither causal nor stable means ROC left of both poles, both terms left-sided: h(t)=-(1/5)e^(3t)u(-t)+(1/5)e^(-2t)u(-t).",
+  "question_hi": "LTI तंत्र के इनपुट x(t) और आउटपुट y(t) अवकल समीकरण y''(t) - y'(t) - 6y(t) = x(t) से संबंधित हैं। यदि तंत्र न कारणात्मक है न स्थिर, तो तंत्र की आवेग प्रतिक्रिया h(t) है",
+  "options_hi": [
+   "(1/5)e^(3t)u(-t) + (1/5)e^(-2t)u(-t)",
+   "-(1/5)e^(3t)u(-t) + (1/5)e^(-2t)u(-t)",
+   "(1/5)e^(3t)u(-t) - (1/5)e^(-2t)u(t)",
+   "-(1/5)e^(3t)u(-t) - (1/5)e^(-2t)u(t)"
+  ],
+  "solution_hi": "H(s)=1/((s-3)(s+2))। न कारणात्मक न स्थिर अर्थात ROC दोनों पोलों के बाईं ओर, दोनों पद बाईं-तरफ़ वाले: h(t)=-(1/5)e^(3t)u(-t)+(1/5)e^(-2t)u(-t)।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 2 Q53 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-2/en.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Sampling - Filter Output",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The signal cos(10πt + π/4) is ideally sampled at a sampling frequency of 15 Hz. The sampled signal is passed through a filter with impulse response (sin(πt)/(πt)) cos(40πt - π/2). The filter output is",
+  "options": [
+   "(15/2) cos(40πt - π/4)",
+   "(15/2)(sin(πt)/(πt)) cos(10πt + π/4)",
+   "(15/2) cos(10πt - π/4)",
+   "(15/2)(sin(πt)/(πt)) cos(40πt - π/2)"
+  ],
+  "answer": 0,
+  "solution": "Sampling at 15 Hz creates replicas of the 5 Hz component at 15k ± 5 Hz; the filter is bandpass centred at 20 Hz and selects the 20 Hz replica, giving (15/2)cos(40πt - π/4).",
+  "question_hi": "सिग्नल cos(10πt + π/4) को 15 Hz प्रतिचयन आवृत्ति पर आदर्श रूप से प्रतिचयित किया जाता है। प्रतिचयित सिग्नल आवेग प्रतिक्रिया (sin(πt)/(πt)) cos(40πt - π/2) वाले फ़िल्टर से गुजारा जाता है। फ़िल्टर आउटपुट है",
+  "options_hi": [
+   "(15/2) cos(40πt - π/4)",
+   "(15/2)(sin(πt)/(πt)) cos(10πt + π/4)",
+   "(15/2) cos(10πt - π/4)",
+   "(15/2)(sin(πt)/(πt)) cos(40πt - π/2)"
+  ],
+  "solution_hi": "15 Hz प्रतिचयन 5 Hz घटक की प्रतिकृतियाँ 15k ± 5 Hz पर बनाता है; फ़िल्टर 20 Hz केंद्रित बैंडपास है और 20 Hz प्रतिकृति चुनता है, जिससे (15/2)cos(40πt - π/4) मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 2 Q56 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-2/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Probability - Selection",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Ram and Ramesh appeared in an interview for two vacancies in the same department. The probability of Ram's selection is 1/6 and that of Ramesh is 1/8. What is the probability that only one of them will be selected?",
+  "options": [
+   "47/48",
+   "1/4",
+   "13/48",
+   "35/48"
+  ],
+  "answer": 1,
+  "solution": "P(only one) = (1/6)(7/8) + (5/6)(1/8) = 12/48 = 1/4.",
+  "question_hi": "Ram और Ramesh एक ही विभाग में दो रिक्तियों के लिए साक्षात्कार में उपस्थित हुए। Ram के चयन की प्रायिकता 1/6 और Ramesh की 1/8 है। केवल एक के चयनित होने की प्रायिकता क्या है?",
+  "options_hi": [
+   "47/48",
+   "1/4",
+   "13/48",
+   "35/48"
+  ],
+  "solution_hi": "P(केवल एक) = (1/6)(7/8) + (5/6)(1/8) = 12/48 = 1/4।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 2 Q57 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-2/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "English Grammar - Subject Verb Agreement",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Choose the appropriate word/phrase, out of the four options given below, to complete the following sentence: Dhoni, as well as the other team members of Indian team, ________ present on the occasion.",
+  "options": [
+   "were",
+   "was",
+   "has",
+   "have"
+  ],
+  "answer": 1,
+  "solution": "With 'as well as', the verb agrees with the first subject 'Dhoni' (singular), so 'was'.",
+  "question_hi": "निम्नलिखित वाक्य को पूरा करने के लिए नीचे दिए चार विकल्पों में से उपयुक्त शब्द/वाक्यांश चुनें: Dhoni, as well as the other team members of Indian team, ________ present on the occasion.",
+  "options_hi": [
+   "were",
+   "was",
+   "has",
+   "have"
+  ],
+  "solution_hi": "'as well as' के साथ क्रिया प्रथम कर्ता 'Dhoni' (एकवचन) से मेल खाती है, अतः 'was'।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 2 Q62 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-2/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Logical Reasoning - Syllogism",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Given below are two statements followed by two conclusions. Assuming these statements to be true, decide which one logically follows. Statements: I. All film stars are playback singers. II. All film directors are film stars. Conclusions: I. All film directors are playback singers. II. Some film stars are film directors.",
+  "options": [
+   "Only conclusion I follows.",
+   "Only conclusion II follows.",
+   "Neither conclusion I nor II follows.",
+   "Both conclusions I and II follow."
+  ],
+  "answer": 3,
+  "solution": "Directors ⊆ stars ⊆ singers gives conclusion I; directors being stars gives some stars are directors, conclusion II.",
+  "question_hi": "नीचे दो कथन और उसके बाद दो निष्कर्ष दिए हैं। इन कथनों को सत्य मानकर निर्णय करें कौन-सा तार्किक रूप से अनुसरण करता है। कथन: I. सभी फिल्म स्टार पार्श्व गायक हैं। II. सभी फिल्म निर्देशक फिल्म स्टार हैं। निष्कर्ष: I. सभी फिल्म निर्देशक पार्श्व गायक हैं। II. कुछ फिल्म स्टार फिल्म निर्देशक हैं।",
+  "options_hi": [
+   "केवल निष्कर्ष I अनुसरण करता है।",
+   "केवल निष्कर्ष II अनुसरण करता है।",
+   "न निष्कर्ष I न II अनुसरण करता है।",
+   "दोनों निष्कर्ष I और II अनुसरण करते हैं।"
+  ],
+  "solution_hi": "निर्देशक ⊆ स्टार ⊆ गायक से निष्कर्ष I मिलता है; निर्देशकों के स्टार होने से कुछ स्टार निर्देशक हैं, निष्कर्ष II।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 2 Q64 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-2/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Algebra - Interval",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If a² + b² + c² = 1, then ab + bc + ca lies in the interval",
+  "options": [
+   "[1, 2/3]",
+   "[-1/2, 1]",
+   "[-1, 1/2]",
+   "[2, -4]"
+  ],
+  "answer": 1,
+  "solution": "(a+b+c)² ≥ 0 gives ab+bc+ca ≥ -1/2, and a²+b²+c² ≥ ab+bc+ca gives upper bound 1.",
+  "question_hi": "यदि a² + b² + c² = 1 है, तो ab + bc + ca किस अंतराल में स्थित है",
+  "options_hi": [
+   "[1, 2/3]",
+   "[-1/2, 1]",
+   "[-1, 1/2]",
+   "[2, -4]"
+  ],
+  "solution_hi": "(a+b+c)² ≥ 0 से ab+bc+ca ≥ -1/2, और a²+b²+c² ≥ ab+bc+ca से ऊपरी सीमा 1 मिलती है।"
+ }
+]

@@ -1,0 +1,106 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 1993,
+  "source": "GATE ECE 1993 Q1 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-1993/en.pdf",
+  "subject": "Analog Circuits",
+  "topic": "Tuned Amplifier - Bandwidth",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The bandwidth of an n-stage tuned amplifier, with each stage having a bandwidth of B, is given by",
+  "options": [
+   "B/n",
+   "B/√n",
+   "B√(2^(1/n) - 1)",
+   "B/√(2^(1/n) - 1)"
+  ],
+  "answer": 2,
+  "solution": "Cascading n identical tuned stages shrinks bandwidth to B√(2^(1/n) - 1).",
+  "question_hi": "n-चरण ट्यून्ड एम्प्लीफायर की बैंडविड्थ, जबकि प्रत्येक चरण की बैंडविड्थ B है, दी जाती है",
+  "options_hi": [
+   "B/n",
+   "B/√n",
+   "B√(2^(1/n) - 1)",
+   "B/√(2^(1/n) - 1)"
+  ],
+  "solution_hi": "n समान ट्यून्ड चरणों को श्रेणी में जोड़ने से बैंडविड्थ घटकर B√(2^(1/n) - 1) हो जाती है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1993,
+  "source": "GATE ECE 1993 Q11 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-1993/en.pdf",
+  "subject": "Digital Circuits",
+  "topic": "2's Complement Representation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "2's complement representation of a 16-bit number (one sign bit and 15 magnitude bits) is FFFF. Its magnitude in decimal representation is",
+  "options": [
+   "0",
+   "1",
+   "32,767",
+   "65,535"
+  ],
+  "answer": 1,
+  "solution": "FFFF in 2's complement is -1, so its magnitude is 1.",
+  "question_hi": "16-बिट संख्या (एक चिह्न बिट और 15 परिमाण बिट) का 2's पूरक प्रतिनिधित्व FFFF है। दशमलव प्रतिनिधित्व में इसका परिमाण है",
+  "options_hi": [
+   "0",
+   "1",
+   "32,767",
+   "65,535"
+  ],
+  "solution_hi": "2's पूरक में FFFF = -1 होता है, अतः इसका परिमाण 1 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1993,
+  "source": "GATE ECE 1993 Q19 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-1993/en.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Transmission Line - VSWR",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider a transmission line of characteristic impedance 50 ohm. Let it be terminated at one end by (+j50) ohm. The VSWR produced by it in the transmission line will be",
+  "options": [
+   "+1",
+   "0",
+   "∞",
+   "+j"
+  ],
+  "answer": 2,
+  "solution": "A purely reactive termination gives |Γ| = 1, hence VSWR = ∞.",
+  "question_hi": "अभिलाक्षणिक प्रतिबाधा 50 ohm की संचरण लाइन पर विचार करें। इसे एक सिरे पर (+j50) ohm से समाप्त किया गया है। संचरण लाइन में इससे उत्पन्न VSWR होगा",
+  "options_hi": [
+   "+1",
+   "0",
+   "∞",
+   "+j"
+  ],
+  "solution_hi": "शुद्ध प्रतिघाती समाप्ति पर |Γ| = 1 होता है, अतः VSWR = ∞।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1993,
+  "source": "GATE ECE 1993 Q39 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-1993/en.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Final Value Theorem - Limit",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If F(s) = L[f(t)] = K/((s+1)(s²+4)), then lim (t→∞) f(t) is given by",
+  "options": [
+   "K/4",
+   "zero",
+   "infinite",
+   "undefined"
+  ],
+  "answer": 3,
+  "solution": "The poles at s = ±j2 produce a persistent sinusoid in f(t), so the limit as t→∞ does not exist (undefined).",
+  "question_hi": "यदि F(s) = L[f(t)] = K/((s+1)(s²+4)) है, तो lim (t→∞) f(t) दिया जाता है",
+  "options_hi": [
+   "K/4",
+   "शून्य",
+   "अनंत",
+   "अपरिभाषित"
+  ],
+  "solution_hi": "s = ±j2 पर पोल f(t) में स्थायी ज्यावक्रीय पद देते हैं, अतः t→∞ पर सीमा अस्तित्व में नहीं है (अपरिभाषित)।"
+ }
+]

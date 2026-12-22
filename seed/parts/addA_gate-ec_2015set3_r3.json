@@ -1,0 +1,392 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 3 Q7 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-3/en.pdf",
+  "subject": "Communications",
+  "topic": "Phase Modulation - Bandwidth",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A message signal m(t) = A_m sin(2πf_m t) is used to modulate the phase of a carrier A_c cos(2πf_c t) to get the modulated signal y(t) = A_c cos(2πf_c t + m(t)). The bandwidth of y(t)",
+  "options": [
+   "depends on A_m but not on f_m",
+   "depends on f_m but not on A_m",
+   "depends on both A_m and f_m",
+   "does not depend on A_m or f_m"
+  ],
+  "answer": 2,
+  "solution": "Phase modulation index is A_m and Carson bandwidth ≈ 2(A_m+1)f_m, depending on both A_m and f_m.",
+  "question_hi": "संदेश सिग्नल m(t) = A_m sin(2πf_m t) का उपयोग वाहक A_c cos(2πf_c t) की कला को मॉडुलित करके मॉडुलित सिग्नल y(t) = A_c cos(2πf_c t + m(t)) पाने के लिए किया जाता है। y(t) की बैंडविड्थ",
+  "options_hi": [
+   "A_m पर निर्भर है परंतु f_m पर नहीं",
+   "f_m पर निर्भर है परंतु A_m पर नहीं",
+   "A_m और f_m दोनों पर निर्भर है",
+   "A_m या f_m पर निर्भर नहीं है"
+  ],
+  "solution_hi": "कला मॉडुलन सूचकांक A_m है और Carson बैंडविड्थ ≈ 2(A_m+1)f_m, जो A_m और f_m दोनों पर निर्भर है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 3 Q12 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-3/en.pdf",
+  "subject": "Control Systems",
+  "topic": "Phase Lead Compensator",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The transfer function of a first-order controller is given as G_C(s) = K(s+a)/(s+b), where K, a and b are positive real numbers. The condition for this controller to act as a phase lead compensator is",
+  "options": [
+   "a < b",
+   "a > b",
+   "K < ab",
+   "K > ab"
+  ],
+  "answer": 0,
+  "solution": "Phase lead needs zero closer to origin than pole, i.e. a < b.",
+  "question_hi": "प्रथम-क्रम नियंत्रक का स्थानांतरण फलन G_C(s) = K(s+a)/(s+b) दिया है, जहाँ K, a और b धनात्मक वास्तविक संख्याएँ हैं। इस नियंत्रक के कला-अग्रणी प्रतिकारक के रूप में कार्य करने की शर्त है",
+  "options_hi": [
+   "a < b",
+   "a > b",
+   "K < ab",
+   "K > ab"
+  ],
+  "solution_hi": "कला-अग्रणी के लिए शून्यक पोल की अपेक्षा मूल के निकट चाहिए, अर्थात a < b।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 3 Q14 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-3/en.pdf",
+  "subject": "Control Systems",
+  "topic": "State Space - Transfer Function",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A network is described by the state model as dx1/dt = 2x1 - x2 + 3u; dx2/dt = -4x2 - u; y = 3x1 - 2x2. The transfer function H(s) (= Y(s)/U(s)) is",
+  "options": [
+   "(11s+35)/((s-2)(s+4))",
+   "(11s-35)/((s-2)(s+4))",
+   "(11s+38)/((s-2)(s+4))",
+   "(11s-38)/((s-2)(s+4))"
+  ],
+  "answer": 0,
+  "solution": "X2 = -U/(s+4) and X1 = (3s+13)U/((s-2)(s+4)); Y = 3X1 - 2X2 gives H(s) = (11s+35)/((s-2)(s+4)).",
+  "question_hi": "नेटवर्क अवस्था मॉडल dx1/dt = 2x1 - x2 + 3u; dx2/dt = -4x2 - u; y = 3x1 - 2x2 द्वारा वर्णित है। स्थानांतरण फलन H(s) (= Y(s)/U(s)) है",
+  "options_hi": [
+   "(11s+35)/((s-2)(s+4))",
+   "(11s-35)/((s-2)(s+4))",
+   "(11s+38)/((s-2)(s+4))",
+   "(11s-38)/((s-2)(s+4))"
+  ],
+  "solution_hi": "X2 = -U/(s+4) और X1 = (3s+13)U/((s-2)(s+4)); Y = 3X1 - 2X2 से H(s) = (11s+35)/((s-2)(s+4)) मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 3 Q32 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-3/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Determinant - Matrix Transpose Inverse",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "For A = [[1, tan x], [-tan x, 1]], the determinant of AᵀA⁻¹ is",
+  "options": [
+   "sec²x",
+   "cos 4x",
+   "1",
+   "0"
+  ],
+  "answer": 2,
+  "solution": "det(AᵀA⁻¹) = det(Aᵀ)/det(A) = det(A)/det(A) = 1.",
+  "question_hi": "A = [[1, tan x], [-tan x, 1]] के लिए, AᵀA⁻¹ का सारणिक है",
+  "options_hi": [
+   "sec²x",
+   "cos 4x",
+   "1",
+   "0"
+  ],
+  "solution_hi": "det(AᵀA⁻¹) = det(Aᵀ)/det(A) = 1।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 3 Q34 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-3/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Partial Derivatives - Contour",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The contour on the x-y plane, where the partial derivative of x² + y² with respect to y is equal to the partial derivative of 6y + 4x with respect to 'x', is",
+  "options": [
+   "y = 2",
+   "x = 2",
+   "x + y = 4",
+   "x - y = 0"
+  ],
+  "answer": 0,
+  "solution": "∂/∂y(x²+y²)=2y and ∂/∂x(6y+4x)=4, so 2y=4, y=2.",
+  "question_hi": "x-y तल पर वह परिरेखा, जहाँ y के सापेक्ष x² + y² का आंशिक अवकलज 'x' के सापेक्ष 6y + 4x के आंशिक अवकलज के बराबर है, है",
+  "options_hi": [
+   "y = 2",
+   "x = 2",
+   "x + y = 4",
+   "x - y = 0"
+  ],
+  "solution_hi": "∂/∂y(x²+y²)=2y और ∂/∂x(6y+4x)=4, अतः 2y=4, y=2।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 3 Q39 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-3/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Complex Analysis - Contour Integral",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If C is a circle of radius r with centre z0 in the complex z-plane and if 'n' is a non-zero integer, then ∮_C dz/(z-z0)^(n+1) equals",
+  "options": [
+   "2πnj",
+   "0",
+   "nj/(2π)",
+   "2πn"
+  ],
+  "answer": 1,
+  "solution": "By Cauchy's integral formula for derivatives, the integral is zero for non-zero integer n (only n=0 gives 2πj).",
+  "question_hi": "यदि C सम्मिश्र z-तल में केंद्र z0 और त्रिज्या r वाला वृत्त है और 'n' अशून्य पूर्णांक है, तो ∮_C dz/(z-z0)^(n+1) बराबर है",
+  "options_hi": [
+   "2πnj",
+   "0",
+   "nj/(2π)",
+   "2πn"
+  ],
+  "solution_hi": "Cauchy समाकल सूत्र से, अशून्य पूर्णांक n के लिए समाकल शून्य है (केवल n=0 पर 2πj मिलता है)।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 3 Q42 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-3/en.pdf",
+  "subject": "Microprocessors",
+  "topic": "8085 Program - Multiplication",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following 8085 microprocessor programs correctly calculates the product of two 8-bit numbers stored in registers B and C?",
+  "options": [
+   "MVI A, 00H; JNZ LOOP; CMP C; LOOP: DCR B; HLT",
+   "MVI A, 00H; CMP C; LOOP: DCR B; JNZ LOOP; HLT",
+   "MVI A, 00H; LOOP: ADD C; DCR B; JNZ LOOP; HLT",
+   "MVI A, 00H; ADD C; JNZ LOOP; LOOP: INR B; HLT"
+  ],
+  "answer": 2,
+  "solution": "Repeated addition: A starts at 0, C is added B times while B is decremented to zero.",
+  "question_hi": "निम्नलिखित 8085 माइक्रोप्रोसेसर प्रोग्रामों में से कौन-सा रजिस्टर B और C में संग्रहीत दो 8-बिट संख्याओं का गुणनफल सही ढंग से निकालता है?",
+  "options_hi": [
+   "MVI A, 00H; JNZ LOOP; CMP C; LOOP: DCR B; HLT",
+   "MVI A, 00H; CMP C; LOOP: DCR B; JNZ LOOP; HLT",
+   "MVI A, 00H; LOOP: ADD C; DCR B; JNZ LOOP; HLT",
+   "MVI A, 00H; ADD C; JNZ LOOP; LOOP: INR B; HLT"
+  ],
+  "solution_hi": "पुनरावृत्त योग: A शून्य से शुरू होता है, B के शून्य होने तक C, B बार जोड़ा जाता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 3 Q52 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-3/en.pdf",
+  "subject": "Communications",
+  "topic": "Bandpass Signal - Complex Envelope",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The complex envelope of the bandpass signal x(t) = -√2 (sin(πt/5)/(πt/5)) sin(πt - π/4), centered about f = 1/2 Hz, is",
+  "options": [
+   "(sin(πt/5)/(πt/5)) e^(jπ/4)",
+   "(sin(πt/5)/(πt/5)) e^(-jπ/4)",
+   "√2 (sin(πt/5)/(πt/5)) e^(jπ/4)",
+   "√2 (sin(πt/5)/(πt/5)) e^(-jπ/4)"
+  ],
+  "answer": 2,
+  "solution": "x(t) = √2 sinc(πt/5) cos(πt + π/4), so complex envelope about f=1/2 Hz is √2 sinc(πt/5) e^(jπ/4).",
+  "question_hi": "f = 1/2 Hz पर केंद्रित बैंडपास सिग्नल x(t) = -√2 (sin(πt/5)/(πt/5)) sin(πt - π/4) का सम्मिश्र आवरण है",
+  "options_hi": [
+   "(sin(πt/5)/(πt/5)) e^(jπ/4)",
+   "(sin(πt/5)/(πt/5)) e^(-jπ/4)",
+   "√2 (sin(πt/5)/(πt/5)) e^(jπ/4)",
+   "√2 (sin(πt/5)/(πt/5)) e^(-jπ/4)"
+  ],
+  "solution_hi": "x(t) = √2 sinc(πt/5) cos(πt + π/4), अतः f=1/2 Hz के आसपास सम्मिश्र आवरण √2 sinc(πt/5) e^(jπ/4) है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 3 Q54 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-3/en.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Moving Average Filter - Null at Zero Frequency",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider a four-point moving average filter defined by the equation y[n] = Σ(i=0 to 3) α_i x[n-i]. The condition on the filter coefficients that results in a null at zero frequency is",
+  "options": [
+   "α1 = α2 = 0; α0 = -α3",
+   "α1 = α2 = 1; α0 = -α3",
+   "α0 = α3 = 0; α1 = α2",
+   "α1 = α2 = 0; α0 = α3"
+  ],
+  "answer": 0,
+  "solution": "Null at zero frequency needs H(1)=α0+α1+α2+α3=0; option A gives α0-α0=0, others do not in general.",
+  "question_hi": "समीकरण y[n] = Σ(i=0 से 3) α_i x[n-i] द्वारा परिभाषित चार-बिंदु चल औसत फ़िल्टर पर विचार करें। फ़िल्टर गुणांकों पर वह शर्त जिससे शून्य आवृत्ति पर शून्य (null) मिलता है, है",
+  "options_hi": [
+   "α1 = α2 = 0; α0 = -α3",
+   "α1 = α2 = 1; α0 = -α3",
+   "α0 = α3 = 0; α1 = α2",
+   "α1 = α2 = 0; α0 = α3"
+  ],
+  "solution_hi": "शून्य आवृत्ति पर null के लिए H(1)=α0+α1+α2+α3=0 चाहिए; विकल्प A से α0-α0=0 मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 3 Q56 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-3/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Inequalities - Logarithm and Exponential",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If x > y > 1, which of the following must be true? i. ln x > ln y   ii. e^x > e^y   iii. y^x > x^y   iv. cos x > cos y",
+  "options": [
+   "(i) and (ii)",
+   "(i) and (iii)",
+   "(iii) and (iv)",
+   "(ii) and (iv)"
+  ],
+  "answer": 0,
+  "solution": "ln and exp are increasing functions, so (i) and (ii) must hold; (iii) and (iv) need not.",
+  "question_hi": "यदि x > y > 1 है, तो निम्नलिखित में से कौन-सा अवश्य सत्य होना चाहिए? i. ln x > ln y   ii. e^x > e^y   iii. y^x > x^y   iv. cos x > cos y",
+  "options_hi": [
+   "(i) और (ii)",
+   "(i) और (iii)",
+   "(iii) और (iv)",
+   "(ii) और (iv)"
+  ],
+  "solution_hi": "ln और exp वर्धमान फलन हैं, अतः (i) और (ii) अवश्य सत्य हैं; (iii) और (iv) आवश्यक नहीं।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 3 Q58 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-3/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "English Grammar - Conditional",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Choose the most appropriate word from the options given below to complete the following sentence. If the athlete had wanted to come first in the race, he ____________ several hours every day.",
+  "options": [
+   "should practise",
+   "should have practised",
+   "practised",
+   "should be practising"
+  ],
+  "answer": 1,
+  "solution": "Past unreal conditional takes 'should have practised'.",
+  "question_hi": "निम्नलिखित वाक्य को पूरा करने के लिए नीचे दिए विकल्पों में से सबसे उपयुक्त शब्द चुनें। If the athlete had wanted to come first in the race, he ____________ several hours every day.",
+  "options_hi": [
+   "should practise",
+   "should have practised",
+   "practised",
+   "should be practising"
+  ],
+  "solution_hi": "भूतकालीन अवास्तविक सशर्त में 'should have practised' आता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 3 Q60 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-3/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "English Vocabulary - Verb",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Choose the correct verb to fill in the blank below: Let us __________.",
+  "options": [
+   "introvert",
+   "alternate",
+   "atheist",
+   "altruist"
+  ],
+  "answer": 1,
+  "solution": "Only 'alternate' is a verb among the options; the others are nouns/adjectives.",
+  "question_hi": "नीचे रिक्त स्थान भरने के लिए सही क्रिया चुनें: Let us __________.",
+  "options_hi": [
+   "introvert",
+   "alternate",
+   "atheist",
+   "altruist"
+  ],
+  "solution_hi": "विकल्पों में केवल 'alternate' क्रिया है; अन्य संज्ञा/विशेषण हैं।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 3 Q61 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-3/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "English Grammar - Pronoun Case",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Ram and Shyam shared a secret and promised to each other that it would remain between them. Ram expressed himself in one of the following ways as given in the choices below. Identify the correct way as per standard English.",
+  "options": [
+   "It would remain between you and me.",
+   "It would remain between I and you.",
+   "It would remain between you and I.",
+   "It would remain with me."
+  ],
+  "answer": 0,
+  "solution": "After preposition 'between', objective case 'me' is correct: 'between you and me'.",
+  "question_hi": "Ram और Shyam ने एक रहस्य साझा किया और एक-दूसरे से वादा किया कि वह उनके बीच रहेगा। Ram ने नीचे दिए विकल्पों में से एक प्रकार से स्वयं को व्यक्त किया। मानक English के अनुसार सही प्रकार पहचानें।",
+  "options_hi": [
+   "It would remain between you and me.",
+   "It would remain between I and you.",
+   "It would remain between you and I.",
+   "It would remain with me."
+  ],
+  "solution_hi": "पूर्वसर्ग 'between' के बाद कर्म कारक 'me' सही है: 'between you and me'।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 3 Q64 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-3/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Trigonometry - Logarithm Sum",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "log tan 1° + log tan 2° + ... + log tan 89° is ....",
+  "options": [
+   "1",
+   "1/√2",
+   "0",
+   "-1"
+  ],
+  "answer": 2,
+  "solution": "Pair tan θ with tan(90°-θ)=cot θ; each pair product is 1, log sum 0, and middle term log tan45°=0.",
+  "question_hi": "log tan 1° + log tan 2° + ... + log tan 89° है ....",
+  "options_hi": [
+   "1",
+   "1/√2",
+   "0",
+   "-1"
+  ],
+  "solution_hi": "tan θ को tan(90°-θ)=cot θ से जोड़ें; प्रत्येक युग्म का गुणनफल 1, log योग 0, और मध्य पद log tan45°=0।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 3 Q65 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-3/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Logical Reasoning - Inference",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Ms. X will be in Bagdogra from 01/05/2014 to 20/05/2014 and from 22/05/2014 to 31/05/2014. On the morning of 21/05/2014, she will reach Kochi via Mumbai. Which one of the statements below is logically valid and can be inferred from the above sentences?",
+  "options": [
+   "Ms. X will be in Kochi for one day, only in May.",
+   "Ms. X will be in Kochi for only one day in May.",
+   "Ms. X will be only in Kochi for one day in May.",
+   "Only Ms. X will be in Kochi for one day in May."
+  ],
+  "answer": 1,
+  "solution": "She is in Bagdogra all May except 21/05, when she reaches Kochi, so she is in Kochi for only one day in May.",
+  "question_hi": "Ms. X 01/05/2014 से 20/05/2014 तक और 22/05/2014 से 31/05/2014 तक Bagdogra में होंगी। 21/05/2014 की सुबह वह Mumbai होते हुए Kochi पहुँचेंगी। नीचे दिए कथनों में से कौन-सा तार्किक रूप से वैध है और उपरोक्त वाक्यों से अनुमानित किया जा सकता है?",
+  "options_hi": [
+   "Ms. X will be in Kochi for one day, only in May.",
+   "Ms. X will be in Kochi for only one day in May.",
+   "Ms. X will be only in Kochi for one day in May.",
+   "Only Ms. X will be in Kochi for one day in May."
+  ],
+  "solution_hi": "वह 21/05 को छोड़कर पूरे मई Bagdogra में हैं, जब वह Kochi पहुँचती हैं, अतः वह मई में केवल एक दिन Kochi में हैं।"
+ }
+]

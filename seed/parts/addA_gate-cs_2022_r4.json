@@ -1,0 +1,80 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2022,
+  "source": "GATE CS 2022 GA Q3 — https://campus.devert.in/gate-pyq/cs-2022 — official key IIT Kharagpur",
+  "subject": "General Aptitude",
+  "topic": "Quadratic equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let r be a root of the equation x^2 + 2x + 6 = 0. Then the value of the expression (r + 2)(r + 3)(r + 4)(r + 5) is",
+  "options": [
+   "51",
+   "-51",
+   "126",
+   "-126"
+  ],
+  "answer": 3,
+  "solution": "r^2 + 2r = -6. (r+2)(r+3) = r^2 + 5r + 6 = 3r. (r+4)(r+5) = r^2 + 9r + 20 = 7r + 14. Product = 3r(7r+14) = 21(r^2 + 2r) = 21 x (-6) = -126.",
+  "question_hi": "मान लें r समीकरण x^2 + 2x + 6 = 0 का एक मूल है। तब व्यंजक (r + 2)(r + 3)(r + 4)(r + 5) का मान है",
+  "options_hi": [
+   "51",
+   "-51",
+   "126",
+   "-126"
+  ],
+  "solution_hi": "r^2 + 2r = -6। (r+2)(r+3) = r^2 + 5r + 6 = 3r। (r+4)(r+5) = r^2 + 9r + 20 = 7r + 14। गुणनफल = 3r(7r+14) = 21(r^2 + 2r) = 21 x (-6) = -126।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2022,
+  "source": "GATE CS 2022 GA Q5 — https://campus.devert.in/gate-pyq/cs-2022 — official key IIT Kharagpur",
+  "subject": "General Aptitude",
+  "topic": "Palindrome reasoning",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A palindrome is a word that reads the same forwards and backwards. In a game of words, a player has two plates painted with letters: A and D. From the additional plates given in the options, which combination of additional plates would allow the player to construct a five-letter palindrome, using all five plates exactly once? The plates can be rotated in their plane. (In the options, some plates are printed rotated; the letter each plate shows when turned upright is given.)",
+  "options": [
+   "D, D (printed rotated 180 degrees), J (printed rotated 180 degrees)",
+   "R, A (printed upside down), R (printed rotated 180 degrees)",
+   "Z, E (printed rotated 180 degrees), D",
+   "I, L (printed rotated 180 degrees), Y"
+  ],
+  "answer": 1,
+  "solution": "Turn every plate upright. Option B gives letters A, D, R, A, R: A and R appear twice and D once, so a palindrome exists: RADAR. The other options have more than one letter with an odd count.",
+  "question_hi": "Palindrome वह शब्द है जो आगे और पीछे से एक जैसा पढ़ा जाता है। एक शब्द-खेल में खिलाड़ी के पास अक्षरों वाली दो plates हैं: A और D। विकल्पों में दी गई अतिरिक्त plates में से कौन-सा संयोजन खिलाड़ी को पाँचों plates का ठीक एक बार उपयोग करके पाँच-अक्षरीय palindrome बनाने देगा? Plates को उनके तल में घुमाया जा सकता है। (विकल्पों में कुछ plates घुमाकर छपी हैं; सीधा करने पर दिखने वाला अक्षर दिया गया है।)",
+  "options_hi": [
+   "D, D (180 डिग्री घुमाकर छपी), J (180 डिग्री घुमाकर छपी)",
+   "R, A (उलटी छपी), R (180 डिग्री घुमाकर छपी)",
+   "Z, E (180 डिग्री घुमाकर छपी), D",
+   "I, L (180 डिग्री घुमाकर छपी), Y"
+  ],
+  "solution_hi": "हर plate को सीधा करें। विकल्प B से अक्षर A, D, R, A, R मिलते हैं: A और R दो-दो बार और D एक बार है, इसलिए palindrome संभव है: RADAR। अन्य विकल्पों में एक से अधिक अक्षर विषम संख्या में हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2022,
+  "source": "GATE CS 2022 Q37 — https://campus.devert.in/gate-pyq/cs-2022 — official key IIT Kharagpur",
+  "subject": "Discrete Mathematics",
+  "topic": "Graph theory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider a simple undirected unweighted graph with at least three vertices. If A is the adjacency matrix of the graph, then the number of 3-cycles in the graph is given by the trace of",
+  "options": [
+   "A^3",
+   "A^3 divided by 2",
+   "A^3 divided by 3",
+   "A^3 divided by 6"
+  ],
+  "answer": 3,
+  "solution": "(A^3)ii counts closed walks of length 3 starting and ending at vertex i. In a simple graph such a walk must trace a triangle. Each triangle yields 6 closed walks: 3 choices of starting vertex times 2 directions. So the number of 3-cycles is trace(A^3) divided by 6.",
+  "question_hi": "कम से कम तीन vertices वाले simple undirected unweighted graph पर विचार करें। यदि A graph का adjacency matrix है, तो graph में 3-cycles की संख्या किसके trace से मिलती है?",
+  "options_hi": [
+   "A^3",
+   "A^3 भाग 2",
+   "A^3 भाग 3",
+   "A^3 भाग 6"
+  ],
+  "solution_hi": "(A^3)ii vertex i से शुरू होकर वहीं समाप्त होने वाली लंबाई 3 की closed walks गिनता है। Simple graph में ऐसी walk को triangle बनाना ही होगा। प्रत्येक triangle 6 closed walks देता है: प्रारंभिक vertex के 3 विकल्प गुणा 2 दिशाएँ। इसलिए 3-cycles की संख्या trace(A^3) भाग 6 है।"
+ }
+]

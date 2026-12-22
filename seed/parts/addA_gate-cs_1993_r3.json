@@ -1,0 +1,28 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 1993,
+  "source": "GATE CSE 1993 Q24 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-1993/en.pdf",
+  "subject": "Programming",
+  "topic": "Parameter Passing",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the PASCAL program shown below. Program PARAM (input, output); var m, n : integer; procedure P (var x, y : integer); var m : integer; begin m : = 1; x : = y + 1 end; procedure Q (var x:integer; var y : integer); begin x:=y+1; end; begin m:=0; P(m,m); write (m); n:=0; Q(n*1,n); write (n) end The value of m, output by the program PARAM is :",
+  "options": [
+   "1, because m is a local variable in P",
+   "0, because m is the actual parameter that corresponds to the formal parameter in p",
+   "0, because both x and y are just reference to m, and y has the value 0",
+   "1, because both x and y are just references to m which gets modified in procedure P"
+  ],
+  "answer": 3,
+  "solution": "In P(m,m) both x and y reference the same m; x := y+1 sets m to 1, so 1 is printed.",
+  "question_hi": "नीचे दिए PASCAL program पर विचार कीजिए। Program PARAM (input, output); var m, n : integer; procedure P (var x, y : integer); var m : integer; begin m := 1; x := y + 1 end; procedure Q (var x: integer; var y : integer); begin x := y + 1; end; begin m := 0; P(m,m); write(m); n := 0; Q(n*1,n); write(n) end. Program PARAM द्वारा output किया गया m का मान है:",
+  "options_hi": [
+   "1, क्योंकि m, P में local variable है",
+   "0, क्योंकि m वह actual parameter है जो p के formal parameter से मेल खाता है",
+   "0, क्योंकि x और y दोनों m के reference हैं और y का मान 0 है",
+   "1, क्योंकि x और y दोनों m के reference हैं जो procedure P में बदल जाता है"
+  ],
+  "solution_hi": "P(m,m) में x और y दोनों उसी m को reference करते हैं; x := y+1 से m = 1 हो जाता है, इसलिए 1 print होता है।"
+ }
+]

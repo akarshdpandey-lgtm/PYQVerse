@@ -1,0 +1,106 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2023,
+  "source": "GATE CS 2023 Q36 — https://campus.devert.in/gate-pyq/cs-2023 — official key IIT Kanpur",
+  "subject": "Compiler Design",
+  "topic": "Activation trees",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following program. Which one of the following options represents the activation tree corresponding to the main function? (Each tree is written as parent -> children, children listed left to right.)\nint main() { f1(); f2(2); f3(); return(0); }\nint f1() { return(1); }\nint f2(int X) { f3(); if (X==1) return f1(); else return (X*f2(X-1)); }\nint f3() { return(5); }",
+  "options": [
+   "main -> f1, f2, f3; that f2 -> f3, f2; the inner f2 -> f3, f1",
+   "main -> f1, f2, f3; f2 -> f3, f1",
+   "main -> f1; f1 -> f2; f2 -> f3, f1",
+   "main -> f1, f2, f3; f2 -> f3, f2, f1"
+  ],
+  "answer": 0,
+  "solution": "main calls f1, f2(2), f3. f2(2) calls f3 then f2(1). f2(1) calls f3 then f1. So the tree is main -> f1, f2, f3 with f2(2) -> f3, f2 and the inner f2(1) -> f3, f1.",
+  "question_hi": "निम्न program पर विचार करें। कौन-सा विकल्प main function के activation tree को दर्शाता है? (प्रत्येक tree parent -> children के रूप में लिखा है, children बाएँ से दाएँ हैं।)\nint main() { f1(); f2(2); f3(); return(0); }\nint f1() { return(1); }\nint f2(int X) { f3(); if (X==1) return f1(); else return (X*f2(X-1)); }\nint f3() { return(5); }",
+  "options_hi": [
+   "main -> f1, f2, f3; वह f2 -> f3, f2; आंतरिक f2 -> f3, f1",
+   "main -> f1, f2, f3; f2 -> f3, f1",
+   "main -> f1; f1 -> f2; f2 -> f3, f1",
+   "main -> f1, f2, f3; f2 -> f3, f2, f1"
+  ],
+  "solution_hi": "main, f1, f2(2), f3 को call करता है। f2(2), f3 फिर f2(1) को call करता है। f2(1), f3 फिर f1 को call करता है। इसलिए tree main -> f1, f2, f3 है, जिसमें f2(2) -> f3, f2 और आंतरिक f2(1) -> f3, f1 है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2023,
+  "source": "GATE CS 2023 Q37 — https://campus.devert.in/gate-pyq/cs-2023 — official key IIT Kanpur",
+  "subject": "Compiler Design",
+  "topic": "Live variable analysis",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider a control flow graph with basic blocks B1: i = m - 1; j = n; a = 10. B2: i = i + 1; j = j - 1. B3: a = 20. B4: i = a + 1. Edges: ENTRY -> B1, B1 -> B2, B2 -> B3, B2 -> B4, B3 -> B4, B4 -> B2, B4 -> EXIT. Which one of the following choices correctly lists the set of live variables at the exit point of each basic block?",
+  "options": [
+   "B1: {}, B2: {a}, B3: {a}, B4: {a}",
+   "B1: {i, j}, B2: {a}, B3: {a}, B4: {i}",
+   "B1: {a, i, j}, B2: {a, i, j}, B3: {a, i}, B4: {a}",
+   "B1: {a, i, j}, B2: {a, j}, B3: {a, j}, B4: {a, i, j}"
+  ],
+  "answer": 3,
+  "solution": "Backward data-flow analysis with the loop edge B4 -> B2 gives live-out sets: B1 {a,i,j}, B2 {a,j}, B3 {a,j}, B4 {a,i,j}. The back edge keeps i and j live at the exit of B4.",
+  "question_hi": "Basic blocks वाले control flow graph पर विचार करें: B1: i = m - 1; j = n; a = 10. B2: i = i + 1; j = j - 1. B3: a = 20. B4: i = a + 1. Edges: ENTRY -> B1, B1 -> B2, B2 -> B3, B2 -> B4, B3 -> B4, B4 -> B2, B4 -> EXIT. कौन-सा विकल्प प्रत्येक basic block के exit point पर live variables का समुच्चय सही बताता है?",
+  "options_hi": [
+   "B1: {}, B2: {a}, B3: {a}, B4: {a}",
+   "B1: {i, j}, B2: {a}, B3: {a}, B4: {i}",
+   "B1: {a, i, j}, B2: {a, i, j}, B3: {a, i}, B4: {a}",
+   "B1: {a, i, j}, B2: {a, j}, B3: {a, j}, B4: {a, i, j}"
+  ],
+  "solution_hi": "Loop edge B4 -> B2 के साथ backward data-flow analysis से live-out समुच्चय मिलते हैं: B1 {a,i,j}, B2 {a,j}, B3 {a,j}, B4 {a,i,j}। Back edge के कारण B4 के exit पर i और j live रहते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2023,
+  "source": "GATE CS 2023 Q41 — https://campus.devert.in/gate-pyq/cs-2023 — official key IIT Kanpur",
+  "subject": "Computer Organization",
+  "topic": "Assembly language",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the given C-code and its corresponding assembly code, with a few operands U1-U4 being unknown. The memory is byte-addressable.\nC-code: int a[10], b[10], i; // int is 32-bit\nfor (i=0; i<10; i++) a[i] = b[i] * 8;\nAssembly code (; indicates comments; r1-r5 are 32-bit integer registers; r1=0, r2=10; r3, r4 hold base addresses of a, b):\nL01: jeq r1, r2, end   ; if (r1==r2) goto end\nL02: lw  r5, 0(r4)     ; r5 <- Memory[r4+0]\nL03: shl r5, r5, U1    ; r5 <- r5 << U1\nL04: sw  r5, 0(r3)     ; Memory[r3+0] <- r5\nL05: add r3, r3, U2    ; r3 <- r3+U2\nL06: add r4, r4, U3\nL07: add r1, r1, 1\nL08: jmp U4            ; goto U4\nL09: end\nWhich one of the following options is a CORRECT replacement for operands in the position (U1, U2, U3, U4) in the above assembly code?",
+  "options": [
+   "(8, 4, 1, L02)",
+   "(3, 4, 4, L01)",
+   "(8, 1, 1, L02)",
+   "(3, 1, 1, L01)"
+  ],
+  "answer": 1,
+  "solution": "Multiplying by 8 = 2^3 is a left shift by 3, so U1 = 3. An int is 32 bits = 4 bytes and memory is byte-addressable, so both pointers advance by 4 each iteration: U2 = 4 and U3 = 4. The loop must re-test r1 == r2 every iteration, so it jumps back to L01: U4 = L01.",
+  "question_hi": "दिए गए C-code और उसके assembly code पर विचार करें, जिसमें कुछ operands U1-U4 अज्ञात हैं। Memory byte-addressable है।\nC-code: int a[10], b[10], i; // int 32-bit है\nfor (i=0; i<10; i++) a[i] = b[i] * 8;\nAssembly code (; comment दर्शाता है; r1-r5 32-bit integer registers हैं; r1=0, r2=10; r3, r4 में a, b के base addresses हैं):\nL01: jeq r1, r2, end   ; if (r1==r2) goto end\nL02: lw  r5, 0(r4)     ; r5 <- Memory[r4+0]\nL03: shl r5, r5, U1    ; r5 <- r5 << U1\nL04: sw  r5, 0(r3)     ; Memory[r3+0] <- r5\nL05: add r3, r3, U2    ; r3 <- r3+U2\nL06: add r4, r4, U3\nL07: add r1, r1, 1\nL08: jmp U4            ; goto U4\nL09: end\nउपरोक्त assembly code में (U1, U2, U3, U4) के स्थान पर सही replacement कौन-सा है?",
+  "options_hi": [
+   "(8, 4, 1, L02)",
+   "(3, 4, 4, L01)",
+   "(8, 1, 1, L02)",
+   "(3, 1, 1, L01)"
+  ],
+  "solution_hi": "8 = 2^3 से गुणा करना 3 का left shift है, इसलिए U1 = 3। Int 32 bits = 4 bytes का है और memory byte-addressable है, इसलिए दोनों pointers हर iteration में 4 आगे बढ़ते हैं: U2 = 4 और U3 = 4। Loop को हर iteration में r1 == r2 फिर से जाँचना चाहिए, इसलिए वह L01 पर वापस जाता है: U4 = L01।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2023,
+  "source": "GATE CS 2023 Q42 — https://campus.devert.in/gate-pyq/cs-2023 — official key IIT Kanpur",
+  "subject": "Computer Organization",
+  "topic": "Memory interfacing",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A 4 kilobyte (KB) byte-addressable memory is realized using four 1 KB memory blocks X1, X2, X3, X4. Two input address lines (IA4 and IA3) are connected to the chip select (CS) port of these memory blocks through a 2-to-4 decoder: IA4 drives decoder input A1, IA3 drives A0, and decoder outputs Q0, Q1, Q2, Q3 drive the CS of X1, X2, X3, X4 respectively. The remaining ten input address lines IA11-IA5 and IA2-IA0 are connected (as a 10-bit bus, IA11 as MSB and IA0 as LSB) to the address port of each block. The chip select (CS) is active high. The input memory addresses (IA11-IA0), in decimal, for the starting locations (Addr=0) of each block are among the options given below. Which one of the following options is CORRECT?",
+  "options": [
+   "(0, 1, 2, 3)",
+   "(0, 1024, 2048, 3072)",
+   "(0, 8, 16, 24)",
+   "(0, 0, 0, 0)"
+  ],
+  "answer": 2,
+  "solution": "Addr = 0 inside a block means all ten address-port lines (IA11-IA5, IA2-IA0) are 0. Only IA4 and IA3 vary, selecting the block. X1: IA4 IA3 = 00, address 0. X2: 01, so IA3 = 1 and the address is 2^3 = 8. X3: 10, so IA4 = 1 and the address is 2^4 = 16. X4: 11, address 16 + 8 = 24.",
+  "question_hi": "4 kilobyte (KB) byte-addressable memory चार 1 KB memory blocks X1, X2, X3, X4 से बनाई गई है। दो input address lines (IA4 और IA3) 2-to-4 decoder के माध्यम से इन blocks के chip select (CS) port से जुड़ी हैं: IA4 decoder input A1 को, IA3 A0 को चलाती है, और decoder outputs Q0, Q1, Q2, Q3 क्रमशः X1, X2, X3, X4 के CS को चलाते हैं। शेष दस input address lines IA11-IA5 और IA2-IA0 (10-bit bus के रूप में, IA11 MSB और IA0 LSB) प्रत्येक block के address port से जुड़ी हैं। Chip select (CS) active high है। प्रत्येक block के प्रारंभिक स्थानों (Addr=0) के लिए input memory addresses (IA11-IA0), decimal में, नीचे दिए विकल्पों में हैं। कौन-सा विकल्प सही है?",
+  "options_hi": [
+   "(0, 1, 2, 3)",
+   "(0, 1024, 2048, 3072)",
+   "(0, 8, 16, 24)",
+   "(0, 0, 0, 0)"
+  ],
+  "solution_hi": "Block के अंदर Addr = 0 का अर्थ है कि सभी दस address-port lines (IA11-IA5, IA2-IA0) 0 हैं। केवल IA4 और IA3 बदलती हैं, जो block चुनती हैं। X1: IA4 IA3 = 00, address 0। X2: 01, इसलिए IA3 = 1 और address 2^3 = 8। X3: 10, इसलिए IA4 = 1 और address 2^4 = 16। X4: 11, address 16 + 8 = 24।"
+ }
+]

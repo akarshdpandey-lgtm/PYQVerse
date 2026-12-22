@@ -1,0 +1,210 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q17 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Linked List",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The following C function takes a singly-linked list as input argument. It modifies the list by moving the last element to the front of the list and returns the modified list. Some part of the code is left blank. typedef struct node { int value; struct node *next; } Node; Node *move_to_front(Node *head) { Node *p, *q; if ((head == NULL) || (head->next == NULL)) return head; q = NULL; p = head; while (p->next != NULL) { q = p; p = p->next; } _______________________________ return head; } Choose the correct alternative to replace the blank line.",
+  "options": [
+   "q = NULL; p->next = head; head = p;",
+   "q->next = NULL; head = p; p->next = head;",
+   "head = p; p->next = q; q->next = NULL;",
+   "q->next = NULL; p->next = head; head = p;"
+  ],
+  "answer": 3,
+  "solution": "Detach last node q->next = NULL, link p->next = head and make head = p.",
+  "question_hi": "C function singly-linked list लेकर last element को list के front पर ले जाकर modified list लौटाता है। Code का कुछ भाग blank है। typedef struct node { int value; struct node *next; } Node; Node *move_to_front(Node *head) { Node *p, *q; if ((head == NULL) || (head->next == NULL)) return head; q = NULL; p = head; while (p->next != NULL) { q = p; p = p->next; } _______________________________ return head; } Blank line के स्थान पर सही विकल्प चुनिए।",
+  "options_hi": [
+   "q = NULL; p->next = head; head = p;",
+   "q->next = NULL; head = p; p->next = head;",
+   "head = p; p->next = q; q->next = NULL;",
+   "q->next = NULL; p->next = head; head = p;"
+  ],
+  "solution_hi": "Last node अलग करें q->next = NULL, p->next = head जोड़ें और head = p करें।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q43 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "Operating Systems",
+  "topic": "Critical Section",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the methods used by processes P1 and P2 for accessing their critical sections whenever needed, as given below. The initial values of shared boolean variables S1 and S2 are randomly assigned. Method used by P1 Method used by P2 while (S1 == S2); while (S1 != S2); Critical Section Critical Section S1 = S2; S2 = not(S1); Which one of the following statements describes the properties achieved?",
+  "options": [
+   "Mutual exclusion but not progress",
+   "Progress but not mutual exclusion",
+   "Neither mutual exclusion nor progress",
+   "Both mutual exclusion and progress"
+  ],
+  "answer": 0,
+  "solution": "The methods achieve mutual exclusion but can block forever depending on initial S1, S2, so progress is not guaranteed.",
+  "question_hi": "Processes P1 और P2 द्वारा critical sections access करने के methods: shared boolean variables S1 और S2 के initial मान randomly assigned हैं। P1 का method: while (S1 == S2); Critical Section; S1 = S2; P2 का method: while (S1 != S2); Critical Section; S2 = not(S1); निम्न में से कौन-सा कथन प्राप्त properties का वर्णन करता है?",
+  "options_hi": [
+   "Mutual exclusion परंतु progress नहीं",
+   "Progress परंतु mutual exclusion नहीं",
+   "न mutual exclusion न progress",
+   "Mutual exclusion और progress दोनों"
+  ],
+  "solution_hi": "Methods mutual exclusion देते हैं परंतु initial S1, S2 के अनुसार हमेशा block हो सकते हैं, इसलिए progress की गारंटी नहीं है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q47 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "Programming",
+  "topic": "C Programming",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What does the following program print? #include <stdio.h> void f(int *p, int *q){ p = q; *p = 2; } int i=0, j=1; int main(){ f(&i, &j); printf(\"%d %d\\n\", i, j); return 0; }",
+  "options": [
+   "2 2",
+   "2 1",
+   "0 1",
+   "0 2"
+  ],
+  "answer": 3,
+  "solution": "p = q makes p point to j, so *p = 2 sets j = 2; i stays 0. Prints 0 2.",
+  "question_hi": "Program क्या print करता है? #include <stdio.h> void f(int *p, int *q) { p = q; *p = 2; } int i = 0, j = 1; int main() { f(&i, &j); printf(\"%d %d\\n\", i, j); return 0; }",
+  "options_hi": [
+   "2 2",
+   "2 1",
+   "0 1",
+   "0 2"
+  ],
+  "solution_hi": "p = q से p, j की ओर इशारा करता है, इसलिए *p = 2 से j = 2; i 0 रहता है। 0 2 print होता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q48 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "Programming",
+  "topic": "C Programming",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "What is the value printed by the following C program? #include <stdio.h> int f(int *a, int n) { if (n <= 0) return 0; else if (*a % 2 == 0) return *a + f(a+1,n-1); else return *a - f(a+1,n-1); } int main( ) { int a[] = {12, 7, 13, 4, 11, 6}; printf(\"%d\", f(a,6)); return 0; }",
+  "options": [
+   "−9",
+   "5",
+   "15",
+   "19"
+  ],
+  "answer": 2,
+  "solution": "Evaluating f on {12,7,13,4,11,6} with alternating add/subtract gives 15.",
+  "question_hi": "C program द्वारा print किया गया मान क्या है? #include <stdio.h> int f(int *a, int n) { if (n <= 0) return 0; else if (*a % 2 == 0) return *a + f(a+1, n-1); else return *a - f(a+1, n-1); } int main() { int a[] = {12, 7, 13, 4, 11, 6}; printf(\"%d\", f(a, 6)); return 0; }",
+  "options_hi": [
+   "−9",
+   "5",
+   "15",
+   "19"
+  ],
+  "solution_hi": "{12,7,13,4,11,6} पर alternating add/subtract से f का मान 15 मिलता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q51 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "Programming",
+  "topic": "Software Testing",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The following program is to be tested for statement coverage: begin if (a == b) {S1; exit;} else if (c == d) {S2;} else {S3; exit;} S4; end The test cases T1, T2, T3 and T4 given below are expressed in terms of the properties satisfied by the values of variables , , and . The exact values are not given. T1: a, b, c and d are all equal T2: a, b, c and d are all distinct T3: a = b and c != d T4: a != b and c = d Which of the test suites given below ensures coverage of statements S1, S2, S3 and S4?",
+  "options": [
+   "T1, T2, T3",
+   "T2, T4",
+   "T3, T4",
+   "T1, T2, T4"
+  ],
+  "answer": 3,
+  "solution": "T1 covers S1, T2 covers S3, T4 covers S2 and S4: suite T1, T2, T4 gives statement coverage.",
+  "question_hi": "Program statement coverage के लिए test किया जाना है: begin if (a == b) {S1; exit;} else if (c == d) {S2;} else {S3; exit;} S4; end. Test cases: T1: a, b, c, d सभी बराबर; T2: a, b, c, d सभी distinct; T3: a = b और c != d; T4: a != b और c = d। कौन-सा test suite statements S1, S2, S3 और S4 का coverage सुनिश्चित करता है?",
+  "options_hi": [
+   "T1, T2, T3",
+   "T2, T4",
+   "T3, T4",
+   "T1, T2, T4"
+  ],
+  "solution_hi": "T1 S1, T2 S3, T4 S2 और S4 cover करता है: suite T1, T2, T4 statement coverage देता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q56 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "English Vocabulary",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Choose the most appropriate word from the options given below to complete the following sentence: His rather casual remarks on politics ________ his lack of seriousness about the subject.",
+  "options": [
+   "masked",
+   "belied",
+   "betrayed",
+   "suppressed"
+  ],
+  "answer": 2,
+  "solution": "'Betrayed' means revealed unintentionally, fitting casual remarks revealing lack of seriousness.",
+  "question_hi": "Sentence पूरा करने के लिए सबसे उपयुक्त शब्द चुनिए: His rather casual remarks on politics ________ his lack of seriousness about the subject.",
+  "options_hi": [
+   "masked",
+   "belied",
+   "betrayed",
+   "suppressed"
+  ],
+  "solution_hi": "'Betrayed' का अर्थ है अनजाने में प्रकट करना, casual remarks से गंभीरता की कमी प्रकट होने के अनुरूप।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q58 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "English Vocabulary",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Choose the most appropriate word from the options given below to complete the following sentence: If we manage to ________ our natural resources, we would leave a better planet for our children.",
+  "options": [
+   "uphold",
+   "restrain",
+   "cherish",
+   "conserve"
+  ],
+  "answer": 3,
+  "solution": "'Conserve' our natural resources is the correct collocation.",
+  "question_hi": "Sentence पूरा करने के लिए सबसे उपयुक्त शब्द चुनिए: If we manage to ________ our natural resources, we would leave a better planet for our children.",
+  "options_hi": [
+   "uphold",
+   "restrain",
+   "cherish",
+   "conserve"
+  ],
+  "solution_hi": "Natural resources को 'conserve' करना सही collocation है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q63 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Reading Comprehension",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Modern warfare has changed from large scale clashes of armies to suppression of civilian populations. Chemical agents that do their work silently appear to be suited to such warfare; and regretfully, there exist people in military establishments who think that chemical agents are useful tools for their cause. Which of the following statements best sums up the meaning of the above passage:",
+  "options": [
+   "Modern warfare has resulted in civil strife.",
+   "Chemical agents are useful in modern warfare.",
+   "Use of chemical agents in warfare would be undesirable.",
+   "People in military establishments like to use chemical agents in war."
+  ],
+  "answer": 2,
+  "solution": "The passage regrets chemical agents in warfare, so their use would be undesirable.",
+  "question_hi": "Modern warfare has changed from large scale clashes of armies to suppression of civilian populations. Chemical agents that do their work silently appear to be suited to such warfare; and regretfully, there exist people in military establishments who think that chemical agents are useful tools for their cause. निम्न में से कौन-सा कथन passage के अर्थ का सर्वोत्तम सार है:",
+  "options_hi": [
+   "Modern warfare से civil strife हुआ है",
+   "Chemical agents modern warfare में उपयोगी हैं",
+   "Warfare में chemical agents का उपयोग अवांछनीय होगा",
+   "Military establishments के लोग warfare में chemical agents उपयोग करना पसंद करते हैं"
+  ],
+  "solution_hi": "Passage warfare में chemical agents पर खेद जताता है, इसलिए उनका उपयोग अवांछनीय होगा।"
+ }
+]

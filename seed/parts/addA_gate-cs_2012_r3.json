@@ -1,0 +1,54 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2012,
+  "source": "GATE CSE 2012 Q48 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2012/en.pdf (answer self-verified, no official key in source)",
+  "subject": "Programming",
+  "topic": "C Programming",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What will be the output of the following C program segment? char inChar = 'A' ; switch ( inChar ) { case 'A' : printf (\"Choice A\\ n\") ; case 'B' : case 'C' : printf (\"Choice B\") ; case 'D' : case 'E' : default : printf ( \" No Choice\" ) ; }",
+  "options": [
+   "No Choice",
+   "Choice A",
+   "Choice A Choice B No Choice",
+   "Program gives no output as it is erroneous"
+  ],
+  "answer": 2,
+  "solution": "Switch fall-through: case A prints Choice A, then B/C prints Choice B, then default prints No Choice.",
+  "question_hi": "C program segment का output क्या होगा? char inChar = 'A'; switch (inChar) { case 'A': printf(\"Choice A\\n\"); case 'B': case 'C': printf(\"Choice B\"); case 'D': case 'E': case 'F': default: printf(\"No Choice\"); }",
+  "options_hi": [
+   "No Choice",
+   "Choice A",
+   "Choice A Choice B No Choice",
+   "Program कोई output नहीं देता क्योंकि यह erroneous है"
+  ],
+  "solution_hi": "Switch fall-through: case A Choice A, फिर B/C Choice B, फिर default No Choice print करता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2012,
+  "source": "GATE CSE 2012 Q60 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2012/en.pdf (answer self-verified, no official key in source)",
+  "subject": "General Aptitude",
+  "topic": "English Grammar",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Choose the most appropriate alternative from the options given below to complete the following sentence: Suresh's dog is the one __________ was hurt in the stampede.",
+  "options": [
+   "that",
+   "which",
+   "who",
+   "whom"
+  ],
+  "answer": 0,
+  "solution": "'That' is the restrictive relative pronoun for the dog identified.",
+  "question_hi": "Sentence पूरा करने के लिए सबसे उपयुक्त विकल्प चुनिए: Suresh's dog is the one __________ was hurt in the stampede.",
+  "options_hi": [
+   "that",
+   "which",
+   "who",
+   "whom"
+  ],
+  "solution_hi": "पहचाने गए कुत्ते के लिए restrictive relative pronoun 'that' है।"
+ }
+]

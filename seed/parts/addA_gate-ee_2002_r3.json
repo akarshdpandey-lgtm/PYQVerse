@@ -1,0 +1,106 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 2002,
+  "source": "GATE EE 2002 1.22 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Control Systems",
+  "topic": "State Transition Matrix",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The state transition matrix for the system xdot = A x with initial state x(0) is",
+  "options": [
+   "(sI-A)^-1",
+   "e^(At) x(0)",
+   "Laplace inverse of [(sI-A)^-1]",
+   "Laplace inverse of [(sI-A)^-1 x(0)]"
+  ],
+  "answer": 2,
+  "solution": "State transition matrix Phi(t)=e^(At)=L^-1[(sI-A)^-1]; e^(At)x(0) is the state, not the matrix.",
+  "question_hi": "प्रारंभिक अवस्था x(0) वाले तंत्र xdot = A x का अवस्था संक्रमण मैट्रिक्स है",
+  "options_hi": [
+   "(sI-A)^-1",
+   "e^(At) x(0)",
+   "[(sI-A)^-1] का लाप्लास प्रतिलोम",
+   "[(sI-A)^-1 x(0)] का लाप्लास प्रतिलोम"
+  ],
+  "solution_hi": "अवस्था संक्रमण मैट्रिक्स Phi(t)=e^(At)=L^-1[(sI-A)^-1]; e^(At)x(0) अवस्था है, मैट्रिक्स नहीं।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2002,
+  "source": "GATE EE 2002 2.13 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Electronics",
+  "topic": "HVDC Rectifier Reactive Power",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A three-phase thyristor bridge rectifier is used in an HVDC link. The firing angle alpha (measured from the point of natural commutation) is constrained to lie between 5 degrees and 30 degrees. If the dc side current and ac side voltage magnitudes are constant, which statement is true (neglect harmonics and commutation overlap)?",
+  "options": [
+   "Reactive power absorbed by the rectifier is maximum when alpha = 5 degrees",
+   "Reactive power absorbed by the rectifier is maximum when alpha = 30 degrees",
+   "Reactive power absorbed by the rectifier is maximum when alpha = 15 degrees",
+   "Reactive power absorbed by the rectifier is maximum when alpha = 10 degrees"
+  ],
+  "answer": 1,
+  "solution": "Displacement angle equals alpha, so absorbed reactive power proportional to sin(alpha) is largest at the largest alpha, 30 degrees.",
+  "question_hi": "HVDC लिंक में त्रि-कला थायरिस्टर ब्रिज दिष्टकारी है। फायरिंग कोण alpha (प्राकृतिक कम्यूटेशन बिंदु से) 5 से 30 डिग्री के बीच है। यदि dc धारा और ac वोल्टेज परिमाण स्थिर हैं, तो कौन-सा कथन सत्य है (हार्मोनिक और कम्यूटेशन अतिव्यापन नगण्य)?",
+  "options_hi": [
+   "दिष्टकारी द्वारा अवशोषित प्रतिक्रियाशील शक्ति alpha = 5 डिग्री पर अधिकतम है",
+   "दिष्टकारी द्वारा अवशोषित प्रतिक्रियाशील शक्ति alpha = 30 डिग्री पर अधिकतम है",
+   "दिष्टकारी द्वारा अवशोषित प्रतिक्रियाशील शक्ति alpha = 15 डिग्री पर अधिकतम है",
+   "दिष्टकारी द्वारा अवशोषित प्रतिक्रियाशील शक्ति alpha = 10 डिग्री पर अधिकतम है"
+  ],
+  "solution_hi": "विस्थापन कोण alpha के बराबर है, अतः sin(alpha) के समानुपाती अवशोषित प्रतिक्रियाशील शक्ति सबसे बड़े alpha, 30 डिग्री, पर अधिकतम है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2002,
+  "source": "GATE EE 2002 2.17 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Control Systems",
+  "topic": "Controllability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For the system xdot = [[2,3],[0,5]] x + [1,0]^T u, which of the following statements is true?",
+  "options": [
+   "The system is controllable but unstable",
+   "The system is uncontrollable but unstable",
+   "The system is controllable but stable",
+   "The system is uncontrollable but stable"
+  ],
+  "answer": 1,
+  "solution": "Eigenvalues 2 and 5 are in the right half plane (unstable); the second state gets no input, so the mode at 5 is uncontrollable.",
+  "question_hi": "तंत्र xdot = [[2,3],[0,5]] x + [1,0]^T u के लिए कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "तंत्र नियंत्रणीय है पर अस्थिर है",
+   "तंत्र अनियंत्रणीय है पर अस्थिर है",
+   "तंत्र नियंत्रणीय और स्थिर है",
+   "तंत्र अनियंत्रणीय और स्थिर है"
+  ],
+  "solution_hi": "आइगेन मान 2 और 5 दाएँ अर्ध-तल में हैं (अस्थिर); दूसरी अवस्था को इनपुट नहीं मिलता, अतः 5 वाला मोड अनियंत्रणीय है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2002,
+  "source": "GATE EE 2002 2.25 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Electronics",
+  "topic": "Diode Bridge Rectifier",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a single-phase diode bridge rectifier, the load resistor is R = 50 ohm. The source voltage is v = 200 sin(omega t), where omega = 2 pi x 50 rad/sec. The power dissipated in the load resistor R is",
+  "options": [
+   "3200/pi W",
+   "400/pi W",
+   "400 W",
+   "800 W"
+  ],
+  "answer": 2,
+  "solution": "Full-wave rectified voltage has rms value 200/sqrt(2) V, so P=(200^2/2)/50=400 W.",
+  "question_hi": "एकल-कला डायोड ब्रिज दिष्टकारी में भार प्रतिरोध R = 50 ohm है। स्रोत वोल्टेज v = 200 sin(omega t) है, जहाँ omega = 2 pi x 50 rad/sec। भार प्रतिरोध R में क्षयित शक्ति है",
+  "options_hi": [
+   "3200/pi W",
+   "400/pi W",
+   "400 W",
+   "800 W"
+  ],
+  "solution_hi": "पूर्ण-तरंग दिष्ट वोल्टेज का rms मान 200/sqrt(2) V है, अतः P=(200^2/2)/50=400 W।"
+ }
+]

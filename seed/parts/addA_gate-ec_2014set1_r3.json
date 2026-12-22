@@ -1,0 +1,366 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 1 Q10 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-1/en.pdf",
+  "subject": "Communications",
+  "topic": "Random Process - Autocorrelation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider a random process X(t) = √2 sin(2πt + φ), where the random phase φ is uniformly distributed in the interval [0, 2π]. The auto-correlation E[X(t1)X(t2)] is",
+  "options": [
+   "cos(2π(t1 + t2))",
+   "sin(2π(t1 - t2))",
+   "sin(2π(t1 + t2))",
+   "cos(2π(t1 - t2))"
+  ],
+  "answer": 3,
+  "solution": "E[X(t1)X(t2)] = (2/2)cos(2π(t1-t2)) after averaging over uniform φ, i.e. cos(2π(t1-t2)).",
+  "question_hi": "यादृच्छिक प्रक्रिया X(t) = √2 sin(2πt + φ) पर विचार करें, जहाँ यादृच्छिक कला φ अंतराल [0, 2π] में समान रूप से वितरित है। स्व-सहसंबंध E[X(t1)X(t2)] है",
+  "options_hi": [
+   "cos(2π(t1 + t2))",
+   "sin(2π(t1 - t2))",
+   "sin(2π(t1 + t2))",
+   "cos(2π(t1 - t2))"
+  ],
+  "solution_hi": "समान φ पर औसत लेने पर E[X(t1)X(t2)] = cos(2π(t1-t2)) मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 1 Q20 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-1/en.pdf",
+  "subject": "Digital Circuits",
+  "topic": "Essential Prime Implicants",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the Boolean function F(w, x, y, z) = wy + xy + w̄xyz + w̄x̄y + xz + x̄ȳz̄. Which one of the following is the complete set of essential prime implicants?",
+  "options": [
+   "w, y, xz, x̄z̄",
+   "w, y, xz",
+   "y, x̄ȳz̄",
+   "y, xz, x̄z̄"
+  ],
+  "answer": 3,
+  "solution": "Minimising F on a Karnaugh map, the prime implicants y, xz and x̄z̄ each cover a minterm covered by no other prime implicant, so they are exactly the essential prime implicants.",
+  "question_hi": "Boolean फलन F(w, x, y, z) = wy + xy + w̄xyz + w̄x̄y + xz + x̄ȳz̄ पर विचार करें। निम्नलिखित में से कौन-सा आवश्यक प्राइम इम्प्लिकेंटों का पूर्ण समुच्चय है?",
+  "options_hi": [
+   "w, y, xz, x̄z̄",
+   "w, y, xz",
+   "y, x̄ȳz̄",
+   "y, xz, x̄z̄"
+  ],
+  "solution_hi": "Karnaugh मानचित्र पर F को न्यूनतम करने पर प्राइम इम्प्लिकेंट y, xz और x̄z̄ प्रत्येक ऐसे मिंटर्म को ढकते हैं जिसे कोई अन्य प्राइम इम्प्लिकेंट नहीं ढकता, अतः यही आवश्यक प्राइम इम्प्लिकेंट हैं।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 1 Q24 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-1/en.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Scattering Parameters - Short Circuited Port",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A two-port network has scattering parameters given by [S] = [[s11, s12], [s21, s22]]. If the port-2 of the two-port is short circuited, the s11 parameter for the resultant one-port network is",
+  "options": [
+   "(s11 - s11 s22 + s12 s21)/(1 + s22)",
+   "(s11 + s11 s22 - s12 s21)/(1 + s22)",
+   "(s11 + s11 s22 + s12 s21)/(1 - s22)",
+   "(s11 - s11 s22 + s12 s21)/(1 - s22)"
+  ],
+  "answer": 1,
+  "solution": "Short circuit gives load reflection Γ_L = -1; input reflection = s11 + s12 s21 Γ_L/(1 - s22 Γ_L) = (s11 + s11 s22 - s12 s21)/(1 + s22).",
+  "question_hi": "द्वि-पोर्ट नेटवर्क के प्रकीर्णन प्राचल [S] = [[s11, s12], [s21, s22]] दिए हैं। यदि द्वि-पोर्ट का पोर्ट-2 लघु-परिपथित किया जाए, तो परिणामी एक-पोर्ट नेटवर्क का s11 प्राचल है",
+  "options_hi": [
+   "(s11 - s11 s22 + s12 s21)/(1 + s22)",
+   "(s11 + s11 s22 - s12 s21)/(1 + s22)",
+   "(s11 + s11 s22 + s12 s21)/(1 - s22)",
+   "(s11 - s11 s22 + s12 s21)/(1 - s22)"
+  ],
+  "solution_hi": "लघु परिपथ से लोड परावर्तन Γ_L = -1; इनपुट परावर्तन = s11 + s12 s21 Γ_L/(1 - s22 Γ_L) = (s11 + s11 s22 - s12 s21)/(1 + s22)।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 1 Q37 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-1/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Taylor Series Expansion",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The Taylor series expansion of 3 sin x + 2 cos x is",
+  "options": [
+   "2 + 3x - x² - x³/2 + ...",
+   "2 - 3x + x² - x³/2 + ...",
+   "2 + 3x + x² + x³/2 + ...",
+   "2 - 3x - x² + x³/2 + ..."
+  ],
+  "answer": 0,
+  "solution": "3 sin x = 3x - x³/2 + ... and 2 cos x = 2 - x² + ..., summing gives 2 + 3x - x² - x³/2 + ...",
+  "question_hi": "3 sin x + 2 cos x का Taylor श्रेणी विस्तार है",
+  "options_hi": [
+   "2 + 3x - x² - x³/2 + ...",
+   "2 - 3x + x² - x³/2 + ...",
+   "2 + 3x + x² + x³/2 + ...",
+   "2 - 3x - x² + x³/2 + ..."
+  ],
+  "solution_hi": "3 sin x = 3x - x³/2 + ... और 2 cos x = 2 - x² + ..., जोड़ने पर 2 + 3x - x² - x³/2 + ... मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 1 Q42 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-1/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Complex Integration - Residue Theorem",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "C is a closed path in the z-plane given by |z| = 3. The value of the integral ∮_C ((z² - z + 4j)/(z + 2j)) dz is",
+  "options": [
+   "-4π(1 + j2)",
+   "4π(3 - j2)",
+   "-4π(3 + j2)",
+   "4π(1 - j2)"
+  ],
+  "answer": 2,
+  "solution": "Only pole inside |z|=3 is z = -2j with residue (-2j)² - (-2j) + 4j = -4 + 6j; integral = 2πj(-4+6j) = -4π(3 + j2).",
+  "question_hi": "C, z-तल में |z| = 3 द्वारा दिया गया बंद पथ है। समाकल ∮_C ((z² - z + 4j)/(z + 2j)) dz का मान है",
+  "options_hi": [
+   "-4π(1 + j2)",
+   "4π(3 - j2)",
+   "-4π(3 + j2)",
+   "4π(1 - j2)"
+  ],
+  "solution_hi": "|z|=3 के अंदर एकमात्र पोल z = -2j है, अवशेष (-2j)² - (-2j) + 4j = -4 + 6j; समाकल = 2πj(-4+6j) = -4π(3 + j2)।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 1 Q43 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-1/en.pdf",
+  "subject": "Signals and Systems",
+  "topic": "First Order System - Step Response",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A system is described by the differential equation dy/dt + 5y(t) = u(t), where u(t) is the input to the system and y(t) is the output of the system. When y(0) = 1 and u(t) is a unit step function, y(t) is",
+  "options": [
+   "0.2 + 0.8e^(-5t)",
+   "0.2 - 0.2e^(-5t)",
+   "0.8 + 0.2e^(-5t)",
+   "0.8 - 0.8e^(-5t)"
+  ],
+  "answer": 0,
+  "solution": "Particular solution is 1/5 = 0.2; y(t) = 0.2 + A e^(-5t) and y(0)=1 gives A = 0.8.",
+  "question_hi": "एक तंत्र अवकल समीकरण dy/dt + 5y(t) = u(t) द्वारा वर्णित है, जहाँ u(t) तंत्र का इनपुट और y(t) आउटपुट है। जब y(0) = 1 और u(t) इकाई स्टेप फलन है, तो y(t) है",
+  "options_hi": [
+   "0.2 + 0.8e^(-5t)",
+   "0.2 - 0.2e^(-5t)",
+   "0.8 + 0.2e^(-5t)",
+   "0.8 - 0.8e^(-5t)"
+  ],
+  "solution_hi": "विशेष हल 1/5 = 0.2 है; y(t) = 0.2 + A e^(-5t) और y(0)=1 से A = 0.8 मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 1 Q52 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-1/en.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Z-Transform - Region of Convergence",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let x[n] = (-1/9)ⁿ u(n) - (-1/3)ⁿ u(-n-1). The Region of Convergence (ROC) of the z-transform of x[n]",
+  "options": [
+   "is |z| > 1/9",
+   "is |z| < 1/3",
+   "is 1/3 > |z| > 1/9",
+   "does not exist."
+  ],
+  "answer": 2,
+  "solution": "Right-sided term ROC |z| > 1/9 and left-sided term ROC |z| < 1/3; intersection is 1/9 < |z| < 1/3.",
+  "question_hi": "मान लें x[n] = (-1/9)ⁿ u(n) - (-1/3)ⁿ u(-n-1)। x[n] के z-रूपांतरण का अभिसरण क्षेत्र (ROC)",
+  "options_hi": [
+   "|z| > 1/9 है",
+   "|z| < 1/3 है",
+   "1/3 > |z| > 1/9 है",
+   "अस्तित्व में नहीं है।"
+  ],
+  "solution_hi": "दायाँ-पक्षीय पद का ROC |z| > 1/9 और बायाँ-पक्षीय पद का ROC |z| < 1/3 है; प्रतिच्छेदन 1/9 < |z| < 1/3 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 1 Q53 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-1/en.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Fourier Transform - Integration Property",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "For a function g(t), it is given that ∫(-∞ to +∞) g(t) e^(-jωt) dt = ω e^(-2ω²) for any real value ω. If y(t) = ∫(-∞ to t) g(τ) dτ, then ∫(-∞ to +∞) y(t) dt is",
+  "options": [
+   "0",
+   "-j",
+   "-j/2",
+   "j/2"
+  ],
+  "answer": 1,
+  "solution": "Y(ω) = G(ω)/(jω) + πG(0)δ(ω) with G(0)=0, so ∫y(t)dt = Y(0) = lim ω→0 e^(-2ω²)/j = -j.",
+  "question_hi": "फलन g(t) के लिए दिया है कि ∫(-∞ से +∞) g(t) e^(-jωt) dt = ω e^(-2ω²), ω के किसी भी वास्तविक मान के लिए। यदि y(t) = ∫(-∞ से t) g(τ) dτ है, तो ∫(-∞ से +∞) y(t) dt है",
+  "options_hi": [
+   "0",
+   "-j",
+   "-j/2",
+   "j/2"
+  ],
+  "solution_hi": "Y(ω) = G(ω)/(jω) + πG(0)δ(ω), जहाँ G(0)=0, अतः ∫y(t)dt = Y(0) = lim ω→0 e^(-2ω²)/j = -j।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 1 Q55 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-1/en.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Discrete Time Signal - Periodicity",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A discrete-time signal x[n] = sin(π²n), n being an integer, is",
+  "options": [
+   "periodic with period π",
+   "periodic with period π²",
+   "periodic with period π/2",
+   "not periodic."
+  ],
+  "answer": 3,
+  "solution": "Periodicity needs π²N = 2πk for integers N, k, i.e. N/k = 2/π irrational, impossible; hence not periodic.",
+  "question_hi": "असतत-समय सिग्नल x[n] = sin(π²n), जहाँ n पूर्णांक है, है",
+  "options_hi": [
+   "आवर्तकाल π के साथ आवर्ती",
+   "आवर्तकाल π² के साथ आवर्ती",
+   "आवर्तकाल π/2 के साथ आवर्ती",
+   "आवर्ती नहीं।"
+  ],
+  "solution_hi": "आवर्तिता के लिए पूर्णांकों N, k हेतु π²N = 2πk चाहिए, अर्थात N/k = 2/π अपरिमेय, असंभव; अतः आवर्ती नहीं है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 1 Q57 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-1/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Logical Reasoning - Form Selection",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "For submitting tax returns, all resident males with annual income below Rs 10 lakh should fill up Form P and all resident females with income below Rs 8 lakh should fill up Form Q. All people with incomes above Rs 10 lakh should fill up Form R, except non-residents with income above Rs 15 lakhs, who should fill up Form S. All others should fill Form T. An example of a person who should fill Form T is",
+  "options": [
+   "a resident male with annual income Rs 9 lakh",
+   "a resident female with annual income Rs 9 lakh",
+   "a non-resident male with annual income Rs 16 lakh",
+   "a non-resident female with annual income Rs 16 lakh"
+  ],
+  "answer": 1,
+  "solution": "A resident female with Rs 9 lakh is not below Rs 8 lakh (not Q) and not above Rs 10 lakh (not R), so she falls in 'all others' - Form T.",
+  "question_hi": "कर विवरणी जमा करने के लिए, Rs 10 लाख से कम वार्षिक आय वाले सभी निवासी पुरुषों को Form P और Rs 8 लाख से कम आय वाली सभी निवासी महिलाओं को Form Q भरना चाहिए। Rs 10 लाख से अधिक आय वाले सभी लोगों को Form R भरना चाहिए, सिवाय Rs 15 लाख से अधिक आय वाले अनिवासियों के, जिन्हें Form S भरना चाहिए। अन्य सभी को Form T भरना चाहिए। Form T भरने वाले व्यक्ति का उदाहरण है",
+  "options_hi": [
+   "Rs 9 लाख वार्षिक आय वाला निवासी पुरुष",
+   "Rs 9 लाख वार्षिक आय वाली निवासी महिला",
+   "Rs 16 लाख वार्षिक आय वाला अनिवासी पुरुष",
+   "Rs 16 लाख वार्षिक आय वाली अनिवासी महिला"
+  ],
+  "solution_hi": "Rs 9 लाख आय वाली निवासी महिला Rs 8 लाख से कम नहीं है (Q नहीं) और Rs 10 लाख से अधिक नहीं है (R नहीं), अतः वह 'अन्य सभी' में आती है - Form T।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 1 Q60 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-1/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Probability - Bayes Theorem",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "You are given three coins: one has heads on both faces, the second has tails on both faces, and the third has a head on one face and a tail on the other. You choose a coin at random and toss it, and it comes up heads. The probability that the other face is tails is",
+  "options": [
+   "1/4",
+   "1/3",
+   "1/2",
+   "2/3"
+  ],
+  "answer": 1,
+  "solution": "Given heads, the coin is the double-head coin with probability 2/3 and the fair coin with probability 1/3; only the fair coin has tails on the other face.",
+  "question_hi": "आपको तीन सिक्के दिए हैं: एक के दोनों फलकों पर चित है, दूसरे के दोनों फलकों पर पट है, और तीसरे के एक फलक पर चित और दूसरे पर पट है। आप यादृच्छिक रूप से एक सिक्का चुनकर उछालते हैं, और चित आता है। दूसरे फलक के पट होने की प्रायिकता है",
+  "options_hi": [
+   "1/4",
+   "1/3",
+   "1/2",
+   "2/3"
+  ],
+  "solution_hi": "चित आने पर, सिक्का दोहरे-चित वाला होने की प्रायिकता 2/3 और सामान्य सिक्का होने की 1/3 है; केवल सामान्य सिक्के के दूसरे फलक पर पट है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 1 Q61 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-1/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "English Grammar - Tense",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Choose the most appropriate phrase from the options given below to complete the following sentence. The aircraft __________ take off as soon as its flight plan was filed.",
+  "options": [
+   "is allowed to",
+   "will be allowed to",
+   "was allowed to",
+   "has been allowed to"
+  ],
+  "answer": 2,
+  "solution": "The past-tense context 'as soon as its flight plan was filed' requires 'was allowed to'.",
+  "question_hi": "निम्नलिखित वाक्य को पूरा करने के लिए नीचे दिए विकल्पों में से सबसे उपयुक्त वाक्यांश चुनें। The aircraft __________ take off as soon as its flight plan was filed.",
+  "options_hi": [
+   "is allowed to",
+   "will be allowed to",
+   "was allowed to",
+   "has been allowed to"
+  ],
+  "solution_hi": "भूतकाल का संदर्भ 'as soon as its flight plan was filed' होने से 'was allowed to' चाहिए।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 1 Q62 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-1/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Logical Reasoning - Syllogism",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Read the statements: All women are entrepreneurs. Some women are doctors. Which of the following conclusions can be logically inferred from the above statements?",
+  "options": [
+   "All women are doctors",
+   "All doctors are entrepreneurs",
+   "All entrepreneurs are women",
+   "Some entrepreneurs are doctors"
+  ],
+  "answer": 3,
+  "solution": "Women who are doctors are also entrepreneurs (all women are), so some entrepreneurs are doctors.",
+  "question_hi": "कथन पढ़ें: सभी महिलाएँ उद्यमी हैं। कुछ महिलाएँ डॉक्टर हैं। निम्नलिखित में से कौन-सा निष्कर्ष उपरोक्त कथनों से तार्किक रूप से निकाला जा सकता है?",
+  "options_hi": [
+   "सभी महिलाएँ डॉक्टर हैं",
+   "सभी डॉक्टर उद्यमी हैं",
+   "सभी उद्यमी महिलाएँ हैं",
+   "कुछ उद्यमी डॉक्टर हैं"
+  ],
+  "solution_hi": "जो महिलाएँ डॉक्टर हैं वे उद्यमी भी हैं (सभी महिलाएँ उद्यमी हैं), अतः कुछ उद्यमी डॉक्टर हैं।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 1 Q63 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-1/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "English Vocabulary",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Choose the most appropriate word from the options given below to complete the following sentence. Many ancient cultures attributed disease to supernatural causes. However, modern science has largely helped __________ such notions.",
+  "options": [
+   "impel",
+   "dispel",
+   "propel",
+   "repel"
+  ],
+  "answer": 1,
+  "solution": "'Dispel' means to drive away a belief or notion, which fits removing supernatural explanations.",
+  "question_hi": "निम्नलिखित वाक्य को पूरा करने के लिए नीचे दिए विकल्पों में से सबसे उपयुक्त शब्द चुनें। Many ancient cultures attributed disease to supernatural causes. However, modern science has largely helped __________ such notions.",
+  "options_hi": [
+   "impel",
+   "dispel",
+   "propel",
+   "repel"
+  ],
+  "solution_hi": "'Dispel' का अर्थ है किसी धारणा को दूर करना, जो अलौकिक व्याख्याओं को हटाने के संदर्भ में उपयुक्त है।"
+ }
+]

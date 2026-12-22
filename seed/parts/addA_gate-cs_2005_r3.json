@@ -1,0 +1,626 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2005,
+  "source": "GATE CSE 2005 Q3 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2005/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Space Complexity",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following C - function: double foo(int n){ int i; double sum; if(n == 0) return 1.0; sum = 0.0; for (i = 0; i < n; i++){ sum += foo(i); } return sum; } The space complexity of the above function is:",
+  "options": [
+   "O(1)",
+   "O(n)",
+   "O(n!)",
+   "O(nn)"
+  ],
+  "answer": 1,
+  "solution": "Recursion depth of foo is n, so space complexity is O(n).",
+  "question_hi": "C function: double foo(int n) { int i; double sum; if (n == 0) return 1.0; sum = 0.0; for (i = 0; i < n; i++) { sum += foo(i); } return sum; } उपरोक्त function की space complexity है:",
+  "options_hi": [
+   "O(1)",
+   "O(n)",
+   "O(n!)",
+   "O(nn)"
+  ],
+  "solution_hi": "foo की recursion depth n है, इसलिए space complexity O(n) है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2005,
+  "source": "GATE CSE 2005 Q4 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2005/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Dynamic Programming",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following C - function: double foo(int n){ int i; double sum; if(n == 0) return 1.0; sum = 0.0; for (i = 0; i < n; i++){ sum += foo(i); } return sum; } Suppose we modify the above function foo() and store the values of foo(i), , as and when they are computed. With this modification, the time complexity for function foo() is significantly reduced. The space complexity of the modified function would be:",
+  "options": [
+   "O(1)",
+   "O(n)",
+   "O(n2)",
+   "O(n!)"
+  ],
+  "answer": 1,
+  "solution": "Memoizing foo(i) values needs an array of size n plus recursion stack: O(n) space.",
+  "question_hi": "C function: double foo(int n) { int i; double sum; if (n == 0) return 1.0; sum = 0.0; for (i = 0; i < n; i++) { sum += foo(i); } return sum; } माना foo() को modify करके foo(i) के मान compute होते ही store कर लिए जाते हैं। इससे time complexity काफी घटती है। Modified function की space complexity होगी:",
+  "options_hi": [
+   "O(1)",
+   "O(n)",
+   "O(n2)",
+   "O(n!)"
+  ],
+  "solution_hi": "foo(i) मान memoize करने के लिए size n का array और recursion stack चाहिए: O(n) space।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2005,
+  "source": "GATE CSE 2005 Q21 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2005/en.pdf",
+  "subject": "Computer Networks",
+  "topic": "Ethernet",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Suppose the round trip propagation delay for a 10 Mbps Ethernet having 48-bit jamming signal is 46.4 μs. The minimum frame size is",
+  "options": [
+   "94",
+   "416",
+   "464",
+   "512"
+  ],
+  "answer": 3,
+  "solution": "Minimum frame = bandwidth x round-trip delay + jamming bits = 10^7 x 46.4us + 48 = 512 bits.",
+  "question_hi": "माना 48-bit jamming signal वाले 10 Mbps Ethernet के लिए round trip propagation delay 46.4 μs है। न्यूनतम frame size है",
+  "options_hi": [
+   "94",
+   "416",
+   "464",
+   "512"
+  ],
+  "solution_hi": "न्यूनतम frame = bandwidth x round-trip delay + jamming bits = 10^7 x 46.4us + 48 = 512 bits।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2005,
+  "source": "GATE CSE 2005 Q22 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2005/en.pdf",
+  "subject": "Computer Networks",
+  "topic": "Sliding Window Protocol",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The maximum window size for data transmission using the selective reject protocol with n-bit frame sequence numbers is:",
+  "options": [
+   "2^n",
+   "2^(n-1)",
+   "2^n - 1",
+   "2^n - 2"
+  ],
+  "answer": 1,
+  "solution": "Selective reject with n-bit sequence numbers allows maximum window 2^(n-1).",
+  "question_hi": "n-bit frame sequence numbers के साथ selective reject protocol का उपयोग करके data transmission के लिए अधिकतम window size है:",
+  "options_hi": [
+   "2^n",
+   "2^(n-1)",
+   "2^n - 1",
+   "2^n - 2"
+  ],
+  "solution_hi": "n-bit sequence numbers के साथ selective reject में अधिकतम window 2^(n-1) होता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2005,
+  "source": "GATE CSE 2005 Q23 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2005/en.pdf",
+  "subject": "Computer Networks",
+  "topic": "Packet Switching",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "In a packet switching network, packets are routed from source to destination along a single path having two intermediate nodes. If the message size is 24 bytes and each packet contains a header of 3 bytes, then the optimum packet size is:",
+  "options": [
+   "4",
+   "6",
+   "7",
+   "9"
+  ],
+  "answer": 3,
+  "solution": "Optimum packet size with 2 intermediate nodes, 24-byte message and 3-byte header is 9 bytes.",
+  "question_hi": "Packet switching network में packets source से destination तक दो intermediate nodes वाले एक ही path से route होते हैं। Message size 24 bytes और प्रत्येक packet में 3 bytes का header है, तो optimum packet size है:",
+  "options_hi": [
+   "4",
+   "6",
+   "7",
+   "9"
+  ],
+  "solution_hi": "2 intermediate nodes, 24-byte message और 3-byte header के साथ optimum packet size 9 bytes है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2005,
+  "source": "GATE CSE 2005 Q24 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2005/en.pdf",
+  "subject": "Computer Networks",
+  "topic": "ARP",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The address resolution protocol (ARP) is used for",
+  "options": [
+   "Finding the IP address from the DNS",
+   "Finding the IP address of the default gateway",
+   "Finding the IP address that corresponds to a MAC address",
+   "Finding the MAC address that corresponds to an IP address"
+  ],
+  "answer": 3,
+  "solution": "ARP finds the MAC address corresponding to a given IP address.",
+  "question_hi": "Address resolution protocol (ARP) का उपयोग होता है",
+  "options_hi": [
+   "DNS से IP address खोजने के लिए",
+   "Default gateway का IP address खोजने के लिए",
+   "MAC address के corresponding IP address खोजने के लिए",
+   "IP address के corresponding MAC address खोजने के लिए"
+  ],
+  "solution_hi": "ARP दिए गए IP address के corresponding MAC address को खोजता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2005,
+  "source": "GATE CSE 2005 Q27 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2005/en.pdf",
+  "subject": "Computer Networks",
+  "topic": "Cryptography",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Suppose that two parties A and B wish to setup a common secret key (D - H key) between themselves using the Diffie-Hellman key exchange technique. They agree on 7 as the modulus and 3 as the primitive root. Party A chooses 2 and party B chooses 5 as their respective secrets. Their D - H key is",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 1,
+  "solution": "Shared key = 3^(2x5) mod 7 = 3^10 mod 7 = 4.",
+  "question_hi": "दो पक्ष A और B Diffie-Hellman key exchange से common secret key बनाना चाहते हैं। वे modulus 7 और primitive root 3 पर सहमत हैं। A 2 और B 5 को अपने secrets चुनते हैं। उनकी D-H key है",
+  "options_hi": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "solution_hi": "Shared key = 3^(2x5) mod 7 = 3^10 mod 7 = 4।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2005,
+  "source": "GATE CSE 2005 Q39 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2005/en.pdf",
+  "subject": "Computer Organization",
+  "topic": "Addressing Modes",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Match each of the high level language statements given on the left hand side with the most natural addressing mode from those listed on the right hand side. 1. A[I] = B[J]; 2. while (*A++); 3. int temp = *x; a. Indirect addressing b. Indexed addressing c. Auto-increment",
+  "options": [
+   "(1, c), (2, b), (3, a)",
+   "(1, a), (2, c), (3, b)",
+   "(1, b), (2, c), (3, a)",
+   "(1, a), (2, b), (3, c)"
+  ],
+  "answer": 2,
+  "solution": "A[I]=B[J] is indexed, *A++ is auto-increment, *x is indirect addressing.",
+  "question_hi": "बाईं ओर के high level language statements को दाईं ओर के सबसे स्वाभाविक addressing mode से match कीजिए। 1. A[I] = B[J]; 2. while (*A++); 3. int temp = *x; a. Indirect addressing b. Indexed addressing c. Auto-increment",
+  "options_hi": [
+   "(1, c), (2, b), (3, a)",
+   "(1, a), (2, c), (3, b)",
+   "(1, b), (2, c), (3, a)",
+   "(1, a), (2, b), (3, c)"
+  ],
+  "solution_hi": "A[I]=B[J] indexed, *A++ auto-increment, *x indirect addressing है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2005,
+  "source": "GATE CSE 2005 Q42 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2005/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Linked List",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The following C function takes a single-linked list of integers as a parameter and rearranges the elements of the list. The function is called with the list containing the integers 1,2,3,4,5,6,7 in the given order. What will be the contents of the list after the function completes execution? struct node { int value; struct node *next; }; Void rearrange (struct node *list ){ struct node *p, * q; int temp; if( !list || !list-> next) return; p = list; q = list->next; while (q) { temp = p->value; p-> value = q ->value; q-> value = temp; p = q-> next; q = p ? p->next : 0; } }",
+  "options": [
+   "1,2,3,4,5,6,7",
+   "2,1,4,3,6,5,7",
+   "1,3,2,5,4,7,6",
+   "2,3,4,5,6,7,1"
+  ],
+  "answer": 1,
+  "solution": "The function swaps adjacent pairs, giving 2,1,4,3,6,5,7.",
+  "question_hi": "C function single-linked list of integers लेकर elements को rearrange करता है। List में क्रम से 1,2,3,4,5,6,7 हैं। Function के बाद list की सामग्री क्या होगी? struct node { int value; struct node *next; }; void rearrange(struct node *list) { struct node *p, *q; int temp; if (!list || !list->next) return; p = list; q = list->next; while (q) { temp = p->value; p->value = q->value; q->value = temp; p = q->next; q = p ? p->next : 0; } }",
+  "options_hi": [
+   "1,2,3,4,5,6,7",
+   "2,1,4,3,6,5,7",
+   "1,3,2,5,4,7,6",
+   "2,3,4,5,6,7,1"
+  ],
+  "solution_hi": "Function adjacent जोड़ों को swap करता है, 2,1,4,3,6,5,7 बनता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2005,
+  "source": "GATE CSE 2005 Q46 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2005/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Trees",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a complete k-ary tree, every internal node has exactly k children. The number of leaves in such a tree with n internal nodes is",
+  "options": [
+   "nk",
+   "(n – 1)k + 1",
+   "n(k – 1) + 1",
+   "n(k – 1)"
+  ],
+  "answer": 2,
+  "solution": "Leaves = n(k-1) + 1 for n internal nodes in a complete k-ary tree.",
+  "question_hi": "Complete k-ary tree में प्रत्येक internal node के ठीक k children होते हैं। n internal nodes वाले ऐसे tree में leaves की संख्या है",
+  "options_hi": [
+   "nk",
+   "(n – 1)k + 1",
+   "n(k – 1) + 1",
+   "n(k – 1)"
+  ],
+  "solution_hi": "Complete k-ary tree में n internal nodes के लिए leaves = n(k-1) + 1।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2005,
+  "source": "GATE CSE 2005 Q48 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2005/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Binary Search Tree",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A binary search tree contains the numbers 1, 2, 3, 4, 5, 6, 7, 8. When the tree is traversed in pre-order and the values in each node printed out, the sequence of values obtained is 5, 3, 1, 2, 4, 6, 8, 7. If the tree is traversed in post-order, the sequence obtained would be",
+  "options": [
+   "8, 7, 6, 5, 4, 3, 2, 1",
+   "1, 2, 3, 4, 8, 7, 6, 5",
+   "2, 1, 4, 3, 6, 7, 8, 5",
+   "2, 1, 4, 3, 7, 8, 6, 5"
+  ],
+  "answer": 3,
+  "solution": "Reconstructing from preorder 5,3,1,2,4,6,8,7 gives postorder 2,1,4,3,7,8,6,5.",
+  "question_hi": "Binary search tree में संख्याएँ 1, 2, 3, 4, 5, 6, 7, 8 हैं। Pre-order traversal में sequence 5, 3, 1, 2, 4, 6, 8, 7 मिलती है। Post-order traversal में sequence होगी",
+  "options_hi": [
+   "8, 7, 6, 5, 4, 3, 2, 1",
+   "1, 2, 3, 4, 8, 7, 6, 5",
+   "2, 1, 4, 3, 6, 7, 8, 5",
+   "2, 1, 4, 3, 7, 8, 6, 5"
+  ],
+  "solution_hi": "Preorder 5,3,1,2,4,6,8,7 से tree बनाकर postorder 2,1,4,3,7,8,6,5 मिलता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2005,
+  "source": "GATE CSE 2005 Q53 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2005/en.pdf",
+  "subject": "DBMS",
+  "topic": "ER Model",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the entities 'hotel room' and 'person' with a many-to-many relationship 'lodging'. If we wish to store information about the rent payment to be made by person(s) occupying different hotel rooms, then this information should appear as an attribute of",
+  "options": [
+   "Person",
+   "Hotel Room",
+   "Lodging",
+   "None of these"
+  ],
+  "answer": 2,
+  "solution": "Rent depends on the person-room pairing, so it is an attribute of the lodging relationship.",
+  "question_hi": "Entities 'hotel room' और 'person' के बीच many-to-many relationship 'lodging' है। यदि अलग-अलग hotel rooms में रहने वाले person(s) द्वारा किए जाने वाले rent payment की जानकारी store करनी है, तो यह जानकारी किसका attribute होनी चाहिए?",
+  "options_hi": [
+   "Person",
+   "Hotel Room",
+   "Lodging",
+   "इनमें से कोई नहीं"
+  ],
+  "solution_hi": "Rent person-room जोड़ी पर निर्भर करता है, इसलिए यह lodging relationship का attribute है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2005,
+  "source": "GATE CSE 2005 Q58 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2005/en.pdf",
+  "subject": "DBMS",
+  "topic": "SQL Queries",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The relation book (title, price) contains the titles and prices of different books. Assuming that no two books have the same price, what does the following SQL query list? Select title From book as B Where (select count(*) From book as T Where T.price > B.price) < 5;",
+  "options": [
+   "Titles of the four most expensive books",
+   "Title of the fifth most inexpensive book",
+   "Title of the fifth most expensive book",
+   "Titles of the five most expensive books"
+  ],
+  "answer": 3,
+  "solution": "Fewer than 5 books are pricier, so the query lists the five most expensive books.",
+  "question_hi": "Relation book (title, price) में अलग-अलग books के titles और prices हैं। माना किन्हीं दो books की price समान नहीं है, तो SQL query क्या सूचीबद्ध करती है? Select title From book as B Where (select count(*) From book as T Where T.price > B.price) < 5;",
+  "options_hi": [
+   "चार सबसे महँगी books के titles",
+   "पाँचवीं सबसे सस्ती book का title",
+   "पाँचवीं सबसे महँगी book का title",
+   "पाँच सबसे महँगी books के titles"
+  ],
+  "solution_hi": "5 से कम books अधिक महँगी हैं, इसलिए query पाँच सबसे महँगी books की सूची देती है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2005,
+  "source": "GATE CSE 2005 Q59 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2005/en.pdf",
+  "subject": "DBMS",
+  "topic": "Transactions",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A company maintains records of sales made by its salespersons and pays them commission based on each individual’s total sales made in a year. This data is maintained in a table with following schema: salesinfo = (salespersonid, totalsales, commission) In a certain year, due to better business results, the company decides to further reward its salespersons by enhancing the commission paid to them as per the following formula: If commission < = 50000, enhance it by 2% If 50000 < commission < = 100000, enhance it by 4% If commission > 100000, enhance it by 6% The IT staff has written three different SQL scripts to calculate enhancement for each slab, each of these scripts is to run as a separate transaction as follows: T1: Update salesinfo Set commission = commission * 1.02 Where commission < = 50000; T2: Update salesinfo Set commission = commission * 1.04 Where commission > 50000 and commission is < = 100000; T3: Update salesinfo Set commission = commission * 1.06 Where commission > 100000; Which of the following options of running these transactions will update the commission of all salespersons correctly?",
+  "options": [
+   "Execute T1 followed by T2 followed by T3",
+   "Execute T2, followed by T3; T1 running concurrently throughout",
+   "Execute T3 followed by T2; T1 running concurrently throughout",
+   "Execute T3 followed by T2 followed by T1"
+  ],
+  "answer": 3,
+  "solution": "Running T3, then T2, then T1 avoids a row being enhanced twice as it crosses slab boundaries.",
+  "question_hi": "Company salespersons की sales का record रखती है और वर्ष भर की कुल sales पर commission देती है। Schema: salesinfo = (salespersonid, totalsales, commission)। Commission बढ़ाने का formula: यदि commission <= 50000, 2% बढ़ाएँ; यदि 50000 < commission <= 100000, 4% बढ़ाएँ; यदि commission > 100000, 6% बढ़ाएँ। तीन SQL scripts अलग transactions के रूप में हैं: T1: Update salesinfo Set commission = commission * 1.02 Where commission <= 50000; T2: Update salesinfo Set commission = commission * 1.04 Where commission > 50000 and commission <= 100000; T3: Update salesinfo Set commission = commission * 1.06 Where commission > 100000; कौन-सा क्रम सभी salespersons का commission सही update करेगा?",
+  "options_hi": [
+   "T1, फिर T2, फिर T3 चलाएँ",
+   "T2, फिर T3; T1 पूरे समय concurrently",
+   "T3, फिर T2; T1 पूरे समय concurrently",
+   "T3, फिर T2, फिर T1 चलाएँ"
+  ],
+  "solution_hi": "T3, फिर T2, फिर T1 चलाने से row के slab सीमा पार करके दो बार enhance होने से बचाव होता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2005,
+  "source": "GATE CSE 2005 Q75 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2005/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A bag contains 10 blue marbles, 20 green marbles and 30 red marbles. A marble is drawn from the bag, its colour recorded and it is put back in the bag. This process is repeated 3 times. The probability that no two of the marbles drawn have the same colour is",
+  "options": [
+   "1/36",
+   "1/6",
+   "1/4",
+   "1/3"
+  ],
+  "answer": 1,
+  "solution": "P(all different) = 3! x (10/60)(20/60)(30/60) = 1/6.",
+  "question_hi": "Bag में 10 नीली, 20 हरी और 30 लाल marbles हैं। एक marble निकाली जाती है, रंग दर्ज करके वापस रख दी जाती है। यह प्रक्रिया 3 बार दोहराई जाती है। निकाली गई marbles में से कोई दो एक रंग की न हों, इसकी प्रायिकता है",
+  "options_hi": [
+   "1/36",
+   "1/6",
+   "1/4",
+   "1/3"
+  ],
+  "solution_hi": "P(सभी अलग) = 3! x (10/60)(20/60)(30/60) = 1/6।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2005,
+  "source": "GATE CSE 2005 Q77 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2005/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Box P has 2 red balls and 3 blue balls and box Q has 3 red balls and 1 blue ball. A ball is selected as follows: (i) select a box (ii) choose a ball from the selected box such that each ball in the box is equally likely to be chosen. The probabilities of selecting boxes P and Q are 1/3 and 2/3, respectively. Given that a ball selected in the above process is a red ball, the probability that it came from the box P is:",
+  "options": [
+   "4/19",
+   "5/19",
+   "2/9",
+   "19/30"
+  ],
+  "answer": 0,
+  "solution": "Bayes: P(P|red) = (1/3 x 2/5) / (1/3 x 2/5 + 2/3 x 3/4) = 4/19.",
+  "question_hi": "Box P में 2 लाल और 3 नीली balls हैं और box Q में 3 लाल और 1 नीली ball है। Ball इस प्रकार चुनी जाती है: (i) box चुनें (ii) चुने box से ball चुनें, प्रत्येक ball समान रूप से संभावित। Boxes P और Q चुनने की प्रायिकताएँ क्रमशः 1/3 और 2/3 हैं। चुनी गई ball लाल है, यह दिया है, तो उसके box P से आने की प्रायिकता है:",
+  "options_hi": [
+   "4/19",
+   "5/19",
+   "2/9",
+   "19/30"
+  ],
+  "solution_hi": "Bayes: P(P|red) = (1/3 x 2/5) / (1/3 x 2/5 + 2/3 x 3/4) = 4/19।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2005,
+  "source": "GATE CSE 2005 Q78 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2005/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An unbiased coin is tossed repeatedly until the outcome of two successive tosses is the same. Assuming that the tails are independent, the expected number of tosses are",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 0,
+  "solution": "Each toss after the first matches the previous with probability 1/2, so expected tosses = 1 + 2 = 3.",
+  "question_hi": "Unbiased coin बार-बार उछाला जाता है जब तक दो successive tosses का outcome समान न हो। Tosses independent मानकर, tosses की अपेक्षित संख्या है",
+  "options_hi": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "solution_hi": "पहले के बाद प्रत्येक toss पिछले से 1/2 प्रायिकता से मेल खाता है, इसलिए अपेक्षित tosses = 1 + 2 = 3।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2005,
+  "source": "GATE CSE 2005 Q88 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2005/en.pdf",
+  "subject": "Discrete Mathematics",
+  "topic": "Planar Graph",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let be a simple connected planar graph with 13 vertices and 19 edges. Then, the number of faces in the planar embedding of the graph is:",
+  "options": [
+   "6",
+   "8",
+   "9",
+   "13"
+  ],
+  "answer": 1,
+  "solution": "Euler: faces = edges - vertices + 2 = 19 - 13 + 2 = 8.",
+  "question_hi": "माना G 13 vertices और 19 edges वाला simple connected planar graph है। Graph के planar embedding में faces की संख्या है:",
+  "options_hi": [
+   "6",
+   "8",
+   "9",
+   "13"
+  ],
+  "solution_hi": "Euler: faces = edges - vertices + 2 = 19 - 13 + 2 = 8।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2005,
+  "source": "GATE CSE 2005 Q89 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2005/en.pdf",
+  "subject": "Discrete Mathematics",
+  "topic": "Graph Theory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let be the simple graph with 20 vertices and 100 edges. The size of the minimum vertex cover of is 8. Then, the size of the maximum independent set of is:",
+  "options": [
+   "12",
+   "8",
+   "Less than 8",
+   "More than 12"
+  ],
+  "answer": 0,
+  "solution": "Minimum vertex cover + maximum independent set = number of vertices: 8 + x = 20, x = 12.",
+  "question_hi": "माना G 20 vertices और 100 edges वाला simple graph है। G के minimum vertex cover का size 8 है। G के maximum independent set का size है:",
+  "options_hi": [
+   "12",
+   "8",
+   "Less than 8",
+   "More than 12"
+  ],
+  "solution_hi": "Minimum vertex cover + maximum independent set = vertices की संख्या: 8 + x = 20, x = 12।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2005,
+  "source": "GATE CSE 2005 Q103 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2005/en.pdf (answer self-verified, no official key in source)",
+  "subject": "Programming",
+  "topic": "Programming Paradigms",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A common property of logic programming languages and functional languages is:",
+  "options": [
+   "both are procedural languages",
+   "both are based on l-calculus",
+   "both are declarative",
+   "both use Horn-clauses"
+  ],
+  "answer": 2,
+  "solution": "Logic and functional languages are both declarative.",
+  "question_hi": "Logic programming languages और functional languages का सामान्य गुण है:",
+  "options_hi": [
+   "दोनों procedural languages हैं",
+   "दोनों lambda-calculus पर आधारित हैं",
+   "दोनों declarative हैं",
+   "दोनों Horn-clauses का उपयोग करती हैं"
+  ],
+  "solution_hi": "Logic और functional languages दोनों declarative हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2005,
+  "source": "GATE CSE 2005 Q104 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2005/en.pdf (answer self-verified, no official key in source)",
+  "subject": "Programming",
+  "topic": "Abstract Data Types",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An Abstract Data Type (ADT) is",
+  "options": [
+   "same as an abstract class",
+   "a data type that cannot be instantiated",
+   "a data type for which only the operations defined on it can be used, but none else",
+   "all of the above"
+  ],
+  "answer": 2,
+  "solution": "An ADT is defined by the operations allowed on it and nothing else.",
+  "question_hi": "Abstract Data Type (ADT) है",
+  "options_hi": [
+   "Abstract class के समान",
+   "ऐसा data type जिसे instantiate नहीं किया जा सकता",
+   "ऐसा data type जिसके लिए केवल उस पर परिभाषित operations उपयोग हो सकते हैं, अन्य कोई नहीं",
+   "उपरोक्त सभी"
+  ],
+  "solution_hi": "ADT उस पर अनुमत operations से परिभाषित होता है, और कुछ नहीं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2005,
+  "source": "GATE CSE 2005 Q106 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2005/en.pdf (answer self-verified, no official key in source)",
+  "subject": "Programming",
+  "topic": "C Programming",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following C program: void foo (int n, int sum) { int k = 0, j = 0; if(n==0) return; k=n%10; j = n /10; sum = sum + k; foo(j, sum); printf(\"%d\",k); } int main () { int a = 2048, sum = 0; foo(a, sum); printf(\"%d\\n\", sum); } What does the above program print?",
+  "options": [
+   "8, 4, 0, 2, 14",
+   "8, 4, 0, 2, 0",
+   "2, 0, 4, 8, 14",
+   "2, 0, 4, 8, 0"
+  ],
+  "answer": 1,
+  "solution": "Digits print in reverse 8, 4, 0, 2 after recursion, and sum in main stays 0.",
+  "question_hi": "C program: void foo(int n, int sum) { int k = 0, j = 0; if (n == 0) return; k = n % 10; j = n / 10; sum = sum + k; foo(j, sum); printf(\"%d\", k); } int main() { int a = 2048, sum = 0; foo(a, sum); printf(\"%d\\n\", sum); } Program क्या print करता है?",
+  "options_hi": [
+   "8, 4, 0, 2, 14",
+   "8, 4, 0, 2, 0",
+   "2, 0, 4, 8, 14",
+   "2, 0, 4, 8, 0"
+  ],
+  "solution_hi": "Recursion के बाद अंक उल्टे क्रम में 8, 4, 0, 2 print होते हैं, और main में sum 0 रहता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2005,
+  "source": "GATE CSE 2005 Q107 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2005/en.pdf (answer self-verified, no official key in source)",
+  "subject": "Programming",
+  "topic": "C Programming",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following C program: double foo(double); /* Line 1 */ int main () { double da, db; //input da db = foo(da); } double foo(double a){ return a; } The above code compiled without any error or warning. If Line 1 is deleted, the above code will show:",
+  "options": [
+   "no compile warning or error",
+   "some compiler-warnings not leading to unintended results",
+   "some compiler-warnings due to type-mismatch eventually leading to unintended results",
+   "compiler errors"
+  ],
+  "answer": 2,
+  "solution": "Without the prototype, foo is implicitly declared returning int, causing type-mismatch warnings and wrong results.",
+  "question_hi": "C program: double foo(double); /* Line 1 */ int main() { double da, db; db = foo(da); } double foo(double a) { return a; } Code बिना error या warning compile हुआ। यदि Line 1 हटा दी जाए, तो code दिखाएगा:",
+  "options_hi": [
+   "कोई compile warning या error नहीं",
+   "कुछ compiler-warnings जो unintended results नहीं लातीं",
+   "Type-mismatch के कारण कुछ compiler-warnings जो अंततः unintended results लाती हैं",
+   "Compiler errors"
+  ],
+  "solution_hi": "Prototype के बिना foo implicitly int return करने वाला घोषित होता है, जिससे type-mismatch warnings और गलत परिणाम आते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2005,
+  "source": "GATE CSE 2005 Q108 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2005/en.pdf (answer self-verified, no official key in source)",
+  "subject": "Programming",
+  "topic": "C Programming",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What does the following C statement declare? int (*f)(int *);",
+  "options": [
+   "A function that takes an integer pointer as argument and returns an integer",
+   "A function that takes an integer as argument and returns an integer pointer",
+   "A pointer to a function that takes an integer pointer as argument and returns an integer",
+   "A function that takes an integer pointer as argument and returns a function pointer"
+  ],
+  "answer": 2,
+  "solution": "int (*f)(int *) declares f as a pointer to a function taking int* and returning int.",
+  "question_hi": "C statement int (*f)(int *); क्या declare करता है?",
+  "options_hi": [
+   "ऐसा function जो integer pointer argument लेता है और integer लौटाता है",
+   "ऐसा function जो integer argument लेता है और integer pointer लौटाता है",
+   "ऐसे function का pointer जो integer pointer argument लेता है और integer लौटाता है",
+   "ऐसा function जो integer pointer argument लेता है और function pointer लौटाता है"
+  ],
+  "solution_hi": "int (*f)(int *) f को ऐसे function का pointer घोषित करता है जो int* लेता है और int लौटाता है।"
+ }
+]

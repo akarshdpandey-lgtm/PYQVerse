@@ -1,0 +1,392 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 4 Q10 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-4/en.pdf",
+  "subject": "Communications",
+  "topic": "Threshold Detector - Minimum Error Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider a communication scheme where the binary valued signal X satisfies P{X = +1} = 0.75 and P{X = -1} = 0.25. The received signal Y = X + Z, where Z is a Gaussian random variable with zero mean and variance σ². The received signal Y is fed to the threshold detector. The output of the threshold detector X̂ is: X̂ = +1 for Y > τ, -1 for Y ≤ τ. To achieve a minimum probability of error P{X̂ ≠ X}, the threshold τ should be",
+  "options": [
+   "strictly positive",
+   "zero",
+   "strictly negative",
+   "strictly positive, zero, or strictly negative depending on the nonzero value of σ²"
+  ],
+  "answer": 2,
+  "solution": "MAP threshold τ = (σ²/2) ln(P(X=-1)/P(X=+1)) = (σ²/2) ln(1/3) < 0, strictly negative.",
+  "question_hi": "एक संचार योजना पर विचार करें जहाँ द्विआधारी मान सिग्नल X के लिए P{X = +1} = 0.75 और P{X = -1} = 0.25 है। प्राप्त सिग्नल Y = X + Z है, जहाँ Z शून्य माध्य और प्रसरण σ² वाला Gaussian यादृच्छिक चर है। प्राप्त सिग्नल Y देहली संसूचक को दिया जाता है। देहली संसूचक का आउटपुट X̂ है: Y > τ पर X̂ = +1, Y ≤ τ पर -1। न्यूनतम त्रुटि प्रायिकता P{X̂ ≠ X} पाने के लिए देहली τ होनी चाहिए",
+  "options_hi": [
+   "कठोरतः धनात्मक",
+   "शून्य",
+   "कठोरतः ऋणात्मक",
+   "σ² के अशून्य मान के अनुसार कठोरतः धनात्मक, शून्य, या कठोरतः ऋणात्मक"
+  ],
+  "solution_hi": "MAP देहली τ = (σ²/2) ln(P(X=-1)/P(X=+1)) = (σ²/2) ln(1/3) < 0, कठोरतः ऋणात्मक।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 4 Q11 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-4/en.pdf",
+  "subject": "Communications",
+  "topic": "Signal Dependent Noise - BER",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider a discrete-time channel Y = X + Z, where the additive noise Z is signal-dependent. In particular, given the transmitted symbol X ∈ {-a, +a} at any instant, the noise sample Z is chosen independently from a Gaussian distribution with mean βX and unit variance. Assume a threshold detector with zero threshold at the receiver. When β = 0, the BER was found to be Q(a) = 1 × 10⁻⁸. (Q(v) = (1/√(2π)) ∫(v to ∞) e^(-u²/2) du, and for v > 1, use Q(v) ≈ e^(-v²/2).) When β = -0.3, the BER is closest to",
+  "options": [
+   "10⁻⁷",
+   "10⁻⁶",
+   "10⁻⁴",
+   "10⁻²"
+  ],
+  "answer": 2,
+  "solution": "With β = -0.3, effective signal amplitude is 0.7a. Q(a)=10⁻⁸ gives a²/2 ≈ ln(10⁸), so BER ≈ exp(-(0.7a)²/2) ≈ 10⁻⁴.",
+  "question_hi": "असतत-समय चैनल Y = X + Z पर विचार करें, जहाँ योगात्मक शोर Z सिग्नल-निर्भर है। विशेष रूप से, किसी क्षण प्रेषित प्रतीक X ∈ {-a, +a} दिए जाने पर, शोर नमूना Z माध्य βX और इकाई प्रसरण वाले Gaussian वितरण से स्वतंत्र रूप से चुना जाता है। अभिग्राही पर शून्य देहली वाला देहली संसूचक मानें। जब β = 0 था, BER Q(a) = 1 × 10⁻⁸ पाया गया। (Q(v) = (1/√(2π)) ∫(v से ∞) e^(-u²/2) du, और v > 1 के लिए Q(v) ≈ e^(-v²/2) उपयोग करें।) जब β = -0.3 है, BER निकटतम है",
+  "options_hi": [
+   "10⁻⁷",
+   "10⁻⁶",
+   "10⁻⁴",
+   "10⁻²"
+  ],
+  "solution_hi": "β = -0.3 पर प्रभावी सिग्नल आयाम 0.7a है। Q(a)=10⁻⁸ से a²/2 ≈ ln(10⁸), अतः BER ≈ exp(-(0.7a)²/2) ≈ 10⁻⁴।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 4 Q16 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-4/en.pdf",
+  "subject": "Control Systems",
+  "topic": "Bode Plot - High Frequency Slope",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In a Bode magnitude plot, which one of the following slopes would be exhibited at high frequencies by a 4th order all-pole system?",
+  "options": [
+   "-80 dB/decade",
+   "-40 dB/decade",
+   "+40 dB/decade",
+   "+80 dB/decade"
+  ],
+  "answer": 0,
+  "solution": "Each pole contributes -20 dB/decade at high frequency; 4 poles give -80 dB/decade.",
+  "question_hi": "Bode परिमाण प्लॉट में, 4th क्रम सर्व-पोल तंत्र उच्च आवृत्तियों पर निम्नलिखित में से कौन-सा ढलान दिखाएगा?",
+  "options_hi": [
+   "-80 dB/decade",
+   "-40 dB/decade",
+   "+40 dB/decade",
+   "+80 dB/decade"
+  ],
+  "solution_hi": "प्रत्येक पोल उच्च आवृत्ति पर -20 dB/decade देता है; 4 पोल -80 dB/decade देते हैं।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 4 Q17 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-4/en.pdf",
+  "subject": "Control Systems",
+  "topic": "State Transition Matrix",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The state transition matrix φ(t) of a system [dx1/dt, dx2/dt]ᵀ = [[0, 1], [0, 0]] [x1, x2]ᵀ is",
+  "options": [
+   "[[t, 1], [1, 0]]",
+   "[[1, 0], [t, 1]]",
+   "[[0, 1], [1, t]]",
+   "[[1, t], [0, 1]]"
+  ],
+  "answer": 3,
+  "solution": "φ(t) = e^(At) = I + At (since A² = 0) = [[1, t], [0, 1]].",
+  "question_hi": "तंत्र [dx1/dt, dx2/dt]ᵀ = [[0, 1], [0, 0]] [x1, x2]ᵀ का अवस्था संक्रमण आव्यूह φ(t) है",
+  "options_hi": [
+   "[[t, 1], [1, 0]]",
+   "[[1, 0], [t, 1]]",
+   "[[0, 1], [1, t]]",
+   "[[1, t], [0, 1]]"
+  ],
+  "solution_hi": "φ(t) = e^(At) = I + At (क्योंकि A² = 0) = [[1, t], [0, 1]]।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 4 Q32 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-4/en.pdf",
+  "subject": "Electronic Devices",
+  "topic": "GaAs - Photon Wavelength for Electron Hole Pairs",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "At T = 300 K, the band gap and the intrinsic carrier concentration of GaAs are 1.42 eV and 10⁶ cm⁻³, respectively. In order to generate electron hole pairs in GaAs, which one of the wavelength (λ_C) ranges of incident radiation is most suitable? (Given that: Planck's constant is 6.62 × 10⁻³⁴ J-s, velocity of light is 3 × 10¹⁰ cm/s and charge of electron is 1.6 × 10⁻¹⁹ C)",
+  "options": [
+   "0.42 μm < λ_C < 0.87 μm",
+   "0.87 μm < λ_C < 1.42 μm",
+   "1.42 μm < λ_C < 1.62 μm",
+   "1.62 μm < λ_C < 6.62 μm"
+  ],
+  "answer": 0,
+  "solution": "Photon energy must exceed band gap: λ < hc/E_g = 1.24/1.42 ≈ 0.87 μm, so the range below 0.87 μm is suitable.",
+  "question_hi": "T = 300 K पर GaAs का बैंडगैप और आंतरिक वाहक सांद्रता क्रमशः 1.42 eV और 10⁶ cm⁻³ हैं। GaAs में इलेक्ट्रॉन-होल युग्म उत्पन्न करने के लिए आपतित विकिरण की कौन-सी तरंगदैर्ध्य (λ_C) परास सबसे उपयुक्त है? (दिया है: Planck नियतांक 6.62 × 10⁻³⁴ J-s, प्रकाश का वेग 3 × 10¹⁰ cm/s और इलेक्ट्रॉन का आवेश 1.6 × 10⁻¹⁹ C)",
+  "options_hi": [
+   "0.42 μm < λ_C < 0.87 μm",
+   "0.87 μm < λ_C < 1.42 μm",
+   "1.42 μm < λ_C < 1.62 μm",
+   "1.62 μm < λ_C < 6.62 μm"
+  ],
+  "solution_hi": "फोटॉन ऊर्जा बैंडगैप से अधिक होनी चाहिए: λ < hc/E_g = 1.24/1.42 ≈ 0.87 μm, अतः 0.87 μm से नीचे की परास उपयुक्त है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 4 Q33 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-4/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Series Sum",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The series Σ(n=0 to ∞) 1/n! converges to",
+  "options": [
+   "2 ln 2",
+   "√2",
+   "2",
+   "e"
+  ],
+  "answer": 3,
+  "solution": "e^x = Σ xⁿ/n!; at x=1, Σ 1/n! = e.",
+  "question_hi": "श्रेणी Σ(n=0 से ∞) 1/n! अभिसरित होती है",
+  "options_hi": [
+   "2 ln 2",
+   "√2",
+   "2",
+   "e"
+  ],
+  "solution_hi": "e^x = Σ xⁿ/n!; x=1 पर Σ 1/n! = e।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 4 Q34 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-4/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Maxima - Right Angled Triangle",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For a right angled triangle, if the sum of the lengths of the hypotenuse and a side is kept constant, in order to have maximum area of the triangle, the angle between the hypotenuse and the side is",
+  "options": [
+   "12°",
+   "36°",
+   "60°",
+   "45°"
+  ],
+  "answer": 2,
+  "solution": "With hypotenuse h and side h cosθ, h(1+cosθ)=const; area ∝ sinθ cosθ/(1+cosθ)² is maximum at θ=60°.",
+  "question_hi": "समकोण त्रिभुज के लिए, यदि कर्ण और एक भुजा की लंबाइयों का योग नियत रखा जाए, तो त्रिभुज का अधिकतम क्षेत्रफल पाने के लिए कर्ण और भुजा के बीच कोण है",
+  "options_hi": [
+   "12°",
+   "36°",
+   "60°",
+   "45°"
+  ],
+  "solution_hi": "कर्ण h और भुजा h cosθ के साथ h(1+cosθ)=नियत; क्षेत्रफल ∝ sinθ cosθ/(1+cosθ)², θ=60° पर अधिकतम है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 4 Q40 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-4/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Differential Equation - General Solution",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If a and b are constants, the most general solution of the differential equation d²x/dt² + 2 dx/dt + x = 0 is",
+  "options": [
+   "a e^(-t)",
+   "a e^(-t) + b t e^(-t)",
+   "a e^t + b t e^(-t)",
+   "a e^(-2t)"
+  ],
+  "answer": 1,
+  "solution": "Characteristic equation (m+1)²=0 gives repeated root -1, so general solution is (a+bt)e^(-t).",
+  "question_hi": "यदि a और b नियतांक हैं, तो अवकल समीकरण d²x/dt² + 2 dx/dt + x = 0 का सबसे सामान्य हल है",
+  "options_hi": [
+   "a e^(-t)",
+   "a e^(-t) + b t e^(-t)",
+   "a e^t + b t e^(-t)",
+   "a e^(-2t)"
+  ],
+  "solution_hi": "अभिलाक्षणिक समीकरण (m+1)²=0 से पुनरावृत्त मूल -1 मिलता है, अतः सामान्य हल (a+bt)e^(-t) है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 4 Q42 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-4/en.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Laplace Transform - Multiplication by t",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The unilateral Laplace transform of f(t) is 1/(s²+s+1). Which one of the following is the unilateral Laplace transform of g(t) = t·f(t)?",
+  "options": [
+   "-s/(s²+s+1)²",
+   "-(2s+1)/(s²+s+1)²",
+   "s/(s²+s+1)²",
+   "(2s+1)/(s²+s+1)²"
+  ],
+  "answer": 3,
+  "solution": "L{t f(t)} = -dF/ds = -d/ds[1/(s²+s+1)] = (2s+1)/(s²+s+1)².",
+  "question_hi": "f(t) का एकपक्षीय Laplace रूपांतरण 1/(s²+s+1) है। निम्नलिखित में से कौन-सा g(t) = t·f(t) का एकपक्षीय Laplace रूपांतरण है?",
+  "options_hi": [
+   "-s/(s²+s+1)²",
+   "-(2s+1)/(s²+s+1)²",
+   "s/(s²+s+1)²",
+   "(2s+1)/(s²+s+1)²"
+  ],
+  "solution_hi": "L{t f(t)} = -dF/ds = (2s+1)/(s²+s+1)²।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 4 Q53 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-4/en.pdf",
+  "subject": "Signals and Systems",
+  "topic": "DFT - Double Transform",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The N-point DFT X of a sequence x[n], 0 ≤ n ≤ N-1 is given by X[k] = (1/√N) Σ(n=0 to N-1) x[n] e^(-j2πnk/N), 0 ≤ k ≤ N-1. Denote this relation as X = DFT(x). For N = 4, which one of the following sequences satisfies DFT(DFT(x)) = x?",
+  "options": [
+   "x = [1 2 3 4]",
+   "x = [1 2 3 2]",
+   "x = [1 3 2 2]",
+   "x = [1 2 2 3]"
+  ],
+  "answer": 1,
+  "solution": "DFT(DFT(x)) gives time-reversed x, so equality needs x[n]=x[-n mod 4], i.e. x[1]=x[3]; only [1 2 3 2] satisfies this.",
+  "question_hi": "अनुक्रम x[n], 0 ≤ n ≤ N-1 का N-बिंदु DFT X, X[k] = (1/√N) Σ(n=0 से N-1) x[n] e^(-j2πnk/N), 0 ≤ k ≤ N-1 द्वारा दिया है। इस संबंध को X = DFT(x) लिखें। N = 4 के लिए निम्नलिखित में से कौन-सा अनुक्रम DFT(DFT(x)) = x संतुष्ट करता है?",
+  "options_hi": [
+   "x = [1 2 3 4]",
+   "x = [1 2 3 2]",
+   "x = [1 3 2 2]",
+   "x = [1 2 2 3]"
+  ],
+  "solution_hi": "DFT(DFT(x)) समय-उल्टा x देता है, अतः समानता के लिए x[n]=x[-n mod 4] चाहिए, अर्थात x[1]=x[3]; केवल [1 2 3 2] इसे संतुष्ट करता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 4 Q55 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-4/en.pdf",
+  "subject": "Signals and Systems",
+  "topic": "LTI System - Time Delay",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A real-valued signal x(t) limited to the frequency band |f| ≤ W/2 is passed through a linear time invariant system whose frequency response is H(f) = e^(-j4πf) for |f| ≤ W/2, 0 for |f| > W/2. The output of the system is",
+  "options": [
+   "x(t + 4)",
+   "x(t - 4)",
+   "x(t + 2)",
+   "x(t - 2)"
+  ],
+  "answer": 3,
+  "solution": "H(f) = e^(-j2πf·2) within the signal band, which is a delay of 2 seconds: output x(t-2).",
+  "question_hi": "आवृत्ति बैंड |f| ≤ W/2 तक सीमित वास्तविक-मान सिग्नल x(t) रैखिक समय-अपरिवर्ती तंत्र से गुजारा जाता है, जिसकी आवृत्ति प्रतिक्रिया H(f) = e^(-j4πf), |f| ≤ W/2 के लिए, 0, |f| > W/2 के लिए है। तंत्र का आउटपुट है",
+  "options_hi": [
+   "x(t + 4)",
+   "x(t - 4)",
+   "x(t + 2)",
+   "x(t - 2)"
+  ],
+  "solution_hi": "सिग्नल बैंड में H(f) = e^(-j2πf·2), जो 2 सेकंड का विलंब है: आउटपुट x(t-2)।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 4 Q57 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-4/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "English Vocabulary",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "After the discussion, Tom said to me, 'Please revert!'. He expects me to __________.",
+  "options": [
+   "retract",
+   "get back to him",
+   "move in reverse",
+   "retreat"
+  ],
+  "answer": 1,
+  "solution": "In this usage 'revert' means reply / get back to him.",
+  "question_hi": "चर्चा के बाद, Tom ने मुझसे कहा, 'Please revert!'। वह मुझसे __________ की अपेक्षा करता है।",
+  "options_hi": [
+   "retract",
+   "get back to him",
+   "move in reverse",
+   "retreat"
+  ],
+  "solution_hi": "इस प्रयोग में 'revert' का अर्थ उत्तर देना / उससे संपर्क करना है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 4 Q59 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-4/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Algebra - Exponents",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Let f(x, y) = xⁿ yᵐ = P. If x is doubled and y is halved, the new value of f is",
+  "options": [
+   "2^(n-m) P",
+   "2^(m-n) P",
+   "2(n-m)P",
+   "2(m-n)P"
+  ],
+  "answer": 0,
+  "solution": "New f = (2x)ⁿ (y/2)ᵐ = 2^(n-m) xⁿyᵐ = 2^(n-m) P.",
+  "question_hi": "मान लें f(x, y) = xⁿ yᵐ = P। यदि x दोगुना और y आधा कर दिया जाए, तो f का नया मान है",
+  "options_hi": [
+   "2^(n-m) P",
+   "2^(m-n) P",
+   "2(n-m)P",
+   "2(m-n)P"
+  ],
+  "solution_hi": "नया f = (2x)ⁿ (y/2)ᵐ = 2^(n-m) P।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 4 Q61 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-4/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Number Series - Reasoning",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Find the next term in the sequence: 13M, 17Q, 19S, ___",
+  "options": [
+   "21W",
+   "21V",
+   "23W",
+   "23V"
+  ],
+  "answer": 2,
+  "solution": "Numbers are primes 13, 17, 19, next 23; letters are alphabet positions 13=M, 17=Q, 19=S, next 23=W. Hence 23W.",
+  "question_hi": "अनुक्रम में अगला पद ज्ञात करें: 13M, 17Q, 19S, ___",
+  "options_hi": [
+   "21W",
+   "21V",
+   "23W",
+   "23V"
+  ],
+  "solution_hi": "संख्याएँ अभाज्य 13, 17, 19 हैं, अगली 23; अक्षर वर्णमाला स्थितियाँ 13=M, 17=Q, 19=S हैं, अगली 23=W। अतः 23W।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 4 Q65 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-4/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Permutations - Sum of Numbers",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A five digit number is formed using the digits 1, 3, 5, 7 and 9 without repeating any of them. What is the sum of all such possible five digit numbers?",
+  "options": [
+   "6666660",
+   "6666600",
+   "6666666",
+   "6666606"
+  ],
+  "answer": 1,
+  "solution": "Each digit appears 4! = 24 times in each place; sum = 24 × (1+3+5+7+9) × 11111 = 600 × 11111 = 6666600.",
+  "question_hi": "अंकों 1, 3, 5, 7 और 9 का उपयोग करके, किसी को दोहराए बिना, पाँच अंकों की संख्या बनाई जाती है। ऐसी सभी संभावित पाँच अंकों की संख्याओं का योग क्या है?",
+  "options_hi": [
+   "6666660",
+   "6666600",
+   "6666666",
+   "6666606"
+  ],
+  "solution_hi": "प्रत्येक अंक प्रत्येक स्थान पर 4! = 24 बार आता है; योग = 24 × 25 × 11111 = 6666600।"
+ }
+]

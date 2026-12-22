@@ -1,0 +1,80 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 1988,
+  "source": "GATE ECE 1988 Q8 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-1988/en.pdf",
+  "subject": "Communications",
+  "topic": "DPSK Modulation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The message bit sequence input to a DPSK modulator is 1, 1, 0, 0, 1, 1. The carrier phase during the reception of the first two message bits is π, π. The carrier phase for the remaining four message bits is",
+  "options": [
+   "π, π, 0, π",
+   "0, 0, π, π",
+   "0, π, π, π",
+   "π, π, 0, 0"
+  ],
+  "answer": 2,
+  "solution": "In DPSK a 0 causes a π phase change and a 1 causes no change: from π, bits 0,0,1,1 give 0, π, π, π.",
+  "question_hi": "DPSK मॉड्युलेटर को दिया गया संदेश बिट अनुक्रम 1, 1, 0, 0, 1, 1 है। पहले दो संदेश बिटों के दौरान वाहक कला π, π है। शेष चार संदेश बिटों के लिए वाहक कला है",
+  "options_hi": [
+   "π, π, 0, π",
+   "0, 0, π, π",
+   "0, π, π, π",
+   "π, π, 0, 0"
+  ],
+  "solution_hi": "DPSK में 0 से π कला परिवर्तन होता है और 1 से कोई परिवर्तन नहीं: π से शुरू करके बिट 0,0,1,1 पर कला 0, π, π, π होती है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1988,
+  "source": "GATE ECE 1988 Q11 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-1988/en.pdf",
+  "subject": "Communications",
+  "topic": "Error Probability - Binomial",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In a digital communication system, transmissions of successive bits through a noisy channel are assumed to be independent events with error probability p. The probability of at most one error in the transmission of an 8-bit sequence is",
+  "options": [
+   "7(1-p)/8 + p/8",
+   "(1-p)⁸ + 8p(1-p)⁷",
+   "(1-p)⁸ + (1-p)⁷",
+   "(1-p)⁸ + p(1-p)⁷"
+  ],
+  "answer": 1,
+  "solution": "P(0 or 1 error) = (1-p)⁸ + C(8,1) p (1-p)⁷ = (1-p)⁸ + 8p(1-p)⁷.",
+  "question_hi": "एक डिजिटल संचार तंत्र में, शोरयुक्त चैनल से क्रमागत बिटों का संचरण स्वतंत्र घटनाएँ माना जाता है, जिनमें त्रुटि प्रायिकता p है। 8-बिट अनुक्रम के संचरण में अधिकतम एक त्रुटि की प्रायिकता है",
+  "options_hi": [
+   "7(1-p)/8 + p/8",
+   "(1-p)⁸ + 8p(1-p)⁷",
+   "(1-p)⁸ + (1-p)⁷",
+   "(1-p)⁸ + p(1-p)⁷"
+  ],
+  "solution_hi": "P(0 या 1 त्रुटि) = (1-p)⁸ + C(8,1) p (1-p)⁷ = (1-p)⁸ + 8p(1-p)⁷।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1988,
+  "source": "GATE ECE 1988 Q19 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-1988/en.pdf",
+  "subject": "Digital Circuits",
+  "topic": "Boolean Algebra - Duality",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "For the identity AB + ĀC + BC = AB + ĀC, the dual form is",
+  "options": [
+   "(A+B)(Ā+C)(B+C) = (A+B)(Ā+C)",
+   "(Ā+B̄)(A+C̄)(B̄+C̄) = (Ā+B̄)(A+C̄)",
+   "(A+B)(Ā+C)(B+C) = (Ā+B̄)(A+C̄)",
+   "ĀB̄ + AC̄ + B̄C̄ = ĀB̄ + AC̄"
+  ],
+  "answer": 0,
+  "solution": "The dual interchanges AND with OR (0 with 1), keeping complements unchanged, giving (A+B)(Ā+C)(B+C) = (A+B)(Ā+C).",
+  "question_hi": "सर्वसमिका AB + ĀC + BC = AB + ĀC का द्वैत रूप है",
+  "options_hi": [
+   "(A+B)(Ā+C)(B+C) = (A+B)(Ā+C)",
+   "(Ā+B̄)(A+C̄)(B̄+C̄) = (Ā+B̄)(A+C̄)",
+   "(A+B)(Ā+C)(B+C) = (Ā+B̄)(A+C̄)",
+   "ĀB̄ + AC̄ + B̄C̄ = ĀB̄ + AC̄"
+  ],
+  "solution_hi": "द्वैत में AND और OR आपस में बदल जाते हैं, पूरक अपरिवर्तित रहते हैं, जिससे (A+B)(Ā+C)(B+C) = (A+B)(Ā+C) मिलता है।"
+ }
+]

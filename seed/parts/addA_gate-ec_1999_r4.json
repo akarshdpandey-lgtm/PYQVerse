@@ -1,0 +1,106 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 1999,
+  "source": "GATE EC 1999 paper Q1.14 (GateForum paper copy) https://gateforum.com/wp-content/uploads/2013/01/EC-1999.pdf; key independently verified by solving (unofficial copy)",
+  "subject": "Control Systems",
+  "topic": "Time response and settling time",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The closed-loop transfer function of a second-order system is T(s) = 9/(s^2 + 4s + 9). Its settling time for a 2% tolerance band is:",
+  "options": [
+   "1.5 s",
+   "2.0 s",
+   "3.0 s",
+   "4.0 s"
+  ],
+  "answer": 1,
+  "solution": "Comparing with s^2 + 2*zeta*omega_n*s + omega_n^2 gives omega_n = 3 rad/s and zeta*omega_n = 2. Settling time for 2% band is approximately 4/(zeta*omega_n) = 4/2 = 2.0 s.",
+  "question_hi": "द्वितीय-क्रम तंत्र का बंद-पाश स्थानांतरण फलन T(s) = 9/(s^2 + 4s + 9) है। 2% सहनशीलता बैंड के लिए इसका स्थायीकरण समय है:",
+  "options_hi": [
+   "1.5 s",
+   "2.0 s",
+   "3.0 s",
+   "4.0 s"
+  ],
+  "solution_hi": "s^2 + 2*zeta*omega_n*s + omega_n^2 से तुलना करने पर omega_n = 3 rad/s और zeta*omega_n = 2 मिलता है। 2% बैंड के लिए स्थायीकरण समय लगभग 4/(zeta*omega_n) = 4/2 = 2.0 s है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1999,
+  "source": "GATE EC 1999 paper Q1.17 (GateForum paper copy) https://gateforum.com/wp-content/uploads/2013/01/EC-1999.pdf; key independently verified by solving (unofficial copy)",
+  "subject": "Control Systems",
+  "topic": "Phase margin",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The phase margin for the open-loop transfer function G(s)H(s) = 2*sqrt(3)/[s(s + 1)] is:",
+  "options": [
+   "45 degrees",
+   "-30 degrees",
+   "60 degrees",
+   "30 degrees"
+  ],
+  "answer": 3,
+  "solution": "Gain crossover: |G(jw)| = 2*sqrt(3)/[w*sqrt(w^2+1)] = 1 gives w = sqrt(3) rad/s. Phase there is -90 - tan^-1(sqrt(3)) = -150 degrees, so phase margin = 180 - 150 = 30 degrees.",
+  "question_hi": "खुला-पाश स्थानांतरण फलन G(s)H(s) = 2*sqrt(3)/[s(s + 1)] के लिए कला मार्जिन है:",
+  "options_hi": [
+   "45 डिग्री",
+   "-30 डिग्री",
+   "60 डिग्री",
+   "30 डिग्री"
+  ],
+  "solution_hi": "लाभ क्रॉसओवर पर |G(jw)| = 2*sqrt(3)/[w*sqrt(w^2+1)] = 1 से w = sqrt(3) rad/s मिलता है। वहाँ कला -90 - tan^-1(sqrt(3)) = -150 डिग्री है, इसलिए कला मार्जिन = 180 - 150 = 30 डिग्री है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1999,
+  "source": "GATE EC 1999 paper Q2.24 (GateForum paper copy) https://gateforum.com/wp-content/uploads/2013/01/EC-1999.pdf; key independently verified by solving (unofficial copy)",
+  "subject": "Electromagnetics",
+  "topic": "Transmission lines",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In air, a lossless transmission line of length 50 cm with L = 10 microH/m and C = 40 pF/m is operated at 25 MHz. Its electrical path length is:",
+  "options": [
+   "0.5 meters",
+   "lambda meters",
+   "pi/2 radians",
+   "180 degrees"
+  ],
+  "answer": 2,
+  "solution": "Wave velocity v = 1/sqrt(LC) = 1/sqrt(10e-6 x 40e-12) = 5 x 10^7 m/s. Electrical length beta*l = (2*pi*f/v)*l = (2*pi x 25e6/5e7) x 0.5 = pi/2 radians.",
+  "question_hi": "वायु में, L = 10 microH/m और C = 40 pF/m वाली 50 cm लंबी हानिरहित संचरण लाइन 25 MHz पर चलाई जाती है। इसकी विद्युत पथ लंबाई है:",
+  "options_hi": [
+   "0.5 मीटर",
+   "lambda मीटर",
+   "pi/2 रेडियन",
+   "180 डिग्री"
+  ],
+  "solution_hi": "तरंग वेग v = 1/sqrt(LC) = 1/sqrt(10e-6 x 40e-12) = 5 x 10^7 m/s है। विद्युत लंबाई beta*l = (2*pi*f/v)*l = (2*pi x 25e6/5e7) x 0.5 = pi/2 रेडियन है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1999,
+  "source": "GATE EC 1999 paper Q1.2 (GateForum paper copy) https://gateforum.com/wp-content/uploads/2013/01/EC-1999.pdf; key independently verified by solving (unofficial copy)",
+  "subject": "Signals and Systems",
+  "topic": "Z-transform",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The z-transform F(z) of the function f(nT) = a^(nT) is:",
+  "options": [
+   "z/(z - a^T)",
+   "z/(z + a^T)",
+   "z/(z - a^(-T))",
+   "z/(z + a^(-T))"
+  ],
+  "answer": 0,
+  "solution": "f(nT) = (a^T)^n for n >= 0, which is a geometric sequence with ratio a^T. Its z-transform is z/(z - a^T).",
+  "question_hi": "फलन f(nT) = a^(nT) का z-रूपांतरण F(z) है:",
+  "options_hi": [
+   "z/(z - a^T)",
+   "z/(z + a^T)",
+   "z/(z - a^(-T))",
+   "z/(z + a^(-T))"
+  ],
+  "solution_hi": "n >= 0 के लिए f(nT) = (a^T)^n है, जो अनुपात a^T वाली ज्यामितीय श्रेणी है। इसका z-रूपांतरण z/(z - a^T) है।"
+ }
+]

@@ -1,0 +1,158 @@
+[
+ {
+  "exam": "GATE-IN",
+  "year": 2006,
+  "source": "GATE IN 2006 Q3 — https://www.mywbut.com/gate/gate%20solved%20papers/in/2006.pdf ; answer self-solved; mywbut key disagrees, dropped key",
+  "subject": "Engineering Mathematics",
+  "topic": "Euler method stability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A linear ordinary differential equation is d^2y/dt^2+3 dy/dt+2y=delta(t), where delta(t) is an impulse input. The solution is found by Euler's forward-difference method with integration step h. A suitable value of h is",
+  "options": [
+   "2.0",
+   "1.5",
+   "1.0",
+   "0.2"
+  ],
+  "answer": 3,
+  "solution": "The poles are at -1 and -2; forward Euler stability needs |1-2h|<1, i.e. h<1, so h=0.2 is suitable.",
+  "question_hi": "रैखिक साधारण अवकल समीकरण d^2y/dt^2+3 dy/dt+2y=delta(t) है, जहाँ delta(t) आवेग इनपुट है। हल ऑयलर अग्र-अंतर विधि से समाकलन चरण h के साथ निकाला जाता है। h का उपयुक्त मान है",
+  "options_hi": [
+   "2.0",
+   "1.5",
+   "1.0",
+   "0.2"
+  ],
+  "solution_hi": "ध्रुव -1 और -2 पर हैं; अग्र ऑयलर स्थायित्व हेतु |1-2h|<1 अर्थात h<1 चाहिए, अतः h=0.2 उपयुक्त है।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2006,
+  "source": "GATE IN 2006 Q14 — https://www.mywbut.com/gate/gate%20solved%20papers/in/2006.pdf ; answer self-solved; mywbut key disagrees, dropped key",
+  "subject": "Control Systems",
+  "topic": "State-space impulse response",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The state-variable representation of a plant is dx/dt=Ax+Bu, y=Cx, where x is the state, u the input and y the output. Assuming zero initial condition, the impulse response of the plant is",
+  "options": [
+   "e^(At)",
+   "integral of e^[A(t-tau)] B u(tau) dtau",
+   "C e^(At) B",
+   "C times integral of e^[A(t-tau)] B u(tau) dtau"
+  ],
+  "answer": 2,
+  "solution": "For an impulse input with zero initial state, y(t)=C e^(At) B for t>0.",
+  "question_hi": "संयंत्र का अवस्था-चर निरूपण dx/dt=Ax+Bu, y=Cx है, जहाँ x अवस्था, u इनपुट और y निर्गम है। शून्य प्रारंभिक दशा मानकर संयंत्र की आवेग अनुक्रिया है",
+  "options_hi": [
+   "e^(At)",
+   "e^[A(t-tau)] B u(tau) dtau का समाकल",
+   "C e^(At) B",
+   "C गुणा e^[A(t-tau)] B u(tau) dtau का समाकल"
+  ],
+  "solution_hi": "शून्य प्रारंभिक अवस्था के साथ आवेग इनपुट हेतु t>0 पर y(t)=C e^(At) B है।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2006,
+  "source": "GATE IN 2006 Q31 — https://www.mywbut.com/gate/gate%20solved%20papers/in/2006.pdf ; key verified in mywbut solved paper",
+  "subject": "Instrumentation Engineering",
+  "topic": "LVDT null voltage",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The secondary induced voltages of an LVDT at null position are v1=1.0 V at 0 degrees and v2=1.0 V at 10 degrees respectively. The null voltage of the LVDT is",
+  "options": [
+   "0 V",
+   "0.014 V",
+   "0.174 V",
+   "2 V"
+  ],
+  "answer": 2,
+  "solution": "Null voltage is the difference of the two secondary voltages: |1 - e^(j10deg)|=2 sin(5deg)=0.174 V.",
+  "question_hi": "शून्य स्थिति पर LVDT की द्वितीयक प्रेरित वोल्टताएँ क्रमशः v1=1.0 V, 0 डिग्री पर और v2=1.0 V, 10 डिग्री पर हैं। LVDT की शून्य वोल्टता है",
+  "options_hi": [
+   "0 V",
+   "0.014 V",
+   "0.174 V",
+   "2 V"
+  ],
+  "solution_hi": "शून्य वोल्टता दोनों द्वितीयक वोल्टताओं का अंतर है: |1 - e^(j10deg)|=2 sin(5deg)=0.174 V।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2006,
+  "source": "GATE IN 2006 Q32 — https://www.mywbut.com/gate/gate%20solved%20papers/in/2006.pdf ; key verified in mywbut solved paper",
+  "subject": "Instrumentation Engineering",
+  "topic": "Capacitive transducer force",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A variable air-gap capacitor consists of two parallel plates, a fixed plate and a moving plate at distance x. If a potential V is applied across the plates, the force of attraction between the plates is related to x as",
+  "options": [
+   "F proportional to x^2",
+   "F proportional to 1/x^2",
+   "F proportional to 1/x",
+   "F proportional to x"
+  ],
+  "answer": 1,
+  "solution": "Capacitance is proportional to 1/x and stored energy at fixed V gives force proportional to 1/x^2.",
+  "question_hi": "परिवर्ती वायु-अंतराल संधारित्र में दो समांतर प्लेटें हैं, एक स्थिर और एक दूरी x पर गतिशील। यदि प्लेटों पर विभव V लगाया जाए, तो प्लेटों के बीच आकर्षण बल x से किस प्रकार संबंधित है?",
+  "options_hi": [
+   "F, x^2 के समानुपाती",
+   "F, 1/x^2 के समानुपाती",
+   "F, 1/x के समानुपाती",
+   "F, x के समानुपाती"
+  ],
+  "solution_hi": "धारिता 1/x के समानुपाती है और स्थिर V पर संचित ऊर्जा से बल 1/x^2 के समानुपाती मिलता है।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2006,
+  "source": "GATE IN 2006 Q39 — https://www.mywbut.com/gate/gate%20solved%20papers/in/2006.pdf ; key verified in mywbut solved paper",
+  "subject": "Digital Circuits",
+  "topic": "Boolean minimization",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The minterm (sum-of-products) expression for a Boolean function is f(A,B,C)=sum m(0,1,2,3,5,6), where A is the MSB and C the LSB. The minimized expression is",
+  "options": [
+   "A+(B xor C)",
+   "(A xor B)+C",
+   "A'+(B xor C)",
+   "ABC"
+  ],
+  "answer": 2,
+  "solution": "Minterms 0-3 give A'; minterms 5 and 6 give A(B xor C); together f=A'+(B xor C).",
+  "question_hi": "बूलियन फलन का मिन्टर्म (गुणनफलों का योग) व्यंजक f(A,B,C)=sum m(0,1,2,3,5,6) है, जहाँ A MSB और C LSB है। न्यूनतम व्यंजक है",
+  "options_hi": [
+   "A+(B xor C)",
+   "(A xor B)+C",
+   "A'+(B xor C)",
+   "ABC"
+  ],
+  "solution_hi": "मिन्टर्म 0-3 से A' और मिन्टर्म 5 व 6 से A(B xor C) मिलता है; मिलकर f=A'+(B xor C)।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2006,
+  "source": "GATE IN 2006 Q45 — https://www.mywbut.com/gate/gate%20solved%20papers/in/2006.pdf ; answer self-solved; mywbut key disagrees, dropped key",
+  "subject": "Digital Circuits",
+  "topic": "Twos complement sign extension",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A number N is stored in 4-bit two's complement representation as a3 a2 a1 a0. It is copied into a 6-bit register and after a few operations the final bit pattern is a3 a3 a2 a1 a0 1. The final value is",
+  "options": [
+   "32a3+2N+1",
+   "32a3-2N-1",
+   "2N-1",
+   "2N+1"
+  ],
+  "answer": 3,
+  "solution": "Sign extension preserves N; shifting left by one bit with LSB 1 gives 2N+1.",
+  "question_hi": "संख्या N 4-बिट दो के पूरक निरूपण में a3 a2 a1 a0 के रूप में संचित है। इसे 6-बिट रजिस्टर में नकल किया जाता है और कुछ संक्रियाओं के बाद अंतिम बिट पैटर्न a3 a3 a2 a1 a0 1 है। अंतिम मान है",
+  "options_hi": [
+   "32a3+2N+1",
+   "32a3-2N-1",
+   "2N-1",
+   "2N+1"
+  ],
+  "solution_hi": "चिह्न-विस्तार N को बनाए रखता है; LSB 1 के साथ एक बिट बाएँ खिसकाने से 2N+1 मिलता है।"
+ }
+]

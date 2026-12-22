@@ -1,0 +1,314 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2006/; key independently verified by solving (unofficial archive)",
+  "subject": "Engineering Mathematics",
+  "topic": "Matrix rank",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The rank of the matrix [[1, 1, 1], [1, -1, 0], [1, 1, 1]] is:",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": 2,
+  "solution": "The first and third rows are identical, and the first two rows are linearly independent. Hence the rank is 2.",
+  "question_hi": "आव्यूह [[1, 1, 1], [1, -1, 0], [1, 1, 1]] की रैंक है:",
+  "options_hi": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "solution_hi": "पहली और तीसरी पंक्तियाँ समान हैं, और पहली दो पंक्तियाँ रैखिक रूप से स्वतंत्र हैं। अतः रैंक 2 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2006/; key independently verified by solving (unofficial archive)",
+  "subject": "Engineering Mathematics",
+  "topic": "Contour integration",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The value of the contour integral of dz/(z^2 + 4) around |z - j| = 2, taken in the positive sense, is:",
+  "options": [
+   "j*pi/2",
+   "-pi/2",
+   "-j*pi/2",
+   "pi/2"
+  ],
+  "answer": 3,
+  "solution": "Poles are at z = 2j and z = -2j. Only 2j lies inside |z - j| = 2. Its residue is 1/(2z) at z = 2j, i.e. 1/(4j), so the integral is 2*pi*j/(4j) = pi/2.",
+  "question_hi": "|z - j| = 2 के चारों ओर धनात्मक दिशा में dz/(z^2 + 4) के कंटूर समाकल का मान है:",
+  "options_hi": [
+   "j*pi/2",
+   "-pi/2",
+   "-j*pi/2",
+   "pi/2"
+  ],
+  "solution_hi": "ध्रुव z = 2j और z = -2j पर हैं। केवल 2j ही |z - j| = 2 के अंदर है। इसका अवशेष z = 2j पर 1/(2z), अर्थात 1/(4j) है, इसलिए समाकल 2*pi*j/(4j) = pi/2 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2006/; key independently verified by solving (unofficial archive)",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability density function",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A probability density function is of the form p(x) = K e^(-alpha|x|), x in (-infinity, infinity), with alpha > 0. The value of K is:",
+  "options": [
+   "0.5",
+   "1",
+   "0.5*alpha",
+   "alpha"
+  ],
+  "answer": 2,
+  "solution": "Normalisation: 1 = K * 2 * integral from 0 to infinity of e^(-alpha x) dx = 2K/alpha, so K = alpha/2 = 0.5*alpha.",
+  "question_hi": "एक प्रायिकता घनत्व फलन p(x) = K e^(-alpha|x|), x in (-अनंत, अनंत) के रूप का है, जहाँ alpha > 0 है। K का मान है:",
+  "options_hi": [
+   "0.5",
+   "1",
+   "0.5*alpha",
+   "alpha"
+  ],
+  "solution_hi": "सामान्यीकरण से 1 = K * 2 * 0 से अनंत तक e^(-alpha x) dx का समाकल = 2K/alpha मिलता है, इसलिए K = alpha/2 = 0.5*alpha है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2006/; key independently verified by solving (unofficial archive)",
+  "subject": "Electric Circuits",
+  "topic": "Two-port networks",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A two-port network is represented by ABCD parameters: [V1; I1] = [[A, B], [C, D]] [V2; -I2]. If port-2 is terminated by RL, the input impedance seen at port-1 is given by:",
+  "options": [
+   "(A + B*RL)/(C + D*RL)",
+   "(A*RL + C)/(B*RL + D)",
+   "(D*RL + A)/(B*RL + C)",
+   "(B + A*RL)/(D + C*RL)"
+  ],
+  "answer": 3,
+  "solution": "With V2 = RL*(-I2), V1 = (A*RL + B)(-I2) and I1 = (C*RL + D)(-I2). Hence Zin = V1/I1 = (A*RL + B)/(C*RL + D).",
+  "question_hi": "एक द्वि-पोर्ट नेटवर्क ABCD प्राचलों से निरूपित है: [V1; I1] = [[A, B], [C, D]] [V2; -I2]। यदि पोर्ट-2 RL से समाप्त हो, तो पोर्ट-1 पर दिखने वाली निवेश प्रतिबाधा है:",
+  "options_hi": [
+   "(A + B*RL)/(C + D*RL)",
+   "(A*RL + C)/(B*RL + D)",
+   "(D*RL + A)/(B*RL + C)",
+   "(B + A*RL)/(D + C*RL)"
+  ],
+  "solution_hi": "V2 = RL*(-I2) होने पर V1 = (A*RL + B)(-I2) और I1 = (C*RL + D)(-I2) होता है। अतः Zin = V1/I1 = (A*RL + B)/(C*RL + D) है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2006/; key independently verified by solving (unofficial archive)",
+  "subject": "Signals and Systems",
+  "topic": "Fourier transform",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let x(t) <-> X(jw) be a Fourier transform pair. The Fourier transform of the signal x(5t - 3) in terms of X(jw) is given as:",
+  "options": [
+   "(1/5) e^(-j3w/5) X(jw/5)",
+   "(1/5) e^(j3w/5) X(jw/5)",
+   "(1/5) e^(-j3w) X(jw/5)",
+   "(1/5) e^(j3w) X(jw/5)"
+  ],
+  "answer": 0,
+  "solution": "x(5t - 3) = x(5(t - 3/5)). Scaling by 5 gives (1/5)X(jw/5) and the delay of 3/5 multiplies by e^(-jw*3/5).",
+  "question_hi": "मान लें x(t) <-> X(jw) फूरियर रूपांतरण युग्म है। X(jw) के पदों में संकेत x(5t - 3) का फूरियर रूपांतरण है:",
+  "options_hi": [
+   "(1/5) e^(-j3w/5) X(jw/5)",
+   "(1/5) e^(j3w/5) X(jw/5)",
+   "(1/5) e^(-j3w) X(jw/5)",
+   "(1/5) e^(j3w) X(jw/5)"
+  ],
+  "solution_hi": "x(5t - 3) = x(5(t - 3/5)) है। 5 से स्केलिंग पर (1/5)X(jw/5) मिलता है और 3/5 का विलंब e^(-jw*3/5) से गुणा करता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2006/; key independently verified by solving (unofficial archive)",
+  "subject": "Electronic Devices",
+  "topic": "Hall effect",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The majority carriers in an n-type semiconductor have an average drift velocity v in a direction perpendicular to a uniform magnetic field B. The electric field E induced due to the Hall effect acts in the direction:",
+  "options": [
+   "v x B",
+   "B x v",
+   "along v",
+   "opposite to v"
+  ],
+  "answer": 1,
+  "solution": "The majority carriers are electrons with charge -e. In steady state the Hall field balances the Lorentz force: -e(E + v x B) = 0, so E = -v x B = B x v.",
+  "question_hi": "n-प्रकार के अर्धचालक में बहुसंख्यक वाहकों का औसत अपवाह वेग v एकसमान चुंबकीय क्षेत्र B के लंबवत दिशा में है। हॉल प्रभाव के कारण प्रेरित विद्युत क्षेत्र E किस दिशा में कार्य करता है?",
+  "options_hi": [
+   "v x B",
+   "B x v",
+   "v की दिशा में",
+   "v के विपरीत"
+  ],
+  "solution_hi": "बहुसंख्यक वाहक आवेश -e वाले इलेक्ट्रॉन हैं। स्थायी अवस्था में हॉल क्षेत्र लॉरेंट्ज़ बल को संतुलित करता है: -e(E + v x B) = 0, इसलिए E = -v x B = B x v है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2006/; key independently verified by solving (unofficial archive)",
+  "subject": "Digital Circuits",
+  "topic": "Sequential circuits",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Two D flip-flops are to be connected as a synchronous counter that goes through the sequence 00 -> 01 -> 11 -> 10 -> 00 ... The inputs D0 and D1 respectively should be connected as:",
+  "options": [
+   "(NOT Q1) and Q0",
+   "(NOT Q0) and Q1",
+   "(NOT Q1)Q0 and (NOT Q1)Q0",
+   "(NOT Q1)(NOT Q0) and Q1 Q0"
+  ],
+  "answer": 0,
+  "solution": "Reading the next state from the sequence, D1 takes values 0,1,1,0 which equals Q0, and D0 takes values 1,1,0,0 which equals NOT Q1.",
+  "question_hi": "दो D फ्लिप-फ्लॉप को तुल्यकालिक काउंटर के रूप में जोड़ना है जो अनुक्रम 00 -> 01 -> 11 -> 10 -> 00 ... से गुजरता है। निवेश D0 और D1 क्रमशः इस प्रकार जुड़ने चाहिए:",
+  "options_hi": [
+   "(NOT Q1) और Q0",
+   "(NOT Q0) और Q1",
+   "(NOT Q1)Q0 और (NOT Q1)Q0",
+   "(NOT Q1)(NOT Q0) और Q1 Q0"
+  ],
+  "solution_hi": "अनुक्रम से अगली अवस्था पढ़ने पर D1 के मान 0,1,1,0 आते हैं जो Q0 के बराबर हैं, और D0 के मान 1,1,0,0 आते हैं जो NOT Q1 के बराबर हैं।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2006/; key independently verified by solving (unofficial archive)",
+  "subject": "Control Systems",
+  "topic": "Compensators",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The transfer function of a phase-lead compensator is Gc(s) = (1 + 3Ts)/(1 + Ts), where T > 0. The maximum phase shift provided by such a compensator is:",
+  "options": [
+   "pi/2",
+   "pi/3",
+   "pi/4",
+   "pi/6"
+  ],
+  "answer": 3,
+  "solution": "For (1 + aTs)/(1 + Ts) with a = 3, sin(phi_max) = (a - 1)/(a + 1) = 2/4 = 0.5, so phi_max = pi/6.",
+  "question_hi": "कला-लीड प्रतिपूरक का स्थानांतरण फलन Gc(s) = (1 + 3Ts)/(1 + Ts) है, जहाँ T > 0 है। ऐसे प्रतिपूरक द्वारा दिया गया अधिकतम कला विस्थापन है:",
+  "options_hi": [
+   "pi/2",
+   "pi/3",
+   "pi/4",
+   "pi/6"
+  ],
+  "solution_hi": "a = 3 वाले (1 + aTs)/(1 + Ts) के लिए sin(phi_max) = (a - 1)/(a + 1) = 2/4 = 0.5 होता है, इसलिए phi_max = pi/6 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2006/; key independently verified by solving (unofficial archive)",
+  "subject": "Communications",
+  "topic": "Amplitude modulation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the amplitude modulated signal X_AM(t) = 10(1 + 0.5 sin 2*pi*fm*t) cos 2*pi*fc*t. The average sideband power for this AM signal is:",
+  "options": [
+   "25",
+   "12.5",
+   "6.25",
+   "3.125"
+  ],
+  "answer": 2,
+  "solution": "Carrier power Pc = 10^2/2 = 50 and modulation index m = 0.5. Total sideband power = Pc*m^2/2 = 50 x 0.25/2 = 6.25.",
+  "question_hi": "आयाम मॉडुलित संकेत X_AM(t) = 10(1 + 0.5 sin 2*pi*fm*t) cos 2*pi*fc*t पर विचार करें। इस AM संकेत की औसत पार्श्व-बैंड शक्ति है:",
+  "options_hi": [
+   "25",
+   "12.5",
+   "6.25",
+   "3.125"
+  ],
+  "solution_hi": "वाहक शक्ति Pc = 10^2/2 = 50 और मॉडुलन सूचकांक m = 0.5 है। कुल पार्श्व-बैंड शक्ति = Pc*m^2/2 = 50 x 0.25/2 = 6.25 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2006/; key independently verified by solving (unofficial archive)",
+  "subject": "Communications",
+  "topic": "Delta modulation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The minimum step-size required for a delta modulator operating at 32k samples/sec to track the signal x(t) = 125(u(t) - u(t - 1)) + (250 - 125t)(u(t - 1) - u(t - 2)), so that slope overload is avoided, would be:",
+  "options": [
+   "2^(-10)",
+   "2^(-8)",
+   "2^(-6)",
+   "2^(-4)"
+  ],
+  "answer": 1,
+  "solution": "The maximum slope magnitude of x(t) is 125 per second. Slope overload is avoided if step-size x sampling rate >= 125, i.e. step-size >= 125/32000 = 1/256 = 2^(-8).",
+  "question_hi": "32k नमूने/sec पर चलने वाले डेल्टा मॉडुलक के लिए संकेत x(t) = 125(u(t) - u(t - 1)) + (250 - 125t)(u(t - 1) - u(t - 2)) का अनुसरण करने हेतु, ताकि ढाल अधिभार न हो, आवश्यक न्यूनतम चरण-आकार होगा:",
+  "options_hi": [
+   "2^(-10)",
+   "2^(-8)",
+   "2^(-6)",
+   "2^(-4)"
+  ],
+  "solution_hi": "x(t) के ढाल का अधिकतम परिमाण 125 प्रति सेकंड है। ढाल अधिभार तब नहीं होता जब चरण-आकार x नमूना दर >= 125 हो, अर्थात चरण-आकार >= 125/32000 = 1/256 = 2^(-8) हो।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2006/; key independently verified by solving (unofficial archive)",
+  "subject": "Communications",
+  "topic": "Sampling",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The minimum sampling frequency (in samples/sec) required to reconstruct the signal x(t) = 5[sin(2*pi*1000t)/(pi*t)]^3 + 7[sin(2*pi*1000t)/(pi*t)]^2 from its samples without distortion would be:",
+  "options": [
+   "2 x 10^3",
+   "4 x 10^3",
+   "6 x 10^3",
+   "8 x 10^3"
+  ],
+  "answer": 2,
+  "solution": "sin(2*pi*1000t)/(pi*t) is bandlimited to 1000 Hz. Its cube is bandlimited to 3000 Hz and its square to 2000 Hz, so x(t) is bandlimited to 3000 Hz. Nyquist rate = 2 x 3000 = 6 x 10^3 samples/sec.",
+  "question_hi": "संकेत x(t) = 5[sin(2*pi*1000t)/(pi*t)]^3 + 7[sin(2*pi*1000t)/(pi*t)]^2 को उसके नमूनों से बिना विकृति पुनर्निर्मित करने के लिए आवश्यक न्यूनतम नमूना आवृत्ति (नमूने/sec में) होगी:",
+  "options_hi": [
+   "2 x 10^3",
+   "4 x 10^3",
+   "6 x 10^3",
+   "8 x 10^3"
+  ],
+  "solution_hi": "sin(2*pi*1000t)/(pi*t) 1000 Hz तक बैंड-सीमित है। इसका घन 3000 Hz तक और वर्ग 2000 Hz तक बैंड-सीमित है, इसलिए x(t) 3000 Hz तक बैंड-सीमित है। नाइक्विस्ट दर = 2 x 3000 = 6 x 10^3 नमूने/sec है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2006,
+  "source": "GATE EC 2006 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2006/; key independently verified by solving (unofficial archive)",
+  "subject": "Electromagnetics",
+  "topic": "Total internal reflection",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A medium of relative permittivity epsilon_r2 = 2 forms an interface with free space. A point source of electromagnetic energy is located in the medium at a depth of 1 meter from the interface. Due to total internal reflection, the transmitted beam has a circular cross-section over the interface. The area of the beam cross-section at the interface is:",
+  "options": [
+   "2*pi m^2",
+   "pi^2 m^2",
+   "(pi/2) m^2",
+   "pi m^2"
+  ],
+  "answer": 3,
+  "solution": "Critical angle: sin(theta_c) = 1/sqrt(2), so theta_c = 45 degrees. The beam radius at the interface is depth x tan(theta_c) = 1 x 1 = 1 m, giving area pi x 1^2 = pi m^2.",
+  "question_hi": "सापेक्ष विद्युतशीलता epsilon_r2 = 2 वाला माध्यम मुक्त स्थान के साथ अंतरापृष्ठ बनाता है। विद्युतचुंबकीय ऊर्जा का एक बिंदु स्रोत माध्यम में अंतरापृष्ठ से 1 मीटर गहराई पर स्थित है। पूर्ण आंतरिक परावर्तन के कारण, संचरित किरण का अंतरापृष्ठ पर वृत्ताकार अनुप्रस्थ-काट है। अंतरापृष्ठ पर किरण के अनुप्रस्थ-काट का क्षेत्रफल है:",
+  "options_hi": [
+   "2*pi m^2",
+   "pi^2 m^2",
+   "(pi/2) m^2",
+   "pi m^2"
+  ],
+  "solution_hi": "क्रांतिक कोण के लिए sin(theta_c) = 1/sqrt(2) है, इसलिए theta_c = 45 डिग्री है। अंतरापृष्ठ पर किरण की त्रिज्या गहराई x tan(theta_c) = 1 x 1 = 1 m है, जिससे क्षेत्रफल pi x 1^2 = pi m^2 मिलता है।"
+ }
+]

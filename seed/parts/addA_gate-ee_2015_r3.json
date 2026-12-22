@@ -1,0 +1,262 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 2015,
+  "source": "GATE EE 2015 Session 1 Q.25 paper+official key https://www.iaeacademy.in/files/papers/gate-2015-ee-question-papers.pdf",
+  "subject": "Digital Circuits",
+  "topic": "Multiplexer",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a 4 x 1 multiplexer with select lines S1 = A and S0 = B, the output F is given by F = A XOR B. Find the required input I3 I2 I1 I0.",
+  "options": [
+   "1010",
+   "0110",
+   "1000",
+   "1110"
+  ],
+  "answer": 1,
+  "solution": "For AB = 00,01,10,11, F = 0,1,1,0, so I0..I3 = 0,1,1,0 and I3 I2 I1 I0 = 0110.",
+  "question_hi": "4×1 मल्टीप्लेक्सर में चयन लाइनें S1 = A और S0 = B हैं, निर्गम F = A XOR B दिया है। आवश्यक निवेश I3 I2 I1 I0 ज्ञात कीजिए।",
+  "options_hi": [
+   "1010",
+   "0110",
+   "1000",
+   "1110"
+  ],
+  "solution_hi": "AB = 00,01,10,11 के लिए F = 0,1,1,0, अतः I0..I3 = 0,1,1,0 और I3 I2 I1 I0 = 0110।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2015,
+  "source": "GATE EE 2015 Session 1 Q.39 paper+official key https://www.iaeacademy.in/files/papers/gate-2015-ee-question-papers.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Two players, A and B, alternately keep rolling a fair dice. The person to get a six first wins the game. Given that player A starts the game, the probability that A wins the game is",
+  "options": [
+   "5/11",
+   "1/2",
+   "7/13",
+   "6/11"
+  ],
+  "answer": 3,
+  "solution": "P(A wins) = 1/6 + (5/6)^2 (1/6) + ... = (1/6)/(1-25/36) = 6/11.",
+  "question_hi": "दो खिलाड़ी A और B बारी-बारी से निष्पक्ष पासा फेंकते रहते हैं। पहले छह पाने वाला व्यक्ति खेल जीतता है। यदि खिलाड़ी A खेल शुरू करता है, तो A के जीतने की प्रायिकता है",
+  "options_hi": [
+   "5/11",
+   "1/2",
+   "7/13",
+   "6/11"
+  ],
+  "solution_hi": "P(A जीतता है) = 1/6 + (5/6)²(1/6) + ... = (1/6)/(1−25/36) = 6/11।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2015,
+  "source": "GATE EE 2015 Session 1 Q.42 paper+official key https://www.iaeacademy.in/files/papers/gate-2015-ee-question-papers.pdf",
+  "subject": "Power Electronics",
+  "topic": "Boost Converter",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A self commutating switch SW, operated at duty cycle delta, is used in a boost converter with input Vdc, inductor L, diode, capacitor C and load RL. Under steady state operating conditions, the average voltage across the inductor and the capacitor respectively, are",
+  "options": [
+   "VL = 0 and VC = Vdc/(1-delta)",
+   "VL = (delta/2) Vdc and VC = Vdc/(1-delta)",
+   "VL = 0 and VC = delta Vdc/(1-delta)",
+   "VL = (delta/2) Vdc and VC = delta Vdc/(1-delta)"
+  ],
+  "answer": 0,
+  "solution": "Average inductor voltage in steady state is zero. Boost output VC = Vdc/(1-delta).",
+  "question_hi": "ड्यूटी चक्र δ पर चलाया गया स्व-कम्यूटेटिंग स्विच SW, निवेश Vdc, प्रेरक L, डायोड, संधारित्र C और लोड RL वाले बूस्ट परिवर्तक में उपयोग होता है। स्थायी स्थिति में प्रेरक और संधारित्र के सिरों का औसत वोल्टेज क्रमशः है",
+  "options_hi": [
+   "VL = 0 और VC = Vdc/(1−δ)",
+   "VL = (δ/2) Vdc और VC = Vdc/(1−δ)",
+   "VL = 0 और VC = δ Vdc/(1−δ)",
+   "VL = (δ/2) Vdc और VC = δ Vdc/(1−δ)"
+  ],
+  "solution_hi": "स्थायी स्थिति में प्रेरक का औसत वोल्टेज शून्य होता है। बूस्ट निर्गम VC = Vdc/(1−δ)।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2015,
+  "source": "GATE EE 2015 Session 1 Q.50 paper+official key https://www.iaeacademy.in/files/papers/gate-2015-ee-question-papers.pdf",
+  "subject": "Digital Circuits",
+  "topic": "SAR ADC",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An 8-bit, unipolar Successive Approximation Register type ADC is used to convert 3.5 V to digital equivalent output. The reference voltage is +5 V. The output of the ADC, at the end of 3rd clock pulse after the start of conversion, is",
+  "options": [
+   "1010 0000",
+   "1000 0000",
+   "0000 0001",
+   "0000 0011"
+  ],
+  "answer": 0,
+  "solution": "Bit trials: 10000000 (2.5 V, keep), 11000000 (3.75 V, clear), 10100000 (3.125 V, keep). Output after 3rd clock is 1010 0000.",
+  "question_hi": "8-बिट, एकध्रुवीय सक्सेसिव एप्रॉक्सिमेशन रजिस्टर प्रकार ADC का उपयोग 3.5 V को डिजिटल तुल्य निर्गम में बदलने के लिए होता है। संदर्भ वोल्टेज +5 V है। रूपांतरण शुरू होने के बाद तीसरे क्लॉक स्पंद के अंत में ADC का निर्गम है",
+  "options_hi": [
+   "1010 0000",
+   "1000 0000",
+   "0000 0001",
+   "0000 0011"
+  ],
+  "solution_hi": "बिट परीक्षण: 10000000 (2.5 V, रखें), 11000000 (3.75 V, हटाएँ), 10100000 (3.125 V, रखें)। तीसरे क्लॉक के बाद निर्गम 1010 0000 है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2015,
+  "source": "GATE EE 2015 Session 1 Q.52 paper+official key https://www.iaeacademy.in/files/papers/gate-2015-ee-question-papers.pdf",
+  "subject": "Power Systems",
+  "topic": "Load Flow",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Determine the correctness or otherwise of the following Assertion [a] and the Reason [r]. Assertion: Fast decoupled load flow method gives approximate load flow solution because it uses several assumptions. Reason: Accuracy depends on the power mismatch vector tolerance.",
+  "options": [
+   "Both [a] and [r] are true and [r] is the correct reason for [a].",
+   "Both [a] and [r] are true but [r] is not the correct reason for [a].",
+   "Both [a] and [r] are false.",
+   "[a] is false and [r] is true."
+  ],
+  "answer": 3,
+  "solution": "FDLF assumptions affect convergence, not final accuracy; solution accuracy is set by mismatch tolerance. So [a] is false and [r] is true.",
+  "question_hi": "निम्न अभिकथन [a] और कारण [r] की शुद्धता निर्धारित कीजिए। अभिकथन: तीव्र विकपलित लोड फ्लो विधि सन्निकट लोड फ्लो हल देती है क्योंकि यह कई मान्यताएँ उपयोग करती है। कारण: शुद्धता शक्ति बेमेल सदिश सहनशीलता पर निर्भर करती है।",
+  "options_hi": [
+   "[a] और [r] दोनों सत्य हैं और [r], [a] का सही कारण है।",
+   "[a] और [r] दोनों सत्य हैं परंतु [r], [a] का सही कारण नहीं है।",
+   "[a] और [r] दोनों असत्य हैं।",
+   "[a] असत्य है और [r] सत्य है।"
+  ],
+  "solution_hi": "FDLF की मान्यताएँ अभिसरण को प्रभावित करती हैं, अंतिम शुद्धता को नहीं; हल की शुद्धता बेमेल सहनशीलता से तय होती है। अतः [a] असत्य और [r] सत्य है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2015,
+  "source": "GATE EE 2015 Session 2 Q.39 paper+official key https://www.iaeacademy.in/files/papers/gate-2015-ee-question-papers.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Fourier Transform",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider a signal defined by x(t) = e^(j10t) for |t| <= 1, and x(t) = 0 for |t| > 1. Its Fourier Transform is",
+  "options": [
+   "2 sin(w-10)/(w-10)",
+   "2 e^(j10) sin(w-10)/(w-10)",
+   "2 sin w/(w-10)",
+   "e^(j10w) 2 sin w/w"
+  ],
+  "answer": 0,
+  "solution": "X(w) = integral_{-1}^{1} e^(-j(w-10)t) dt = 2 sin(w-10)/(w-10).",
+  "question_hi": "संकेत x(t) = e^(j10t), |t| ≤ 1 के लिए, और x(t) = 0, |t| > 1 के लिए परिभाषित है। इसका फूरियर रूपांतर है",
+  "options_hi": [
+   "2 sin(ω−10)/(ω−10)",
+   "2 e^(j10) sin(ω−10)/(ω−10)",
+   "2 sin ω/(ω−10)",
+   "e^(j10ω) 2 sin ω/ω"
+  ],
+  "solution_hi": "X(ω) = ∫₋₁¹ e^(−j(ω−10)t) dt = 2 sin(ω−10)/(ω−10)।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2015,
+  "source": "GATE EE 2015 Session 2 Q.45 paper+official key https://www.iaeacademy.in/files/papers/gate-2015-ee-question-papers.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Z-Transform",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The z-Transform of a sequence x[n] is given as X(z) = 2z + 4 - 4/z + 3/z^2. If y[n] is the first difference of x[n], then Y(z) is given by",
+  "options": [
+   "2z + 2 - 8/z + 7/z^2 - 3/z^3",
+   "-2z + 2 - 6/z + 1/z^2 - 3/z^3",
+   "-2z - 2 + 8/z - 7/z^2 + 3/z^3",
+   "4z - 2 - 8/z - 1/z^2 + 3/z^3"
+  ],
+  "answer": 0,
+  "solution": "Y(z) = (1 - z^-1) X(z) = 2z + 2 - 8/z + 7/z^2 - 3/z^3.",
+  "question_hi": "अनुक्रम x[n] का z-रूपांतर X(z) = 2z + 4 − 4/z + 3/z² दिया है। यदि y[n], x[n] का प्रथम अंतर है, तो Y(z) दिया जाता है",
+  "options_hi": [
+   "2z + 2 − 8/z + 7/z² − 3/z³",
+   "−2z + 2 − 6/z + 1/z² − 3/z³",
+   "−2z − 2 + 8/z − 7/z² + 3/z³",
+   "4z − 2 − 8/z − 1/z² + 3/z³"
+  ],
+  "solution_hi": "Y(z) = (1 − z^-1) X(z) = 2z + 2 − 8/z + 7/z² − 3/z³।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2015,
+  "source": "GATE EE 2015 Session 2 Q.46 paper+official key https://www.iaeacademy.in/files/papers/gate-2015-ee-question-papers.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Method of Images",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Two semi-infinite conducting sheets are placed at right angles to each other (along the positive x and positive y axes, grounded). A point charge of +Q is placed at a distance of d from both sheets (at (d,d)). The net force on the charge is [Q^2/(4 pi epsilon0 d^2)] K, where K is given by",
+  "options": [
+   "0",
+   "-(1/4) i - (1/4) j",
+   "-(1/8) i - (1/8) j",
+   "[(1-2 sqrt(2))/(8 sqrt(2))] i + [(1-2 sqrt(2))/(8 sqrt(2))] j"
+  ],
+  "answer": 3,
+  "solution": "Images: -Q at (-d,d) and (d,-d), +Q at (-d,-d). Summing forces gives K = [(1-2sqrt2)/(8sqrt2)](i+j).",
+  "question_hi": "दो अर्ध-अनंत चालक चादरें एक-दूसरे से समकोण पर रखी हैं (धनात्मक x और धनात्मक y अक्षों के अनुदिश, भू-संपर्कित)। +Q बिंदु आवेश दोनों चादरों से d दूरी पर (बिंदु (d,d) पर) रखा है। आवेश पर शुद्ध बल [Q²/(4π ε0 d²)] K है, जहाँ K दिया जाता है",
+  "options_hi": [
+   "0",
+   "−(1/4) i − (1/4) j",
+   "−(1/8) i − (1/8) j",
+   "[(1−2√2)/(8√2)] i + [(1−2√2)/(8√2)] j"
+  ],
+  "solution_hi": "प्रतिबिंब: (−d,d) और (d,−d) पर −Q, (−d,−d) पर +Q। बलों का योग K = [(1−2√2)/(8√2)](i+j) देता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2015,
+  "source": "GATE EE 2015 Session 1 Q.20 paper+official key https://www.iaeacademy.in/files/papers/gate-2015-ee-question-papers.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Convolution",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The impulse response g(t) of a system G is g(t) = 1 for 0 <= t <= 1 and 0 otherwise. What is the maximum value attained by the impulse response of two cascaded blocks of G?",
+  "options": [
+   "2/3",
+   "3/4",
+   "4/5",
+   "1"
+  ],
+  "answer": 3,
+  "solution": "Cascade impulse response is convolution of rectangle with itself: triangular peak value 1 at t=1.",
+  "question_hi": "तंत्र G की आवेग प्रतिक्रिया g(t) = 1 है 0 ≤ t ≤ 1 के लिए और अन्यथा 0 है। G के दो कैस्केड खंडों की आवेग प्रतिक्रिया द्वारा प्राप्त अधिकतम मान क्या है?",
+  "options_hi": [
+   "2/3",
+   "3/4",
+   "4/5",
+   "1"
+  ],
+  "solution_hi": "कैस्केड आवेग प्रतिक्रिया आयत का स्वयं से संवलन है: t=1 पर त्रिकोणीय शिखर मान 1।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2015,
+  "source": "GATE EE 2015 Session 1 GA Q.10 paper+official key https://www.iaeacademy.in/files/papers/gate-2015-ee-question-papers.pdf",
+  "subject": "General Aptitude",
+  "topic": "Data Interpretation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The number of students in a class who have answered correctly, wrongly, or not attempted each question in an exam, are listed: Q1 Marks2 Correct21 Wrong17 NotAttempted6; Q2 Marks3 Correct15 Wrong27 NotAttempted2; Q3 Marks1 Correct11 Wrong29 NotAttempted4; Q4 Marks2 Correct23 Wrong18 NotAttempted3; Q5 Marks5 Correct31 Wrong12 NotAttempted1. The marks for each question are also listed. There is no negative or partial marking. What is the average of the marks obtained by the class in the examination?",
+  "options": [
+   "2.290",
+   "2.970",
+   "6.795",
+   "8.795"
+  ],
+  "answer": 2,
+  "solution": "Total marks = 2x21+3x15+1x11+2x23+5x31 = 299. Students = 44. Average = 299/44 = 6.795.",
+  "question_hi": "कक्षा में परीक्षा के प्रत्येक प्रश्न का सही, गलत उत्तर देने या प्रयास न करने वाले छात्रों की संख्या सूचीबद्ध है: Q1 अंक2 सही21 गलत17 प्रयास नहीं6; Q2 अंक3 सही15 गलत27 प्रयास नहीं2; Q3 अंक1 सही11 गलत29 प्रयास नहीं4; Q4 अंक2 सही23 गलत18 प्रयास नहीं3; Q5 अंक5 सही31 गलत12 प्रयास नहीं1। प्रत्येक प्रश्न के अंक भी सूचीबद्ध हैं। ऋणात्मक या आंशिक अंकन नहीं है। परीक्षा में कक्षा द्वारा प्राप्त अंकों का औसत क्या है?",
+  "options_hi": [
+   "2.290",
+   "2.970",
+   "6.795",
+   "8.795"
+  ],
+  "solution_hi": "कुल अंक = 2×21+3×15+1×11+2×23+5×31 = 299। छात्र = 44। औसत = 299/44 = 6.795।"
+ }
+]

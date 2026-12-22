@@ -1,0 +1,262 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2003,
+  "source": "GATE EC 2003 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2003/; key independently verified by solving (unofficial archive)",
+  "subject": "Electric Circuits",
+  "topic": "Resistor networks",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Twelve 1 ohm resistors are used as edges to form a cube. The resistance between two diagonally opposite corners of the cube is:",
+  "options": [
+   "5/6 ohm",
+   "1/6 ohm",
+   "6/5 ohm",
+   "3/2 ohm"
+  ],
+  "answer": 0,
+  "solution": "By symmetry the three resistors at each corner carry equal currents. The equivalent resistance between opposite corners of a cube of edge resistance R is 5R/6, here 5/6 ohm.",
+  "question_hi": "बारह 1 ohm प्रतिरोधकों का उपयोग घन के किनारों के रूप में किया गया है। घन के दो विकर्णतः विपरीत कोनों के बीच प्रतिरोध है:",
+  "options_hi": [
+   "5/6 ohm",
+   "1/6 ohm",
+   "6/5 ohm",
+   "3/2 ohm"
+  ],
+  "solution_hi": "सममिति से प्रत्येक कोने के तीन प्रतिरोधकों में समान धाराएँ बहती हैं। किनारा प्रतिरोध R वाले घन के विपरीत कोनों के बीच तुल्य प्रतिरोध 5R/6 होता है, यहाँ 5/6 ohm है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2003,
+  "source": "GATE EC 2003 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2003/; key independently verified by solving (unofficial archive)",
+  "subject": "Electric Circuits",
+  "topic": "Sinusoidal steady state",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An input voltage v(t) = 10*sqrt(2)*cos(t + 10 degrees) + 10*sqrt(5)*cos(2t + 10 degrees) V is applied to a series combination of resistance R = 1 ohm and inductance L = 1 H. The resulting steady-state current i(t) in ampere is:",
+  "options": [
+   "10cos(t + 55 degrees) + 10cos(2t + 10 degrees + tan^-1 2)",
+   "10cos(t + 55 degrees) + 10*sqrt(3/2)*cos(2t + 55 degrees)",
+   "10cos(t - 35 degrees) + 10cos(2t + 10 degrees - tan^-1 2)",
+   "10cos(t - 35 degrees) + sqrt(3/2)*cos(2t - 35 degrees)"
+  ],
+  "answer": 2,
+  "solution": "At w = 1, Z = 1 + j, |Z| = sqrt(2), angle 45 degrees, giving 10cos(t + 10 - 45) = 10cos(t - 35 degrees). At w = 2, Z = 1 + j2, |Z| = sqrt(5), angle tan^-1 2, giving 10cos(2t + 10 degrees - tan^-1 2).",
+  "question_hi": "निवेश वोल्टेज v(t) = 10*sqrt(2)*cos(t + 10 डिग्री) + 10*sqrt(5)*cos(2t + 10 डिग्री) V प्रतिरोध R = 1 ohm और प्रेरकत्व L = 1 H के श्रेणी संयोजन पर लगाया गया है। परिणामी स्थायी-अवस्था धारा i(t) ऐम्पियर में है:",
+  "options_hi": [
+   "10cos(t + 55 डिग्री) + 10cos(2t + 10 डिग्री + tan^-1 2)",
+   "10cos(t + 55 डिग्री) + 10*sqrt(3/2)*cos(2t + 55 डिग्री)",
+   "10cos(t - 35 डिग्री) + 10cos(2t + 10 डिग्री - tan^-1 2)",
+   "10cos(t - 35 डिग्री) + sqrt(3/2)*cos(2t - 35 डिग्री)"
+  ],
+  "solution_hi": "w = 1 पर Z = 1 + j, |Z| = sqrt(2), कोण 45 डिग्री है, जिससे 10cos(t + 10 - 45) = 10cos(t - 35 डिग्री) मिलता है। w = 2 पर Z = 1 + j2, |Z| = sqrt(5), कोण tan^-1 2 है, जिससे 10cos(2t + 10 डिग्री - tan^-1 2) मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2003,
+  "source": "GATE EC 2003 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2003/; key independently verified by solving (unofficial archive)",
+  "subject": "Signals and Systems",
+  "topic": "Fourier series",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The Fourier series expansion of a real periodic signal with fundamental frequency f0 is gp(t) = sum over n of cn*e^(j2*pi*n*f0*t). It is given that c3 = 3 + j5. Then c(-3) is:",
+  "options": [
+   "5 + j3",
+   "-3 - j5",
+   "-5 + j3",
+   "3 - j5"
+  ],
+  "answer": 3,
+  "solution": "For a real signal the Fourier coefficients satisfy c(-n) = conjugate of cn. Hence c(-3) = conjugate of (3 + j5) = 3 - j5.",
+  "question_hi": "मूल आवृत्ति f0 वाले वास्तविक आवर्ती संकेत का फूरियर श्रेणी विस्तार gp(t) = n पर cn*e^(j2*pi*n*f0*t) का योग है। दिया गया है कि c3 = 3 + j5 है। तब c(-3) है:",
+  "options_hi": [
+   "5 + j3",
+   "-3 - j5",
+   "-5 + j3",
+   "3 - j5"
+  ],
+  "solution_hi": "वास्तविक संकेत के लिए फूरियर गुणांक c(-n) = cn का संयुग्मी संतुष्ट करते हैं। अतः c(-3) = (3 + j5) का संयुग्मी = 3 - j5 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2003,
+  "source": "GATE EC 2003 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2003/; key independently verified by solving (unofficial archive)",
+  "subject": "Electronic Devices",
+  "topic": "Carrier diffusion",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The electron concentration in a sample of uniformly doped n-type silicon at 300 K varies linearly from 10^17/cm^3 at x = 0 to 6 x 10^16/cm^3 at x = 2 micrometre. Electrons are supplied to keep this concentration gradient constant with time. If the electronic charge is 1.6 x 10^-19 coulomb and the diffusion constant Dn = 35 cm^2/s, the current density in the silicon, if no electric field is present, is:",
+  "options": [
+   "zero",
+   "-112 A/cm^2",
+   "+1120 A/cm^2",
+   "-1120 A/cm^2"
+  ],
+  "answer": 3,
+  "solution": "dn/dx = (6e16 - 1e17)/(2e-4 cm) = -2 x 10^20/cm^4. Diffusion current density Jn = q*Dn*dn/dx = 1.6e-19 x 35 x (-2e20) = -1120 A/cm^2.",
+  "question_hi": "300 K पर एकसमान डोपित n-प्रकार सिलिकॉन के नमूने में इलेक्ट्रॉन सांद्रता x = 0 पर 10^17/cm^3 से x = 2 माइक्रोमीटर पर 6 x 10^16/cm^3 तक रैखिक रूप से बदलती है। इस सांद्रता प्रवणता को समय के साथ स्थिर रखने के लिए इलेक्ट्रॉन दिए जाते हैं। यदि इलेक्ट्रॉन आवेश 1.6 x 10^-19 कूलॉम और विसरण नियतांक Dn = 35 cm^2/s है, तो विद्युत क्षेत्र न होने पर सिलिकॉन में धारा घनत्व है:",
+  "options_hi": [
+   "शून्य",
+   "-112 A/cm^2",
+   "+1120 A/cm^2",
+   "-1120 A/cm^2"
+  ],
+  "solution_hi": "dn/dx = (6e16 - 1e17)/(2e-4 cm) = -2 x 10^20/cm^4 है। विसरण धारा घनत्व Jn = q*Dn*dn/dx = 1.6e-19 x 35 x (-2e20) = -1120 A/cm^2 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2003,
+  "source": "GATE EC 2003 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2003/; key independently verified by solving (unofficial archive)",
+  "subject": "Electronic Devices",
+  "topic": "Minority carrier concentration",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The intrinsic carrier concentration of a silicon sample at 300 K is 1.5 x 10^16/m^3. If after doping, the number of majority carriers is 5 x 10^20/m^3, the minority carrier density is:",
+  "options": [
+   "4.50 x 10^11/m^3",
+   "3.333 x 10^4/m^3",
+   "5.00 x 10^20/m^3",
+   "3.00 x 10^-5/m^3"
+  ],
+  "answer": 0,
+  "solution": "Mass action law: minority density = ni^2/majority density = (1.5e16)^2/(5e20) = 4.50 x 10^11/m^3.",
+  "question_hi": "300 K पर सिलिकॉन नमूने की नैज वाहक सांद्रता 1.5 x 10^16/m^3 है। यदि डोपिंग के बाद बहुसंख्यक वाहकों की संख्या 5 x 10^20/m^3 है, तो अल्पसंख्यक वाहक घनत्व है:",
+  "options_hi": [
+   "4.50 x 10^11/m^3",
+   "3.333 x 10^4/m^3",
+   "5.00 x 10^20/m^3",
+   "3.00 x 10^-5/m^3"
+  ],
+  "solution_hi": "द्रव्यमान क्रिया नियम से अल्पसंख्यक घनत्व = ni^2/बहुसंख्यक घनत्व = (1.5e16)^2/(5e20) = 4.50 x 10^11/m^3 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2003,
+  "source": "GATE EC 2003 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2003/; key independently verified by solving (unofficial archive)",
+  "subject": "Electronic Devices",
+  "topic": "LED bandgap",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A particular green LED emits light of wavelength 5490 angstrom. The energy bandgap of the semiconductor material used there is (Planck's constant = 6.626 x 10^-34 J-s):",
+  "options": [
+   "2.26 eV",
+   "1.98 eV",
+   "1.17 eV",
+   "0.74 eV"
+  ],
+  "answer": 0,
+  "solution": "Eg = hc/lambda = 1240 eV-nm/549 nm = 2.26 eV.",
+  "question_hi": "एक विशेष हरी LED 5490 angstrom तरंगदैर्घ्य का प्रकाश उत्सर्जित करती है। वहाँ प्रयुक्त अर्धचालक पदार्थ का ऊर्जा बैंडगैप है (प्लांक नियतांक = 6.626 x 10^-34 J-s):",
+  "options_hi": [
+   "2.26 eV",
+   "1.98 eV",
+   "1.17 eV",
+   "0.74 eV"
+  ],
+  "solution_hi": "Eg = hc/lambda = 1240 eV-nm/549 nm = 2.26 eV है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2003,
+  "source": "GATE EC 2003 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2003/; key independently verified by solving (unofficial archive)",
+  "subject": "Digital Circuits",
+  "topic": "Data converters",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The minimum number of comparators required to build an 8-bit flash ADC is:",
+  "options": [
+   "8",
+   "63",
+   "255",
+   "256"
+  ],
+  "answer": 2,
+  "solution": "An n-bit flash ADC needs 2^n - 1 comparators. For n = 8 this is 256 - 1 = 255.",
+  "question_hi": "8-बिट फ्लैश ADC बनाने के लिए आवश्यक तुलनित्रों की न्यूनतम संख्या है:",
+  "options_hi": [
+   "8",
+   "63",
+   "255",
+   "256"
+  ],
+  "solution_hi": "n-बिट फ्लैश ADC को 2^n - 1 तुलनित्र चाहिए। n = 8 के लिए यह 256 - 1 = 255 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2003,
+  "source": "GATE EC 2003 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2003/; key independently verified by solving (unofficial archive)",
+  "subject": "Communications",
+  "topic": "Superheterodyne receiver",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A superheterodyne receiver is to operate in the frequency range 550 kHz - 1650 kHz, with the intermediate frequency of 450 kHz. Let R = Cmax/Cmin denote the required capacitance ratio of the local oscillator and I denote the image frequency (in kHz) of the incoming signal. If the receiver is tuned to 700 kHz, then:",
+  "options": [
+   "R = 4.41, I = 1600",
+   "R = 2.10, I = 1150",
+   "R = 3.0, I = 1600",
+   "R = 9.0, I = 1150"
+  ],
+  "answer": 0,
+  "solution": "Local oscillator range is 550 + 450 = 1000 kHz to 1650 + 450 = 2100 kHz, so R = (2100/1000)^2 = 4.41. Image frequency = 700 + 2 x 450 = 1600 kHz.",
+  "question_hi": "एक सुपरहेटेरोडाइन रिसीवर 550 kHz - 1650 kHz आवृत्ति परिसर में, 450 kHz मध्यवर्ती आवृत्ति के साथ कार्य करेगा। R = Cmax/Cmin स्थानीय दोलक का आवश्यक धारिता अनुपात और I आगत संकेत की प्रतिबिंब आवृत्ति (kHz में) दर्शाता है। यदि रिसीवर 700 kHz पर ट्यून किया गया है, तो:",
+  "options_hi": [
+   "R = 4.41, I = 1600",
+   "R = 2.10, I = 1150",
+   "R = 3.0, I = 1600",
+   "R = 9.0, I = 1150"
+  ],
+  "solution_hi": "स्थानीय दोलक परिसर 550 + 450 = 1000 kHz से 1650 + 450 = 2100 kHz है, इसलिए R = (2100/1000)^2 = 4.41 है। प्रतिबिंब आवृत्ति = 700 + 2 x 450 = 1600 kHz है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2003,
+  "source": "GATE EC 2003 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2003/; key independently verified by solving (unofficial archive)",
+  "subject": "Electromagnetics",
+  "topic": "Boundary conditions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Medium 1 has permittivity epsilon1 = 1.5*epsilon0 farad/m and occupies the region to the left of the x = 0 plane. Medium 2 has permittivity epsilon2 = 2.5*epsilon0 farad/m and occupies the region to the right of the x = 0 plane. If E1 in medium 1 is (2ux - 3uy + 1uz) volt/m, then E2 in medium 2 is:",
+  "options": [
+   "(2.0ux - 7.5uy + 2.5uz) volt/m",
+   "(2.0ux - 2.0uy + 0.6uz) volt/m",
+   "(1.2ux - 3.0uy + 1.0uz) volt/m",
+   "(1.2ux - 2.0uy + 0.6uz) volt/m"
+  ],
+  "answer": 2,
+  "solution": "Tangential E is continuous, so Ey and Ez stay -3 and 1. Normal D is continuous: epsilon1*2 = epsilon2*E2x, giving E2x = 1.5 x 2/2.5 = 1.2. Hence E2 = (1.2ux - 3.0uy + 1.0uz) volt/m.",
+  "question_hi": "माध्यम 1 की विद्युतशीलता epsilon1 = 1.5*epsilon0 farad/m है और वह x = 0 तल के बाईं ओर का क्षेत्र घेरता है। माध्यम 2 की विद्युतशीलता epsilon2 = 2.5*epsilon0 farad/m है और वह x = 0 तल के दाईं ओर का क्षेत्र घेरता है। यदि माध्यम 1 में E1 = (2ux - 3uy + 1uz) volt/m है, तो माध्यम 2 में E2 है:",
+  "options_hi": [
+   "(2.0ux - 7.5uy + 2.5uz) volt/m",
+   "(2.0ux - 2.0uy + 0.6uz) volt/m",
+   "(1.2ux - 3.0uy + 1.0uz) volt/m",
+   "(1.2ux - 2.0uy + 0.6uz) volt/m"
+  ],
+  "solution_hi": "स्पर्शरेखीय E सतत रहता है, इसलिए Ey और Ez -3 और 1 रहते हैं। अभिलंब D सतत रहता है: epsilon1*2 = epsilon2*E2x, जिससे E2x = 1.5 x 2/2.5 = 1.2 मिलता है। अतः E2 = (1.2ux - 3.0uy + 1.0uz) volt/m है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2003,
+  "source": "GATE EC 2003 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2003/; key independently verified by solving (unofficial archive)",
+  "subject": "Electromagnetics",
+  "topic": "Waveguides",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A rectangular metal waveguide filled with a dielectric material of relative permittivity epsilon_r = 4 has inside dimensions 3.0 cm x 1.2 cm. The cut-off frequency for the dominant mode is:",
+  "options": [
+   "2.5 GHz",
+   "5.0 GHz",
+   "10.0 GHz",
+   "12.5 GHz"
+  ],
+  "answer": 0,
+  "solution": "Dominant TE10 mode cut-off is c/(2a*sqrt(epsilon_r)) with a = 3.0 cm: 3e8/(2 x 0.03 x 2) = 2.5 GHz.",
+  "question_hi": "सापेक्ष विद्युतशीलता epsilon_r = 4 वाले परावैद्युत पदार्थ से भरे आयताकार धातु तरंगपथक के आंतरिक आयाम 3.0 cm x 1.2 cm हैं। प्रभावी मोड की कट-ऑफ आवृत्ति है:",
+  "options_hi": [
+   "2.5 GHz",
+   "5.0 GHz",
+   "10.0 GHz",
+   "12.5 GHz"
+  ],
+  "solution_hi": "प्रभावी TE10 मोड की कट-ऑफ c/(2a*sqrt(epsilon_r)) होती है, जहाँ a = 3.0 cm है: 3e8/(2 x 0.03 x 2) = 2.5 GHz।"
+ }
+]

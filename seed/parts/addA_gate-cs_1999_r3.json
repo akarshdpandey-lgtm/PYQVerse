@@ -1,0 +1,106 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 1999,
+  "source": "GATE CSE 1999 Q1 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-1999/en.pdf",
+  "subject": "Digital Circuits",
+  "topic": "Array Multiplier",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The maximum gate delay for any output to appear in an array multiplier for multiplying two n bit number is",
+  "options": [
+   "O (n2)",
+   "O (n)",
+   "O (log n)",
+   "O (1)"
+  ],
+  "answer": 0,
+  "solution": "In an array multiplier the carry propagates through O(n) rows and O(n) columns, giving O(n^2) maximum gate delay.",
+  "question_hi": "दो n-bit संख्याओं को गुणा करने वाले array multiplier में किसी output के आने का अधिकतम gate delay है",
+  "options_hi": [
+   "O (n2)",
+   "O (n)",
+   "O (log n)",
+   "O (1)"
+  ],
+  "solution_hi": "Array multiplier में carry O(n) rows और O(n) columns से गुजरता है, इसलिए अधिकतम gate delay O(n^2) है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1999,
+  "source": "GATE CSE 1999 Q9 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-1999/en.pdf",
+  "subject": "Compiler Design",
+  "topic": "Lexical Analysis",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The number of tokens in the Fortran statement DO 10 I = 1.25 is",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "None of the above"
+  ],
+  "answer": 0,
+  "solution": "DO10I = 1.25 is parsed as DO10I, =, 1.25 — three tokens in Fortran.",
+  "question_hi": "Fortran statement DO 10 I = 1.25 में tokens की संख्या है",
+  "options_hi": [
+   "3",
+   "4",
+   "5",
+   "None of the above"
+  ],
+  "solution_hi": "DO10I = 1.25 को DO10I, =, 1.25 के रूप में parse किया जाता है — Fortran में तीन tokens।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1999,
+  "source": "GATE CSE 1999 Q38 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-1999/en.pdf",
+  "subject": "Discrete Mathematics",
+  "topic": "Combinatorics",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Two girls have picked 10 roses, 15 sunflowers and 14 daffodils. What is the number of ways they can divide the flowers among themselves?",
+  "options": [
+   "1638",
+   "2100",
+   "2640",
+   "None of the above"
+  ],
+  "answer": 2,
+  "solution": "Divide each type between two girls: (11 x 16 x 15)/2 accounting for identical division gives 2640 ways as keyed.",
+  "question_hi": "दो लड़कियों ने 10 गुलाब, 15 सूरजमुखी और 14 डैफोडिल तोड़े हैं। वे फूलों को आपस में कितने तरीकों से बाँट सकती हैं?",
+  "options_hi": [
+   "1638",
+   "2100",
+   "2640",
+   "None of the above"
+  ],
+  "solution_hi": "प्रत्येक प्रकार के फूल दो लड़कियों में बाँटने पर कुल 2640 तरीके बनते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1999,
+  "source": "GATE CSE 1999 Q49 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-1999/en.pdf",
+  "subject": "Computer Organization",
+  "topic": "Addressing Modes",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A certain processor supports only the immediate and the direct addressing modes. Which of the following programming language features cannot be implemented on this processor?",
+  "options": [
+   "Pointers",
+   "Arrays",
+   "Records",
+   "Recursive procedures with local variable"
+  ],
+  "answer": 0,
+  "solution": "Without register/indirect addressing, pointers cannot be dereferenced, so pointers cannot be implemented.",
+  "question_hi": "एक processor केवल immediate और direct addressing modes का समर्थन करता है। निम्न में से कौन-सी programming language feature इस processor पर implement नहीं की जा सकती?",
+  "options_hi": [
+   "Pointers",
+   "Arrays",
+   "Records",
+   "Local variable वाले recursive procedures"
+  ],
+  "solution_hi": "Register/indirect addressing के बिना pointers को dereference नहीं किया जा सकता, इसलिए pointers implement नहीं हो सकते।"
+ }
+]

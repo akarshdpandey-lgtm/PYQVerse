@@ -1,0 +1,574 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 Q6 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Control Systems",
+  "topic": "Transfer Function Zero Frequency",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A system with zero initial conditions has closed loop transfer function T(s)=(s^2+4)/[(s+1)(s+4)]. System output is zero at frequency",
+  "options": [
+   "0.5 rad/sec",
+   "1 rad/sec",
+   "2 rad/sec",
+   "4 rad/sec"
+  ],
+  "answer": 2,
+  "solution": "Numerator s^2+4=0 at s=j2, so output vanishes at 2 rad/sec.",
+  "question_hi": "शून्य प्रारंभिक दशाओं वाले तंत्र का बंद-पाश स्थानांतरण फलन T(s)=(s^2+4)/[(s+1)(s+4)] है। तंत्र आउटपुट शून्य होता है आवृत्ति पर",
+  "options_hi": [
+   "0.5 rad/sec",
+   "1 rad/sec",
+   "2 rad/sec",
+   "4 rad/sec"
+  ],
+  "solution_hi": "अंश s^2+4=0, s=j2 पर, अतः आउटपुट 2 rad/sec पर लुप्त होता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 Q8 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Control Systems",
+  "topic": "Gain Margin",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Gain margin of a unity feedback control system with open loop transfer function G(s)=(s+1)/s^2 is",
+  "options": [
+   "0",
+   "1/2",
+   "2",
+   "infinity"
+  ],
+  "answer": 3,
+  "solution": "Phase=-180+atan(w) never reaches -180 degrees for finite w, so gain margin is infinite.",
+  "question_hi": "खुला-पाश स्थानांतरण फलन G(s)=(s+1)/s^2 वाले एकक पुनर्भरण नियंत्रण तंत्र का लाभ मार्जिन है",
+  "options_hi": [
+   "0",
+   "1/2",
+   "2",
+   "अनंत"
+  ],
+  "solution_hi": "कला=-180+atan(w) परिमित w पर कभी -180 डिग्री नहीं पहुँचती, अतः लाभ मार्जिन अनंत है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 Q11 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Engineering Mathematics",
+  "topic": "Improper Integral",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If S = integral from 1 to infinity of x^-3 dx, then S has value",
+  "options": [
+   "-1/3",
+   "1/4",
+   "1/2",
+   "1"
+  ],
+  "answer": 2,
+  "solution": "Integral=[-1/(2x^2)] from 1 to infinity=1/2.",
+  "question_hi": "यदि S = 1 से अनंत तक x^-3 dx का समाकल है, तो S का मान है",
+  "options_hi": [
+   "-1/3",
+   "1/4",
+   "1/2",
+   "1"
+  ],
+  "solution_hi": "समाकल=[-1/(2x^2)] 1 से अनंत तक=1/2।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 Q18 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Systems",
+  "topic": "Transmission Capacity Voltage",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "An 800 kV transmission line has maximum power transfer capacity P. If it is operated at 400 kV with series reactance unchanged, new maximum power transfer capacity is approximately",
+  "options": [
+   "P",
+   "2P",
+   "P/2",
+   "P/4"
+  ],
+  "answer": 3,
+  "solution": "Pmax proportional to V^2/X; halving voltage quarters capacity to P/4.",
+  "question_hi": "800 kV पारेषण लाइन की अधिकतम शक्ति स्थानांतरण क्षमता P है। श्रेणी प्रतिघात अपरिवर्तित रखकर 400 kV पर चलाने पर नई अधिकतम क्षमता लगभग है",
+  "options_hi": [
+   "P",
+   "2P",
+   "P/2",
+   "P/4"
+  ],
+  "solution_hi": "Pmax, V^2/X के समानुपाती है; वोल्टेज आधा करने से क्षमता P/4 रह जाती है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 Q20 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Systems",
+  "topic": "HVDC Transmission Use",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "High Voltage DC (HVDC) transmission is mainly used for",
+  "options": [
+   "bulk power transmission over very long distances",
+   "inter-connecting two systems with same nominal frequency",
+   "eliminating reactive power requirement in operation",
+   "minimizing harmonics at converter stations"
+  ],
+  "answer": 0,
+  "solution": "HVDC is economical mainly for bulk power transfer over very long distances (and asynchronous links).",
+  "question_hi": "उच्च वोल्टेज DC (HVDC) पारेषण मुख्यतः प्रयुक्त होता है",
+  "options_hi": [
+   "बहुत लंबी दूरी पर थोक शक्ति पारेषण हेतु",
+   "समान नाममात्र आवृत्ति के दो तंत्रों को जोड़ने हेतु",
+   "संचालन में प्रतिक्रियाशील शक्ति आवश्यकता समाप्त करने हेतु",
+   "परिवर्तक स्टेशनों पर हार्मोनिक न्यूनतम करने हेतु"
+  ],
+  "solution_hi": "HVDC मुख्यतः बहुत लंबी दूरी पर थोक शक्ति स्थानांतरण (और अतुल्यकालिक लिंक) हेतु किफायती है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 Q27 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Digital Circuits",
+  "topic": "DAC Resolution Bits",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A digital-to-analog converter with full-scale output voltage of 3.5 V has resolution close to 14 mV. Its bit size is",
+  "options": [
+   "4",
+   "8",
+   "16",
+   "32"
+  ],
+  "answer": 1,
+  "solution": "Levels=3.5/0.014=250, close to 256=2^8, so 8 bits.",
+  "question_hi": "3.5 V पूर्ण-पैमाना आउटपुट वोल्टेज वाले डिजिटल-से-एनालॉग परिवर्तक का विभेदन लगभग 14 mV है। इसकी बिट आकार है",
+  "options_hi": [
+   "4",
+   "8",
+   "16",
+   "32"
+  ],
+  "solution_hi": "स्तर=3.5/0.014=250, 256=2^8 के निकट, अतः 8 बिट।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 Q41 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Engineering Mathematics",
+  "topic": "Eigenvector",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For matrix P=[[3,-2,2],[0,-2,1],[0,0,1]], one eigenvalue is -2. An eigenvector for it is",
+  "options": [
+   "[3,-2,1]^T",
+   "[-3,2,-1]^T",
+   "[1,-2,3]^T",
+   "[2,5,0]^T"
+  ],
+  "answer": 3,
+  "solution": "(P+2I)v=0 gives z=0 and 5x-2y=0, e.g. x=2, y=5, z=0.",
+  "question_hi": "मैट्रिक्स P=[[3,-2,2],[0,-2,1],[0,0,1]] हेतु एक आइगेन मान -2 है। उसके लिए आइगेन सदिश है",
+  "options_hi": [
+   "[3,-2,1]^T",
+   "[-3,2,-1]^T",
+   "[1,-2,3]^T",
+   "[2,5,0]^T"
+  ],
+  "solution_hi": "(P+2I)v=0 से z=0 और 5x-2y=0, जैसे x=2, y=5, z=0।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 Q42 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Engineering Mathematics",
+  "topic": "Matrix Inverse",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If R=[[1,0,-1],[2,1,-1],[2,3,2]], top row of R^-1 is",
+  "options": [
+   "[5, 6, 4]",
+   "[5, -3, 1]",
+   "[2, 0, -1]",
+   "[2, -1, 1/2]"
+  ],
+  "answer": 1,
+  "solution": "Cofactor calculation gives R^-1 first row [5,-3,1] (check R x that column set gives identity first row).",
+  "question_hi": "यदि R=[[1,0,-1],[2,1,-1],[2,3,2]] है, तो R^-1 की शीर्ष पंक्ति है",
+  "options_hi": [
+   "[5, 6, 4]",
+   "[5, -3, 1]",
+   "[2, 0, -1]",
+   "[2, -1, 1/2]"
+  ],
+  "solution_hi": "सहखंड गणना से R^-1 की पहली पंक्ति [5,-3,1] मिलती है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 Q43 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Engineering Mathematics",
+  "topic": "Conditional Probability Coin",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A fair coin is tossed three times in succession. If first toss produces a head, probability of getting exactly two heads in three tosses is",
+  "options": [
+   "1/8",
+   "1/2",
+   "3/8",
+   "3/4"
+  ],
+  "answer": 1,
+  "solution": "Need exactly one head in remaining two tosses: probability=2x(1/2)^2=1/2.",
+  "question_hi": "निष्पक्ष सिक्का क्रमशः तीन बार उछाला जाता है। यदि पहली उछाल में चित आए, तो तीन उछालों में ठीक दो चित पाने की प्रायिकता है",
+  "options_hi": [
+   "1/8",
+   "1/2",
+   "3/8",
+   "3/4"
+  ],
+  "solution_hi": "शेष दो उछालों में ठीक एक चित चाहिए: प्रायिकता=2x(1/2)^2=1/2।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 Q44 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Engineering Mathematics",
+  "topic": "Function Maximum",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "For function f(x)=x^2 e^-x, maximum occurs when x equals",
+  "options": [
+   "2",
+   "1",
+   "0",
+   "-1"
+  ],
+  "answer": 0,
+  "solution": "f'(x)=e^-x(2x-x^2)=0 gives x=2 (nonzero maximum).",
+  "question_hi": "फलन f(x)=x^2 e^-x हेतु अधिकतम तब होता है जब x बराबर है",
+  "options_hi": [
+   "2",
+   "1",
+   "0",
+   "-1"
+  ],
+  "solution_hi": "f'(x)=e^-x(2x-x^2)=0 से x=2 (अशून्य अधिकतम)।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 Q47 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Signals and Systems",
+  "topic": "Final Value Laplace",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Laplace transform of f(t) is F(s)=(5s^2+23s+6)/[s(s^2+2s+2)]. As t tends to infinity, f(t) approaches",
+  "options": [
+   "3",
+   "5",
+   "17/2",
+   "infinity"
+  ],
+  "answer": 0,
+  "solution": "Final value=lim s->0 sF(s)=6/2=3.",
+  "question_hi": "f(t) का लाप्लास रूपांतरण F(s)=(5s^2+23s+6)/[s(s^2+2s+2)] है। t अनंत की ओर जाने पर f(t) पहुँचता है",
+  "options_hi": [
+   "3",
+   "5",
+   "17/2",
+   "अनंत"
+  ],
+  "solution_hi": "अंतिम मान=lim s->0 sF(s)=6/2=3।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 Q51 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Electrical Machines",
+  "topic": "DC Shunt Motor Power Control",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 50 kW dc shunt motor is loaded to draw rated armature current at any given speed. When driven (i) at half rated speed by armature voltage control and (ii) at 1.5 times rated speed by field control, respective output powers are approximately",
+  "options": [
+   "25 kW in (i) and 75 kW in (ii)",
+   "25 kW in (i) and 50 kW in (ii)",
+   "50 kW in (i) and 75 kW in (ii)",
+   "50 kW in (i) and 50 kW in (ii)"
+  ],
+  "answer": 1,
+  "solution": "(i) Constant torque, half speed gives 25 kW. (ii) Field weakening to 1.5x speed cuts torque to 2/3 at rated current, power stays 50 kW.",
+  "question_hi": "50 kW dc शंट मोटर किसी भी गति पर निर्धारित आर्मेचर धारा लेने हेतु भारित है। (i) आर्मेचर वोल्टेज नियंत्रण से आधी निर्धारित गति और (ii) क्षेत्र नियंत्रण से 1.5 गुना निर्धारित गति पर संबंधित आउटपुट शक्तियाँ लगभग हैं",
+  "options_hi": [
+   "(i) में 25 kW और (ii) में 75 kW",
+   "(i) में 25 kW और (ii) में 50 kW",
+   "(i) में 50 kW और (ii) में 75 kW",
+   "(i) में 50 kW और (ii) में 50 kW"
+  ],
+  "solution_hi": "(i) स्थिर बलाघूर्ण, आधी गति से 25 kW। (ii) 1.5 गुना गति हेतु क्षेत्र दुर्बलीकरण निर्धारित धारा पर बलाघूर्ण 2/3 कर देता है, शक्ति 50 kW रहती है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 Q52 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Electrical Machines",
+  "topic": "DC Machine Relations Matching",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In dc machines, match: P Armature emf E, Q Developed torque T, R Developed power. Proportional to: 1 flux, speed and armature current; 2 flux and speed only; 3 flux and armature current only; 4 armature current and speed only; 5 armature current only.",
+  "options": [
+   "P-3, Q-3, R-1",
+   "P-2, Q-5, R-4",
+   "P-3, Q-5, R-4",
+   "P-2, Q-3, R-1"
+  ],
+  "answer": 3,
+  "solution": "E proportional to flux x speed (P-2); T proportional to flux x Ia (Q-3); developed power E Ia proportional to flux, speed and Ia (R-1).",
+  "question_hi": "dc मशीनों में मिलान करें: P आर्मेचर emf E, Q विकसित बलाघूर्ण T, R विकसित शक्ति। समानुपाती: 1 फ्लक्स, गति और आर्मेचर धारा; 2 केवल फ्लक्स और गति; 3 केवल फ्लक्स और आर्मेचर धारा; 4 केवल आर्मेचर धारा और गति; 5 केवल आर्मेचर धारा।",
+  "options_hi": [
+   "P-3, Q-3, R-1",
+   "P-2, Q-5, R-4",
+   "P-3, Q-5, R-4",
+   "P-2, Q-3, R-1"
+  ],
+  "solution_hi": "E, फ्लक्स x गति के समानुपाती (P-2); T, फ्लक्स x Ia के समानुपाती (Q-3); विकसित शक्ति E Ia, फ्लक्स, गति और Ia के समानुपाती (R-1)।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 Q55 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Electrical Machines",
+  "topic": "Induction Motor Starting Torque Ratio",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A three-phase cage induction motor is started direct-on-line at rated voltage. Starting current is 6 times full load current and full load slip is 4%. Ratio of starting developed torque to full load torque is approximately",
+  "options": [
+   "0.24",
+   "1.44",
+   "2.40",
+   "6.00"
+  ],
+  "answer": 1,
+  "solution": "Tst/Tfl=(Ist/Ifl)^2 x sfl=36x0.04=1.44.",
+  "question_hi": "त्रि-कला केज प्रेरण मोटर निर्धारित वोल्टेज पर सीधे चालू की जाती है। प्रारंभ धारा पूर्ण भार धारा की 6 गुना और पूर्ण भार सर्पण 4% है। प्रारंभ विकसित बलाघूर्ण और पूर्ण भार बलाघूर्ण का अनुपात लगभग है",
+  "options_hi": [
+   "0.24",
+   "1.44",
+   "2.40",
+   "6.00"
+  ],
+  "solution_hi": "Tst/Tfl=(Ist/Ifl)^2 x sfl=36x0.04=1.44।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 Q57 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Electrical Machines",
+  "topic": "VF Control Assertion Reason",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Assertion: Under V/f control of induction motor, maximum developed torque remains constant over wide speed range in sub-synchronous region. Reason: Magnetic flux is maintained almost constant at rated value by keeping V/f constant.",
+  "options": [
+   "Both assertion and reason are true and reason correctly explains assertion",
+   "Both are true but reason does not correctly explain assertion",
+   "Both assertion and reason are false",
+   "Assertion is true but reason is false"
+  ],
+  "answer": 0,
+  "solution": "Constant V/f keeps flux near rated, and maximum torque proportional to flux squared stays nearly constant.",
+  "question_hi": "कथन: प्रेरण मोटर के V/f नियंत्रण में, उप-तुल्यकालिक क्षेत्र में विस्तृत गति परास में अधिकतम विकसित बलाघूर्ण स्थिर रहता है। कारण: V/f स्थिर रखकर चुंबकीय फ्लक्स लगभग निर्धारित मान पर स्थिर रखा जाता है।",
+  "options_hi": [
+   "कथन और कारण दोनों सत्य हैं और कारण कथन की सही व्याख्या है",
+   "दोनों सत्य हैं पर कारण कथन की सही व्याख्या नहीं है",
+   "कथन और कारण दोनों असत्य हैं",
+   "कथन सत्य है पर कारण असत्य है"
+  ],
+  "solution_hi": "स्थिर V/f फ्लक्स को निर्धारित के निकट रखता है, और फ्लक्स वर्ग के समानुपाती अधिकतम बलाघूर्ण लगभग स्थिर रहता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 Q64 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Measurements",
+  "topic": "Lissajous Figure Eight",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Simultaneous signals x(t) and y(t) on horizontal and vertical plates of an oscilloscope produce a vertical figure-of-8 display. If x(t)=P sin(4t+30 degrees), then y(t) equals (Q constant)",
+  "options": [
+   "Q sin(4t-30 degrees)",
+   "Q sin(2t+15 degrees)",
+   "Q sin(8t+60 degrees)",
+   "Q sin(4t+30 degrees)"
+  ],
+  "answer": 2,
+  "solution": "Vertical figure-of-8 means vertical frequency is twice horizontal: y frequency=8 rad/s, phase twice 30 degrees.",
+  "question_hi": "दोलनदर्शी की क्षैतिज और ऊर्ध्वाधर प्लेटों पर एक साथ x(t) और y(t) ऊर्ध्वाधर आकृति-8 प्रदर्शन देते हैं। यदि x(t)=P sin(4t+30 डिग्री) है, तो y(t) बराबर है (Q स्थिरांक)",
+  "options_hi": [
+   "Q sin(4t-30 डिग्री)",
+   "Q sin(2t+15 डिग्री)",
+   "Q sin(8t+60 डिग्री)",
+   "Q sin(4t+30 डिग्री)"
+  ],
+  "solution_hi": "ऊर्ध्वाधर आकृति-8 का अर्थ है ऊर्ध्वाधर आवृत्ति क्षैतिज की दोगुनी: y आवृत्ति=8 rad/s, कला 30 डिग्री की दोगुनी।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 Q65 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Measurements",
+  "topic": "Ammeter Shunt Extension",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A dc ammeter has resistance 0.1 ohm and current range 0-100 A. To extend range to 0-500 A, required shunt resistance is",
+  "options": [
+   "0.010 ohm",
+   "0.011 ohm",
+   "0.025 ohm",
+   "1.0 ohm"
+  ],
+  "answer": 2,
+  "solution": "Shunt carries 400 A at meter voltage 100x0.1=10 V, so Rsh=10/400=0.025 ohm.",
+  "question_hi": "dc एमीटर का प्रतिरोध 0.1 ohm और धारा परास 0-100 A है। परास 0-500 A तक बढ़ाने हेतु आवश्यक शंट प्रतिरोध है",
+  "options_hi": [
+   "0.010 ohm",
+   "0.011 ohm",
+   "0.025 ohm",
+   "1.0 ohm"
+  ],
+  "solution_hi": "शंट मीटर वोल्टेज 100x0.1=10 V पर 400 A लेता है, अतः Rsh=10/400=0.025 ohm।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 Q70 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Analog Circuits",
+  "topic": "Inverting Amplifier Input Resistance",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An inverting amplifier using ideal op-amp must have input resistance seen by source as large as possible, voltage gain between -10 and -25, and feedback resistor RF upper limit 1 Mohm. Value of input resistor R1 should be",
+  "options": [
+   "Infinity",
+   "1 Mohm",
+   "100 kohm",
+   "40 kohm"
+  ],
+  "answer": 2,
+  "solution": "Gain=-RF/R1; with RF=1 Mohm max and gain magnitude at least 10, largest R1=1M/10=100 kohm.",
+  "question_hi": "आदर्श op-amp वाला प्रतिलोमक प्रवर्धक: स्रोत द्वारा देखा इनपुट प्रतिरोध यथासंभव बड़ा, वोल्टेज लाभ -10 से -25 के बीच, और पुनर्भरण प्रतिरोध RF की ऊपरी सीमा 1 Mohm है। इनपुट प्रतिरोध R1 का मान होना चाहिए",
+  "options_hi": [
+   "अनंत",
+   "1 Mohm",
+   "100 kohm",
+   "40 kohm"
+  ],
+  "solution_hi": "लाभ=-RF/R1; RF=1 Mohm अधिकतम और लाभ परिमाण कम से कम 10 पर सबसे बड़ा R1=1M/10=100 kohm।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 Q80 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Electronics",
+  "topic": "Phase Controlled Converter Peak Output",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A single thyristor phase-controlled converter with resistive load is fired at angle alpha in every positive half cycle of 230 V rms input. Peak instantaneous output voltage equals 230 V. Firing angle alpha is close to",
+  "options": [
+   "45 degrees",
+   "135 degrees",
+   "90 degrees",
+   "83.6 degrees"
+  ],
+  "answer": 1,
+  "solution": "Input peak=325 V; output peak 230 V means sin(alpha)=230/325 with alpha beyond 90 degrees (else peak would be 325 V), so alpha=135 degrees.",
+  "question_hi": "प्रतिरोधी भार वाला एकल थायरिस्टर कला-नियंत्रित परिवर्तक 230 V rms इनपुट के प्रत्येक धनात्मक अर्धचक्र में कोण alpha पर फायर होता है। शिखर तात्क्षणिक आउटपुट वोल्टेज 230 V है। फायरिंग कोण alpha लगभग है",
+  "options_hi": [
+   "45 डिग्री",
+   "135 डिग्री",
+   "90 डिग्री",
+   "83.6 डिग्री"
+  ],
+  "solution_hi": "इनपुट शिखर=325 V; आउटपुट शिखर 230 V का अर्थ sin(alpha)=230/325 और alpha 90 डिग्री से आगे (अन्यथा शिखर 325 V होता), अतः alpha=135 डिग्री।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 Q63 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Systems",
+  "topic": "Steady State Stability Limit",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A generator with constant 1.0 p.u. terminal voltage supplies an infinite bus of 1.0 p.u. through a step-up transformer of 0.12 p.u. reactance and a double-circuit line. Steady state stability power limit is 6.25 p.u. If one circuit is tripped, resulting steady state stability power limit is",
+  "options": [
+   "12.5 p.u.",
+   "3.125 p.u.",
+   "10.0 p.u.",
+   "5.0 p.u."
+  ],
+  "answer": 3,
+  "solution": "Total reactance=1/6.25=0.16; line parallel part=0.04 so each circuit 0.08. One tripped: total=0.12+0.08=0.20, limit=1/0.20=5.0 p.u.",
+  "question_hi": "स्थिर 1.0 p.u. टर्मिनल वोल्टेज वाला जनित्र 0.12 p.u. प्रतिघात के स्टेप-अप ट्रांसफॉर्मर और द्वि-परिपथ लाइन से 1.0 p.u. अनंत बस को देता है। स्थायी अवस्था स्थिरता शक्ति सीमा 6.25 p.u. है। एक परिपथ ट्रिप होने पर परिणामी सीमा है",
+  "options_hi": [
+   "12.5 p.u.",
+   "3.125 p.u.",
+   "10.0 p.u.",
+   "5.0 p.u."
+  ],
+  "solution_hi": "कुल प्रतिघात=1/6.25=0.16; लाइन समांतर भाग=0.04 अतः प्रत्येक परिपथ 0.08। एक ट्रिप: कुल=0.12+0.08=0.20, सीमा=1/0.20=5.0 p.u.।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 Q69 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Analog Circuits",
+  "topic": "CE Amplifier Base Current",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A common-emitter transistor with beta=100 is biased using a 1 mA ideal current source in the emitter. Approximate base current is",
+  "options": [
+   "0 microA",
+   "10 microA",
+   "100 microA",
+   "1000 microA"
+  ],
+  "answer": 1,
+  "solution": "Emitter current about 1 mA, base current=Ie/(beta+1) approx 10 microA.",
+  "question_hi": "beta=100 वाला सामान्य-उत्सर्जक ट्रांजिस्टर उत्सर्जक में 1 mA आदर्श धारा स्रोत से अभिनत है। लगभग आधार धारा है",
+  "options_hi": [
+   "0 microA",
+   "10 microA",
+   "100 microA",
+   "1000 microA"
+  ],
+  "solution_hi": "उत्सर्जक धारा लगभग 1 mA, आधार धारा=Ie/(beta+1) लगभग 10 microA।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 Q78 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Electronics",
+  "topic": "Buck Chopper Current Ripple",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A step-down chopper with 100 V dc input, inductance 200 mH and load resistance 5 ohm is switched at 1 kHz with duty ratio 0.5. Peak-to-peak ripple in load current is close to",
+  "options": [
+   "10 A",
+   "0.5 A",
+   "0.125 A",
+   "0.25 A"
+  ],
+  "answer": 2,
+  "solution": "Output voltage=50 V; ripple=(100-50)x0.5ms/200mH=0.125 A.",
+  "question_hi": "100 V dc इनपुट, 200 mH प्रेरकत्व और 5 ohm भार प्रतिरोध वाला स्टेप-डाउन चॉपर 1 kHz पर ड्यूटी अनुपात 0.5 से स्विच होता है। भार धारा में शिखर-से-शिखर ऊर्मिका लगभग है",
+  "options_hi": [
+   "10 A",
+   "0.5 A",
+   "0.125 A",
+   "0.25 A"
+  ],
+  "solution_hi": "आउटपुट वोल्टेज=50 V; ऊर्मिका=(100-50)x0.5ms/200mH=0.125 A।"
+ }
+]

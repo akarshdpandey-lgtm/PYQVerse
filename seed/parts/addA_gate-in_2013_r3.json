@@ -1,0 +1,340 @@
+[
+ {
+  "exam": "GATE-IN",
+  "year": 2013,
+  "source": "GATE IN 2013 Q1 — https://cn.edurev.in/files/467414_db93c826-274d-4142-8150-5c042d117d33.pdf ; solved paper key B",
+  "subject": "Engineering Mathematics",
+  "topic": "Null space dimension",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The dimension of the null space of the matrix [[0,1,1],[1,-1,0],[-1,0,-1]] is",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": 1,
+  "solution": "Rows 2 and 3 are linearly independent and row 1 is a linear combination of them, so rank is 2 and nullity = 3-2 = 1.",
+  "question_hi": "आव्यूह [[0,1,1],[1,-1,0],[-1,0,-1]] के शून्य समष्टि की विमा है",
+  "options_hi": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "solution_hi": "पंक्तियाँ 2 और 3 स्वतंत्र हैं और पंक्ति 1 उन पर निर्भर है, अतः रैंक 2 है और शून्यता = 3-2 = 1।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2013,
+  "source": "GATE IN 2013 Q3 — https://cn.edurev.in/files/467414_db93c826-274d-4142-8150-5c042d117d33.pdf ; solved paper key C",
+  "subject": "Signals and Systems",
+  "topic": "Cascade impulse response",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Two LTI systems with impulse responses h1(t) and h2(t) are connected in cascade. The overall impulse response is",
+  "options": [
+   "product of h1(t) and h2(t)",
+   "sum of h1(t) and h2(t)",
+   "convolution of h1(t) and h2(t)",
+   "subtraction of h2(t) from h1(t)"
+  ],
+  "answer": 2,
+  "solution": "Cascade in time corresponds to convolution of impulse responses (product of transfer functions).",
+  "question_hi": "आवेग अनुक्रियाओं h1(t) और h2(t) वाली दो LTI प्रणालियाँ सोपान में जुड़ी हैं। समग्र आवेग अनुक्रिया है",
+  "options_hi": [
+   "h1(t) और h2(t) का गुणनफल",
+   "h1(t) और h2(t) का योग",
+   "h1(t) और h2(t) का संवलन",
+   "h1(t) में से h2(t) का घटाव"
+  ],
+  "solution_hi": "समय में सोपान आवेग अनुक्रियाओं के संवलन के संगत है (स्थानांतरण फलनों का गुणनफल)।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2013,
+  "source": "GATE IN 2013 Q10 — https://cn.edurev.in/files/467414_db93c826-274d-4142-8150-5c042d117d33.pdf ; solved paper key A",
+  "subject": "Analog Circuits",
+  "topic": "Op-amp slew rate limit",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "An op-amp has a slew rate of 0.8 V/µs. It is connected as an inverting amplifier with Rf = 470 kΩ and Ri = 22 kΩ. The input is 0.25 sin(ωt) V. The maximum frequency of the input signal that can be amplified without distortion is approximately",
+  "options": [
+   "23.84 kHz",
+   "25.0 kHz",
+   "50.0 kHz",
+   "46.60 kHz"
+  ],
+  "answer": 0,
+  "solution": "Gain magnitude = 470/22 ≈ 21.4, output peak ≈ 5.34 V. Slew limit: ω x 5.34 ≤ 0.8 x 10^6, so f ≤ 0.8x10^6/(2π x 5.34) ≈ 23.8 kHz.",
+  "question_hi": "एक op-amp की स्लू दर 0.8 V/µs है। यह Rf = 470 kΩ और Ri = 22 kΩ के साथ प्रतिलोमक प्रवर्धक के रूप में जुड़ा है। निवेश 0.25 sin(ωt) V है। बिना विकृति प्रवर्धित हो सकने वाले निवेश संकेत की अधिकतम आवृत्ति लगभग है",
+  "options_hi": [
+   "23.84 kHz",
+   "25.0 kHz",
+   "50.0 kHz",
+   "46.60 kHz"
+  ],
+  "solution_hi": "गेन परिमाण = 470/22 ≈ 21.4, निर्गत शिखर ≈ 5.34 V। स्लू सीमा: ω x 5.34 ≤ 0.8 x 10^6, अतः f ≤ 0.8x10^6/(2π x 5.34) ≈ 23.8 kHz।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2013,
+  "source": "GATE IN 2013 Q20 — https://cn.edurev.in/files/467414_db93c826-274d-4142-8150-5c042d117d33.pdf ; solved paper key C",
+  "subject": "Signals and Systems",
+  "topic": "Convolution with ramp impulse response",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An LTI system has impulse response h(t) = t u(t). The output for input u(t-1) is",
+  "options": [
+   "(t^2/2) u(t)",
+   "t(t-1)/2 u(t-1)",
+   "(t-1)^2/2 u(t-1)",
+   "(t^2-1)/2 u(t-1)"
+  ],
+  "answer": 2,
+  "solution": "Convolution of t u(t) with u(t-1) integrates the ramp from 1 to t, giving (t-1)^2/2 for t ≥ 1, i.e. (t-1)^2/2 u(t-1).",
+  "question_hi": "एक LTI प्रणाली की आवेग अनुक्रिया h(t) = t u(t) है। निवेश u(t-1) के लिए निर्गत है",
+  "options_hi": [
+   "(t^2/2) u(t)",
+   "t(t-1)/2 u(t-1)",
+   "(t-1)^2/2 u(t-1)",
+   "(t^2-1)/2 u(t-1)"
+  ],
+  "solution_hi": "t u(t) का u(t-1) से संवलन 1 से t तक रैंप का समाकलन करता है, जिससे t ≥ 1 हेतु (t-1)^2/2, अर्थात (t-1)^2/2 u(t-1), मिलता है।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2013,
+  "source": "GATE IN 2013 Q21 — https://cn.edurev.in/files/467414_db93c826-274d-4142-8150-5c042d117d33.pdf ; solved paper key B",
+  "subject": "Instrumentation Engineering",
+  "topic": "Delta to star scaling",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a delta network, each element value is multiplied by a factor k, k > 0. The value of each element in the equivalent star network is multiplied by",
+  "options": [
+   "k^2",
+   "k",
+   "1/k",
+   "√k"
+  ],
+  "answer": 1,
+  "solution": "Star element = product of two delta elements divided by sum of delta elements; numerator scales by k^2 and denominator by k, giving overall factor k.",
+  "question_hi": "एक डेल्टा जाल में प्रत्येक अवयव का मान गुणक k, k > 0, से गुणा किया जाता है। तुल्य स्टार जाल में प्रत्येक अवयव का मान किससे गुणा होता है",
+  "options_hi": [
+   "k^2",
+   "k",
+   "1/k",
+   "√k"
+  ],
+  "solution_hi": "स्टार अवयव = दो डेल्टा अवयवों का गुणनफल भाग डेल्टा अवयवों का योग; अंश k^2 से और हर k से बढ़ता है, अतः कुल गुणक k।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2013,
+  "source": "GATE IN 2013 Q24 — https://cn.edurev.in/files/467414_db93c826-274d-4142-8150-5c042d117d33.pdf ; solved paper key A",
+  "subject": "Analog Circuits",
+  "topic": "Voltage-voltage feedback impedances",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a voltage-voltage feedback amplifier, if the feedback factor k is increased, then",
+  "options": [
+   "input impedance increases and output impedance decreases",
+   "input impedance increases and output impedance also increases",
+   "input impedance decreases and output impedance also decreases",
+   "input impedance decreases and output impedance increases"
+  ],
+  "answer": 0,
+  "solution": "Voltage-voltage (series-shunt) feedback raises input impedance and lowers output impedance; increasing k strengthens both effects.",
+  "question_hi": "वोल्टेज-वोल्टेज फीडबैक प्रवर्धक में, यदि फीडबैक गुणक k बढ़ाया जाए, तो",
+  "options_hi": [
+   "निवेश प्रतिबाधा बढ़ती है और निर्गत प्रतिबाधा घटती है",
+   "निवेश प्रतिबाधा बढ़ती है और निर्गत प्रतिबाधा भी बढ़ती है",
+   "निवेश प्रतिबाधा घटती है और निर्गत प्रतिबाधा भी घटती है",
+   "निवेश प्रतिबाधा घटती है और निर्गत प्रतिबाधा बढ़ती है"
+  ],
+  "solution_hi": "वोल्टेज-वोल्टेज (श्रेणी-शंट) फीडबैक निवेश प्रतिबाधा बढ़ाता और निर्गत प्रतिबाधा घटाता है; k बढ़ाने से दोनों प्रभाव मजबूत होते हैं।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2013,
+  "source": "GATE IN 2013 Q25 — https://cn.edurev.in/files/467414_db93c826-274d-4142-8150-5c042d117d33.pdf ; solved paper key B",
+  "subject": "Control Systems",
+  "topic": "Bode plot transfer function",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The Bode magnitude plot of a transfer function has gain 32 dB at ω = 1 rad/s and -8 dB at ω = 10 rad/s, and the phase is negative for all ω. The transfer function is",
+  "options": [
+   "39.8/s",
+   "39.8/s^2",
+   "32/s",
+   "32/s^2"
+  ],
+  "answer": 1,
+  "solution": "Gain falls 40 dB over one decade, i.e. -40 dB/decade, so two poles at origin. 32 dB at ω=1 means K = 10^(32/20) ≈ 39.8, giving 39.8/s^2.",
+  "question_hi": "एक स्थानांतरण फलन के Bode परिमाण आलेख में ω = 1 rad/s पर गेन 32 dB और ω = 10 rad/s पर -8 dB है, और कला सभी ω हेतु ऋणात्मक है। स्थानांतरण फलन है",
+  "options_hi": [
+   "39.8/s",
+   "39.8/s^2",
+   "32/s",
+   "32/s^2"
+  ],
+  "solution_hi": "गेन एक दशक में 40 dB गिरता है, अर्थात -40 dB/decade, अतः मूलबिंदु पर दो ध्रुव। ω=1 पर 32 dB का अर्थ K = 10^(32/20) ≈ 39.8, अतः 39.8/s^2।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2013,
+  "source": "GATE IN 2013 Q30 — https://cn.edurev.in/files/467414_db93c826-274d-4142-8150-5c042d117d33.pdf ; solved paper key C",
+  "subject": "Measurements",
+  "topic": "Transformer and attenuator ratios",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "An ideal transformer of turns ratio 1:1.25 is connected between terminals W-X and Y-Z, and an attenuator of attenuation 0.8 is also present in the arrangement between the same terminal pairs, so that the overall voltage ratio from W-X to Y-Z and from Y-Z to W-X are to be found. The ratios V_YZ1/V_WX1 and V_WX2/V_YZ2 are respectively",
+  "options": [
+   "125/100 and 80/100",
+   "100/100 and 80/100",
+   "100/100 and 100/100",
+   "80/100 and 80/100"
+  ],
+  "answer": 2,
+  "solution": "Transformer step-up 1.25 combined with attenuation 0.8 gives 1.25 x 0.8 = 1 in either direction of the symmetric arrangement, i.e. 100/100 both ways.",
+  "question_hi": "1:1.25 फेरा अनुपात वाला एक आदर्श ट्रांसफार्मर टर्मिनलों W-X और Y-Z के बीच जुड़ा है, और उसी टर्मिनल युग्म के बीच व्यवस्था में 0.8 क्षीणन वाला क्षीणक भी है, जिससे W-X से Y-Z और Y-Z से W-X के समग्र वोल्टेज अनुपात ज्ञात करने हैं। अनुपात V_YZ1/V_WX1 और V_WX2/V_YZ2 क्रमशः हैं",
+  "options_hi": [
+   "125/100 और 80/100",
+   "100/100 और 80/100",
+   "100/100 और 100/100",
+   "80/100 और 80/100"
+  ],
+  "solution_hi": "ट्रांसफार्मर का 1.25 उत्थान और 0.8 क्षीणन मिलकर 1.25 x 0.8 = 1 देते हैं, सममित व्यवस्था की दोनों दिशाओं में, अर्थात दोनों ओर 100/100।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2013,
+  "source": "GATE IN 2013 Q31 — https://cn.edurev.in/files/467414_db93c826-274d-4142-8150-5c042d117d33.pdf ; solved paper key C",
+  "subject": "Control Systems",
+  "topic": "DC motor feedback time constant",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The transfer function of a DC motor is ω(s)/Va(s) = 10/(1+10s). With negative feedback of gain Ka around it, the closed-loop time constant is reduced by a factor of 100. The value of Ka is approximately",
+  "options": [
+   "1",
+   "5",
+   "10",
+   "100"
+  ],
+  "answer": 2,
+  "solution": "Closed-loop time constant = 10/(1+10 Ka). Reducing it 100 times needs 1+10 Ka = 100, so Ka ≈ 9.9 ≈ 10.",
+  "question_hi": "DC मोटर का स्थानांतरण फलन ω(s)/Va(s) = 10/(1+10s) है। इसके चारों ओर Ka गेन के ऋणात्मक फीडबैक से बंद-लूप समय नियतांक 100 गुना घटता है। Ka का मान लगभग है",
+  "options_hi": [
+   "1",
+   "5",
+   "10",
+   "100"
+  ],
+  "solution_hi": "बंद-लूप समय नियतांक = 10/(1+10 Ka)। इसे 100 गुना घटाने हेतु 1+10 Ka = 100 चाहिए, अतः Ka ≈ 9.9 ≈ 10।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2013,
+  "source": "GATE IN 2013 Q32 — https://cn.edurev.in/files/467414_db93c826-274d-4142-8150-5c042d117d33.pdf ; solved paper key C",
+  "subject": "Instrumentation Engineering",
+  "topic": "Series coils effective Q",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Two coils with resistances R1, R2 and quality factors q1, q2 respectively are connected in series. The effective Q of the series combination is",
+  "options": [
+   "q1 + q2",
+   "(1/q1 + 1/q2)",
+   "(q1 R1 + q2 R2)/(R1 + R2)",
+   "(q1 R2 + q2 R1)/(R1 + R2)"
+  ],
+  "answer": 2,
+  "solution": "Total reactance = q1 R1 + q2 R2 and total resistance = R1+R2, so Q = (q1 R1 + q2 R2)/(R1+R2).",
+  "question_hi": "R1, R2 प्रतिरोधों और क्रमशः q1, q2 गुणवत्ता गुणकों वाली दो कुंडलियाँ श्रेणी में जुड़ी हैं। श्रेणी संयोजन का प्रभावी Q है",
+  "options_hi": [
+   "q1 + q2",
+   "(1/q1 + 1/q2)",
+   "(q1 R1 + q2 R2)/(R1 + R2)",
+   "(q1 R2 + q2 R1)/(R1 + R2)"
+  ],
+  "solution_hi": "कुल प्रतिघात = q1 R1 + q2 R2 और कुल प्रतिरोध = R1+R2, अतः Q = (q1 R1 + q2 R2)/(R1+R2)।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2013,
+  "source": "GATE IN 2013 Q33 — https://cn.edurev.in/files/467414_db93c826-274d-4142-8150-5c042d117d33.pdf ; solved paper key B",
+  "subject": "Analog Circuits",
+  "topic": "Zener regulator design",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A Zener diode voltage regulator has a 10 V supply, a 100 Ω series resistor, Zener voltage 5 V and knee current 10 mA. The minimum load resistance and the required Zener power rating are respectively",
+  "options": [
+   "125 Ω and 125 mW",
+   "125 Ω and 250 mW",
+   "250 Ω and 125 mW",
+   "250 Ω and 250 mW"
+  ],
+  "answer": 1,
+  "solution": "Series current = (10-5)/100 = 50 mA. Leaving 10 mA knee current, load can take 40 mA at 5 V, so RL(min)=125 Ω. Worst case Zener current 50 mA gives power 5 x 50 mA = 250 mW.",
+  "question_hi": "Zener डायोड वोल्टेज नियामक में 10 V आपूर्ति, 100 Ω श्रेणी प्रतिरोधक, Zener वोल्टेज 5 V और नी धारा 10 mA है। न्यूनतम भार प्रतिरोध और आवश्यक Zener शक्ति रेटिंग क्रमशः हैं",
+  "options_hi": [
+   "125 Ω और 125 mW",
+   "125 Ω और 250 mW",
+   "250 Ω और 125 mW",
+   "250 Ω और 250 mW"
+  ],
+  "solution_hi": "श्रेणी धारा = (10-5)/100 = 50 mA। 10 mA नी धारा छोड़कर भार 5 V पर 40 mA ले सकता है, अतः RL(न्यूनतम)=125 Ω। सबसे खराब स्थिति में Zener धारा 50 mA से शक्ति 5 x 50 mA = 250 mW।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2013,
+  "source": "GATE IN 2013 Q36 — https://cn.edurev.in/files/467414_db93c826-274d-4142-8150-5c042d117d33.pdf ; solved paper key C",
+  "subject": "Instrumentation Engineering",
+  "topic": "Capacitor breakdown combination",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Three capacitors C1 = 10 µF with 10 V breakdown, C2 = 5 µF with 5 V breakdown and C3 = 2 µF with 2 V breakdown are connected with C1 in parallel with the series combination of C2 and C3. The maximum safe voltage that can be applied across the combination and the total charge stored are respectively",
+  "options": [
+   "2.8 V and 36 µC",
+   "7 V and 119 µC",
+   "2.8 V and 32 µC",
+   "7 V and 80 µC"
+  ],
+  "answer": 2,
+  "solution": "In series C2-C3 charge is common; C3 reaches 2 V when charge = 4 µC, giving C2 voltage 0.8 V, total 2.8 V, below C1 limit. Total capacitance = 10 + (5x2/7) ≈ 11.43 µF, charge ≈ 11.43 x 2.8 = 32 µC.",
+  "question_hi": "तीन संधारित्र C1 = 10 µF (10 V भंजन), C2 = 5 µF (5 V भंजन) और C3 = 2 µF (2 V भंजन) इस प्रकार जुड़े हैं कि C1, C2 और C3 के श्रेणी संयोजन के समांतर है। संयोजन पर लगाया जा सकने वाला अधिकतम सुरक्षित वोल्टेज और संग्रहीत कुल आवेश क्रमशः हैं",
+  "options_hi": [
+   "2.8 V और 36 µC",
+   "7 V और 119 µC",
+   "2.8 V और 32 µC",
+   "7 V और 80 µC"
+  ],
+  "solution_hi": "श्रेणी C2-C3 में आवेश समान है; आवेश 4 µC पर C3 2 V पर पहुँचता है, C2 वोल्टेज 0.8 V, कुल 2.8 V, जो C1 सीमा से नीचे है। कुल धारिता = 10 + (5x2/7) ≈ 11.43 µF, आवेश ≈ 11.43 x 2.8 = 32 µC।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2013,
+  "source": "GATE IN 2013 GA Q58 — https://cn.edurev.in/files/467414_db93c826-274d-4142-8150-5c042d117d33.pdf ; solved paper key D",
+  "subject": "General Aptitude",
+  "topic": "Grammar sentence",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Choose the grammatically correct sentence about two and two:",
+  "options": [
+   "Two and two add four",
+   "Two and two become four",
+   "Two and two are four",
+   "Two and two make four"
+  ],
+  "answer": 3,
+  "solution": "The idiomatic correct form is 'Two and two make four'.",
+  "question_hi": "दो और दो के बारे में व्याकरण की दृष्टि से सही वाक्य चुनें:",
+  "options_hi": [
+   "Two and two add four",
+   "Two and two become four",
+   "Two and two are four",
+   "Two and two make four"
+  ],
+  "solution_hi": "सही मुहावरेदार रूप है 'Two and two make four'।"
+ }
+]

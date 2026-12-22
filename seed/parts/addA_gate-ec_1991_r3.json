@@ -1,0 +1,54 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 1991,
+  "source": "GATE ECE 1991 Q8 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-1991/en.pdf",
+  "subject": "Control Systems",
+  "topic": "Steady State Error - Type 2",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A unity feedback control system has the open loop transfer function G(s) = 4(1+2s)/(s²(s+2)). If the input to the system is a unit ramp, the steady-state error will be",
+  "options": [
+   "0",
+   "0.5",
+   "2",
+   "Infinity"
+  ],
+  "answer": 0,
+  "solution": "The system is type 2 (two poles at origin), so steady-state error for a ramp input is zero.",
+  "question_hi": "इकाई फीडबैक नियंत्रण तंत्र का खुला-लूप स्थानांतरण फलन G(s) = 4(1+2s)/(s²(s+2)) है। यदि तंत्र का इनपुट इकाई रैंप है, तो स्थायी-अवस्था त्रुटि होगी",
+  "options_hi": [
+   "0",
+   "0.5",
+   "2",
+   "अनंत"
+  ],
+  "solution_hi": "तंत्र type 2 है (मूलबिंदु पर दो पोल), अतः रैंप इनपुट के लिए स्थायी-अवस्था त्रुटि शून्य है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1991,
+  "source": "GATE ECE 1991 Q31 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-1991/en.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Convolution - Laplace Transform",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The voltage across an impedance in a network is V(s) = Z(s) I(s), where V(s), Z(s) and I(s) are the Laplace Transforms of the corresponding time functions v(t), z(t) and i(t). The voltage v(t) is",
+  "options": [
+   "v(t) = z(t)·i(t)",
+   "v(t) = ∫0^t i(τ) z(t-τ) dτ",
+   "v(t) = ∫0^t i(τ) z(t+τ) dτ",
+   "v(t) = z(t) + i(t)"
+  ],
+  "answer": 1,
+  "solution": "Multiplication in the s-domain corresponds to convolution in time: v(t) = ∫0^t i(τ) z(t-τ) dτ.",
+  "question_hi": "एक नेटवर्क में प्रतिबाधा के सिरों पर वोल्टेज V(s) = Z(s) I(s) है, जहाँ V(s), Z(s) और I(s) संगत समय फलनों v(t), z(t) और i(t) के Laplace रूपांतरण हैं। वोल्टेज v(t) है",
+  "options_hi": [
+   "v(t) = z(t)·i(t)",
+   "v(t) = ∫0^t i(τ) z(t-τ) dτ",
+   "v(t) = ∫0^t i(τ) z(t+τ) dτ",
+   "v(t) = z(t) + i(t)"
+  ],
+  "solution_hi": "s-क्षेत्र में गुणन समय-क्षेत्र में कन्वोल्यूशन के संगत होता है: v(t) = ∫0^t i(τ) z(t-τ) dτ।"
+ }
+]

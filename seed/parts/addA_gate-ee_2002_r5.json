@@ -1,0 +1,106 @@
+[
+  {
+    "exam": "GATE-EE",
+    "year": 2002,
+    "source": "GATE EE 2002 Q2.6; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-2002.pdf",
+    "subject": "Electric Circuits",
+    "topic": "Power factor correction",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "A capacitor is connected in parallel with a load of impedance ZL = 30 at angle 40 degrees ohm across a 230 V, 50 Hz source. The capacitance required for unity power factor at the source is approximately:",
+    "options": [
+      "68 microF",
+      "34 microF",
+      "136 microF",
+      "17 microF"
+    ],
+    "answer": 0,
+    "solution": "Load reactive power = (230^2/30) sin40 = 1134 var. Capacitor must supply this: C = Q/(2 pi f V^2) = 68 microF approximately.",
+    "question_hi": "230 V, 50 Hz स्रोत के पार प्रतिबाधा ZL = 30 कोण 40 अंश ohm वाले भार के समानांतर संधारित्र जुड़ा है। स्रोत पर इकाई शक्ति गुणांक हेतु आवश्यक धारिता लगभग है:",
+    "options_hi": [
+      "68 microF",
+      "34 microF",
+      "136 microF",
+      "17 microF"
+    ],
+    "solution_hi": "भार प्रतिघाती शक्ति = (230^2/30) sin40 = 1134 var। संधारित्र को यही देना है: C = Q/(2 pi f V^2) = लगभग 68 microF।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 2002,
+    "source": "GATE EE 2002 Q2.4; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-2002.pdf",
+    "subject": "Electric Circuits",
+    "topic": "Series RLC resonance",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "A series R-L-C circuit has R = 50 ohm, L = 100 microH and C = 1 microF. The lower half-power frequency of the circuit is:",
+    "options": [
+      "30.55 kHz",
+      "3.055 kHz",
+      "51.92 kHz",
+      "1.92 kHz"
+    ],
+    "answer": 1,
+    "solution": "Resonant frequency f0 = 15.92 kHz and bandwidth = R/(2 pi L) = 79.58 kHz. Lower half-power frequency = -BW/2 + sqrt((BW/2)^2 + f0^2) = 3.055 kHz.",
+    "question_hi": "श्रेणी R-L-C परिपथ में R = 50 ohm, L = 100 microH और C = 1 microF है। परिपथ की निम्न अर्ध-शक्ति आवृत्ति है:",
+    "options_hi": [
+      "30.55 kHz",
+      "3.055 kHz",
+      "51.92 kHz",
+      "1.92 kHz"
+    ],
+    "solution_hi": "अनुनाद आवृत्ति f0 = 15.92 kHz और बैंडचौड़ाई = R/(2 pi L) = 79.58 kHz। निम्न अर्ध-शक्ति आवृत्ति = -BW/2 + sqrt((BW/2)^2 + f0^2) = 3.055 kHz।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 2002,
+    "source": "GATE EE 2002 Q2.5; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-2002.pdf",
+    "subject": "Electrical Machines",
+    "topic": "DC motor torque",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "A 200 V, 2000 rpm, 10 A separately excited DC motor has an armature resistance of 2 ohm. Rated DC voltage is applied to both the armature and field winding. If the armature draws 5 A from the source, the torque developed by the motor is:",
+    "options": [
+      "4.30 Nm",
+      "4.77 Nm",
+      "0.45 Nm",
+      "0.50 Nm"
+    ],
+    "answer": 0,
+    "solution": "Back emf = 200 - 5x2 = 190 V versus rated 180 V at 2000 rpm, so speed rises to 2111 rpm (221 rad/s). Torque = Eb Ia/omega = 190x5/221 = 4.30 Nm.",
+    "question_hi": "200 V, 2000 rpm, 10 A पृथक् उत्तेजित DC मोटर का आर्मेचर प्रतिरोध 2 ohm है। आर्मेचर और क्षेत्र कुंडली दोनों पर निर्धारित DC वोल्टेज दिया गया है। यदि आर्मेचर स्रोत से 5 A लेता है, तो मोटर द्वारा विकसित बलाघूर्ण है:",
+    "options_hi": [
+      "4.30 Nm",
+      "4.77 Nm",
+      "0.45 Nm",
+      "0.50 Nm"
+    ],
+    "solution_hi": "पश्च emf = 200 - 5x2 = 190 V, जबकि 2000 rpm पर निर्धारित 180 V है, अतः गति 2111 rpm (221 rad/s) हो जाती है। बलाघूर्ण = Eb Ia/omega = 190x5/221 = 4.30 Nm।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 2002,
+    "source": "GATE EE 2002 Q1.21; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-2002.pdf",
+    "subject": "Engineering Mathematics",
+    "topic": "Determinant",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "The determinant of the matrix [[1,0,0,0],[100,1,0,0],[100,200,1,0],[100,200,300,1]] is:",
+    "options": [
+      "100",
+      "200",
+      "1",
+      "300"
+    ],
+    "answer": 2,
+    "solution": "The matrix is lower triangular with all diagonal entries 1, so its determinant is the product of diagonal entries, 1.",
+    "question_hi": "आव्यूह [[1,0,0,0],[100,1,0,0],[100,200,1,0],[100,200,300,1]] का सारणिक है:",
+    "options_hi": [
+      "100",
+      "200",
+      "1",
+      "300"
+    ],
+    "solution_hi": "आव्यूह निम्न त्रिभुजीय है और सभी विकर्ण अवयव 1 हैं, अतः सारणिक विकर्ण अवयवों का गुणनफल, 1, है।"
+  }
+]

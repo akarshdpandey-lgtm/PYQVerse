@@ -1,0 +1,80 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 1987,
+  "source": "GATE CSE 1987 Q3 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-1987/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Quick Sort",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let P be a quicksort program to sort numbers in ascending order. Let t1 and t2 be the time taken by the program for the inputs [1 2 3 4] and [5 4 3 2 1], respectively. Which of the following holds?",
+  "options": [
+   "t1 = t2",
+   "t1 > t2",
+   "t1 < t2",
+   "t1= t2 + 5 log 5"
+  ],
+  "answer": 2,
+  "solution": "Sorted input [1 2 3 4] partitions more evenly than reverse-sorted [5 4 3 2 1] with the usual pivot choice, so t1 < t2.",
+  "question_hi": "माना P आरोही क्रम में sort करने वाला quicksort program है। inputs [1 2 3 4] और [5 4 3 2 1] के लिए समय क्रमशः t1 और t2 है। निम्न में से कौन-सा सत्य है?",
+  "options_hi": [
+   "t1 = t2",
+   "t1 > t2",
+   "t1 < t2",
+   "t1= t2 + 5 log 5"
+  ],
+  "solution_hi": "Sorted input [1 2 3 4] का partition reverse-sorted [5 4 3 2 1] से बेहतर होता है, इसलिए t1 < t2।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1987,
+  "source": "GATE CSE 1987 Q18 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-1987/en.pdf",
+  "subject": "Operating Systems",
+  "topic": "Critical Section",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A critical region is:",
+  "options": [
+   "One which is enclosed by a pair of P and V operations on semaphores",
+   "A program segment that has not been proved bug-free",
+   "A program segment that often causes unexpected system crashes",
+   "A program segment where shared resources are accessed"
+  ],
+  "answer": 3,
+  "solution": "A critical region/section is the code segment where shared resources are accessed.",
+  "question_hi": "Critical region है:",
+  "options_hi": [
+   "जो semaphores पर P और V operations के जोड़े से घिरा हो",
+   "Program segment जो bug-free सिद्ध न हुआ हो",
+   "Program segment जो अक्सर unexpected system crashes करे",
+   "Program segment जहाँ shared resources access होते हैं"
+  ],
+  "solution_hi": "Critical region वह code segment है जहाँ shared resources access होते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1987,
+  "source": "GATE CSE 1987 Q24 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-1987/en.pdf",
+  "subject": "Theory of Computation",
+  "topic": "Language Classes",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "FORTRAN is:",
+  "options": [
+   "Regular language.",
+   "Context free language.",
+   "Context sensitive language.",
+   "None-of the above."
+  ],
+  "answer": 2,
+  "solution": "FORTRAN's features (e.g. labelled DO loops needing matching labels) make it context-sensitive, not merely context-free.",
+  "question_hi": "FORTRAN है:",
+  "options_hi": [
+   "Regular language",
+   "Context free language",
+   "Context sensitive language",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "FORTRAN की विशेषताएँ (जैसे matching labels वाले DO loops) इसे context-sensitive बनाती हैं, केवल context-free नहीं।"
+ }
+]

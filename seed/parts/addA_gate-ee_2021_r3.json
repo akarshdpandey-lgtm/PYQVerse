@@ -1,0 +1,80 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 2021,
+  "source": "GATE EE 2021 EE Q.10 paper+official key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Systems",
+  "topic": "Economic Dispatch",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Two generators have cost functions F1 and F2. Their incremental-cost characteristics are dF1/dP1 = 40 + 0.2 P1 and dF2/dP2 = 32 + 0.4 P2. They need to deliver a combined load of 260 MW. Ignoring the network losses, for economic operation, the generations P1 and P2 (in MW) are",
+  "options": [
+   "P1 = P2 = 130",
+   "P1 = 160, P2 = 100",
+   "P1 = 140, P2 = 120",
+   "P1 = 120, P2 = 140"
+  ],
+  "answer": 1,
+  "solution": "Equal incremental cost: 40+0.2P1 = 32+0.4P2 with P1+P2=260 gives P1=160 MW, P2=100 MW.",
+  "question_hi": "दो जनित्रों के लागत फलन F1 और F2 हैं। उनकी वृद्धिशील-लागत अभिलाक्षणिकताएँ dF1/dP1 = 40 + 0.2 P1 और dF2/dP2 = 32 + 0.4 P2 हैं। उन्हें संयुक्त 260 MW भार देना है। नेटवर्क हानियों को अनदेखा करते हुए, आर्थिक संचालन के लिए उत्पादन P1 और P2 (MW में) हैं",
+  "options_hi": [
+   "P1 = P2 = 130",
+   "P1 = 160, P2 = 100",
+   "P1 = 140, P2 = 120",
+   "P1 = 120, P2 = 140"
+  ],
+  "solution_hi": "समान वृद्धिशील लागत: 40+0.2P1 = 32+0.4P2 और P1+P2=260 से P1=160 MW, P2=100 MW मिलता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2021,
+  "source": "GATE EE 2021 EE Q.34 paper+official key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Systems",
+  "topic": "Power Transfer",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Two transmission lines in parallel connect Bus-1 (voltage |E| angle delta) to Bus-2 (voltage |V| angle 0). Self-impedances of the two transmission lines are 1.5j p.u. each, and Zm = 0.5j p.u. is the mutual impedance between them. Given that delta > 0, the maximum steady-state real power that can be transferred in p.u. from Bus-1 to Bus-2 is",
+  "options": [
+   "|E||V|",
+   "|E||V|/2",
+   "2|E||V|",
+   "3|E||V|/2"
+  ],
+  "answer": 0,
+  "solution": "For two identical parallel lines with mutual impedance, equivalent reactance = (1.5j + 0.5j)/2 = j1 p.u. Maximum power = |E||V|/1 = |E||V|.",
+  "question_hi": "दो संचरण लाइनें समांतर में Bus-1 (वोल्टेज |E| ∠δ) को Bus-2 (वोल्टेज |V| ∠0°) से जोड़ती हैं। दोनों संचरण लाइनों की स्व-प्रतिबाधाएँ प्रत्येक 1.5j p.u. हैं, और उनके बीच अन्योन्य प्रतिबाधा Zm = 0.5j p.u. है। यदि δ > 0 है, तो Bus-1 से Bus-2 को स्थानांतरित की जा सकने वाली अधिकतम स्थायी वास्तविक शक्ति p.u. में है",
+  "options_hi": [
+   "|E||V|",
+   "|E||V|/2",
+   "2|E||V|",
+   "3|E||V|/2"
+  ],
+  "solution_hi": "अन्योन्य प्रतिबाधा वाली दो समान समांतर लाइनों के लिए तुल्य प्रतिघात = (1.5j + 0.5j)/2 = j1 p.u.। अधिकतम शक्ति = |E||V|/1 = |E||V|।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2021,
+  "source": "GATE EE 2021 EE Q.37 paper+official key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Digital Circuits",
+  "topic": "Gray Code Counter",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A counter is constructed with three D flip-flops. The input-output pairs are named (D0, Q0), (D1, Q1), and (D2, Q2), where the subscript 0 denotes the least significant bit. The output sequence is desired to be the Gray-code sequence 000, 001, 011, 010, 110, 111, 101, and 100, repeating periodically. Note that the bits are listed in the Q2 Q1 Q0 format. The combinational logic expression for D1 is",
+  "options": [
+   "Q2 Q1 Q0",
+   "Q2 Q0 + Q1 not Q0",
+   "not Q2 Q0 + Q1 not Q0",
+   "Q2 Q1 + not Q2 not Q1"
+  ],
+  "answer": 2,
+  "solution": "D1 is next Q1: it is 1 for present states 001, 011, 010, 110, which simplifies to not Q2 Q0 + Q1 not Q0.",
+  "question_hi": "तीन D फ्लिप-फ्लॉप से काउंटर बनाया गया है। निवेश-निर्गम युग्मों के नाम (D0, Q0), (D1, Q1), (D2, Q2) हैं, जहाँ अधोलिखित 0 न्यूनतम सार्थक बिट दर्शाता है। वांछित निर्गम अनुक्रम ग्रे-कोड अनुक्रम 000, 001, 011, 010, 110, 111, 101, 100 है, जो आवर्ती रूप से दोहराता है। बिट Q2 Q1 Q0 प्रारूप में सूचीबद्ध हैं। D1 के लिए संयोजनात्मक तर्क व्यंजक है",
+  "options_hi": [
+   "Q2 Q1 Q0",
+   "Q2 Q0 + Q1 Q̄0",
+   "Q̄2 Q0 + Q1 Q̄0",
+   "Q2 Q1 + Q̄2 Q̄1"
+  ],
+  "solution_hi": "D1 अगला Q1 है: यह वर्तमान अवस्थाओं 001, 011, 010, 110 के लिए 1 है, जो सरल होकर Q̄2 Q0 + Q1 Q̄0 बनता है।"
+ }
+]

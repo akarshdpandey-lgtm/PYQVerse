@@ -1,0 +1,210 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2001,
+  "source": "GATE EC 2001 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2001/; key independently verified by solving (unofficial archive)",
+  "subject": "Signals and Systems",
+  "topic": "System properties",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The impulse response functions of four linear systems S1, S2, S3, S4 are given respectively by h1(t) = 1, h2(t) = U(t), h3(t) = U(t)/(t + 1), h4(t) = e^(-3t)U(t), where U(t) is the step function. Which of these systems is time invariant, causal and stable?",
+  "options": [
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "answer": 3,
+  "solution": "All LTI systems here are time invariant. S1 is non-causal and not absolutely integrable; S2 and S3 are causal but their impulse responses are not absolutely integrable. Only h4(t) = e^(-3t)U(t) is causal and absolutely integrable, hence stable.",
+  "question_hi": "चार रैखिक तंत्रों S1, S2, S3, S4 के आवेग अनुक्रिया फलन क्रमशः h1(t) = 1, h2(t) = U(t), h3(t) = U(t)/(t + 1), h4(t) = e^(-3t)U(t) दिए गए हैं, जहाँ U(t) चरण फलन है। इनमें से कौन-सा तंत्र समय-अपरिवर्ती, कारणात्मक और स्थिर है?",
+  "options_hi": [
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "solution_hi": "यहाँ सभी LTI तंत्र समय-अपरिवर्ती हैं। S1 अकारणात्मक है और निरपेक्ष रूप से समाकलनीय नहीं है; S2 और S3 कारणात्मक हैं लेकिन उनकी आवेग अनुक्रियाएँ निरपेक्ष रूप से समाकलनीय नहीं हैं। केवल h4(t) = e^(-3t)U(t) कारणात्मक और निरपेक्ष रूप से समाकलनीय है, अतः स्थिर है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2001,
+  "source": "GATE EC 2001 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2001/; key independently verified by solving (unofficial archive)",
+  "subject": "Signals and Systems",
+  "topic": "Z-transform ROC",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The region of convergence of the z-transform of a unit step function is:",
+  "options": [
+   "|z| > 1",
+   "|z| < 1",
+   "(real part of z) > 0",
+   "(real part of z) < 0"
+  ],
+  "answer": 0,
+  "solution": "Z{u[n]} = z/(z - 1) = 1/(1 - z^-1), a geometric series converging for |z^-1| < 1, i.e. |z| > 1.",
+  "question_hi": "एकांक चरण फलन के z-रूपांतरण का अभिसरण क्षेत्र है:",
+  "options_hi": [
+   "|z| > 1",
+   "|z| < 1",
+   "(z का वास्तविक भाग) > 0",
+   "(z का वास्तविक भाग) < 0"
+  ],
+  "solution_hi": "Z{u[n]} = z/(z - 1) = 1/(1 - z^-1) है, जो ज्यामितीय श्रेणी है और |z^-1| < 1, अर्थात |z| > 1 के लिए अभिसरित होती है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2001,
+  "source": "GATE EC 2001 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2001/; key independently verified by solving (unofficial archive)",
+  "subject": "Electronic Devices",
+  "topic": "MOSFET channel length modulation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The effective channel length of a MOSFET in saturation decreases with increase in:",
+  "options": [
+   "gate voltage",
+   "drain voltage",
+   "source voltage",
+   "body voltage"
+  ],
+  "answer": 1,
+  "solution": "In saturation, increasing drain voltage widens the drain depletion region and moves the pinch-off point toward the source, shortening the effective channel length (channel length modulation).",
+  "question_hi": "संतृप्ति में MOSFET की प्रभावी चैनल लंबाई किसके बढ़ने से घटती है?",
+  "options_hi": [
+   "गेट वोल्टेज",
+   "ड्रेन वोल्टेज",
+   "सोर्स वोल्टेज",
+   "बॉडी वोल्टेज"
+  ],
+  "solution_hi": "संतृप्ति में ड्रेन वोल्टेज बढ़ाने से ड्रेन अवक्षय क्षेत्र चौड़ा होता है और पिंच-ऑफ बिंदु सोर्स की ओर खिसकता है, जिससे प्रभावी चैनल लंबाई घटती है (चैनल लंबाई मॉडुलन)।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2001,
+  "source": "GATE EC 2001 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2001/; key independently verified by solving (unofficial archive)",
+  "subject": "Analog Circuits",
+  "topic": "BJT small-signal model",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The current gain of a BJT is:",
+  "options": [
+   "gm*r0",
+   "gm/r0",
+   "gm*r_pi",
+   "gm/r_pi"
+  ],
+  "answer": 2,
+  "solution": "In the hybrid-pi model ic = gm*vbe and ib = vbe/r_pi, so current gain beta = ic/ib = gm*r_pi.",
+  "question_hi": "BJT का धारा लाभ है:",
+  "options_hi": [
+   "gm*r0",
+   "gm/r0",
+   "gm*r_pi",
+   "gm/r_pi"
+  ],
+  "solution_hi": "हाइब्रिड-pi मॉडल में ic = gm*vbe और ib = vbe/r_pi होता है, इसलिए धारा लाभ beta = ic/ib = gm*r_pi है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2001,
+  "source": "GATE EC 2001 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2001/; key independently verified by solving (unofficial archive)",
+  "subject": "Analog Circuits",
+  "topic": "BJT frequency response",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An npn BJT has gm = 38 mA/V, C_mu = 10^-14 F, C_pi = 4 x 10^-13 F and DC current gain beta0 = 90. For this transistor, fT and f_beta are:",
+  "options": [
+   "fT = 1.64 x 10^8 Hz and f_beta = 1.47 x 10^10 Hz",
+   "fT = 1.47 x 10^10 Hz and f_beta = 1.64 x 10^8 Hz",
+   "fT = 1.33 x 10^12 Hz and f_beta = 1.47 x 10^10 Hz",
+   "fT = 1.47 x 10^10 Hz and f_beta = 1.33 x 10^12 Hz"
+  ],
+  "answer": 1,
+  "solution": "fT = gm/[2*pi*(C_pi + C_mu)] = 0.038/[2*pi*4.1e-13] = 1.47 x 10^10 Hz. f_beta = fT/beta0 = 1.47e10/90 = 1.64 x 10^8 Hz.",
+  "question_hi": "npn BJT का gm = 38 mA/V, C_mu = 10^-14 F, C_pi = 4 x 10^-13 F और DC धारा लाभ beta0 = 90 है। इस ट्रांजिस्टर के लिए fT और f_beta हैं:",
+  "options_hi": [
+   "fT = 1.64 x 10^8 Hz और f_beta = 1.47 x 10^10 Hz",
+   "fT = 1.47 x 10^10 Hz और f_beta = 1.64 x 10^8 Hz",
+   "fT = 1.33 x 10^12 Hz और f_beta = 1.47 x 10^10 Hz",
+   "fT = 1.47 x 10^10 Hz और f_beta = 1.33 x 10^12 Hz"
+  ],
+  "solution_hi": "fT = gm/[2*pi*(C_pi + C_mu)] = 0.038/[2*pi*4.1e-13] = 1.47 x 10^10 Hz है। f_beta = fT/beta0 = 1.47e10/90 = 1.64 x 10^8 Hz है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2001,
+  "source": "GATE EC 2001 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2001/; key independently verified by solving (unofficial archive)",
+  "subject": "Control Systems",
+  "topic": "Feedback and DC gain",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The open-loop DC gain of a unity negative feedback system with closed-loop transfer function (s + 4)/(s^2 + 7s + 13) is:",
+  "options": [
+   "4/13",
+   "4/9",
+   "4",
+   "13"
+  ],
+  "answer": 1,
+  "solution": "T = G/(1 + G) gives G = T/(1 - T) = (s + 4)/(s^2 + 6s + 9). At DC (s = 0), G(0) = 4/9.",
+  "question_hi": "बंद-पाश स्थानांतरण फलन (s + 4)/(s^2 + 7s + 13) वाले एकांक ऋणात्मक पुनर्निवेश तंत्र का खुला-पाश DC लाभ है:",
+  "options_hi": [
+   "4/13",
+   "4/9",
+   "4",
+   "13"
+  ],
+  "solution_hi": "T = G/(1 + G) से G = T/(1 - T) = (s + 4)/(s^2 + 6s + 9) मिलता है। DC पर (s = 0) G(0) = 4/9 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2001,
+  "source": "GATE EC 2001 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2001/; key independently verified by solving (unofficial archive)",
+  "subject": "Communications",
+  "topic": "Random variables",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The PDF of a Gaussian random variable X is given by pX(x) = [1/(3*sqrt(2*pi))] * e^(-(x - 4)^2/18). The probability of the event {X = 4} is:",
+  "options": [
+   "1/2",
+   "1/(3*sqrt(2*pi))",
+   "0",
+   "1/4"
+  ],
+  "answer": 2,
+  "solution": "X is a continuous random variable, so the probability of any single exact value is zero, even at the mean x = 4.",
+  "question_hi": "गाउसीय यादृच्छिक चर X का PDF pX(x) = [1/(3*sqrt(2*pi))] * e^(-(x - 4)^2/18) दिया गया है। घटना {X = 4} की प्रायिकता है:",
+  "options_hi": [
+   "1/2",
+   "1/(3*sqrt(2*pi))",
+   "0",
+   "1/4"
+  ],
+  "solution_hi": "X सतत यादृच्छिक चर है, इसलिए किसी एक यथार्थ मान की प्रायिकता शून्य होती है, माध्य x = 4 पर भी।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2001,
+  "source": "GATE EC 2001 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2001/; key independently verified by solving (unofficial archive)",
+  "subject": "Communications",
+  "topic": "Digital communication errors",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "During transmission over a communication channel, bit errors occur independently with probability p. If a block of n bits is transmitted, the probability of at most one bit error is equal to:",
+  "options": [
+   "1 - (1 - p)^n",
+   "p + (n - 1)(1 - p)",
+   "n*p*(1 - p)^(n-1)",
+   "(1 - p)^n + n*p*(1 - p)^(n-1)"
+  ],
+  "answer": 3,
+  "solution": "P(no error) = (1 - p)^n and P(exactly one error) = n*p*(1 - p)^(n-1) by the binomial distribution. Their sum is the probability of at most one error.",
+  "question_hi": "संचार चैनल पर संचरण के दौरान बिट त्रुटियाँ प्रायिकता p के साथ स्वतंत्र रूप से होती हैं। यदि n बिटों का ब्लॉक भेजा जाता है, तो अधिकतम एक बिट त्रुटि की प्रायिकता बराबर है:",
+  "options_hi": [
+   "1 - (1 - p)^n",
+   "p + (n - 1)(1 - p)",
+   "n*p*(1 - p)^(n-1)",
+   "(1 - p)^n + n*p*(1 - p)^(n-1)"
+  ],
+  "solution_hi": "द्विपद बंटन से P(कोई त्रुटि नहीं) = (1 - p)^n और P(ठीक एक त्रुटि) = n*p*(1 - p)^(n-1) है। इनका योग अधिकतम एक त्रुटि की प्रायिकता है।"
+ }
+]

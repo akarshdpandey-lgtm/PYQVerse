@@ -1,0 +1,236 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 1 Q15 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-1/en.pdf",
+  "subject": "Control Systems",
+  "topic": "Stability - Routh Hurwitz",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A plant transfer function is given as G(s) = (K_P + K_I/s) · 1/(s(s+2)). When the plant operates in a unity feedback configuration, the condition for the stability of the closed loop system is",
+  "options": [
+   "K_P > K_I/2 > 0",
+   "2K_I > K_P > 0",
+   "2K_I < K_P",
+   "2K_I > K_P"
+  ],
+  "answer": 0,
+  "solution": "Characteristic equation s³ + 2s² + K_P s + K_I = 0; Routh condition 2K_P > K_I with K_P, K_I > 0, i.e. K_P > K_I/2 > 0.",
+  "question_hi": "संयंत्र स्थानांतरण फलन G(s) = (K_P + K_I/s) · 1/(s(s+2)) दिया है। जब संयंत्र इकाई फीडबैक विन्यास में कार्य करता है, तो बंद-लूप तंत्र की स्थिरता की शर्त है",
+  "options_hi": [
+   "K_P > K_I/2 > 0",
+   "2K_I > K_P > 0",
+   "2K_I < K_P",
+   "2K_I > K_P"
+  ],
+  "solution_hi": "अभिलाक्षणिक समीकरण s³ + 2s² + K_P s + K_I = 0; Routh शर्त 2K_P > K_I, K_P, K_I > 0 के साथ, अर्थात K_P > K_I/2 > 0।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 1 Q26 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-1/en.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Waveguide - TE Mode",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The longitudinal component of the magnetic field inside an air-filled rectangular waveguide made of a perfect electric conductor is given by H_z(x, y, z, t) = 0.1 cos(25πx) cos(30.3πy) cos(12π × 10⁹ t - βz) (A/m). The cross-sectional dimensions of the waveguide are given as a = 0.08 m and b = 0.033 m. The mode of propagation inside the waveguide is",
+  "options": [
+   "TM12",
+   "TM21",
+   "TE21",
+   "TE12"
+  ],
+  "answer": 2,
+  "solution": "H_z non-zero means TE mode; mπ/a = 25π with a=0.08 gives m=2, and nπ/b = 30.3π with b=0.033 gives n≈1, so TE21.",
+  "question_hi": "पूर्ण विद्युत चालक से बने वायु-भरे आयताकार तरंगपथक के अंदर चुंबकीय क्षेत्र का अनुदैर्ध्य घटक H_z(x, y, z, t) = 0.1 cos(25πx) cos(30.3πy) cos(12π × 10⁹ t - βz) (A/m) दिया है। तरंगपथक के अनुप्रस्थ-काट आयाम a = 0.08 m और b = 0.033 m दिए हैं। तरंगपथक के अंदर संचरण का मोड है",
+  "options_hi": [
+   "TM12",
+   "TM21",
+   "TE21",
+   "TE12"
+  ],
+  "solution_hi": "H_z अशून्य अर्थात TE मोड; mπ/a = 25π, a=0.08 से m=2, और nπ/b = 30.3π, b=0.033 से n≈1, अतः TE21।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 1 Q37 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-1/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Mean Value Theorem",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A function f(x) = 1 - x² + x³ is defined in the closed interval [-1, 1]. The value of x, in the open interval (-1, 1) for which the mean value theorem is satisfied, is",
+  "options": [
+   "-1/2",
+   "-1/3",
+   "1/3",
+   "1/2"
+  ],
+  "answer": 1,
+  "solution": "f'(x) = -2x + 3x² equals slope (f(1)-f(-1))/2 = (1-(-1))/2 = 1, giving 3x²-2x-1=0, x = 1 or -1/3; inside (-1,1) x = -1/3.",
+  "question_hi": "फलन f(x) = 1 - x² + x³ बंद अंतराल [-1, 1] में परिभाषित है। खुले अंतराल (-1, 1) में x का वह मान जिसके लिए माध्य मान प्रमेय संतुष्ट होता है, है",
+  "options_hi": [
+   "-1/2",
+   "-1/3",
+   "1/3",
+   "1/2"
+  ],
+  "solution_hi": "f'(x) = -2x + 3x² ढलान (f(1)-f(-1))/2 = 1 के बराबर है, जिससे 3x²-2x-1=0, x = 1 या -1/3; (-1,1) के अंदर x = -1/3।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 1 Q41 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-1/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability - Independent Events",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Suppose A and B are two independent events with probabilities P(A) ≠ 0 and P(B) ≠ 0. Let Ā and B̄ be their complements. Which one of the following statements is FALSE?",
+  "options": [
+   "P(A ∩ B) = P(A)P(B)",
+   "P(A | B) = P(A)",
+   "P(A ∪ B) = P(A) + P(B)",
+   "P(Ā ∩ B̄) = P(Ā)P(B̄)"
+  ],
+  "answer": 2,
+  "solution": "P(A ∪ B) = P(A) + P(B) - P(A∩B), and P(A∩B) ≠ 0 here, so C is false; the others follow from independence.",
+  "question_hi": "मान लें A और B दो स्वतंत्र घटनाएँ हैं जिनकी प्रायिकताएँ P(A) ≠ 0 और P(B) ≠ 0 हैं। Ā और B̄ उनके पूरक हों। निम्नलिखित में से कौन-सा कथन असत्य है?",
+  "options_hi": [
+   "P(A ∩ B) = P(A)P(B)",
+   "P(A | B) = P(A)",
+   "P(A ∪ B) = P(A) + P(B)",
+   "P(Ā ∩ B̄) = P(Ā)P(B̄)"
+  ],
+  "solution_hi": "P(A ∪ B) = P(A) + P(B) - P(A∩B), और यहाँ P(A∩B) ≠ 0 है, अतः C असत्य है; अन्य स्वतंत्रता से मिलते हैं।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 1 Q42 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-1/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Differential Equation - Initial Value Problem",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The solution of the differential equation d²y/dt² + 2 dy/dt + y = 0 with y(0) = y'(0) = 1 is",
+  "options": [
+   "(2 - t)e^t",
+   "(1 + 2t)e^(-t)",
+   "(2 + t)e^(-t)",
+   "(1 - 2t)e^t"
+  ],
+  "answer": 1,
+  "solution": "General solution y=(a+bt)e^(-t); y(0)=a=1, y'(0)=b-a=1 gives b=2, so y=(1+2t)e^(-t).",
+  "question_hi": "अवकल समीकरण d²y/dt² + 2 dy/dt + y = 0 का y(0) = y'(0) = 1 के साथ हल है",
+  "options_hi": [
+   "(2 - t)e^t",
+   "(1 + 2t)e^(-t)",
+   "(2 + t)e^(-t)",
+   "(1 - 2t)e^t"
+  ],
+  "solution_hi": "सामान्य हल y=(a+bt)e^(-t); y(0)=a=1, y'(0)=b-a=1 से b=2, अतः y=(1+2t)e^(-t)।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 1 Q43 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-1/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Complex Analysis - Contour Integration",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let z = x + iy be a complex variable. Consider that contour integration is performed along the unit circle in anticlockwise direction. Which one of the following statements is NOT TRUE?",
+  "options": [
+   "The residue of z/(z²-1) at z = 1 is 1/2",
+   "∮_C z² dz = 0",
+   "(1/(2πi)) ∮_C (1/z) dz = 1",
+   "z̄ (complex conjugate of z) is an analytical function"
+  ],
+  "answer": 3,
+  "solution": "z̄ = x - iy does not satisfy Cauchy-Riemann equations, so it is not analytic; the other statements are true.",
+  "question_hi": "मान लें z = x + iy एक सम्मिश्र चर है। मान लें परिरेखा समाकलन इकाई वृत्त के साथ वामावर्त दिशा में किया जाता है। निम्नलिखित में से कौन-सा कथन सत्य नहीं है?",
+  "options_hi": [
+   "z = 1 पर z/(z²-1) का अवशेष 1/2 है",
+   "∮_C z² dz = 0",
+   "(1/(2πi)) ∮_C (1/z) dz = 1",
+   "z̄ (z का सम्मिश्र संयुग्मी) एक विश्लेषिक फलन है"
+  ],
+  "solution_hi": "z̄ = x - iy Cauchy-Riemann समीकरण संतुष्ट नहीं करता, अतः यह विश्लेषिक नहीं है; अन्य कथन सत्य हैं।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 1 Q51 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-1/en.pdf",
+  "subject": "Signals and Systems",
+  "topic": "DFT Matrix - Circular Shift",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Two sequences [a, b, c] and [A, B, C] are related as [A, B, C]ᵀ = [[1, 1, 1], [1, W3⁻¹, W3⁻²], [1, W3⁻², W3⁻⁴]] [a, b, c]ᵀ, where W3 = e^(j2π/3). If another sequence [p, q, r] is derived as [p, q, r]ᵀ = [[1, 1, 1], [1, W3¹, W3²], [1, W3², W3⁴]] [[1, 0, 0], [0, W3², 0], [0, 0, W3⁴]] [A/3, B/3, C/3]ᵀ, then the relationship between the sequences [p, q, r] and [a, b, c] is",
+  "options": [
+   "[p, q, r] = [b, a, c]",
+   "[p, q, r] = [b, c, a]",
+   "[p, q, r] = [c, a, b]",
+   "[p, q, r] = [c, b, a]"
+  ],
+  "answer": 2,
+  "solution": "The second matrix is the inverse DFT and the diagonal factors W3², W3⁴ give a circular shift, yielding [p,q,r] = [c,a,b].",
+  "question_hi": "दो अनुक्रम [a, b, c] और [A, B, C] इस प्रकार संबंधित हैं: [A, B, C]ᵀ = [[1, 1, 1], [1, W3⁻¹, W3⁻²], [1, W3⁻², W3⁻⁴]] [a, b, c]ᵀ, जहाँ W3 = e^(j2π/3)। यदि एक अन्य अनुक्रम [p, q, r] इस प्रकार प्राप्त किया जाता है: [p, q, r]ᵀ = [[1, 1, 1], [1, W3¹, W3²], [1, W3², W3⁴]] [[1, 0, 0], [0, W3², 0], [0, 0, W3⁴]] [A/3, B/3, C/3]ᵀ, तो अनुक्रमों [p, q, r] और [a, b, c] के बीच संबंध है",
+  "options_hi": [
+   "[p, q, r] = [b, a, c]",
+   "[p, q, r] = [b, c, a]",
+   "[p, q, r] = [c, a, b]",
+   "[p, q, r] = [c, b, a]"
+  ],
+  "solution_hi": "दूसरा आव्यूह व्युत्क्रम DFT है और विकर्ण गुणक W3², W3⁴ वृत्तीय स्थानांतरण देते हैं, जिससे [p,q,r] = [c,a,b] मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 1 Q54 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-1/en.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Convolution - Impulse Shift",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The result of the convolution x(-t) * δ(-t - t0) is",
+  "options": [
+   "x(t + t0)",
+   "x(t - t0)",
+   "x(-t + t0)",
+   "x(-t - t0)"
+  ],
+  "answer": 3,
+  "solution": "δ(-t-t0) = δ(t+t0); convolution shifts x(-t) by -t0, giving x(-(t+t0)) = x(-t-t0).",
+  "question_hi": "संवलन x(-t) * δ(-t - t0) का परिणाम है",
+  "options_hi": [
+   "x(t + t0)",
+   "x(t - t0)",
+   "x(-t + t0)",
+   "x(-t - t0)"
+  ],
+  "solution_hi": "δ(-t-t0) = δ(t+t0); संवलन x(-t) को -t0 से स्थानांतरित करता है, जिससे x(-t-t0) मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2015,
+  "source": "GATE ECE 2015 Set 1 Q57 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2015-set-1/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Operators - Reasoning",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Operators □, ◇, → are defined by: a □ b = (a-b)/(a+b); a ◇ b = (a+b)/(a-b); a → b = ab. Find the value of (66 □ 6) → (66 ◇ 6).",
+  "options": [
+   "-2",
+   "-1",
+   "1",
+   "2"
+  ],
+  "answer": 2,
+  "solution": "66 □ 6 = 60/72 = 5/6 and 66 ◇ 6 = 72/60 = 6/5; product = 1.",
+  "question_hi": "संकारक □, ◇, → इस प्रकार परिभाषित हैं: a □ b = (a-b)/(a+b); a ◇ b = (a+b)/(a-b); a → b = ab। (66 □ 6) → (66 ◇ 6) का मान ज्ञात करें।",
+  "options_hi": [
+   "-2",
+   "-1",
+   "1",
+   "2"
+  ],
+  "solution_hi": "66 □ 6 = 60/72 = 5/6 और 66 ◇ 6 = 72/60 = 6/5; गुणनफल = 1।"
+ }
+]

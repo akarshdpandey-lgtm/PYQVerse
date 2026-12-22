@@ -1,0 +1,236 @@
+[
+  {
+    "exam": "GATE-EE",
+    "year": 2001,
+    "source": "GATE EE 2001 Q2.2; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-2001.pdf",
+    "subject": "Electric Circuits",
+    "topic": "Graph theory",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "A connected network of N > 2 nodes has at most one branch directly connecting any pair of nodes. Which of the following statements is true?",
+    "options": [
+      "The network must have at least N branches for one or more closed paths to exist",
+      "The network must have at least N-1 branches for one or more closed paths to exist",
+      "The network must have at least N+1 branches for one or more closed paths to exist",
+      "A closed path can exist with N-1 branches"
+    ],
+    "answer": 0,
+    "solution": "A tree on N nodes has N-1 branches and no closed path. One extra branch, making N branches, is the minimum that creates a closed path.",
+    "question_hi": "N > 2 नोडों के संबद्ध नेटवर्क में किसी भी नोड-युग्म को सीधे जोड़ने वाली अधिकतम एक शाखा है। निम्न में से कौन-सा कथन सत्य है?",
+    "options_hi": [
+      "एक या अधिक संवृत पथों हेतु नेटवर्क में कम से कम N शाखाएँ होनी चाहिए",
+      "एक या अधिक संवृत पथों हेतु नेटवर्क में कम से कम N-1 शाखाएँ होनी चाहिए",
+      "एक या अधिक संवृत पथों हेतु नेटवर्क में कम से कम N+1 शाखाएँ होनी चाहिए",
+      "N-1 शाखाओं से संवृत पथ बन सकता है"
+    ],
+    "solution_hi": "N नोडों के वृक्ष में N-1 शाखाएँ होती हैं और कोई संवृत पथ नहीं। एक अतिरिक्त शाखा, कुल N, संवृत पथ हेतु न्यूनतम है।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 2001,
+    "source": "GATE EE 2001 Q2.9; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-2001.pdf",
+    "subject": "Electrical Machines",
+    "topic": "Alternator regulation",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "A star-connected 440 V, 50 Hz alternator has per-phase synchronous reactance of 10 ohm. It supplies a balanced capacitive load current of 20 A. For zero voltage regulation, the load power factor should be approximately:",
+    "options": [
+      "0.80",
+      "0.866",
+      "0.90",
+      "0.92"
+    ],
+    "answer": 3,
+    "solution": "Phase voltage is 254 V. Zero regulation needs |E| = |V| where E = V + j10 x 20 at leading pf. Solving gives pf about 0.92 leading.",
+    "question_hi": "तारा-संबद्ध 440 V, 50 Hz अल्टरनेटर का प्रति-कला तुल्यकालिक प्रतिघात 10 ohm है। वह 20 A संतुलित धारितीय भार धारा देता है। शून्य वोल्टेज नियमन हेतु भार शक्ति गुणांक लगभग होना चाहिए:",
+    "options_hi": [
+      "0.80",
+      "0.866",
+      "0.90",
+      "0.92"
+    ],
+    "solution_hi": "कला वोल्टेज 254 V है। शून्य नियमन हेतु |E| = |V| चाहिए, जहाँ अग्रगामी pf पर E = V + j10 x 20। हल करने पर pf लगभग 0.92 अग्रगामी मिलता है।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 2001,
+    "source": "GATE EE 2001 Q2.24; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-2001.pdf",
+    "subject": "Power Electronics",
+    "topic": "Thyristor converter",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "A half-wave thyristor converter supplies a purely inductive load. If the triggering angle of the thyristor is 120 degrees, the extinction angle will be:",
+    "options": [
+      "240 degrees",
+      "180 degrees",
+      "300 degrees",
+      "120 degrees"
+    ],
+    "answer": 0,
+    "solution": "For a purely inductive load current returns to zero symmetrically about 180 degrees: conduction lasts 2(180-120) = 120 degrees, so extinction is at 120+120 = 240 degrees.",
+    "question_hi": "अर्ध-तरंग थायरिस्टर परिवर्तक विशुद्ध प्रेरकीय भार को आपूर्ति करता है। यदि थायरिस्टर का ट्रिगर कोण 120 अंश है, तो विलोपन कोण होगा:",
+    "options_hi": [
+      "240 अंश",
+      "180 अंश",
+      "300 अंश",
+      "120 अंश"
+    ],
+    "solution_hi": "विशुद्ध प्रेरकीय भार हेतु धारा 180 अंश के परितः सममित रूप से शून्य पर लौटती है: चालन 2(180-120) = 120 अंश रहता है, अतः विलोपन 120+120 = 240 अंश पर होता है।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 2001,
+    "source": "GATE EE 2001 Q2.25; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-2001.pdf",
+    "subject": "Power Electronics",
+    "topic": "Voltage source inverter",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "A single-phase full-bridge voltage source inverter feeds a purely inductive load in square-wave mode at 50 Hz. If the average load current is zero, the conduction duration of each feedback diode per cycle is:",
+    "options": [
+      "5 ms",
+      "10 ms",
+      "2.5 ms",
+      "20 ms"
+    ],
+    "answer": 0,
+    "solution": "With purely inductive load and zero average current, diode and transistor each conduct for half of each half-cycle, i.e. a quarter period: 20/4 = 5 ms.",
+    "question_hi": "एकल-कला पूर्ण-ब्रिज वोल्टेज स्रोत इन्वर्टर 50 Hz वर्ग-तरंग विधा में विशुद्ध प्रेरकीय भार को देता है। यदि औसत भार धारा शून्य है, तो प्रति चक्र प्रत्येक पुनर्भरण डायोड की चालन अवधि है:",
+    "options_hi": [
+      "5 ms",
+      "10 ms",
+      "2.5 ms",
+      "20 ms"
+    ],
+    "solution_hi": "विशुद्ध प्रेरकीय भार और शून्य औसत धारा पर डायोड व ट्रांजिस्टर प्रत्येक अर्ध-चक्र के आधे भाग तक चलते हैं, अर्थात चौथाई आवर्तकाल: 20/4 = 5 ms।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 2001,
+    "source": "GATE EE 2001 Q1.4; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-2001.pdf",
+    "subject": "Electric Circuits",
+    "topic": "Coupled inductors",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "Given two coupled inductors L1 and L2, their mutual inductance M satisfies:",
+    "options": [
+      "M = sqrt(L1^2 + L2^2)",
+      "M > (L1+L2)/2",
+      "M > sqrt(L1 L2)",
+      "M <= sqrt(L1 L2)"
+    ],
+    "answer": 3,
+    "solution": "M = k sqrt(L1 L2) with coupling coefficient k <= 1, so M <= sqrt(L1 L2).",
+    "question_hi": "दो युग्मित प्रेरक L1 और L2 दिए गए हैं, उनका अन्योन्य प्रेरकत्व M संतुष्ट करता है:",
+    "options_hi": [
+      "M = sqrt(L1^2 + L2^2)",
+      "M > (L1+L2)/2",
+      "M > sqrt(L1 L2)",
+      "M <= sqrt(L1 L2)"
+    ],
+    "solution_hi": "M = k sqrt(L1 L2) और युग्मन गुणांक k <= 1, अतः M <= sqrt(L1 L2)।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 2001,
+    "source": "GATE EE 2001 Q2.17; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-2001.pdf",
+    "subject": "Measurements",
+    "topic": "Ammeter shunt",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "A 100 microA ammeter has an internal resistance of 100 ohm. For extending its range to measure 500 microA, the shunt required is of resistance (in ohm):",
+    "options": [
+      "20.0",
+      "22.22",
+      "25.0",
+      "50.0"
+    ],
+    "answer": 2,
+    "solution": "Meter voltage at full scale is 100 microA x 100 ohm = 10 mV. Shunt carries 400 microA, so shunt resistance = 10 mV/400 microA = 25 ohm.",
+    "question_hi": "100 microA ऐमीटर का आंतरिक प्रतिरोध 100 ohm है। उसकी परास 500 microA मापने तक बढ़ाने हेतु आवश्यक शंट प्रतिरोध (ohm में) है:",
+    "options_hi": [
+      "20.0",
+      "22.22",
+      "25.0",
+      "50.0"
+    ],
+    "solution_hi": "पूर्ण स्केल पर मीटर वोल्टेज = 100 microA x 100 ohm = 10 mV। शंट 400 microA वहन करता है, अतः शंट प्रतिरोध = 10 mV/400 microA = 25 ohm।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 2001,
+    "source": "GATE EE 2001 Q1.6; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-2001.pdf",
+    "subject": "Electrical Machines",
+    "topic": "Transformer inrush",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "A single-phase transformer is to be switched to the supply to have minimum inrush current. The switch should be closed at:",
+    "options": [
+      "maximum supply voltage",
+      "zero supply voltage",
+      "half of maximum supply voltage",
+      "one-fourth of maximum supply voltage"
+    ],
+    "answer": 0,
+    "solution": "Flux lags voltage by 90 degrees; switching at voltage maximum makes the steady-state flux zero at closing, so no transient flux offset and minimum inrush.",
+    "question_hi": "एकल-कला ट्रांसफॉर्मर को न्यूनतम अंतर्वाह धारा हेतु आपूर्ति से जोड़ना है। स्विच बंद करना चाहिए:",
+    "options_hi": [
+      "अधिकतम आपूर्ति वोल्टेज पर",
+      "शून्य आपूर्ति वोल्टेज पर",
+      "अधिकतम आपूर्ति वोल्टेज के आधे पर",
+      "अधिकतम आपूर्ति वोल्टेज के चौथाई पर"
+    ],
+    "solution_hi": "फ्लक्स वोल्टेज से 90 अंश पश्च रहता है; वोल्टेज अधिकतम पर जोड़ने से बंद करने के क्षण स्थायी फ्लक्स शून्य होता है, अतः क्षणिक फ्लक्स विस्थापन नहीं और अंतर्वाह न्यूनतम।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 2001,
+    "source": "GATE EE 2001 Q1.10; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-2001.pdf",
+    "subject": "Electrical Machines",
+    "topic": "Synchronous reactance",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "Xd, Xd' and Xd'' are the steady-state d-axis synchronous reactance, transient d-axis reactance and sub-transient d-axis reactance of a synchronous machine respectively. Which of the following statements is true?",
+    "options": [
+      "Xd > Xd' > Xd''",
+      "Xd'' > Xd' > Xd",
+      "Xd' > Xd'' > Xd",
+      "Xd > Xd'' > Xd'"
+    ],
+    "answer": 0,
+    "solution": "Damper and field shielding progressively reduce effective reactance in sub-transient and transient periods, so Xd > Xd' > Xd''.",
+    "question_hi": "Xd, Xd' और Xd'' क्रमशः तुल्यकालिक मशीन के स्थायी-अवस्था d-अक्ष तुल्यकालिक प्रतिघात, क्षणिक d-अक्ष प्रतिघात और उप-क्षणिक d-अक्ष प्रतिघात हैं। कौन-सा कथन सत्य है?",
+    "options_hi": [
+      "Xd > Xd' > Xd''",
+      "Xd'' > Xd' > Xd",
+      "Xd' > Xd'' > Xd",
+      "Xd > Xd'' > Xd'"
+    ],
+    "solution_hi": "अवमंदक और क्षेत्र परिरक्षण उप-क्षणिक व क्षणिक अवधियों में प्रभावी प्रतिघात क्रमशः घटाते हैं, अतः Xd > Xd' > Xd''।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 2001,
+    "source": "GATE EE 2001 Q2.13; unofficial key, independently verified; https://gateforum.com/wp-content/uploads/2013/01/EE-2001.pdf",
+    "subject": "Power Systems",
+    "topic": "Governor characteristics",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "A power system has two synchronous generators with governor-turbine characteristics P1 = 50(50 - f) and P2 = 100(51 - f), where f is system frequency in Hz and P1, P2 are power outputs in MW. Assuming the system is lossless, the system frequency for a total load of 400 MW is:",
+    "options": [
+      "47.5 Hz",
+      "48.0 Hz",
+      "48.5 Hz",
+      "49.0 Hz"
+    ],
+    "answer": 1,
+    "solution": "P1+P2 = 50(50-f)+100(51-f) = 7600-150f = 400, giving f = 48.0 Hz.",
+    "question_hi": "शक्ति तंत्र में दो तुल्यकालिक जनित्र हैं जिनके गवर्नर-टर्बाइन अभिलक्षण P1 = 50(50 - f) और P2 = 100(51 - f) हैं, जहाँ f Hz में तंत्र आवृत्ति और P1, P2 MW में शक्ति निर्गत हैं। तंत्र को हानिरहित मानते हुए 400 MW कुल भार हेतु तंत्र आवृत्ति है:",
+    "options_hi": [
+      "47.5 Hz",
+      "48.0 Hz",
+      "48.5 Hz",
+      "49.0 Hz"
+    ],
+    "solution_hi": "P1+P2 = 50(50-f)+100(51-f) = 7600-150f = 400, जिससे f = 48.0 Hz।"
+  }
+]

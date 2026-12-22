@@ -1,0 +1,548 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 2006,
+  "source": "GATE EE 2006, 12 Feb 2006, IIT Kharagpur, Q1 https://www.qualifygate.com/gate-previous-years-papers/ee/2006/",
+  "subject": "Engineering Mathematics",
+  "topic": "Integration",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The volume of a cone of height H and base radius R is V = integral_0^H pi R^2 (1-h/H)^2 dh. An equivalent expression using cylindrical shells is",
+  "options": [
+   "integral_0^R 2 pi r H (1-r/R) dr",
+   "integral_0^R pi r^2 H dr",
+   "integral_0^H 2 pi h R dh",
+   "integral_0^R 2 pi r (H-r) dr"
+  ],
+  "answer": 0,
+  "solution": "A shell at radius r has height H(1-r/R) and circumference 2 pi r, so dV=2 pi r H(1-r/R) dr.",
+  "question_hi": "ऊँचाई H व आधार त्रिज्या R के शंकु का आयतन V=integral_0^H pi R^2(1-h/H)^2 dh है। बेलनाकार कोशों से तुल्य व्यंजक है",
+  "options_hi": [
+   "integral_0^R 2 pi r H (1-r/R) dr",
+   "integral_0^R pi r^2 H dr",
+   "integral_0^H 2 pi h R dh",
+   "integral_0^R 2 pi r (H-r) dr"
+  ],
+  "solution_hi": "त्रिज्या r के कोश की ऊँचाई H(1-r/R) है, अतः dV=2 pi r H(1-r/R)dr।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2006,
+  "source": "GATE EE 2006, 12 Feb 2006, IIT Kharagpur, Q3 https://www.qualifygate.com/gate-previous-years-papers/ee/2006/",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Two fair dice are thrown and r is the sum of numbers shown. Which statement is correct?",
+  "options": [
+   "P(r=8 | r is even) = 5/18",
+   "P(r=8 | r/4 is an integer) = 5/9",
+   "P(r=8) = 5/9",
+   "P(r=8 | r/4 is an integer) = 1/9"
+  ],
+  "answer": 1,
+  "solution": "r divisible by 4 means r=4,8,12 with 3+5+1=9 outcomes; r=8 has 5 outcomes, so conditional probability is 5/9.",
+  "question_hi": "दो निष्पक्ष पासे फेंके जाते हैं और r योग है। सही कथन है",
+  "options_hi": [
+   "P(r=8 | r is even) = 5/18",
+   "P(r=8 | r/4 is an integer) = 5/9",
+   "P(r=8) = 5/9",
+   "P(r=8 | r/4 is an integer) = 1/9"
+  ],
+  "solution_hi": "r के 4 से विभाज्य होने पर 9 परिणाम हैं, जिनमें r=8 के 5 हैं, अतः प्रायिकता 5/9।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2006,
+  "source": "GATE EE 2006, 12 Feb 2006, IIT Kharagpur, Q5 https://www.qualifygate.com/gate-previous-years-papers/ee/2006/",
+  "subject": "Electric Circuits",
+  "topic": "LC transient",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An ideal capacitor charged to voltage V0 is connected across an ideal inductor at t=0, with zero initial inductor current and omega0=1/sqrt(LC). The capacitor voltage is",
+  "options": [
+   "V0 sin(omega0 t)",
+   "V0 cos(omega0 t)",
+   "V0 e^(-omega0 t)",
+   "V0 (1-cos(omega0 t))"
+  ],
+  "answer": 1,
+  "solution": "Undamped LC oscillation with vC(0)=V0 and dvC/dt(0)=0 gives vC=V0 cos(omega0 t).",
+  "question_hi": "V0 तक आवेशित आदर्श संधारित्र t=0 पर आदर्श प्रेरक से जोड़ा जाता है, प्रेरक धारा प्रारंभ में शून्य, omega0=1/sqrt(LC)। संधारित्र वोल्टेज है",
+  "options_hi": [
+   "V0 sin(omega0 t)",
+   "V0 cos(omega0 t)",
+   "V0 e^(-omega0 t)",
+   "V0 (1-cos(omega0 t))"
+  ],
+  "solution_hi": "अवमंदन-रहित LC दोलन में vC(0)=V0 से vC=V0 cos(omega0 t)।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2006,
+  "source": "GATE EE 2006, 12 Feb 2006, IIT Kharagpur, Q7 https://www.qualifygate.com/gate-previous-years-papers/ee/2006/",
+  "subject": "Electric Circuits",
+  "topic": "RMS power",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A heater consumes 2.3 kWh in 1 hour on 230 V AC supply. If supplied with a 400 V peak-to-peak square wave, the power consumed is",
+  "options": [
+   "1.15 kW",
+   "1.739 kW",
+   "2.3 kW",
+   "4.6 kW"
+  ],
+  "answer": 1,
+  "solution": "R=230^2/2300=23 ohm. Square wave peak is 200 V, so RMS is 200 V and P=200^2/23=1.739 kW.",
+  "question_hi": "एक हीटर 230 V AC पर 1 घंटे में 2.3 kWh लेता है। 400 V शिखर-से-शिखर वर्ग तरंग पर शक्ति होगी",
+  "options_hi": [
+   "1.15 kW",
+   "1.739 kW",
+   "2.3 kW",
+   "4.6 kW"
+  ],
+  "solution_hi": "R=23 ohm; वर्ग तरंग का RMS 200 V है, अतः P=200^2/23=1.739 kW।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2006,
+  "source": "GATE EE 2006, 12 Feb 2006, IIT Kharagpur, Q18 https://www.qualifygate.com/gate-previous-years-papers/ee/2006/",
+  "subject": "Signals and Systems",
+  "topic": "Laplace transform",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "For the running-integration system y(t)=integral_(-infinity)^t x(tau) d tau, which statement is true?",
+  "options": [
+   "It has a finite zero at s=0",
+   "Its double-sided Laplace transform has no finite zeroes",
+   "It is BIBO stable",
+   "It is memoryless"
+  ],
+  "answer": 1,
+  "solution": "Transfer function is 1/s, which has a pole at origin and no finite zero.",
+  "question_hi": "चालू-समाकलन तंत्र y(t)=integral_(-infinity)^t x(tau)d tau के लिए सही कथन है",
+  "options_hi": [
+   "s=0 पर परिमित शून्य है",
+   "इसके द्विपक्षीय लाप्लास रूपांतरण का कोई परिमित शून्य नहीं है",
+   "यह BIBO स्थिर है",
+   "यह स्मृतिहीन है"
+  ],
+  "solution_hi": "अंतरण फलन 1/s है, जिसमें मूलबिंदु पर ध्रुव है और कोई परिमित शून्य नहीं।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2006,
+  "source": "GATE EE 2006, 12 Feb 2006, IIT Kharagpur, Q23 https://www.qualifygate.com/gate-previous-years-papers/ee/2006/",
+  "subject": "Electrical Machines",
+  "topic": "Parallel transformers",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Two transformers in parallel share load in proportion to their kVA ratings. The first is 500 kVA with leakage impedance 0.05 pu on its own base. The second is 250 kVA. For proportional sharing, its leakage impedance on its own base should be",
+  "options": [
+   "0.025 pu",
+   "0.10 pu",
+   "0.05 pu",
+   "0.20 pu"
+  ],
+  "answer": 2,
+  "solution": "Proportional sharing requires equal pu impedance on each transformer's own kVA base, i.e. 0.05 pu.",
+  "question_hi": "समानांतर दो ट्रांसफॉर्मर भार kVA रेटिंग के अनुपात में बाँटते हैं। पहला 500 kVA, क्षरण प्रतिबाधा अपने आधार पर 0.05 pu है। दूसरा 250 kVA है। अनुपाती बँटवारे हेतु उसकी प्रतिबाधा अपने आधार पर होगी",
+  "options_hi": [
+   "0.025 pu",
+   "0.10 pu",
+   "0.05 pu",
+   "0.20 pu"
+  ],
+  "solution_hi": "अनुपाती बँटवारे हेतु प्रत्येक के अपने kVA आधार पर pu प्रतिबाधा बराबर होनी चाहिए, अर्थात 0.05 pu।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2006,
+  "source": "GATE EE 2006, 12 Feb 2006, IIT Kharagpur, Q26 https://www.qualifygate.com/gate-previous-years-papers/ee/2006/",
+  "subject": "Electrical Machines",
+  "topic": "DC machine",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A 220 V DC machine supplies 20 A at 200 V as a generator, armature resistance 0.2 ohm. Operated as a motor at the same terminal voltage and current with flux increased by 10%, the ratio of motor speed to generator speed is approximately",
+  "options": [
+   "0.87",
+   "1.02",
+   "1.10",
+   "0.95"
+  ],
+  "answer": 0,
+  "solution": "Eg=200+20x0.2=204 V; motor back EMF=200-4=196 V. Speed proportional to E/flux, ratio=(196/1.1)/204=0.87.",
+  "question_hi": "220 V DC मशीन जनित्र के रूप में 200 V पर 20 A देती है, आर्मेचर प्रतिरोध 0.2 ohm। उसी वोल्टेज व धारा पर मोटर के रूप में, फ्लक्स 10% बढ़ाकर, मोटर व जनित्र गति का अनुपात लगभग है",
+  "options_hi": [
+   "0.87",
+   "1.02",
+   "1.10",
+   "0.95"
+  ],
+  "solution_hi": "Eg=204 V, पश्च EMF=196 V; गति E/flux के समानुपाती है, अनुपात (196/1.1)/204=0.87।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2006,
+  "source": "GATE EE 2006, 12 Feb 2006, IIT Kharagpur, Q30 https://www.qualifygate.com/gate-previous-years-papers/ee/2006/",
+  "subject": "Electrical Machines",
+  "topic": "Induction motor V/f",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 4-pole induction motor with constant V/f runs at 1440 rpm at 50 Hz, 400 V. At 30 Hz with constant load torque, its speed is approximately",
+  "options": [
+   "900 rpm",
+   "864 rpm",
+   "840 rpm",
+   "720 rpm"
+  ],
+  "answer": 2,
+  "solution": "At 50 Hz synchronous speed is 1500 rpm, slip speed 60 rpm. Constant torque keeps slip speed about 60 rpm; at 30 Hz synchronous speed is 900 rpm, so rotor speed is 840 rpm.",
+  "question_hi": "स्थिर V/f वाला 4-ध्रुव प्रेरण मोटर 50 Hz पर 1440 rpm चलता है। स्थिर भार बलाघूर्ण पर 30 Hz पर गति लगभग होगी",
+  "options_hi": [
+   "900 rpm",
+   "864 rpm",
+   "840 rpm",
+   "720 rpm"
+  ],
+  "solution_hi": "स्लिप गति 60 rpm रहती है; 30 Hz पर तुल्यकालिक गति 900 rpm, अतः रोटर गति 840 rpm।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2006,
+  "source": "GATE EE 2006, 12 Feb 2006, IIT Kharagpur, Q34 https://www.qualifygate.com/gate-previous-years-papers/ee/2006/",
+  "subject": "Electrical Machines",
+  "topic": "Synchronous motor",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A 3-phase, 400 V, 5 kW star-connected synchronous motor has synchronous reactance 10 ohm/phase. At 50% load and unity power factor, excitation is increased by 1% and load is adjusted to restore unity power factor. The new load is approximately",
+  "options": [
+   "67.9% of rated",
+   "50% of rated",
+   "55% of rated",
+   "75% of rated"
+  ],
+  "answer": 0,
+  "solution": "Vph=230.9 V, initial I=3.61 A, |E|=sqrt(230.9^2+36.1^2)=233.7 V. New |E|=236.0 V; at unity pf 10I=sqrt(236^2-230.9^2), giving P about 3.39 kW, i.e. 67.9%.",
+  "question_hi": "3-फेज़, 400 V, 5 kW स्टार तुल्यकालिक मोटर की तुल्यकालिक प्रतिघात 10 ohm/फेज़ है। 50% भार, इकाई शक्ति गुणक पर उत्तेजन 1% बढ़ाकर भार इकाई शक्ति गुणक हेतु समायोजित किया जाता है। नया भार लगभग है",
+  "options_hi": [
+   "67.9% of rated",
+   "50% of rated",
+   "55% of rated",
+   "75% of rated"
+  ],
+  "solution_hi": "|E| 233.7 V से 236.0 V होता है; इकाई शक्ति गुणक पर शक्ति लगभग 3.39 kW अर्थात 67.9%।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2006,
+  "source": "GATE EE 2006, 12 Feb 2006, IIT Kharagpur, Q40 https://www.qualifygate.com/gate-previous-years-papers/ee/2006/",
+  "subject": "Power Systems",
+  "topic": "Power factor correction",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 400 V 3-phase source supplies a star load of 12 sqrt(3) kVA at 0.8 pf lagging. The delta-connected capacitor bank rating required for unity power factor is",
+  "options": [
+   "6.24 kVAR",
+   "9.60 kVAR",
+   "10.39 kVAR",
+   "12.47 kVAR"
+  ],
+  "answer": 3,
+  "solution": "Reactive power of load Q=12 sqrt(3) x 0.6=12.47 kVAR, which the capacitor bank must supply.",
+  "question_hi": "400 V 3-फेज़ स्रोत 0.8 पश्चगामी शक्ति गुणक पर 12 sqrt(3) kVA स्टार भार को आपूर्ति करता है। इकाई शक्ति गुणक हेतु डेल्टा संधारित्र बैंक रेटिंग है",
+  "options_hi": [
+   "6.24 kVAR",
+   "9.60 kVAR",
+   "10.39 kVAR",
+   "12.47 kVAR"
+  ],
+  "solution_hi": "भार की प्रतिघाती शक्ति Q=12 sqrt(3)x0.6=12.47 kVAR है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2006,
+  "source": "GATE EE 2006, 12 Feb 2006, IIT Kharagpur, Q41 https://www.qualifygate.com/gate-previous-years-papers/ee/2006/",
+  "subject": "Power Systems",
+  "topic": "Per-unit system",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A load is 0.72 pu on the load-side transformer base. With system base 10 MVA and 69 kV in the load circuit, and bases following transformer ratios, the load in pu referred to the generator side is",
+  "options": [
+   "0.36",
+   "0.72",
+   "1.44",
+   "depends on transformer impedance"
+  ],
+  "answer": 1,
+  "solution": "When voltage bases follow transformer turns ratios, per-unit power is invariant across the transformer, so it remains 0.72 pu.",
+  "question_hi": "भार, भार-पक्ष ट्रांसफॉर्मर आधार पर 0.72 pu है। तंत्र आधार 10 MVA व भार परिपथ में 69 kV, आधार ट्रांसफॉर्मर अनुपात अनुसार हों, तो जनित्र पक्ष पर भार pu में है",
+  "options_hi": [
+   "0.36",
+   "0.72",
+   "1.44",
+   "ट्रांसफॉर्मर प्रतिबाधा पर निर्भर"
+  ],
+  "solution_hi": "वोल्टेज आधार ट्रांसफॉर्मर अनुपात अनुसार हों तो pu शक्ति अपरिवर्तित रहती है, अर्थात 0.72 pu।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2006,
+  "source": "GATE EE 2006, 12 Feb 2006, IIT Kharagpur, Q45 https://www.qualifygate.com/gate-previous-years-papers/ee/2006/",
+  "subject": "Power Systems",
+  "topic": "Symmetrical components",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Line-voltage sequence components are Vab1 = X angle theta1 and Vab2 = Y angle theta2 in pu on respective bases. The phase-to-neutral sequence voltages in pu are",
+  "options": [
+   "Van1=X angle(theta1+30), Van2=Y angle(theta2-30)",
+   "Van1=X angle(theta1-30), Van2=Y angle(theta2+30)",
+   "Van1=X angle theta1, Van2=Y angle theta2",
+   "Van1=Y angle(theta1-30), Van2=X angle(theta2+30)"
+  ],
+  "answer": 1,
+  "solution": "Positive-sequence line voltage leads phase voltage by 30 degrees; negative-sequence line voltage lags by 30 degrees, in pu magnitudes are equal.",
+  "question_hi": "लाइन-वोल्टेज अनुक्रम घटक Vab1=X angle theta1 और Vab2=Y angle theta2 pu में हैं। फेज़-न्यूट्रल अनुक्रम वोल्टेज pu में हैं",
+  "options_hi": [
+   "Van1=X angle(theta1+30), Van2=Y angle(theta2-30)",
+   "Van1=X angle(theta1-30), Van2=Y angle(theta2+30)",
+   "Van1=X angle theta1, Van2=Y angle theta2",
+   "Van1=Y angle(theta1-30), Van2=X angle(theta2+30)"
+  ],
+  "solution_hi": "धनात्मक अनुक्रम में लाइन वोल्टेज फेज़ से 30 degree आगे, ऋणात्मक में 30 degree पीछे होता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2006,
+  "source": "GATE EE 2006, 12 Feb 2006, IIT Kharagpur, Q55 https://www.qualifygate.com/gate-previous-years-papers/ee/2006/",
+  "subject": "Measurements",
+  "topic": "Wheatstone bridge",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In a Wheatstone bridge, R1 and R4 are opposite arms and R3 and R2 are the other pair of opposite arms. Balance condition is",
+  "options": [
+   "R1=R2R4/R3",
+   "R1=R2R3/R4",
+   "R1=R3R4/R2",
+   "R1=R2+R3+R4"
+  ],
+  "answer": 1,
+  "solution": "Balance requires product of opposite arms equal: R1R4=R2R3, so R1=R2R3/R4.",
+  "question_hi": "व्हीटस्टोन सेतु में R1 व R4 सम्मुख भुजाएँ हैं और R3 व R2 दूसरी सम्मुख जोड़ी हैं। संतुलन शर्त है",
+  "options_hi": [
+   "R1=R2R4/R3",
+   "R1=R2R3/R4",
+   "R1=R3R4/R2",
+   "R1=R2+R3+R4"
+  ],
+  "solution_hi": "सम्मुख भुजाओं के गुणनफल बराबर हों: R1R4=R2R3, अतः R1=R2R3/R4।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2006,
+  "source": "GATE EE 2006, 12 Feb 2006, IIT Kharagpur, Q58 https://www.qualifygate.com/gate-previous-years-papers/ee/2006/",
+  "subject": "Measurements",
+  "topic": "Current transformer",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A 200/1 CT has 200 secondary turns. At primary current 160 A, ratio error is -0.5% and phase error is 30 minutes. If secondary turns are reduced by 1, the new ratio and phase errors are approximately",
+  "options": [
+   "0.0% and 30 minutes",
+   "-1.0% and 30 minutes",
+   "0.5% and 0 minutes",
+   "-0.5% and 60 minutes"
+  ],
+  "answer": 0,
+  "solution": "Reducing secondary turns by 1 in 200 raises secondary current by about 0.5%, cancelling -0.5% ratio error; phase error is essentially unchanged.",
+  "question_hi": "200/1 CT में द्वितीयक फेरे 200 हैं। प्राथमिक धारा 160 A पर अनुपात त्रुटि -0.5% व कला त्रुटि 30 मिनट है। द्वितीयक फेरे 1 घटाने पर नई त्रुटियाँ लगभग होंगी",
+  "options_hi": [
+   "0.0% and 30 minutes",
+   "-1.0% and 30 minutes",
+   "0.5% and 0 minutes",
+   "-0.5% and 60 minutes"
+  ],
+  "solution_hi": "फेरे 1/200 घटाने से द्वितीयक धारा लगभग 0.5% बढ़ती है, अनुपात त्रुटि शून्य के निकट; कला त्रुटि अपरिवर्तित।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2006,
+  "source": "GATE EE 2006, 12 Feb 2006, IIT Kharagpur, Q60 https://www.qualifygate.com/gate-previous-years-papers/ee/2006/",
+  "subject": "Measurements",
+  "topic": "Error analysis",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "w=xy/z. x accuracy is +/-0.5% of reading, y accuracy +/-1% of full scale (100), z accuracy +/-1.5% of reading. Readings are x=80, y=20, z=50. Maximum error in w is",
+  "options": [
+   "+/-3.0% of reading",
+   "+/-5.0% of reading",
+   "+/-6.0% of reading",
+   "+/-7.0% of reading"
+  ],
+  "answer": 3,
+  "solution": "y error is +/-1 on reading 20, i.e. 5%. Total worst-case =0.5+5+1.5=7.0%.",
+  "question_hi": "w=xy/z। x शुद्धता पठन का +/-0.5%, y पूर्ण पैमाने (100) का +/-1%, z पठन का +/-1.5% है। पठन x=80, y=20, z=50 हैं। w में अधिकतम त्रुटि है",
+  "options_hi": [
+   "+/-3.0% of reading",
+   "+/-5.0% of reading",
+   "+/-6.0% of reading",
+   "+/-7.0% of reading"
+  ],
+  "solution_hi": "y त्रुटि 20 पर +/-1 अर्थात 5%; कुल 0.5+5+1.5=7.0%।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2006,
+  "source": "GATE EE 2006, 12 Feb 2006, IIT Kharagpur, Q72 https://www.qualifygate.com/gate-previous-years-papers/ee/2006/",
+  "subject": "Digital Circuits",
+  "topic": "8085 programming",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "In an 8085 delay subroutine, H and L are loaded with 255 each; LOOP: DCR L; JNZ LOOP; DCR H; JNZ LOOP. The number of times DCR L is executed is",
+  "options": [
+   "255",
+   "65025",
+   "65280",
+   "65279"
+  ],
+  "answer": 3,
+  "solution": "First pass executes DCR L 255 times; H then decrements and L wraps to 255, giving 256 executions for each of the remaining 254 passes: 255+254x256=65279.",
+  "question_hi": "8085 विलंब सबरूटीन में H व L में 255-255 भरे जाते हैं; LOOP: DCR L; JNZ LOOP; DCR H; JNZ LOOP। DCR L कितनी बार निष्पादित होगा",
+  "options_hi": [
+   "255",
+   "65025",
+   "65280",
+   "65279"
+  ],
+  "solution_hi": "पहले चक्र में 255 बार, शेष 254 चक्रों में 256-256 बार: कुल 65279।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2006,
+  "source": "GATE EE 2006, 12 Feb 2006, IIT Kharagpur, Q78 https://www.qualifygate.com/gate-previous-years-papers/ee/2006/",
+  "subject": "Power Electronics",
+  "topic": "Controlled rectifier",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A 3-phase fully controlled bridge with freewheeling diode is fed from 400 V, 50 Hz supply, firing angle 60 degrees, constant load current 10 A. Input displacement factor and input power factor are approximately",
+  "options": [
+   "0.867 and 0.828",
+   "0.500 and 0.478",
+   "0.866 and 0.866",
+   "1.000 and 0.955"
+  ],
+  "answer": 0,
+  "solution": "With freewheeling at alpha=60 degrees, fundamental input current displacement gives IDF about 0.867; distortion reduces IPF to about 0.828.",
+  "question_hi": "फ्रीव्हीलिंग डायोड सहित 3-फेज़ पूर्ण नियंत्रित ब्रिज 400 V, 50 Hz से, फायरिंग कोण 60 degree, स्थिर भार धारा 10 A पर है। निवेश विस्थापन गुणक व शक्ति गुणक लगभग हैं",
+  "options_hi": [
+   "0.867 and 0.828",
+   "0.500 and 0.478",
+   "0.866 and 0.866",
+   "1.000 and 0.955"
+  ],
+  "solution_hi": "alpha=60 degree पर मूल निवेश धारा से IDF लगभग 0.867 और विकृति सहित IPF लगभग 0.828।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2006,
+  "source": "GATE EE 2006, 12 Feb 2006, IIT Kharagpur, Q80 https://www.qualifygate.com/gate-previous-years-papers/ee/2006/",
+  "subject": "Power Electronics",
+  "topic": "PWM inverter",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A single-phase PWM inverter uses a single pulse of width 2d per half-cycle. Output is free from 5th harmonic when pulse width is 144 degrees. The 3rd harmonic as percentage of maximum fundamental, Vo3/Vo1max, is",
+  "options": [
+   "9.80%",
+   "19.60%",
+   "29.40%",
+   "33.33%"
+  ],
+  "answer": 1,
+  "solution": "For single-pulse PWM, Von proportional to (1/n)sin(nd). With 2d=144 degrees, d=72 degrees; Vo3/Vo1max = sin(216 degrees)/3 in magnitude =0.196, i.e. 19.60%.",
+  "question_hi": "एकल-फेज़ PWM इन्वर्टर प्रति अर्ध-चक्र 2d चौड़ाई का एकल स्पंद उपयोग करता है। स्पंद चौड़ाई 144 degree पर 5वाँ हार्मोनिक अनुपस्थित है। Vo3/Vo1max प्रतिशत है",
+  "options_hi": [
+   "9.80%",
+   "19.60%",
+   "29.40%",
+   "33.33%"
+  ],
+  "solution_hi": "d=72 degree; Vo3/Vo1max=|sin(216 degree)|/3=0.196 अर्थात 19.60%।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2006,
+  "source": "GATE EE 2006, 12 Feb 2006, IIT Kharagpur, Q13 https://www.qualifygate.com/gate-previous-years-papers/ee/2006/",
+  "subject": "Signals and Systems",
+  "topic": "Bounded signals",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "y(t)=e^(-|x(t)|). y(t) is bounded",
+  "options": [
+   "only if x(t) is bounded",
+   "only if x(t) is unbounded",
+   "for all x(t) except unbounded",
+   "even when x(t) is not bounded"
+  ],
+  "answer": 3,
+  "solution": "e^(-|x|) lies in (0,1] for all real x, hence always bounded.",
+  "question_hi": "y(t)=e^(-|x(t)|)। y(t) परिबद्ध है",
+  "options_hi": [
+   "केवल x(t) परिबद्ध हो तो",
+   "केवल x(t) अपरिबद्ध हो तो",
+   "अपरिबद्ध छोड़ सभी x(t) हेतु",
+   "x(t) अपरिबद्ध हो तब भी"
+  ],
+  "solution_hi": "e^(-|x|) सदैव (0,1] में रहता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2006,
+  "source": "GATE EE 2006, 12 Feb 2006, IIT Kharagpur, Q15 https://www.qualifygate.com/gate-previous-years-papers/ee/2006/",
+  "subject": "Signals and Systems",
+  "topic": "Impulse response",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "y[n]-0.8y[n-1]=x[n]+1.25x[n+1]. Right-sided impulse response h[n] is",
+  "options": [
+   "negative for all n",
+   "zero for n<0",
+   "alternating in sign",
+   "non-negative"
+  ],
+  "answer": 3,
+  "solution": "h[-1]=1.25, h[0]=2, then h[n]=0.8 h[n-1] for n>=1, all non-negative.",
+  "question_hi": "y[n]-0.8y[n-1]=x[n]+1.25x[n+1]। दक्षिण-पक्षीय आवेग अनुक्रिया h[n] है",
+  "options_hi": [
+   "सभी n हेतु ऋणात्मक",
+   "n<0 हेतु शून्य",
+   "चिह्न बदलती",
+   "ऋणेतर"
+  ],
+  "solution_hi": "h[-1]=1.25, h[0]=2, आगे ज्यामितीय क्षय, सभी ऋणेतर।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2006,
+  "source": "GATE EE 2006, 12 Feb 2006, IIT Kharagpur, Q31 https://www.qualifygate.com/gate-previous-years-papers/ee/2006/",
+  "subject": "Electrical Machines",
+  "topic": "Single-phase induction motor",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "For single-phase capacitor-start induction motor, valid statement is",
+  "options": [
+   "direction cannot be changed",
+   "direction can be changed by reversing main winding terminals",
+   "it has no starting torque",
+   "centrifugal switch is in main winding"
+  ],
+  "answer": 1,
+  "solution": "Reversing main (or auxiliary) winding relative to other reverses rotating field and direction.",
+  "question_hi": "एकल-फेज़ संधारित्र-प्रारंभ प्रेरण मोटर हेतु वैध कथन है",
+  "options_hi": [
+   "दिशा नहीं बदली जा सकती",
+   "मुख्य कुंडली सिरे उलटकर दिशा बदली जा सकती है",
+   "प्रारंभ बलाघूर्ण नहीं होता",
+   "अपकेंद्री स्विच मुख्य कुंडली में होता है"
+  ],
+  "solution_hi": "मुख्य कुंडली उलटने से घूर्णी क्षेत्र व दिशा उलट जाती है।"
+ }
+]

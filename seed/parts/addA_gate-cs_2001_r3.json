@@ -1,0 +1,132 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2001,
+  "source": "GATE CSE 2001 Q1 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2001/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Asymptotic Notation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let f(n) = n2 log n and g(n) = n(log n)10 be two positive functions of n. Which of the following statements is correct?",
+  "options": [
+   "f(n) = O(g(n)) and g(n) ≠ O(f(n))",
+   "g(n) = O(f(n)) and f(n) ≠ O(g(n))",
+   "f(n) ≠ O(g(n)) and g(n) ≠ O(f(n))",
+   "f(n) = O(g(n)) and g(n) = O(f(n))"
+  ],
+  "answer": 1,
+  "solution": "n(log n)^10 grows slower than n^2 log n, so g = O(f) but f is not O(g).",
+  "question_hi": "माना f(n) = n^2 log n और g(n) = n(log n)^10, n के दो धनात्मक फलन हैं। निम्न में से कौन-सा कथन सही है?",
+  "options_hi": [
+   "f(n) = O(g(n)) and g(n) ≠ O(f(n))",
+   "g(n) = O(f(n)) and f(n) ≠ O(g(n))",
+   "f(n) ≠ O(g(n)) and g(n) ≠ O(f(n))",
+   "f(n) = O(g(n)) and g(n) = O(f(n))"
+  ],
+  "solution_hi": "n(log n)^10, n^2 log n से धीरे बढ़ता है, इसलिए g = O(f) परंतु f, O(g) नहीं है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2001,
+  "source": "GATE CSE 2001 Q3 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2001/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Quick Sort",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Randomized quicksort is an extension of quicksort where the pivot is chosen randomly. What is the worst case complexity of sorting n numbers using randomized quicksort?",
+  "options": [
+   "O(n)",
+   "O(n Log n)",
+   "O(n2)",
+   "O(n!)"
+  ],
+  "answer": 2,
+  "solution": "Random pivot choice does not remove the worst case: repeatedly extreme pivots give O(n^2).",
+  "question_hi": "Randomized quicksort, quicksort का विस्तार है जिसमें pivot randomly चुना जाता है। n संख्याओं को sort करने की worst case complexity क्या है?",
+  "options_hi": [
+   "O(n)",
+   "O(n Log n)",
+   "O(n2)",
+   "O(n!)"
+  ],
+  "solution_hi": "Random pivot चुनने से worst case खत्म नहीं होता: बार-बार extreme pivot मिलने पर O(n^2) लगता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2001,
+  "source": "GATE CSE 2001 Q9 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2001/en.pdf",
+  "subject": "Computer Organization",
+  "topic": "Microprogramming",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Arrange the following configuration for CPU in decreasing order of operating speeds: Hardwired control, vertical micro- programming, horizontal micro-programming",
+  "options": [
+   "Hardwired control, vertical micro-programming, horizontal micro-programming",
+   "Hardwired control, horizontal micro- programming, vertical micro-programming",
+   "Horizontal micro-programming, vertical micro-programming, hardwired control",
+   "Vertical micro-programming, horizontal micro-programming, hardwired control"
+  ],
+  "answer": 1,
+  "solution": "Hardwired control is fastest, then horizontal microprogramming, then vertical microprogramming.",
+  "question_hi": "CPU के निम्न configurations को operating speeds के घटते क्रम में व्यवस्थित कीजिए: Hardwired control, vertical micro-programming, horizontal micro-programming",
+  "options_hi": [
+   "Hardwired control, vertical micro-programming, horizontal micro-programming",
+   "Hardwired control, horizontal micro- programming, vertical micro-programming",
+   "Horizontal micro-programming, vertical micro-programming, hardwired control",
+   "Vertical micro-programming, horizontal micro-programming, hardwired control"
+  ],
+  "solution_hi": "Hardwired control सबसे तेज़ है, फिर horizontal microprogramming, फिर vertical microprogramming।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2001,
+  "source": "GATE CSE 2001 Q12 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2001/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Breadth First Search",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider an undirected unweighted graph G. Let a breadth-first traversal of G be done starting from a node r. Let d(r, u) and d(r, v) be the lengths of the shortest paths from r to u and v respectively in G. If u is visited before v during the breadth-first traversal, which of the following statements is correct?",
+  "options": [
+   "d(r, u) < d(r, v)",
+   "d(r, u) > d(r, v)",
+   "d(r, u) <= d(r, v)",
+   "None of the above"
+  ],
+  "answer": 2,
+  "solution": "BFS visits in non-decreasing distance order, so u before v implies d(r,u) <= d(r,v).",
+  "question_hi": "Undirected unweighted graph G पर विचार कीजिए। Node r से breadth-first traversal किया जाता है। d(r,u) और d(r,v) क्रमशः r से u और v तक shortest paths की लंबाइयाँ हैं। यदि traversal में u, v से पहले visited होता है, तो निम्न में से कौन-सा कथन सही है?",
+  "options_hi": [
+   "d(r, u) < d(r, v)",
+   "d(r, u) > d(r, v)",
+   "d(r, u) <= d(r, v)",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "BFS दूरी के non-decreasing क्रम में visit करता है, इसलिए u का v से पहले आना d(r,u) <= d(r,v) देता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2001,
+  "source": "GATE CSE 2001 Q38 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2001/en.pdf",
+  "subject": "Operating Systems",
+  "topic": "Interrupts",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following does not interrupt a running process?",
+  "options": [
+   "A device",
+   "Timer",
+   "Scheduler process",
+   "Power failure"
+  ],
+  "answer": 2,
+  "solution": "A scheduler process itself does not interrupt a running process; devices, timer and power failure do.",
+  "question_hi": "निम्न में से कौन running process को interrupt नहीं करता?",
+  "options_hi": [
+   "एक device",
+   "Timer",
+   "Scheduler process",
+   "Power failure"
+  ],
+  "solution_hi": "Scheduler process स्वयं running process को interrupt नहीं करता; devices, timer और power failure करते हैं।"
+ }
+]

@@ -1,0 +1,314 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2005,
+  "source": "GATE EC 2005 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2005/; key independently verified by solving (unofficial archive)",
+  "subject": "Engineering Mathematics",
+  "topic": "Matrix inverse",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Let A = [[2, -0.1], [0, 3]] and A^-1 = [[1/2, a], [0, b]]. Then (a + b) is:",
+  "options": [
+   "7/20",
+   "3/20",
+   "19/60",
+   "11/20"
+  ],
+  "answer": 0,
+  "solution": "For an upper triangular matrix, A^-1 = [[1/2, 0.1/(2x3)], [0, 1/3]], so a = 1/60 and b = 1/3. Hence a + b = 1/60 + 20/60 = 7/20.",
+  "question_hi": "मान लें A = [[2, -0.1], [0, 3]] और A^-1 = [[1/2, a], [0, b]] है। तब (a + b) है:",
+  "options_hi": [
+   "7/20",
+   "3/20",
+   "19/60",
+   "11/20"
+  ],
+  "solution_hi": "ऊपरी त्रिकोणीय आव्यूह के लिए A^-1 = [[1/2, 0.1/(2x3)], [0, 1/3]] होता है, इसलिए a = 1/60 और b = 1/3 है। अतः a + b = 1/60 + 20/60 = 7/20 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2005,
+  "source": "GATE EC 2005 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2005/; key independently verified by solving (unofficial archive)",
+  "subject": "Engineering Mathematics",
+  "topic": "Eigenvalues and eigenvectors",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Given the matrix [[-4, 2], [4, 3]], an eigenvector of the matrix is:",
+  "options": [
+   "[3, 2] (column vector)",
+   "[4, 3] (column vector)",
+   "[2, -1] (column vector)",
+   "[-1, 2] (column vector)"
+  ],
+  "answer": 2,
+  "solution": "Multiplying the matrix by [2, -1] gives [-10, 5] = -5 x [2, -1], so [2, -1] is an eigenvector with eigenvalue -5. The other vectors are not scalar multiples after multiplication.",
+  "question_hi": "आव्यूह [[-4, 2], [4, 3]] दिया गया है। इस आव्यूह का एक आइगेनवेक्टर है:",
+  "options_hi": [
+   "[3, 2] (स्तंभ सदिश)",
+   "[4, 3] (स्तंभ सदिश)",
+   "[2, -1] (स्तंभ सदिश)",
+   "[-1, 2] (स्तंभ सदिश)"
+  ],
+  "solution_hi": "आव्यूह को [2, -1] से गुणा करने पर [-10, 5] = -5 x [2, -1] मिलता है, इसलिए [2, -1] आइगेनमान -5 वाला आइगेनवेक्टर है। अन्य सदिश गुणा के बाद अदिश गुणज नहीं बनते।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2005,
+  "source": "GATE EC 2005 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2005/; key independently verified by solving (unofficial archive)",
+  "subject": "Engineering Mathematics",
+  "topic": "Definite integrals",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The value of the integral I = (1/sqrt(2*pi)) * integral from 0 to infinity of exp(-x^2/8) dx is:",
+  "options": [
+   "1",
+   "pi",
+   "2",
+   "2*pi"
+  ],
+  "answer": 0,
+  "solution": "exp(-x^2/8) = exp(-x^2/(2*2^2)), a Gaussian with sigma = 2. The half-line integral is sigma*sqrt(pi/2) = sqrt(2*pi), so dividing by sqrt(2*pi) gives I = 1.",
+  "question_hi": "समाकल I = (1/sqrt(2*pi)) * 0 से अनंत तक exp(-x^2/8) dx का मान है:",
+  "options_hi": [
+   "1",
+   "pi",
+   "2",
+   "2*pi"
+  ],
+  "solution_hi": "exp(-x^2/8) = exp(-x^2/(2*2^2)) है, जो sigma = 2 वाला गाउसीय फलन है। अर्ध-रेखा समाकल sigma*sqrt(pi/2) = sqrt(2*pi) है, इसलिए sqrt(2*pi) से भाग देने पर I = 1 मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2005,
+  "source": "GATE EC 2005 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2005/; key independently verified by solving (unofficial archive)",
+  "subject": "Engineering Mathematics",
+  "topic": "Differential equations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A solution of the differential equation d^2y/dx^2 - 5 dy/dx + 6y = 0 is given by:",
+  "options": [
+   "y = e^(2x) + e^(-3x)",
+   "y = e^(2x) + e^(3x)",
+   "y = e^(-2x) + e^(3x)",
+   "y = e^(-2x) + e^(-3x)"
+  ],
+  "answer": 1,
+  "solution": "The characteristic equation m^2 - 5m + 6 = 0 has roots m = 2 and m = 3, so y = e^(2x) + e^(3x) is a solution.",
+  "question_hi": "अवकल समीकरण d^2y/dx^2 - 5 dy/dx + 6y = 0 का एक हल है:",
+  "options_hi": [
+   "y = e^(2x) + e^(-3x)",
+   "y = e^(2x) + e^(3x)",
+   "y = e^(-2x) + e^(3x)",
+   "y = e^(-2x) + e^(-3x)"
+  ],
+  "solution_hi": "अभिलाक्षणिक समीकरण m^2 - 5m + 6 = 0 के मूल m = 2 और m = 3 हैं, इसलिए y = e^(2x) + e^(3x) एक हल है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2005,
+  "source": "GATE EC 2005 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2005/; key independently verified by solving (unofficial archive)",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A fair die is rolled twice. The probability that an odd number will follow an even number is:",
+  "options": [
+   "1/2",
+   "1/6",
+   "1/3",
+   "1/4"
+  ],
+  "answer": 3,
+  "solution": "The two rolls are independent. P(first even) = 1/2 and P(second odd) = 1/2, so the required probability is 1/2 x 1/2 = 1/4.",
+  "question_hi": "एक निष्पक्ष पासा दो बार फेंका जाता है। सम संख्या के बाद विषम संख्या आने की प्रायिकता है:",
+  "options_hi": [
+   "1/2",
+   "1/6",
+   "1/3",
+   "1/4"
+  ],
+  "solution_hi": "दोनों फेंक स्वतंत्र हैं। P(पहली सम) = 1/2 और P(दूसरी विषम) = 1/2 है, इसलिए आवश्यक प्रायिकता 1/2 x 1/2 = 1/4 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2005,
+  "source": "GATE EC 2005 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2005/; key independently verified by solving (unofficial archive)",
+  "subject": "Electric Circuits",
+  "topic": "Two-port networks",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The ABCD parameters of an ideal n:1 transformer are [[n, 0], [0, x]]. The value of x will be:",
+  "options": [
+   "n",
+   "1/n",
+   "n^2",
+   "1/n^2"
+  ],
+  "answer": 1,
+  "solution": "For an ideal transformer V1 = n V2 and I1 = I2/n (with the ABCD sign convention). Hence A = n, B = 0, C = 0 and D = x = 1/n.",
+  "question_hi": "एक आदर्श n:1 ट्रांसफॉर्मर के ABCD प्राचल [[n, 0], [0, x]] हैं। x का मान होगा:",
+  "options_hi": [
+   "n",
+   "1/n",
+   "n^2",
+   "1/n^2"
+  ],
+  "solution_hi": "आदर्श ट्रांसफॉर्मर के लिए V1 = n V2 और I1 = I2/n होता है (ABCD चिह्न परिपाटी के साथ)। अतः A = n, B = 0, C = 0 और D = x = 1/n है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2005,
+  "source": "GATE EC 2005 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2005/; key independently verified by solving (unofficial archive)",
+  "subject": "Electric Circuits",
+  "topic": "Network functions",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The first and the last critical frequency of an RC driving-point impedance function must respectively be:",
+  "options": [
+   "a zero and a pole",
+   "a zero and a zero",
+   "a pole and a pole",
+   "a pole and a zero"
+  ],
+  "answer": 3,
+  "solution": "For an RC driving-point impedance, poles and zeros alternate on the negative real axis, the singularity nearest the origin is a pole and the one farthest from the origin is a zero.",
+  "question_hi": "RC ड्राइविंग-बिंदु प्रतिबाधा फलन की पहली और अंतिम क्रांतिक आवृत्ति क्रमशः होनी चाहिए:",
+  "options_hi": [
+   "शून्य और ध्रुव",
+   "शून्य और शून्य",
+   "ध्रुव और ध्रुव",
+   "ध्रुव और शून्य"
+  ],
+  "solution_hi": "RC ड्राइविंग-बिंदु प्रतिबाधा के लिए ध्रुव और शून्य ऋणात्मक वास्तविक अक्ष पर एकांतर होते हैं, मूल बिंदु के निकटतम विलक्षणता ध्रुव होती है और मूल बिंदु से सबसे दूर वाली शून्य होती है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2005,
+  "source": "GATE EC 2005 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2005/; key independently verified by solving (unofficial archive)",
+  "subject": "Signals and Systems",
+  "topic": "Signal power",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The power in the signal s(t) = 8cos(20*pi*t - pi/2) + 4sin(15*pi*t) is:",
+  "options": [
+   "40",
+   "41",
+   "42",
+   "82"
+  ],
+  "answer": 0,
+  "solution": "The two sinusoids have different frequencies, so their powers add: 8^2/2 + 4^2/2 = 32 + 8 = 40.",
+  "question_hi": "संकेत s(t) = 8cos(20*pi*t - pi/2) + 4sin(15*pi*t) में शक्ति है:",
+  "options_hi": [
+   "40",
+   "41",
+   "42",
+   "82"
+  ],
+  "solution_hi": "दोनों ज्यावक्रीय संकेतों की आवृत्तियाँ भिन्न हैं, इसलिए उनकी शक्तियाँ जुड़ती हैं: 8^2/2 + 4^2/2 = 32 + 8 = 40।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2005,
+  "source": "GATE EC 2005 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2005/; key independently verified by solving (unofficial archive)",
+  "subject": "Signals and Systems",
+  "topic": "Fourier transform",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For a signal x(t) the Fourier transform is X(f). Then the inverse Fourier transform of X(3f + 2) is given by:",
+  "options": [
+   "(1/2) x(t/2) e^(j3*pi*t)",
+   "(1/3) x(t/3) e^(-j4*pi*t/3)",
+   "3 x(3t) e^(-4j*pi*t)",
+   "x(3t + 2)"
+  ],
+  "answer": 1,
+  "solution": "Scaling: X(3f) corresponds to (1/3)x(t/3). The shift by 2 in frequency, X(3(f + 2/3)), multiplies by e^(-j2*pi*(2/3)t) = e^(-j4*pi*t/3). Hence (1/3)x(t/3)e^(-j4*pi*t/3).",
+  "question_hi": "संकेत x(t) का फूरियर रूपांतरण X(f) है। तब X(3f + 2) का व्युत्क्रम फूरियर रूपांतरण है:",
+  "options_hi": [
+   "(1/2) x(t/2) e^(j3*pi*t)",
+   "(1/3) x(t/3) e^(-j4*pi*t/3)",
+   "3 x(3t) e^(-4j*pi*t)",
+   "x(3t + 2)"
+  ],
+  "solution_hi": "स्केलिंग से X(3f) के संगत (1/3)x(t/3) मिलता है। आवृत्ति में 2 का विस्थापन, X(3(f + 2/3)), e^(-j2*pi*(2/3)t) = e^(-j4*pi*t/3) से गुणा करता है। अतः परिणाम (1/3)x(t/3)e^(-j4*pi*t/3) है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2005,
+  "source": "GATE EC 2005 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2005/; key independently verified by solving (unofficial archive)",
+  "subject": "Signals and Systems",
+  "topic": "Z-transform ROC",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The region of convergence of the z-transform of the sequence (5/6)^n u(n) - (6/5)^n u(-n-1) must be:",
+  "options": [
+   "|z| < 5/6",
+   "|z| > 5/6",
+   "5/6 < |z| < 6/5",
+   "5/6 < |z| < infinity"
+  ],
+  "answer": 2,
+  "solution": "The right-sided term (5/6)^n u(n) needs |z| > 5/6 and the left-sided term -(6/5)^n u(-n-1) needs |z| < 6/5. The common ROC is 5/6 < |z| < 6/5.",
+  "question_hi": "अनुक्रम (5/6)^n u(n) - (6/5)^n u(-n-1) के z-रूपांतरण का अभिसरण क्षेत्र होना चाहिए:",
+  "options_hi": [
+   "|z| < 5/6",
+   "|z| > 5/6",
+   "5/6 < |z| < 6/5",
+   "5/6 < |z| < अनंत"
+  ],
+  "solution_hi": "दायाँ-पक्षीय पद (5/6)^n u(n) के लिए |z| > 5/6 चाहिए और बायाँ-पक्षीय पद -(6/5)^n u(-n-1) के लिए |z| < 6/5 चाहिए। उभयनिष्ठ अभिसरण क्षेत्र 5/6 < |z| < 6/5 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2005,
+  "source": "GATE EC 2005 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2005/; key independently verified by solving (unofficial archive)",
+  "subject": "Electronic Devices",
+  "topic": "Semiconductor materials",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The primary reason for the widespread use of silicon in semiconductor device technology is:",
+  "options": [
+   "abundance of silicon on the surface of the Earth",
+   "larger bandgap of silicon in comparison to germanium",
+   "favourable properties of silicon dioxide (SiO2)",
+   "lower melting point"
+  ],
+  "answer": 2,
+  "solution": "The stable, high-quality native oxide SiO2, used as insulator and mask in planar processing, is the primary reason silicon dominates device technology.",
+  "question_hi": "अर्धचालक युक्ति प्रौद्योगिकी में सिलिकॉन के व्यापक उपयोग का मुख्य कारण है:",
+  "options_hi": [
+   "पृथ्वी की सतह पर सिलिकॉन की प्रचुरता",
+   "जर्मेनियम की तुलना में सिलिकॉन का बड़ा बैंडगैप",
+   "सिलिकॉन डाइऑक्साइड (SiO2) के अनुकूल गुण",
+   "निम्न गलनांक"
+  ],
+  "solution_hi": "स्थिर, उच्च-गुणवत्ता वाला देशी ऑक्साइड SiO2, जो समतलीय प्रसंस्करण में विद्युतरोधी और मास्क के रूप में प्रयुक्त होता है, सिलिकॉन के युक्ति प्रौद्योगिकी में प्रभुत्व का मुख्य कारण है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2005,
+  "source": "GATE EC 2005 paper (QualifyGate PYQ archive) https://www.qualifygate.com/gate-previous-years-papers/ec/2005/; key independently verified by solving (unofficial archive)",
+  "subject": "Control Systems",
+  "topic": "Compensators",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A double integrator plant G(s) = K/s^2 with H(s) = 1 is to be compensated to achieve damping ratio zeta = 0.5 and undamped natural frequency omega_n = 5 rad/sec. Which one of the following compensators Gc(s) will be suitable?",
+  "options": [
+   "(s + 3)/(s + 9.9)",
+   "(s + 9.9)/(s + 3)",
+   "(s - 6)/(s + 8.33)",
+   "(s + 6)/s"
+  ],
+  "answer": 0,
+  "solution": "The desired poles are at -2.5 +/- j4.33. A lead compensator with zero nearer the origin than its pole, (s + 3)/(s + 9.9), supplies the required phase lead at the desired pole with a suitable gain K; the other options are lag, non-minimum-phase or add another integrator.",
+  "question_hi": "द्वि-समाकलक संयंत्र G(s) = K/s^2, H(s) = 1 को अवमंदन अनुपात zeta = 0.5 और अनवमंदित प्राकृतिक आवृत्ति omega_n = 5 rad/sec प्राप्त करने के लिए प्रतिपूरित करना है। निम्न में से कौन-सा प्रतिपूरक Gc(s) उपयुक्त होगा?",
+  "options_hi": [
+   "(s + 3)/(s + 9.9)",
+   "(s + 9.9)/(s + 3)",
+   "(s - 6)/(s + 8.33)",
+   "(s + 6)/s"
+  ],
+  "solution_hi": "वांछित ध्रुव -2.5 +/- j4.33 पर हैं। अपने ध्रुव की तुलना में मूल बिंदु के निकट शून्य वाला लीड प्रतिपूरक (s + 3)/(s + 9.9) उपयुक्त लाभ K के साथ वांछित ध्रुव पर आवश्यक कला अग्रता देता है; अन्य विकल्प लैग, गैर-न्यूनतम-कला हैं या एक और समाकलक जोड़ते हैं।"
+ }
+]

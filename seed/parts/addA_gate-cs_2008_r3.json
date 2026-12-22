@@ -1,0 +1,340 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2008,
+  "source": "GATE CSE 2008 Q7 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2008/en.pdf",
+  "subject": "Programming",
+  "topic": "Recursion",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the following C functions: int f1 ( int n ) { if (n == 0 || n == 1) return n; else return (2*f1(n-1) + 3*f1(n-2)); } int f2 ( int n ) { int i; int X[N], Y[N], Z[N]; X[0] = Y[0] = Z[0] = 0; X[1] = 1; Y[1] = 2; Z[1] = 3; for (i = 2; i <= n; i++){ X[i] = Y[i-1] + Z[i-2]; Y[i] = 2 * X[i]; Z[i] = 3 * X[i]; } return X[n]; } f1(8) and f2(8) return the values",
+  "options": [
+   "1661 and 1640",
+   "59 and 59",
+   "1640 and 1640",
+   "1640 and 1661"
+  ],
+  "answer": 2,
+  "solution": "Both f1(8) and f2(8) compute the same recurrence value 1640.",
+  "question_hi": "C functions: int f1(int n) { if (n == 0 || n == 1) return n; else return (2*f1(n-1) + 3*f1(n-2)); } int f2(int n) { int i; int X[N], Y[N], Z[N]; X[0] = Y[0] = Z[0] = 0; X[1] = 1; Y[1] = 2; Z[1] = 3; for (i = 2; i <= n; i++) { X[i] = Y[i-1] + Z[i-2]; Y[i] = 2 * X[i]; Z[i] = 3 * X[i]; } return X[n]; } f1(8) और f2(8) मान लौटाते हैं",
+  "options_hi": [
+   "1661 and 1640",
+   "59 and 59",
+   "1640 and 1640",
+   "1640 and 1661"
+  ],
+  "solution_hi": "f1(8) और f2(8) दोनों एक ही recurrence मान 1640 compute करते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2008,
+  "source": "GATE CSE 2008 Q13 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2008/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Binary Search",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the following C program that attempts to locate an element x in an array Y[ ] using binary search. The program is erroneous. 1. f(int Y[10], int x){ 2. int i, j, k; 3. i = 0; j = 9; 4. do { 5. k = (i+j)/2; 6. if (Y[k] < x) i = k; else j = k; 7. } while ((Y[k] != x) && (i < j)); 8. if (Y[k] == x) printf(\"x is in the array\"); 9. else printf(\"x is not in the array\"); 10. } On which of the following contents of Y and x does the program fail?",
+  "options": [
+   "Y is [1 2 3 4 5 6 7 8 9 10] and x < 10",
+   "Y is [1 3 5 7 9 11 13 15 17 19] and x < 1",
+   "Y is [2 2 2 2 2 2 2 2 2 2] and x > 2",
+   "Y is [2 4 6 8 10 12 14 16 18 20] and 2 < x < 20 and x is even"
+  ],
+  "answer": 2,
+  "solution": "With all elements 2 and x > 2, i = k never advances past the midpoint, so the program fails/loops.",
+  "question_hi": "C program array Y[ ] में element x को binary search से खोजने का प्रयास करता है। Program erroneous है। 1. f(int Y[10], int x) { 2. int i, j, k; 3. i = 0; j = 9; 4. do { 5. k = (i+j)/2; 6. if (Y[k] < x) i = k; else j = k; 7. } while ((Y[k] != x) && (i < j)); 8. if (Y[k] == x) printf(\"x is in the array\"); 9. else printf(\"x is not in the array\"); 10. } Y और x की निम्न सामग्री में से किस पर program fail होता है?",
+  "options_hi": [
+   "Y is [1 2 3 4 5 6 7 8 9 10] and x < 10",
+   "Y is [1 3 5 7 9 11 13 15 17 19] and x < 1",
+   "Y is [2 2 2 2 2 2 2 2 2 2] and x > 2",
+   "Y is [2 4 6 8 10 12 14 16 18 20] and 2 < x < 20 and x is even"
+  ],
+  "solution_hi": "सभी elements 2 और x > 2 होने पर i = k midpoint से आगे नहीं बढ़ता, इसलिए program fail होता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2008,
+  "source": "GATE CSE 2008 Q14 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2008/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Binary Search",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following C program that attempts to locate an element x in an array Y[ ] using binary search. The program is erroneous. 1. f(int Y[10], int x){ 2. int i, j, k; 3. i = 0; j = 9; 4. do { 5. k = (i+j)/2; 6. if (Y[k] < x) i = k; else j = k; 7. } while ((Y[k] != x) && (i < j)); 8. if (Y[k] == x) printf(\"x is in the array\"); 9. else printf(\"x is not in the array\"); 10. } The correction needed in the program to make it work properly is",
+  "options": [
+   "Change line 6 to: if (Y[k] < x) i = k + 1; else j = k - 1;",
+   "Change line 6 to: if (Y[k] < x) i = k - 1; else j = k + 1;",
+   "Change line 6 to: if (Y[k] <= x) i = k; else j = k;",
+   "Change line 7 to: } while ((Y[k]==x)&&(i < j));"
+  ],
+  "answer": 0,
+  "solution": "Correct update is i = k + 1 when Y[k] < x, else j = k - 1.",
+  "question_hi": "C program array Y[ ] में element x को binary search से खोजने का प्रयास करता है। Program erroneous है। 1. f(int Y[10], int x) { 2. int i, j, k; 3. i = 0; j = 9; 4. do { 5. k = (i+j)/2; 6. if (Y[k] < x) i = k; else j = k; 7. } while ((Y[k] != x) && (i < j)); 8. if (Y[k] == x) printf(\"x is in the array\"); 9. else printf(\"x is not in the array\"); 10. } Program को सही काम करने के लिए आवश्यक correction है",
+  "options_hi": [
+   "Line 6 बदलें: if (Y[k] < x) i = k + 1; else j = k - 1;",
+   "Line 6 बदलें: if (Y[k] < x) i = k - 1; else j = k + 1;",
+   "Line 6 बदलें: if (Y[k] <= x) i = k; else j = k;",
+   "Line 7 बदलें: } while ((Y[k] == x) && (i < j));"
+  ],
+  "solution_hi": "सही update है: Y[k] < x हो तो i = k + 1, अन्यथा j = k - 1।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2008,
+  "source": "GATE CSE 2008 Q16 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2008/en.pdf",
+  "subject": "Compiler Design",
+  "topic": "LR Parsing",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following describes a handle (as applicable to LR-parsing) appropriately?",
+  "options": [
+   "It is the position in a sentential form where the next shift or reduce operation will occur",
+   "It is non-terminal whose production will be used for reduction in the next step",
+   "It is a production that may be used for reduction in a future step along with a position in the sentential form where the next shift or reduce operation will occur",
+   "It is the production p that will be used for reduction in the next step along with a position in the sentential form where the right hand side of the production may be found"
+  ],
+  "answer": 3,
+  "solution": "A handle is the production for the next reduction plus the position of its right-hand side in the sentential form.",
+  "question_hi": "निम्न में से कौन handle (LR-parsing के संदर्भ में) का उचित वर्णन करता है?",
+  "options_hi": [
+   "यह sentential form में वह position है जहाँ अगला shift या reduce operation होगा",
+   "यह वह non-terminal है जिसकी production अगली step में reduction के लिए उपयोग होगी",
+   "यह वह production है जो भविष्य की step में reduction के लिए उपयोग हो सकती है, साथ में sentential form में वह position जहाँ अगला shift या reduce होगा",
+   "यह वह production p है जो अगली step में reduction के लिए उपयोग होगी, साथ में sentential form में वह position जहाँ production का right hand side मिलेगा"
+  ],
+  "solution_hi": "Handle अगली reduction की production और sentential form में उसके right-hand side की position है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2008,
+  "source": "GATE CSE 2008 Q22 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2008/en.pdf",
+  "subject": "Computer Networks",
+  "topic": "TCP Congestion Control",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In the slow start phase of the TCP congestion control algorithm, the size of the congestion window",
+  "options": [
+   "does not increase",
+   "increases linearly",
+   "increases quadratically",
+   "increases exponentially"
+  ],
+  "answer": 3,
+  "solution": "In TCP slow start the congestion window grows exponentially (doubles each RTT).",
+  "question_hi": "TCP congestion control algorithm के slow start phase में, congestion window का size",
+  "options_hi": [
+   "नहीं बढ़ता",
+   "Linearly बढ़ता है",
+   "Quadratically बढ़ता है",
+   "Exponentially बढ़ता है"
+  ],
+  "solution_hi": "TCP slow start में congestion window exponentially बढ़ता है (प्रत्येक RTT में दोगुना)।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2008,
+  "source": "GATE CSE 2008 Q23 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2008/en.pdf",
+  "subject": "Computer Networks",
+  "topic": "Socket Programming",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A client process P needs to make a TCP connection to a server process S. Consider the following situation: the server process S executes a socket( ), a bind( ) and a listen( ) system call in that order, following which it is preempted. Subsequently, the client process P executes a socket( ) system call followed by connect( ) system call to connect to the server process S. The server process has not executed any accept( ) system call. Which one of the following events could take place?",
+  "options": [
+   "connect( ) system call returns successfully",
+   "connect( ) system call blocks",
+   "connect( ) system call returns an error",
+   "connect( ) system call results in a core dump"
+  ],
+  "answer": 0,
+  "solution": "listen() already queues incoming connections, so connect() can return successfully before accept().",
+  "question_hi": "Client process P को server process S से TCP connection बनाना है। Server process S क्रम से socket(), bind() और listen() system calls execute करता है, जिसके बाद वह preempt हो जाता है। फिर client process P socket() के बाद server S से connect करने के लिए connect() system call execute करता है। Server ने कोई accept() call execute नहीं किया है। निम्न में से कौन-सी घटना हो सकती है?",
+  "options_hi": [
+   "connect() system call सफलतापूर्वक लौटता है",
+   "connect() system call block होता है",
+   "connect() system call error लौटाता है",
+   "connect() system call से core dump होता है"
+  ],
+  "solution_hi": "listen() पहले से incoming connections queue करता है, इसलिए connect() accept() से पहले सफलतापूर्वक लौट सकता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2008,
+  "source": "GATE CSE 2008 Q27 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2008/en.pdf",
+  "subject": "Computer Organization",
+  "topic": "TLB",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In an instruction execution pipeline, the earliest that the data (Translation Look aside Buffer) can be accessed is",
+  "options": [
+   "Before effective address calculation has started",
+   "During effective address calculation",
+   "After effective address calculation has completed",
+   "After data cache lookup has completed"
+  ],
+  "answer": 2,
+  "solution": "Data TLB holds address translations, so it can be accessed only after effective address calculation completes.",
+  "question_hi": "Instruction execution pipeline में, data TLB (Translation Lookaside Buffer) सबसे पहले कब access किया जा सकता है",
+  "options_hi": [
+   "Effective address calculation शुरू होने से पहले",
+   "Effective address calculation के दौरान",
+   "Effective address calculation पूरा होने के बाद",
+   "Data cache lookup पूरा होने के बाद"
+  ],
+  "solution_hi": "Data TLB address translations रखता है, इसलिए effective address calculation पूरा होने के बाद ही access हो सकता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2008,
+  "source": "GATE CSE 2008 Q50 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2008/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Aishwarya studies either computer science or mathematics everyday. If she studies computer science on a day, then the probability that she studies mathematics the next day is 0.6. If she studies mathematics on a day, then the probability that she studies computer science the next day is 0.4. Given that Aishwarya studies computer science on Monday, what is the probability that she studies computer science on Wednesday?",
+  "options": [
+   "0.24",
+   "0.36",
+   "0.4",
+   "0.6"
+  ],
+  "answer": 2,
+  "solution": "P(CS on Wednesday) = P(CS Tue) x 0.4 + P(Math Tue) x 0.4 = 0.4.",
+  "question_hi": "Aishwarya हर दिन computer science या mathematics पढ़ती है। यदि वह किसी दिन computer science पढ़ती है, तो अगले दिन mathematics पढ़ने की प्रायिकता 0.6 है। यदि वह किसी दिन mathematics पढ़ती है, तो अगले दिन computer science पढ़ने की प्रायिकता 0.4 है। Aishwarya सोमवार को computer science पढ़ती है, तो बुधवार को computer science पढ़ने की प्रायिकता क्या है?",
+  "options_hi": [
+   "0.24",
+   "0.36",
+   "0.4",
+   "0.6"
+  ],
+  "solution_hi": "P(बुधवार CS) = 0.4x0.4 + 0.6x0.4 = 0.4।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2008,
+  "source": "GATE CSE 2008 Q68 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2008/en.pdf",
+  "subject": "Operating Systems",
+  "topic": "Paging",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A processor uses 36 bit physical addresses and 32 bit virtual addresses, with a page frame size of 4 Kbytes. Each page table entry is of size 4 bytes. A three level page table is used for virtual-to- physical address translation, where the virtual address is used as follows bits 30-31 are used to index into the first level page table, bits 21-29 are used to index into the second level page table, bits 12-20 are used to index into the third level page table, and bits 0-11 are used as offset within the page. The number of bits required for addressing the next level page table (or page frame) in the page table entry of the first, second and third level page tables are respectively",
+  "options": [
+   "20, 20 and 20",
+   "24, 24 and 24",
+   "24, 24, and 20",
+   "25, 25 and 24"
+  ],
+  "answer": 3,
+  "solution": "Physical frame numbers need 36-12=24 bits; page-table base addresses in upper levels need 25 bits, giving 25, 25 and 24.",
+  "question_hi": "Processor 36-bit physical addresses और 32-bit virtual addresses उपयोग करता है, page frame size 4 Kbytes है। प्रत्येक page table entry 4 bytes की है। Virtual-to-physical address translation के लिए three level page table है, जहाँ virtual address इस प्रकार उपयोग होता है: bits 30-31 first level page table में index, bits 21-29 second level में, bits 12-20 third level में, और bits 0-11 page के भीतर offset। First, second और third level page tables की entry में अगले level page table (या page frame) को address करने के लिए आवश्यक bits क्रमशः हैं",
+  "options_hi": [
+   "20, 20 and 20",
+   "24, 24 and 24",
+   "24, 24, and 20",
+   "25, 25 and 24"
+  ],
+  "solution_hi": "Physical frame numbers के लिए 36-12=24 bits चाहिए; ऊपरी levels में page-table base addresses के लिए 25 bits, अर्थात 25, 25 और 24।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2008,
+  "source": "GATE CSE 2008 Q70 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2008/en.pdf",
+  "subject": "Operating Systems",
+  "topic": "Disk Scheduling",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For a magnetic disk with concentric circular tracks, the seek latency is not linearly proportional to the seek distance due to",
+  "options": [
+   "non-uniform distribution of requests",
+   "arm starting and stopping inertia",
+   "higher capacity of tracks on the periphery of the platter",
+   "use of unfair arm scheduling policies."
+  ],
+  "answer": 1,
+  "solution": "Seek time is not linear in distance because of arm starting and stopping inertia.",
+  "question_hi": "Concentric circular tracks वाले magnetic disk के लिए, seek latency seek distance के linear अनुपात में नहीं होती क्योंकि",
+  "options_hi": [
+   "Requests का non-uniform distribution",
+   "Arm के शुरू और रुकने का inertia",
+   "Platter की periphery पर tracks की अधिक capacity",
+   "Unfair arm scheduling policies का उपयोग"
+  ],
+  "solution_hi": "Arm के शुरू और रुकने के inertia के कारण seek time दूरी के linear अनुपात में नहीं होता।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2008,
+  "source": "GATE CSE 2008 Q72 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2008/en.pdf",
+  "subject": "Operating Systems",
+  "topic": "I/O",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following statements about synchronous and asynchronous I/O is NOT true?",
+  "options": [
+   "An ISR is invoked on completion of I/O in synchronous I/O but not in asynchronous I/O",
+   "In both synchronous and asynchronous I/O, an ISR (Interrupt Service Routine) is invoked after completion of the I/O",
+   "A process making a synchronous I/O call waits until I/O is complete, but a process making an asynchronous I/O call does not wait for completion of the I/O",
+   "In the case of synchronous I/O, the process waiting for the completion of I/O is woken up by the ISR that is invoked after the completion of I/O"
+  ],
+  "answer": 0,
+  "solution": "An ISR is invoked on I/O completion in both synchronous and asynchronous I/O, so the first statement is not true.",
+  "question_hi": "Synchronous और asynchronous I/O के बारे में निम्न कथनों में से कौन-सा सत्य नहीं है?",
+  "options_hi": [
+   "Synchronous I/O में I/O completion पर ISR invoke होता है परंतु asynchronous I/O में नहीं",
+   "Synchronous और asynchronous दोनों I/O में, I/O completion के बाद ISR (Interrupt Service Routine) invoke होता है",
+   "Synchronous I/O call करने वाला process I/O पूरा होने तक प्रतीक्षा करता है, परंतु asynchronous I/O call करने वाला process completion की प्रतीक्षा नहीं करता",
+   "Synchronous I/O में, I/O completion की प्रतीक्षा करने वाला process उस ISR द्वारा जगाया जाता है जो I/O completion के बाद invoke होता है"
+  ],
+  "solution_hi": "Synchronous और asynchronous दोनों I/O में completion पर ISR invoke होता है, इसलिए पहला कथन सत्य नहीं है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2008,
+  "source": "GATE CSE 2008 Q73 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2008/en.pdf",
+  "subject": "Programming",
+  "topic": "C Programming",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Choose the correct option to fill ?1 and ?2 so that the program below prints an input string in reverse order. Assume that the input string is terminated by a newline character. void reverse(void){ int c; if(?1) reverse(); ?2 } main(){ printf(\"Enter Text\"); printf(\"\\n\"); reverse(); printf(\"\\n\"); }",
+  "options": [
+   "?1 is (getchar() != '\\n') ?2 is getchar(c);",
+   "?1 is (c = getchar()) != '\\n') ?2 is getchar(c);",
+   "?1 is (c != '\\n') ?2 is putchar(c);",
+   "?1 is ((c = getchar()) != '\\n') ?2 is putchar(c);"
+  ],
+  "answer": 3,
+  "solution": "Read a character, recurse until newline, then print on return: ?1 is ((c = getchar()) != '\\n'), ?2 is putchar(c).",
+  "question_hi": "?1 और ?2 भरने का सही विकल्प चुनिए ताकि program input string को reverse order में print करे। Input string newline character से समाप्त होती है। void reverse(void) { int c; if (?1) reverse(); ?2 } main() { printf(\"Enter Text\"); printf(\"\\n\"); reverse(); printf(\"\\n\"); }",
+  "options_hi": [
+   "?1 is (getchar() != '\\n') ?2 is getchar(c);",
+   "?1 is (c = getchar()) != '\\n') ?2 is getchar(c);",
+   "?1 is (c != '\\n') ?2 is putchar(c);",
+   "?1 is ((c = getchar()) != '\\n') ?2 is putchar(c);"
+  ],
+  "solution_hi": "Character पढ़ें, newline तक recurse करें, फिर लौटते समय print करें: ?1 है ((c = getchar()) != '\\n'), ?2 है putchar(c)।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2008,
+  "source": "GATE CSE 2008 Q74 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2008/en.pdf",
+  "subject": "Programming",
+  "topic": "C Programming",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "What is printed by the following C program? int f(int x, int *py, int **ppz) { int y,z; **ppz += 1; z = *ppz; *py += 2; y = *py; x += 3; return x+y+z; } void main() { int c, *b, **a; c = 4; b = &c; a = &b; printf(\"%d\",f(c,b,a)); }",
+  "options": [
+   "18",
+   "19",
+   "21",
+   "22"
+  ],
+  "answer": 1,
+  "solution": "**ppz makes c=5, z=5; *py += 2 makes c=7, y=7; x=4+3=7; return 7+7+5=19.",
+  "question_hi": "C program क्या print करता है? int f(int x, int *py, int **ppz) { int y, z; **ppz += 1; z = *ppz; *py += 2; y = *py; x += 3; return x + y + z; } void main() { int c, *b, **a; c = 4; b = &c; a = &b; printf(\"%d\", f(c, b, a)); }",
+  "options_hi": [
+   "18",
+   "19",
+   "21",
+   "22"
+  ],
+  "solution_hi": "**ppz से c=5, z=5; *py += 2 से c=7, y=7; x=4+3=7; return 7+7+5=19।"
+ }
+]

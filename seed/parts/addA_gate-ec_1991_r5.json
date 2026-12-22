@@ -1,0 +1,106 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 1991,
+  "source": "GATE EC 1991 Q1.8; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1991.pdf",
+  "subject": "Control Systems",
+  "topic": "Second-order step response",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A second order system has transfer function G(s) = 25/(s^2 + 8s + 25). If the system, initially at rest, is subjected to a unit step input at t = 0, the second peak in the response will occur at",
+  "options": [
+   "pi sec",
+   "pi/3 sec",
+   "2pi/3 sec",
+   "pi/2 sec"
+  ],
+  "answer": 2,
+  "solution": "omega_n = 5 and zeta = 0.8, so omega_d = 3 rad/s. Peaks occur at pi/omega_d, 2pi/omega_d, ...; the second peak is at 2pi/3 sec.",
+  "question_hi": "द्वितीय क्रम तंत्र का स्थानांतरण फलन G(s) = 25/(s^2 + 8s + 25) है। विराम से इकाई चरण निवेश देने पर अनुक्रिया का दूसरा शिखर कब आएगा?",
+  "options_hi": [
+   "pi sec",
+   "pi/3 sec",
+   "2pi/3 sec",
+   "pi/2 sec"
+  ],
+  "solution_hi": "omega_n = 5 और zeta = 0.8 है, इसलिए omega_d = 3 rad/s है। शिखर pi/omega_d, 2pi/omega_d आदि पर आते हैं; दूसरा शिखर 2pi/3 sec पर है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1991,
+  "source": "GATE EC 1991 Q1.18; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1991.pdf",
+  "subject": "Analog Circuits",
+  "topic": "Thermal runaway",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Discrete transistors T1 and T2 having maximum collector current rating of 0.75 A are connected in parallel. This combination is treated as a single transistor to carry a total current of 1 A, when biased with a self bias circuit. When the circuit is switched on, T1 draws 0.55 A and T2 draws 0.45 A. If the supply is kept on continuously, ultimately it is very likely that",
+  "options": [
+   "both T1 and T2 get damaged",
+   "both T1 and T2 will be safe",
+   "T1 will get damaged and T2 will be safe",
+   "T2 will get damaged and T1 will be safe"
+  ],
+  "answer": 2,
+  "solution": "T1 carries more current, heats more, its VBE falls and it hogs still more current (thermal runaway), so T1 is likely to exceed its rating and be damaged.",
+  "question_hi": "T1 और T2 ट्रांजिस्टर, जिनकी अधिकतम कलेक्टर धारा 0.75 A है, समानांतर जुड़े हैं और कुल 1 A लेना है। चालू करने पर T1 0.55 A और T2 0.45 A लेता है। आपूर्ति लगातार चालू रहने पर अंततः संभवतः",
+  "options_hi": [
+   "T1 और T2 दोनों खराब होंगे",
+   "T1 और T2 दोनों सुरक्षित रहेंगे",
+   "T1 खराब होगा और T2 सुरक्षित रहेगा",
+   "T2 खराब होगा और T1 सुरक्षित रहेगा"
+  ],
+  "solution_hi": "T1 अधिक धारा लेकर अधिक गर्म होता है, उसका VBE घटता है और वह और अधिक धारा लेता है (thermal runaway), इसलिए T1 के खराब होने की संभावना है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1991,
+  "source": "GATE EC 1991 Q1.38; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1991.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Wave equation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The electric field component of a uniform plane electromagnetic wave propagating in the y-direction in a lossless medium will satisfy the equation",
+  "options": [
+   "d2Ey/dy2 = mu epsilon d2Ey/dt2",
+   "d2Ey/dx2 = mu epsilon d2Ey/dt2",
+   "d2Ex/dy2 = mu epsilon d2Ex/dt2",
+   "(Ex^2 + Ez^2)/(Hx^2 + Hz^2) = mu/epsilon"
+  ],
+  "answer": 2,
+  "solution": "For propagation along y the field varies only with y and t, and E is transverse, so a transverse component such as Ex obeys d2Ex/dy2 = mu epsilon d2Ex/dt2.",
+  "question_hi": "हानिरहित माध्यम में y-दिशा में संचरित एकसमान समतल विद्युतचुंबकीय तरंग का विद्युत क्षेत्र घटक किस समीकरण को संतुष्ट करेगा?",
+  "options_hi": [
+   "d2Ey/dy2 = mu epsilon d2Ey/dt2",
+   "d2Ey/dx2 = mu epsilon d2Ey/dt2",
+   "d2Ex/dy2 = mu epsilon d2Ex/dt2",
+   "(Ex^2 + Ez^2)/(Hx^2 + Hz^2) = mu/epsilon"
+  ],
+  "solution_hi": "y-दिशा में संचरण पर क्षेत्र केवल y और t के साथ बदलता है और E अनुप्रस्थ होता है, इसलिए Ex जैसा घटक d2Ex/dy2 = mu epsilon d2Ex/dt2 को संतुष्ट करता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1991,
+  "source": "GATE EC 1991 Q1.39; unofficial key (ExamGOAL/GATE Forum archive), independently verified by solving; https://gateforum.com/wp-content/uploads/2013/01/EC-1991.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Ionospheric propagation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A radio wave is incident on a layer of ionosphere at an angle of 30 degrees with the vertical. If the critical frequency is 1.2 MHz, the maximum usable frequency is",
+  "options": [
+   "1.2 MHz",
+   "2.4 MHz",
+   "0.6 MHz",
+   "1.386 MHz"
+  ],
+  "answer": 3,
+  "solution": "MUF = fc sec(i) where i is measured from the vertical: 1.2 / cos(30 degrees) = 1.386 MHz.",
+  "question_hi": "रेडियो तरंग आयनमंडल की परत पर ऊर्ध्वाधर से 30 डिग्री कोण पर आपतित होती है। क्रांतिक आवृत्ति 1.2 MHz हो तो अधिकतम उपयोगी आवृत्ति है",
+  "options_hi": [
+   "1.2 MHz",
+   "2.4 MHz",
+   "0.6 MHz",
+   "1.386 MHz"
+  ],
+  "solution_hi": "MUF = fc sec(i) होता है, जहाँ i ऊर्ध्वाधर से मापा जाता है: 1.2 / cos(30 डिग्री) = 1.386 MHz।"
+ }
+]

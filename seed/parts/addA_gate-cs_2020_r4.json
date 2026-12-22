@@ -1,0 +1,28 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2020,
+  "source": "GATE CS 2020 Q29 — https://www.iaeacademy.in/study/papers/cs-2020 — official key IIT Delhi",
+  "subject": "Computer Organization",
+  "topic": "Floating point arithmetic",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider three registers R1, R2, and R3 that store numbers in IEEE-754 single precision floating point format. Assume that R1 and R2 contain the values (in hexadecimal notation) 0x42200000 and 0xC1200000, respectively. If R3 = R1 / R2, what is the value stored in R3?",
+  "options": [
+   "0x40800000",
+   "0xC0800000",
+   "0x83400000",
+   "0xC8500000"
+  ],
+  "answer": 1,
+  "solution": "0x42200000 decodes to sign 0, exponent 132, mantissa 1.25, i.e. 1.25 x 2^5 = 40. 0xC1200000 decodes to sign 1, exponent 130, mantissa 1.25, i.e. -1.25 x 2^3 = -10. Quotient = 40 / (-10) = -4 = -1.0 x 2^2, sign 1, exponent 129, zero fraction: 0xC0800000.",
+  "question_hi": "तीन registers R1, R2 और R3 पर विचार करें जो IEEE-754 single precision floating point format में संख्याएँ रखते हैं। मान लें R1 और R2 में क्रमशः (hexadecimal में) 0x42200000 और 0xC1200000 मान हैं। यदि R3 = R1 / R2 है, तो R3 में संग्रहीत मान क्या है?",
+  "options_hi": [
+   "0x40800000",
+   "0xC0800000",
+   "0x83400000",
+   "0xC8500000"
+  ],
+  "solution_hi": "0x42200000 का मान 1.25 x 2^5 = 40 है और 0xC1200000 का मान -1.25 x 2^3 = -10 है। भागफल 40 / (-10) = -4 = -1.0 x 2^2 है, जिसका sign 1, exponent 129 और zero fraction है: 0xC0800000।"
+ }
+]

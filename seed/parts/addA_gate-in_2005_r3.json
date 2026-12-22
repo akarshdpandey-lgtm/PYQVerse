@@ -1,0 +1,158 @@
+[
+  {
+    "exam": "GATE-IN",
+    "year": 2005,
+    "source": "GATE-IN 2005 Q2, mywbut solved paper https://www.mywbut.com/gate/gate%20solved%20papers/in/2005.pdf",
+    "subject": "Engineering Mathematics",
+    "topic": "Eigenvectors",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "Which one of the following is an eigenvector of the matrix A = [[1, 0], [-1, -2]]?",
+    "options": [
+      "[-1, 1]^T",
+      "[3, -1]^T",
+      "[1, -1]^T",
+      "[-2, 1]^T"
+    ],
+    "answer": 1,
+    "solution": "For eigenvalue 1, (A-I)x=0 gives x1+3x2=0, satisfied by [3,-1]^T. Indeed A[3,-1]^T = [3,-1]^T.",
+    "question_hi": "आव्यूह A = [[1, 0], [-1, -2]] का आइगेनसदिश निम्न में से कौन-सा है?",
+    "options_hi": [
+      "[-1, 1]^T",
+      "[3, -1]^T",
+      "[1, -1]^T",
+      "[-2, 1]^T"
+    ],
+    "solution_hi": "आइगेनमान 1 के लिए (A-I)x=0 से x1+3x2=0 मिलता है, जिसे [3,-1]^T संतुष्ट करता है। वास्तव में A[3,-1]^T = [3,-1]^T।"
+  },
+  {
+    "exam": "GATE-IN",
+    "year": 2005,
+    "source": "GATE-IN 2005 Q10, mywbut solved paper https://www.mywbut.com/gate/gate%20solved%20papers/in/2005.pdf",
+    "subject": "Instrumentation Engineering",
+    "topic": "Angular speed measurement",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "In a flyball-type angular speed magnitude measuring device, the centrifugal force, given by 10^(-6) w^2, where w is the angular speed in rad/s, is transmitted to a spring with the non-linear characteristic F = 16 pi^2 x^2, where F is the applied force and x is the spring compression in metres. The sensitivity of the device in mm.s is",
+    "options": [
+      "1/pi",
+      "1/(2pi)",
+      "1/(3pi)",
+      "1/(4pi)"
+    ],
+    "answer": 3,
+    "solution": "Equating forces, 16 pi^2 x^2 = 10^(-6) w^2, so x = w/(4000 pi) metres = w/(4 pi) mm. Hence dx/dw = 1/(4 pi) mm.s.",
+    "question_hi": "फ्लाईबॉल-प्रकार के कोणीय चाल परिमाण मापन यंत्र में अपकेंद्री बल 10^(-6) w^2 है, जहाँ w रेडियन/सेकंड में कोणीय चाल है। यह बल F = 16 pi^2 x^2 अभिलक्षण वाली स्प्रिंग को दिया जाता है, जहाँ F लगाया गया बल और x मीटर में स्प्रिंग संपीडन है। यंत्र की सुग्राहिता mm.s में है",
+    "options_hi": [
+      "1/pi",
+      "1/(2pi)",
+      "1/(3pi)",
+      "1/(4pi)"
+    ],
+    "solution_hi": "बलों को बराबर रखने पर 16 pi^2 x^2 = 10^(-6) w^2, अतः x = w/(4 pi) mm। इसलिए dx/dw = 1/(4 pi) mm.s।"
+  },
+  {
+    "exam": "GATE-IN",
+    "year": 2005,
+    "source": "GATE-IN 2005 Q15, mywbut solved paper https://www.mywbut.com/gate/gate%20solved%20papers/in/2005.pdf (mywbut key disagrees; answer self-solved and verified)",
+    "subject": "Signals and Systems",
+    "topic": "DTFT",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "Given the discrete-time sequence x[n] = [2, 0, -1, -3, 4, 1, -1] for n = 0, 1, ..., 6, X(e^(j pi)) is",
+    "options": [
+      "8",
+      "6 pi",
+      "8 pi",
+      "6"
+    ],
+    "answer": 3,
+    "solution": "X(e^(j pi)) = sum x[n](-1)^n = 2 - 0 - 1 + 3 + 4 - 1 - 1 = 6.",
+    "question_hi": "n = 0, 1, ..., 6 के लिए विविक्त-समय अनुक्रम x[n] = [2, 0, -1, -3, 4, 1, -1] दिया गया है। X(e^(j pi)) है",
+    "options_hi": [
+      "8",
+      "6 pi",
+      "8 pi",
+      "6"
+    ],
+    "solution_hi": "X(e^(j pi)) = x[n](-1)^n का योग = 2 - 0 - 1 + 3 + 4 - 1 - 1 = 6।"
+  },
+  {
+    "exam": "GATE-IN",
+    "year": 2005,
+    "source": "GATE-IN 2005 Q17, mywbut solved paper https://www.mywbut.com/gate/gate%20solved%20papers/in/2005.pdf (mywbut key disagrees; answer self-solved and verified)",
+    "subject": "Digital Circuits",
+    "topic": "Two's complement",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "An 8-bit 2's complement representation of an integer is FA (hex). Its decimal equivalent is",
+    "options": [
+      "-10",
+      "-6",
+      "+6",
+      "+10"
+    ],
+    "answer": 1,
+    "solution": "FA hex = 11111010 binary. As an 8-bit 2's complement number its value is 250 - 256 = -6.",
+    "question_hi": "किसी पूर्णांक का 8-बिट 2's पूरक निरूपण FA (षोडशमलव) है। इसका दशमलव समतुल्य है",
+    "options_hi": [
+      "-10",
+      "-6",
+      "+6",
+      "+10"
+    ],
+    "solution_hi": "FA षोडशमलव = 11111010 द्विआधारी। 8-बिट 2's पूरक संख्या के रूप में इसका मान 250 - 256 = -6 है।"
+  },
+  {
+    "exam": "GATE-IN",
+    "year": 2005,
+    "source": "GATE-IN 2005 Q39, mywbut solved paper https://www.mywbut.com/gate/gate%20solved%20papers/in/2005.pdf (mywbut key disagrees; answer self-solved and verified)",
+    "subject": "Control Systems",
+    "topic": "Feedback sensor error",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "Position sensor units having a constant sensitivity of 1 V/mm are used for feedback in a number of position controlled system units, each having an overall forward path dc gain of 50. If the random dc bias errors in the outputs of various sensor units are normal with mean 0 and standard deviation 0.01 V, for a constant set point of 5 V, the true position outputs of the various controlled system units can be characterized as normal with",
+    "options": [
+      "mean of 5.0, standard deviation of 0.01",
+      "mean of 0.0, standard deviation of 0.01",
+      "mean of 5.0, standard deviation of 0.0098",
+      "mean of 4.902, standard deviation of 0.0098"
+    ],
+    "answer": 3,
+    "solution": "With position x mm and sensor bias e, x = 50(5 - x - e), so x = 250/51 - (50/51)e. Mean = 4.902 mm and standard deviation = (50/51)(0.01) = 0.0098 mm.",
+    "question_hi": "1 V/mm की नियत सुग्राहिता वाली स्थिति संवेदक इकाइयाँ कई स्थिति-नियंत्रित तंत्र इकाइयों में पुनर्भरण के लिए प्रयुक्त होती हैं, जिनमें से प्रत्येक का समग्र अग्र-पथ दिष्ट लाभ 50 है। यदि विभिन्न संवेदक इकाइयों के निर्गमों में यादृच्छिक दिष्ट अभिनति त्रुटियाँ माध्य 0 और मानक विचलन 0.01 V के साथ प्रसामान्य हैं, तो 5 V के नियत सेट बिंदु के लिए विभिन्न नियंत्रित तंत्र इकाइयों के वास्तविक स्थिति निर्गम प्रसामान्य होंगे, जिनका",
+    "options_hi": [
+      "माध्य 5.0, मानक विचलन 0.01",
+      "माध्य 0.0, मानक विचलन 0.01",
+      "माध्य 5.0, मानक विचलन 0.0098",
+      "माध्य 4.902, मानक विचलन 0.0098"
+    ],
+    "solution_hi": "स्थिति x mm और संवेदक अभिनति e के साथ x = 50(5 - x - e), अतः x = 250/51 - (50/51)e। माध्य = 4.902 mm और मानक विचलन = 0.0098 mm।"
+  },
+  {
+    "exam": "GATE-IN",
+    "year": 2005,
+    "source": "GATE-IN 2005 Q62, mywbut solved paper https://www.mywbut.com/gate/gate%20solved%20papers/in/2005.pdf (mywbut key disagrees; answer self-solved and verified)",
+    "subject": "Electrical Machines",
+    "topic": "Stepper motor",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "A single stack stepper motor has 4 stator slots and 18 permanent magnet type rotor pole faces. The step size under half stepping scheme is",
+    "options": [
+      "5 degrees",
+      "10 degrees",
+      "15 degrees",
+      "20 degrees"
+    ],
+    "answer": 0,
+    "solution": "Rotor pole pitch is 360/18 = 20 degrees and stator slots are 90 degrees apart; successive excitation shifts alignment by 90 mod 20 = 10 degrees per full step. Half stepping therefore gives 5 degrees.",
+    "question_hi": "एकल-स्टैक स्टेपर मोटर में 4 स्टेटर खाँचे और 18 स्थायी-चुंबक प्रकार के रोटर ध्रुव-फलक हैं। अर्ध-चरण योजना में चरण आकार है",
+    "options_hi": [
+      "5 डिग्री",
+      "10 डिग्री",
+      "15 डिग्री",
+      "20 डिग्री"
+    ],
+    "solution_hi": "रोटर ध्रुव अंतराल 360/18 = 20 डिग्री है और स्टेटर खाँचे 90 डिग्री पर हैं; क्रमिक उत्तेजन संरेखण को प्रति पूर्ण चरण 10 डिग्री खिसकाता है। अतः अर्ध-चरण में 5 डिग्री मिलता है।"
+  }
+]

@@ -1,0 +1,366 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 3 Q6 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-3/en.pdf",
+  "subject": "Communications",
+  "topic": "FM - Maximum Frequency Deviation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider an FM signal f(t) = cos[2πf_c t + β1 sin 2πf1t + β2 sin 2πf2t]. The maximum deviation of the instantaneous frequency from the carrier frequency f_c is",
+  "options": [
+   "β1f1 + β2f2",
+   "β1f2 + β2f1",
+   "β1 + β2",
+   "f1 + f2"
+  ],
+  "answer": 0,
+  "solution": "Instantaneous frequency = f_c + β1f1 cos 2πf1t + β2f2 cos 2πf2t, whose maximum deviation is β1f1 + β2f2.",
+  "question_hi": "FM सिग्नल f(t) = cos[2πf_c t + β1 sin 2πf1t + β2 sin 2πf2t] पर विचार करें। वाहक आवृत्ति f_c से तात्कालिक आवृत्ति का अधिकतम विचलन है",
+  "options_hi": [
+   "β1f1 + β2f2",
+   "β1f2 + β2f1",
+   "β1 + β2",
+   "f1 + f2"
+  ],
+  "solution_hi": "तात्कालिक आवृत्ति = f_c + β1f1 cos 2πf1t + β2f2 cos 2πf2t, जिसका अधिकतम विचलन β1f1 + β2f2 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 3 Q7 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-3/en.pdf",
+  "subject": "Communications",
+  "topic": "Random Process - Power Spectral Density",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let X(t) be a wide sense stationary (WSS) random process with power spectral density S_X(f). If Y(t) is the process defined as Y(t) = X(2t - 1), the power spectral density S_Y(f) is",
+  "options": [
+   "S_Y(f) = (1/2) S_X(f/2) e^(-jπf)",
+   "S_Y(f) = (1/2) S_X(f/2) e^(-jπf/2)",
+   "S_Y(f) = (1/2) S_X(f/2)",
+   "S_Y(f) = (1/2) S_X(f/2) e^(-j2πf)"
+  ],
+  "answer": 2,
+  "solution": "Time scaling by 2 scales PSD as (1/2)S_X(f/2); the time shift does not affect PSD.",
+  "question_hi": "X(t) शक्ति वर्णक्रमीय घनत्व S_X(f) वाली व्यापक-अर्थ स्थिर (WSS) यादृच्छिक प्रक्रिया है। यदि Y(t) = X(2t - 1) प्रक्रिया है, तो शक्ति वर्णक्रमीय घनत्व S_Y(f) है",
+  "options_hi": [
+   "S_Y(f) = (1/2) S_X(f/2) e^(-jπf)",
+   "S_Y(f) = (1/2) S_X(f/2) e^(-jπf/2)",
+   "S_Y(f) = (1/2) S_X(f/2)",
+   "S_Y(f) = (1/2) S_X(f/2) e^(-j2πf)"
+  ],
+  "solution_hi": "समय को 2 से मापने पर PSD (1/2)S_X(f/2) हो जाता है; समय स्थानांतरण PSD को प्रभावित नहीं करता।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 3 Q15 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-3/en.pdf",
+  "subject": "Control Systems",
+  "topic": "State Space - Superposition",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The state equation of a second-order linear system is given by dx(t)/dt = A x(t), x(0) = x0. For x0 = [1, -1], x(t) = [e^(-t), -e^(-t)] and for x0 = [0, 1], x(t) = [e^(-t) - e^(-2t), -e^(-t) + 2e^(-2t)]. When x0 = [3, 5], x(t) is",
+  "options": [
+   "[-8e^(-t) + 11e^(-2t), 8e^(-t) - 22e^(-2t)]",
+   "[11e^(-t) - 8e^(-2t), -11e^(-t) + 16e^(-2t)]",
+   "[3e^(-t) - 5e^(-2t), -3e^(-t) + 10e^(-2t)]",
+   "[5e^(-t) - 3e^(-2t), -5e^(-t) + 6e^(-2t)]"
+  ],
+  "answer": 1,
+  "solution": "[3,5] = 3[1,-1] + 8[0,1]; by superposition x(t) = 3[e^(-t),-e^(-t)] + 8[e^(-t)-e^(-2t), -e^(-t)+2e^(-2t)] = [11e^(-t)-8e^(-2t), -11e^(-t)+16e^(-2t)].",
+  "question_hi": "द्वितीय-क्रम रैखिक तंत्र का अवस्था समीकरण dx(t)/dt = A x(t), x(0) = x0 दिया है। x0 = [1, -1] के लिए x(t) = [e^(-t), -e^(-t)] और x0 = [0, 1] के लिए x(t) = [e^(-t) - e^(-2t), -e^(-t) + 2e^(-2t)] है। जब x0 = [3, 5] हो, तो x(t) है",
+  "options_hi": [
+   "[-8e^(-t) + 11e^(-2t), 8e^(-t) - 22e^(-2t)]",
+   "[11e^(-t) - 8e^(-2t), -11e^(-t) + 16e^(-2t)]",
+   "[3e^(-t) - 5e^(-2t), -3e^(-t) + 10e^(-2t)]",
+   "[5e^(-t) - 3e^(-2t), -5e^(-t) + 6e^(-2t)]"
+  ],
+  "solution_hi": "[3,5] = 3[1,-1] + 8[0,1]; अध्यारोपण से x(t) = [11e^(-t)-8e^(-2t), -11e^(-t)+16e^(-2t)]।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 3 Q33 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-3/en.pdf",
+  "subject": "Electronic Devices",
+  "topic": "PN Junction - Built-in Potential and Depletion Width",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The donor and acceptor impurities in an abrupt junction silicon diode are 1 × 10¹⁶ cm⁻³ and 5 × 10¹⁸ cm⁻³, respectively. Assume that the intrinsic carrier concentration in silicon n_i = 1.5 × 10¹⁰ cm⁻³ at 300 K, kT/q = 26 mV and the permittivity of silicon ε_si = 1.04 × 10⁻¹² F/cm. The built-in potential and the depletion width of the diode under thermal equilibrium conditions, respectively, are",
+  "options": [
+   "0.7 V and 1 × 10⁻⁴ cm",
+   "0.86 V and 1 × 10⁻⁴ cm",
+   "0.7 V and 3.3 × 10⁻⁵ cm",
+   "0.86 V and 3.3 × 10⁻⁵ cm"
+  ],
+  "answer": 3,
+  "solution": "V_bi = (kT/q) ln(N_A N_D/n_i²) = 0.026 ln(5×10³⁴/2.25×10²⁰) ≈ 0.86 V; W = √[(2εV_bi/q)(1/N_A + 1/N_D)] ≈ 3.3 × 10⁻⁵ cm.",
+  "question_hi": "आकस्मिक संधि सिलिकॉन डायोड में दाता और ग्राही अशुद्धियाँ क्रमशः 1 × 10¹⁶ cm⁻³ और 5 × 10¹⁸ cm⁻³ हैं। मान लें 300 K पर सिलिकॉन में आंतरिक वाहक सांद्रता n_i = 1.5 × 10¹⁰ cm⁻³, kT/q = 26 mV और सिलिकॉन की विद्युतशीलता ε_si = 1.04 × 10⁻¹² F/cm है। तापीय साम्य अवस्था में डायोड का अंतर्निहित विभव और अवक्षय चौड़ाई क्रमशः हैं",
+  "options_hi": [
+   "0.7 V और 1 × 10⁻⁴ cm",
+   "0.86 V और 1 × 10⁻⁴ cm",
+   "0.7 V और 3.3 × 10⁻⁵ cm",
+   "0.86 V और 3.3 × 10⁻⁵ cm"
+  ],
+  "solution_hi": "V_bi = (kT/q) ln(N_A N_D/n_i²) ≈ 0.86 V; W = √[(2εV_bi/q)(1/N_A + 1/N_D)] ≈ 3.3 × 10⁻⁵ cm।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 3 Q36 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-3/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Partial Derivatives",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If z = xy ln(xy), then",
+  "options": [
+   "x ∂z/∂x + y ∂z/∂y = 0",
+   "y ∂z/∂x = x ∂z/∂y",
+   "x ∂z/∂x = y ∂z/∂y",
+   "y ∂z/∂x + x ∂z/∂y = 0"
+  ],
+  "answer": 2,
+  "solution": "∂z/∂x = y ln(xy) + y and ∂z/∂y = x ln(xy) + x, so x ∂z/∂x = xy ln(xy) + xy = y ∂z/∂y.",
+  "question_hi": "यदि z = xy ln(xy) है, तो",
+  "options_hi": [
+   "x ∂z/∂x + y ∂z/∂y = 0",
+   "y ∂z/∂x = x ∂z/∂y",
+   "x ∂z/∂x = y ∂z/∂y",
+   "y ∂z/∂x + x ∂z/∂y = 0"
+  ],
+  "solution_hi": "∂z/∂x = y ln(xy) + y और ∂z/∂y = x ln(xy) + x, अतः x ∂z/∂x = y ∂z/∂y।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 3 Q38 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-3/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability - Negative Binomial",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An unbiased coin is tossed an infinite number of times. The probability that the fourth head appears at the tenth toss is",
+  "options": [
+   "0.067",
+   "0.073",
+   "0.082",
+   "0.091"
+  ],
+  "answer": 2,
+  "solution": "First 9 tosses must have exactly 3 heads and 10th is head: C(9,3)(1/2)¹⁰ = 84/1024 ≈ 0.082.",
+  "question_hi": "एक अनभिनत सिक्का अनंत बार उछाला जाता है। चौथा चित दसवीं उछाल पर आने की प्रायिकता है",
+  "options_hi": [
+   "0.067",
+   "0.073",
+   "0.082",
+   "0.091"
+  ],
+  "solution_hi": "पहली 9 उछालों में ठीक 3 चित और 10वीं चित होनी चाहिए: C(9,3)(1/2)¹⁰ = 84/1024 ≈ 0.082।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 3 Q41 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-3/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Differential Equation - Linear Non-homogeneous",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which ONE of the following is a linear non-homogeneous differential equation, where x and y are the independent and dependent variables respectively?",
+  "options": [
+   "dy/dx + xy = e^(-x)",
+   "dy/dx + xy = 0",
+   "dy/dx + xy = e^(-y)",
+   "dy/dx + e^(-y) = 0"
+  ],
+  "answer": 0,
+  "solution": "Option A is linear in y and dy/dx with non-zero RHS depending only on x; B is homogeneous, C and D are non-linear due to e^(-y).",
+  "question_hi": "निम्नलिखित में से कौन-सा रैखिक असमघात अवकल समीकरण है, जहाँ x और y क्रमशः स्वतंत्र और आश्रित चर हैं?",
+  "options_hi": [
+   "dy/dx + xy = e^(-x)",
+   "dy/dx + xy = 0",
+   "dy/dx + xy = e^(-y)",
+   "dy/dx + e^(-y) = 0"
+  ],
+  "solution_hi": "विकल्प A, y और dy/dx में रैखिक है और दायाँ पक्ष केवल x पर निर्भर अशून्य है; B समघात है, C और D e^(-y) के कारण अरैखिक हैं।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 3 Q42 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-3/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Numerical Methods - Matching",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Match the application to appropriate numerical method. Applications: P1: Numerical integration; P2: Solution to a transcendental equation; P3: Solution to a system of linear equations; P4: Solution to a differential equation. Numerical Methods: M1: Newton-Raphson Method; M2: Runge-Kutta Method; M3: Simpson's 1/3-rule; M4: Gauss Elimination Method.",
+  "options": [
+   "P1-M3, P2-M2, P3-M4, P4-M1",
+   "P1-M3, P2-M1, P3-M4, P4-M2",
+   "P1-M4, P2-M1, P3-M3, P4-M2",
+   "P1-M2, P2-M1, P3-M3, P4-M4"
+  ],
+  "answer": 1,
+  "solution": "Simpson's rule integrates, Newton-Raphson solves transcendental equations, Gauss elimination solves linear systems, Runge-Kutta solves differential equations.",
+  "question_hi": "अनुप्रयोग को उपयुक्त संख्यात्मक विधि से मिलाएँ। अनुप्रयोग: P1: संख्यात्मक समाकलन; P2: अबीजीय समीकरण का हल; P3: रैखिक समीकरण तंत्र का हल; P4: अवकल समीकरण का हल। संख्यात्मक विधियाँ: M1: Newton-Raphson विधि; M2: Runge-Kutta विधि; M3: Simpson का 1/3-नियम; M4: Gauss विलोपन विधि।",
+  "options_hi": [
+   "P1-M3, P2-M2, P3-M4, P4-M1",
+   "P1-M3, P2-M1, P3-M4, P4-M2",
+   "P1-M4, P2-M1, P3-M3, P4-M2",
+   "P1-M2, P2-M1, P3-M3, P4-M4"
+  ],
+  "solution_hi": "Simpson नियम समाकलन, Newton-Raphson अबीजीय समीकरण, Gauss विलोपन रैखिक तंत्र और Runge-Kutta अवकल समीकरण हल करता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 3 Q50 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-3/en.pdf",
+  "subject": "Signals and Systems",
+  "topic": "All-Pass System",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For an all-pass system H(z) = (z⁻¹ - b)/(1 - a z⁻¹), where |H(e^(-jω))| = 1 for all ω. If Re(a) ≠ 0, Im(a) ≠ 0, then b equals",
+  "options": [
+   "a",
+   "a*",
+   "1/a*",
+   "1/a"
+  ],
+  "answer": 1,
+  "solution": "All-pass requires zero at conjugate reciprocal of pole: pole at z=a, zero at z=1/b, so 1/b = 1/a*, giving b = a*.",
+  "question_hi": "सर्व-पास तंत्र H(z) = (z⁻¹ - b)/(1 - a z⁻¹) के लिए, जहाँ सभी ω के लिए |H(e^(-jω))| = 1 है। यदि Re(a) ≠ 0, Im(a) ≠ 0 है, तो b बराबर है",
+  "options_hi": [
+   "a",
+   "a*",
+   "1/a*",
+   "1/a"
+  ],
+  "solution_hi": "सर्व-पास के लिए शून्यक पोल के संयुग्मी व्युत्क्रम पर होना चाहिए: पोल z=a, शून्यक z=1/b, अतः 1/b = 1/a*, जिससे b = a*।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 3 Q53 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-3/en.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Sampling and Reconstruction - Aliasing",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let x(t) = cos(10πt) + cos(30πt) be sampled at 20 Hz and reconstructed using an ideal low-pass filter with cut-off frequency of 20 Hz. The frequency/frequencies present in the reconstructed signal is/are",
+  "options": [
+   "5 Hz and 15 Hz only",
+   "10 Hz and 15 Hz only",
+   "5 Hz, 10 Hz and 15 Hz only",
+   "5 Hz only"
+  ],
+  "answer": 0,
+  "solution": "Components are 5 Hz and 15 Hz; sampling replicas within the 20 Hz reconstruction filter passband give 5 Hz and 15 Hz only.",
+  "question_hi": "मान लें x(t) = cos(10πt) + cos(30πt) को 20 Hz पर प्रतिचयित किया जाता है और 20 Hz कट-ऑफ आवृत्ति वाले आदर्श निम्न-पास फ़िल्टर से पुनर्निर्मित किया जाता है। पुनर्निर्मित सिग्नल में उपस्थित आवृत्ति/आवृत्तियाँ हैं",
+  "options_hi": [
+   "केवल 5 Hz और 15 Hz",
+   "केवल 10 Hz और 15 Hz",
+   "केवल 5 Hz, 10 Hz और 15 Hz",
+   "केवल 5 Hz"
+  ],
+  "solution_hi": "घटक 5 Hz और 15 Hz हैं; 20 Hz पुनर्निर्माण फ़िल्टर पासबैंड के भीतर प्रतिचयन प्रतिकृतियाँ केवल 5 Hz और 15 Hz देती हैं।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 3 Q55 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-3/en.pdf",
+  "subject": "Communications",
+  "topic": "Group Delay - Phase Response",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The phase response of a passband waveform at the receiver is given by φ(f) = -2πα(f - f_c) - 2πβf_c, where f_c is the centre frequency, and α and β are positive constants. The actual signal propagation delay from the transmitter to receiver is",
+  "options": [
+   "(α-β)/(α+β)",
+   "αβ/(α+β)",
+   "α",
+   "β"
+  ],
+  "answer": 2,
+  "solution": "Group delay = -(1/2π) dφ/df = α, which is the envelope (signal) propagation delay.",
+  "question_hi": "अभिग्राही पर पासबैंड तरंगरूप की कला प्रतिक्रिया φ(f) = -2πα(f - f_c) - 2πβf_c दी है, जहाँ f_c केंद्र आवृत्ति है, और α तथा β धनात्मक नियतांक हैं। प्रेषक से अभिग्राही तक वास्तविक सिग्नल संचरण विलंब है",
+  "options_hi": [
+   "(α-β)/(α+β)",
+   "αβ/(α+β)",
+   "α",
+   "β"
+  ],
+  "solution_hi": "समूह विलंब = -(1/2π) dφ/df = α, जो आवरण (सिग्नल) संचरण विलंब है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 3 Q57 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-3/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "English Vocabulary - Currency",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The value of one U.S. dollar is 65 Indian Rupees today, compared to 60 last year. The Indian Rupee has __________.",
+  "options": [
+   "depressed",
+   "depreciated",
+   "appreciated",
+   "stabilized"
+  ],
+  "answer": 1,
+  "solution": "More rupees are needed per dollar, so the rupee has depreciated.",
+  "question_hi": "आज एक U.S. डॉलर का मूल्य 65 भारतीय रुपये है, पिछले वर्ष 60 की तुलना में। भारतीय रुपया __________ है।",
+  "options_hi": [
+   "depressed",
+   "depreciated",
+   "appreciated",
+   "stabilized"
+  ],
+  "solution_hi": "प्रति डॉलर अधिक रुपये चाहिए, अतः रुपया depreciate हुआ है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 3 Q58 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-3/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "English Grammar - Parts of Speech",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "'Advice' is __________.",
+  "options": [
+   "a verb",
+   "a noun",
+   "an adjective",
+   "both a verb and a noun"
+  ],
+  "answer": 1,
+  "solution": "'Advice' is a noun; the verb form is 'advise'.",
+  "question_hi": "'Advice' __________ है।",
+  "options_hi": [
+   "a verb",
+   "a noun",
+   "an adjective",
+   "both a verb and a noun"
+  ],
+  "solution_hi": "'Advice' संज्ञा है; क्रिया रूप 'advise' है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2014,
+  "source": "GATE ECE 2014 Set 3 Q61 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2014-set-3/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Number Series - Reasoning",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Find the next term in the sequence: 7G, 11K, 13M, ___",
+  "options": [
+   "15Q",
+   "17Q",
+   "15P",
+   "17P"
+  ],
+  "answer": 1,
+  "solution": "Numbers are primes 7, 11, 13, next prime 17; letters G, K, M are alphabet positions 7, 11, 13, next 17 = Q. Hence 17Q.",
+  "question_hi": "अनुक्रम में अगला पद ज्ञात करें: 7G, 11K, 13M, ___",
+  "options_hi": [
+   "15Q",
+   "17Q",
+   "15P",
+   "17P"
+  ],
+  "solution_hi": "संख्याएँ अभाज्य 7, 11, 13 हैं, अगली अभाज्य 17; अक्षर G, K, M वर्णमाला स्थितियाँ 7, 11, 13 हैं, अगली 17 = Q। अतः 17Q।"
+ }
+]

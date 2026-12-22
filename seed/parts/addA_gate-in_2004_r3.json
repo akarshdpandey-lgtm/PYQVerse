@@ -1,0 +1,80 @@
+[
+  {
+    "exam": "GATE-IN",
+    "year": 2004,
+    "source": "GATE-IN 2004 Q64, mywbut solved paper https://www.mywbut.com/gate/gate%20solved%20papers/in/2004.pdf",
+    "subject": "Signals and Systems",
+    "topic": "Bilinear transformation pre-warping",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "A low-pass filter has a sampling frequency f_T = 10 kHz. The passband (f_p) and stopband (f_s) edge frequencies are 2 kHz and 3 kHz respectively. The frequency axis is pre-warped before applying bilinear transformation to get new angular frequencies Omega_p and Omega_s. The ratio of the warped edge frequencies (Omega_s/Omega_p) is",
+    "options": [
+      "-1.213",
+      "1.213",
+      "1.575",
+      "1.894"
+    ],
+    "answer": 3,
+    "solution": "Pre-warping gives Omega proportional to tan(pi f/f_T). Ratio = tan(pi x 3/10)/tan(pi x 2/10) = tan(54 degrees)/tan(36 degrees) = 1.894.",
+    "question_hi": "एक निम्न-पास फ़िल्टर की प्रतिचयन आवृत्ति f_T = 10 kHz है। पासबैंड (f_p) और स्टॉपबैंड (f_s) किनारा आवृत्तियाँ क्रमशः 2 kHz और 3 kHz हैं। द्विरैखिक रूपांतरण से पहले आवृत्ति अक्ष को पूर्व-विकृत करके नई कोणीय आवृत्तियाँ Omega_p और Omega_s प्राप्त की जाती हैं। विकृत किनारा आवृत्तियों का अनुपात (Omega_s/Omega_p) है",
+    "options_hi": [
+      "-1.213",
+      "1.213",
+      "1.575",
+      "1.894"
+    ],
+    "solution_hi": "पूर्व-विकृति में Omega, tan(pi f/f_T) के समानुपाती होता है। अनुपात = tan(54 डिग्री)/tan(36 डिग्री) = 1.894।"
+  },
+  {
+    "exam": "GATE-IN",
+    "year": 2004,
+    "source": "GATE-IN 2004 Q67, mywbut solved paper https://www.mywbut.com/gate/gate%20solved%20papers/in/2004.pdf (mywbut key disagrees; answer self-solved and verified)",
+    "subject": "Signals and Systems",
+    "topic": "Digital filter frequency transformation",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "A digital notch filter with a notch frequency of 60 Hz is to be transformed into one operating at a new notch frequency of 120 Hz. The sampling frequency is 400 Hz. A lowpass-to-lowpass transformation z^-1 -> (z^-1 - a)/(1 - a z^-1) is used on the first to obtain the new notch filter. The value of a should be",
+    "options": [
+      "-0.95",
+      "0.95",
+      "-0.46",
+      "0.46"
+    ],
+    "answer": 2,
+    "solution": "Digital frequencies are 0.3pi and 0.6pi rad/sample. a = sin((0.3pi-0.6pi)/2)/sin((0.3pi+0.6pi)/2) = -sin(0.15pi)/sin(0.45pi) = -0.46.",
+    "question_hi": "60 Hz नॉच आवृत्ति वाले डिजिटल नॉच फ़िल्टर को 120 Hz की नई नॉच आवृत्ति पर चलने वाले फ़िल्टर में बदलना है। प्रतिचयन आवृत्ति 400 Hz है। इसके लिए निम्न-पास से निम्न-पास रूपांतरण z^-1 -> (z^-1 - a)/(1 - a z^-1) प्रयुक्त होता है। a का मान होना चाहिए",
+    "options_hi": [
+      "-0.95",
+      "0.95",
+      "-0.46",
+      "0.46"
+    ],
+    "solution_hi": "डिजिटल आवृत्तियाँ 0.3pi और 0.6pi रेडियन/प्रतिदर्श हैं। a = -sin(0.15pi)/sin(0.45pi) = -0.46।"
+  },
+  {
+    "exam": "GATE-IN",
+    "year": 2004,
+    "source": "GATE-IN 2004 Q81, mywbut solved paper https://www.mywbut.com/gate/gate%20solved%20papers/in/2004.pdf",
+    "subject": "Control Systems",
+    "topic": "Phase crossover frequency",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "The loop transfer function of a system is given by G(s) = e^(-0.1s)/s. The phase crossover frequency is given by",
+    "options": [
+      "pi/2 rad/s",
+      "pi/10 rad/s",
+      "pi/0.2 rad/s",
+      "pi/4 rad/s"
+    ],
+    "answer": 2,
+    "solution": "Phase of G(jw) is -90 degrees - 0.1w radians. Setting it to -180 degrees gives 0.1w = pi/2, so w = pi/0.2 = 5pi rad/s.",
+    "question_hi": "किसी तंत्र का लूप स्थानांतरण फलन G(s) = e^(-0.1s)/s है। कला-पारगमन आवृत्ति है",
+    "options_hi": [
+      "pi/2 रेडियन/सेकंड",
+      "pi/10 रेडियन/सेकंड",
+      "pi/0.2 रेडियन/सेकंड",
+      "pi/4 रेडियन/सेकंड"
+    ],
+    "solution_hi": "G(jw) की कला -90 डिग्री - 0.1w रेडियन है। इसे -180 डिग्री रखने पर 0.1w = pi/2, अतः w = pi/0.2 = 5pi रेडियन/सेकंड।"
+  }
+]

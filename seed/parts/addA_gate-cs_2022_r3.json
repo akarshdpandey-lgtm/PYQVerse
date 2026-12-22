@@ -1,0 +1,80 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2022,
+  "source": "GATE CSE 2022 Q41 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2022/en.pdf",
+  "subject": "Discrete Mathematics",
+  "topic": "Graph Theory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the properties hold for the adjacency matrix A of a simple undirected unweighted graph having n vertices?",
+  "options": [
+   "The diagonal entries of A2 are the degrees of the vertices of the graph.",
+   "If the graph is connected, then none of the entries of An 1 + In can be zero.",
+   "If the sum of all the elements of A is at most 2(n 1), then the graph must be acyclic.",
+   "If there is at least a 1 in each of A's rows and columns, then the graph must be connected."
+  ],
+  "answer": 0,
+  "solution": "Diagonal entries of A^2 count walks of length 2 from a vertex to itself, equal to its degree.",
+  "question_hi": "n vertices वाले simple undirected unweighted graph के adjacency matrix A के कौन-से गुण सत्य हैं?",
+  "options_hi": [
+   "A^2 के diagonal entries graph के vertices की degrees हैं",
+   "यदि graph connected है, तो A^(n-1) + I_n की कोई entry शून्य नहीं हो सकती",
+   "यदि A के सभी elements का योग अधिकतम 2(n-1) है, तो graph अवश्य acyclic होगा",
+   "यदि A की प्रत्येक row और column में कम से कम एक 1 है, तो graph अवश्य connected होगा"
+  ],
+  "solution_hi": "A^2 के diagonal entries vertex से स्वयं तक लंबाई 2 के walks गिनते हैं, जो उसकी degree के बराबर हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2022,
+  "source": "GATE CSE 2022 Q50 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2022/en.pdf",
+  "subject": "Programming",
+  "topic": "C Programming",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is printed by the following ANSI C program? #include <stdio.h> int main(int argc, char *argv[]) { char a = 'P'; char b = 'x'; char c = (a & b) + '*'; char d = (a | b) - '-'; char e = (a ^ b) + '+'; printf(\"%c %c %c\\n\", c, d, e); return 0; }",
+  "options": [
+   "z K S",
+   "122 75 83",
+   "* +",
+   "P x +"
+  ],
+  "answer": 0,
+  "solution": "'P' & 'x' + '*' = 'z', 'P' | 'x' - '-' = 'K', 'P' ^ 'x' + '+' = 'S', printing z K S.",
+  "question_hi": "ANSI C program क्या print करता है? #include <stdio.h> int main(int argc, char *argv[]) { char a = 'P'; char b = 'x'; char c = (a & b) + '*'; char d = (a | b) - '-'; char e = (a ^ b) + '+'; printf(\"%c %c %c\", c, d, e); return 0; }",
+  "options_hi": [
+   "z K S",
+   "122 75 83",
+   "* +",
+   "P x +"
+  ],
+  "solution_hi": "'P' & 'x' + '*' = 'z', 'P' | 'x' - '-' = 'K', 'P' ^ 'x' + '+' = 'S', z K S print होता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2022,
+  "source": "GATE CSE 2022 Q56 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2022/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "English Vocabulary",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The ___________ is too high for it to be considered __________.",
+  "options": [
+   "fair / fare",
+   "faer / fair",
+   "fare / fare",
+   "fare / fair"
+  ],
+  "answer": 3,
+  "solution": "'Fare' (ticket price) is too high to be considered 'fair' (just).",
+  "question_hi": "Sentence पूरा करने के लिए सबसे उपयुक्त शब्द चुनिए: The ___________ is too high for it to be considered __________.",
+  "options_hi": [
+   "fair / fare",
+   "faer / fair",
+   "fare / fare",
+   "fare / fair"
+  ],
+  "solution_hi": "'Fare' (किराया) इतना अधिक है कि उसे 'fair' (उचित) नहीं माना जा सकता।"
+ }
+]

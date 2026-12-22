@@ -1,0 +1,210 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 1995,
+  "source": "GATE-CS 1995 | https://gateforum.com/wp-content/uploads/2013/01/CS-1995.pdf (solved source; answer independently verified, not official key)",
+  "subject": "Theory of Computation",
+  "topic": "Regular Expressions",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In some programming languages, an identifier is permitted to be a letter followed by any number of letters or digits. If L and D denote the sets of letters and digits respectively, which one of the following expressions defines an identifier?",
+  "options": [
+   "(L union D)+",
+   "L(L union D)*",
+   "(L . D)*",
+   "L . (L . D)*"
+  ],
+  "answer": 1,
+  "solution": "An identifier starts with one letter and continues with zero or more letters or digits: L(L union D)*.",
+  "question_hi": "कुछ programming languages में identifier एक letter के बाद कितने भी letters या digits हो सकता है। यदि L और D क्रमशः letters और digits के sets हैं, तो कौन-सा expression identifier को परिभाषित करता है?",
+  "options_hi": [
+   "(L union D)+",
+   "L(L union D)*",
+   "(L . D)*",
+   "L . (L . D)*"
+  ],
+  "solution_hi": "Identifier एक letter से शुरू होकर शून्य या अधिक letters/digits के साथ जारी रहता है: L(L union D)*।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1995,
+  "source": "GATE-CS 1995 | https://gateforum.com/wp-content/uploads/2013/01/CS-1995.pdf (solved source; answer independently verified, not official key)",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A bag contains 10 white balls and 15 black balls. Two balls are drawn in succession. The probability that one of them is black and the other is white is",
+  "options": [
+   "2/3",
+   "4/5",
+   "1/2",
+   "1/3"
+  ],
+  "answer": 2,
+  "solution": "P = (10/25)(15/24) + (15/25)(10/24) = 300/600 = 1/2.",
+  "question_hi": "एक थैले में 10 सफेद और 15 काली गेंदें हैं। दो गेंदें क्रम से निकाली जाती हैं। एक काली और दूसरी सफेद होने की probability है:",
+  "options_hi": [
+   "2/3",
+   "4/5",
+   "1/2",
+   "1/3"
+  ],
+  "solution_hi": "P = (10/25)(15/24) + (15/25)(10/24) = 300/600 = 1/2।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1995,
+  "source": "GATE-CS 1995 | https://gateforum.com/wp-content/uploads/2013/01/CS-1995.pdf (solved source; answer independently verified, not official key)",
+  "subject": "Discrete Mathematics",
+  "topic": "Relations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let R be a symmetric and transitive relation on a set A. Then",
+  "options": [
+   "R is reflexive and hence an equivalence relation",
+   "R is reflexive and hence a partial order",
+   "R is not reflexive and hence not an equivalence relation",
+   "None of the above"
+  ],
+  "answer": 3,
+  "solution": "Symmetry and transitivity force xRx only for elements related to something; an isolated element need not be reflexive, yet some such relations are reflexive. So none of the first three always holds.",
+  "question_hi": "मान लीजिए R किसी set A पर symmetric और transitive relation है। तब",
+  "options_hi": [
+   "R reflexive है और इसलिए equivalence relation है",
+   "R reflexive है और इसलिए partial order है",
+   "R reflexive नहीं है और इसलिए equivalence relation नहीं है",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "Symmetry और transitivity केवल उन elements के लिए xRx बाध्य करते हैं जो किसी से संबंधित हों; isolated element reflexive होना आवश्यक नहीं, फिर भी कुछ ऐसे relations reflexive होते हैं। अतः पहले तीनों हमेशा सत्य नहीं हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1995,
+  "source": "GATE-CS 1995 | https://gateforum.com/wp-content/uploads/2013/01/CS-1995.pdf (solved source; answer independently verified, not official key)",
+  "subject": "Discrete Mathematics",
+  "topic": "Set Theory",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The number of elements in the power set P(S) of the set S = {{empty set}, 1, {2, 3}} is",
+  "options": [
+   "2",
+   "4",
+   "8",
+   "None of the above"
+  ],
+  "answer": 2,
+  "solution": "S has 3 elements, so its power set has 2^3 = 8 elements.",
+  "question_hi": "Set S = {{empty set}, 1, {2, 3}} के power set P(S) में elements की संख्या है:",
+  "options_hi": [
+   "2",
+   "4",
+   "8",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "S में 3 elements हैं, इसलिए power set में 2^3 = 8 elements हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1995,
+  "source": "GATE-CS 1995 Q2.2 | https://gateforum.com/wp-content/uploads/2013/01/CS-1995.pdf (solved source; answer independently verified, not official key)",
+  "subject": "Computer Organization",
+  "topic": "Memory",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The capacity of a memory unit is defined by the number of words multiplied by the number of bits/word. How many separate address and data lines are needed for a memory of 4K x 16?",
+  "options": [
+   "10 address, 16 data lines",
+   "11 address, 8 data lines",
+   "12 address, 16 data lines",
+   "12 address, 12 data lines"
+  ],
+  "answer": 2,
+  "solution": "4K = 2^12 words need 12 address lines; each word is 16 bits, needing 16 data lines.",
+  "question_hi": "Memory unit की capacity words की संख्या × bits/word से परिभाषित होती है। 4K x 16 memory के लिए कितनी अलग address और data lines चाहिए?",
+  "options_hi": [
+   "10 address, 16 data lines",
+   "11 address, 8 data lines",
+   "12 address, 16 data lines",
+   "12 address, 12 data lines"
+  ],
+  "solution_hi": "4K = 2^12 words के लिए 12 address lines चाहिए; प्रत्येक word 16 bits का है, इसलिए 16 data lines चाहिए।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1995,
+  "source": "GATE-CS 1995 Q2.25 | https://gateforum.com/wp-content/uploads/2013/01/CS-1995.pdf (solved source; answer independently verified, not official key)",
+  "subject": "Computer Organization",
+  "topic": "Cache Memory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A computer system has a 4K word cache organized in block-set-associative manner with 4 blocks per set, 64 words per block. The number of bits in the SET and WORD fields of the main memory address format is:",
+  "options": [
+   "15, 40",
+   "6, 4",
+   "7, 2",
+   "4, 6"
+  ],
+  "answer": 3,
+  "solution": "Number of blocks = 4096/64 = 64; sets = 64/4 = 16, so SET needs 4 bits. A block has 64 words, so WORD needs 6 bits.",
+  "question_hi": "एक computer system में 4K word cache block-set-associative ढंग से organized है, प्रति set 4 blocks और प्रति block 64 words हैं। Main memory address format के SET और WORD fields में bits की संख्या है:",
+  "options_hi": [
+   "15, 40",
+   "6, 4",
+   "7, 2",
+   "4, 6"
+  ],
+  "solution_hi": "Blocks = 4096/64 = 64; sets = 64/4 = 16, इसलिए SET के लिए 4 bits। Block में 64 words हैं, इसलिए WORD के लिए 6 bits।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1995,
+  "source": "GATE-CS 1995 | https://gateforum.com/wp-content/uploads/2013/01/CS-1995.pdf (solved source; answer independently verified, not official key)",
+  "subject": "Computer Organization",
+  "topic": "Basics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following statements about memory, registers and stacks is true?",
+  "options": [
+   "ROM is a read/write memory",
+   "PC points to the last instruction that was executed",
+   "Stack is a LIFO structure",
+   "All instructions affect the flags"
+  ],
+  "answer": 2,
+  "solution": "A stack pushes and pops at the same end, so the last item pushed is the first popped: LIFO.",
+  "question_hi": "निम्नलिखित में से कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "ROM read/write memory है",
+   "PC अंतिम executed instruction की ओर इशारा करता है",
+   "Stack LIFO structure है",
+   "सभी instructions flags को प्रभावित करते हैं"
+  ],
+  "solution_hi": "Stack में push और pop एक ही सिरे से होते हैं, इसलिए अंतिम डाला गया item पहले निकलता है: LIFO।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1995,
+  "source": "GATE-CS 1995 Q1.18 | https://gateforum.com/wp-content/uploads/2013/01/CS-1995.pdf (solved source; answer independently verified, not official key)",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The probability that a number selected at random between 100 and 999 (both inclusive) will not contain the digit 7 is:",
+  "options": [
+   "16/25",
+   "(9/10)^3",
+   "27/75",
+   "18/25"
+  ],
+  "answer": 3,
+  "solution": "There are 900 numbers. Without digit 7: 8 choices for hundreds digit and 9 each for tens and units, giving 648; 648/900 = 18/25.",
+  "question_hi": "100 और 999 के बीच (दोनों सहित) यादृच्छिक चुनी संख्या में digit 7 न होने की probability है:",
+  "options_hi": [
+   "16/25",
+   "(9/10)^3",
+   "27/75",
+   "18/25"
+  ],
+  "solution_hi": "कुल 900 संख्याएँ हैं। Digit 7 के बिना: सैकड़े के लिए 8 और दहाई/इकाई के लिए 9-9 पसंदें, कुल 648; 648/900 = 18/25।"
+ }
+]

@@ -1,0 +1,236 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 1999,
+  "source": "GATE-CS 1999 Q1.2 | https://gateforum.com/wp-content/uploads/2013/01/CS-1999.pdf (solved source; answer independently verified, not official key)",
+  "subject": "Discrete Mathematics",
+  "topic": "Relations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The number of binary relations on a set with n elements is:",
+  "options": [
+   "2^n",
+   "2^(2n)",
+   "2^(n^2)",
+   "None of the above"
+  ],
+  "answer": 2,
+  "solution": "A binary relation is any subset of the n^2 ordered pairs, giving 2^(n^2) relations.",
+  "question_hi": "n elements वाले set पर binary relations की संख्या है:",
+  "options_hi": [
+   "2^n",
+   "2^(2n)",
+   "2^(n^2)",
+   "None of the above"
+  ],
+  "solution_hi": "Binary relation n^2 ordered pairs का कोई भी subset है, इसलिए 2^(n^2) relations हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1999,
+  "source": "GATE-CS 1999 | https://gateforum.com/wp-content/uploads/2013/01/CS-1999.pdf (solved source; answer independently verified, not official key)",
+  "subject": "Computer Organization",
+  "topic": "Computer Arithmetic",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Booth's coding in 8 bits for the decimal number -57 is:",
+  "options": [
+   "0 -1 0 0 +1 0 0 0",
+   "0 -1 0 0 +1 0 0 -1",
+   "0 -1 +1 0 0 -1 0 +1",
+   "0 0 -1 0 +1 0 0 -1"
+  ],
+  "answer": 1,
+  "solution": "-57 in 8-bit two's complement is 11000111; Booth recoding of its runs gives 0 -1 0 0 +1 0 0 -1.",
+  "question_hi": "Decimal number -57 के लिए 8 bits में Booth's coding है:",
+  "options_hi": [
+   "0 -1 0 0 +1 0 0 0",
+   "0 -1 0 0 +1 0 0 -1",
+   "0 -1 +1 0 0 -1 0 +1",
+   "0 0 -1 0 +1 0 0 -1"
+  ],
+  "solution_hi": "-57 का 8-bit two's complement 11000111 है; इसके runs की Booth recoding 0 -1 0 0 +1 0 0 -1 देती है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1999,
+  "source": "GATE-CS 1999 Q1.16 | https://gateforum.com/wp-content/uploads/2013/01/CS-1999.pdf (solved source; answer independently verified, not official key)",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Algorithms",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If n is a power of 2, then the minimum number of multiplications needed to compute a^n is:",
+  "options": [
+   "log2 n",
+   "sqrt(n)",
+   "n - 1",
+   "n"
+  ],
+  "answer": 0,
+  "solution": "Repeated squaring computes a^2, a^4, ..., a^n in log2 n multiplications, and fewer cannot reach exponent n.",
+  "question_hi": "यदि n, 2 की power है, तो a^n की गणना के लिए आवश्यक multiplications की न्यूनतम संख्या है:",
+  "options_hi": [
+   "log2 n",
+   "sqrt(n)",
+   "n - 1",
+   "n"
+  ],
+  "solution_hi": "Repeated squaring से a^2, a^4, ..., a^n, log2 n multiplications में मिलते हैं, और कम से exponent n नहीं पहुँच सकता।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1999,
+  "source": "GATE-CS 1999 Q1.24 | https://gateforum.com/wp-content/uploads/2013/01/CS-1999.pdf (solved source; answer independently verified, not official key)",
+  "subject": "DBMS",
+  "topic": "Functional Dependencies",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let R = (A, B, C, D, E, F) be a relation scheme with the following dependencies: C -> F, E -> A, EC -> D, A -> B. Which of the following is a key for R?",
+  "options": [
+   "CD",
+   "EC",
+   "AE",
+   "AC"
+  ],
+  "answer": 1,
+  "solution": "Closure of EC gives E,C,A (E->A), F (C->F), D (EC->D), B (A->B): all attributes, and neither E nor C alone is a key.",
+  "question_hi": "मान लीजिए R = (A, B, C, D, E, F) relation scheme है जिसकी dependencies हैं: C -> F, E -> A, EC -> D, A -> B। निम्नलिखित में से कौन-सी R की key है?",
+  "options_hi": [
+   "CD",
+   "EC",
+   "AE",
+   "AC"
+  ],
+  "solution_hi": "EC का closure E,C,A (E->A), F (C->F), D (EC->D), B (A->B) देता है: सभी attributes, और न E न C अकेले key है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1999,
+  "source": "GATE-CS 1999 Q1.19 | https://gateforum.com/wp-content/uploads/2013/01/CS-1999.pdf (solved source; answer independently verified, not official key)",
+  "subject": "DBMS",
+  "topic": "Relational Algebra",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The relational algebra expression equivalent to the following tuple calculus expression: {t | t in r and (t[A] = 10 and t[B] = 20)} is:",
+  "options": [
+   "sigma_{A=10 or B=20}(r)",
+   "sigma_{A=10}(r) union sigma_{B=20}(r)",
+   "sigma_{A=10}(r) intersection sigma_{B=20}(r)",
+   "sigma_{A=10}(r) - sigma_{B=20}(r)"
+  ],
+  "answer": 2,
+  "solution": "Tuples satisfying both conditions are the intersection of tuples satisfying each condition separately.",
+  "question_hi": "Tuple calculus expression {t | t in r and (t[A] = 10 and t[B] = 20)} के समतुल्य relational algebra expression है:",
+  "options_hi": [
+   "sigma_{A=10 or B=20}(r)",
+   "sigma_{A=10}(r) union sigma_{B=20}(r)",
+   "sigma_{A=10}(r) intersection sigma_{B=20}(r)",
+   "sigma_{A=10}(r) - sigma_{B=20}(r)"
+  ],
+  "solution_hi": "दोनों शर्तें पूरी करने वाले tuples, प्रत्येक शर्त अलग-अलग पूरी करने वाले tuples का intersection हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1999,
+  "source": "GATE-CS 1999 | https://gateforum.com/wp-content/uploads/2013/01/CS-1999.pdf (solved source; answer independently verified, not official key)",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Let X and Y be two exponentially distributed and independent random variables with mean alpha and beta, respectively. If Z = min(X, Y), then the mean of Z is given by",
+  "options": [
+   "1 / (alpha + beta)",
+   "min(alpha, beta)",
+   "alpha beta / (alpha + beta)",
+   "alpha + beta"
+  ],
+  "answer": 2,
+  "solution": "Rates are 1/alpha and 1/beta; the minimum is exponential with rate 1/alpha+1/beta, so its mean is alpha beta/(alpha+beta).",
+  "question_hi": "मान लीजिए X और Y दो exponentially distributed independent random variables हैं जिनके mean क्रमशः alpha और beta हैं। यदि Z = min(X, Y), तो Z का mean है:",
+  "options_hi": [
+   "1 / (alpha + beta)",
+   "min(alpha, beta)",
+   "alpha beta / (alpha + beta)",
+   "alpha + beta"
+  ],
+  "solution_hi": "Rates 1/alpha और 1/beta हैं; minimum rate 1/alpha+1/beta के साथ exponential है, इसलिए mean alpha beta/(alpha+beta) है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1999,
+  "source": "GATE-CS 1999 Q1.4 | https://gateforum.com/wp-content/uploads/2013/01/CS-1999.pdf (solved source; answer independently verified, not official key)",
+  "subject": "Theory of Computation",
+  "topic": "Finite Automata",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the regular expression (0+1)(0+1)....... n times. The minimum state finite automaton that recognizes the language represented by this regular expression contains:",
+  "options": [
+   "n states",
+   "n+1 states",
+   "n+2 states",
+   "None of the above"
+  ],
+  "answer": 2,
+  "solution": "The language is all binary strings of length exactly n: n+1 counting states plus one dead state for longer strings gives n+2.",
+  "question_hi": "Regular expression (0+1)(0+1)....... n बार पर विचार करें। इस regular expression द्वारा represented language को recognize करने वाले minimum state finite automaton में हैं:",
+  "options_hi": [
+   "n states",
+   "n+1 states",
+   "n+2 states",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "Language ठीक लंबाई n की सभी binary strings है: n+1 counting states और लंबी strings के लिए एक dead state, कुल n+2।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1999,
+  "source": "GATE-CS 1999 Q1.6 | https://gateforum.com/wp-content/uploads/2013/01/CS-1999.pdf (solved source; answer independently verified, not official key)",
+  "subject": "Theory of Computation",
+  "topic": "Pushdown Automata",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let L_D be the set of all languages accepted by a PDA by final state and L_E the set of all languages accepted by empty stack. Which of the following is true?",
+  "options": [
+   "L_D = L_E",
+   "L_D is a proper superset of L_E",
+   "L_D is a proper subset of L_E",
+   "None of the above"
+  ],
+  "answer": 0,
+  "solution": "For nondeterministic PDAs, acceptance by final state and by empty stack are equivalent; both give exactly the context-free languages.",
+  "question_hi": "मान लीजिए L_D, PDA द्वारा final state से accepted सभी languages का set है और L_E empty stack से accepted सभी languages का set है। निम्नलिखित में से कौन-सा सत्य है?",
+  "options_hi": [
+   "L_D = L_E",
+   "L_D, L_E का proper superset है",
+   "L_D, L_E का proper subset है",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "Nondeterministic PDAs के लिए final state और empty stack से acceptance समतुल्य हैं; दोनों ठीक context-free languages देते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1999,
+  "source": "GATE-CS 1999 Q2.7 | https://gateforum.com/wp-content/uploads/2013/01/CS-1999.pdf (solved source; answer independently verified, not official key)",
+  "subject": "DBMS",
+  "topic": "Normalization",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the schema R = (S, T, U, V) and the dependencies S -> T, T -> U, U -> V and V -> S. Let R = (R1 and R2) be a decomposition such that R1 intersection R2 is non-empty. The decomposition is",
+  "options": [
+   "not in 2NF",
+   "in 2NF but not in 3NF",
+   "in 3NF but not in 2NF",
+   "in both 2NF and 3NF"
+  ],
+  "answer": 3,
+  "solution": "The dependencies form a cycle, so every single attribute determines all others and is a candidate key; all attributes are prime, so each component is in 2NF and 3NF.",
+  "question_hi": "Schema R = (S, T, U, V) और dependencies S -> T, T -> U, U -> V, V -> S पर विचार करें। मान लीजिए R = (R1 and R2) decomposition है जहाँ R1 intersection R2 non-empty है। Decomposition है",
+  "options_hi": [
+   "2NF में नहीं",
+   "2NF में परंतु 3NF में नहीं",
+   "3NF में परंतु 2NF में नहीं",
+   "2NF और 3NF दोनों में"
+  ],
+  "solution_hi": "Dependencies cycle बनाती हैं, इसलिए हर single attribute अन्य सभी को निर्धारित करता है और candidate key है; सभी attributes prime हैं, इसलिए प्रत्येक component 2NF और 3NF में है।"
+ }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "exam": "GATE-IN",
+    "year": 2012,
+    "source": "GATE-IN 2012 Q1, mywbut solved paper https://www.mywbut.com/gate/gate%20solved%20papers/in/2012.pdf",
+    "subject": "Engineering Mathematics",
+    "topic": "Complex powers",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "If x = sqrt(-1), then the value of x^x is",
+    "options": [
+      "e^(-pi/2)",
+      "e^(pi/2)",
+      "x",
+      "1"
+    ],
+    "answer": 0,
+    "solution": "x = e^(j pi/2), so x^x = e^(j x pi/2) with x=j gives e^(-pi/2) for the principal value.",
+    "question_hi": "यदि x = sqrt(-1), तो x^x का मान है",
+    "options_hi": [
+      "e^(-pi/2)",
+      "e^(pi/2)",
+      "x",
+      "1"
+    ],
+    "solution_hi": "x = e^(j pi/2), अतः मुख्य मान के लिए x^x = e^(-pi/2)।"
+  },
+  {
+    "exam": "GATE-IN",
+    "year": 2012,
+    "source": "GATE-IN 2012 Q5, mywbut solved paper https://www.mywbut.com/gate/gate%20solved%20papers/in/2012.pdf",
+    "subject": "Engineering Mathematics",
+    "topic": "Contour integration",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "Given f(z) = 1/(z+1) - 2/(z+3). If C is a counter-clockwise path in the z-plane such that |z+1| = 1, the value of (1/(2 pi j)) contour integral of f(z) dz over C is",
+    "options": [
+      "-2",
+      "-1",
+      "1",
+      "2"
+    ],
+    "answer": 2,
+    "solution": "The contour encloses only the pole at z=-1, whose residue is 1. By the residue theorem the normalized integral equals 1.",
+    "question_hi": "f(z) = 1/(z+1) - 2/(z+3) दिया गया है। यदि C, z-तल में वामावर्त पथ है जिससे |z+1| = 1, तो C पर f(z) dz के समोच्च समाकल का (1/(2 pi j)) गुना मान है",
+    "options_hi": [
+      "-2",
+      "-1",
+      "1",
+      "2"
+    ],
+    "solution_hi": "समोच्च केवल z=-1 पर स्थित ध्रुव को घेरता है, जिसका अवशेष 1 है। अवशेष प्रमेय से प्रसामान्यीकृत समाकल 1 है।"
+  }
+]

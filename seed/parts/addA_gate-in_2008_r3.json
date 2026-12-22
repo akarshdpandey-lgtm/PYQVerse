@@ -1,0 +1,28 @@
+[
+  {
+    "exam": "GATE-IN",
+    "year": 2008,
+    "source": "GATE-IN 2008 Q66, mywbut solved paper https://www.mywbut.com/gate/gate%20solved%20papers/in/2008.pdf",
+    "subject": "Control Systems",
+    "topic": "State space transfer function",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "The state space representation of a system is given by dx/dt = [[0, 1], [0, -3]] x + [[1], [0]] u, y = [1, 0] x. The transfer function Y(s)/U(s) of the system will be",
+    "options": [
+      "1/s",
+      "1/(s(s+3))",
+      "1/(s+3)",
+      "1/s^2"
+    ],
+    "answer": 0,
+    "solution": "The second state receives no input, so X2(s)=0 under zero initial conditions. Then sX1(s)=X2(s)+U(s)=U(s), and Y(s)=X1(s), giving Y(s)/U(s)=1/s.",
+    "question_hi": "किसी तंत्र का अवस्था-समष्टि निरूपण dx/dt = [[0, 1], [0, -3]] x + [[1], [0]] u, y = [1, 0] x है। तंत्र का स्थानांतरण फलन Y(s)/U(s) होगा",
+    "options_hi": [
+      "1/s",
+      "1/(s(s+3))",
+      "1/(s+3)",
+      "1/s^2"
+    ],
+    "solution_hi": "दूसरी अवस्था को कोई निवेश नहीं मिलता, अतः शून्य प्रारंभिक दशाओं में X2(s)=0। तब sX1(s)=U(s) और Y(s)=X1(s), जिससे Y(s)/U(s)=1/s।"
+  }
+]

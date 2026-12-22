@@ -1,0 +1,80 @@
+[
+ {
+  "exam": "GATE-IN",
+  "year": 2002,
+  "source": "GATE IN 2002 Q1.5 — https://www.mywbut.com/gate/gate%20solved%20papers/in/2002.pdf ; answer self-solved; mywbut key disagrees, dropped key",
+  "subject": "Measurements",
+  "topic": "Counter-timer error",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A counter-timer has a basic clock of 16 MHz. The count value displayed is in error by 1 count. The frequency at which the error in the displayed value is the same whether the counter-timer is used in frequency mode or period mode is",
+  "options": [
+   "15 MHz",
+   "10 MHz",
+   "8 MHz",
+   "4 MHz"
+  ],
+  "answer": 3,
+  "solution": "Frequency mode relative error is 1/f; period mode relative error is f/(16 MHz). Equating, f^2=16x10^6, so f=4 MHz.",
+  "question_hi": "काउंटर-टाइमर की मूल क्लॉक 16 MHz है। प्रदर्शित गणना में 1 गणना की त्रुटि है। वह आवृत्ति जिस पर प्रदर्शित मान की त्रुटि आवृत्ति विधा और आवर्तकाल विधा दोनों में समान हो, है",
+  "options_hi": [
+   "15 MHz",
+   "10 MHz",
+   "8 MHz",
+   "4 MHz"
+  ],
+  "solution_hi": "आवृत्ति विधा में आपेक्षिक त्रुटि 1/f और आवर्तकाल विधा में f/(16 MHz) है। बराबर रखने पर f^2=16x10^6, अतः f=4 MHz।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2002,
+  "source": "GATE IN 2002 Q2.1 — https://www.mywbut.com/gate/gate%20solved%20papers/in/2002.pdf ; answer self-solved; mywbut key disagrees, dropped key",
+  "subject": "Analog Circuits",
+  "topic": "Buffer bandwidth",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A unity-gain buffer amplifier has a bandwidth of 1 MHz. The output voltage of the amplifier for an input of 2 V sinusoid of frequency 1 MHz will be",
+  "options": [
+   "2 V",
+   "2*sqrt(2) V",
+   "2/sqrt(2) V",
+   "4 V"
+  ],
+  "answer": 2,
+  "solution": "At the 3-dB bandwidth frequency the gain falls to 1/sqrt(2), so a 2 V sinusoid gives 2/sqrt(2) V at the output.",
+  "question_hi": "इकाई-लाभ बफ़र प्रवर्धक की बैंडविड्थ 1 MHz है। 1 MHz आवृत्ति के 2 V ज्यावक्रीय इनपुट हेतु प्रवर्धक की निर्गम वोल्टता होगी",
+  "options_hi": [
+   "2 V",
+   "2*sqrt(2) V",
+   "2/sqrt(2) V",
+   "4 V"
+  ],
+  "solution_hi": "3-dB बैंडविड्थ आवृत्ति पर लाभ 1/sqrt(2) रह जाता है, अतः 2 V ज्यावक्रीय इनपुट से निर्गम 2/sqrt(2) V होगा।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2002,
+  "source": "GATE IN 2002 Q2.14 — https://www.mywbut.com/gate/gate%20solved%20papers/in/2002.pdf ; key verified in mywbut solved paper",
+  "subject": "Instrumentation Engineering",
+  "topic": "Piezoelectric quartz",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A quartz crystal (Young's modulus E=9x10^10 N/m^2) with piezoelectric properties has diameter 10 mm and thickness 2 mm. Its voltage sensitivity constant is 4500 V/mm. If the voltage output is 127.3 V, the applied load is approximately",
+  "options": [
+   "100 N",
+   "200 N",
+   "127.3 N",
+   "6.4 N"
+  ],
+  "answer": 0,
+  "solution": "Using V=g*(F/A)*t with the given quartz constants and area pi*(5 mm)^2 gives F of the order of 100 N.",
+  "question_hi": "पीजोइलेक्ट्रिक गुणों वाले क्वार्ट्ज क्रिस्टल (यंग मापांक E=9x10^10 N/m^2) का व्यास 10 mm और मोटाई 2 mm है। इसकी वोल्टता सुग्राहिता नियतांक 4500 V/mm है। यदि निर्गम वोल्टता 127.3 V है, तो लगाया गया भार लगभग है",
+  "options_hi": [
+   "100 N",
+   "200 N",
+   "127.3 N",
+   "6.4 N"
+  ],
+  "solution_hi": "दिए गए क्वार्ट्ज नियतांकों और क्षेत्रफल pi*(5 mm)^2 के साथ V=g*(F/A)*t से F लगभग 100 N आता है।"
+ }
+]

@@ -1,0 +1,158 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2022,
+  "source": "GATE ECE 2022 Q20 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2022/en.pdf",
+  "subject": "Control Systems",
+  "topic": "Second Order System - Peak Overshoot",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Two linear time-invariant systems with transfer functions G1(s) = 10/(s²+s+1) and G2(s) = 10/(s²+s√10+10) have unit step responses y1(t) and y2(t), respectively. Which of the following statements is/are true?",
+  "options": [
+   "y1(t) and y2(t) have the same percentage peak overshoot.",
+   "y1(t) and y2(t) have the same steady-state value.",
+   "y1(t) and y2(t) have the same damped frequency of oscillation.",
+   "y1(t) and y2(t) have the same 2% settling time."
+  ],
+  "answer": 0,
+  "solution": "Both have damping ratio ζ = 0.5 (G1: ωn=1; G2: ωn=√10, 2ζωn=√10), and percentage peak overshoot depends only on ζ.",
+  "question_hi": "स्थानांतरण फलनों G1(s) = 10/(s²+s+1) और G2(s) = 10/(s²+s√10+10) वाले दो रैखिक समय-अपरिवर्ती तंत्रों की इकाई स्टेप प्रतिक्रियाएँ क्रमशः y1(t) और y2(t) हैं। निम्नलिखित में से कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "y1(t) और y2(t) का प्रतिशत शिखर अतिक्रमण समान है।",
+   "y1(t) और y2(t) का स्थायी-अवस्था मान समान है।",
+   "y1(t) और y2(t) की अवमंदित दोलन आवृत्ति समान है।",
+   "y1(t) और y2(t) का 2% स्थिरीकरण समय समान है।"
+  ],
+  "solution_hi": "दोनों का अवमंदन अनुपात ζ = 0.5 है (G1: ωn=1; G2: ωn=√10, 2ζωn=√10), और प्रतिशत शिखर अतिक्रमण केवल ζ पर निर्भर करता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2022,
+  "source": "GATE ECE 2022 Q33 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2022/en.pdf",
+  "subject": "Electronic Devices",
+  "topic": "Excess Carrier Diffusion",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider a long rectangular bar of direct bandgap p-type semiconductor. The equilibrium hole density is 10¹⁷ cm⁻³ and the intrinsic carrier concentration is 10¹⁰ cm⁻³. Electron and hole diffusion lengths are 2 μm and 1 μm, respectively. The left side of the bar (x = 0) is uniformly illuminated with a laser having photon energy greater than the bandgap of the semiconductor. Excess electron-hole pairs are generated ONLY at x = 0 because of the laser. The steady state electron density at x = 0 is 10¹⁴ cm⁻³ due to laser illumination. Under these conditions and ignoring electric field, the closest approximation (among the given options) of the steady state electron density at x = 2 μm, is ____________.",
+  "options": [
+   "0.37 × 10¹⁴ cm⁻³",
+   "0.63 × 10¹³ cm⁻³",
+   "3.7 × 10¹⁴ cm⁻³",
+   "10³ cm⁻³"
+  ],
+  "answer": 0,
+  "solution": "Excess electrons decay as exp(-x/L_n) with L_n = 2 μm, so at x = 2 μm density ≈ 10¹⁴ × e⁻¹ ≈ 0.37 × 10¹⁴ cm⁻³ (equilibrium electron density is negligible).",
+  "question_hi": "प्रत्यक्ष बैंडगैप p-प्रकार अर्धचालक की लंबी आयताकार छड़ पर विचार करें। साम्य होल घनत्व 10¹⁷ cm⁻³ और आंतरिक वाहक सांद्रता 10¹⁰ cm⁻³ है। इलेक्ट्रॉन और होल विसरण लंबाइयाँ क्रमशः 2 μm और 1 μm हैं। छड़ का बायाँ सिरा (x = 0) लेज़र से समान रूप से प्रकाशित है, जिसकी फोटॉन ऊर्जा अर्धचालक के बैंडगैप से अधिक है। अतिरिक्त इलेक्ट्रॉन-होल युग्म लेज़र के कारण केवल x = 0 पर उत्पन्न होते हैं। लेज़र प्रकाश के कारण x = 0 पर स्थायी-अवस्था इलेक्ट्रॉन घनत्व 10¹⁴ cm⁻³ है। इन परिस्थितियों में, विद्युत क्षेत्र को नगण्य मानते हुए, x = 2 μm पर स्थायी-अवस्था इलेक्ट्रॉन घनत्व का निकटतम सन्निकटन (दिए गए विकल्पों में) है ____________।",
+  "options_hi": [
+   "0.37 × 10¹⁴ cm⁻³",
+   "0.63 × 10¹³ cm⁻³",
+   "3.7 × 10¹⁴ cm⁻³",
+   "10³ cm⁻³"
+  ],
+  "solution_hi": "अतिरिक्त इलेक्ट्रॉन exp(-x/L_n) से घटते हैं, L_n = 2 μm, अतः x = 2 μm पर घनत्व ≈ 10¹⁴ × e⁻¹ ≈ 0.37 × 10¹⁴ cm⁻³ (साम्य इलेक्ट्रॉन घनत्व नगण्य है)।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2022,
+  "source": "GATE ECE 2022 Q34 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2022/en.pdf",
+  "subject": "Electronic Devices",
+  "topic": "Fermi Level - Electron Density",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a non-degenerate bulk semiconductor with electron density n = 10¹⁶ cm⁻³, the value of E_C - E_Fn = 200 meV, where E_C and E_Fn denote the bottom of the conduction band energy and electron Fermi level energy, respectively. Assume thermal voltage as 26 meV and the intrinsic carrier concentration is 10¹⁰ cm⁻³. For n = 0.5 × 10¹⁶ cm⁻³, the closest approximation of the value of (E_C - E_Fn), among the given options is ________.",
+  "options": [
+   "226 meV",
+   "174 meV",
+   "218 meV",
+   "182 meV"
+  ],
+  "answer": 2,
+  "solution": "Halving n moves Fermi level away from E_C by kT ln 2 ≈ 26 × 0.693 ≈ 18 meV, so E_C - E_Fn ≈ 200 + 18 = 218 meV.",
+  "question_hi": "इलेक्ट्रॉन घनत्व n = 10¹⁶ cm⁻³ वाले अनपभ्रष्ट बल्क अर्धचालक में E_C - E_Fn = 200 meV है, जहाँ E_C और E_Fn क्रमशः चालन बैंड ऊर्जा के तल और इलेक्ट्रॉन Fermi स्तर ऊर्जा को दर्शाते हैं। तापीय वोल्टेज 26 meV और आंतरिक वाहक सांद्रता 10¹⁰ cm⁻³ मानें। n = 0.5 × 10¹⁶ cm⁻³ के लिए (E_C - E_Fn) का निकटतम सन्निकटन, दिए गए विकल्पों में, है ________।",
+  "options_hi": [
+   "226 meV",
+   "174 meV",
+   "218 meV",
+   "182 meV"
+  ],
+  "solution_hi": "n आधा करने से Fermi स्तर E_C से kT ln 2 ≈ 26 × 0.693 ≈ 18 meV दूर हो जाता है, अतः E_C - E_Fn ≈ 200 + 18 = 218 meV।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2022,
+  "source": "GATE ECE 2022 Q39 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2022/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "System of Linear Equations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider a system of linear equations Ax = b, where A = [[1, -√2, 3], [-1, √2, -3]], b = [1, 3]. This system of equations admits ________.",
+  "options": [
+   "a unique solution for x",
+   "infinitely many solutions for x",
+   "no solutions for x",
+   "exactly two solutions for x"
+  ],
+  "answer": 2,
+  "solution": "The second row of A is -1 times the first row, but b2 = 3 ≠ -1×b1, so the equations are inconsistent: no solution.",
+  "question_hi": "रैखिक समीकरणों के तंत्र Ax = b पर विचार करें, जहाँ A = [[1, -√2, 3], [-1, √2, -3]], b = [1, 3]। यह समीकरण तंत्र ________ देता है।",
+  "options_hi": [
+   "x के लिए अद्वितीय हल",
+   "x के लिए अनंत हल",
+   "x के लिए कोई हल नहीं",
+   "x के लिए ठीक दो हल"
+  ],
+  "solution_hi": "A की दूसरी पंक्ति पहली पंक्ति की -1 गुना है, परंतु b2 = 3 ≠ -1×b1, अतः समीकरण असंगत हैं: कोई हल नहीं।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2022,
+  "source": "GATE ECE 2022 Q63 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2022/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Coordinate Geometry - Area of Quadrilateral",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Four points P(0, 1), Q(0, -3), R(-2, -1), and S(2, -1) represent the vertices of a quadrilateral. What is the area enclosed by the quadrilateral?",
+  "options": [
+   "4",
+   "4√2",
+   "8",
+   "8√2"
+  ],
+  "answer": 2,
+  "solution": "Diagonals PQ (vertical, length 4) and RS (horizontal, length 4) are perpendicular, so area = (4 × 4)/2 = 8.",
+  "question_hi": "चार बिंदु P(0, 1), Q(0, -3), R(-2, -1) और S(2, -1) एक चतुर्भुज के शीर्ष हैं। चतुर्भुज से घिरा क्षेत्रफल क्या है?",
+  "options_hi": [
+   "4",
+   "4√2",
+   "8",
+   "8√2"
+  ],
+  "solution_hi": "विकर्ण PQ (ऊर्ध्वाधर, लंबाई 4) और RS (क्षैतिज, लंबाई 4) परस्पर लंब हैं, अतः क्षेत्रफल = (4 × 4)/2 = 8।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2022,
+  "source": "GATE ECE 2022 Q64 (ExamGOAL PYQ PDF with answer key) https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2022/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Logical Reasoning - Truth Teller",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a class of five students P, Q, R, S and T, only one student is known to have copied in the exam. The disciplinary committee has investigated the situation and recorded the statements from the students as given below. Statement of P: R has copied in the exam. Statement of Q: S has copied in the exam. Statement of R: P did not copy in this exam. Statement of S: Only one of us is telling the truth. Statement of T: R is telling the truth. The investigating team had authentic information that S never lies. Based on the information given above, the person who has copied in the exam is",
+  "options": [
+   "R",
+   "P",
+   "Q",
+   "T"
+  ],
+  "answer": 1,
+  "solution": "S never lies, so S is the only truth-teller and all others lie. R's statement 'P did not copy' is false, so P copied.",
+  "question_hi": "पाँच छात्रों P, Q, R, S और T की कक्षा में केवल एक छात्र के परीक्षा में नकल करने की जानकारी है। अनुशासन समिति ने जाँच करके छात्रों के कथन दर्ज किए। P का कथन: R ने परीक्षा में नकल की है। Q का कथन: S ने परीक्षा में नकल की है। R का कथन: P ने इस परीक्षा में नकल नहीं की। S का कथन: हममें से केवल एक सच बोल रहा है। T का कथन: R सच बोल रहा है। जाँच दल को प्रामाणिक जानकारी थी कि S कभी झूठ नहीं बोलता। उपरोक्त जानकारी के आधार पर, परीक्षा में नकल करने वाला व्यक्ति है",
+  "options_hi": [
+   "R",
+   "P",
+   "Q",
+   "T"
+  ],
+  "solution_hi": "S कभी झूठ नहीं बोलता, अतः S ही एकमात्र सत्यवादी है और बाकी सब झूठ बोल रहे हैं। R का कथन 'P ने नकल नहीं की' असत्य है, अतः P ने नकल की।"
+ }
+]
