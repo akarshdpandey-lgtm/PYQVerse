@@ -1,0 +1,3174 @@
+[
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.24 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Matrices",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the inverse of the matrix A = [[cos theta, sin theta, 0], [-sin theta, cos theta, 0], [0, 0, 1]]?",
+  "options": [
+   "[[cos theta, -sin theta, 0], [sin theta, cos theta, 0], [0, 0, 1]]",
+   "[[cos theta, 0, -sin theta], [0, 1, 0], [sin theta, 0, cos theta]]",
+   "[[1, 0, 0], [0, cos theta, -sin theta], [0, sin theta, cos theta]]",
+   "[[cos theta, sin theta, 0], [-sin theta, cos theta, 0], [0, 0, 1]]"
+  ],
+  "answer": 0,
+  "solution": "A is orthogonal, so A^-1 = A^T, which swaps the signs of the sin theta entries.",
+  "question_hi": "आव्यूह A = [[cos theta, sin theta, 0], [-sin theta, cos theta, 0], [0, 0, 1]] का व्युत्क्रम क्या है?",
+  "options_hi": [
+   "विकल्प: [[cos theta, -sin theta, 0], [sin theta, cos theta, 0], [0, 0, 1]]",
+   "विकल्प: [[cos theta, 0, -sin theta], [0, 1, 0], [sin theta, 0, cos theta]]",
+   "विकल्प: [[1, 0, 0], [0, cos theta, -sin theta], [0, sin theta, cos theta]]",
+   "विकल्प: [[cos theta, sin theta, 0], [-sin theta, cos theta, 0], [0, 0, 1]]"
+  ],
+  "solution_hi": "हल: A लंबकोणीय है, इसलिए A^-1 = A^T होगा और sin theta वाले पदों के चिह्न बदल जाएँगे।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.33 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Sequences and Series",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The third term of a GP is 3. What is the product of the first five terms?",
+  "options": [
+   "216",
+   "226",
+   "243",
+   "Cannot be determined due to insufficient data"
+  ],
+  "answer": 2,
+  "solution": "Terms pair around the middle term: product = (a r^2)^5 = 3^5 = 243.",
+  "question_hi": "एक गुणोत्तर श्रेणी का तीसरा पद 3 है। पहले पाँच पदों का गुणनफल क्या है?",
+  "options_hi": [
+   "विकल्प: 216",
+   "विकल्प: 226",
+   "विकल्प: 243",
+   "विकल्प: Cannot be determined due to insufficient data"
+  ],
+  "solution_hi": "हल: पद मध्य पद के आसपास युग्म बनाते हैं, इसलिए गुणनफल = (a r^2)^5 = 3^5 = 243।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.54 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the equation of the line passing through the point of intersection of the lines x + 2y - 3 = 0 and 2x - y + 5 = 0 and parallel to the line y - x + 10 = 0?",
+  "options": [
+   "7x - 7y + 18 = 0",
+   "5x - 7y + 18 = 0",
+   "5x - 5y + 18 = 0",
+   "x - y + 5 = 0"
+  ],
+  "answer": 2,
+  "solution": "The lines meet at (-7/5, 11/5); a line of slope 1 through it is y = x + 18/5, i.e. 5x - 5y + 18 = 0.",
+  "question_hi": "रेखाओं x + 2y - 3 = 0 और 2x - y + 5 = 0 के प्रतिच्छेद बिंदु से होकर जाने वाली तथा रेखा y - x + 10 = 0 के समांतर रेखा का समीकरण क्या है?",
+  "options_hi": [
+   "विकल्प: 7x - 7y + 18 = 0",
+   "विकल्प: 5x - 7y + 18 = 0",
+   "विकल्प: 5x - 5y + 18 = 0",
+   "विकल्प: x - y + 5 = 0"
+  ],
+  "solution_hi": "हल: प्रतिच्छेद बिंदु (-7/5, 11/5) है; ढाल 1 वाली रेखा y = x + 18/5 अर्थात 5x - 5y + 18 = 0 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.55 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements: 1. The length p of the perpendicular from the origin to the line ax + by = c satisfies p^2 = c^2/(a^2 + b^2). 2. The length p of the perpendicular from the origin to the line x/a + y/b = 1 satisfies 1/p^2 = 1/a^2 + 1/b^2. 3. The length p of the perpendicular from the origin to the line y = mx + c satisfies 1/p^2 = (1 + m^2 + c^2)/c^2. Which of the above is/are correct?",
+  "options": [
+   "1, 2 and 3",
+   "1 only",
+   "1 and 2 only",
+   "2 only"
+  ],
+  "answer": 2,
+  "solution": "Statements 1 and 2 are standard distance results. For 3, p^2 = c^2/(1 + m^2), so 1/p^2 = (1 + m^2)/c^2, not as stated.",
+  "question_hi": "निम्नलिखित कथनों पर विचार कीजिए: 1. मूलबिंदु से रेखा ax + by = c पर लंब की लंबाई p के लिए p^2 = c^2/(a^2 + b^2) है। 2. मूलबिंदु से रेखा x/a + y/b = 1 पर लंब की लंबाई p के लिए 1/p^2 = 1/a^2 + 1/b^2 है। 3. मूलबिंदु से रेखा y = mx + c पर लंब की लंबाई p के लिए 1/p^2 = (1 + m^2 + c^2)/c^2 है। उपरोक्त में से कौन-सा/से सही है/हैं?",
+  "options_hi": [
+   "विकल्प: 1, 2 and 3",
+   "विकल्प: 1 only",
+   "विकल्प: 1 and 2 only",
+   "विकल्प: 2 only"
+  ],
+  "solution_hi": "हल: कथन 1 और 2 मानक दूरी-सूत्र हैं। कथन 3 में सही संबंध 1/p^2 = (1 + m^2)/c^2 है, इसलिए वह गलत है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.56 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Conic Sections",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the equation of the ellipse whose vertices are (±5, 0) and foci are at (±4, 0)?",
+  "options": [
+   "x^2/25 + y^2/9 = 1",
+   "x^2/16 + y^2/9 = 1",
+   "x^2/25 + y^2/16 = 1",
+   "x^2/9 + y^2/25 = 1"
+  ],
+  "answer": 0,
+  "solution": "Here a = 5 and c = 4, so b^2 = a^2 - c^2 = 9, giving x^2/25 + y^2/9 = 1.",
+  "question_hi": "उस दीर्घवृत्त का समीकरण क्या है जिसके शीर्ष (±5, 0) और नाभियाँ (±4, 0) हैं?",
+  "options_hi": [
+   "विकल्प: x^2/25 + y^2/9 = 1",
+   "विकल्प: x^2/16 + y^2/9 = 1",
+   "विकल्प: x^2/25 + y^2/16 = 1",
+   "विकल्प: x^2/9 + y^2/25 = 1"
+  ],
+  "solution_hi": "हल: यहाँ a = 5 और c = 4 है, इसलिए b^2 = a^2 - c^2 = 9 और समीकरण x^2/25 + y^2/9 = 1 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.57 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the equation of the straight line passing through the point (2, 3) and making an intercept on the positive y-axis equal to twice its intercept on the positive x-axis?",
+  "options": [
+   "2x + y = 5",
+   "2x + y = 7",
+   "x + 2y = 7",
+   "2x - y = 1"
+  ],
+  "answer": 1,
+  "solution": "With intercepts a and 2a the line is 2x + y = 2a; the point (2, 3) gives 2a = 7, so 2x + y = 7.",
+  "question_hi": "बिंदु (2, 3) से होकर जाने वाली उस सरल रेखा का समीकरण क्या है जिसका धनात्मक y-अक्ष पर अंतःखंड धनात्मक x-अक्ष पर अंतःखंड का दोगुना है?",
+  "options_hi": [
+   "विकल्प: 2x + y = 5",
+   "विकल्प: 2x + y = 7",
+   "विकल्प: x + 2y = 7",
+   "विकल्प: 2x - y = 1"
+  ],
+  "solution_hi": "हल: अंतःखंड a और 2a मानने पर रेखा 2x + y = 2a होती है; बिंदु (2, 3) से 2a = 7, अतः 2x + y = 7।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.58 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "3D Geometry",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Let the coordinates of the points A, B, C be (1, 8, 4), (0, -11, 4) and (2, -3, 1) respectively. What are the coordinates of the point D which is the foot of the perpendicular from A on BC?",
+  "options": [
+   "(3, 4, -2)",
+   "(4, -2, 5)",
+   "(4, 5, -2)",
+   "(2, 4, 5)"
+  ],
+  "answer": 2,
+  "solution": "Write D = (2t, -11 + 8t, 4 - 3t) on BC and set AD.BC = 0, giving t = 2 and D = (4, 5, -2).",
+  "question_hi": "बिंदुओं A, B, C के निर्देशांक क्रमशः (1, 8, 4), (0, -11, 4) और (2, -3, 1) हैं। BC पर A से डाले गए लंब के पाद D के निर्देशांक क्या हैं?",
+  "options_hi": [
+   "विकल्प: (3, 4, -2)",
+   "विकल्प: (4, -2, 5)",
+   "विकल्प: (4, 5, -2)",
+   "विकल्प: (2, 4, 5)"
+  ],
+  "solution_hi": "हल: BC पर D = (2t, -11 + 8t, 4 - 3t) मानकर AD.BC = 0 रखने से t = 2 और D = (4, 5, -2) मिलता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.59 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "3D Geometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the equation of the plane passing through the points (-2, 6, -6), (-3, 10, -9) and (-5, 0, -6)?",
+  "options": [
+   "2x - y - 2z = 2",
+   "2x + y + 3z = 3",
+   "x + y + z = 6",
+   "x - y - z = 3"
+  ],
+  "answer": 0,
+  "solution": "Substituting each point into 2x - y - 2z gives 2 every time, so the plane is 2x - y - 2z = 2.",
+  "question_hi": "बिंदुओं (-2, 6, -6), (-3, 10, -9) और (-5, 0, -6) से होकर जाने वाले तल का समीकरण क्या है?",
+  "options_hi": [
+   "विकल्प: 2x - y - 2z = 2",
+   "विकल्प: 2x + y + 3z = 3",
+   "विकल्प: x + y + z = 6",
+   "विकल्प: x - y - z = 3"
+  ],
+  "solution_hi": "हल: प्रत्येक बिंदु को 2x - y - 2z में रखने पर मान 2 आता है, इसलिए तल का समीकरण 2x - y - 2z = 2 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.60 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "3D Geometry",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A sphere of constant radius r through the origin intersects the coordinate axes in A, B and C. What is the locus of the centroid of the triangle ABC?",
+  "options": [
+   "x^2 + y^2 + z^2 = r^2",
+   "x^2 + y^2 + z^2 = 4r^2",
+   "9(x^2 + y^2 + z^2) = 4r^2",
+   "3(x^2 + y^2 + z^2) = 2r^2"
+  ],
+  "answer": 2,
+  "solution": "With centre (a, b, c), a^2 + b^2 + c^2 = r^2 and the axes meet at 2a, 2b, 2c. The centroid (2a/3, 2b/3, 2c/3) gives 9(x^2 + y^2 + z^2) = 4r^2.",
+  "question_hi": "मूलबिंदु से होकर जाने वाला नियत त्रिज्या r का गोला निर्देशांक अक्षों को A, B और C पर काटता है। त्रिभुज ABC के केंद्रक का बिंदुपथ क्या है?",
+  "options_hi": [
+   "विकल्प: x^2 + y^2 + z^2 = r^2",
+   "विकल्प: x^2 + y^2 + z^2 = 4r^2",
+   "विकल्प: 9(x^2 + y^2 + z^2) = 4r^2",
+   "विकल्प: 3(x^2 + y^2 + z^2) = 2r^2"
+  ],
+  "solution_hi": "हल: केंद्र (a, b, c) मानने पर a^2 + b^2 + c^2 = r^2 और अक्षों पर बिंदु 2a, 2b, 2c मिलते हैं; केंद्रक से 9(x^2 + y^2 + z^2) = 4r^2 प्राप्त होता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.61 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "3D Geometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The coordinates of the vertices P, Q and R of a triangle PQR are (1, -1, 1), (3, -2, 2) and (0, 2, 6) respectively. If angle RQP = theta, then what is angle PRQ equal to?",
+  "options": [
+   "30° + theta",
+   "45° - theta",
+   "60° - theta",
+   "90° - theta"
+  ],
+  "answer": 3,
+  "solution": "PQ^2 = 6, PR^2 = 35 and QR^2 = 41 = PQ^2 + PR^2, so the angle at P is 90°. Hence angle PRQ = 90° - theta.",
+  "question_hi": "त्रिभुज PQR के शीर्षों P, Q और R के निर्देशांक क्रमशः (1, -1, 1), (3, -2, 2) और (0, 2, 6) हैं। यदि कोण RQP = theta है, तो कोण PRQ किसके बराबर है?",
+  "options_hi": [
+   "विकल्प: 30° + theta",
+   "विकल्प: 45° - theta",
+   "विकल्प: 60° - theta",
+   "विकल्प: 90° - theta"
+  ],
+  "solution_hi": "हल: PQ^2 = 6, PR^2 = 35 और QR^2 = 41 = PQ^2 + PR^2 है, इसलिए P पर कोण 90° है और कोण PRQ = 90° - theta।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.62 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The perpendiculars that fall from any point of the straight line 2x + 11y = 5 upon the two straight lines 24x + 7y = 20 and 4x - 3y = 2 are",
+  "options": [
+   "12 and 4 respectively",
+   "11 and 5 respectively",
+   "Equal to each other",
+   "Not equal to each other"
+  ],
+  "answer": 2,
+  "solution": "Equating the two perpendicular distances gives (24x + 7y - 20)/25 = ±(4x - 3y - 2)/5, whose positive sign yields 2x + 11y = 5, so the line bisects the angle and the perpendiculars are equal.",
+  "question_hi": "सरल रेखा 2x + 11y = 5 के किसी बिंदु से दो सरल रेखाओं 24x + 7y = 20 और 4x - 3y = 2 पर डाले गए लंब",
+  "options_hi": [
+   "विकल्प: 12 and 4 respectively",
+   "विकल्प: 11 and 5 respectively",
+   "विकल्प: Equal to each other",
+   "विकल्प: Not equal to each other"
+  ],
+  "solution_hi": "हल: दोनों लंब-दूरियों को बराबर रखने पर धनात्मक चिह्न से 2x + 11y = 5 मिलता है, इसलिए यह रेखा कोण की समद्विभाजक है और दोनों लंब बराबर हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.63 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The equation of the line, when the portion of it intercepted between the axes is divided by the point (2, 3) in the ratio 3:2, is",
+  "options": [
+   "Either x + y = 4 or 9x + y = 12",
+   "Either x + y = 5 or 4x + 9y = 30",
+   "Either x + y = 4 or x + 9y = 12",
+   "Either x + y = 5 or 9x + 4y = 30"
+  ],
+  "answer": 3,
+  "solution": "The section formula gives intercepts (5, 5) for one order and (10/3, 15/2) for the other, i.e. x + y = 5 or 9x + 4y = 30.",
+  "question_hi": "उस रेखा का समीकरण क्या है जिसके अक्षों के बीच के भाग को बिंदु (2, 3) अनुपात 3:2 में विभाजित करता है?",
+  "options_hi": [
+   "विकल्प: Either x + y = 4 or 9x + y = 12",
+   "विकल्प: Either x + y = 5 or 4x + 9y = 30",
+   "विकल्प: Either x + y = 4 or x + 9y = 12",
+   "विकल्प: Either x + y = 5 or 9x + 4y = 30"
+  ],
+  "solution_hi": "हल: विभाजन सूत्र से अंतःखंड एक क्रम में (5, 5) और दूसरे में (10/3, 15/2) मिलते हैं, अर्थात x + y = 5 या 9x + 4y = 30।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.64 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the distance between the straight lines 3x + 4y = 9 and 6x + 8y = 15?",
+  "options": [
+   "3/2",
+   "3/10",
+   "6",
+   "5"
+  ],
+  "answer": 1,
+  "solution": "Rewrite the second as 3x + 4y = 15/2. Distance = |9 - 7.5|/sqrt(9 + 16) = 3/10.",
+  "question_hi": "सरल रेखाओं 3x + 4y = 9 और 6x + 8y = 15 के बीच की दूरी क्या है?",
+  "options_hi": [
+   "विकल्प: 3/2",
+   "विकल्प: 3/10",
+   "विकल्प: 6",
+   "विकल्प: 5"
+  ],
+  "solution_hi": "हल: दूसरी रेखा को 3x + 4y = 15/2 लिखने पर दूरी = |9 - 7.5|/sqrt(9 + 16) = 3/10।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.65 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "3D Geometry",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the equation to the sphere whose centre is at (-2, 3, 4) and radius is 6 units?",
+  "options": [
+   "x^2 + y^2 + z^2 + 4x - 6y - 8z = 7",
+   "x^2 + y^2 + z^2 + 6x - 4y - 8z = 7",
+   "x^2 + y^2 + z^2 + 4x - 6y - 8z = 4",
+   "x^2 + y^2 + z^2 + 4x + 6y + 8z = 4"
+  ],
+  "answer": 0,
+  "solution": "(x + 2)^2 + (y - 3)^2 + (z - 4)^2 = 36 expands to x^2 + y^2 + z^2 + 4x - 6y - 8z = 7.",
+  "question_hi": "उस गोले का समीकरण क्या है जिसका केंद्र (-2, 3, 4) और त्रिज्या 6 इकाई है?",
+  "options_hi": [
+   "विकल्प: x^2 + y^2 + z^2 + 4x - 6y - 8z = 7",
+   "विकल्प: x^2 + y^2 + z^2 + 6x - 4y - 8z = 7",
+   "विकल्प: x^2 + y^2 + z^2 + 4x - 6y - 8z = 4",
+   "विकल्प: x^2 + y^2 + z^2 + 4x + 6y + 8z = 4"
+  ],
+  "solution_hi": "हल: (x + 2)^2 + (y - 3)^2 + (z - 4)^2 = 36 का विस्तार करने पर x^2 + y^2 + z^2 + 4x - 6y - 8z = 7 मिलता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.66 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Vectors",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If a and b are vectors such that |a| = 2, |b| = 7 and a x b = 3i + 2j + 6k, then what is the acute angle between a and b?",
+  "options": [
+   "30°",
+   "45°",
+   "60°",
+   "90°"
+  ],
+  "answer": 0,
+  "solution": "|a x b| = sqrt(9 + 4 + 36) = 7 = 14 sin theta, so sin theta = 1/2 and the acute angle is 30°.",
+  "question_hi": "यदि a और b ऐसे सदिश हैं कि |a| = 2, |b| = 7 और a x b = 3i + 2j + 6k है, तो a और b के बीच का न्यून कोण क्या है?",
+  "options_hi": [
+   "विकल्प: 30°",
+   "विकल्प: 45°",
+   "विकल्प: 60°",
+   "विकल्प: 90°"
+  ],
+  "solution_hi": "हल: |a x b| = sqrt(9 + 4 + 36) = 7 = 14 sin theta, इसलिए sin theta = 1/2 और न्यून कोण 30° है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.67 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Vectors",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Let p and q be the position vectors of the points P and Q respectively with respect to origin O. The points R and S divide PQ internally and externally respectively in the ratio 2:3. If OR and OS are perpendicular, then which one of the following is correct?",
+  "options": [
+   "9p^2 = 4q^2",
+   "4p^2 = 9q^2",
+   "9p = 4q",
+   "4p = 9q"
+  ],
+  "answer": 0,
+  "solution": "r = (2q + 3p)/5 and s = 3p - 2q. Then r.s = 0 gives 9p^2 - 4q^2 = 0.",
+  "question_hi": "मूलबिंदु O के सापेक्ष बिंदुओं P और Q के स्थिति सदिश क्रमशः p और q हैं। बिंदु R और S, PQ को क्रमशः अंतः और बाह्य रूप से अनुपात 2:3 में विभाजित करते हैं। यदि OR और OS लंबवत हैं, तो निम्नलिखित में से कौन-सा सही है?",
+  "options_hi": [
+   "विकल्प: 9p^2 = 4q^2",
+   "विकल्प: 4p^2 = 9q^2",
+   "विकल्प: 9p = 4q",
+   "विकल्प: 4p = 9q"
+  ],
+  "solution_hi": "हल: r = (2q + 3p)/5 और s = 3p - 2q है; r.s = 0 से 9p^2 - 4q^2 = 0 मिलता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.68 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Vectors",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the moment about the point i + 2j - k of a force represented by 3i + k acting through the point 2i - j + 3k?",
+  "options": [
+   "-3i + 11j + 9k",
+   "3i + 2j + 9k",
+   "3i + 4j + 9k",
+   "i + j + k"
+  ],
+  "answer": 0,
+  "solution": "The arm is (1, -3, 4); its cross product with (3, 0, 1) is (-3, 11, 9).",
+  "question_hi": "बिंदु 2i - j + 3k से होकर कार्य करने वाले बल 3i + k का बिंदु i + 2j - k के परितः आघूर्ण क्या है?",
+  "options_hi": [
+   "विकल्प: -3i + 11j + 9k",
+   "विकल्प: 3i + 2j + 9k",
+   "विकल्प: 3i + 4j + 9k",
+   "विकल्प: i + j + k"
+  ],
+  "solution_hi": "हल: भुजा सदिश (1, -3, 4) है; इसका (3, 0, 1) के साथ सदिश गुणनफल (-3, 11, 9) है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.69 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Vectors",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If a + 2b + 3c = 0 and a x b + b x c + c x a = lambda(b x c), then what is the value of lambda?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "6"
+  ],
+  "answer": 3,
+  "solution": "Put a = -2b - 3c: a x b = 3(b x c) and c x a = 2(b x c). The sum is (3 + 1 + 2)(b x c), so lambda = 6.",
+  "question_hi": "यदि a + 2b + 3c = 0 और a x b + b x c + c x a = lambda(b x c) है, तो lambda का मान क्या है?",
+  "options_hi": [
+   "विकल्प: 2",
+   "विकल्प: 3",
+   "विकल्प: 4",
+   "विकल्प: 6"
+  ],
+  "solution_hi": "हल: a = -2b - 3c रखने पर a x b = 3(b x c) और c x a = 2(b x c) मिलता है; योग (3 + 1 + 2)(b x c) है, इसलिए lambda = 6।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.70 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Vectors",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If the vectors k and A are parallel to each other, then what is k (k x A) equal to?",
+  "options": [
+   "k^2 A",
+   "0",
+   "-k^2 A",
+   "A"
+  ],
+  "answer": 1,
+  "solution": "The cross product of parallel vectors is the zero vector, and multiplying by a scalar keeps it zero.",
+  "question_hi": "यदि सदिश k और A एक-दूसरे के समांतर हैं, तो k (k x A) किसके बराबर है?",
+  "options_hi": [
+   "विकल्प: k^2 A",
+   "विकल्प: 0",
+   "विकल्प: -k^2 A",
+   "विकल्प: A"
+  ],
+  "solution_hi": "हल: समांतर सदिशों का सदिश गुणनफल शून्य सदिश होता है और अदिश से गुणा करने पर भी शून्य रहता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.71 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Functions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following is correct in respect of the function f: R -> R+ defined as f(x) = |x + 1|?",
+  "options": [
+   "f(x^2) = [f(x)]^2",
+   "f(|x|) = |f(x)|",
+   "f(x + y) = f(x) + f(y)",
+   "None of the above"
+  ],
+  "answer": 3,
+  "solution": "f(x^2) = x^2 + 1 but [f(x)]^2 = (x + 1)^2; f(|x|) differs from |f(x)| at x = -3; and f(0) = 1 breaks additivity. None holds.",
+  "question_hi": "फलन f: R -> R+, जहाँ f(x) = |x + 1| है, के संबंध में निम्नलिखित में से कौन-सा सही है?",
+  "options_hi": [
+   "विकल्प: f(x^2) = [f(x)]^2",
+   "विकल्प: f(|x|) = |f(x)|",
+   "विकल्प: f(x + y) = f(x) + f(y)",
+   "विकल्प: None of the above"
+  ],
+  "solution_hi": "हल: f(x^2) = x^2 + 1 परंतु [f(x)]^2 = (x + 1)^2 है; x = -3 पर f(|x|) और |f(x)| भिन्न हैं; और f(0) = 1 योगात्मकता को तोड़ता है। कोई भी सही नहीं है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.72 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Functions",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Suppose f: R -> R is defined by f(x) = x^2/(1 + x^2). What is the range of the function?",
+  "options": [
+   "[0, 1)",
+   "[0, 1]",
+   "(0, 1]",
+   "(0, 1)"
+  ],
+  "answer": 0,
+  "solution": "f(x) = 1 - 1/(1 + x^2) takes 0 at x = 0 and approaches but never reaches 1, so the range is [0, 1).",
+  "question_hi": "मान लीजिए f: R -> R, जहाँ f(x) = x^2/(1 + x^2) है। इस फलन का परिसर क्या है?",
+  "options_hi": [
+   "विकल्प: [0, 1)",
+   "विकल्प: [0, 1]",
+   "विकल्प: (0, 1]",
+   "विकल्प: (0, 1)"
+  ],
+  "solution_hi": "हल: f(x) = 1 - 1/(1 + x^2) है; x = 0 पर मान 0 है और मान 1 के निकट पहुँचता है परंतु 1 नहीं होता, इसलिए परिसर [0, 1) है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.73 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Limits and Continuity",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If f(x) = |x| + |x - 1|, then which one of the following is correct?",
+  "options": [
+   "f(x) is continuous at x = 0 and x = 1",
+   "f(x) is continuous at x = 0 but not at x = 1",
+   "f(x) is continuous at x = 1 but not at x = 0",
+   "f(x) is neither continuous at x = 0 nor at x = 1"
+  ],
+  "answer": 0,
+  "solution": "A sum of absolute-value functions is continuous everywhere, including x = 0 and x = 1.",
+  "question_hi": "यदि f(x) = |x| + |x - 1| है, तो निम्नलिखित में से कौन-सा सही है?",
+  "options_hi": [
+   "विकल्प: f(x) is continuous at x = 0 and x = 1",
+   "विकल्प: f(x) is continuous at x = 0 but not at x = 1",
+   "विकल्प: f(x) is continuous at x = 1 but not at x = 0",
+   "विकल्प: f(x) is neither continuous at x = 0 nor at x = 1"
+  ],
+  "solution_hi": "हल: निरपेक्ष-मान फलनों का योग सर्वत्र संतत होता है, x = 0 और x = 1 पर भी।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.74 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Differentiation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the function f(x) = x^2 ln|x| for x != 0 and f(0) = 0. What is f'(0) equal to?",
+  "options": [
+   "0",
+   "1",
+   "-1",
+   "It does not exist"
+  ],
+  "answer": 0,
+  "solution": "f'(0) = limit of h^2 ln|h|/h = limit of h ln|h| = 0 as h -> 0.",
+  "question_hi": "फलन f(x) = x^2 ln|x| (x != 0) और f(0) = 0 पर विचार कीजिए। f'(0) किसके बराबर है?",
+  "options_hi": [
+   "विकल्प: 0",
+   "विकल्प: 1",
+   "विकल्प: -1",
+   "विकल्प: It does not exist"
+  ],
+  "solution_hi": "हल: f'(0) = h^2 ln|h|/h की सीमा = h ln|h| की सीमा = 0 है, जब h -> 0।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.75 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Area under Curves",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the area of the region bounded by the parabolas y^2 = 6(x - 1) and y^2 = 3x?",
+  "options": [
+   "sqrt(6)/3",
+   "2 sqrt(6)/3",
+   "4 sqrt(6)/3",
+   "5 sqrt(6)/3"
+  ],
+  "answer": 2,
+  "solution": "They meet at y = ±sqrt(6). Area = integral from -sqrt(6) to sqrt(6) of (1 - y^2/6) dy = 4 sqrt(6)/3.",
+  "question_hi": "परवलयों y^2 = 6(x - 1) और y^2 = 3x से घिरे क्षेत्र का क्षेत्रफल क्या है?",
+  "options_hi": [
+   "विकल्प: sqrt(6)/3",
+   "विकल्प: 2 sqrt(6)/3",
+   "विकल्प: 4 sqrt(6)/3",
+   "विकल्प: 5 sqrt(6)/3"
+  ],
+  "solution_hi": "हल: दोनों y = ±sqrt(6) पर मिलते हैं। क्षेत्रफल = -sqrt(6) से sqrt(6) तक (1 - y^2/6) का समाकल = 4 sqrt(6)/3।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.76 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Applications of Derivatives",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Three sides of a trapezium are each equal to 6 cm. Let alpha in (0, pi/2) be the angle between a pair of adjacent sides. If the area of the trapezium is the maximum possible, then what is alpha equal to?",
+  "options": [
+   "pi/6",
+   "pi/4",
+   "pi/3",
+   "2pi/5"
+  ],
+  "answer": 2,
+  "solution": "Area = 36 sin alpha (1 + cos alpha); setting the derivative cos alpha + cos 2alpha = 0 gives cos alpha = 1/2, so alpha = pi/3.",
+  "question_hi": "एक समलंब की तीन भुजाएँ प्रत्येक 6 cm हैं। मान लीजिए alpha, जो (0, pi/2) में है, आसन्न भुजाओं के एक युग्म के बीच का कोण है। यदि समलंब का क्षेत्रफल अधिकतम संभव है, तो alpha किसके बराबर है?",
+  "options_hi": [
+   "विकल्प: pi/6",
+   "विकल्प: pi/4",
+   "विकल्प: pi/3",
+   "विकल्प: 2pi/5"
+  ],
+  "solution_hi": "हल: क्षेत्रफल = 36 sin alpha (1 + cos alpha) है; अवकलज cos alpha + cos 2alpha = 0 रखने से cos alpha = 1/2 और alpha = pi/3 मिलता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.77 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Applications of Derivatives",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Three sides of a trapezium are each equal to 6 cm. Let alpha in (0, pi/2) be the angle between a pair of adjacent sides. If the area of the trapezium is maximum, what is the length of the fourth side?",
+  "options": [
+   "8 cm",
+   "9 cm",
+   "10 cm",
+   "12 cm"
+  ],
+  "answer": 3,
+  "solution": "At maximum alpha = pi/3, so the fourth side is 6 + 2 x 6 cos(pi/3) = 12 cm.",
+  "question_hi": "एक समलंब की तीन भुजाएँ प्रत्येक 6 cm हैं। मान लीजिए alpha, जो (0, pi/2) में है, आसन्न भुजाओं के एक युग्म के बीच का कोण है। यदि समलंब का क्षेत्रफल अधिकतम है, तो चौथी भुजा की लंबाई क्या है?",
+  "options_hi": [
+   "विकल्प: 8 cm",
+   "विकल्प: 9 cm",
+   "विकल्प: 10 cm",
+   "विकल्प: 12 cm"
+  ],
+  "solution_hi": "हल: अधिकतम पर alpha = pi/3 है, इसलिए चौथी भुजा 6 + 2 x 6 cos(pi/3) = 12 cm है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.78 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Applications of Derivatives",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Three sides of a trapezium are each equal to 6 cm. Let alpha in (0, pi/2) be the angle between a pair of adjacent sides. What is the maximum area of the trapezium?",
+  "options": [
+   "36 sqrt(3) cm^2",
+   "30 sqrt(3) cm^2",
+   "27 sqrt(3) cm^2",
+   "24 sqrt(3) cm^2"
+  ],
+  "answer": 2,
+  "solution": "With parallel sides 6 and 12 and height 6 sin 60° = 3 sqrt(3), area = (1/2)(18)(3 sqrt(3)) = 27 sqrt(3) cm^2.",
+  "question_hi": "एक समलंब की तीन भुजाएँ प्रत्येक 6 cm हैं। मान लीजिए alpha, जो (0, pi/2) में है, आसन्न भुजाओं के एक युग्म के बीच का कोण है। समलंब का अधिकतम क्षेत्रफल क्या है?",
+  "options_hi": [
+   "विकल्प: 36 sqrt(3) cm^2",
+   "विकल्प: 30 sqrt(3) cm^2",
+   "विकल्प: 27 sqrt(3) cm^2",
+   "विकल्प: 24 sqrt(3) cm^2"
+  ],
+  "solution_hi": "हल: समांतर भुजाएँ 6 और 12 तथा ऊँचाई 6 sin 60° = 3 sqrt(3) है, इसलिए क्षेत्रफल = (1/2)(18)(3 sqrt(3)) = 27 sqrt(3) cm^2।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.79 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Integration",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the integral from 0 to pi of e^x sin x dx equal to?",
+  "options": [
+   "(e^pi + 1)/2",
+   "(e^pi - 1)/2",
+   "e^pi + 1",
+   "(e^pi + 1)/4"
+  ],
+  "answer": 0,
+  "solution": "The antiderivative is e^x (sin x - cos x)/2; between 0 and pi this is (e^pi + 1)/2.",
+  "question_hi": "0 से pi तक e^x sin x dx का समाकल किसके बराबर है?",
+  "options_hi": [
+   "विकल्प: (e^pi + 1)/2",
+   "विकल्प: (e^pi - 1)/2",
+   "विकल्प: e^pi + 1",
+   "विकल्प: (e^pi + 1)/4"
+  ],
+  "solution_hi": "हल: प्रतिअवकलज e^x (sin x - cos x)/2 है; 0 से pi के बीच इसका मान (e^pi + 1)/2 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.80 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Limits and Continuity",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If f(x) = (x^2 - 9)/(x^2 - 2x - 3), x != 3, is continuous at x = 3, then which one of the following is correct?",
+  "options": [
+   "f(3) = 0",
+   "f(3) = 1.5",
+   "f(3) = 3",
+   "f(3) = -1.5"
+  ],
+  "answer": 1,
+  "solution": "Cancelling (x - 3) gives f(x) = (x + 3)/(x + 1), whose limit at 3 is 6/4 = 1.5, so continuity needs f(3) = 1.5.",
+  "question_hi": "यदि f(x) = (x^2 - 9)/(x^2 - 2x - 3), x != 3, x = 3 पर संतत है, तो निम्नलिखित में से कौन-सा सही है?",
+  "options_hi": [
+   "विकल्प: f(3) = 0",
+   "विकल्प: f(3) = 1.5",
+   "विकल्प: f(3) = 3",
+   "विकल्प: f(3) = -1.5"
+  ],
+  "solution_hi": "हल: (x - 3) निरस्त करने पर f(x) = (x + 3)/(x + 1) मिलता है, जिसकी 3 पर सीमा 6/4 = 1.5 है, इसलिए संततता के लिए f(3) = 1.5 चाहिए।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.81 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Integration",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the integral from 1 to e of x ln x dx equal to?",
+  "options": [
+   "(e + 1)/4",
+   "(e^2 + 1)/4",
+   "(e - 1)/4",
+   "(e^2 - 1)/4"
+  ],
+  "answer": 1,
+  "solution": "By parts, the antiderivative is (x^2/2) ln x - x^2/4; from 1 to e this gives e^2/4 + 1/4.",
+  "question_hi": "1 से e तक x ln x dx का समाकल किसके बराबर है?",
+  "options_hi": [
+   "विकल्प: (e + 1)/4",
+   "विकल्प: (e^2 + 1)/4",
+   "विकल्प: (e - 1)/4",
+   "विकल्प: (e^2 - 1)/4"
+  ],
+  "solution_hi": "हल: खंडशः समाकलन से प्रतिअवकलज (x^2/2) ln x - x^2/4 है; 1 से e तक मान e^2/4 + 1/4 मिलता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.82 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Integration",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the integral from 0 to sqrt(2) of [x^2] dx equal to (where [.] is the greatest integer function)?",
+  "options": [
+   "sqrt(2) - 1",
+   "1 - sqrt(2)",
+   "2(sqrt(2) - 1)",
+   "sqrt(3) - 1"
+  ],
+  "answer": 0,
+  "solution": "[x^2] = 0 on [0, 1) and 1 on [1, sqrt(2)), so the integral is sqrt(2) - 1.",
+  "question_hi": "0 से sqrt(2) तक [x^2] dx का समाकल किसके बराबर है (जहाँ [.] महत्तम पूर्णांक फलन है)?",
+  "options_hi": [
+   "विकल्प: sqrt(2) - 1",
+   "विकल्प: 1 - sqrt(2)",
+   "विकल्प: 2(sqrt(2) - 1)",
+   "विकल्प: sqrt(3) - 1"
+  ],
+  "solution_hi": "हल: [0, 1) पर [x^2] = 0 और [1, sqrt(2)) पर 1 है, इसलिए समाकल sqrt(2) - 1 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.83 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Applications of Derivatives",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the maximum value of 16 sin theta - 12 sin^2 theta?",
+  "options": [
+   "3/4",
+   "4/3",
+   "16/3",
+   "4"
+  ],
+  "answer": 2,
+  "solution": "With s = sin theta, 16s - 12s^2 peaks at s = 2/3 with value 32/3 - 16/3 = 16/3.",
+  "question_hi": "16 sin theta - 12 sin^2 theta का अधिकतम मान क्या है?",
+  "options_hi": [
+   "विकल्प: 3/4",
+   "विकल्प: 4/3",
+   "विकल्प: 16/3",
+   "विकल्प: 4"
+  ],
+  "solution_hi": "हल: s = sin theta मानने पर 16s - 12s^2 का शिखर s = 2/3 पर है और मान 32/3 - 16/3 = 16/3 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.84 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Functions",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If f: R -> S defined by f(x) = 4 sin x - 3 cos x + 1 is onto, then what is S equal to?",
+  "options": [
+   "[-5, 5]",
+   "(-5, 5)",
+   "(-4, 6)",
+   "[-4, 6]"
+  ],
+  "answer": 3,
+  "solution": "4 sin x - 3 cos x ranges over [-5, 5], so adding 1 gives [-4, 6].",
+  "question_hi": "यदि f: R -> S, जहाँ f(x) = 4 sin x - 3 cos x + 1 है, आच्छादक है, तो S किसके बराबर है?",
+  "options_hi": [
+   "विकल्प: [-5, 5]",
+   "विकल्प: (-5, 5)",
+   "विकल्प: (-4, 6)",
+   "विकल्प: [-4, 6]"
+  ],
+  "solution_hi": "हल: 4 sin x - 3 cos x का परिसर [-5, 5] है, इसलिए 1 जोड़ने पर [-4, 6] मिलता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.85 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Functions",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "For f to be a function, what is the domain of f, if f(x) = 1/sqrt(|x| - x)?",
+  "options": [
+   "(-infinity, 0)",
+   "(0, infinity)",
+   "(-infinity, infinity)",
+   "(-infinity, 0]"
+  ],
+  "answer": 0,
+  "solution": "We need |x| - x > 0, which holds only for negative x, so the domain is (-infinity, 0).",
+  "question_hi": "यदि f(x) = 1/sqrt(|x| - x) है, तो f के फलन होने के लिए उसका प्रांत क्या है?",
+  "options_hi": [
+   "विकल्प: (-infinity, 0)",
+   "विकल्प: (0, infinity)",
+   "विकल्प: (-infinity, infinity)",
+   "विकल्प: (-infinity, 0]"
+  ],
+  "solution_hi": "हल: |x| - x > 0 आवश्यक है, जो केवल ऋणात्मक x के लिए सत्य है, इसलिए प्रांत (-infinity, 0) है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.86 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the solution of the differential equation x dy - y dx = 0?",
+  "options": [
+   "xy = c",
+   "y = cx",
+   "x + y = c",
+   "x - y = c"
+  ],
+  "answer": 1,
+  "solution": "Separate variables: dy/y = dx/x, so ln y = ln x + ln c and y = cx.",
+  "question_hi": "अवकल समीकरण x dy - y dx = 0 का हल क्या है?",
+  "options_hi": [
+   "विकल्प: xy = c",
+   "विकल्प: y = cx",
+   "विकल्प: x + y = c",
+   "विकल्प: x - y = c"
+  ],
+  "solution_hi": "हल: चर अलग करने पर dy/y = dx/x मिलता है, इसलिए ln y = ln x + ln c और y = cx।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.87 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Differentiation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the derivative of the function f(x) = e^(tan x) + ln(sec x) - e^(ln x) at x = pi/4?",
+  "options": [
+   "e/2",
+   "e",
+   "2e",
+   "4e"
+  ],
+  "answer": 2,
+  "solution": "f(x) = e^(tan x) + ln sec x - x, so f'(x) = sec^2 x e^(tan x) + tan x - 1. At pi/4 this is 2e + 1 - 1 = 2e.",
+  "question_hi": "x = pi/4 पर फलन f(x) = e^(tan x) + ln(sec x) - e^(ln x) का अवकलज क्या है?",
+  "options_hi": [
+   "विकल्प: e/2",
+   "विकल्प: e",
+   "विकल्प: 2e",
+   "विकल्प: 4e"
+  ],
+  "solution_hi": "हल: f(x) = e^(tan x) + ln sec x - x है, इसलिए f'(x) = sec^2 x e^(tan x) + tan x - 1; pi/4 पर मान 2e है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.88 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following differential equations has a periodic solution (where mu > 0)?",
+  "options": [
+   "d^2x/dt^2 + mu x = 0",
+   "d^2x/dt^2 - mu x = 0",
+   "x dx/dt + mu t = 0",
+   "dx/dt + mu x t = 0"
+  ],
+  "answer": 0,
+  "solution": "The first has solutions A cos(sqrt(mu) t) + B sin(sqrt(mu) t), which are periodic; the others give non-periodic forms.",
+  "question_hi": "निम्नलिखित अवकल समीकरणों में से किसका आवर्ती हल है (जहाँ mu > 0)?",
+  "options_hi": [
+   "विकल्प: d^2x/dt^2 + mu x = 0",
+   "विकल्प: d^2x/dt^2 - mu x = 0",
+   "विकल्प: x dx/dt + mu t = 0",
+   "विकल्प: dx/dt + mu x t = 0"
+  ],
+  "solution_hi": "हल: पहले समीकरण के हल A cos(sqrt(mu) t) + B sin(sqrt(mu) t) हैं, जो आवर्ती हैं; शेष अनावर्ती रूप देते हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.89 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the period of the function f(x) = sin x?",
+  "options": [
+   "pi/4",
+   "pi/2",
+   "pi",
+   "2pi"
+  ],
+  "answer": 3,
+  "solution": "The smallest positive T with sin(x + T) = sin x for all x is 2pi.",
+  "question_hi": "फलन f(x) = sin x का आवर्तकाल क्या है?",
+  "options_hi": [
+   "विकल्प: pi/4",
+   "विकल्प: pi/2",
+   "विकल्प: pi",
+   "विकल्प: 2pi"
+  ],
+  "solution_hi": "हल: सबसे छोटा धनात्मक T, जिसके लिए सभी x पर sin(x + T) = sin x हो, 2pi है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.90 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Integration",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the integral of dx/(2^x - 1) equal to?",
+  "options": [
+   "ln(2^x - 1) + c",
+   "ln(1 - 2^-x)/ln 2 + c",
+   "ln(2^-x - 1)/(2 ln 2) + c",
+   "ln(1 + 2^-x)/ln 2 + c"
+  ],
+  "answer": 1,
+  "solution": "Write 1/(2^x - 1) = 2^-x/(1 - 2^-x) and put u = 1 - 2^-x, so du = 2^-x ln 2 dx. The result is ln(1 - 2^-x)/ln 2 + c.",
+  "question_hi": "dx/(2^x - 1) का समाकल किसके बराबर है?",
+  "options_hi": [
+   "विकल्प: ln(2^x - 1) + c",
+   "विकल्प: ln(1 - 2^-x)/ln 2 + c",
+   "विकल्प: ln(2^-x - 1)/(2 ln 2) + c",
+   "विकल्प: ln(1 + 2^-x)/ln 2 + c"
+  ],
+  "solution_hi": "हल: 1/(2^x - 1) = 2^-x/(1 - 2^-x) लिखकर u = 1 - 2^-x रखने से परिणाम ln(1 - 2^-x)/ln 2 + c मिलता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.91 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The order and degree of the differential equation of the family y^2 = 4a(x - a), where a is an arbitrary constant, are respectively",
+  "options": [
+   "1, 2",
+   "2, 1",
+   "2, 2",
+   "1, 1"
+  ],
+  "answer": 0,
+  "solution": "One constant means order 1. Eliminating a = y y'/2 gives y^2 = 2x y y' - y^2 (y')^2, which has y' squared, so degree 2.",
+  "question_hi": "परिवार y^2 = 4a(x - a), जहाँ a स्वेच्छ अचर है, के अवकल समीकरण की कोटि और घात क्रमशः क्या हैं?",
+  "options_hi": [
+   "विकल्प: 1, 2",
+   "विकल्प: 2, 1",
+   "विकल्प: 2, 2",
+   "विकल्प: 1, 1"
+  ],
+  "solution_hi": "हल: एक अचर होने से कोटि 1 है। a = y y'/2 रखकर निरस्त करने पर y' का वर्ग आता है, इसलिए घात 2 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.92 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Integration",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the value of the integral from -pi/4 to pi/4 of (sin x - tan x) dx?",
+  "options": [
+   "-1/sqrt(2) + ln(1/sqrt(2))",
+   "1/sqrt(2)",
+   "0",
+   "sqrt(2)"
+  ],
+  "answer": 2,
+  "solution": "sin x - tan x is an odd function and the limits are symmetric, so the integral is 0.",
+  "question_hi": "-pi/4 से pi/4 तक (sin x - tan x) dx के समाकल का मान क्या है?",
+  "options_hi": [
+   "विकल्प: -1/sqrt(2) + ln(1/sqrt(2))",
+   "विकल्प: 1/sqrt(2)",
+   "विकल्प: 0",
+   "विकल्प: sqrt(2)"
+  ],
+  "solution_hi": "हल: sin x - tan x विषम फलन है और सीमाएँ सममित हैं, इसलिए समाकल 0 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.93 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Integration",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If the integral from a to b of x^3 dx = 0 and the integral from a to b of x^2 dx = 2/3, then what are the values of a and b respectively?",
+  "options": [
+   "-1, 1",
+   "1, 1",
+   "0, 0",
+   "2, -2"
+  ],
+  "answer": 0,
+  "solution": "The first gives b^4 = a^4 and the second b^3 - a^3 = 2. Taking a = -b gives 2b^3 = 2, so b = 1 and a = -1.",
+  "question_hi": "यदि a से b तक x^3 dx का समाकल 0 है और a से b तक x^2 dx का समाकल 2/3 है, तो a और b के मान क्रमशः क्या हैं?",
+  "options_hi": [
+   "विकल्प: -1, 1",
+   "विकल्प: 1, 1",
+   "विकल्प: 0, 0",
+   "विकल्प: 2, -2"
+  ],
+  "solution_hi": "हल: पहले से b^4 = a^4 और दूसरे से b^3 - a^3 = 2 मिलता है। a = -b लेने पर b = 1 और a = -1 प्राप्त होता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.94 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Integration",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the integral from 0 to 1 of x(1 - x)^9 dx equal to?",
+  "options": [
+   "1/110",
+   "1/132",
+   "1/148",
+   "1/240"
+  ],
+  "answer": 0,
+  "solution": "This is the Beta integral B(2, 10) = 1! 9!/11! = 1/110.",
+  "question_hi": "0 से 1 तक x(1 - x)^9 dx का समाकल किसके बराबर है?",
+  "options_hi": [
+   "विकल्प: 1/110",
+   "विकल्प: 1/132",
+   "विकल्प: 1/148",
+   "विकल्प: 1/240"
+  ],
+  "solution_hi": "हल: यह बीटा समाकल B(2, 10) = 1! 9!/11! = 1/110 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.95 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Limits and Continuity",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the limit as x -> 0 of tan x/sin 2x equal to?",
+  "options": [
+   "1/2",
+   "1",
+   "2",
+   "Limit does not exist"
+  ],
+  "answer": 0,
+  "solution": "tan x/sin 2x = (tan x/x) x (2x/sin 2x) x 1/2, which tends to 1/2.",
+  "question_hi": "x -> 0 पर tan x/sin 2x की सीमा किसके बराबर है?",
+  "options_hi": [
+   "विकल्प: 1/2",
+   "विकल्प: 1",
+   "विकल्प: 2",
+   "विकल्प: Limit does not exist"
+  ],
+  "solution_hi": "हल: tan x/sin 2x = (tan x/x) x (2x/sin 2x) x 1/2 है, जिसकी सीमा 1/2 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.96 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Limits and Continuity",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the limit as h -> 0 of (sqrt(2x + 3h) - sqrt(2x))/(2h) equal to?",
+  "options": [
+   "1/(2 sqrt(2x))",
+   "3/sqrt(2x)",
+   "3/(2 sqrt(2x))",
+   "3/(4 sqrt(2x))"
+  ],
+  "answer": 3,
+  "solution": "Rationalising gives 3h/(2h(sqrt(2x + 3h) + sqrt(2x))), which tends to 3/(4 sqrt(2x)).",
+  "question_hi": "h -> 0 पर (sqrt(2x + 3h) - sqrt(2x))/(2h) की सीमा किसके बराबर है?",
+  "options_hi": [
+   "विकल्प: 1/(2 sqrt(2x))",
+   "विकल्प: 3/sqrt(2x)",
+   "विकल्प: 3/(2 sqrt(2x))",
+   "विकल्प: 3/(4 sqrt(2x))"
+  ],
+  "solution_hi": "हल: परिमेयकरण करने पर 3h/(2h(sqrt(2x + 3h) + sqrt(2x))) मिलता है, जिसकी सीमा 3/(4 sqrt(2x)) है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.97 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Differentiation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If f(x) is an even function, where f(x) != 0, then which one of the following is correct?",
+  "options": [
+   "f'(x) is an even function",
+   "f'(x) is an odd function",
+   "f'(x) may be an even or odd function depending on the type of function",
+   "f'(x) is a constant function"
+  ],
+  "answer": 1,
+  "solution": "Differentiating f(-x) = f(x) gives -f'(-x) = f'(x), so f' is odd.",
+  "question_hi": "यदि f(x) सम फलन है, जहाँ f(x) != 0, तो निम्नलिखित में से कौन-सा सही है?",
+  "options_hi": [
+   "विकल्प: f'(x) is an even function",
+   "विकल्प: f'(x) is an odd function",
+   "विकल्प: f'(x) may be an even or odd function depending on the type of function",
+   "विकल्प: f'(x) is a constant function"
+  ],
+  "solution_hi": "हल: f(-x) = f(x) का अवकलन करने पर -f'(-x) = f'(x) मिलता है, इसलिए f' विषम फलन है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.98 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Differentiation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If y = e^(x^2) sin 2x, then what is dy/dx at x = pi equal to?",
+  "options": [
+   "(1 + pi) e^(pi^2)",
+   "2 pi e^(pi^2)",
+   "2 e^(pi^2)",
+   "e^(pi^2)"
+  ],
+  "answer": 2,
+  "solution": "y' = 2x e^(x^2) sin 2x + 2 e^(x^2) cos 2x. At x = pi, sin 2pi = 0 and cos 2pi = 1, leaving 2 e^(pi^2).",
+  "question_hi": "यदि y = e^(x^2) sin 2x है, तो x = pi पर dy/dx किसके बराबर है?",
+  "options_hi": [
+   "विकल्प: (1 + pi) e^(pi^2)",
+   "विकल्प: 2 pi e^(pi^2)",
+   "विकल्प: 2 e^(pi^2)",
+   "विकल्प: e^(pi^2)"
+  ],
+  "solution_hi": "हल: y' = 2x e^(x^2) sin 2x + 2 e^(x^2) cos 2x है। x = pi पर sin 2pi = 0 और cos 2pi = 1, इसलिए मान 2 e^(pi^2) है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.99 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the solution of (1 + 2x) dy - (1 - 2y) dx = 0?",
+  "options": [
+   "x - y - 2xy = c",
+   "y - x - 2xy = c",
+   "y + x - 2xy = c",
+   "x + y + 2xy = c"
+  ],
+  "answer": 0,
+  "solution": "Separating, dy/(1 - 2y) = dx/(1 + 2x), so (1 - 2y)(1 + 2x) is constant, i.e. x - y - 2xy = c after dividing by 2.",
+  "question_hi": "(1 + 2x) dy - (1 - 2y) dx = 0 का हल क्या है?",
+  "options_hi": [
+   "विकल्प: x - y - 2xy = c",
+   "विकल्प: y - x - 2xy = c",
+   "विकल्प: y + x - 2xy = c",
+   "विकल्प: x + y + 2xy = c"
+  ],
+  "solution_hi": "हल: चर अलग करने पर dy/(1 - 2y) = dx/(1 + 2x) मिलता है, इसलिए (1 - 2y)(1 + 2x) अचर है, अर्थात x - y - 2xy = c।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.100 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What are the order and degree, respectively, of the differential equation (d^3y/dx^3)^2 = y^4 + (dy/dx)^5?",
+  "options": [
+   "4, 5",
+   "2, 3",
+   "3, 2",
+   "5, 4"
+  ],
+  "answer": 2,
+  "solution": "The highest derivative is third order and it appears squared, so order 3 and degree 2.",
+  "question_hi": "अवकल समीकरण (d^3y/dx^3)^2 = y^4 + (dy/dx)^5 की कोटि और घात क्रमशः क्या हैं?",
+  "options_hi": [
+   "विकल्प: 4, 5",
+   "विकल्प: 2, 3",
+   "विकल्प: 3, 2",
+   "विकल्प: 5, 4"
+  ],
+  "solution_hi": "हल: उच्चतम अवकलज तृतीय कोटि का है और वर्ग के रूप में आता है, इसलिए कोटि 3 और घात 2 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.101 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a Binomial distribution, the mean is three times its variance. What is the probability of exactly 3 successes out of 5 trials?",
+  "options": [
+   "80/243",
+   "40/243",
+   "20/243",
+   "10/243"
+  ],
+  "answer": 0,
+  "solution": "np = 3npq gives q = 1/3 and p = 2/3. Then P = C(5,3)(2/3)^3(1/3)^2 = 80/243.",
+  "question_hi": "एक द्विपद बंटन में माध्य उसके प्रसरण का तीन गुना है। 5 परीक्षणों में ठीक 3 सफलताओं की प्रायिकता क्या है?",
+  "options_hi": [
+   "विकल्प: 80/243",
+   "विकल्प: 40/243",
+   "विकल्प: 20/243",
+   "विकल्प: 10/243"
+  ],
+  "solution_hi": "हल: np = 3npq से q = 1/3 और p = 2/3 मिलता है। तब P = C(5,3)(2/3)^3(1/3)^2 = 80/243।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.102 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements: 1. P(A' union B) = P(A') + P(B) - P(A' intersection B). 2. P(A intersection B') = P(B) - P(A intersection B). 3. P(A intersection B) = P(B) P(A|B). Which of the above statements are correct?",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 1,
+  "solution": "Statements 1 and 3 are the addition and multiplication rules. Statement 2 should read P(A) - P(A intersection B), so it is wrong.",
+  "question_hi": "निम्नलिखित कथनों पर विचार कीजिए: 1. P(A' union B) = P(A') + P(B) - P(A' intersection B)। 2. P(A intersection B') = P(B) - P(A intersection B)। 3. P(A intersection B) = P(B) P(A|B)। उपरोक्त कथनों में से कौन-से सही हैं?",
+  "options_hi": [
+   "विकल्प: 1 and 2 only",
+   "विकल्प: 1 and 3 only",
+   "विकल्प: 2 and 3 only",
+   "विकल्प: 1, 2 and 3"
+  ],
+  "solution_hi": "हल: कथन 1 और 3 योग और गुणन नियम हैं। कथन 2 का सही रूप P(A) - P(A intersection B) होना चाहिए, इसलिए वह गलत है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.103 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If the correlation coefficient between x and y is 0.6, covariance is 27 and variance of y is 25, then what is the variance of x?",
+  "options": [
+   "9/5",
+   "81/25",
+   "9",
+   "81"
+  ],
+  "answer": 3,
+  "solution": "0.6 = 27/(sigma_x x 5) gives sigma_x = 9, so the variance is 81.",
+  "question_hi": "यदि x और y के बीच सहसंबंध गुणांक 0.6 है, सहप्रसरण 27 है और y का प्रसरण 25 है, तो x का प्रसरण क्या है?",
+  "options_hi": [
+   "विकल्प: 9/5",
+   "विकल्प: 81/25",
+   "विकल्प: 9",
+   "विकल्प: 81"
+  ],
+  "solution_hi": "हल: 0.6 = 27/(sigma_x x 5) से sigma_x = 9 मिलता है, इसलिए प्रसरण 81 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.104 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The probabilities that a student will solve Question A and Question B are 0.4 and 0.5 respectively. What is the probability that he solves at least one of the two questions?",
+  "options": [
+   "0.6",
+   "0.7",
+   "0.8",
+   "0.9"
+  ],
+  "answer": 1,
+  "solution": "Treating the events as independent, P = 1 - (0.6)(0.5) = 0.7.",
+  "question_hi": "एक विद्यार्थी द्वारा प्रश्न A और प्रश्न B हल करने की प्रायिकताएँ क्रमशः 0.4 और 0.5 हैं। उसके द्वारा दोनों प्रश्नों में से कम-से-कम एक हल करने की प्रायिकता क्या है?",
+  "options_hi": [
+   "विकल्प: 0.6",
+   "विकल्प: 0.7",
+   "विकल्प: 0.8",
+   "विकल्प: 0.9"
+  ],
+  "solution_hi": "हल: घटनाओं को स्वतंत्र मानने पर P = 1 - (0.6)(0.5) = 0.7।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.105 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let x-bar be the mean of x1, x2, x3, ..., xn. If xi = a + c yi for some constants a and c, then what will be the mean of y1, y2, y3, ..., yn?",
+  "options": [
+   "a + c x-bar",
+   "a - (1/c) x-bar",
+   "(1/c) x-bar - a",
+   "(x-bar - a)/c"
+  ],
+  "answer": 3,
+  "solution": "Averaging xi = a + c yi gives x-bar = a + c y-bar, so y-bar = (x-bar - a)/c.",
+  "question_hi": "मान लीजिए x-bar, x1, x2, x3, ..., xn का माध्य है। यदि कुछ अचरों a और c के लिए xi = a + c yi है, तो y1, y2, y3, ..., yn का माध्य क्या होगा?",
+  "options_hi": [
+   "विकल्प: a + c x-bar",
+   "विकल्प: a - (1/c) x-bar",
+   "विकल्प: (1/c) x-bar - a",
+   "विकल्प: (x-bar - a)/c"
+  ],
+  "solution_hi": "हल: xi = a + c yi का औसत लेने पर x-bar = a + c y-bar मिलता है, इसलिए y-bar = (x-bar - a)/c।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.106 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements: 1. If the correlation coefficient r = 0, then the two lines of regression are parallel to each other. 2. If the correlation coefficient r = +1, then the two lines of regression are perpendicular to each other. Which of the above statements is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 3,
+  "solution": "When r = 0 the regression lines are perpendicular, and when r = 1 they coincide. Both statements are false.",
+  "question_hi": "निम्नलिखित कथनों पर विचार कीजिए: 1. यदि सहसंबंध गुणांक r = 0 है, तो दोनों समाश्रयण रेखाएँ एक-दूसरे के समांतर होती हैं। 2. यदि सहसंबंध गुणांक r = +1 है, तो दोनों समाश्रयण रेखाएँ एक-दूसरे के लंबवत होती हैं। उपरोक्त कथनों में से कौन-सा/से सही है/हैं?",
+  "options_hi": [
+   "विकल्प: 1 only",
+   "विकल्प: 2 only",
+   "विकल्प: Both 1 and 2",
+   "विकल्प: Neither 1 nor 2"
+  ],
+  "solution_hi": "हल: r = 0 पर समाश्रयण रेखाएँ लंबवत होती हैं और r = 1 पर संपाती होती हैं। दोनों कथन गलत हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.107 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If 4x - 5y + 33 = 0 and 20x - 9y = 107 are two lines of regression, then what are the values of x-bar and y-bar respectively?",
+  "options": [
+   "12 and 18",
+   "18 and 12",
+   "13 and 17",
+   "17 and 13"
+  ],
+  "answer": 2,
+  "solution": "The means satisfy both lines. Solving 4x - 5y = -33 and 20x - 9y = 107 gives x = 13 and y = 17.",
+  "question_hi": "यदि 4x - 5y + 33 = 0 और 20x - 9y = 107 दो समाश्रयण रेखाएँ हैं, तो x-bar और y-bar के मान क्रमशः क्या हैं?",
+  "options_hi": [
+   "विकल्प: 12 and 18",
+   "विकल्प: 18 and 12",
+   "विकल्प: 13 and 17",
+   "विकल्प: 17 and 13"
+  ],
+  "solution_hi": "हल: माध्य दोनों रेखाओं को संतुष्ट करते हैं। 4x - 5y = -33 और 20x - 9y = 107 हल करने पर x = 13 और y = 17 मिलता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.108 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements: 1. Mean is independent of change in scale and change in origin. 2. Variance is independent of change in scale but not in origin. Which of the above statements is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 3,
+  "solution": "The mean changes with both scale and origin, so 1 is false. Variance is unaffected by origin but changes with scale, the reverse of statement 2.",
+  "question_hi": "निम्नलिखित कथनों पर विचार कीजिए: 1. माध्य पैमाने और मूलबिंदु के परिवर्तन से स्वतंत्र होता है। 2. प्रसरण पैमाने के परिवर्तन से स्वतंत्र होता है परंतु मूलबिंदु के परिवर्तन से नहीं। उपरोक्त कथनों में से कौन-सा/से सही है/हैं?",
+  "options_hi": [
+   "विकल्प: 1 only",
+   "विकल्प: 2 only",
+   "विकल्प: Both 1 and 2",
+   "विकल्प: Neither 1 nor 2"
+  ],
+  "solution_hi": "हल: माध्य पैमाने और मूलबिंदु दोनों के साथ बदलता है, इसलिए कथन 1 गलत है। प्रसरण मूलबिंदु से अप्रभावित रहता है परंतु पैमाने के साथ बदलता है, जो कथन 2 का उल्टा है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.109 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the following statements: 1. The sum of deviations from mean is always zero. 2. The sum of absolute deviations is minimum when taken around median. Which of the above statements is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "solution": "Both are standard properties: deviations from the mean sum to zero, and absolute deviation is least about the median.",
+  "question_hi": "निम्नलिखित कथनों पर विचार कीजिए: 1. माध्य से विचलनों का योग सदैव शून्य होता है। 2. निरपेक्ष विचलनों का योग माध्यिका के परितः लेने पर न्यूनतम होता है। उपरोक्त कथनों में से कौन-सा/से सही है/हैं?",
+  "options_hi": [
+   "विकल्प: 1 only",
+   "विकल्प: 2 only",
+   "विकल्प: Both 1 and 2",
+   "विकल्प: Neither 1 nor 2"
+  ],
+  "solution_hi": "हल: दोनों मानक गुण हैं: माध्य से विचलनों का योग शून्य होता है और निरपेक्ष विचलन माध्यिका के परितः न्यूनतम होता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.110 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the median of the numbers 4.6, 0, 9.3, -4.8, 7.6, 2.3, 12.7, 3.5, 8.2, 6.1, 3.9, 5.2?",
+  "options": [
+   "3.8",
+   "4.9",
+   "5.7",
+   "6.0"
+  ],
+  "answer": 1,
+  "solution": "Sorted, the 6th and 7th values of the 12 numbers are 4.6 and 5.2; their mean is 4.9.",
+  "question_hi": "संख्याओं 4.6, 0, 9.3, -4.8, 7.6, 2.3, 12.7, 3.5, 8.2, 6.1, 3.9, 5.2 की माध्यिका क्या है?",
+  "options_hi": [
+   "विकल्प: 3.8",
+   "विकल्प: 4.9",
+   "विकल्प: 5.7",
+   "विकल्प: 6.0"
+  ],
+  "solution_hi": "हल: क्रम में रखने पर 12 संख्याओं के छठे और सातवें मान 4.6 और 5.2 हैं; उनका माध्य 4.9 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.111 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In a test in Mathematics, 20% of the students obtained first class. If the data are represented by a Pie-Chart, what is the central angle corresponding to first class?",
+  "options": [
+   "20°",
+   "36°",
+   "72°",
+   "144°"
+  ],
+  "answer": 2,
+  "solution": "The angle is 20% of 360° = 72°.",
+  "question_hi": "गणित की एक परीक्षा में 20% विद्यार्थियों ने प्रथम श्रेणी प्राप्त की। यदि आँकड़ों को पाई-चार्ट द्वारा दर्शाया जाए, तो प्रथम श्रेणी के संगत केंद्रीय कोण क्या है?",
+  "options_hi": [
+   "विकल्प: 20°",
+   "विकल्प: 36°",
+   "विकल्प: 72°",
+   "विकल्प: 144°"
+  ],
+  "solution_hi": "हल: कोण 360° का 20% = 72° है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.112 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The mean and standard deviation of a set of values are 5 and 2 respectively. If 5 is added to each value, then what is the coefficient of variation for the new set of values?",
+  "options": [
+   "10",
+   "20",
+   "40",
+   "70"
+  ],
+  "answer": 1,
+  "solution": "Adding 5 moves the mean to 10 and leaves the standard deviation at 2, so the coefficient of variation is (2/10) x 100 = 20.",
+  "question_hi": "मानों के एक समुच्चय का माध्य और मानक विचलन क्रमशः 5 और 2 हैं। यदि प्रत्येक मान में 5 जोड़ा जाए, तो नए समुच्चय का विचरण गुणांक क्या है?",
+  "options_hi": [
+   "विकल्प: 10",
+   "विकल्प: 20",
+   "विकल्प: 40",
+   "विकल्प: 70"
+  ],
+  "solution_hi": "हल: 5 जोड़ने से माध्य 10 हो जाता है और मानक विचलन 2 रहता है, इसलिए विचरण गुणांक (2/10) x 100 = 20 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.113 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Arithmetic",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A train covers the first 5 km of its journey at a speed of 30 km/hr and the next 15 km at a speed of 45 km/hr. What is the average speed of the train?",
+  "options": [
+   "35 km/hr",
+   "37.5 km/hr",
+   "39.5 km/hr",
+   "40 km/hr"
+  ],
+  "answer": 3,
+  "solution": "Time taken is 5/30 + 15/45 = 1/2 hr for 20 km, so the average speed is 40 km/hr.",
+  "question_hi": "एक रेलगाड़ी अपनी यात्रा के पहले 5 km, 30 km/hr की चाल से और अगले 15 km, 45 km/hr की चाल से तय करती है। रेलगाड़ी की औसत चाल क्या है?",
+  "options_hi": [
+   "विकल्प: 35 km/hr",
+   "विकल्प: 37.5 km/hr",
+   "विकल्प: 39.5 km/hr",
+   "विकल्प: 40 km/hr"
+  ],
+  "solution_hi": "हल: लिया गया समय 5/30 + 15/45 = 1/2 घंटा है और दूरी 20 km है, इसलिए औसत चाल 40 km/hr है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.114 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Two fair dice are rolled. What is the probability of getting a sum of 7?",
+  "options": [
+   "1/36",
+   "1/6",
+   "7/12",
+   "5/12"
+  ],
+  "answer": 1,
+  "solution": "Six of the 36 outcomes sum to 7, so the probability is 1/6.",
+  "question_hi": "दो निष्पक्ष पासे फेंके जाते हैं। योग 7 आने की प्रायिकता क्या है?",
+  "options_hi": [
+   "विकल्प: 1/36",
+   "विकल्प: 1/6",
+   "विकल्प: 7/12",
+   "विकल्प: 5/12"
+  ],
+  "solution_hi": "हल: 36 परिणामों में से छह का योग 7 है, इसलिए प्रायिकता 1/6 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.116 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A box has ten chits numbered 0, 1, 2, 3, ..., 9. First, one chit is drawn at random and kept aside. From the remaining, a second chit is drawn at random. What is the probability that the second chit drawn is 9?",
+  "options": [
+   "1/10",
+   "1/9",
+   "1/90",
+   "None of the above"
+  ],
+  "answer": 0,
+  "solution": "By symmetry every chit is equally likely to be second, so P(9) = 1/10.",
+  "question_hi": "एक डिब्बे में 0, 1, 2, 3, ..., 9 अंकित दस पर्चियाँ हैं। पहले एक पर्ची यादृच्छिक रूप से निकालकर अलग रख दी जाती है। शेष में से दूसरी पर्ची यादृच्छिक रूप से निकाली जाती है। दूसरी पर्ची के 9 होने की प्रायिकता क्या है?",
+  "options_hi": [
+   "विकल्प: 1/10",
+   "विकल्प: 1/9",
+   "विकल्प: 1/90",
+   "विकल्प: None of the above"
+  ],
+  "solution_hi": "हल: सममिति से प्रत्येक पर्ची के दूसरी होने की संभावना बराबर है, इसलिए P(9) = 1/10।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.117 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "One bag contains 3 white and 2 black balls, another bag contains 5 white and 3 black balls. If a bag is chosen at random and a ball is drawn from it, what is the chance that it is white?",
+  "options": [
+   "3/8",
+   "49/80",
+   "8/13",
+   "1/2"
+  ],
+  "answer": 1,
+  "solution": "P = (1/2)(3/5) + (1/2)(5/8) = 3/10 + 5/16 = 49/80.",
+  "question_hi": "एक थैले में 3 सफेद और 2 काली गेंदें हैं, दूसरे थैले में 5 सफेद और 3 काली गेंदें हैं। यदि एक थैला यादृच्छिक रूप से चुना जाए और उसमें से एक गेंद निकाली जाए, तो उसके सफेद होने की संभावना क्या है?",
+  "options_hi": [
+   "विकल्प: 3/8",
+   "विकल्प: 49/80",
+   "विकल्प: 8/13",
+   "विकल्प: 1/2"
+  ],
+  "solution_hi": "हल: P = (1/2)(3/5) + (1/2)(5/8) = 3/10 + 5/16 = 49/80।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.118 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following in respect of two events A and B: 1. P(A occurs but not B) = P(A) - P(B) if B is a subset of A. 2. P(A alone or B alone occurs) = P(A) + P(B) - P(A intersection B). 3. P(A union B) = P(A) + P(B) if A and B are mutually exclusive. Which of the above is/are correct?",
+  "options": [
+   "1 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1 and 2 only"
+  ],
+  "answer": 1,
+  "solution": "Statements 1 and 3 are correct. Statement 2 is the formula for P(A union B); alone-or-alone needs P(A) + P(B) - 2P(A intersection B).",
+  "question_hi": "दो घटनाओं A और B के संबंध में निम्नलिखित पर विचार कीजिए: 1. यदि B, A का उपसमुच्चय है तो P(A घटित हो परंतु B नहीं) = P(A) - P(B)। 2. P(केवल A या केवल B घटित हो) = P(A) + P(B) - P(A intersection B)। 3. यदि A और B परस्पर अपवर्जी हैं तो P(A union B) = P(A) + P(B)। उपरोक्त में से कौन-सा/से सही है/हैं?",
+  "options_hi": [
+   "विकल्प: 1 only",
+   "विकल्प: 1 and 3 only",
+   "विकल्प: 2 and 3 only",
+   "विकल्प: 1 and 2 only"
+  ],
+  "solution_hi": "हल: कथन 1 और 3 सही हैं। कथन 2, P(A union B) का सूत्र है; केवल-एक के लिए P(A) + P(B) - 2P(A intersection B) चाहिए।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.119 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A committee of three has to be chosen from a group of 4 men and 5 women. If the selection is made at random, what is the probability that exactly two members are men?",
+  "options": [
+   "5/14",
+   "1/21",
+   "3/14",
+   "8/21"
+  ],
+  "answer": 0,
+  "solution": "Favourable C(4,2) x C(5,1) = 30 out of C(9,3) = 84 gives 30/84 = 5/14.",
+  "question_hi": "4 पुरुषों और 5 महिलाओं के समूह से तीन की समिति चुननी है। यदि चयन यादृच्छिक रूप से किया जाए, तो ठीक दो सदस्यों के पुरुष होने की प्रायिकता क्या है?",
+  "options_hi": [
+   "विकल्प: 5/14",
+   "विकल्प: 1/21",
+   "विकल्प: 3/14",
+   "विकल्प: 8/21"
+  ],
+  "solution_hi": "हल: अनुकूल C(4,2) x C(5,1) = 30 और कुल C(9,3) = 84 है, इसलिए प्रायिकता 30/84 = 5/14।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 Mathematics Q.120 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-maths (solved source, answers independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The standard deviation sigma of the first N natural numbers can be obtained using which one of the following formulae?",
+  "options": [
+   "sigma = (N^2 - 1)/12",
+   "sigma = sqrt((N^2 - 1)/12)",
+   "sigma = sqrt((N - 1)/12)",
+   "sigma = sqrt((N^2 - 1)/(6N))"
+  ],
+  "answer": 1,
+  "solution": "The variance of 1, 2, ..., N is (N^2 - 1)/12, so the standard deviation is its square root.",
+  "question_hi": "पहली N प्राकृतिक संख्याओं का मानक विचलन sigma निम्नलिखित में से किस सूत्र से प्राप्त किया जा सकता है?",
+  "options_hi": [
+   "विकल्प: sigma = (N^2 - 1)/12",
+   "विकल्प: sigma = sqrt((N^2 - 1)/12)",
+   "विकल्प: sigma = sqrt((N - 1)/12)",
+   "विकल्प: sigma = sqrt((N^2 - 1)/(6N))"
+  ],
+  "solution_hi": "हल: 1, 2, ..., N का प्रसरण (N^2 - 1)/12 है, इसलिए मानक विचलन उसका वर्गमूल है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.52 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Physics",
+  "topic": "Oscillations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If T is the time period of an oscillating pendulum, which one of the following statements is NOT correct?",
+  "options": [
+   "The motion repeats after time T only once",
+   "T is the least time after which motion repeats itself",
+   "The motion repeats itself after nT, where n is a positive integer",
+   "T remains the same only for small angular displacements"
+  ],
+  "answer": 0,
+  "solution": "Periodic motion repeats after every T, 2T, 3T and so on, not just once.",
+  "question_hi": "यदि T दोलन करते लोलक का आवर्तकाल है, तो निम्नलिखित कथनों में से कौन-सा सही नहीं है?",
+  "options_hi": [
+   "गति समय T के बाद केवल एक बार दोहराती है",
+   "T वह न्यूनतम समय है जिसके बाद गति स्वयं को दोहराती है",
+   "गति nT के बाद स्वयं को दोहराती है, जहाँ n धनात्मक पूर्णांक है",
+   "T केवल छोटे कोणीय विस्थापनों के लिए समान रहता है"
+  ],
+  "solution_hi": "हल: आवर्ती गति प्रत्येक T, 2T, 3T आदि के बाद दोहराती है, केवल एक बार नहीं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.53 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Physics",
+  "topic": "Motion",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If an object moves with constant velocity then which one of the following statements is NOT correct?",
+  "options": [
+   "Its motion is along a straight line",
+   "Its speed changes with time",
+   "Its acceleration is zero",
+   "Its displacement increases linearly with time"
+  ],
+  "answer": 1,
+  "solution": "Constant velocity means constant speed and direction, so speed cannot change with time.",
+  "question_hi": "यदि कोई वस्तु नियत वेग से चलती है, तो निम्नलिखित कथनों में से कौन-सा सही नहीं है?",
+  "options_hi": [
+   "उसकी गति सरल रेखा के अनुदिश है",
+   "उसकी चाल समय के साथ बदलती है",
+   "उसका त्वरण शून्य है",
+   "उसका विस्थापन समय के साथ रैखिक रूप से बढ़ता है"
+  ],
+  "solution_hi": "हल: नियत वेग का अर्थ नियत चाल और दिशा है, इसलिए चाल समय के साथ नहीं बदल सकती।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.54 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Physics",
+  "topic": "Motion",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "An object is moving with uniform acceleration a. Its initial velocity is u and after time t its velocity is v. The equation of its motion is v = u + at. The velocity (along y-axis) time (along x-axis) graph shall be a straight line",
+  "options": [
+   "passing through origin",
+   "with x-intercept u",
+   "with y-intercept u",
+   "with slope u"
+  ],
+  "answer": 2,
+  "solution": "In v = u + at, at t = 0 the velocity is u, so the line cuts the y-axis at u and has slope a.",
+  "question_hi": "एक वस्तु एकसमान त्वरण a से चल रही है। उसका प्रारंभिक वेग u है और समय t के बाद वेग v है। गति का समीकरण v = u + at है। वेग (y-अक्ष के अनुदिश) समय (x-अक्ष के अनुदिश) ग्राफ एक सरल रेखा होगा",
+  "options_hi": [
+   "मूलबिंदु से होकर जाने वाली",
+   "जिसका x-अंतःखंड u है",
+   "जिसका y-अंतःखंड u है",
+   "जिसकी ढाल u है"
+  ],
+  "solution_hi": "हल: v = u + at में t = 0 पर वेग u है, इसलिए रेखा y-अक्ष को u पर काटती है और उसकी ढाल a है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.56 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Physics",
+  "topic": "Force and Laws of Motion",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following has maximum inertia?",
+  "options": [
+   "An atom",
+   "A molecule",
+   "A one-rupee coin",
+   "A cricket ball"
+  ],
+  "answer": 3,
+  "solution": "Inertia depends on mass, and the cricket ball has the greatest mass of the four.",
+  "question_hi": "निम्नलिखित में से किसका जड़त्व अधिकतम है?",
+  "options_hi": [
+   "एक परमाणु",
+   "एक अणु",
+   "एक रुपये का सिक्का",
+   "एक क्रिकेट गेंद"
+  ],
+  "solution_hi": "हल: जड़त्व द्रव्यमान पर निर्भर करता है और चारों में क्रिकेट गेंद का द्रव्यमान सबसे अधिक है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.58 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Physics",
+  "topic": "Gravitation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following statements about gravitational force is NOT correct?",
+  "options": [
+   "It is experienced by all bodies in the universe",
+   "It is a dominant force between celestial bodies",
+   "It is a negligible force for atoms",
+   "It is same for all pairs of bodies in our universe"
+  ],
+  "answer": 3,
+  "solution": "Gravitational force depends on the masses and the distance between them, so it differs from pair to pair.",
+  "question_hi": "गुरुत्वाकर्षण बल के बारे में निम्नलिखित कथनों में से कौन-सा सही नहीं है?",
+  "options_hi": [
+   "यह ब्रह्मांड के सभी पिंडों द्वारा अनुभव किया जाता है",
+   "यह खगोलीय पिंडों के बीच प्रमुख बल है",
+   "परमाणुओं के लिए यह नगण्य बल है",
+   "यह हमारे ब्रह्मांड में पिंडों के सभी युग्मों के लिए समान है"
+  ],
+  "solution_hi": "हल: गुरुत्वाकर्षण बल द्रव्यमानों और उनके बीच की दूरी पर निर्भर करता है, इसलिए युग्म-दर-युग्म भिन्न होता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.59 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Physics",
+  "topic": "Fluid Mechanics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Whether an object will float or sink in a liquid, depends on",
+  "options": [
+   "mass of the object only",
+   "mass of the object and density of liquid only",
+   "difference in the densities of the object and liquid",
+   "mass and shape of the object only"
+  ],
+  "answer": 2,
+  "solution": "An object floats if it is less dense than the liquid and sinks if denser, so the density difference decides.",
+  "question_hi": "कोई वस्तु द्रव में तैरेगी या डूबेगी, यह निर्भर करता है",
+  "options_hi": [
+   "केवल वस्तु के द्रव्यमान पर",
+   "केवल वस्तु के द्रव्यमान और द्रव के घनत्व पर",
+   "वस्तु और द्रव के घनत्वों के अंतर पर",
+   "केवल वस्तु के द्रव्यमान और आकार पर"
+  ],
+  "solution_hi": "हल: वस्तु द्रव से कम घनी हो तो तैरती है और अधिक घनी हो तो डूबती है, इसलिए घनत्व का अंतर निर्णायक है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.65 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Chemistry",
+  "topic": "Acids and Bases",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following gives the highest amount of hydrogen ions (H+)?",
+  "options": [
+   "Sodium hydroxide solution",
+   "Milk of magnesia",
+   "Lemon juice",
+   "Gastric juice"
+  ],
+  "answer": 3,
+  "solution": "Gastric juice (pH about 1.5) is more acidic than lemon juice (pH about 2), so it gives the most H+.",
+  "question_hi": "निम्नलिखित में से कौन हाइड्रोजन आयनों (H+) की सबसे अधिक मात्रा देता है?",
+  "options_hi": [
+   "सोडियम हाइड्रॉक्साइड विलयन",
+   "मिल्क ऑफ मैग्नीशिया",
+   "नींबू का रस",
+   "जठर रस"
+  ],
+  "solution_hi": "हल: जठर रस (pH लगभग 1.5) नींबू के रस (pH लगभग 2) से अधिक अम्लीय है, इसलिए सबसे अधिक H+ देता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.68 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Chemistry",
+  "topic": "Acids and Bases",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following is NOT true for bleaching powder?",
+  "options": [
+   "It is used as a reducing agent in chemical industries",
+   "It is used for bleaching wood pulp in paper factories",
+   "It is used for disinfecting drinking water",
+   "It is used for bleaching linen in textile industry"
+  ],
+  "answer": 0,
+  "solution": "Bleaching powder is an oxidising agent, not a reducing agent.",
+  "question_hi": "विरंजक चूर्ण के बारे में निम्नलिखित में से कौन-सा सत्य नहीं है?",
+  "options_hi": [
+   "इसका उपयोग रासायनिक उद्योगों में अपचायक के रूप में होता है",
+   "इसका उपयोग कागज कारखानों में लकड़ी की लुगदी के विरंजन के लिए होता है",
+   "इसका उपयोग पेयजल के कीटाणुशोधन के लिए होता है",
+   "इसका उपयोग वस्त्र उद्योग में लिनन के विरंजन के लिए होता है"
+  ],
+  "solution_hi": "हल: विरंजक चूर्ण ऑक्सीकारक है, अपचायक नहीं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.72 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Biology",
+  "topic": "Plant Classification",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following statements about classification of plants is correct?",
+  "options": [
+   "Thallophytes have well differentiated body design",
+   "Funaria is a fungus",
+   "All Pteridophytes are Phanerogams",
+   "Vascular system is not found among Bryophytes"
+  ],
+  "answer": 3,
+  "solution": "Bryophytes lack vascular tissue; Funaria is a moss and pteridophytes are cryptogams.",
+  "question_hi": "पादपों के वर्गीकरण के बारे में निम्नलिखित कथनों में से कौन-सा सही है?",
+  "options_hi": [
+   "थैलोफाइटों की शरीर-रचना सुविकसित विभेदित होती है",
+   "फ्यूनेरिया एक कवक है",
+   "सभी टेरिडोफाइट फैनरोगैम हैं",
+   "ब्रायोफाइटों में संवहनी तंत्र नहीं पाया जाता"
+  ],
+  "solution_hi": "हल: ब्रायोफाइटों में संवहनी ऊतक नहीं होता; फ्यूनेरिया एक मॉस है और टेरिडोफाइट क्रिप्टोगैम हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.74 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Biology",
+  "topic": "Plant Tissues",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following statements about meristematic tissues in plants is correct?",
+  "options": [
+   "These are dead tissues and form wood",
+   "They provide flexibility to plant due to their thickened walls",
+   "These are present in the bark of a tree only",
+   "Growth occurs in plants due to division of cells of these tissues"
+  ],
+  "answer": 3,
+  "solution": "Meristematic tissue consists of dividing cells and is responsible for plant growth.",
+  "question_hi": "पादपों में विभज्योतकी ऊतकों के बारे में निम्नलिखित कथनों में से कौन-सा सही है?",
+  "options_hi": [
+   "ये मृत ऊतक हैं और लकड़ी बनाते हैं",
+   "ये अपनी मोटी भित्तियों के कारण पादप को लचीलापन देते हैं",
+   "ये केवल वृक्ष की छाल में उपस्थित होते हैं",
+   "इन ऊतकों की कोशिकाओं के विभाजन के कारण पादपों में वृद्धि होती है"
+  ],
+  "solution_hi": "हल: विभज्योतकी ऊतक विभाजित होती कोशिकाओं से बना होता है और पादप वृद्धि के लिए उत्तरदायी है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.75 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Geography",
+  "topic": "Population",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following Union Territories has the highest female literacy rate?",
+  "options": [
+   "Chandigarh",
+   "Lakshadweep",
+   "Andaman and Nicobar Islands",
+   "Puducherry"
+  ],
+  "answer": 1,
+  "solution": "Lakshadweep recorded the highest female literacy among these Union Territories in the 2011 Census.",
+  "question_hi": "निम्नलिखित केंद्र शासित प्रदेशों में से किसकी महिला साक्षरता दर सबसे अधिक है?",
+  "options_hi": [
+   "चंडीगढ़",
+   "लक्षद्वीप",
+   "अंडमान और निकोबार द्वीपसमूह",
+   "पुदुचेरी"
+  ],
+  "solution_hi": "हल: 2011 की जनगणना में इन केंद्र शासित प्रदेशों में लक्षद्वीप की महिला साक्षरता सबसे अधिक दर्ज की गई।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.76 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Geography",
+  "topic": "Winds",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements about Roaring Forties: 1. They are strong Westerly winds found in the oceans of Southern Hemisphere. 2. The strong east to west air currents are caused by the combination of air being displaced from the Equator towards the South Pole and the earth's rotation and abundance of landmasses to serve as wind breaks. Which of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "solution": "The Roaring Forties are strong westerlies of the Southern Hemisphere; the east-to-west currents in statement 2 are wrong.",
+  "question_hi": "गरजता चालीसा के बारे में निम्नलिखित कथनों पर विचार कीजिए: 1. ये दक्षिणी गोलार्ध के महासागरों में पाई जाने वाली प्रबल पछुआ पवनें हैं। 2. प्रबल पूर्व-से-पश्चिम वायु धाराएँ भूमध्य रेखा से दक्षिण ध्रुव की ओर वायु के विस्थापन, पृथ्वी के घूर्णन और पवन-रोधक के रूप में भूभागों की प्रचुरता के संयोजन से उत्पन्न होती हैं। उपरोक्त कथनों में से कौन-सा/से सही है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1, न 2"
+  ],
+  "solution_hi": "हल: गरजता चालीसा दक्षिणी गोलार्ध की प्रबल पछुआ पवनें हैं; कथन 2 में पूर्व-से-पश्चिम धाराएँ गलत हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.77 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Geography",
+  "topic": "Winds",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements: 1. The doldrums is a low pressure area around Equator where the prevailing winds are calm. 2. Chinook is a hot and dry wind that blows in winter and therefore raises the temperature in a short time. Which of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "solution": "The doldrums is the calm equatorial low-pressure belt, and the Chinook is a warm dry wind that can rapidly raise winter temperatures.",
+  "question_hi": "निम्नलिखित कथनों पर विचार कीजिए: 1. डोलड्रम भूमध्य रेखा के आसपास का निम्न दाब क्षेत्र है जहाँ प्रचलित पवनें शांत होती हैं। 2. चिनूक गर्म और शुष्क पवन है जो शीत ऋतु में चलती है और इसलिए अल्प समय में तापमान बढ़ा देती है। उपरोक्त कथनों में से कौन-सा/से सही है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1, न 2"
+  ],
+  "solution_hi": "हल: डोलड्रम शांत भूमध्यरेखीय निम्न-दाब पेटी है और चिनूक गर्म शुष्क पवन है जो शीतकालीन तापमान तेजी से बढ़ा सकती है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.79 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Physics",
+  "topic": "Heat",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following statements about latent heat for a given substance is/are correct? 1. It is fixed at a given temperature. 2. It depends upon the temperature and volume. 3. It is independent of temperature and volume. 4. It depends on the temperature but independent of volume. Select the correct answer using the code given below:",
+  "options": [
+   "2",
+   "1 and 3",
+   "4 only",
+   "1 and 4"
+  ],
+  "answer": 3,
+  "solution": "Latent heat has a fixed value at a given temperature but changes with temperature; it does not depend on volume.",
+  "question_hi": "किसी दिए गए पदार्थ के लिए गुप्त ऊष्मा के बारे में निम्नलिखित कथनों में से कौन-सा/से सही है/हैं? 1. यह दिए गए तापमान पर नियत होती है। 2. यह तापमान और आयतन पर निर्भर करती है। 3. यह तापमान और आयतन से स्वतंत्र होती है। 4. यह तापमान पर निर्भर करती है परंतु आयतन से स्वतंत्र होती है। नीचे दिए गए कूट का प्रयोग करके सही उत्तर चुनिए:",
+  "options_hi": [
+   "विकल्प 2",
+   "1 और 3",
+   "केवल 4",
+   "1 और 4"
+  ],
+  "solution_hi": "हल: गुप्त ऊष्मा का मान दिए गए तापमान पर नियत होता है परंतु तापमान के साथ बदलता है; यह आयतन पर निर्भर नहीं करती।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.80 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Physics",
+  "topic": "Mass and Weight",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following statements about the mass of a body is correct?",
+  "options": [
+   "It changes from one place to another",
+   "It is same everywhere",
+   "It depends on its shape",
+   "It does not depend on its temperature"
+  ],
+  "answer": 1,
+  "solution": "Mass is the amount of matter in a body and does not change with location, unlike weight.",
+  "question_hi": "किसी पिंड के द्रव्यमान के बारे में निम्नलिखित कथनों में से कौन-सा सही है?",
+  "options_hi": [
+   "यह एक स्थान से दूसरे स्थान पर बदलता है",
+   "यह सर्वत्र समान रहता है",
+   "यह उसके आकार पर निर्भर करता है",
+   "यह उसके तापमान पर निर्भर नहीं करता"
+  ],
+  "solution_hi": "हल: द्रव्यमान पिंड में पदार्थ की मात्रा है और भार के विपरीत स्थान के साथ नहीं बदलता।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.81 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Physics",
+  "topic": "Equilibrium",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A ball balanced on a vertical rod is an example of",
+  "options": [
+   "stable equilibrium",
+   "unstable equilibrium",
+   "neutral equilibrium",
+   "perfect equilibrium"
+  ],
+  "answer": 1,
+  "solution": "A small disturbance makes the ball roll off and not return, which is unstable equilibrium.",
+  "question_hi": "ऊर्ध्वाधर छड़ पर संतुलित गेंद किसका उदाहरण है?",
+  "options_hi": [
+   "स्थायी साम्य",
+   "अस्थायी साम्य",
+   "उदासीन साम्य",
+   "पूर्ण साम्य"
+  ],
+  "solution_hi": "हल: छोटा-सा विक्षोभ गेंद को गिरा देता है और वह वापस नहीं आती, यही अस्थायी साम्य है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.82 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Physics",
+  "topic": "Fluid Mechanics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following statements about a fluid at rest in a cup is/are correct? 1. Pressure is same at all the points in the fluid. 2. Pressure is exerted on the walls. 3. Pressure exists everywhere in the fluid. Select the correct answer using the code given below:",
+  "options": [
+   "1 and 2 only",
+   "2 and 3 only",
+   "1 only",
+   "1, 2 and 3"
+  ],
+  "answer": 1,
+  "solution": "Pressure acts everywhere and on the walls, but it increases with depth so it is not the same at all points.",
+  "question_hi": "कप में विरामावस्था में द्रव के बारे में निम्नलिखित कथनों में से कौन-सा/से सही है/हैं? 1. द्रव के सभी बिंदुओं पर दाब समान होता है। 2. दीवारों पर दाब लगाया जाता है। 3. द्रव में सर्वत्र दाब विद्यमान होता है। नीचे दिए गए कूट का प्रयोग करके सही उत्तर चुनिए:",
+  "options_hi": [
+   "केवल 1 और 2",
+   "केवल 2 और 3",
+   "केवल 1",
+   "1, 2 और 3"
+  ],
+  "solution_hi": "हल: दाब सर्वत्र और दीवारों पर कार्य करता है, परंतु गहराई के साथ बढ़ता है इसलिए सभी बिंदुओं पर समान नहीं होता।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.83 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Physics",
+  "topic": "Measurement",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following devices is used to measure atmospheric pressure?",
+  "options": [
+   "Ammeter",
+   "Barometer",
+   "Potentiometer",
+   "Lactometer"
+  ],
+  "answer": 1,
+  "solution": "A barometer measures atmospheric pressure.",
+  "question_hi": "वायुमंडलीय दाब मापने के लिए निम्नलिखित में से किस उपकरण का उपयोग किया जाता है?",
+  "options_hi": [
+   "ऐमीटर",
+   "बैरोमीटर",
+   "विभवमापी",
+   "लैक्टोमीटर"
+  ],
+  "solution_hi": "हल: बैरोमीटर वायुमंडलीय दाब मापता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.85 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Chemistry",
+  "topic": "Carbon and its Compounds",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "How is carbon black obtained?",
+  "options": [
+   "By heating wood at high temperature in absence of air",
+   "By heating coal at high temperature in absence of air",
+   "By burning hydrocarbons in a limited supply of air",
+   "By heating coal at high temperature in presence of air"
+  ],
+  "answer": 2,
+  "solution": "Carbon black is formed by incomplete combustion of hydrocarbons in limited air.",
+  "question_hi": "कार्बन ब्लैक कैसे प्राप्त किया जाता है?",
+  "options_hi": [
+   "वायु की अनुपस्थिति में लकड़ी को उच्च तापमान पर गर्म करके",
+   "वायु की अनुपस्थिति में कोयले को उच्च तापमान पर गर्म करके",
+   "वायु की सीमित आपूर्ति में हाइड्रोकार्बनों को जलाकर",
+   "वायु की उपस्थिति में कोयले को उच्च तापमान पर गर्म करके"
+  ],
+  "solution_hi": "हल: कार्बन ब्लैक सीमित वायु में हाइड्रोकार्बनों के अपूर्ण दहन से बनता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.86 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Chemistry",
+  "topic": "Carbon and its Compounds",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following properties is NOT true for graphite?",
+  "options": [
+   "Hybridisation of each carbon atom is sp3",
+   "Hybridisation of each carbon atom is sp2",
+   "Electrons are delocalized over the whole sheet of atoms",
+   "Each layer is composed of hexagonal rings"
+  ],
+  "answer": 0,
+  "solution": "Carbon atoms in graphite are sp2 hybridised; sp3 applies to diamond.",
+  "question_hi": "ग्रेफाइट के बारे में निम्नलिखित गुणों में से कौन-सा सत्य नहीं है?",
+  "options_hi": [
+   "प्रत्येक कार्बन परमाणु का संकरण sp3 है",
+   "प्रत्येक कार्बन परमाणु का संकरण sp2 है",
+   "इलेक्ट्रॉन परमाणुओं की पूरी परत पर विस्थानीकृत होते हैं",
+   "प्रत्येक परत षट्भुजाकार वलयों से बनी होती है"
+  ],
+  "solution_hi": "हल: ग्रेफाइट में कार्बन परमाणु sp2 संकरित होते हैं; sp3 हीरे पर लागू होता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.87 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Chemistry",
+  "topic": "Carbon and its Compounds",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following is the purest form of Carbon?",
+  "options": [
+   "Charcoal",
+   "Coke",
+   "Fullerene",
+   "Carbon black"
+  ],
+  "answer": 2,
+  "solution": "Fullerene is a crystalline allotrope made wholly of carbon, whereas charcoal, coke and carbon black contain impurities.",
+  "question_hi": "निम्नलिखित में से कार्बन का सबसे शुद्ध रूप कौन-सा है?",
+  "options_hi": [
+   "चारकोल",
+   "कोक",
+   "फुलरीन",
+   "कार्बन ब्लैक"
+  ],
+  "solution_hi": "हल: फुलरीन पूर्णतः कार्बन से बना क्रिस्टलीय अपररूप है, जबकि चारकोल, कोक और कार्बन ब्लैक में अशुद्धियाँ होती हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.89 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Chemistry",
+  "topic": "Elements in Human Body",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following elements is needed in the human body to transfer electrical signals by nerve cells?",
+  "options": [
+   "Lithium",
+   "Sodium",
+   "Rubidium",
+   "Caesium"
+  ],
+  "answer": 1,
+  "solution": "Sodium ions moving across nerve membranes carry the electrical signal.",
+  "question_hi": "तंत्रिका कोशिकाओं द्वारा विद्युत संकेतों के स्थानांतरण के लिए मानव शरीर में निम्नलिखित में से किस तत्व की आवश्यकता होती है?",
+  "options_hi": [
+   "लीथियम",
+   "सोडियम",
+   "रुबिडियम",
+   "सीज़ियम"
+  ],
+  "solution_hi": "हल: तंत्रिका झिल्लियों के पार गति करते सोडियम आयन विद्युत संकेत ले जाते हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.91 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Biology",
+  "topic": "Food Chain",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following group of organisms forms a food chain?",
+  "options": [
+   "Grass, human and fish",
+   "Grass, goat and human",
+   "Tree, tree cutter and tiger",
+   "Goat, cow and human"
+  ],
+  "answer": 1,
+  "solution": "Grass is eaten by the goat, which is eaten by humans, forming a producer-herbivore-carnivore chain.",
+  "question_hi": "जीवों का निम्नलिखित में से कौन-सा समूह खाद्य श्रृंखला बनाता है?",
+  "options_hi": [
+   "घास, मानव और मछली",
+   "घास, बकरी और मानव",
+   "वृक्ष, वृक्ष काटने वाला और बाघ",
+   "बकरी, गाय और मानव"
+  ],
+  "solution_hi": "हल: घास बकरी द्वारा खाई जाती है और बकरी मानव द्वारा, जिससे उत्पादक-शाकाहारी-मांसाहारी श्रृंखला बनती है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.93 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Biology",
+  "topic": "Digestion",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If by an unknown accident the acid secreting cells of the stomach wall of an individual are damaged, digestion of which one of the following biomolecule will be affected to a greater extent?",
+  "options": [
+   "Protein only",
+   "Lipid",
+   "Carbohydrate only",
+   "Protein and Carbohydrate"
+  ],
+  "answer": 0,
+  "solution": "Stomach acid activates pepsin, which digests proteins, so protein digestion is hit hardest.",
+  "question_hi": "यदि किसी अज्ञात दुर्घटना से किसी व्यक्ति की आमाशय भित्ति की अम्ल स्रावित करने वाली कोशिकाएँ क्षतिग्रस्त हो जाएँ, तो निम्नलिखित में से किस जैव-अणु का पाचन अधिक प्रभावित होगा?",
+  "options_hi": [
+   "केवल प्रोटीन",
+   "लिपिड",
+   "केवल कार्बोहाइड्रेट",
+   "प्रोटीन और कार्बोहाइड्रेट"
+  ],
+  "solution_hi": "हल: आमाशय का अम्ल पेप्सिन को सक्रिय करता है, जो प्रोटीन का पाचन करता है, इसलिए प्रोटीन पाचन सबसे अधिक प्रभावित होता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.94 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Geography",
+  "topic": "Transport",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In which one of the following places, Headquarters of a Railway Zone is located?",
+  "options": [
+   "Kanpur",
+   "Lucknow",
+   "Hajipur",
+   "New Jalpaiguri"
+  ],
+  "answer": 2,
+  "solution": "Hajipur is the headquarters of the East Central Railway zone.",
+  "question_hi": "निम्नलिखित स्थानों में से किसमें रेलवे ज़ोन का मुख्यालय स्थित है?",
+  "options_hi": [
+   "कानपुर",
+   "लखनऊ",
+   "हाजीपुर",
+   "न्यू जलपाईगुड़ी"
+  ],
+  "solution_hi": "हल: हाजीपुर पूर्व मध्य रेलवे ज़ोन का मुख्यालय है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.95 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Geography",
+  "topic": "Institutions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following statements about Indian Academy of Highway Engineers is/are correct? 1. It is a registered society. 2. It is a collaborative body of both Central Government and State Governments. Select the correct answer using the code given below:",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "solution": "The Indian Academy of Highway Engineers is a registered society set up jointly by the Centre and the States.",
+  "question_hi": "इंडियन एकेडमी ऑफ हाईवे इंजीनियर्स के बारे में निम्नलिखित कथनों में से कौन-सा/से सही है/हैं? 1. यह पंजीकृत सोसायटी है। 2. यह केंद्र सरकार और राज्य सरकारों दोनों का सहयोगात्मक निकाय है। नीचे दिए गए कूट का प्रयोग करके सही उत्तर चुनिए:",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1, न 2"
+  ],
+  "solution_hi": "हल: इंडियन एकेडमी ऑफ हाईवे इंजीनियर्स केंद्र और राज्यों द्वारा संयुक्त रूप से स्थापित पंजीकृत सोसायटी है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.99 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Geography",
+  "topic": "Coastal Features",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following is/are coastal erosional feature(s)? 1. Notch 2. Sea Arch 3. Cliff 4. Hook. Select the correct answer using the code given below:",
+  "options": [
+   "1, 2 and 3",
+   "2, 3 and 4",
+   "2 and 3 only",
+   "1 only"
+  ],
+  "answer": 0,
+  "solution": "Notches, sea arches and cliffs are cut by wave erosion; a hook is a depositional spit.",
+  "question_hi": "निम्नलिखित में से कौन-सी तटीय अपरदनात्मक आकृति/आकृतियाँ है/हैं? 1. नॉच 2. समुद्री मेहराब 3. भृगु 4. हुक। नीचे दिए गए कूट का प्रयोग करके सही उत्तर चुनिए:",
+  "options_hi": [
+   "1, 2 और 3",
+   "2, 3 और 4",
+   "केवल 2 और 3",
+   "केवल 1"
+  ],
+  "solution_hi": "हल: नॉच, समुद्री मेहराब और भृगु तरंग अपरदन से कटते हैं; हुक निक्षेपणात्मक स्पिट है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.101 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Physics",
+  "topic": "Heat",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following statements about specific heat of a body is/are correct? 1. It depends upon mass and shape of the body. 2. It is independent of mass and shape of the body. 3. It depends only upon the temperature of the body. Select the correct answer using the code given below:",
+  "options": [
+   "1 only",
+   "2 and 3",
+   "1 and 3",
+   "2 only"
+  ],
+  "answer": 3,
+  "solution": "Specific heat is a property of the material, independent of mass and shape; it does not depend only on temperature.",
+  "question_hi": "किसी पिंड की विशिष्ट ऊष्मा के बारे में निम्नलिखित कथनों में से कौन-सा/से सही है/हैं? 1. यह पिंड के द्रव्यमान और आकार पर निर्भर करती है। 2. यह पिंड के द्रव्यमान और आकार से स्वतंत्र होती है। 3. यह केवल पिंड के तापमान पर निर्भर करती है। नीचे दिए गए कूट का प्रयोग करके सही उत्तर चुनिए:",
+  "options_hi": [
+   "केवल 1",
+   "2 और 3",
+   "1 और 3",
+   "केवल 2"
+  ],
+  "solution_hi": "हल: विशिष्ट ऊष्मा पदार्थ का गुण है, द्रव्यमान और आकार से स्वतंत्र; यह केवल तापमान पर निर्भर नहीं करती।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.102 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Physics",
+  "topic": "Oscillations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following is an example of the force of gravity of the earth acting on a vibrating pendulum bob?",
+  "options": [
+   "Applied force",
+   "Frictional force",
+   "Restoring force",
+   "Virtual force"
+  ],
+  "answer": 2,
+  "solution": "Gravity pulls the displaced bob back towards its mean position, acting as the restoring force.",
+  "question_hi": "कंपन करते लोलक गोलक पर कार्य करने वाले पृथ्वी के गुरुत्व बल का उदाहरण निम्नलिखित में से कौन-सा है?",
+  "options_hi": [
+   "आरोपित बल",
+   "घर्षण बल",
+   "प्रत्यानयन बल",
+   "आभासी बल"
+  ],
+  "solution_hi": "हल: गुरुत्व विस्थापित गोलक को उसकी माध्य स्थिति की ओर वापस खींचता है, प्रत्यानयन बल के रूप में कार्य करते हुए।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.103 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Physics",
+  "topic": "Light",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following statements about the refractive index of a material medium with respect to air is correct?",
+  "options": [
+   "It can be either positive or negative",
+   "It can have zero value",
+   "It is unity for all materials",
+   "It is always greater than one"
+  ],
+  "answer": 3,
+  "solution": "Light is slower in any material than in air, so the refractive index is always greater than one.",
+  "question_hi": "वायु के सापेक्ष किसी पदार्थ माध्यम के अपवर्तनांक के बारे में निम्नलिखित कथनों में से कौन-सा सही है?",
+  "options_hi": [
+   "यह धनात्मक या ऋणात्मक हो सकता है",
+   "इसका मान शून्य हो सकता है",
+   "यह सभी पदार्थों के लिए एक होता है",
+   "यह सदैव एक से अधिक होता है"
+  ],
+  "solution_hi": "हल: प्रकाश किसी भी पदार्थ में वायु की अपेक्षा धीमा होता है, इसलिए अपवर्तनांक सदैव एक से अधिक होता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.104 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Physics",
+  "topic": "Magnetism",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following statements about magnetic field lines is NOT correct?",
+  "options": [
+   "They can emanate from a point",
+   "They do not cross each other",
+   "Field lines between two poles cannot be precisely straight lines at the ends",
+   "There are no field lines within a bar magnet"
+  ],
+  "answer": 3,
+  "solution": "Field lines form closed loops and continue inside the magnet from south to north pole.",
+  "question_hi": "चुंबकीय क्षेत्र रेखाओं के बारे में निम्नलिखित कथनों में से कौन-सा सही नहीं है?",
+  "options_hi": [
+   "ये किसी बिंदु से निकल सकती हैं",
+   "ये एक-दूसरे को नहीं काटतीं",
+   "दो ध्रुवों के बीच क्षेत्र रेखाएँ सिरों पर ठीक सरल रेखाएँ नहीं हो सकतीं",
+   "छड़ चुंबक के भीतर कोई क्षेत्र रेखाएँ नहीं होतीं"
+  ],
+  "solution_hi": "हल: क्षेत्र रेखाएँ बंद लूप बनाती हैं और चुंबक के भीतर दक्षिण से उत्तर ध्रुव तक जारी रहती हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.106 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Chemistry",
+  "topic": "Alkali Metals",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following alkali metals has lowest melting point?",
+  "options": [
+   "Sodium",
+   "Potassium",
+   "Rubidium",
+   "Caesium"
+  ],
+  "answer": 3,
+  "solution": "Melting points fall down the group, and caesium (about 28 °C) has the lowest.",
+  "question_hi": "निम्नलिखित क्षार धातुओं में से किसका गलनांक सबसे कम है?",
+  "options_hi": [
+   "सोडियम",
+   "पोटैशियम",
+   "रुबिडियम",
+   "सीज़ियम"
+  ],
+  "solution_hi": "हल: वर्ग में नीचे जाने पर गलनांक घटता है और सीज़ियम (लगभग 28 °C) का सबसे कम है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.107 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Chemistry",
+  "topic": "Metals",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following metals is alloyed with sodium to transfer heat in a nuclear reactor?",
+  "options": [
+   "Potassium",
+   "Calcium",
+   "Magnesium",
+   "Strontium"
+  ],
+  "answer": 0,
+  "solution": "A sodium-potassium alloy is liquid at room temperature and is used as a coolant.",
+  "question_hi": "परमाणु रिएक्टर में ऊष्मा स्थानांतरण के लिए सोडियम के साथ निम्नलिखित में से किस धातु की मिश्रधातु बनाई जाती है?",
+  "options_hi": [
+   "पोटैशियम",
+   "कैल्शियम",
+   "मैग्नीशियम",
+   "स्ट्रॉन्शियम"
+  ],
+  "solution_hi": "हल: सोडियम-पोटैशियम मिश्रधातु कमरे के तापमान पर द्रव होती है और शीतलक के रूप में उपयोग होती है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.108 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Chemistry",
+  "topic": "Metals",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following metals is used in the filaments of photo-electric cells that convert light energy into electric energy?",
+  "options": [
+   "Tungsten",
+   "Copper",
+   "Rubidium",
+   "Aluminium"
+  ],
+  "answer": 2,
+  "solution": "Alkali metals such as rubidium and caesium emit electrons easily under light, so they are used in photocells.",
+  "question_hi": "प्रकाश ऊर्जा को विद्युत ऊर्जा में बदलने वाली प्रकाश-विद्युत कोशिकाओं के तंतुओं में निम्नलिखित में से किस धातु का उपयोग होता है?",
+  "options_hi": [
+   "टंगस्टन",
+   "ताँबा",
+   "रुबिडियम",
+   "एल्युमिनियम"
+  ],
+  "solution_hi": "हल: रुबिडियम और सीज़ियम जैसी क्षार धातुएँ प्रकाश में आसानी से इलेक्ट्रॉन उत्सर्जित करती हैं, इसलिए फोटोसेल में उपयोग होती हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.109 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Geography",
+  "topic": "Plate Tectonics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following statements about Ring of Fire is/are correct? 1. It is a zone of convergence plate boundaries. 2. It is an active seismic and volcanic zone. 3. It is associated with deep trench. Select the correct answer using the code given below:",
+  "options": [
+   "1 and 2 only",
+   "2 and 3 only",
+   "1 only",
+   "1, 2 and 3"
+  ],
+  "answer": 3,
+  "solution": "The Pacific Ring of Fire is a belt of convergent plate boundaries with frequent earthquakes, volcanoes and deep ocean trenches.",
+  "question_hi": "अग्नि वलय के बारे में निम्नलिखित कथनों में से कौन-सा/से सही है/हैं? 1. यह अभिसारी प्लेट सीमाओं का क्षेत्र है। 2. यह सक्रिय भूकंपीय और ज्वालामुखीय क्षेत्र है। 3. यह गहरी खाई से संबंधित है। नीचे दिए गए कूट का प्रयोग करके सही उत्तर चुनिए:",
+  "options_hi": [
+   "केवल 1 और 2",
+   "केवल 2 और 3",
+   "केवल 1",
+   "1, 2 और 3"
+  ],
+  "solution_hi": "हल: प्रशांत अग्नि वलय अभिसारी प्लेट सीमाओं की पेटी है जहाँ बार-बार भूकंप, ज्वालामुखी और गहरी महासागरीय खाइयाँ पाई जाती हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.110 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Geography",
+  "topic": "Vegetation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following Himalayan vegetation species is found between the altitudes of 1800 to 2600 metres?",
+  "options": [
+   "Saal",
+   "Chir",
+   "Spruce",
+   "Deodar"
+  ],
+  "answer": 3,
+  "solution": "Deodar grows in the mid-altitude temperate belt, while sal is a lowland tree and chir pine occurs at lower heights.",
+  "question_hi": "निम्नलिखित हिमालयी वनस्पति प्रजातियों में से कौन-सी 1800 से 2600 मीटर की ऊँचाई के बीच पाई जाती है?",
+  "options_hi": [
+   "साल",
+   "चीड़",
+   "स्प्रूस",
+   "देवदार"
+  ],
+  "solution_hi": "हल: देवदार मध्य-ऊँचाई की शीतोष्ण पेटी में उगता है, जबकि साल निचले मैदान का वृक्ष है और चीड़ कम ऊँचाई पर होता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.112 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Geography",
+  "topic": "Agriculture",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following conditions is/are essential for tea cultivation? 1. Tropical and sub-tropical climate. 2. Heavy rainfall ranging from 150 cm to 250 cm. 3. Soil should contain good amount of lime. Select the correct answer using the code given below:",
+  "options": [
+   "1, 2 and 3",
+   "1 and 2 only",
+   "2 and 3 only",
+   "1 only"
+  ],
+  "answer": 1,
+  "solution": "Tea needs a warm climate and heavy rain, but lime in the soil is harmful to it.",
+  "question_hi": "चाय की खेती के लिए निम्नलिखित में से कौन-सी दशा/दशाएँ आवश्यक है/हैं? 1. उष्णकटिबंधीय और उपोष्णकटिबंधीय जलवायु। 2. 150 cm से 250 cm तक भारी वर्षा। 3. मिट्टी में चूने की अच्छी मात्रा होनी चाहिए। नीचे दिए गए कूट का प्रयोग करके सही उत्तर चुनिए:",
+  "options_hi": [
+   "1, 2 और 3",
+   "केवल 1 और 2",
+   "केवल 2 और 3",
+   "केवल 1"
+  ],
+  "solution_hi": "हल: चाय को गर्म जलवायु और भारी वर्षा चाहिए, परंतु मिट्टी में चूना उसके लिए हानिकारक है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.115 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Geography",
+  "topic": "Industries",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following centres is NOT known for iron and steel industry?",
+  "options": [
+   "Bhadravati",
+   "Salem",
+   "Vishakhapatnam",
+   "Renukoot"
+  ],
+  "answer": 3,
+  "solution": "Renukoot is known for aluminium, while the other three have iron and steel plants.",
+  "question_hi": "निम्नलिखित केंद्रों में से कौन-सा लौह और इस्पात उद्योग के लिए प्रसिद्ध नहीं है?",
+  "options_hi": [
+   "भद्रावती",
+   "सेलम",
+   "विशाखापत्तनम",
+   "रेनुकूट"
+  ],
+  "solution_hi": "हल: रेनुकूट एल्युमिनियम के लिए प्रसिद्ध है, जबकि अन्य तीनों में लौह-इस्पात संयंत्र हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.116 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Geography",
+  "topic": "Energy",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following are essential pre-requisites for establishment of a thermal power station? 1. Availability of fossil fuels. 2. Proximity to a river, lake or sea. 3. Good transport network. 4. Proximity to an urban centre. Select the correct answer using the code given below:",
+  "options": [
+   "1, 2 and 3",
+   "2 and 4",
+   "2 and 3 only",
+   "1 and 3 only"
+  ],
+  "answer": 0,
+  "solution": "A thermal plant needs fuel, water for cooling and good transport; being near a city is not essential.",
+  "question_hi": "ताप विद्युत केंद्र की स्थापना के लिए निम्नलिखित में से कौन-सी आवश्यक पूर्व-शर्तें हैं? 1. जीवाश्म ईंधनों की उपलब्धता। 2. नदी, झील या समुद्र की निकटता। 3. अच्छा परिवहन तंत्र। 4. शहरी केंद्र की निकटता। नीचे दिए गए कूट का प्रयोग करके सही उत्तर चुनिए:",
+  "options_hi": [
+   "1, 2 और 3",
+   "2 और 4",
+   "केवल 2 और 3",
+   "केवल 1 और 3"
+  ],
+  "solution_hi": "हल: ताप संयंत्र को ईंधन, शीतलन के लिए जल और अच्छा परिवहन चाहिए; शहर के निकट होना आवश्यक नहीं है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.117 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "General Awareness",
+  "topic": "Culture",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following statements about 'Aadi Mahotsav' held recently in New Delhi is/are correct? 1. The theme of the festival was 'A Celebration of the Spirit of Tribal Culture, Cuisine and Commerce'. 2. The festival was organized by the Ministry of Tourism, Government of India. Select the correct answer using the code given below:",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "solution": "The theme is correctly stated, but the festival was organised by TRIFED under the Ministry of Tribal Affairs, not Tourism.",
+  "question_hi": "हाल ही में नई दिल्ली में आयोजित 'आदि महोत्सव' के बारे में निम्नलिखित कथनों में से कौन-सा/से सही है/हैं? 1. महोत्सव का विषय 'जनजातीय संस्कृति, व्यंजन और वाणिज्य की भावना का उत्सव' था। 2. महोत्सव का आयोजन भारत सरकार के पर्यटन मंत्रालय द्वारा किया गया था। नीचे दिए गए कूट का प्रयोग करके सही उत्तर चुनिए:",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1, न 2"
+  ],
+  "solution_hi": "हल: विषय सही बताया गया है, परंतु महोत्सव का आयोजन पर्यटन मंत्रालय ने नहीं, जनजातीय कार्य मंत्रालय के अधीन TRIFED ने किया था।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.119 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Physics",
+  "topic": "Waves",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following statements about electromagnetic waves, sound waves and water waves is/are correct? 1. They exhibit reflection. 2. They carry energy. 3. They exert pressure. 4. They can travel in vacuum. Select the correct answer using the code given below:",
+  "options": [
+   "1, 2 and 3",
+   "2 and 4",
+   "1 and 3 only",
+   "1 only"
+  ],
+  "answer": 0,
+  "solution": "All three wave types reflect, carry energy and exert pressure; only electromagnetic waves can travel in vacuum.",
+  "question_hi": "विद्युतचुंबकीय तरंगों, ध्वनि तरंगों और जल तरंगों के बारे में निम्नलिखित कथनों में से कौन-सा/से सही है/हैं? 1. ये परावर्तन प्रदर्शित करती हैं। 2. ये ऊर्जा ले जाती हैं। 3. ये दाब लगाती हैं। 4. ये निर्वात में चल सकती हैं। नीचे दिए गए कूट का प्रयोग करके सही उत्तर चुनिए:",
+  "options_hi": [
+   "1, 2 और 3",
+   "2 और 4",
+   "केवल 1 और 3",
+   "केवल 1"
+  ],
+  "solution_hi": "हल: तीनों प्रकार की तरंगें परावर्तित होती हैं, ऊर्जा ले जाती हैं और दाब लगाती हैं; केवल विद्युतचुंबकीय तरंगें निर्वात में चल सकती हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.120 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Physics",
+  "topic": "Heat",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Thermal capacity of a body depends on the",
+  "options": [
+   "mass of the body only",
+   "mass and shape of the body only",
+   "density of the body",
+   "mass, shape and temperature of the body"
+  ],
+  "answer": 0,
+  "solution": "Thermal capacity equals mass times specific heat, and among the options only mass is the stated dependence.",
+  "question_hi": "किसी पिंड की ऊष्मा धारिता किस पर निर्भर करती है?",
+  "options_hi": [
+   "केवल पिंड के द्रव्यमान पर",
+   "केवल पिंड के द्रव्यमान और आकार पर",
+   "पिंड के घनत्व पर",
+   "पिंड के द्रव्यमान, आकार और तापमान पर"
+  ],
+  "solution_hi": "हल: ऊष्मा धारिता द्रव्यमान गुणा विशिष्ट ऊष्मा के बराबर होती है और विकल्पों में केवल द्रव्यमान ही बताई गई निर्भरता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.122 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "History",
+  "topic": "World History",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following statements about the Olympe de Gouges (1748-1793) is correct?",
+  "options": [
+   "She declared that although citizens should have equal rights, they are not entitled to the same honours by the State",
+   "She was a supporter of the Jacobin government",
+   "She was jailed for treason by the National Assembly",
+   "She declared that the nation is the union of woman and man"
+  ],
+  "answer": 3,
+  "solution": "Her 1791 Declaration of the Rights of Woman and Citizen described the nation as the union of woman and man; she opposed the Jacobins.",
+  "question_hi": "ओलिम्प दे गूज (1748-1793) के बारे में निम्नलिखित कथनों में से कौन-सा सही है?",
+  "options_hi": [
+   "उन्होंने घोषणा की कि यद्यपि नागरिकों को समान अधिकार होने चाहिए, वे राज्य से समान सम्मान के अधिकारी नहीं हैं",
+   "वह जैकोबिन सरकार की समर्थक थीं",
+   "राष्ट्रीय सभा द्वारा उन्हें राजद्रोह के लिए जेल भेजा गया",
+   "उन्होंने घोषणा की कि राष्ट्र महिला और पुरुष का संघ है"
+  ],
+  "solution_hi": "हल: उनकी 1791 की महिला और नागरिक अधिकारों की घोषणा में राष्ट्र को महिला और पुरुष का संघ बताया गया; वह जैकोबिनों की विरोधी थीं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.124 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "History",
+  "topic": "World History",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following statements about Renaissance Humanist culture is NOT true?",
+  "options": [
+   "It slackened the control of religion over human life",
+   "It believed that human nature was many-sided",
+   "It was concerned with good manners",
+   "It criticized material wealth, power and glory"
+  ],
+  "answer": 3,
+  "solution": "Renaissance humanists valued wealth, power and glory as part of a fuller human life rather than criticising them.",
+  "question_hi": "पुनर्जागरण मानवतावादी संस्कृति के बारे में निम्नलिखित कथनों में से कौन-सा सत्य नहीं है?",
+  "options_hi": [
+   "इसने मानव जीवन पर धर्म के नियंत्रण को शिथिल किया",
+   "इसका विश्वास था कि मानव स्वभाव बहुपक्षीय है",
+   "यह अच्छे आचरण से संबंधित थी",
+   "इसने भौतिक धन, शक्ति और गौरव की आलोचना की"
+  ],
+  "solution_hi": "हल: पुनर्जागरण मानवतावादियों ने धन, शक्ति और गौरव को पूर्णतर मानव जीवन का भाग मानकर महत्व दिया, उनकी आलोचना नहीं की।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.125 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "History",
+  "topic": "Mughal India",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Who gifted the Badshah Nama to King George in 1799?",
+  "options": [
+   "Abul Fazl",
+   "Abdul Hamid Lahori",
+   "Nawab of Awadh",
+   "William Jones"
+  ],
+  "answer": 2,
+  "solution": "The Nawab of Awadh presented the Windsor Castle copy of the Badshah Nama to George III in 1799.",
+  "question_hi": "1799 में बादशाह नामा राजा जॉर्ज को किसने भेंट किया?",
+  "options_hi": [
+   "अबुल फज़ल",
+   "अब्दुल हमीद लाहौरी",
+   "अवध के नवाब",
+   "विलियम जोंस"
+  ],
+  "solution_hi": "हल: अवध के नवाब ने 1799 में बादशाह नामा की विंडसर कैसल प्रति जॉर्ज तृतीय को भेंट की।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.126 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "History",
+  "topic": "Mughal India",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the name of the award given to meritorious men in the Mughal Court in the form of a robe of honour that was once worn by the Emperor?",
+  "options": [
+   "Sarapa",
+   "Patka",
+   "Padma murassa",
+   "Khilat"
+  ],
+  "answer": 3,
+  "solution": "A khilat was a robe of honour that had been worn by the emperor, and so carried his blessing.",
+  "question_hi": "मुगल दरबार में योग्य व्यक्तियों को सम्मान-वस्त्र के रूप में दिए जाने वाले पुरस्कार का नाम क्या है, जिसे कभी सम्राट ने पहना था?",
+  "options_hi": [
+   "सरापा",
+   "पटका",
+   "पद्म मुरस्सा",
+   "खिलअत"
+  ],
+  "solution_hi": "हल: खिलअत वह सम्मान-वस्त्र था जिसे सम्राट ने पहना था, इसलिए उसमें उनका आशीर्वाद माना जाता था।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.128 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "History",
+  "topic": "Modern India",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Name the first major voluntary association representing primarily Indian landlord interests that was set up in Calcutta in 1851?",
+  "options": [
+   "British Indian Association",
+   "Landholder's Society",
+   "Madras Native Association",
+   "Bombay Association"
+  ],
+  "answer": 0,
+  "solution": "The British Indian Association (1851) was the first major landlord organisation; the Landholders' Society dates from 1837.",
+  "question_hi": "1851 में कलकत्ता में स्थापित उस प्रथम प्रमुख स्वैच्छिक संघ का नाम बताइए जो मुख्यतः भारतीय ज़मींदार हितों का प्रतिनिधित्व करता था?",
+  "options_hi": [
+   "ब्रिटिश इंडियन एसोसिएशन",
+   "लैंडहोल्डर्स सोसायटी",
+   "मद्रास नेटिव एसोसिएशन",
+   "बॉम्बे एसोसिएशन"
+  ],
+  "solution_hi": "हल: ब्रिटिश इंडियन एसोसिएशन (1851) प्रथम प्रमुख ज़मींदार संगठन था; लैंडहोल्डर्स सोसायटी 1837 की है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.133 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "History",
+  "topic": "Ancient India",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following is/are NOT historical biography/biographies? 1. Dipavamsa. 2. Harshacharita. 3. Vikramankadevacharita. 4. Prithvirajavijaya. Select the correct answer from the code given below:",
+  "options": [
+   "1 only",
+   "2 and 3 only",
+   "2, 3 and 4 only",
+   "1, 2, 3 and 4"
+  ],
+  "answer": 0,
+  "solution": "The Dipavamsa is a Pali chronicle of Sri Lanka, while the other three are biographies of kings.",
+  "question_hi": "निम्नलिखित में से कौन-सी ऐतिहासिक जीवनी/जीवनियाँ नहीं है/हैं? 1. दीपवंश। 2. हर्षचरित। 3. विक्रमांकदेवचरित। 4. पृथ्वीराजविजय। नीचे दिए गए कूट से सही उत्तर चुनिए:",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2 और 3",
+   "केवल 2, 3 और 4",
+   "1, 2, 3 और 4"
+  ],
+  "solution_hi": "हल: दीपवंश श्रीलंका का पालि वृत्तांत है, जबकि अन्य तीन राजाओं की जीवनियाँ हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.134 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "History",
+  "topic": "Travellers",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following pairs are correctly matched? Traveller - Country from: 1. Marco Polo - Italy. 2. Ibn Battuta - Morocco. 3. Nikitin - Russia. 4. Seydi Ali Reis - Turkey. Select the correct answer using the code given below:",
+  "options": [
+   "1, 2 and 3 only",
+   "2 and 3 only",
+   "1, 2, 3 and 4",
+   "1 and 4 only"
+  ],
+  "answer": 2,
+  "solution": "All four pairs are correct: Marco Polo was Italian, Ibn Battuta Moroccan, Nikitin Russian and Seydi Ali Reis Turkish.",
+  "question_hi": "निम्नलिखित युग्मों में से कौन-से सही सुमेलित हैं? यात्री - देश: 1. मार्को पोलो - इटली। 2. इब्न बतूता - मोरक्को। 3. निकितिन - रूस। 4. सेयदी अली रेईस - तुर्की। नीचे दिए गए कूट का प्रयोग करके सही उत्तर चुनिए:",
+  "options_hi": [
+   "केवल 1, 2 और 3",
+   "केवल 2 और 3",
+   "1, 2, 3 और 4",
+   "केवल 1 और 4"
+  ],
+  "solution_hi": "हल: चारों युग्म सही हैं: मार्को पोलो इतालवी, इब्न बतूता मोरक्को के, निकितिन रूसी और सेयदी अली रेईस तुर्क थे।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.135 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "History",
+  "topic": "Medieval India",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following clans are included in the Agnikula Rajputs? 1. Pratiharas. 2. Chaulukyas. 3. Paramaras. 4. Chahamanas. Select the correct answer from the code given below:",
+  "options": [
+   "1 and 3 only",
+   "1, 3 and 4 only",
+   "1, 2, 3 and 4",
+   "2 and 4 only"
+  ],
+  "answer": 2,
+  "solution": "The Agnikula tradition lists the Pratiharas, Chaulukyas (Solankis), Paramaras and Chahamanas (Chauhans).",
+  "question_hi": "निम्नलिखित वंशों में से कौन-से अग्निकुल राजपूतों में सम्मिलित हैं? 1. प्रतिहार। 2. चौलुक्य। 3. परमार। 4. चाहमान। नीचे दिए गए कूट से सही उत्तर चुनिए:",
+  "options_hi": [
+   "केवल 1 और 3",
+   "केवल 1, 3 और 4",
+   "1, 2, 3 और 4",
+   "केवल 2 और 4"
+  ],
+  "solution_hi": "हल: अग्निकुल परंपरा में प्रतिहार, चौलुक्य (सोलंकी), परमार और चाहमान (चौहान) गिने जाते हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.137 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Polity",
+  "topic": "Parliament",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following about the Parliament of India is NOT correct?",
+  "options": [
+   "The Parliament consists of the President, the Lok Sabha and the Rajya Sabha",
+   "There are no nominated members in the Lok Sabha",
+   "The Rajya Sabha cannot be dissolved",
+   "Some members of the Rajya Sabha are nominated by the President"
+  ],
+  "answer": 1,
+  "solution": "The President could nominate two Anglo-Indian members to the Lok Sabha at that time, so the statement is incorrect.",
+  "question_hi": "भारत की संसद के बारे में निम्नलिखित में से कौन-सा सही नहीं है?",
+  "options_hi": [
+   "संसद राष्ट्रपति, लोकसभा और राज्यसभा से मिलकर बनती है",
+   "लोकसभा में कोई मनोनीत सदस्य नहीं होते",
+   "राज्यसभा भंग नहीं की जा सकती",
+   "राज्यसभा के कुछ सदस्य राष्ट्रपति द्वारा मनोनीत किए जाते हैं"
+  ],
+  "solution_hi": "हल: उस समय राष्ट्रपति लोकसभा में दो आंग्ल-भारतीय सदस्य मनोनीत कर सकते थे, इसलिए कथन गलत है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.140 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "Polity",
+  "topic": "Constitution",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Which of the following provision(s) of the Constitution of India became effective from 26th November 1949? 1. Elections. 2. Citizenship. 3. Emergency provisions. 4. Appointment of the Judges. Select the correct answer using the code given below:",
+  "options": [
+   "1 only",
+   "1 and 2 only",
+   "1, 2 and 3",
+   "2 and 4"
+  ],
+  "answer": 1,
+  "solution": "Provisions on citizenship and elections, among others, took effect on 26 November 1949; the rest came into force on 26 January 1950.",
+  "question_hi": "भारत के संविधान के निम्नलिखित उपबंधों में से कौन-सा/से 26 नवंबर 1949 से प्रभावी हुआ/हुए? 1. चुनाव। 2. नागरिकता। 3. आपात उपबंध। 4. न्यायाधीशों की नियुक्ति। नीचे दिए गए कूट का प्रयोग करके सही उत्तर चुनिए:",
+  "options_hi": [
+   "केवल 1",
+   "केवल 1 और 2",
+   "1, 2 और 3",
+   "2 और 4"
+  ],
+  "solution_hi": "हल: नागरिकता और चुनाव संबंधी उपबंध, अन्य के साथ, 26 नवंबर 1949 से प्रभावी हुए; शेष 26 जनवरी 1950 से लागू हुए।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.47 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "English",
+  "topic": "Fill in the Blank",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Select the most appropriate word to fill in the blank: The car was damaged beyond repair in the ______ accident.",
+  "options": [
+   "outrageous",
+   "ghastly",
+   "nasty",
+   "heinous"
+  ],
+  "answer": 1,
+  "solution": "'Ghastly' describes a shocking, terrible accident; 'heinous' applies to wicked crimes.",
+  "question_hi": "रिक्त स्थान भरने के लिए सबसे उपयुक्त शब्द चुनिए: The car was damaged beyond repair in the ______ accident.",
+  "options_hi": [
+   "outrageous (अपमानजनक)",
+   "ghastly (भयानक)",
+   "nasty (बुरा)",
+   "heinous (जघन्य)"
+  ],
+  "solution_hi": "हल: 'ghastly' भयानक दुर्घटना का वर्णन करता है; 'heinous' दुष्ट अपराधों के लिए प्रयुक्त होता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (I) 2018 GAT Q.48 (22 Apr 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-i-gat (solved source, answers independently verified; official UPSC key not public)",
+  "subject": "English",
+  "topic": "Fill in the Blank",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Select the most appropriate word to fill in the blank: They gave a ______ dinner to celebrate the occasion, which impressed every guest.",
+  "options": [
+   "austere",
+   "public",
+   "sumptuous",
+   "summary"
+  ],
+  "answer": 2,
+  "solution": "A dinner that impresses every guest is lavish, i.e. sumptuous.",
+  "question_hi": "रिक्त स्थान भरने के लिए सबसे उपयुक्त शब्द चुनिए: They gave a ______ dinner to celebrate the occasion, which impressed every guest.",
+  "options_hi": [
+   "austere (सादा)",
+   "public (सार्वजनिक)",
+   "sumptuous (शानदार)",
+   "summary (संक्षिप्त)"
+  ],
+  "solution_hi": "हल: जो भोज प्रत्येक अतिथि को प्रभावित करे वह शानदार अर्थात sumptuous होता है।"
+ }
+]

@@ -1,0 +1,1692 @@
+[
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q4; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Sequences and Series",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If the sum of first n terms of a series is (n + 12), then what is its third term?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 0,
+  "solution": "Third term = S3 - S2 = 15 - 14 = 1.",
+  "question_hi": "यदि किसी श्रेणी के पहले n पदों का योग (n + 12) है, तो इसका तीसरा पद क्या है?",
+  "options_hi": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "solution_hi": "तीसरा पद = S3 - S2 = 15 - 14 = 1 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q7; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Inequalities",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If |x^2 - 3x + 2| > x^2 - 3x + 2, then which one of the following is correct?",
+  "options": [
+   "x <= 1 or x >= 2",
+   "1 <= x <= 2",
+   "1 < x < 2",
+   "x is any real value except 3 and 4"
+  ],
+  "answer": 2,
+  "solution": "|t| > t holds exactly when t < 0, so x^2 - 3x + 2 < 0, i.e. 1 < x < 2.",
+  "question_hi": "यदि |x^2 - 3x + 2| > x^2 - 3x + 2 है, तो निम्नलिखित में से कौन-सा सही है?",
+  "options_hi": [
+   "x <= 1 या x >= 2",
+   "1 <= x <= 2",
+   "1 < x < 2",
+   "x, 3 और 4 को छोड़कर कोई भी वास्तविक मान है"
+  ],
+  "solution_hi": "|t| > t तभी सत्य है जब t < 0 हो, अतः x^2 - 3x + 2 < 0, अर्थात 1 < x < 2 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q11; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Determinants",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the value of the determinant with rows (1!, 2!, 3!), (2!, 3!, 4!), (3!, 4!, 5!)?",
+  "options": [
+   "0",
+   "12",
+   "24",
+   "36"
+  ],
+  "answer": 2,
+  "solution": "The determinant is |1 2 6; 2 6 24; 6 24 120| = 144 - 192 + 72 = 24.",
+  "question_hi": "पंक्तियों (1!, 2!, 3!), (2!, 3!, 4!), (3!, 4!, 5!) वाले सारणिक का मान क्या है?",
+  "options_hi": [
+   "0",
+   "12",
+   "24",
+   "36"
+  ],
+  "solution_hi": "सारणिक |1 2 6; 2 6 24; 6 24 120| = 144 - 192 + 72 = 24 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q12; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Determinants",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "What are the values of x that satisfy the equation |x 0 2; 2x 2 1; 1 1 1| + |3x 0 2; x^2 2 1; 0 1 1| = 0?",
+  "options": [
+   "-2 +- sqrt(3)",
+   "-1 +- sqrt(3)",
+   "-1 +- sqrt(6)",
+   "-2 +- sqrt(6)"
+  ],
+  "answer": 3,
+  "solution": "The first determinant is 5x - 4 and the second is 2x^2 + 3x. Their sum gives x^2 + 4x - 2 = 0, so x = -2 +- sqrt(6).",
+  "question_hi": "x के वे मान क्या हैं जो समीकरण |x 0 2; 2x 2 1; 1 1 1| + |3x 0 2; x^2 2 1; 0 1 1| = 0 को संतुष्ट करते हैं?",
+  "options_hi": [
+   "-2 +- sqrt(3)",
+   "-1 +- sqrt(3)",
+   "-1 +- sqrt(6)",
+   "-2 +- sqrt(6)"
+  ],
+  "solution_hi": "पहला सारणिक 5x - 4 और दूसरा 2x^2 + 3x है। इनका योग x^2 + 4x - 2 = 0 देता है, अतः x = -2 +- sqrt(6) है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q17; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Complex Numbers",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "What is the value of [(i + sqrt(3))/2]^2019 + [(i - sqrt(3))/2]^2019?",
+  "options": [
+   "1",
+   "-1",
+   "2i",
+   "-2i"
+  ],
+  "answer": 2,
+  "solution": "The numbers are e^(i pi/6) and e^(i 5pi/6). Since 2019 = 3 mod 12, each power equals e^(i pi/2) = i. The sum is 2i.",
+  "question_hi": "[(i + sqrt(3))/2]^2019 + [(i - sqrt(3))/2]^2019 का मान क्या है?",
+  "options_hi": [
+   "1",
+   "-1",
+   "2i",
+   "-2i"
+  ],
+  "solution_hi": "ये संख्याएँ e^(i pi/6) और e^(i 5pi/6) हैं। चूँकि 2019 = 3 mod 12 है, प्रत्येक घात e^(i pi/2) = i के बराबर है। योग 2i है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q18; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Complex Numbers",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If alpha and beta are the roots of x^2 + x + 1 = 0, then what is sum from j=0 to 3 of (alpha^j + beta^j) equal to?",
+  "options": [
+   "8",
+   "6",
+   "4",
+   "2"
+  ],
+  "answer": 3,
+  "solution": "The roots are the cube roots of unity omega, omega^2. The terms for j = 0, 1, 2, 3 are 2, -1, -1, 2, with sum 2.",
+  "question_hi": "यदि alpha और beta, x^2 + x + 1 = 0 के मूल हैं, तो j=0 से 3 तक (alpha^j + beta^j) का योग किसके बराबर है?",
+  "options_hi": [
+   "8",
+   "6",
+   "4",
+   "2"
+  ],
+  "solution_hi": "मूल इकाई के घनमूल omega, omega^2 हैं। j = 0, 1, 2, 3 के पद 2, -1, -1, 2 हैं, जिनका योग 2 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q22; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Quadratic Equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the value of 2 + 1/(2 + 1/(2 + 1/(2 + ... to infinity)))?",
+  "options": [
+   "sqrt(2) - 1",
+   "sqrt(2) + 1",
+   "3",
+   "4"
+  ],
+  "answer": 1,
+  "solution": "Let the value be t; then t = 2 + 1/t, so t^2 - 2t - 1 = 0 and t = 1 + sqrt(2) (positive root).",
+  "question_hi": "2 + 1/(2 + 1/(2 + 1/(2 + ... अनंत तक))) का मान क्या है?",
+  "options_hi": [
+   "sqrt(2) - 1",
+   "sqrt(2) + 1",
+   "3",
+   "4"
+  ],
+  "solution_hi": "मान लीजिए मान t है; तब t = 2 + 1/t, अतः t^2 - 2t - 1 = 0 और t = 1 + sqrt(2) (धनात्मक मूल) है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q25; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Binomial Theorem",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If the middle term in the expansion of (x^2 + 1/x)^(2n) is 184756 x^10, then what is the value of n?",
+  "options": [
+   "10",
+   "8",
+   "5",
+   "4"
+  ],
+  "answer": 0,
+  "solution": "The middle term is C(2n, n) x^n. Matching x^10 gives n = 10, and C(20, 10) = 184756 confirms it.",
+  "question_hi": "यदि (x^2 + 1/x)^(2n) के प्रसार में मध्य पद 184756 x^10 है, तो n का मान क्या है?",
+  "options_hi": [
+   "10",
+   "8",
+   "5",
+   "4"
+  ],
+  "solution_hi": "मध्य पद C(2n, n) x^n है। x^10 से मिलान करने पर n = 10 मिलता है, और C(20, 10) = 184756 इसकी पुष्टि करता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q26; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Matrices",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If A = [[1, 2], [2, 3], [3, 4]] and B = [[1, 2], [2, 1]], then which one of the following is correct?",
+  "options": [
+   "Both AB and BA exist",
+   "Neither AB nor BA exists",
+   "AB exists but BA does not exist",
+   "AB does not exist but BA exists"
+  ],
+  "answer": 2,
+  "solution": "A is 3x2 and B is 2x2. AB is defined; BA needs B's columns to match A's rows (2 is not 3).",
+  "question_hi": "यदि A = [[1, 2], [2, 3], [3, 4]] और B = [[1, 2], [2, 1]] है, तो निम्नलिखित में से कौन-सा सही है?",
+  "options_hi": [
+   "AB और BA दोनों विद्यमान हैं",
+   "न AB विद्यमान है न BA",
+   "AB विद्यमान है परंतु BA विद्यमान नहीं है",
+   "AB विद्यमान नहीं है परंतु BA विद्यमान है"
+  ],
+  "solution_hi": "A, 3x2 है और B, 2x2 है। AB परिभाषित है; BA के लिए B के स्तंभों का A की पंक्तियों से मेल चाहिए (2, 3 के बराबर नहीं है)।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q27; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Number System",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If n! has 17 zeros, then what is the value of n?",
+  "options": [
+   "95",
+   "85",
+   "80",
+   "No such value of n exists"
+  ],
+  "answer": 3,
+  "solution": "Trailing zeros jump from 16 (at n = 70) to 18 (at n = 75). The count 17 never occurs.",
+  "question_hi": "यदि n! में 17 शून्य हैं, तो n का मान क्या है?",
+  "options_hi": [
+   "95",
+   "85",
+   "80",
+   "n का ऐसा कोई मान विद्यमान नहीं है"
+  ],
+  "solution_hi": "अंत में आने वाले शून्य 16 (n = 70 पर) से सीधे 18 (n = 75 पर) हो जाते हैं। संख्या 17 कभी नहीं आती।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q29; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Binomial Theorem",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If the constant term in the expansion of (sqrt(x) - k/x^2)^10 is 405, then what can be the values of k?",
+  "options": [
+   "+-2",
+   "+-3",
+   "+-5",
+   "+-9"
+  ],
+  "answer": 1,
+  "solution": "The general term has power (10-r)/2 - 2r, which is 0 at r = 2. Then C(10,2) k^2 = 45k^2 = 405, so k = +-3.",
+  "question_hi": "यदि (sqrt(x) - k/x^2)^10 के प्रसार में अचर पद 405 है, तो k के मान क्या हो सकते हैं?",
+  "options_hi": [
+   "+-2",
+   "+-3",
+   "+-5",
+   "+-9"
+  ],
+  "solution_hi": "व्यापक पद की घात (10-r)/2 - 2r है, जो r = 2 पर 0 होती है। तब C(10,2) k^2 = 45k^2 = 405, अतः k = +-3 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q30; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Permutations and Combinations",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "What is C(47,4) + C(51,3) + C(50,3) + C(49,3) + C(48,3) + C(47,3) equal to?",
+  "options": [
+   "C(47,4)",
+   "C(52,5)",
+   "C(52,4)",
+   "C(47,5)"
+  ],
+  "answer": 2,
+  "solution": "Repeated use of C(m,3) + C(m,4) = C(m+1,4) from m = 47 upward gives C(52,4).",
+  "question_hi": "C(47,4) + C(51,3) + C(50,3) + C(49,3) + C(48,3) + C(47,3) किसके बराबर है?",
+  "options_hi": [
+   "C(47,4)",
+   "C(52,5)",
+   "C(52,4)",
+   "C(47,5)"
+  ],
+  "solution_hi": "m = 47 से ऊपर की ओर C(m,3) + C(m,4) = C(m+1,4) का बार-बार उपयोग करने पर C(52,4) मिलता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q33; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Sequences and Series",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Let S_n be the sum of the first n terms of an AP. If S_(2n) = 3n + 14n^2, then what is the common difference?",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "9"
+  ],
+  "answer": 2,
+  "solution": "Put m = 2n: S_m = 3m/2 + 7m^2/2. For an AP, S_m = (d/2)m^2 + ..., so d/2 = 7/2 and d = 7.",
+  "question_hi": "मान लीजिए S_n किसी समान्तर श्रेणी के पहले n पदों का योग है। यदि S_(2n) = 3n + 14n^2 है, तो सार्व अंतर क्या है?",
+  "options_hi": [
+   "5",
+   "6",
+   "7",
+   "9"
+  ],
+  "solution_hi": "m = 2n रखिए: S_m = 3m/2 + 7m^2/2 है। समान्तर श्रेणी के लिए S_m = (d/2)m^2 + ... होता है, अतः d/2 = 7/2 और d = 7 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q36; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Inequalities",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If x^(log_7 x) > 7 where x > 0, then which one of the following is correct?",
+  "options": [
+   "x in (0, infinity)",
+   "x in (1/7, 7)",
+   "x in (0, 1/7) union (7, infinity)",
+   "x in (1/7, infinity)"
+  ],
+  "answer": 2,
+  "solution": "Taking log_7 gives (log_7 x)^2 > 1, so log_7 x > 1 or log_7 x < -1, i.e. x > 7 or 0 < x < 1/7.",
+  "question_hi": "यदि x^(log_7 x) > 7 है जहाँ x > 0 है, तो निम्नलिखित में से कौन-सा सही है?",
+  "options_hi": [
+   "x, (0, अनंत) में है",
+   "x, (1/7, 7) में है",
+   "x, (0, 1/7) सम्मिलन (7, अनंत) में है",
+   "x, (1/7, अनंत) में है"
+  ],
+  "solution_hi": "log_7 लेने पर (log_7 x)^2 > 1 मिलता है, अतः log_7 x > 1 या log_7 x < -1, अर्थात x > 7 या 0 < x < 1/7 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q38; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Quadratic Equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements in respect of the quadratic equation 4(x-p)(x-q) - r^2 = 0, where p, q and r are real numbers: 1. The roots are real. 2. The roots are equal if p = q and r = 0. Which of the above statements is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "solution": "The discriminant is 16[(p-q)^2 + r^2] >= 0, so roots are real. It is 0 exactly when p = q and r = 0. Both hold.",
+  "question_hi": "द्विघात समीकरण 4(x-p)(x-q) - r^2 = 0 के संबंध में निम्नलिखित कथनों पर विचार कीजिए, जहाँ p, q और r वास्तविक संख्याएँ हैं: 1. मूल वास्तविक हैं। 2. यदि p = q और r = 0 है तो मूल बराबर हैं। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1 न 2"
+  ],
+  "solution_hi": "विविक्तकर 16[(p-q)^2 + r^2] >= 0 है, अतः मूल वास्तविक हैं। यह ठीक तब 0 होता है जब p = q और r = 0 हो। दोनों सत्य हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q40; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Number System",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A binary number is represented by (cdccddcccddd)_2, where c > d. What is its decimal equivalent?",
+  "options": [
+   "1848",
+   "2048",
+   "2842",
+   "2872"
+  ],
+  "answer": 3,
+  "solution": "Since c > d in binary, c = 1 and d = 0, giving 101100111000 in base 2 = 2048 + 512 + 256 + 32 + 16 + 8 = 2872.",
+  "question_hi": "एक द्विआधारी संख्या (cdccddcccddd)_2 द्वारा दर्शाई गई है, जहाँ c > d है। इसका दशमलव समतुल्य क्या है?",
+  "options_hi": [
+   "1848",
+   "2048",
+   "2842",
+   "2872"
+  ],
+  "solution_hi": "चूँकि द्विआधारी में c > d है, c = 1 और d = 0 है, जिससे आधार 2 में 101100111000 = 2048 + 512 + 256 + 32 + 16 + 8 = 2872 मिलता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q42; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the following statements: 1. cos theta + sec theta can never be equal to 1.5. 2. tan theta + cot theta can never be less than 2. Which of the above statements is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "solution": "|cos theta + sec theta| >= 2 for every theta, so it never equals 1.5: statement 1 is true. For theta in the second quadrant tan theta + cot theta <= -2, so statement 2 is false.",
+  "question_hi": "निम्नलिखित कथनों पर विचार कीजिए: 1. cos theta + sec theta कभी 1.5 के बराबर नहीं हो सकता। 2. tan theta + cot theta कभी 2 से कम नहीं हो सकता। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1 न 2"
+  ],
+  "solution_hi": "प्रत्येक theta के लिए |cos theta + sec theta| >= 2 है, अतः यह कभी 1.5 के बराबर नहीं होता: कथन 1 सत्य है। द्वितीय चतुर्थांश में theta के लिए tan theta + cot theta <= -2 है, अतः कथन 2 असत्य है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q43; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Heights and Distances",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A ladder 9 m long reaches a point 9 m below the top of a vertical flagstaff. From the foot of the ladder, the elevation of the flagstaff is 60 degrees. What is the height of the flagstaff?",
+  "options": [
+   "9 m",
+   "10.5 m",
+   "13.5 m",
+   "15 m"
+  ],
+  "answer": 2,
+  "solution": "With height h, the ladder reaches h-9 and the base distance is sqrt(81-(h-9)^2) = h/sqrt(3). This gives 4h^2 = 54h, so h = 13.5 m.",
+  "question_hi": "9 मीटर लंबी एक सीढ़ी एक ऊर्ध्वाधर ध्वजदंड के शीर्ष से 9 मीटर नीचे के बिंदु तक पहुँचती है। सीढ़ी के पाद से ध्वजदंड का उन्नयन कोण 60 डिग्री है। ध्वजदंड की ऊँचाई क्या है?",
+  "options_hi": [
+   "9 मीटर",
+   "10.5 मीटर",
+   "13.5 मीटर",
+   "15 मीटर"
+  ],
+  "solution_hi": "ऊँचाई h मानने पर सीढ़ी h-9 तक पहुँचती है और आधार दूरी sqrt(81-(h-9)^2) = h/sqrt(3) है। इससे 4h^2 = 54h मिलता है, अतः h = 13.5 मीटर है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q48; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Vectors",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following equations for two vectors a and b: 1. (a+b) dot (a-b) = |a|^2 - |b|^2. 2. (|a+b|)(|a-b|) = |a|^2 - |b|^2. 3. |a dot b|^2 + |a cross b|^2 = |a|^2 |b|^2. Which of the above statements are correct?",
+  "options": [
+   "1, 2 and 3",
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only"
+  ],
+  "answer": 2,
+  "solution": "Statements 1 and 3 are standard identities. Statement 2 fails, e.g. for a = i, b = j the left side is 2 and the right side is 0.",
+  "question_hi": "दो सदिशों a और b के लिए निम्नलिखित समीकरणों पर विचार कीजिए: 1. (a+b) dot (a-b) = |a|^2 - |b|^2। 2. (|a+b|)(|a-b|) = |a|^2 - |b|^2। 3. |a dot b|^2 + |a cross b|^2 = |a|^2 |b|^2। उपर्युक्त कथनों में से कौन-से सही हैं?",
+  "options_hi": [
+   "1, 2 और 3",
+   "केवल 1 और 2",
+   "केवल 1 और 3",
+   "केवल 2 और 3"
+  ],
+  "solution_hi": "कथन 1 और 3 मानक सर्वसमिकाएँ हैं। कथन 2 असफल होता है, उदाहरण के लिए a = i, b = j के लिए बायाँ पक्ष 2 और दायाँ पक्ष 0 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q49; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Vectors",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements: 1. The magnitude of a cross b is same as the area of a triangle with sides a and b. 2. If a cross b = 0 where a is not 0, b is not 0, then a = lambda b. Which of the above statements is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "solution": "|a cross b| is the area of the parallelogram, not the triangle, so statement 1 is false. A zero cross product means the vectors are parallel, so statement 2 is true.",
+  "question_hi": "निम्नलिखित कथनों पर विचार कीजिए: 1. a cross b का परिमाण भुजाओं a और b वाले त्रिभुज के क्षेत्रफल के समान है। 2. यदि a cross b = 0 है जहाँ a, 0 नहीं है, b, 0 नहीं है, तो a = lambda b है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1 न 2"
+  ],
+  "solution_hi": "|a cross b| समांतर चतुर्भुज का क्षेत्रफल है, त्रिभुज का नहीं, अतः कथन 1 असत्य है। शून्य सदिश गुणनफल का अर्थ है सदिश समांतर हैं, अतः कथन 2 सत्य है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q50; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Vectors",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If a and b are unit vectors and theta is the angle between them, then what is sin^2(theta/2) equal to?",
+  "options": [
+   "|a+b|^2/4",
+   "|a-b|^2/4",
+   "|a+b|^2/2",
+   "|a-b|^2/2"
+  ],
+  "answer": 1,
+  "solution": "|a-b|^2 = 2 - 2 cos theta = 4 sin^2(theta/2), so sin^2(theta/2) = |a-b|^2/4.",
+  "question_hi": "यदि a और b इकाई सदिश हैं और theta उनके बीच का कोण है, तो sin^2(theta/2) किसके बराबर है?",
+  "options_hi": [
+   "|a+b|^2/4",
+   "|a-b|^2/4",
+   "|a+b|^2/2",
+   "|a-b|^2/2"
+  ],
+  "solution_hi": "|a-b|^2 = 2 - 2 cos theta = 4 sin^2(theta/2) है, अतः sin^2(theta/2) = |a-b|^2/4 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q54; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An equilateral triangle has one vertex at (-1, -1) and another vertex at (-sqrt(3), sqrt(3)). The third vertex may lie on",
+  "options": [
+   "(-sqrt(2), sqrt(2))",
+   "(sqrt(2), -sqrt(2))",
+   "(1, 1)",
+   "(1, -1)"
+  ],
+  "answer": 2,
+  "solution": "The given side has length 2 sqrt(2). The point (1, 1) is at distance 2 sqrt(2) from both given vertices, so it works.",
+  "question_hi": "एक समबाहु त्रिभुज का एक शीर्ष (-1, -1) पर और दूसरा शीर्ष (-sqrt(3), sqrt(3)) पर है। तीसरा शीर्ष हो सकता है",
+  "options_hi": [
+   "(-sqrt(2), sqrt(2))",
+   "(sqrt(2), -sqrt(2))",
+   "(1, 1)",
+   "(1, -1)"
+  ],
+  "solution_hi": "दी गई भुजा की लंबाई 2 sqrt(2) है। बिंदु (1, 1) दोनों दिए गए शीर्षों से 2 sqrt(2) दूरी पर है, अतः यह सही है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q55; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If the angle between the lines joining the end points of minor axis of the ellipse x^2/a^2 + y^2/b^2 = 1 with one of its foci is pi/2, then what is the eccentricity of the ellipse?",
+  "options": [
+   "1/2",
+   "1/sqrt(2)",
+   "sqrt(3)/2",
+   "1/(2 sqrt(2))"
+  ],
+  "answer": 1,
+  "solution": "The focus (ae, 0) and ends (0, +-b) give perpendicular lines when b^2 = a^2 e^2. Then 1 - e^2 = e^2, so e = 1/sqrt(2).",
+  "question_hi": "यदि दीर्घवृत्त x^2/a^2 + y^2/b^2 = 1 के लघु अक्ष के सिरों को उसकी एक नाभि से जोड़ने वाली रेखाओं के बीच का कोण pi/2 है, तो दीर्घवृत्त की उत्केंद्रता क्या है?",
+  "options_hi": [
+   "1/2",
+   "1/sqrt(2)",
+   "sqrt(3)/2",
+   "1/(2 sqrt(2))"
+  ],
+  "solution_hi": "नाभि (ae, 0) और सिरे (0, +-b) तब लंबवत रेखाएँ देते हैं जब b^2 = a^2 e^2 हो। तब 1 - e^2 = e^2, अतः e = 1/sqrt(2) है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q56; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "3D Geometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A point on a line has coordinates (p+1, p-3, sqrt(2) p) where p is any real number. What are the direction cosines of the line?",
+  "options": [
+   "1/2, 1/2, 1/sqrt(2)",
+   "1/sqrt(2), 1/2, 1/2",
+   "1/sqrt(2), 1/2, -1/2",
+   "Cannot be determined due to insufficient data"
+  ],
+  "answer": 0,
+  "solution": "The direction ratios are 1, 1, sqrt(2) with magnitude 2, so the direction cosines are 1/2, 1/2, 1/sqrt(2).",
+  "question_hi": "एक रेखा पर एक बिंदु के निर्देशांक (p+1, p-3, sqrt(2) p) हैं जहाँ p कोई वास्तविक संख्या है। रेखा की दिक् कोज्याएँ क्या हैं?",
+  "options_hi": [
+   "1/2, 1/2, 1/sqrt(2)",
+   "1/sqrt(2), 1/2, 1/2",
+   "1/sqrt(2), 1/2, -1/2",
+   "अपर्याप्त आँकड़ों के कारण निर्धारित नहीं किया जा सकता"
+  ],
+  "solution_hi": "दिक् अनुपात 1, 1, sqrt(2) हैं जिनका परिमाण 2 है, अतः दिक् कोज्याएँ 1/2, 1/2, 1/sqrt(2) हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q59; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "3D Geometry",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A straight line passes through the point (1, 1, 1), makes an angle of 60 degrees with the positive direction of z-axis, and the cosines of the angles made by it with the positive directions of the y-axis and the x-axis are in the ratio sqrt(3) : 1. What is the acute angle between the two possible positions of the line?",
+  "options": [
+   "90 degrees",
+   "60 degrees",
+   "45 degrees",
+   "30 degrees"
+  ],
+  "answer": 1,
+  "solution": "The direction cosines are +-(sqrt(3)/4, 3/4) with 1/2 for z. The two lines have cos phi = -1/2, so the acute angle is 60 degrees.",
+  "question_hi": "एक सरल रेखा बिंदु (1, 1, 1) से गुजरती है, z-अक्ष की धनात्मक दिशा से 60 डिग्री का कोण बनाती है, और y-अक्ष तथा x-अक्ष की धनात्मक दिशाओं से बनाए गए कोणों की कोज्याएँ sqrt(3) : 1 के अनुपात में हैं। रेखा की दो संभावित स्थितियों के बीच न्यून कोण क्या है?",
+  "options_hi": [
+   "90 डिग्री",
+   "60 डिग्री",
+   "45 डिग्री",
+   "30 डिग्री"
+  ],
+  "solution_hi": "दिक् कोज्याएँ z के लिए 1/2 के साथ +-(sqrt(3)/4, 3/4) हैं। दो रेखाओं के लिए cos phi = -1/2 है, अतः न्यून कोण 60 डिग्री है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q60; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "3D Geometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If the points (x, y, -3), (2, 0, -1) and (4, 2, 3) lie on a straight line, then what are the values of x and y respectively?",
+  "options": [
+   "1, -1",
+   "-1, 1",
+   "0, 2",
+   "3, 4"
+  ],
+  "answer": 0,
+  "solution": "Direction ratios of the last two points are (2, 2, 4). The first point is -1/2 of that step away, so x = 1, y = -1.",
+  "question_hi": "यदि बिंदु (x, y, -3), (2, 0, -1) और (4, 2, 3) एक सरल रेखा पर स्थित हैं, तो x और y के मान क्रमशः क्या हैं?",
+  "options_hi": [
+   "1, -1",
+   "-1, 1",
+   "0, 2",
+   "3, 4"
+  ],
+  "solution_hi": "अंतिम दो बिंदुओं के दिक् अनुपात (2, 2, 4) हैं। पहला बिंदु उस चरण के -1/2 पर है, अतः x = 1, y = -1 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q61; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "What is the minimum value of a^2/cos^2 x + b^2/sin^2 x where a > 0 and b > 0?",
+  "options": [
+   "(a+b)^2",
+   "(a-b)^2",
+   "a^2 + b^2",
+   "|a^2 + b^2|"
+  ],
+  "answer": 0,
+  "solution": "a^2 sec^2 x + b^2 cosec^2 x = a^2 + b^2 + a^2 tan^2 x + b^2 cot^2 x >= a^2 + b^2 + 2ab by AM-GM. The minimum is (a+b)^2.",
+  "question_hi": "a^2/cos^2 x + b^2/sin^2 x का न्यूनतम मान क्या है जहाँ a > 0 और b > 0 है?",
+  "options_hi": [
+   "(a+b)^2",
+   "(a-b)^2",
+   "a^2 + b^2",
+   "|a^2 + b^2|"
+  ],
+  "solution_hi": "a^2 sec^2 x + b^2 cosec^2 x = a^2 + b^2 + a^2 tan^2 x + b^2 cot^2 x >= a^2 + b^2 + 2ab है (AM-GM से)। न्यूनतम (a+b)^2 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q62; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If the angles of a triangle ABC are in AP and b : c = sqrt(3) : sqrt(2), then what is the measure of angle A?",
+  "options": [
+   "30 degrees",
+   "45 degrees",
+   "60 degrees",
+   "75 degrees"
+  ],
+  "answer": 3,
+  "solution": "Angles in AP give B = 60 degrees. Then sin C = (c/b) sin B = 1/sqrt(2), so C = 45 degrees and A = 75 degrees.",
+  "question_hi": "यदि त्रिभुज ABC के कोण समान्तर श्रेणी में हैं और b : c = sqrt(3) : sqrt(2) है, तो कोण A का माप क्या है?",
+  "options_hi": [
+   "30 डिग्री",
+   "45 डिग्री",
+   "60 डिग्री",
+   "75 डिग्री"
+  ],
+  "solution_hi": "समान्तर श्रेणी में कोणों से B = 60 डिग्री मिलता है। तब sin C = (c/b) sin B = 1/sqrt(2), अतः C = 45 डिग्री और A = 75 डिग्री है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q67; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If angle C of a triangle ABC is a right angle, then what is tan A + tan B equal to?",
+  "options": [
+   "(a^2 - b^2)/(ab)",
+   "a^2/(bc)",
+   "b^2/(ca)",
+   "c^2/(ab)"
+  ],
+  "answer": 3,
+  "solution": "tan A + tan B = a/b + b/a = (a^2 + b^2)/(ab) = c^2/(ab).",
+  "question_hi": "यदि त्रिभुज ABC का कोण C समकोण है, तो tan A + tan B किसके बराबर है?",
+  "options_hi": [
+   "(a^2 - b^2)/(ab)",
+   "a^2/(bc)",
+   "b^2/(ca)",
+   "c^2/(ab)"
+  ],
+  "solution_hi": "tan A + tan B = a/b + b/a = (a^2 + b^2)/(ab) = c^2/(ab) है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q68; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is cot(A/2) - tan(A/2) equal to?",
+  "options": [
+   "tan A",
+   "cot A",
+   "2 tan A",
+   "2 cot A"
+  ],
+  "answer": 3,
+  "solution": "cot x - tan x = cos 2x/(sin x cos x) = 2 cot 2x; with x = A/2 this is 2 cot A.",
+  "question_hi": "cot(A/2) - tan(A/2) किसके बराबर है?",
+  "options_hi": [
+   "tan A",
+   "cot A",
+   "2 tan A",
+   "2 cot A"
+  ],
+  "solution_hi": "cot x - tan x = cos 2x/(sin x cos x) = 2 cot 2x है; x = A/2 के साथ यह 2 cot A है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q69; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is cot A + cosec A equal to?",
+  "options": [
+   "tan(A/2)",
+   "cot(A/2)",
+   "2 tan(A/2)",
+   "2 cot(A/2)"
+  ],
+  "answer": 1,
+  "solution": "(cos A + 1)/sin A = 2 cos^2(A/2) / (2 sin(A/2) cos(A/2)) = cot(A/2).",
+  "question_hi": "cot A + cosec A किसके बराबर है?",
+  "options_hi": [
+   "tan(A/2)",
+   "cot(A/2)",
+   "2 tan(A/2)",
+   "2 cot(A/2)"
+  ],
+  "solution_hi": "(cos A + 1)/sin A = 2 cos^2(A/2) / (2 sin(A/2) cos(A/2)) = cot(A/2) है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q70; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "What is tan 25 degrees tan 15 degrees + tan 15 degrees tan 50 degrees + tan 25 degrees tan 50 degrees equal to?",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "4"
+  ],
+  "answer": 1,
+  "solution": "The angles sum to 90 degrees, so with x + y + z = 90 degrees the sum of pairwise tangent products equals 1.",
+  "question_hi": "tan 25 डिग्री tan 15 डिग्री + tan 15 डिग्री tan 50 डिग्री + tan 25 डिग्री tan 50 डिग्री किसके बराबर है?",
+  "options_hi": [
+   "0",
+   "1",
+   "2",
+   "4"
+  ],
+  "solution_hi": "कोणों का योग 90 डिग्री है, अतः x + y + z = 90 डिग्री के साथ युग्मवार स्पर्शज्या गुणनफलों का योग 1 के बराबर है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q72; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Calculus",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements in respect of the function f(x) = sin(1/x) for x not 0 and f(0) = 0: 1. limit x -> 0 f(x) exists. 2. f(x) is continuous at x = 0. Which of the above statements is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 3,
+  "solution": "As x -> 0, sin(1/x) oscillates between -1 and 1, so the limit does not exist and f is not continuous at 0.",
+  "question_hi": "फलन f(x) = sin(1/x) जब x, 0 नहीं है और f(0) = 0 के संबंध में निम्नलिखित कथनों पर विचार कीजिए: 1. x -> 0 पर f(x) की सीमा विद्यमान है। 2. f(x), x = 0 पर सतत है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1 न 2"
+  ],
+  "solution_hi": "जैसे x -> 0 होता है, sin(1/x) -1 और 1 के बीच दोलन करता है, अतः सीमा विद्यमान नहीं है और f, 0 पर सतत नहीं है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q73; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Calculus",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the value of limit x -> 0 of sin x degrees / tan 3x degrees?",
+  "options": [
+   "1/4",
+   "1/3",
+   "1/2",
+   "1"
+  ],
+  "answer": 1,
+  "solution": "For small angles sin x degrees is approx x degrees in radians and tan 3x degrees is approx 3x degrees, so the ratio tends to 1/3.",
+  "question_hi": "sin x डिग्री / tan 3x डिग्री की x -> 0 पर सीमा का मान क्या है?",
+  "options_hi": [
+   "1/4",
+   "1/3",
+   "1/2",
+   "1"
+  ],
+  "solution_hi": "छोटे कोणों के लिए sin x डिग्री लगभग x डिग्री (रेडियन में) और tan 3x डिग्री लगभग 3x डिग्री है, अतः अनुपात 1/3 की ओर जाता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q76; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Applications of Derivatives",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A curve y = m e^(mx) where m > 0 intersects y-axis at a point P. What is the slope of the curve at the point of intersection P?",
+  "options": [
+   "m",
+   "m^2",
+   "2m",
+   "2m^2"
+  ],
+  "answer": 1,
+  "solution": "P = (0, m) and dy/dx = m^2 e^(mx), which equals m^2 at x = 0.",
+  "question_hi": "एक वक्र y = m e^(mx) जहाँ m > 0 है, y-अक्ष को बिंदु P पर काटता है। प्रतिच्छेदन बिंदु P पर वक्र की प्रवणता क्या है?",
+  "options_hi": [
+   "m",
+   "m^2",
+   "2m",
+   "2m^2"
+  ],
+  "solution_hi": "P = (0, m) और dy/dx = m^2 e^(mx) है, जो x = 0 पर m^2 के बराबर है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q77; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Applications of Derivatives",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A curve y = m e^(mx) where m > 0 intersects y-axis at a point P. How much angle does the tangent at P make with y-axis?",
+  "options": [
+   "tan^(-1) m^2",
+   "cot^(-1)(1 + m^2)",
+   "sin^(-1)(1/sqrt(1 + m^4))",
+   "sec^(-1) sqrt(1 + m^4)"
+  ],
+  "answer": 2,
+  "solution": "The tangent has slope m^2, so it makes angle tan^(-1) m^2 with the x-axis. With the y-axis the sine of the angle is 1/sqrt(1 + m^4).",
+  "question_hi": "एक वक्र y = m e^(mx) जहाँ m > 0 है, y-अक्ष को बिंदु P पर काटता है। P पर स्पर्श रेखा y-अक्ष से कितना कोण बनाती है?",
+  "options_hi": [
+   "tan^(-1) m^2",
+   "cot^(-1)(1 + m^2)",
+   "sin^(-1)(1/sqrt(1 + m^4))",
+   "sec^(-1) sqrt(1 + m^4)"
+  ],
+  "solution_hi": "स्पर्श रेखा की प्रवणता m^2 है, अतः यह x-अक्ष से tan^(-1) m^2 कोण बनाती है। y-अक्ष के साथ कोण की ज्या 1/sqrt(1 + m^4) है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q78; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Applications of Derivatives",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A curve y = m e^(mx) where m > 0 intersects y-axis at a point P. What is the equation of tangent to the curve at P?",
+  "options": [
+   "y = mx + m",
+   "y = -mx + 2m",
+   "y = m^2 x + 2m",
+   "y = m^2 x + m"
+  ],
+  "answer": 3,
+  "solution": "The tangent passes through (0, m) with slope m^2, so it is y = m^2 x + m.",
+  "question_hi": "एक वक्र y = m e^(mx) जहाँ m > 0 है, y-अक्ष को बिंदु P पर काटता है। P पर वक्र की स्पर्श रेखा का समीकरण क्या है?",
+  "options_hi": [
+   "y = mx + m",
+   "y = -mx + 2m",
+   "y = m^2 x + 2m",
+   "y = m^2 x + m"
+  ],
+  "solution_hi": "स्पर्श रेखा प्रवणता m^2 के साथ (0, m) से गुजरती है, अतः यह y = m^2 x + m है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q79; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Functions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let f(x) = x^2, g(x) = tan x and h(x) = ln x. For x = sqrt(pi)/2, what is the value of [h o (g o f)](x)?",
+  "options": [
+   "0",
+   "1",
+   "pi/4",
+   "pi/2"
+  ],
+  "answer": 0,
+  "solution": "f(x) = pi/4, g(pi/4) = 1, and h(1) = ln 1 = 0.",
+  "question_hi": "मान लीजिए f(x) = x^2, g(x) = tan x और h(x) = ln x है। x = sqrt(pi)/2 के लिए [h o (g o f)](x) का मान क्या है?",
+  "options_hi": [
+   "0",
+   "1",
+   "pi/4",
+   "pi/2"
+  ],
+  "solution_hi": "f(x) = pi/4, g(pi/4) = 1, और h(1) = ln 1 = 0 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q81; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Integration",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "What is integral of dx/(2x^2 - 2x + 1) equal to?",
+  "options": [
+   "tan^(-1)(2x-1)/2 + c",
+   "2 tan^(-1)(2x-1) + c",
+   "tan^(-1)(2x+1)/2 + c",
+   "tan^(-1)(2x-1) + c"
+  ],
+  "answer": 3,
+  "solution": "2x^2 - 2x + 1 = 2[(x - 1/2)^2 + 1/4], so the integral is tan^(-1)(2x-1) + c.",
+  "question_hi": "dx/(2x^2 - 2x + 1) का समाकल किसके बराबर है?",
+  "options_hi": [
+   "tan^(-1)(2x-1)/2 + c",
+   "2 tan^(-1)(2x-1) + c",
+   "tan^(-1)(2x+1)/2 + c",
+   "tan^(-1)(2x-1) + c"
+  ],
+  "solution_hi": "2x^2 - 2x + 1 = 2[(x - 1/2)^2 + 1/4] है, अतः समाकल tan^(-1)(2x-1) + c है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q82; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Integration",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is integral of dx/[x(1 + ln x)^n] equal to (n is not 1)?",
+  "options": [
+   "1/[(n-1)(1 + ln x)^(n-1)] + c",
+   "(1-n)/(1 + ln x)^(1-n) + c",
+   "(n+1)/(1 + ln x)^(n+1) + c",
+   "-1/[(n-1)(1 + ln x)^(n-1)] + c"
+  ],
+  "answer": 3,
+  "solution": "Put t = 1 + ln x; the integral becomes integral t^(-n) dt = t^(1-n)/(1-n) = -1/[(n-1) t^(n-1)].",
+  "question_hi": "dx/[x(1 + ln x)^n] का समाकल किसके बराबर है (n, 1 नहीं है)?",
+  "options_hi": [
+   "1/[(n-1)(1 + ln x)^(n-1)] + c",
+   "(1-n)/(1 + ln x)^(1-n) + c",
+   "(n+1)/(1 + ln x)^(n+1) + c",
+   "-1/[(n-1)(1 + ln x)^(n-1)] + c"
+  ],
+  "solution_hi": "t = 1 + ln x रखिए; समाकल integral t^(-n) dt = t^(1-n)/(1-n) = -1/[(n-1) t^(n-1)] बन जाता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q83; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following is the differential equation that represents the family of curves y = 1/(2x^2 - c) where c is an arbitrary constant?",
+  "options": [
+   "dy/dx = 4xy^2",
+   "dy/dx = 1/y",
+   "dy/dx = x^2 y",
+   "dy/dx = -4xy^2"
+  ],
+  "answer": 3,
+  "solution": "From 1/y = 2x^2 - c, differentiate: -(dy/dx)/y^2 = 4x, so dy/dx = -4xy^2.",
+  "question_hi": "निम्नलिखित में से कौन-सा वह अवकल समीकरण है जो वक्रों के कुल y = 1/(2x^2 - c) को दर्शाता है जहाँ c एक स्वेच्छ अचर है?",
+  "options_hi": [
+   "dy/dx = 4xy^2",
+   "dy/dx = 1/y",
+   "dy/dx = x^2 y",
+   "dy/dx = -4xy^2"
+  ],
+  "solution_hi": "1/y = 2x^2 - c से अवकलन करने पर -(dy/dx)/y^2 = 4x मिलता है, अतः dy/dx = -4xy^2 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q84; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Calculus",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the equation x^y = e^(x-y). What is dy/dx at x = 1 equal to?",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "4"
+  ],
+  "answer": 0,
+  "solution": "At x = 1, y = 1. Differentiating y ln x = x - y gives (dy/dx)(1 + ln x) = 1 - y/x, which is 0 at (1, 1).",
+  "question_hi": "समीकरण x^y = e^(x-y) पर विचार कीजिए। x = 1 पर dy/dx किसके बराबर है?",
+  "options_hi": [
+   "0",
+   "1",
+   "2",
+   "4"
+  ],
+  "solution_hi": "x = 1 पर y = 1 है। y ln x = x - y का अवकलन करने पर (dy/dx)(1 + ln x) = 1 - y/x मिलता है, जो (1, 1) पर 0 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q85; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Calculus",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the equation x^y = e^(x-y). What is d^2y/dx^2 at x = 1 equal to?",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "4"
+  ],
+  "answer": 1,
+  "solution": "Differentiate (dy/dx)(1 + ln x) = 1 - y/x again. At (1, 1) with dy/dx = 0 this gives d^2y/dx^2 = 1.",
+  "question_hi": "समीकरण x^y = e^(x-y) पर विचार कीजिए। x = 1 पर d^2y/dx^2 किसके बराबर है?",
+  "options_hi": [
+   "0",
+   "1",
+   "2",
+   "4"
+  ],
+  "solution_hi": "(dy/dx)(1 + ln x) = 1 - y/x का पुनः अवकलन कीजिए। dy/dx = 0 के साथ (1, 1) पर इससे d^2y/dx^2 = 1 मिलता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q87; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Calculus",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the function f(x) = g(x) + h(x) where g(x) = sin(x/4) and h(x) = cos(4x/5). What is the period of the function h(x)?",
+  "options": [
+   "pi",
+   "4pi/5",
+   "5pi/2",
+   "3pi/2"
+  ],
+  "answer": 2,
+  "solution": "The period of cos(4x/5) is 2pi/(4/5) = 5pi/2.",
+  "question_hi": "फलन f(x) = g(x) + h(x) पर विचार कीजिए जहाँ g(x) = sin(x/4) और h(x) = cos(4x/5) है। फलन h(x) का आवर्तकाल क्या है?",
+  "options_hi": [
+   "pi",
+   "4pi/5",
+   "5pi/2",
+   "3pi/2"
+  ],
+  "solution_hi": "cos(4x/5) का आवर्तकाल 2pi/(4/5) = 5pi/2 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q88; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Calculus",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the function f(x) = g(x) + h(x) where g(x) = sin(x/4) and h(x) = cos(4x/5). What is the period of the function f(x)?",
+  "options": [
+   "10pi",
+   "20pi",
+   "40pi",
+   "80pi"
+  ],
+  "answer": 2,
+  "solution": "The period is the least common multiple of 8pi and 5pi/2: 40pi = 5 x 8pi = 16 x 5pi/2, and no smaller common multiple exists.",
+  "question_hi": "फलन f(x) = g(x) + h(x) पर विचार कीजिए जहाँ g(x) = sin(x/4) और h(x) = cos(4x/5) है। फलन f(x) का आवर्तकाल क्या है?",
+  "options_hi": [
+   "10pi",
+   "20pi",
+   "40pi",
+   "80pi"
+  ],
+  "solution_hi": "आवर्तकाल 8pi और 5pi/2 का लघुत्तम समापवर्त्य है: 40pi = 5 x 8pi = 16 x 5pi/2, और कोई छोटा उभयनिष्ठ गुणज विद्यमान नहीं है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q89; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Applications of Derivatives",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the function f(x) = 3x^4 - 20x^3 - 12x^2 + 288x + 1. In which one of the following intervals is the function increasing?",
+  "options": [
+   "(-2, 3)",
+   "(3, 4)",
+   "(-3, -2)",
+   "(-4, -3)"
+  ],
+  "answer": 0,
+  "solution": "f'(x) = 12(x+2)(x-3)(x-4), which is positive on (-2, 3) and for x > 4. So the function increases on (-2, 3).",
+  "question_hi": "फलन f(x) = 3x^4 - 20x^3 - 12x^2 + 288x + 1 पर विचार कीजिए। निम्नलिखित अंतरालों में से किसमें फलन वर्धमान है?",
+  "options_hi": [
+   "(-2, 3)",
+   "(3, 4)",
+   "(-3, -2)",
+   "(-4, -3)"
+  ],
+  "solution_hi": "f'(x) = 12(x+2)(x-3)(x-4) है, जो (-2, 3) पर और x > 4 के लिए धनात्मक है। अतः फलन (-2, 3) पर वर्धमान है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q90; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Applications of Derivatives",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the function f(x) = 3x^4 - 20x^3 - 12x^2 + 288x + 1. In which one of the following intervals is the function decreasing?",
+  "options": [
+   "(-2, 3)",
+   "(3, 4)",
+   "(4, 6)",
+   "(6, 9)"
+  ],
+  "answer": 1,
+  "solution": "f'(x) = 12(x+2)(x-3)(x-4) is negative for x < -2 and on (3, 4). Among the options only (3, 4) qualifies.",
+  "question_hi": "फलन f(x) = 3x^4 - 20x^3 - 12x^2 + 288x + 1 पर विचार कीजिए। निम्नलिखित अंतरालों में से किसमें फलन ह्रासमान है?",
+  "options_hi": [
+   "(-2, 3)",
+   "(3, 4)",
+   "(4, 6)",
+   "(6, 9)"
+  ],
+  "solution_hi": "f'(x) = 12(x+2)(x-3)(x-4), x < -2 के लिए और (3, 4) पर ऋणात्मक है। विकल्पों में केवल (3, 4) योग्य है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q94; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Integration",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the integrals I1 = integral 0 to pi of x dx/(1 + sin x) and I2 = integral 0 to pi of (pi - x) dx/[1 - sin(pi + x)]. What is the value of I1?",
+  "options": [
+   "0",
+   "pi/2",
+   "pi",
+   "2pi"
+  ],
+  "answer": 2,
+  "solution": "Using x -> pi - x, I1 = (pi/2) integral 0 to pi dx/(1 + sin x) = (pi/2) x 2 = pi.",
+  "question_hi": "समाकलों I1 = 0 से pi तक x dx/(1 + sin x) का समाकल और I2 = 0 से pi तक (pi - x) dx/[1 - sin(pi + x)] का समाकल पर विचार कीजिए। I1 का मान क्या है?",
+  "options_hi": [
+   "0",
+   "pi/2",
+   "pi",
+   "2pi"
+  ],
+  "solution_hi": "x -> pi - x का उपयोग करने पर I1 = (pi/2) x 0 से pi तक dx/(1 + sin x) का समाकल = (pi/2) x 2 = pi है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q95; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Integration",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the integrals I1 = integral 0 to pi of x dx/(1 + sin x) and I2 = integral 0 to pi of (pi - x) dx/[1 - sin(pi + x)]. What is the value of I1 + I2?",
+  "options": [
+   "2pi",
+   "pi",
+   "pi/2",
+   "0"
+  ],
+  "answer": 0,
+  "solution": "Since sin(pi + x) = -sin x, I2 = integral 0 to pi (pi - x)/(1 + sin x) dx = I1 = pi. So I1 + I2 = 2pi.",
+  "question_hi": "समाकलों I1 = 0 से pi तक x dx/(1 + sin x) का समाकल और I2 = 0 से pi तक (pi - x) dx/[1 - sin(pi + x)] का समाकल पर विचार कीजिए। I1 + I2 का मान क्या है?",
+  "options_hi": [
+   "2pi",
+   "pi",
+   "pi/2",
+   "0"
+  ],
+  "solution_hi": "चूँकि sin(pi + x) = -sin x है, I2 = 0 से pi तक (pi - x)/(1 + sin x) dx का समाकल = I1 = pi है। अतः I1 + I2 = 2pi है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q96; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The differential equation which represents the family of curves given by tan y = c(1 - e^x) is",
+  "options": [
+   "e^x tan y dx + (1 - e^x) dy = 0",
+   "e^x tan y dx + (1 - e^x) sec^2 y dy = 0",
+   "e^x (1 - e^x) dx + tan y dy = 0",
+   "e^x tan y dy + (1 - e^x) dx = 0"
+  ],
+  "answer": 1,
+  "solution": "From c = tan y/(1 - e^x), differentiating tan y = c(1 - e^x) gives sec^2 y dy = -c e^x dx, hence e^x tan y dx + (1 - e^x) sec^2 y dy = 0.",
+  "question_hi": "वह अवकल समीकरण जो tan y = c(1 - e^x) द्वारा दिए गए वक्रों के कुल को दर्शाता है, है",
+  "options_hi": [
+   "e^x tan y dx + (1 - e^x) dy = 0",
+   "e^x tan y dx + (1 - e^x) sec^2 y dy = 0",
+   "e^x (1 - e^x) dx + tan y dy = 0",
+   "e^x tan y dy + (1 - e^x) dx = 0"
+  ],
+  "solution_hi": "c = tan y/(1 - e^x) से, tan y = c(1 - e^x) का अवकलन करने पर sec^2 y dy = -c e^x dx मिलता है, अतः e^x tan y dx + (1 - e^x) sec^2 y dy = 0 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q97; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Differentiation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the derivative of 2^((sin x)^2) with respect to sin x?",
+  "options": [
+   "sin x x 2^((sin x)^2) ln 4",
+   "2 sin x x 2^((sin x)^2) ln 4",
+   "ln(sin x) x 2^((sin x)^2)",
+   "2 sin x cos x x 2^((sin x)^2)"
+  ],
+  "answer": 0,
+  "solution": "With u = sin x, d/du 2^(u^2) = 2u x 2^(u^2) ln 2 = u x 2^(u^2) ln 4.",
+  "question_hi": "sin x के सापेक्ष 2^((sin x)^2) का अवकलज क्या है?",
+  "options_hi": [
+   "sin x x 2^((sin x)^2) ln 4",
+   "2 sin x x 2^((sin x)^2) ln 4",
+   "ln(sin x) x 2^((sin x)^2)",
+   "2 sin x cos x x 2^((sin x)^2)"
+  ],
+  "solution_hi": "u = sin x के साथ d/du 2^(u^2) = 2u x 2^(u^2) ln 2 = u x 2^(u^2) ln 4 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q98; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Continuity",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For what value of k is the function f(x) = 2x + 1/4 for x < 0, k for x = 0, (x + 1/2)^2 for x > 0 continuous?",
+  "options": [
+   "1/4",
+   "1/2",
+   "1",
+   "2"
+  ],
+  "answer": 0,
+  "solution": "Both one-sided limits at 0 equal 1/4, so continuity needs k = 1/4.",
+  "question_hi": "k के किस मान के लिए फलन f(x) = 2x + 1/4 जब x < 0, k जब x = 0, (x + 1/2)^2 जब x > 0 सतत है?",
+  "options_hi": [
+   "1/4",
+   "1/2",
+   "1",
+   "2"
+  ],
+  "solution_hi": "0 पर दोनों एकपक्षीय सीमाएँ 1/4 के बराबर हैं, अतः सततता के लिए k = 1/4 चाहिए।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q99; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Area under Curves",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the area of the region enclosed between the curve y^2 = 2x and the straight line y = x?",
+  "options": [
+   "2/3 square units",
+   "4/3 square units",
+   "1/3 square units",
+   "1 square unit"
+  ],
+  "answer": 0,
+  "solution": "The curves meet at x = 0 and x = 2. Area = integral 0 to 2 (sqrt(2x) - x) dx = 8/3 - 2 = 2/3.",
+  "question_hi": "वक्र y^2 = 2x और सरल रेखा y = x के बीच परिबद्ध क्षेत्र का क्षेत्रफल क्या है?",
+  "options_hi": [
+   "2/3 वर्ग इकाई",
+   "4/3 वर्ग इकाई",
+   "1/3 वर्ग इकाई",
+   "1 वर्ग इकाई"
+  ],
+  "solution_hi": "वक्र x = 0 और x = 2 पर मिलते हैं। क्षेत्रफल = 0 से 2 तक (sqrt(2x) - x) dx का समाकल = 8/3 - 2 = 2/3 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q100; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Applications of Derivatives",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If f(x) = x^3/3 - 5x^2/2 + 6x + 7 increases in the interval T and decreases in interval S, then which one of the following is correct?",
+  "options": [
+   "T = (-infinity, 2) union (3, infinity) and S = (2, 3)",
+   "T = empty set and S = (-infinity, infinity)",
+   "T = (-infinity, infinity) and S = empty set",
+   "T = (2, 3) and S = (-infinity, 2) union (3, infinity)"
+  ],
+  "answer": 0,
+  "solution": "f'(x) = x^2 - 5x + 6 = (x-2)(x-3), positive for x < 2 or x > 3 and negative on (2, 3).",
+  "question_hi": "यदि f(x) = x^3/3 - 5x^2/2 + 6x + 7 अंतराल T में वर्धमान है और अंतराल S में ह्रासमान है, तो निम्नलिखित में से कौन-सा सही है?",
+  "options_hi": [
+   "T = (-अनंत, 2) सम्मिलन (3, अनंत) और S = (2, 3)",
+   "T = रिक्त समुच्चय और S = (-अनंत, अनंत)",
+   "T = (-अनंत, अनंत) और S = रिक्त समुच्चय",
+   "T = (2, 3) और S = (-अनंत, 2) सम्मिलन (3, अनंत)"
+  ],
+  "solution_hi": "f'(x) = x^2 - 5x + 6 = (x-2)(x-3) है, जो x < 2 या x > 3 के लिए धनात्मक और (2, 3) पर ऋणात्मक है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q102; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A bag contains 20 books out of which 5 are defective. If 3 of the books are selected at random and removed from the bag in succession without replacement, then what is the probability that all three books are defective?",
+  "options": [
+   "0.009",
+   "0.016",
+   "0.026",
+   "0.047"
+  ],
+  "answer": 0,
+  "solution": "The probability is (5/20)(4/19)(3/18) = 1/114 = approx 0.009.",
+  "question_hi": "एक थैले में 20 पुस्तकें हैं जिनमें से 5 त्रुटिपूर्ण हैं। यदि 3 पुस्तकों को यादृच्छिक रूप से चुनकर बिना प्रतिस्थापन के क्रम से थैले से निकाला जाए, तो तीनों पुस्तकों के त्रुटिपूर्ण होने की प्रायिकता क्या है?",
+  "options_hi": [
+   "0.009",
+   "0.016",
+   "0.026",
+   "0.047"
+  ],
+  "solution_hi": "प्रायिकता (5/20)(4/19)(3/18) = 1/114 = लगभग 0.009 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q104; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Arithmetic mean of 10 observations is 60 and sum of squares of deviations from 50 is 5000. What is the standard deviation of the observations?",
+  "options": [
+   "20",
+   "21",
+   "22.36",
+   "24.70"
+  ],
+  "answer": 0,
+  "solution": "Sum (x-50)^2 = sum (x-60)^2 + 10 x 10^2, so sum (x-60)^2 = 4000. Variance = 400 and the standard deviation is 20.",
+  "question_hi": "10 प्रेक्षणों का समान्तर माध्य 60 है और 50 से विचलनों के वर्गों का योग 5000 है। प्रेक्षणों का मानक विचलन क्या है?",
+  "options_hi": [
+   "20",
+   "21",
+   "22.36",
+   "24.70"
+  ],
+  "solution_hi": "(x-50)^2 का योग = (x-60)^2 का योग + 10 x 10^2 है, अतः (x-60)^2 का योग = 4000 है। प्रसरण = 400 और मानक विचलन 20 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q106; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "For the variables x and y, the two regression lines are 6x + y = 30 and 3x + 2y = 25. What are the values of x-bar, y-bar and r respectively?",
+  "options": [
+   "20/3, 35/9, -0.5",
+   "20/3, 35/9, 0.5",
+   "35/9, 20/3, -0.5",
+   "35/9, 20/3, 0.5"
+  ],
+  "answer": 2,
+  "solution": "The lines meet at (35/9, 20/3). Taking b_xy = -1/6 and b_yx = -3/2 gives r^2 = 1/4, and both coefficients are negative, so r = -0.5.",
+  "question_hi": "चरों x और y के लिए दो समाश्रयण रेखाएँ 6x + y = 30 और 3x + 2y = 25 हैं। x-bar, y-bar और r के मान क्रमशः क्या हैं?",
+  "options_hi": [
+   "20/3, 35/9, -0.5",
+   "20/3, 35/9, 0.5",
+   "35/9, 20/3, -0.5",
+   "35/9, 20/3, 0.5"
+  ],
+  "solution_hi": "रेखाएँ (35/9, 20/3) पर मिलती हैं। b_xy = -1/6 और b_yx = -3/2 लेने पर r^2 = 1/4 मिलता है, और दोनों गुणांक ऋणात्मक हैं, अतः r = -0.5 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q107; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The class marks in a frequency table are given to be 5, 10, 15, 20, 25, 30, 35, 40, 45, 50. The class limits of the first five classes are",
+  "options": [
+   "3-7, 7-13, 13-17, 17-23, 23-27",
+   "2.5-7.5, 7.5-12.5, 12.5-17.5, 17.5-22.5, 22.5-27.5",
+   "1.5-8.5, 8.5-11.5, 11.5-18.5, 18.5-21.5, 21.5-28.5",
+   "2-8, 8-12, 12-18, 18-22, 22-28"
+  ],
+  "answer": 1,
+  "solution": "The class width is 5, so each class extends 2.5 either side of its mark: 2.5-7.5, 7.5-12.5, ..., 22.5-27.5.",
+  "question_hi": "एक बारंबारता सारणी में वर्ग चिह्न 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 दिए गए हैं। पहले पाँच वर्गों की वर्ग सीमाएँ हैं",
+  "options_hi": [
+   "3-7, 7-13, 13-17, 17-23, 23-27",
+   "2.5-7.5, 7.5-12.5, 12.5-17.5, 17.5-22.5, 22.5-27.5",
+   "1.5-8.5, 8.5-11.5, 11.5-18.5, 18.5-21.5, 21.5-28.5",
+   "2-8, 8-12, 12-18, 18-22, 22-28"
+  ],
+  "solution_hi": "वर्ग चौड़ाई 5 है, अतः प्रत्येक वर्ग अपने चिह्न के दोनों ओर 2.5 तक फैला है: 2.5-7.5, 7.5-12.5, ..., 22.5-27.5 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q108; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The mean of 5 observations is 4.4 and variance is 8.24. If three of the five observations are 1, 2 and 6, then what are the other two observations?",
+  "options": [
+   "9, 16",
+   "9, 4",
+   "81, 16",
+   "81, 4"
+  ],
+  "answer": 1,
+  "solution": "The other two satisfy x + y = 22 - 9 = 13 and x^2 + y^2 = 5(8.24 + 4.4^2) - 41 = 97, so xy = 36. They are 9 and 4.",
+  "question_hi": "5 प्रेक्षणों का माध्य 4.4 है और प्रसरण 8.24 है। यदि पाँच प्रेक्षणों में से तीन 1, 2 और 6 हैं, तो अन्य दो प्रेक्षण क्या हैं?",
+  "options_hi": [
+   "9, 16",
+   "9, 4",
+   "81, 16",
+   "81, 4"
+  ],
+  "solution_hi": "अन्य दो x + y = 22 - 9 = 13 और x^2 + y^2 = 5(8.24 + 4.4^2) - 41 = 97 को संतुष्ट करते हैं, अतः xy = 36 है। वे 9 और 4 हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q110; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the discrete frequency distribution: x = 1, 2, 3, 4, 5, 6, 7, 8 with frequencies f = 3, 15, 45, 57, 50, 36, 25, 9 respectively. What is the value of median of the distribution?",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "answer": 0,
+  "solution": "The total frequency is 240, so the median lies at the 120th value. Cumulative frequency reaches 120 exactly at x = 4, so the median is 4.",
+  "question_hi": "असतत बारंबारता बंटन पर विचार कीजिए: x = 1, 2, 3, 4, 5, 6, 7, 8 जिनकी बारंबारताएँ क्रमशः f = 3, 15, 45, 57, 50, 36, 25, 9 हैं। बंटन की माध्यिका का मान क्या है?",
+  "options_hi": [
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "solution_hi": "कुल बारंबारता 240 है, अतः माध्यिका 120वें मान पर है। संचयी बारंबारता x = 4 पर ठीक 120 तक पहुँचती है, अतः माध्यिका 4 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q112; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If 5 of a Company's 10 delivery trucks do not meet emission standards and 3 of them are chosen for inspection, then what is the probability that none of the trucks chosen will meet emission standards?",
+  "options": [
+   "1/8",
+   "3/8",
+   "1/12",
+   "1/4"
+  ],
+  "answer": 2,
+  "solution": "All three chosen must come from the 5 non-compliant trucks: C(5,3)/C(10,3) = 10/120 = 1/12.",
+  "question_hi": "यदि किसी कंपनी के 10 वितरण ट्रकों में से 5 उत्सर्जन मानकों को पूरा नहीं करते और उनमें से 3 को निरीक्षण के लिए चुना जाता है, तो चुने गए ट्रकों में से किसी के भी उत्सर्जन मानकों को पूरा न करने की प्रायिकता क्या है?",
+  "options_hi": [
+   "1/8",
+   "3/8",
+   "1/12",
+   "1/4"
+  ],
+  "solution_hi": "चुने गए तीनों ट्रक 5 गैर-अनुपालक ट्रकों में से आने चाहिए: C(5,3)/C(10,3) = 10/120 = 1/12 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q113; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "There are 3 coins in a box. One is a two-headed coin; another is a fair coin; and third is a biased coin that comes up heads 75% of time. When one of the three coins is selected at random and flipped, it shows heads. What is the probability that it was the two-headed coin?",
+  "options": [
+   "2/9",
+   "1/3",
+   "4/9",
+   "5/9"
+  ],
+  "answer": 2,
+  "solution": "By Bayes rule: 1/(1 + 0.5 + 0.75) = 1/2.25 = 4/9.",
+  "question_hi": "एक डिब्बे में 3 सिक्के हैं। एक दो-चित वाला सिक्का है; दूसरा निष्पक्ष सिक्का है; और तीसरा अभिनत सिक्का है जो 75% समय चित आता है। जब तीनों सिक्कों में से एक को यादृच्छिक रूप से चुनकर उछाला जाता है, तो वह चित दिखाता है। इसके दो-चित वाला सिक्का होने की प्रायिकता क्या है?",
+  "options_hi": [
+   "2/9",
+   "1/3",
+   "4/9",
+   "5/9"
+  ],
+  "solution_hi": "बेज़ नियम से: 1/(1 + 0.5 + 0.75) = 1/2.25 = 4/9 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q114; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the following statements: 1. If A and B are mutually exclusive events, then it is possible that P(A) = P(B) = 0.6. 2. If A and B are any two events such that P(A|B) = 1, then P(not B | not A) = 1. Which of the above statements is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "solution": "Mutually exclusive events need P(A) + P(B) <= 1, but 0.6 + 0.6 > 1, so statement 1 is false. P(A|B) = 1 means B is a subset of A, so not A is a subset of not B and statement 2 is true.",
+  "question_hi": "निम्नलिखित कथनों पर विचार कीजिए: 1. यदि A और B परस्पर अपवर्जी घटनाएँ हैं, तो यह संभव है कि P(A) = P(B) = 0.6 हो। 2. यदि A और B कोई दो घटनाएँ हैं जिनके लिए P(A|B) = 1 है, तो P(not B | not A) = 1 है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1 न 2"
+  ],
+  "solution_hi": "परस्पर अपवर्जी घटनाओं के लिए P(A) + P(B) <= 1 चाहिए, परंतु 0.6 + 0.6 > 1 है, अतः कथन 1 असत्य है। P(A|B) = 1 का अर्थ है B, A का उपसमुच्चय है, अतः not A, not B का उपसमुच्चय है और कथन 2 सत्य है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q117; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If the range of a set of observations on a variable X is known to be 25 and if Y = 40 + 3X, then what is the range of the set of corresponding observations on Y?",
+  "options": [
+   "25",
+   "40",
+   "75",
+   "115"
+  ],
+  "answer": 2,
+  "solution": "Range scales by |3| and the shift of 40 does not matter: 3 x 25 = 75.",
+  "question_hi": "यदि एक चर X पर प्रेक्षणों के समुच्चय का परास 25 ज्ञात है और यदि Y = 40 + 3X है, तो Y पर संगत प्रेक्षणों के समुच्चय का परास क्या है?",
+  "options_hi": [
+   "25",
+   "40",
+   "75",
+   "115"
+  ],
+  "solution_hi": "परास |3| से गुणा होता है और 40 का स्थानांतरण महत्व नहीं रखता: 3 x 25 = 75 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA II 2019 Mathematics Q118; https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If V is the variance and M is the mean of first 15 natural numbers, then what is V + M^2 equal to?",
+  "options": [
+   "124/3",
+   "148/3",
+   "248/3",
+   "124/9"
+  ],
+  "answer": 2,
+  "solution": "M = 8 and V = (15^2 - 1)/12 = 56/3. Then V + M^2 = 56/3 + 64 = 248/3.",
+  "question_hi": "यदि V प्रसरण है और M पहली 15 प्राकृतिक संख्याओं का माध्य है, तो V + M^2 किसके बराबर है?",
+  "options_hi": [
+   "124/3",
+   "148/3",
+   "248/3",
+   "124/9"
+  ],
+  "solution_hi": "M = 8 और V = (15^2 - 1)/12 = 56/3 है। तब V + M^2 = 56/3 + 64 = 248/3 है।"
+ }
+]

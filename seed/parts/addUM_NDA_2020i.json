@@ -1,0 +1,1250 @@
+[
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q1; https://www.wishwas.in/nda/papers/2020-maths",
+  "subject": "Mathematics",
+  "topic": "Matrices",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If matrix A = [[1-i, i], [-i, 1-i]] where i = sqrt(-1), then which one of the following is correct?",
+  "options": [
+   "A is hermitian",
+   "A is skew-hermitian",
+   "(A-bar)^T + A is hermitian",
+   "(A-bar)^T + A is skew-hermitian"
+  ],
+  "answer": 2,
+  "solution": "(A-bar)^T = [[1+i, i], [-i, 1+i]], so (A-bar)^T + A = [[2, 2i], [-2i, 2]], which equals its own conjugate transpose; hence it is hermitian.",
+  "question_hi": "यदि आव्यूह A = [[1-i, i], [-i, 1-i]] है, जहाँ i = sqrt(-1) है, तो निम्नलिखित में से कौन-सा सही है?",
+  "options_hi": [
+   "A हर्मिशियन है",
+   "A विषम-हर्मिशियन है",
+   "(A-bar)^T + A हर्मिशियन है",
+   "(A-bar)^T + A विषम-हर्मिशियन है"
+  ],
+  "solution_hi": "(A-bar)^T = [[1+i, i], [-i, 1+i]] है, इसलिए (A-bar)^T + A = [[2, 2i], [-2i, 2]] है, जो अपने संयुग्मी परिवर्त के बराबर है; अतः यह हर्मिशियन है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q2; https://www.wishwas.in/nda/papers/2020-maths",
+  "subject": "Mathematics",
+  "topic": "Binomial Theorem",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The term independent of x in the binomial expansion of (2/x^2 - sqrt(x))^10 is equal to",
+  "options": [
+   "180",
+   "120",
+   "90",
+   "72"
+  ],
+  "answer": 0,
+  "solution": "General term C(10,r)(2/x^2)^(10-r)(-sqrt(x))^r has x-power -20+2r+r/2; this is 0 for r=8, giving C(10,8) x 2^2 = 45 x 4 = 180.",
+  "question_hi": "(2/x^2 - sqrt(x))^10 के द्विपद प्रसार में x से स्वतंत्र पद बराबर है",
+  "options_hi": [
+   "180",
+   "120",
+   "90",
+   "72"
+  ],
+  "solution_hi": "सामान्य पद C(10,r)(2/x^2)^(10-r)(-sqrt(x))^r में x की घात -20+2r+r/2 है; r=8 पर यह 0 होती है, जिससे C(10,8) x 2^2 = 45 x 4 = 180 मिलता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q3; https://www.wishwas.in/nda/papers/2020-maths",
+  "subject": "Mathematics",
+  "topic": "Binomial Theorem",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If (1 + 2x - x^2)^6 = a0 + a1x + a2x^2 + ... + a12x^12, then what is a0 - a1 + a2 - a3 + a4 - ... + a12 equal to?",
+  "options": [
+   "32",
+   "64",
+   "2048",
+   "4096"
+  ],
+  "answer": 1,
+  "solution": "Put x = -1: LHS = (1-2-1)^6 = (-2)^6 = 64, and RHS becomes the required alternating sum.",
+  "question_hi": "यदि (1 + 2x - x^2)^6 = a0 + a1x + a2x^2 + ... + a12x^12 है, तो a0 - a1 + a2 - a3 + a4 - ... + a12 किसके बराबर है?",
+  "options_hi": [
+   "32",
+   "64",
+   "2048",
+   "4096"
+  ],
+  "solution_hi": "x = -1 रखने पर बायाँ पक्ष = (1-2-1)^6 = (-2)^6 = 64 होता है और दायाँ पक्ष अभीष्ट एकांतर योग बन जाता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q5; https://www.wishwas.in/nda/papers/2020-maths",
+  "subject": "Mathematics",
+  "topic": "Determinants",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For how many values of k is the matrix [[0, k, 4], [-k, 0, -5], [-k, k, -1]] singular?",
+  "options": [
+   "Only one",
+   "Only two",
+   "Only four",
+   "Infinite"
+  ],
+  "answer": 3,
+  "solution": "Expanding the determinant gives 4k^2 - 4k^2 = 0 for every k, so the matrix is singular for infinitely many values of k.",
+  "question_hi": "k के कितने मानों के लिए आव्यूह [[0, k, 4], [-k, 0, -5], [-k, k, -1]] व्युत्क्रमणीय नहीं (सिंगुलर) है?",
+  "options_hi": [
+   "केवल एक",
+   "केवल दो",
+   "केवल चार",
+   "अनंत"
+  ],
+  "solution_hi": "सारणिक का प्रसार करने पर प्रत्येक k के लिए 4k^2 - 4k^2 = 0 मिलता है, इसलिए आव्यूह k के अनंत मानों के लिए सिंगुलर है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q6; https://www.wishwas.in/nda/papers/2020-maths",
+  "subject": "Mathematics",
+  "topic": "Binary Numbers",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The number (1101101 + 1011011) in base 2 can be written in the decimal system as",
+  "options": [
+   "(198) base 10",
+   "(199) base 10",
+   "(200) base 10",
+   "(201) base 10"
+  ],
+  "answer": 2,
+  "solution": "1101101 base 2 = 64+32+8+4+1 = 109 and 1011011 base 2 = 64+16+8+2+1 = 91; sum = 200.",
+  "question_hi": "आधार 2 में संख्या (1101101 + 1011011) को दशमलव पद्धति में लिखा जा सकता है",
+  "options_hi": [
+   "(198) आधार 10",
+   "(199) आधार 10",
+   "(200) आधार 10",
+   "(201) आधार 10"
+  ],
+  "solution_hi": "आधार 2 में 1101101 = 64+32+8+4+1 = 109 और 1011011 = 64+16+8+2+1 = 91 है; योग = 200 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q7; https://www.wishwas.in/nda/papers/2020-maths",
+  "subject": "Mathematics",
+  "topic": "Logarithms",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the value of (1/10)log_5(1024) - log_5(10) + (1/5)log_5(3125)?",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": 0,
+  "solution": "1024=2^10 and 3125=5^5, so expression = log_5(2) - (log_5(2)+1) + 1 = 0.",
+  "question_hi": "(1/10)log_5(1024) - log_5(10) + (1/5)log_5(3125) का मान क्या है?",
+  "options_hi": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "solution_hi": "1024=2^10 और 3125=5^5 है, इसलिए व्यंजक = log_5(2) - (log_5(2)+1) + 1 = 0 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q8; https://www.wishwas.in/nda/papers/2020-maths",
+  "subject": "Mathematics",
+  "topic": "Logarithms",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If x = log_c(ab), y = log_a(bc), z = log_b(ca), then which of the following is correct?",
+  "options": [
+   "xyz = 1",
+   "x + y + z = 1",
+   "(1+x)^-1 + (1+y)^-1 + (1+z)^-1 = 1",
+   "(1+x)^-2 + (1+y)^-2 + (1+z)^-2 = 1"
+  ],
+  "answer": 2,
+  "solution": "1+x = log_c(abc), so (1+x)^-1 = log_(abc)(c); similarly the others are log_(abc)(a) and log_(abc)(b), whose sum is log_(abc)(abc)=1.",
+  "question_hi": "यदि x = log_c(ab), y = log_a(bc), z = log_b(ca) है, तो निम्नलिखित में से कौन-सा सही है?",
+  "options_hi": [
+   "xyz = 1",
+   "x + y + z = 1",
+   "(1+x)^-1 + (1+y)^-1 + (1+z)^-1 = 1",
+   "(1+x)^-2 + (1+y)^-2 + (1+z)^-2 = 1"
+  ],
+  "solution_hi": "1+x = log_c(abc) है, इसलिए (1+x)^-1 = log_(abc)(c) है; इसी प्रकार अन्य पद log_(abc)(a) और log_(abc)(b) हैं, जिनका योग log_(abc)(abc)=1 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q9; https://www.wishwas.in/nda/papers/2020-maths",
+  "subject": "Mathematics",
+  "topic": "Matrices",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let A = [[x+y, y], [2x, x-y]], B = [2, -1] (column) and C = [3, 2] (column). If AB = C, then what is the value of the determinant of the matrix A?",
+  "options": [
+   "-10",
+   "-14",
+   "-24",
+   "-34"
+  ],
+  "answer": 1,
+  "solution": "AB = [2x+y, 3x+y] = [3,2] gives x=-1, y=5; A=[[4,5],[-2,-6]], determinant = -24+10 = -14.",
+  "question_hi": "मान लीजिए A = [[x+y, y], [2x, x-y]], B = [2, -1] (स्तंभ) और C = [3, 2] (स्तंभ) है। यदि AB = C है, तो आव्यूह A के सारणिक का मान क्या है?",
+  "options_hi": [
+   "-10",
+   "-14",
+   "-24",
+   "-34"
+  ],
+  "solution_hi": "AB = [2x+y, 3x+y] = [3,2] से x=-1, y=5 मिलता है; A=[[4,5],[-2,-6]] है, सारणिक = -24+10 = -14 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q10; https://www.wishwas.in/nda/papers/2020-maths",
+  "subject": "Mathematics",
+  "topic": "Inequalities",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If 1.5 <= x <= 4.5, then which one of the following is correct?",
+  "options": [
+   "(2x-3)(2x-9) > 0",
+   "(2x-3)(2x-9) < 0",
+   "(2x-3)(2x-9) >= 0",
+   "(2x-3)(2x-9) <= 0"
+  ],
+  "answer": 3,
+  "solution": "3 <= 2x <= 9, so 2x-3 >= 0 and 2x-9 <= 0; their product is <= 0, with equality at the endpoints.",
+  "question_hi": "यदि 1.5 <= x <= 4.5 है, तो निम्नलिखित में से कौन-सा सही है?",
+  "options_hi": [
+   "(2x-3)(2x-9) > 0",
+   "(2x-3)(2x-9) < 0",
+   "(2x-3)(2x-9) >= 0",
+   "(2x-3)(2x-9) <= 0"
+  ],
+  "solution_hi": "3 <= 2x <= 9 है, इसलिए 2x-3 >= 0 और 2x-9 <= 0 है; उनका गुणनफल <= 0 है, सिरों पर समानता के साथ।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q11; https://www.wishwas.in/nda/papers/2020-maths",
+  "subject": "Mathematics",
+  "topic": "Sets and Relations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let S = {1, 2, 3, ...}. A relation R on S is defined by xRy if log_a(x) > log_a(y) when a = 1/2. Then the relation is",
+  "options": [
+   "reflexive only",
+   "symmetric only",
+   "transitive only",
+   "both symmetric and transitive"
+  ],
+  "answer": 2,
+  "solution": "Base 1/2 logarithm is decreasing, so xRy means x<y, which is transitive but neither reflexive nor symmetric.",
+  "question_hi": "मान लीजिए S = {1, 2, 3, ...} है। S पर संबंध R इस प्रकार परिभाषित है कि xRy यदि log_a(x) > log_a(y) है, जब a = 1/2 है। तब यह संबंध है",
+  "options_hi": [
+   "केवल स्वतुल्य",
+   "केवल सममित",
+   "केवल संक्रामक",
+   "सममित और संक्रामक दोनों"
+  ],
+  "solution_hi": "आधार 1/2 वाला लघुगणक घटता हुआ होता है, इसलिए xRy का अर्थ x<y है, जो संक्रामक है परंतु न स्वतुल्य है न सममित।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q12; https://www.wishwas.in/nda/papers/2020-maths",
+  "subject": "Mathematics",
+  "topic": "Determinants",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the value of the determinant |[i, i^2, i^3], [i^4, i^6, i^8], [i^9, i^12, i^15]| where i = sqrt(-1)?",
+  "options": [
+   "0",
+   "-2",
+   "4i",
+   "-4i"
+  ],
+  "answer": 3,
+  "solution": "Using i^2=-1, i^3=-i, i^4=1 etc., the determinant becomes |[i,-1,-i],[1,-1,1],[i,1,-i]| = -4i.",
+  "question_hi": "सारणिक |[i, i^2, i^3], [i^4, i^6, i^8], [i^9, i^12, i^15]| का मान क्या है, जहाँ i = sqrt(-1) है?",
+  "options_hi": [
+   "0",
+   "-2",
+   "4i",
+   "-4i"
+  ],
+  "solution_hi": "i^2=-1, i^3=-i, i^4=1 आदि का उपयोग करने पर सारणिक |[i,-1,-i],[1,-1,1],[i,1,-i]| = -4i हो जाता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q14; https://www.wishwas.in/nda/papers/2020-maths",
+  "subject": "Mathematics",
+  "topic": "Permutations and Combinations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the number of ways in which the letters of the word 'ABLE' can be arranged so that the vowels occupy even places?",
+  "options": [
+   "2",
+   "4",
+   "6",
+   "8"
+  ],
+  "answer": 1,
+  "solution": "Vowels A,E go to places 2 and 4 in 2! ways and consonants B,L to places 1 and 3 in 2! ways; total 2 x 2 = 4.",
+  "question_hi": "शब्द 'ABLE' के अक्षरों को कितने प्रकार से व्यवस्थित किया जा सकता है कि स्वर सम स्थानों पर हों?",
+  "options_hi": [
+   "2",
+   "4",
+   "6",
+   "8"
+  ],
+  "solution_hi": "स्वर A,E स्थान 2 और 4 पर 2! प्रकार से तथा व्यंजन B,L स्थान 1 और 3 पर 2! प्रकार से आते हैं; कुल 2 x 2 = 4 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q23; https://www.wishwas.in/nda/papers/2020-maths",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If tan(theta) = (cos 17 degrees - sin 17 degrees)/(cos 17 degrees + sin 17 degrees), then what is the value of theta?",
+  "options": [
+   "0 degrees",
+   "28 degrees",
+   "38 degrees",
+   "52 degrees"
+  ],
+  "answer": 1,
+  "solution": "Dividing by cos 17 degrees gives (1-tan17)/(1+tan17) = tan(45-17) = tan 28 degrees, so theta = 28 degrees.",
+  "question_hi": "यदि tan(theta) = (cos 17 डिग्री - sin 17 डिग्री)/(cos 17 डिग्री + sin 17 डिग्री) है, तो theta का मान क्या है?",
+  "options_hi": [
+   "0 डिग्री",
+   "28 डिग्री",
+   "38 डिग्री",
+   "52 डिग्री"
+  ],
+  "solution_hi": "cos 17 डिग्री से भाग देने पर (1-tan17)/(1+tan17) = tan(45-17) = tan 28 डिग्री मिलता है, इसलिए theta = 28 डिग्री है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q24; https://www.wishwas.in/nda/papers/2020-maths",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A and B are positive acute angles such that cos 2B = 3 sin^2 A and 3 sin 2A = 2 sin 2B. What is the value of (A + 2B)?",
+  "options": [
+   "pi/6",
+   "pi/4",
+   "pi/3",
+   "pi/2"
+  ],
+  "answer": 3,
+  "solution": "cos(A+2B) = cos A cos 2B - sin A sin 2B = 3 sin^2 A cos A - 3 sin^2 A cos A = 0, and A+2B is between 0 and 3pi/2, so A+2B = pi/2.",
+  "question_hi": "A और B धनात्मक न्यून कोण हैं, इस प्रकार कि cos 2B = 3 sin^2 A और 3 sin 2A = 2 sin 2B है। (A + 2B) का मान क्या है?",
+  "options_hi": [
+   "pi/6",
+   "pi/4",
+   "pi/3",
+   "pi/2"
+  ],
+  "solution_hi": "cos(A+2B) = cos A cos 2B - sin A sin 2B = 3 sin^2 A cos A - 3 sin^2 A cos A = 0 है और A+2B, 0 और 3pi/2 के बीच है, इसलिए A+2B = pi/2 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q25; https://www.wishwas.in/nda/papers/2020-maths",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is sin 3x + cos 3x + 4 sin^3 x - 3 sin x + 3 cos x - 4 cos^3 x equal to?",
+  "options": [
+   "0",
+   "1",
+   "2 sin 2x",
+   "4 cos 4x"
+  ],
+  "answer": 0,
+  "solution": "sin 3x = 3 sin x - 4 sin^3 x and cos 3x = 4 cos^3 x - 3 cos x, so all terms cancel and the value is 0.",
+  "question_hi": "sin 3x + cos 3x + 4 sin^3 x - 3 sin x + 3 cos x - 4 cos^3 x किसके बराबर है?",
+  "options_hi": [
+   "0",
+   "1",
+   "2 sin 2x",
+   "4 cos 4x"
+  ],
+  "solution_hi": "sin 3x = 3 sin x - 4 sin^3 x और cos 3x = 4 cos^3 x - 3 cos x है, इसलिए सभी पद निरस्त हो जाते हैं और मान 0 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q26; https://www.wishwas.in/nda/papers/2020-maths",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The value of the ordinate of the graph of y = 2 + cos x lies in the interval",
+  "options": [
+   "[0, 1]",
+   "[0, 3]",
+   "[-1, 1]",
+   "[1, 3]"
+  ],
+  "answer": 3,
+  "solution": "cos x lies between -1 and 1, so y = 2 + cos x lies between 1 and 3, i.e. in [1,3].",
+  "question_hi": "y = 2 + cos x के आलेख की कोटि (ordinate) का मान किस अंतराल में स्थित है?",
+  "options_hi": [
+   "[0, 1]",
+   "[0, 3]",
+   "[-1, 1]",
+   "[1, 3]"
+  ],
+  "solution_hi": "cos x, -1 और 1 के बीच स्थित है, इसलिए y = 2 + cos x, 1 और 3 के बीच अर्थात् [1,3] में स्थित है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q27; https://www.wishwas.in/nda/papers/2020-maths",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the value of 8 cos 10 degrees . cos 20 degrees . cos 40 degrees?",
+  "options": [
+   "tan 10 degrees",
+   "cot 10 degrees",
+   "cosec 10 degrees",
+   "sec 10 degrees"
+  ],
+  "answer": 1,
+  "solution": "Multiplying and dividing by sin 10 degrees and using 2 sin A cos A = sin 2A thrice gives sin 80/sin 10 = cos 10/sin 10 = cot 10 degrees.",
+  "question_hi": "8 cos 10 डिग्री . cos 20 डिग्री . cos 40 डिग्री का मान क्या है?",
+  "options_hi": [
+   "tan 10 डिग्री",
+   "cot 10 डिग्री",
+   "cosec 10 डिग्री",
+   "sec 10 डिग्री"
+  ],
+  "solution_hi": "sin 10 डिग्री से गुणा-भाग करके और 2 sin A cos A = sin 2A का तीन बार उपयोग करके sin 80/sin 10 = cos 10/sin 10 = cot 10 डिग्री मिलता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q28; https://www.wishwas.in/nda/papers/2020-maths",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the value of cos 48 degrees - cos 12 degrees?",
+  "options": [
+   "(sqrt(5)-1)/4",
+   "(1-sqrt(5))/4",
+   "(sqrt(5)+1)/2",
+   "(1-sqrt(5))/8"
+  ],
+  "answer": 1,
+  "solution": "cos48-cos12 = -2 sin30 sin18 = -sin18 = -(sqrt(5)-1)/4 = (1-sqrt(5))/4.",
+  "question_hi": "cos 48 डिग्री - cos 12 डिग्री का मान क्या है?",
+  "options_hi": [
+   "(sqrt(5)-1)/4",
+   "(1-sqrt(5))/4",
+   "(sqrt(5)+1)/2",
+   "(1-sqrt(5))/8"
+  ],
+  "solution_hi": "cos48-cos12 = -2 sin30 sin18 = -sin18 = -(sqrt(5)-1)/4 = (1-sqrt(5))/4 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q29; https://www.wishwas.in/nda/papers/2020-maths",
+  "subject": "Mathematics",
+  "topic": "Properties of Triangles",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements: 1. If ABC is a right-angled triangle, right-angled at A and if sin B = 1/3, then cosec C = 3. 2. If b cos B = c cos C and if the triangle ABC is not right-angled, then ABC must be isosceles. Which of the above statements is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "solution": "1 is false: sin C = cos B = 2sqrt(2)/3, so cosec C is not 3. 2 is true: sine rule gives sin 2B = sin 2C, and non-right-angled forces B=C.",
+  "question_hi": "निम्नलिखित कथनों पर विचार कीजिए: 1. यदि ABC समकोण त्रिभुज है, A पर समकोण है और sin B = 1/3 है, तो cosec C = 3 है। 2. यदि b cos B = c cos C है और त्रिभुज ABC समकोण नहीं है, तो ABC अवश्य समद्विबाहु होगा। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1 न 2"
+  ],
+  "solution_hi": "1 असत्य है: sin C = cos B = 2sqrt(2)/3 है, इसलिए cosec C, 3 नहीं है। 2 सत्य है: ज्या नियम से sin 2B = sin 2C मिलता है और समकोण न होने से B=C होता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q30; https://www.wishwas.in/nda/papers/2020-maths",
+  "subject": "Mathematics",
+  "topic": "Properties of Triangles",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements: 1. If in a triangle ABC, A = 2B and b = c, then it must be an obtuse-angled triangle. 2. There exists no triangle ABC with A = 40 degrees, B = 65 degrees and a/c = sin 40 degrees . cosec 15 degrees. Which of the above statements is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "solution": "1 is false: b=c gives B=C, so 2B+B+B=180 gives A=90 degrees. 2 is true: C=75 degrees, so a/c must be sin40 cosec75, not sin40 cosec15.",
+  "question_hi": "निम्नलिखित कथनों पर विचार कीजिए: 1. यदि त्रिभुज ABC में A = 2B और b = c है, तो यह अवश्य अधिककोण त्रिभुज होगा। 2. A = 40 डिग्री, B = 65 डिग्री और a/c = sin 40 डिग्री . cosec 15 डिग्री वाला कोई त्रिभुज ABC विद्यमान नहीं है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1 न 2"
+  ],
+  "solution_hi": "1 असत्य है: b=c से B=C मिलता है, इसलिए 2B+B+B=180 से A=90 डिग्री होता है। 2 सत्य है: C=75 डिग्री है, इसलिए a/c अवश्य sin40 cosec75 होगा, sin40 cosec15 नहीं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q41; https://www.wishwas.in/nda/papers/2020-maths/2",
+  "subject": "Mathematics",
+  "topic": "Matrices",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If A is a matrix of order 3 x 5 and B is a matrix of order 5 x 3, then the order of AB and BA will respectively be",
+  "options": [
+   "3 x 3 and 3 x 3",
+   "3 x 5 and 5 x 3",
+   "3 x 3 and 5 x 5",
+   "5 x 3 and 3 x 5"
+  ],
+  "answer": 2,
+  "solution": "(3x5)(5x3) gives order 3x3 for AB and (5x3)(3x5) gives order 5x5 for BA.",
+  "question_hi": "यदि A, 3 x 5 कोटि का आव्यूह है और B, 5 x 3 कोटि का आव्यूह है, तो AB और BA की कोटि क्रमशः होगी",
+  "options_hi": [
+   "3 x 3 और 3 x 3",
+   "3 x 5 और 5 x 3",
+   "3 x 3 और 5 x 5",
+   "5 x 3 और 3 x 5"
+  ],
+  "solution_hi": "(3x5)(5x3) से AB की कोटि 3x3 और (5x3)(3x5) से BA की कोटि 5x5 मिलती है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q42; https://www.wishwas.in/nda/papers/2020-maths/2",
+  "subject": "Mathematics",
+  "topic": "Sequences and Series",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If p^2, q^2 and r^2 (where p, q, r > 0) are in GP, then which of the following is/are correct? 1. p, q and r are in GP. 2. ln p, ln q and ln r are in AP. Select the correct answer using the code given below:",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "solution": "(q^2)^2 = p^2 r^2 gives q^2 = pr (positive), so p,q,r are in GP; taking logs, 2 ln q = ln p + ln r, so ln p, ln q, ln r are in AP.",
+  "question_hi": "यदि p^2, q^2 और r^2 (जहाँ p, q, r > 0) गुणोत्तर श्रेणी में हैं, तो निम्नलिखित में से कौन-सा/से सही है/हैं? 1. p, q और r गुणोत्तर श्रेणी में हैं। 2. ln p, ln q और ln r समांतर श्रेणी में हैं। नीचे दिए गए कूट का उपयोग करके सही उत्तर चुनिए:",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1 न 2"
+  ],
+  "solution_hi": "(q^2)^2 = p^2 r^2 से q^2 = pr (धनात्मक) मिलता है, इसलिए p,q,r गुणोत्तर श्रेणी में हैं; लघुगणक लेने पर 2 ln q = ln p + ln r मिलता है, इसलिए ln p, ln q, ln r समांतर श्रेणी में हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q43; https://www.wishwas.in/nda/papers/2020-maths/2",
+  "subject": "Mathematics",
+  "topic": "Quadratic Equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If cot(alpha) and cot(beta) are the roots of the equation x^2 - 3x + 2 = 0, then what is cot(alpha + beta) equal to?",
+  "options": [
+   "1/2",
+   "1/3",
+   "2",
+   "3"
+  ],
+  "answer": 1,
+  "solution": "Sum of roots = 3 and product = 2, so cot(alpha+beta) = (cot alpha cot beta - 1)/(cot alpha + cot beta) = (2-1)/3 = 1/3.",
+  "question_hi": "यदि cot(alpha) और cot(beta) समीकरण x^2 - 3x + 2 = 0 के मूल हैं, तो cot(alpha + beta) किसके बराबर है?",
+  "options_hi": [
+   "1/2",
+   "1/3",
+   "2",
+   "3"
+  ],
+  "solution_hi": "मूलों का योग = 3 और गुणनफल = 2 है, इसलिए cot(alpha+beta) = (cot alpha cot beta - 1)/(cot alpha + cot beta) = (2-1)/3 = 1/3 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q45; https://www.wishwas.in/nda/papers/2020-maths/2",
+  "subject": "Mathematics",
+  "topic": "Complex Numbers",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the argument of the complex number (1 - i sqrt(3))/(1 + i sqrt(3)), where i = sqrt(-1)?",
+  "options": [
+   "240 degrees",
+   "210 degrees",
+   "120 degrees",
+   "60 degrees"
+  ],
+  "answer": 0,
+  "solution": "Multiplying numerator and denominator by (1 - i sqrt(3)) gives -1/2 - (sqrt(3)/2)i, in the third quadrant with reference angle 60 degrees, so argument = 240 degrees.",
+  "question_hi": "सम्मिश्र संख्या (1 - i sqrt(3))/(1 + i sqrt(3)) का कोणांक क्या है, जहाँ i = sqrt(-1) है?",
+  "options_hi": [
+   "240 डिग्री",
+   "210 डिग्री",
+   "120 डिग्री",
+   "60 डिग्री"
+  ],
+  "solution_hi": "अंश और हर को (1 - i sqrt(3)) से गुणा करने पर -1/2 - (sqrt(3)/2)i मिलता है, जो तृतीय चतुर्थांश में है और संदर्भ कोण 60 डिग्री है, इसलिए कोणांक = 240 डिग्री है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q46; https://www.wishwas.in/nda/papers/2020-maths/2",
+  "subject": "Mathematics",
+  "topic": "Complex Numbers",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the modulus of the complex number (cos(theta) + i sin(theta))/(cos(theta) - i sin(theta)), where i = sqrt(-1)?",
+  "options": [
+   "1/2",
+   "1",
+   "3/2",
+   "2"
+  ],
+  "answer": 1,
+  "solution": "Both numerator and denominator have modulus sqrt(cos^2 theta + sin^2 theta) = 1, so the quotient has modulus 1/1 = 1.",
+  "question_hi": "सम्मिश्र संख्या (cos(theta) + i sin(theta))/(cos(theta) - i sin(theta)) का मापांक क्या है, जहाँ i = sqrt(-1) है?",
+  "options_hi": [
+   "1/2",
+   "1",
+   "3/2",
+   "2"
+  ],
+  "solution_hi": "अंश और हर दोनों का मापांक sqrt(cos^2 theta + sin^2 theta) = 1 है, इसलिए भागफल का मापांक 1/1 = 1 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q47; https://www.wishwas.in/nda/papers/2020-maths/2",
+  "subject": "Mathematics",
+  "topic": "Sets and Relations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the proper subsets of {1, 2, 3, 4}. How many of these proper subsets are supersets of the set {3}?",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "answer": 2,
+  "solution": "Subsets containing 3: each of 1,2,4 may be in or out, giving 2^3=8; remove the whole set {1,2,3,4}, leaving 7 proper subsets.",
+  "question_hi": "{1, 2, 3, 4} के उचित उपसमुच्चयों पर विचार कीजिए। इन उचित उपसमुच्चयों में से कितने समुच्चय {3} के अधिसमुच्चय हैं?",
+  "options_hi": [
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "solution_hi": "3 वाले उपसमुच्चय: 1,2,4 में से प्रत्येक अंदर या बाहर हो सकता है, जिससे 2^3=8 मिलते हैं; पूरे समुच्चय {1,2,3,4} को हटाने पर 7 उचित उपसमुच्चय बचते हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q48; https://www.wishwas.in/nda/papers/2020-maths/2",
+  "subject": "Mathematics",
+  "topic": "Determinants",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Let p, q and r be three distinct positive real numbers. If D is the determinant |[p, q, r], [q, r, p], [r, p, q]|, then which one of the following is correct?",
+  "options": [
+   "D < 0",
+   "D <= 0",
+   "D > 0",
+   "D >= 0"
+  ],
+  "answer": 0,
+  "solution": "D = 3pqr - p^3 - q^3 - r^3 = -(p+q+r)(1/2)[(p-q)^2+(q-r)^2+(r-p)^2] < 0 for distinct positive p,q,r.",
+  "question_hi": "मान लीजिए p, q और r तीन भिन्न धनात्मक वास्तविक संख्याएँ हैं। यदि D सारणिक |[p, q, r], [q, r, p], [r, p, q]| है, तो निम्नलिखित में से कौन-सा सही है?",
+  "options_hi": [
+   "D < 0",
+   "D <= 0",
+   "D > 0",
+   "D >= 0"
+  ],
+  "solution_hi": "D = 3pqr - p^3 - q^3 - r^3 = -(p+q+r)(1/2)[(p-q)^2+(q-r)^2+(r-p)^2] < 0 है, जब p,q,r भिन्न धनात्मक हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q49; https://www.wishwas.in/nda/papers/2020-maths/2",
+  "subject": "Mathematics",
+  "topic": "Binomial Theorem",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the sum of the last five coefficients in the expansion of (1 + x)^9 when it is expanded in ascending powers of x?",
+  "options": [
+   "256",
+   "512",
+   "1024",
+   "2048"
+  ],
+  "answer": 0,
+  "solution": "The 10 coefficients total 2^9=512 and are symmetric, so the last five sum to half: 256.",
+  "question_hi": "(1 + x)^9 के प्रसार में, जब इसे x की आरोही घातों में प्रसारित किया जाता है, अंतिम पाँच गुणांकों का योग क्या है?",
+  "options_hi": [
+   "256",
+   "512",
+   "1024",
+   "2048"
+  ],
+  "solution_hi": "10 गुणांकों का कुल योग 2^9=512 है और वे सममित हैं, इसलिए अंतिम पाँच का योग आधा अर्थात् 256 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q51; https://www.wishwas.in/nda/papers/2020-maths/2",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The centre of the circle (x - 2a)(x - 2b) + (y - 2c)(y - 2d) = 0 is",
+  "options": [
+   "(2a, 2c)",
+   "(2b, 2d)",
+   "(a + b, c + d)",
+   "(a - b, c - d)"
+  ],
+  "answer": 2,
+  "solution": "Diameter ends are (2a,2c) and (2b,2d); centre is their midpoint ((2a+2b)/2, (2c+2d)/2) = (a+b, c+d).",
+  "question_hi": "वृत्त (x - 2a)(x - 2b) + (y - 2c)(y - 2d) = 0 का केंद्र है",
+  "options_hi": [
+   "(2a, 2c)",
+   "(2b, 2d)",
+   "(a + b, c + d)",
+   "(a - b, c - d)"
+  ],
+  "solution_hi": "व्यास के सिरे (2a,2c) और (2b,2d) हैं; केंद्र उनका मध्य-बिंदु ((2a+2b)/2, (2c+2d)/2) = (a+b, c+d) है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q52; https://www.wishwas.in/nda/papers/2020-maths/2",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The point (1, -1) is one of the vertices of a square. If 3x + 2y = 5 is the equation of one diagonal of the square, then what is the equation of the other diagonal?",
+  "options": [
+   "3x - 2y = 5",
+   "2x - 3y = 1",
+   "2x - 3y = 5",
+   "2x + 3y = -1"
+  ],
+  "answer": 2,
+  "solution": "(1,-1) does not lie on 3x+2y=5, so it lies on the other diagonal, which is perpendicular: 2x-3y=k; putting (1,-1) gives k=5.",
+  "question_hi": "बिंदु (1, -1) एक वर्ग का एक शीर्ष है। यदि 3x + 2y = 5 वर्ग के एक विकर्ण का समीकरण है, तो दूसरे विकर्ण का समीकरण क्या है?",
+  "options_hi": [
+   "3x - 2y = 5",
+   "2x - 3y = 1",
+   "2x - 3y = 5",
+   "2x + 3y = -1"
+  ],
+  "solution_hi": "(1,-1), 3x+2y=5 पर नहीं है, इसलिए यह दूसरे विकर्ण पर है, जो लंबवत है: 2x-3y=k; (1,-1) रखने पर k=5 मिलता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q53; https://www.wishwas.in/nda/papers/2020-maths/2",
+  "subject": "Mathematics",
+  "topic": "Conic Sections",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let P(x, y) be any point on the ellipse 25x^2 + 16y^2 = 400. If Q(0, 3) and R(0, -3) are two points, then what is (PQ + PR) equal to?",
+  "options": [
+   "12",
+   "10",
+   "8",
+   "6"
+  ],
+  "answer": 1,
+  "solution": "Ellipse is x^2/16 + y^2/25 = 1; foci are (0,3) and (0,-3), i.e. Q and R, and PQ+PR = major axis length = 2 x 5 = 10.",
+  "question_hi": "मान लीजिए P(x, y) दीर्घवृत्त 25x^2 + 16y^2 = 400 पर कोई बिंदु है। यदि Q(0, 3) और R(0, -3) दो बिंदु हैं, तो (PQ + PR) किसके बराबर है?",
+  "options_hi": [
+   "12",
+   "10",
+   "8",
+   "6"
+  ],
+  "solution_hi": "दीर्घवृत्त x^2/16 + y^2/25 = 1 है; नाभियाँ (0,3) और (0,-3) अर्थात् Q और R हैं, और PQ+PR = दीर्घ अक्ष की लंबाई = 2 x 5 = 10 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q57; https://www.wishwas.in/nda/papers/2020-maths/2",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Let ABC be a triangle. If D(2, 5) and E(5, 9) are the mid-points of the sides AB and AC respectively, then what is the length of the side BC?",
+  "options": [
+   "8",
+   "10",
+   "12",
+   "14"
+  ],
+  "answer": 1,
+  "solution": "DE = sqrt((5-2)^2+(9-5)^2) = 5, and by the mid-point theorem BC = 2 x DE = 10.",
+  "question_hi": "मान लीजिए ABC एक त्रिभुज है। यदि D(2, 5) और E(5, 9) क्रमशः भुजाओं AB और AC के मध्य-बिंदु हैं, तो भुजा BC की लंबाई क्या है?",
+  "options_hi": [
+   "8",
+   "10",
+   "12",
+   "14"
+  ],
+  "solution_hi": "DE = sqrt((5-2)^2+(9-5)^2) = 5 है, और मध्य-बिंदु प्रमेय से BC = 2 x DE = 10 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q58; https://www.wishwas.in/nda/papers/2020-maths/2",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If the foot of the perpendicular drawn from the point (0, k) to the line 3x - 4y - 5 = 0 is (3, 1), then what is the value of k?",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 2,
+  "solution": "Line slope is 3/4, so perpendicular slope is -4/3; slope of join of (0,k) and (3,1) is (1-k)/3 = -4/3, giving k=5.",
+  "question_hi": "यदि बिंदु (0, k) से रेखा 3x - 4y - 5 = 0 पर डाले गए लंब का पाद (3, 1) है, तो k का मान क्या है?",
+  "options_hi": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "solution_hi": "रेखा की ढाल 3/4 है, इसलिए लंब की ढाल -4/3 है; (0,k) और (3,1) को मिलाने वाली रेखा की ढाल (1-k)/3 = -4/3 है, जिससे k=5 मिलता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q60; https://www.wishwas.in/nda/papers/2020-maths/2",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If 3x - 4y - 5 = 0 and 3x - 4y + 15 = 0 are the equations of a pair of opposite sides of a square, then what is the area of the square?",
+  "options": [
+   "4 square units",
+   "9 square units",
+   "16 square units",
+   "25 square units"
+  ],
+  "answer": 2,
+  "solution": "Distance between parallel lines = |-5-15|/sqrt(9+16) = 20/5 = 4, which is the side; area = 16 square units.",
+  "question_hi": "यदि 3x - 4y - 5 = 0 और 3x - 4y + 15 = 0 एक वर्ग की सम्मुख भुजाओं के युग्म के समीकरण हैं, तो वर्ग का क्षेत्रफल क्या है?",
+  "options_hi": [
+   "4 वर्ग इकाई",
+   "9 वर्ग इकाई",
+   "16 वर्ग इकाई",
+   "25 वर्ग इकाई"
+  ],
+  "solution_hi": "समांतर रेखाओं के बीच की दूरी = |-5-15|/sqrt(9+16) = 20/5 = 4 है, जो भुजा है; क्षेत्रफल = 16 वर्ग इकाई है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q61; https://www.wishwas.in/nda/papers/2020-maths/3",
+  "subject": "Mathematics",
+  "topic": "Three Dimensional Geometry",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the length of the diameter of the sphere whose centre is at (1, -2, 3) and which touches the plane 6x - 3y + 2z - 4 = 0?",
+  "options": [
+   "1 unit",
+   "2 units",
+   "3 units",
+   "4 units"
+  ],
+  "answer": 3,
+  "solution": "Radius = distance from centre to plane = |6+6+6-4|/sqrt(36+9+4) = 14/7 = 2, so diameter = 4 units.",
+  "question_hi": "उस गोले के व्यास की लंबाई क्या है जिसका केंद्र (1, -2, 3) पर है और जो समतल 6x - 3y + 2z - 4 = 0 को स्पर्श करता है?",
+  "options_hi": [
+   "1 इकाई",
+   "2 इकाई",
+   "3 इकाई",
+   "4 इकाई"
+  ],
+  "solution_hi": "त्रिज्या = केंद्र से समतल की दूरी = |6+6+6-4|/sqrt(36+9+4) = 14/7 = 2 है, इसलिए व्यास = 4 इकाई है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q66; https://www.wishwas.in/nda/papers/2020-maths/3",
+  "subject": "Mathematics",
+  "topic": "Vectors",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If a-hat is a unit vector in the xy-plane making an angle 30 degrees with the positive x-axis, then what is a-hat equal to?",
+  "options": [
+   "(sqrt(3) i-hat + j-hat)/2",
+   "(sqrt(3) i-hat - j-hat)/2",
+   "(i-hat + sqrt(3) j-hat)/2",
+   "(i-hat - sqrt(3) j-hat)/2"
+  ],
+  "answer": 0,
+  "solution": "a-hat = cos30 i-hat + sin30 j-hat = (sqrt(3)/2)i-hat + (1/2)j-hat = (sqrt(3) i-hat + j-hat)/2.",
+  "question_hi": "यदि a-hat, xy-समतल में धनात्मक x-अक्ष से 30 डिग्री का कोण बनाने वाला एकांक सदिश है, तो a-hat किसके बराबर है?",
+  "options_hi": [
+   "(sqrt(3) i-hat + j-hat)/2",
+   "(sqrt(3) i-hat - j-hat)/2",
+   "(i-hat + sqrt(3) j-hat)/2",
+   "(i-hat - sqrt(3) j-hat)/2"
+  ],
+  "solution_hi": "a-hat = cos30 i-hat + sin30 j-hat = (sqrt(3)/2)i-hat + (1/2)j-hat = (sqrt(3) i-hat + j-hat)/2 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q68; https://www.wishwas.in/nda/papers/2020-maths/3",
+  "subject": "Mathematics",
+  "topic": "Vectors",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Two adjacent sides of a parallelogram are 2i-hat - 4j-hat + 5k-hat and i-hat - 2j-hat - 3k-hat. What is the magnitude of the dot product of vectors which represent its diagonals?",
+  "options": [
+   "21",
+   "25",
+   "31",
+   "36"
+  ],
+  "answer": 2,
+  "solution": "Diagonals are a+b = 3i-6j+2k and a-b = i-2j+8k; dot product = 3+12+16 = 31.",
+  "question_hi": "एक समांतर चतुर्भुज की दो आसन्न भुजाएँ 2i-hat - 4j-hat + 5k-hat और i-hat - 2j-hat - 3k-hat हैं। इसके विकर्णों को निरूपित करने वाले सदिशों के अदिश गुणनफल का परिमाण क्या है?",
+  "options_hi": [
+   "21",
+   "25",
+   "31",
+   "36"
+  ],
+  "solution_hi": "विकर्ण a+b = 3i-6j+2k और a-b = i-2j+8k हैं; अदिश गुणनफल = 3+12+16 = 31 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q71; https://www.wishwas.in/nda/papers/2020-maths/3",
+  "subject": "Mathematics",
+  "topic": "Limits and Continuity",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is lim (x to 1) (x + x^2 + x^3 - 3)/(x - 1) equal to?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "6"
+  ],
+  "answer": 3,
+  "solution": "Numerator = (x-1)+(x^2-1)+(x^3-1); dividing by (x-1) gives 1+(x+1)+(x^2+x+1), which tends to 1+2+3=6.",
+  "question_hi": "lim (x to 1) (x + x^2 + x^3 - 3)/(x - 1) किसके बराबर है?",
+  "options_hi": [
+   "1",
+   "2",
+   "3",
+   "6"
+  ],
+  "solution_hi": "अंश = (x-1)+(x^2-1)+(x^3-1) है; (x-1) से भाग देने पर 1+(x+1)+(x^2+x+1) मिलता है, जो 1+2+3=6 की ओर जाता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q75; https://www.wishwas.in/nda/papers/2020-maths/3",
+  "subject": "Mathematics",
+  "topic": "Limits and Continuity",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is lim (x to 0) (sin x . log(1 - x))/x^2 equal to?",
+  "options": [
+   "-1",
+   "Zero",
+   "-e",
+   "-1/e"
+  ],
+  "answer": 0,
+  "solution": "Expression = (sin x/x) x (log(1-x)/x), tending to 1 x (-1) = -1.",
+  "question_hi": "lim (x to 0) (sin x . log(1 - x))/x^2 किसके बराबर है?",
+  "options_hi": [
+   "-1",
+   "शून्य",
+   "-e",
+   "-1/e"
+  ],
+  "solution_hi": "व्यंजक = (sin x/x) x (log(1-x)/x) है, जो 1 x (-1) = -1 की ओर जाता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q79; https://www.wishwas.in/nda/papers/2020-maths/3",
+  "subject": "Mathematics",
+  "topic": "Integral Calculus",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the value of the integral from 0 to pi/4 of (tan^3 x + tan x) dx?",
+  "options": [
+   "1/4",
+   "1/2",
+   "1",
+   "2"
+  ],
+  "answer": 1,
+  "solution": "tan^3 x + tan x = tan x sec^2 x; with t=tan x the integral becomes integral 0 to 1 of t dt = 1/2.",
+  "question_hi": "0 से pi/4 तक (tan^3 x + tan x) dx के समाकल का मान क्या है?",
+  "options_hi": [
+   "1/4",
+   "1/2",
+   "1",
+   "2"
+  ],
+  "solution_hi": "tan^3 x + tan x = tan x sec^2 x है; t=tan x रखने पर समाकल 0 से 1 तक t dt का समाकल = 1/2 हो जाता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q84; https://www.wishwas.in/nda/papers/2020-maths/3",
+  "subject": "Mathematics",
+  "topic": "Functions",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the domain of the function f(x) = cos^-1(x - 2)?",
+  "options": [
+   "[-1, 1]",
+   "[1, 3]",
+   "[0, 5]",
+   "[-2, 1]"
+  ],
+  "answer": 1,
+  "solution": "Need -1 <= x-2 <= 1, i.e. 1 <= x <= 3, so domain is [1,3].",
+  "question_hi": "फलन f(x) = cos^-1(x - 2) का प्रांत क्या है?",
+  "options_hi": [
+   "[-1, 1]",
+   "[1, 3]",
+   "[0, 5]",
+   "[-2, 1]"
+  ],
+  "solution_hi": "-1 <= x-2 <= 1 आवश्यक है, अर्थात् 1 <= x <= 3, इसलिए प्रांत [1,3] है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q92; https://www.wishwas.in/nda/papers/2020-maths/4",
+  "subject": "Mathematics",
+  "topic": "Application of Derivatives",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the maximum value of sin x . cos x?",
+  "options": [
+   "2",
+   "1",
+   "1/2",
+   "2 sqrt(2)"
+  ],
+  "answer": 2,
+  "solution": "sin x cos x = (1/2) sin 2x, whose maximum is (1/2) x 1 = 1/2.",
+  "question_hi": "sin x . cos x का अधिकतम मान क्या है?",
+  "options_hi": [
+   "2",
+   "1",
+   "1/2",
+   "2 sqrt(2)"
+  ],
+  "solution_hi": "sin x cos x = (1/2) sin 2x है, जिसका अधिकतम मान (1/2) x 1 = 1/2 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q100; https://www.wishwas.in/nda/papers/2020-maths/4",
+  "subject": "Mathematics",
+  "topic": "Application of Derivatives",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Let l be the length and b be the breadth of a rectangle such that l + b = k. What is the maximum area of the rectangle?",
+  "options": [
+   "2k^2",
+   "k^2",
+   "k^2/2",
+   "k^2/4"
+  ],
+  "answer": 3,
+  "solution": "Area = l(k-l); derivative k-2l=0 gives l=k/2, b=k/2, so maximum area = k^2/4.",
+  "question_hi": "मान लीजिए l एक आयत की लंबाई और b चौड़ाई है, इस प्रकार कि l + b = k है। आयत का अधिकतम क्षेत्रफल क्या है?",
+  "options_hi": [
+   "2k^2",
+   "k^2",
+   "k^2/2",
+   "k^2/4"
+  ],
+  "solution_hi": "क्षेत्रफल = l(k-l) है; अवकलज k-2l=0 से l=k/2, b=k/2 मिलता है, इसलिए अधिकतम क्षेत्रफल = k^2/4 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q101; https://www.wishwas.in/nda/papers/2020-maths/4",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The numbers 4 and 9 have frequencies x and (x - 1) respectively. If their arithmetic mean is 6, then what is the value of x?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 1,
+  "solution": "Mean = (4x+9(x-1))/(2x-1) = 6 gives 13x-9=12x-6, so x=3.",
+  "question_hi": "संख्याओं 4 और 9 की बारंबारताएँ क्रमशः x और (x - 1) हैं। यदि उनका समांतर माध्य 6 है, तो x का मान क्या है?",
+  "options_hi": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "solution_hi": "माध्य = (4x+9(x-1))/(2x-1) = 6 से 13x-9=12x-6 मिलता है, इसलिए x=3 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q102; https://www.wishwas.in/nda/papers/2020-maths/4",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If three dice are rolled under the condition that no two dice show the same face, then what is the probability that one of the faces is having the number 6?",
+  "options": [
+   "5/6",
+   "5/9",
+   "1/2",
+   "5/12"
+  ],
+  "answer": 2,
+  "solution": "Distinct-face outcomes = 6x5x4=120; those containing 6 = 3x5x4=60; probability = 60/120 = 1/2.",
+  "question_hi": "यदि तीन पासे इस शर्त पर फेंके जाते हैं कि कोई दो पासे एक ही फलक न दिखाएँ, तो प्रायिकता क्या है कि एक फलक पर संख्या 6 हो?",
+  "options_hi": [
+   "5/6",
+   "5/9",
+   "1/2",
+   "5/12"
+  ],
+  "solution_hi": "भिन्न फलकों वाले परिणाम = 6x5x4=120 हैं; 6 वाले परिणाम = 3x5x4=60 हैं; प्रायिकता = 60/120 = 1/2 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q111; https://www.wishwas.in/nda/papers/2020-maths/4",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the probability that February of a leap year selected at random will have five Sundays?",
+  "options": [
+   "1/5",
+   "1/7",
+   "2/7",
+   "1"
+  ],
+  "answer": 1,
+  "solution": "Leap February has 29 days = 4 weeks + 1 extra day; fifth Sunday occurs only if the extra day is Sunday, probability 1/7.",
+  "question_hi": "प्रायिकता क्या है कि यादृच्छिक रूप से चुने गए अधिवर्ष के फरवरी में पाँच रविवार होंगे?",
+  "options_hi": [
+   "1/5",
+   "1/7",
+   "2/7",
+   "1"
+  ],
+  "solution_hi": "अधिवर्ष के फरवरी में 29 दिन = 4 सप्ताह + 1 अतिरिक्त दिन होते हैं; पाँचवाँ रविवार तभी होगा जब अतिरिक्त दिन रविवार हो, प्रायिकता 1/7 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q114; https://www.wishwas.in/nda/papers/2020-maths/4",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A dealer has a stock of 15 gold coins out of which 6 are counterfeits. A person randomly picks 4 of the 15 gold coins. What is the probability that all the coins picked will be counterfeits?",
+  "options": [
+   "1/91",
+   "4/91",
+   "6/91",
+   "15/91"
+  ],
+  "answer": 0,
+  "solution": "Probability = C(6,4)/C(15,4) = 15/1365 = 1/91.",
+  "question_hi": "एक व्यापारी के पास 15 सोने के सिक्कों का स्टॉक है, जिनमें से 6 नकली हैं। एक व्यक्ति यादृच्छिक रूप से 15 सोने के सिक्कों में से 4 चुनता है। प्रायिकता क्या है कि चुने गए सभी सिक्के नकली होंगे?",
+  "options_hi": [
+   "1/91",
+   "4/91",
+   "6/91",
+   "15/91"
+  ],
+  "solution_hi": "प्रायिकता = C(6,4)/C(15,4) = 15/1365 = 1/91 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2020,
+  "source": "NDA I & II 2020 Mathematics Q120; https://www.wishwas.in/nda/papers/2020-maths/4",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Three cooks X, Y and Z bake a special kind of cake, and with respective probabilities 0.02, 0.03 and 0.05, it fails to rise. In the restaurant where they work, X bakes 50%, Y bakes 30% and Z bakes 20% of cakes. What is the proportion of failures caused by X?",
+  "options": [
+   "9/29",
+   "10/29",
+   "19/29",
+   "28/29"
+  ],
+  "answer": 1,
+  "solution": "By Bayes theorem: X share = (0.50x0.02)/(0.50x0.02+0.30x0.03+0.20x0.05) = 0.010/0.029 = 10/29.",
+  "question_hi": "तीन रसोइए X, Y और Z एक विशेष प्रकार का केक बनाते हैं, और क्रमशः 0.02, 0.03 और 0.05 प्रायिकताओं से वह फूलने में असफल रहता है। जिस रेस्तरां में वे काम करते हैं, वहाँ X 50%, Y 30% और Z 20% केक बनाता है। X के कारण होने वाली असफलताओं का अनुपात क्या है?",
+  "options_hi": [
+   "9/29",
+   "10/29",
+   "19/29",
+   "28/29"
+  ],
+  "solution_hi": "बेयस प्रमेय से: X का हिस्सा = (0.50x0.02)/(0.50x0.02+0.30x0.03+0.20x0.05) = 0.010/0.029 = 10/29 है।"
+ }
+]

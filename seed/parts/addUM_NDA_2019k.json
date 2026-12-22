@@ -1,0 +1,4162 @@
+[
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q5 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Sets",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements for two non-empty sets A and B (where ' denotes complement): 1. (A ∩ B) ∪ (A ∩ B') ∪ (A' ∩ B) = A ∪ B  2. A ∪ (A' ∩ B') = A ∪ B. Which of the above statements is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "solution": "The three parts in statement 1 cover all of A ∪ B, so it holds. In statement 2, A ∪ (A' ∩ B') = A ∪ B', which is not A ∪ B in general.",
+  "question_hi": "दो अरिक्त समुच्चयों A और B के लिए निम्न कथनों पर विचार कीजिए (जहाँ ' पूरक को दर्शाता है): 1. (A ∩ B) ∪ (A ∩ B') ∪ (A' ∩ B) = A ∪ B  2. A ∪ (A' ∩ B') = A ∪ B. उपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न तो 1 न 2"
+  ],
+  "solution_hi": "कथन 1 के तीनों भाग A ∪ B को पूरा ढकते हैं, अतः यह सही है। कथन 2 में A ∪ (A' ∩ B') = A ∪ B' है, जो सामान्यतः A ∪ B नहीं है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q6 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Sets",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let X be a non-empty set and A, B, C be subsets of X. Consider: 1. A ⊂ C implies (A ∩ B) ⊂ (C ∩ B) and (A ∪ B) ⊂ (C ∪ B). 2. (A ∩ B) ⊂ (C ∩ B) for all sets B implies A ⊂ C. 3. (A ∪ B) ⊂ (C ∪ B) for all sets B implies A ⊂ C. Which statements are correct?",
+  "options": [
+   "1 and 2 only",
+   "2 and 3 only",
+   "1 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 3,
+  "solution": "Statement 1 is monotonicity of ∩ and ∪. For 2 take B = X; for 3 take B = empty set. Each gives A ⊂ C, so all three hold.",
+  "question_hi": "मान लीजिए X एक अरिक्त समुच्चय है और A, B, C, X के उपसमुच्चय हैं। विचार कीजिए: 1. A ⊂ C से (A ∩ B) ⊂ (C ∩ B) और (A ∪ B) ⊂ (C ∪ B) मिलता है। 2. सभी समुच्चयों B के लिए (A ∩ B) ⊂ (C ∩ B) से A ⊂ C मिलता है। 3. सभी समुच्चयों B के लिए (A ∪ B) ⊂ (C ∪ B) से A ⊂ C मिलता है। कौन-से कथन सही हैं?",
+  "options_hi": [
+   "केवल 1 और 2",
+   "केवल 2 और 3",
+   "केवल 1 और 3",
+   "1, 2 और 3"
+  ],
+  "solution_hi": "कथन 1, ∩ और ∪ की एकदिष्टता है। कथन 2 के लिए B = X और कथन 3 के लिए B = रिक्त समुच्चय लेने पर A ⊂ C मिलता है, अतः तीनों सही हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q7 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Matrices",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If B = [[3, 2, 0], [2, 4, 0], [1, 1, 0]] (rows in order), then what is the adjoint of B equal to?",
+  "options": [
+   "[[0, 0, 0], [0, 0, 0], [-2, -1, 8]]",
+   "[[0, 0, -2], [0, 0, -1], [0, 0, 8]]",
+   "[[0, 0, 2], [0, 0, 1], [0, 0, 0]]",
+   "It does not exist"
+  ],
+  "answer": 0,
+  "solution": "The only non-zero cofactors are C13 = -2, C23 = -1, C33 = 8. The adjoint is the transpose of the cofactor matrix, giving the first matrix.",
+  "question_hi": "यदि B = [[3, 2, 0], [2, 4, 0], [1, 1, 0]] (पंक्तियाँ क्रम में) है, तो B का सहखंडज (adjoint) किसके बराबर है?",
+  "options_hi": [
+   "[[0, 0, 0], [0, 0, 0], [-2, -1, 8]]",
+   "[[0, 0, -2], [0, 0, -1], [0, 0, 8]]",
+   "[[0, 0, 2], [0, 0, 1], [0, 0, 0]]",
+   "इसका अस्तित्व नहीं है"
+  ],
+  "solution_hi": "केवल अशून्य सहखंड C13 = -2, C23 = -1, C33 = 8 हैं। सहखंडज सहखंड आव्यूह का परिवर्त होता है, जिससे पहला आव्यूह मिलता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q10 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Determinants",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If the determinant | x  -3i  1 ; y  1  i ; 0  2i  -i | = 6 + 11i (rows separated by semicolons), then what are the values of x and y respectively?",
+  "options": [
+   "-3, 4",
+   "3, 4",
+   "3, -4",
+   "-3, -4"
+  ],
+  "answer": 0,
+  "solution": "Expanding, the determinant equals (2x + 3y) + i(2y - x). Equating with 6 + 11i gives 2x + 3y = 6 and 2y - x = 11, so x = -3, y = 4.",
+  "question_hi": "यदि सारणिक | x  -3i  1 ; y  1  i ; 0  2i  -i | = 6 + 11i है (पंक्तियाँ अर्धविराम से अलग हैं), तो x और y के मान क्रमशः क्या हैं?",
+  "options_hi": [
+   "-3, 4",
+   "3, 4",
+   "3, -4",
+   "-3, -4"
+  ],
+  "solution_hi": "विस्तार करने पर सारणिक (2x + 3y) + i(2y - x) के बराबर है। 6 + 11i से तुलना करने पर 2x + 3y = 6 और 2y - x = 11 मिलता है, अतः x = -3, y = 4 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q11 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Complex Numbers",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The common roots of the equations z^3 + 2z^2 + 2z + 1 = 0 and z^2017 + z^2018 + 1 = 0 are",
+  "options": [
+   "-1, omega",
+   "1, omega^2",
+   "-1, omega^2",
+   "omega, omega^2"
+  ],
+  "answer": 3,
+  "solution": "The first equation factors as (z + 1)(z^2 + z + 1) = 0, with roots -1, omega, omega^2. Omega and omega^2 satisfy the second equation, while z = -1 gives 1, not 0.",
+  "question_hi": "समीकरणों z^3 + 2z^2 + 2z + 1 = 0 और z^2017 + z^2018 + 1 = 0 के उभयनिष्ठ मूल हैं",
+  "options_hi": [
+   "-1, omega",
+   "1, omega^2",
+   "-1, omega^2",
+   "omega, omega^2"
+  ],
+  "solution_hi": "पहले समीकरण का गुणनखंड (z + 1)(z^2 + z + 1) = 0 है, जिसके मूल -1, omega, omega^2 हैं। Omega और omega^2 दूसरे समीकरण को संतुष्ट करते हैं, जबकि z = -1 पर मान 1 मिलता है, 0 नहीं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q16 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Sets",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a school, all students play at least one of three indoor games - chess, carrom and table tennis. 60 play chess, 50 play table tennis, 48 play carrom, 12 play chess and carrom, 15 play carrom and table tennis, 20 play table tennis and chess. What can be the minimum number of students in the school?",
+  "options": [
+   "123",
+   "111",
+   "95",
+   "63"
+  ],
+  "answer": 1,
+  "solution": "By inclusion-exclusion, total = 60 + 50 + 48 - 12 - 15 - 20 + x = 111 + x, where x >= 0 play all three. The minimum is 111.",
+  "question_hi": "एक विद्यालय में सभी विद्यार्थी तीन इनडोर खेलों - शतरंज, कैरम और टेबल टेनिस - में से कम से कम एक खेलते हैं। 60 शतरंज, 50 टेबल टेनिस, 48 कैरम, 12 शतरंज और कैरम, 15 कैरम और टेबल टेनिस तथा 20 टेबल टेनिस और शतरंज खेलते हैं। विद्यालय में विद्यार्थियों की न्यूनतम संख्या क्या हो सकती है?",
+  "options_hi": [
+   "123",
+   "111",
+   "95",
+   "63"
+  ],
+  "solution_hi": "समावेश-अपवर्जन से कुल = 60 + 50 + 48 - 12 - 15 - 20 + x = 111 + x है, जहाँ x >= 0 तीनों खेल खेलने वाले हैं। न्यूनतम संख्या 111 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q17 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Sets",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a school, all students play at least one of three indoor games - chess, carrom and table tennis. 60 play chess, 50 play table tennis, 48 play carrom, 12 play chess and carrom, 15 play carrom and table tennis, 20 play table tennis and chess. What can be the maximum number of students in the school?",
+  "options": [
+   "111",
+   "123",
+   "125",
+   "135"
+  ],
+  "answer": 1,
+  "solution": "Total = 111 + x, where x play all three. x cannot exceed the smallest pairwise overlap, 12, so the maximum total is 123.",
+  "question_hi": "एक विद्यालय में सभी विद्यार्थी तीन इनडोर खेलों - शतरंज, कैरम और टेबल टेनिस - में से कम से कम एक खेलते हैं। 60 शतरंज, 50 टेबल टेनिस, 48 कैरम, 12 शतरंज और कैरम, 15 कैरम और टेबल टेनिस तथा 20 टेबल टेनिस और शतरंज खेलते हैं। विद्यालय में विद्यार्थियों की अधिकतम संख्या क्या हो सकती है?",
+  "options_hi": [
+   "111",
+   "123",
+   "125",
+   "135"
+  ],
+  "solution_hi": "कुल = 111 + x है, जहाँ x तीनों खेल खेलने वाले हैं। x सबसे छोटे युग्म-अतिव्यापन 12 से अधिक नहीं हो सकता, अतः अधिकतम कुल 123 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q18 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Matrices",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If A is an identity matrix of order 3, then its inverse A^(-1)",
+  "options": [
+   "is equal to null matrix",
+   "is equal to A",
+   "is equal to 3A",
+   "does not exist"
+  ],
+  "answer": 1,
+  "solution": "Since I x I = I, the identity matrix is its own inverse.",
+  "question_hi": "यदि A कोटि 3 का तत्समक आव्यूह है, तो उसका व्युत्क्रम A^(-1)",
+  "options_hi": [
+   "शून्य आव्यूह के बराबर है",
+   "A के बराबर है",
+   "3A के बराबर है",
+   "का अस्तित्व नहीं है"
+  ],
+  "solution_hi": "चूँकि I x I = I है, तत्समक आव्यूह स्वयं अपना व्युत्क्रम होता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q19 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Determinants",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A is a square matrix of order 3 such that its determinant is 4. What is the determinant of its transpose?",
+  "options": [
+   "64",
+   "36",
+   "32",
+   "4"
+  ],
+  "answer": 3,
+  "solution": "A matrix and its transpose have equal determinants, so the value is 4.",
+  "question_hi": "A कोटि 3 का वर्ग आव्यूह है जिसका सारणिक 4 है। उसके परिवर्त का सारणिक क्या है?",
+  "options_hi": [
+   "64",
+   "36",
+   "32",
+   "4"
+  ],
+  "solution_hi": "किसी आव्यूह और उसके परिवर्त के सारणिक बराबर होते हैं, अतः मान 4 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q23 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Sequences and Series",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The numbers 1, 5 and 25 can be three terms (not necessarily consecutive) of",
+  "options": [
+   "only one AP",
+   "more than one but finite number of APs",
+   "infinite number of APs",
+   "finite number of GPs"
+  ],
+  "answer": 2,
+  "solution": "A common difference d = 4/k for any positive integer k makes 1, 5, 25 all terms of the AP (since 20/d = 5k is an integer). Hence there are infinitely many such APs.",
+  "question_hi": "संख्याएँ 1, 5 और 25 (आवश्यक नहीं कि क्रमागत हों) किसके तीन पद हो सकती हैं?",
+  "options_hi": [
+   "केवल एक AP के",
+   "एक से अधिक किंतु परिमित संख्या में AP के",
+   "अनंत संख्या में AP के",
+   "परिमित संख्या में GP के"
+  ],
+  "solution_hi": "किसी भी धनात्मक पूर्णांक k के लिए सार्व अंतर d = 4/k लेने पर 1, 5, 25 उस AP के पद बन जाते हैं (क्योंकि 20/d = 5k पूर्णांक है)। अतः ऐसी AP अनंत हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q27 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Determinants",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let A and B be (3 x 3) matrices with det A = 4 and det B = 3. What is det(2AB) equal to?",
+  "options": [
+   "96",
+   "72",
+   "48",
+   "36"
+  ],
+  "answer": 0,
+  "solution": "det(2AB) = 2^3 x det A x det B = 8 x 4 x 3 = 96.",
+  "question_hi": "मान लीजिए A और B (3 x 3) आव्यूह हैं जिनके det A = 4 और det B = 3 हैं। det(2AB) किसके बराबर है?",
+  "options_hi": [
+   "96",
+   "72",
+   "48",
+   "36"
+  ],
+  "solution_hi": "det(2AB) = 2^3 x det A x det B = 8 x 4 x 3 = 96 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q28 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Determinants",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let A and B be (3 x 3) matrices with det A = 4 and det B = 3. What is det(3A B^(-1)) equal to?",
+  "options": [
+   "12",
+   "18",
+   "36",
+   "48"
+  ],
+  "answer": 2,
+  "solution": "det(3A B^(-1)) = 3^3 x det A / det B = 27 x 4 / 3 = 36.",
+  "question_hi": "मान लीजिए A और B (3 x 3) आव्यूह हैं जिनके det A = 4 और det B = 3 हैं। det(3A B^(-1)) किसके बराबर है?",
+  "options_hi": [
+   "12",
+   "18",
+   "36",
+   "48"
+  ],
+  "solution_hi": "det(3A B^(-1)) = 3^3 x det A / det B = 27 x 4 / 3 = 36 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q30 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Complex Numbers",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A complex number is given by z = (1 + 2i) / (1 - (1 - i)^2). What is the principal argument of z?",
+  "options": [
+   "0",
+   "pi/4",
+   "pi/2",
+   "pi"
+  ],
+  "answer": 0,
+  "solution": "(1 - i)^2 = -2i, so the denominator is 1 + 2i and z = 1, which lies on the positive real axis. Its principal argument is 0.",
+  "question_hi": "एक सम्मिश्र संख्या z = (1 + 2i) / (1 - (1 - i)^2) दी गई है। z का मुख्य कोणांक (principal argument) क्या है?",
+  "options_hi": [
+   "0",
+   "pi/4",
+   "pi/2",
+   "pi"
+  ],
+  "solution_hi": "(1 - i)^2 = -2i है, अतः हर 1 + 2i है और z = 1 है, जो धनात्मक वास्तविक अक्ष पर है। इसका मुख्य कोणांक 0 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q32 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "tan 54° can be expressed as",
+  "options": [
+   "(sin 9° + cos 9°) / (sin 9° - cos 9°)",
+   "(sin 9° - cos 9°) / (sin 9° + cos 9°)",
+   "(cos 9° + sin 9°) / (cos 9° - sin 9°)",
+   "sin 36° / cos 36°"
+  ],
+  "answer": 2,
+  "solution": "tan 54° = tan(45° + 9°) = (1 + tan 9°) / (1 - tan 9°) = (cos 9° + sin 9°) / (cos 9° - sin 9°).",
+  "question_hi": "tan 54° को किस रूप में व्यक्त किया जा सकता है?",
+  "options_hi": [
+   "(sin 9° + cos 9°) / (sin 9° - cos 9°)",
+   "(sin 9° - cos 9°) / (sin 9° + cos 9°)",
+   "(cos 9° + sin 9°) / (cos 9° - sin 9°)",
+   "sin 36° / cos 36°"
+  ],
+  "solution_hi": "tan 54° = tan(45° + 9°) = (1 + tan 9°) / (1 - tan 9°) = (cos 9° + sin 9°) / (cos 9° - sin 9°) है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q33 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If p = X cos theta - Y sin theta, q = X sin theta + Y cos theta and p^2 + 4pq + q^2 = A X^2 + B Y^2, where 0 <= theta <= pi/2, what is the value of theta?",
+  "options": [
+   "pi/2",
+   "pi/3",
+   "pi/4",
+   "pi/6"
+  ],
+  "answer": 2,
+  "solution": "p^2 + q^2 = X^2 + Y^2 and 4pq = 2(X^2 - Y^2) sin 2theta + 4XY cos 2theta. For no XY term, cos 2theta = 0, so theta = pi/4 in the given range.",
+  "question_hi": "यदि p = X cos theta - Y sin theta, q = X sin theta + Y cos theta और p^2 + 4pq + q^2 = A X^2 + B Y^2 है, जहाँ 0 <= theta <= pi/2 है, तो theta का मान क्या है?",
+  "options_hi": [
+   "pi/2",
+   "pi/3",
+   "pi/4",
+   "pi/6"
+  ],
+  "solution_hi": "p^2 + q^2 = X^2 + Y^2 और 4pq = 2(X^2 - Y^2) sin 2theta + 4XY cos 2theta है। XY पद न होने के लिए cos 2theta = 0 चाहिए, अतः दिए परिसर में theta = pi/4 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q34 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If p = X cos theta - Y sin theta, q = X sin theta + Y cos theta and p^2 + 4pq + q^2 = A X^2 + B Y^2, where 0 <= theta <= pi/2, what is the value of A?",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "1"
+  ],
+  "answer": 1,
+  "solution": "No XY term forces theta = pi/4. Then p^2 + 4pq + q^2 = (X^2 + Y^2) + 2(X^2 - Y^2) = 3X^2 - Y^2, so A = 3.",
+  "question_hi": "यदि p = X cos theta - Y sin theta, q = X sin theta + Y cos theta और p^2 + 4pq + q^2 = A X^2 + B Y^2 है, जहाँ 0 <= theta <= pi/2 है, तो A का मान क्या है?",
+  "options_hi": [
+   "4",
+   "3",
+   "2",
+   "1"
+  ],
+  "solution_hi": "XY पद न होने से theta = pi/4 मिलता है। तब p^2 + 4pq + q^2 = (X^2 + Y^2) + 2(X^2 - Y^2) = 3X^2 - Y^2 है, अतः A = 3 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q35 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If p = X cos theta - Y sin theta, q = X sin theta + Y cos theta and p^2 + 4pq + q^2 = A X^2 + B Y^2, where 0 <= theta <= pi/2, what is the value of B?",
+  "options": [
+   "-1",
+   "0",
+   "1",
+   "2"
+  ],
+  "answer": 0,
+  "solution": "No XY term forces theta = pi/4. Then p^2 + 4pq + q^2 = 3X^2 - Y^2, so B = -1.",
+  "question_hi": "यदि p = X cos theta - Y sin theta, q = X sin theta + Y cos theta और p^2 + 4pq + q^2 = A X^2 + B Y^2 है, जहाँ 0 <= theta <= pi/2 है, तो B का मान क्या है?",
+  "options_hi": [
+   "-1",
+   "0",
+   "1",
+   "2"
+  ],
+  "solution_hi": "XY पद न होने से theta = pi/4 मिलता है। तब p^2 + 4pq + q^2 = 3X^2 - Y^2 है, अतः B = -1 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q37 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "It is given that cos(theta - alpha) = a and cos(theta - beta) = b. What is sin^2(alpha - beta) + 2ab cos(alpha - beta) equal to?",
+  "options": [
+   "a^2 + b^2",
+   "a^2 - b^2",
+   "b^2 - a^2",
+   "-(a^2 + b^2)"
+  ],
+  "answer": 0,
+  "solution": "Let c = cos(alpha - beta) = ab + s where s = sin(theta - alpha) sin(theta - beta), so s^2 = (1 - a^2)(1 - b^2). Then 1 - c^2 + 2abc = 1 + a^2 b^2 - s^2 = a^2 + b^2.",
+  "question_hi": "दिया गया है कि cos(theta - alpha) = a और cos(theta - beta) = b है। sin^2(alpha - beta) + 2ab cos(alpha - beta) किसके बराबर है?",
+  "options_hi": [
+   "a^2 + b^2",
+   "a^2 - b^2",
+   "b^2 - a^2",
+   "-(a^2 + b^2)"
+  ],
+  "solution_hi": "मान लीजिए c = cos(alpha - beta) = ab + s है, जहाँ s = sin(theta - alpha) sin(theta - beta) है, अतः s^2 = (1 - a^2)(1 - b^2) है। तब 1 - c^2 + 2abc = 1 + a^2 b^2 - s^2 = a^2 + b^2 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q46 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If the roots of the equation x^2 + px + q = 0 are tan 19° and tan 26°, then which one of the following is correct?",
+  "options": [
+   "q - p = 1",
+   "p - q = 1",
+   "p + q = 2",
+   "p + q = 3"
+  ],
+  "answer": 0,
+  "solution": "Sum of roots = -p and product = q. tan 45° = 1 = (tan 19° + tan 26°) / (1 - tan 19° tan 26°) = -p / (1 - q), so q - p = 1.",
+  "question_hi": "यदि समीकरण x^2 + px + q = 0 के मूल tan 19° और tan 26° हैं, तो निम्न में से कौन-सा सही है?",
+  "options_hi": [
+   "q - p = 1",
+   "p - q = 1",
+   "p + q = 2",
+   "p + q = 3"
+  ],
+  "solution_hi": "मूलों का योग -p और गुणनफल q है। tan 45° = 1 = (tan 19° + tan 26°) / (1 - tan 19° tan 26°) = -p / (1 - q) है, अतः q - p = 1 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q48 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is (1 + tan alpha tan beta)^2 + (tan alpha - tan beta)^2 - sec^2 alpha sec^2 beta equal to?",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "4"
+  ],
+  "answer": 0,
+  "solution": "With t = tan alpha, u = tan beta: (1 + tu)^2 + (t - u)^2 = (1 + t^2)(1 + u^2) = sec^2 alpha sec^2 beta, so the expression is 0.",
+  "question_hi": "(1 + tan alpha tan beta)^2 + (tan alpha - tan beta)^2 - sec^2 alpha sec^2 beta किसके बराबर है?",
+  "options_hi": [
+   "0",
+   "1",
+   "2",
+   "4"
+  ],
+  "solution_hi": "t = tan alpha, u = tan beta लेने पर (1 + tu)^2 + (t - u)^2 = (1 + t^2)(1 + u^2) = sec^2 alpha sec^2 beta है, अतः व्यंजक 0 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q49 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If p = cosec theta - cot theta and q = (cosec theta + cot theta)^(-1), then which one of the following is correct?",
+  "options": [
+   "pq = 1",
+   "p = q",
+   "p + q = 1",
+   "p + q = 0"
+  ],
+  "answer": 1,
+  "solution": "Since cosec^2 theta - cot^2 theta = 1, 1 / (cosec theta + cot theta) = cosec theta - cot theta, so p = q.",
+  "question_hi": "यदि p = cosec theta - cot theta और q = (cosec theta + cot theta)^(-1) है, तो निम्न में से कौन-सा सही है?",
+  "options_hi": [
+   "pq = 1",
+   "p = q",
+   "p + q = 1",
+   "p + q = 0"
+  ],
+  "solution_hi": "चूँकि cosec^2 theta - cot^2 theta = 1 है, 1 / (cosec theta + cot theta) = cosec theta - cot theta है, अतः p = q है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q52 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A circle is drawn on the chord of a circle x^2 + y^2 = a^2 as diameter. The chord lies on the line x + y = a. What is the equation of the circle?",
+  "options": [
+   "x^2 + y^2 - ax - ay + a^2 = 0",
+   "x^2 + y^2 - ax - ay = 0",
+   "x^2 + y^2 + ax + ay = 0",
+   "x^2 + y^2 + ax + ay - 2a^2 = 0"
+  ],
+  "answer": 1,
+  "solution": "The circle through the chord ends is x^2 + y^2 - a^2 + k(x + y - a) = 0 with centre (-k/2, -k/2) on x + y = a, giving k = -a. Hence x^2 + y^2 - ax - ay = 0.",
+  "question_hi": "वृत्त x^2 + y^2 = a^2 की जीवा को व्यास मानकर एक वृत्त खींचा गया है। जीवा रेखा x + y = a पर है। उस वृत्त का समीकरण क्या है?",
+  "options_hi": [
+   "x^2 + y^2 - ax - ay + a^2 = 0",
+   "x^2 + y^2 - ax - ay = 0",
+   "x^2 + y^2 + ax + ay = 0",
+   "x^2 + y^2 + ax + ay - 2a^2 = 0"
+  ],
+  "solution_hi": "जीवा के सिरों से जाने वाला वृत्त x^2 + y^2 - a^2 + k(x + y - a) = 0 है, जिसका केंद्र (-k/2, -k/2), x + y = a पर है, जिससे k = -a मिलता है। अतः x^2 + y^2 - ax - ay = 0 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q55 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Conic Sections",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The two parabolas y^2 = 4ax and x^2 = 4ay intersect",
+  "options": [
+   "at two points on the line y = x",
+   "only at the origin",
+   "at three points one of which lies on y + x = 0",
+   "only at (4a, 4a)"
+  ],
+  "answer": 0,
+  "solution": "Eliminating y gives x^4 = 64 a^3 x, so x = 0 or x = 4a. The intersection points are (0, 0) and (4a, 4a), both on y = x.",
+  "question_hi": "दो परवलय y^2 = 4ax और x^2 = 4ay कहाँ प्रतिच्छेद करते हैं?",
+  "options_hi": [
+   "रेखा y = x पर दो बिंदुओं पर",
+   "केवल मूलबिंदु पर",
+   "तीन बिंदुओं पर, जिनमें से एक y + x = 0 पर है",
+   "केवल (4a, 4a) पर"
+  ],
+  "solution_hi": "y को विलोपित करने पर x^4 = 64 a^3 x मिलता है, अतः x = 0 या x = 4a है। प्रतिच्छेद बिंदु (0, 0) और (4a, 4a) हैं, दोनों y = x पर हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q56 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The points (1, 3) and (5, 1) are two opposite vertices of a rectangle. The other two vertices lie on the line y = 2x + c. What is the value of c?",
+  "options": [
+   "2",
+   "-2",
+   "4",
+   "-4"
+  ],
+  "answer": 3,
+  "solution": "The other diagonal is the perpendicular bisector of the first: through midpoint (3, 2) with slope 2, i.e. y = 2x - 4. So c = -4.",
+  "question_hi": "बिंदु (1, 3) और (5, 1) एक आयत के दो सम्मुख शीर्ष हैं। अन्य दो शीर्ष रेखा y = 2x + c पर हैं। c का मान क्या है?",
+  "options_hi": [
+   "2",
+   "-2",
+   "4",
+   "-4"
+  ],
+  "solution_hi": "दूसरा विकर्ण पहले विकर्ण का लंब समद्विभाजक है: मध्यबिंदु (3, 2) से होकर प्रवणता 2 के साथ, अर्थात y = 2x - 4 है। अतः c = -4 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q59 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The straight lines x + y - 4 = 0, 3x + y - 4 = 0 and x + 3y - 4 = 0 form a triangle, which is",
+  "options": [
+   "isosceles",
+   "right-angled",
+   "equilateral",
+   "scalene"
+  ],
+  "answer": 0,
+  "solution": "The vertices are (0, 4), (4, 0) and (1, 1). Two sides are sqrt(10) each and the third is 4 sqrt(2), so the triangle is isosceles.",
+  "question_hi": "सरल रेखाएँ x + y - 4 = 0, 3x + y - 4 = 0 और x + 3y - 4 = 0 एक त्रिभुज बनाती हैं, जो है",
+  "options_hi": [
+   "समद्विबाहु",
+   "समकोण",
+   "समबाहु",
+   "विषमबाहु"
+  ],
+  "solution_hi": "शीर्ष (0, 4), (4, 0) और (1, 1) हैं। दो भुजाएँ sqrt(10)-sqrt(10) हैं और तीसरी 4 sqrt(2) है, अतः त्रिभुज समद्विबाहु है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q63 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry (3D)",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The equation of the plane passing through the intersection of the planes 2x + y + 2z = 9 and 4x - 5y - 4z = 1 and the point (3, 2, 1) is",
+  "options": [
+   "10x - 2y + 2z = 28",
+   "10x + 2y + 2z = 28",
+   "10x + 2y - 2z = 28",
+   "10x - 2y - 2z = 24"
+  ],
+  "answer": 0,
+  "solution": "Use (2x + y + 2z - 9) + k(4x - 5y - 4z - 1) = 0. At (3, 2, 1): 1 - 3k = 0, so k = 1/3, giving 10x - 2y + 2z = 28.",
+  "question_hi": "समतलों 2x + y + 2z = 9 और 4x - 5y - 4z = 1 के प्रतिच्छेदन तथा बिंदु (3, 2, 1) से जाने वाले समतल का समीकरण है",
+  "options_hi": [
+   "10x - 2y + 2z = 28",
+   "10x + 2y + 2z = 28",
+   "10x + 2y - 2z = 28",
+   "10x - 2y - 2z = 24"
+  ],
+  "solution_hi": "(2x + y + 2z - 9) + k(4x - 5y - 4z - 1) = 0 लीजिए। (3, 2, 1) पर 1 - 3k = 0 है, अतः k = 1/3 है, जिससे 10x - 2y + 2z = 28 मिलता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q64 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry (3D)",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The distance between the parallel planes 4x - 2y + 4z + 9 = 0 and 8x - 4y + 8z + 21 = 0 is",
+  "options": [
+   "1/4",
+   "1/2",
+   "3/2",
+   "7/4"
+  ],
+  "answer": 0,
+  "solution": "Halving the second plane gives 4x - 2y + 4z + 21/2 = 0. Distance = |21/2 - 9| / sqrt(16 + 4 + 16) = 1.5/6 = 1/4.",
+  "question_hi": "समांतर समतलों 4x - 2y + 4z + 9 = 0 और 8x - 4y + 8z + 21 = 0 के बीच की दूरी है",
+  "options_hi": [
+   "1/4",
+   "1/2",
+   "3/2",
+   "7/4"
+  ],
+  "solution_hi": "दूसरे समतल को आधा करने पर 4x - 2y + 4z + 21/2 = 0 मिलता है। दूरी = |21/2 - 9| / sqrt(16 + 4 + 16) = 1.5/6 = 1/4 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q66 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Vectors",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If a = i - 2j + 5k and b = 2i + j - 3k, then what is (b - a) . (3a + b) equal to?",
+  "options": [
+   "106",
+   "-106",
+   "53",
+   "-53"
+  ],
+  "answer": 1,
+  "solution": "b - a = (1, 3, -8) and 3a + b = (5, -5, 12). Their dot product is 5 - 15 - 96 = -106.",
+  "question_hi": "यदि a = i - 2j + 5k और b = 2i + j - 3k है, तो (b - a) . (3a + b) किसके बराबर है?",
+  "options_hi": [
+   "106",
+   "-106",
+   "53",
+   "-53"
+  ],
+  "solution_hi": "b - a = (1, 3, -8) और 3a + b = (5, -5, 12) है। इनका अदिश गुणनफल 5 - 15 - 96 = -106 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q68 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Vectors",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If in a right-angled triangle ABC, hypotenuse AC = p, then what is AB . AC + BC . BA + CA . CB equal to? (AB, AC etc. denote vectors)",
+  "options": [
+   "p^2",
+   "2p^2",
+   "p^2/2",
+   "p"
+  ],
+  "answer": 0,
+  "solution": "The right angle is at B. AB . AC = |AB|^2, BC . BA = 0 and CA . CB = |CB|^2. The sum is |AB|^2 + |CB|^2 = AC^2 = p^2.",
+  "question_hi": "यदि समकोण त्रिभुज ABC में कर्ण AC = p है, तो AB . AC + BC . BA + CA . CB किसके बराबर है? (AB, AC आदि सदिश दर्शाते हैं)",
+  "options_hi": [
+   "p^2",
+   "2p^2",
+   "p^2/2",
+   "p"
+  ],
+  "solution_hi": "समकोण B पर है। AB . AC = |AB|^2, BC . BA = 0 और CA . CB = |CB|^2 है। योग |AB|^2 + |CB|^2 = AC^2 = p^2 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q69 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Vectors",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The sine of the angle between vectors a = 2i - 6j - 3k and b = 4i + 3j - k is",
+  "options": [
+   "1/sqrt(26)",
+   "5/sqrt(26)",
+   "5/26",
+   "1/26"
+  ],
+  "answer": 1,
+  "solution": "a . b = 8 - 18 + 3 = -7, |a| = 7 and |b| = sqrt(26), so cos theta = -1/sqrt(26) and sin theta = 5/sqrt(26).",
+  "question_hi": "सदिशों a = 2i - 6j - 3k और b = 4i + 3j - k के बीच के कोण की ज्या (sine) है",
+  "options_hi": [
+   "1/sqrt(26)",
+   "5/sqrt(26)",
+   "5/26",
+   "1/26"
+  ],
+  "solution_hi": "a . b = 8 - 18 + 3 = -7, |a| = 7 और |b| = sqrt(26) है, अतः cos theta = -1/sqrt(26) और sin theta = 5/sqrt(26) है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q73 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Functions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A function f defined by f(x) = ln(sqrt(x^2 + 1) - x) is",
+  "options": [
+   "an even function",
+   "an odd function",
+   "both even and odd function",
+   "neither even nor odd function"
+  ],
+  "answer": 1,
+  "solution": "f(-x) = ln(sqrt(x^2 + 1) + x). Since (sqrt(x^2 + 1) + x)(sqrt(x^2 + 1) - x) = 1, f(-x) = -f(x), so f is odd.",
+  "question_hi": "f(x) = ln(sqrt(x^2 + 1) - x) द्वारा परिभाषित फलन f है",
+  "options_hi": [
+   "सम फलन",
+   "विषम फलन",
+   "सम और विषम दोनों फलन",
+   "न सम न विषम फलन"
+  ],
+  "solution_hi": "f(-x) = ln(sqrt(x^2 + 1) + x) है। चूँकि (sqrt(x^2 + 1) + x)(sqrt(x^2 + 1) - x) = 1 है, f(-x) = -f(x) है, अतः f विषम है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q76 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Mensuration",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "For r > 0, f(r) is the ratio of perimeter to area of a circle of radius r. Then f(1) + f(2) is equal to",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 2,
+  "solution": "f(r) = 2 pi r / (pi r^2) = 2/r, so f(1) + f(2) = 2 + 1 = 3.",
+  "question_hi": "r > 0 के लिए, f(r) त्रिज्या r वाले वृत्त की परिधि और क्षेत्रफल का अनुपात है। तब f(1) + f(2) किसके बराबर है?",
+  "options_hi": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "solution_hi": "f(r) = 2 pi r / (pi r^2) = 2/r है, अतः f(1) + f(2) = 2 + 1 = 3 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q77 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Functions",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If f(x) = 3^(1 + x), then f(x) f(y) f(z) is equal to",
+  "options": [
+   "f(x + y + z)",
+   "f(x + y + z + 1)",
+   "f(x + y + z + 2)",
+   "f(x + y + z + 3)"
+  ],
+  "answer": 2,
+  "solution": "The product is 3^(3 + x + y + z) = 3^(1 + (x + y + z + 2)) = f(x + y + z + 2).",
+  "question_hi": "यदि f(x) = 3^(1 + x) है, तो f(x) f(y) f(z) किसके बराबर है?",
+  "options_hi": [
+   "f(x + y + z)",
+   "f(x + y + z + 1)",
+   "f(x + y + z + 2)",
+   "f(x + y + z + 3)"
+  ],
+  "solution_hi": "गुणनफल 3^(3 + x + y + z) = 3^(1 + (x + y + z + 2)) = f(x + y + z + 2) है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q82 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Integration",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Integral from 0 to pi/2 of |sin x - cos x| dx is equal to",
+  "options": [
+   "0",
+   "2(sqrt(2) - 1)",
+   "2 sqrt(2)",
+   "2(sqrt(2) + 1)"
+  ],
+  "answer": 1,
+  "solution": "Split at pi/4: integral 0 to pi/4 of (cos x - sin x) dx = sqrt(2) - 1, and integral pi/4 to pi/2 of (sin x - cos x) dx = sqrt(2) - 1. Total is 2(sqrt(2) - 1).",
+  "question_hi": "0 से pi/2 तक |sin x - cos x| dx का समाकल किसके बराबर है?",
+  "options_hi": [
+   "0",
+   "2(sqrt(2) - 1)",
+   "2 sqrt(2)",
+   "2(sqrt(2) + 1)"
+  ],
+  "solution_hi": "pi/4 पर विभाजित कीजिए: 0 से pi/4 तक (cos x - sin x) dx का समाकल sqrt(2) - 1 है और pi/4 से pi/2 तक (sin x - cos x) dx का समाकल भी sqrt(2) - 1 है। कुल 2(sqrt(2) - 1) है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q85 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Integration",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Integral from 0 to pi/2 of e^(sin x) cos x dx is equal to",
+  "options": [
+   "e + 1",
+   "e - 1",
+   "e + 2",
+   "e"
+  ],
+  "answer": 1,
+  "solution": "Put t = sin x, so dt = cos x dx and limits become 0 to 1. The integral is integral 0 to 1 of e^t dt = e - 1.",
+  "question_hi": "0 से pi/2 तक e^(sin x) cos x dx का समाकल किसके बराबर है?",
+  "options_hi": [
+   "e + 1",
+   "e - 1",
+   "e + 2",
+   "e"
+  ],
+  "solution_hi": "t = sin x रखिए, तब dt = cos x dx है और सीमाएँ 0 से 1 हो जाती हैं। समाकल 0 से 1 तक e^t dt = e - 1 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q86 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Functions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If f(x) = (x - 2)/(x + 2), x != -2, then what is f^(-1)(x) equal to?",
+  "options": [
+   "4(x + 2)/(x - 2)",
+   "(x + 2)/(4(x - 2))",
+   "(x + 2)/(x - 2)",
+   "2(1 + x)/(1 - x)"
+  ],
+  "answer": 3,
+  "solution": "Set y = (x - 2)/(x + 2) and solve for x: x(y - 1) = -2(1 + y), so x = 2(1 + y)/(1 - y). Hence f^(-1)(x) = 2(1 + x)/(1 - x).",
+  "question_hi": "यदि f(x) = (x - 2)/(x + 2), x != -2 है, तो f^(-1)(x) किसके बराबर है?",
+  "options_hi": [
+   "4(x + 2)/(x - 2)",
+   "(x + 2)/(4(x - 2))",
+   "(x + 2)/(x - 2)",
+   "2(1 + x)/(1 - x)"
+  ],
+  "solution_hi": "y = (x - 2)/(x + 2) रखकर x के लिए हल कीजिए: x(y - 1) = -2(1 + y) है, अतः x = 2(1 + y)/(1 - y) है। इसलिए f^(-1)(x) = 2(1 + x)/(1 - x) है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q87 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Integration",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is integral of ln(x^2) dx equal to?",
+  "options": [
+   "2x ln(x) - 2x + c",
+   "2/x + c",
+   "2x ln(x) + c",
+   "2 ln(x)/x - 2x + c"
+  ],
+  "answer": 0,
+  "solution": "Integral of ln(x^2) dx = 2 integral of ln x dx = 2(x ln x - x) + c = 2x ln(x) - 2x + c.",
+  "question_hi": "ln(x^2) dx का समाकल किसके बराबर है?",
+  "options_hi": [
+   "2x ln(x) - 2x + c",
+   "2/x + c",
+   "2x ln(x) + c",
+   "2 ln(x)/x - 2x + c"
+  ],
+  "solution_hi": "ln(x^2) dx का समाकल = 2 गुणा ln x dx का समाकल = 2(x ln x - x) + c = 2x ln(x) - 2x + c है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q90 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the differential equation d^2y/dx^2 + 2(dy/dx)^2 + 9y = x. 1. The degree of the differential equation is 1. 2. The order of the differential equation is 2. Which of the above statements is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "solution": "The highest derivative is d^2y/dx^2, so order is 2; it appears to the first power, so degree is 1. Both statements are correct.",
+  "question_hi": "अवकल समीकरण d^2y/dx^2 + 2(dy/dx)^2 + 9y = x पर विचार कीजिए। 1. अवकल समीकरण की घात (degree) 1 है। 2. अवकल समीकरण की कोटि (order) 2 है। उपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न तो 1 न 2"
+  ],
+  "solution_hi": "सर्वोच्च अवकलज d^2y/dx^2 है, अतः कोटि 2 है; यह प्रथम घात में है, अतः घात 1 है। दोनों कथन सही हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q91 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the general solution of the differential equation dy/dx + x/y = 0?",
+  "options": [
+   "x^2 + y^2 = c",
+   "x^2 - y^2 = c",
+   "x^2 + y^2 = cxy",
+   "x + y = c"
+  ],
+  "answer": 0,
+  "solution": "Separate variables: y dy + x dx = 0. Integrating gives x^2/2 + y^2/2 = constant, i.e. x^2 + y^2 = c.",
+  "question_hi": "अवकल समीकरण dy/dx + x/y = 0 का व्यापक हल क्या है?",
+  "options_hi": [
+   "x^2 + y^2 = c",
+   "x^2 - y^2 = c",
+   "x^2 + y^2 = cxy",
+   "x + y = c"
+  ],
+  "solution_hi": "चरों को अलग कीजिए: y dy + x dx = 0 है। समाकलन करने पर x^2/2 + y^2/2 = अचर मिलता है, अर्थात x^2 + y^2 = c है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q92 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Limits and Continuity",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The value of k which makes f(x) = sin x for x != 0 and f(x) = k for x = 0 continuous at x = 0 is",
+  "options": [
+   "2",
+   "1",
+   "-1",
+   "0"
+  ],
+  "answer": 3,
+  "solution": "Continuity at 0 requires k = limit of sin x as x tends to 0, which is 0.",
+  "question_hi": "k का वह मान जो f(x) = sin x (x != 0 के लिए) और f(x) = k (x = 0 के लिए) को x = 0 पर संतत बनाता है, है",
+  "options_hi": [
+   "2",
+   "1",
+   "-1",
+   "0"
+  ],
+  "solution_hi": "0 पर संततता के लिए k = x के 0 की ओर जाने पर sin x की सीमा चाहिए, जो 0 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q94 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Integration",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is integral of e^(x ln(a)) dx equal to?",
+  "options": [
+   "a^x / ln(a) + c",
+   "e^x / ln(a) + c",
+   "e^x / ln(ae) + c",
+   "a e^x / ln(a) + c"
+  ],
+  "answer": 0,
+  "solution": "e^(x ln a) = a^x, and integral of a^x dx = a^x / ln(a) + c.",
+  "question_hi": "e^(x ln(a)) dx का समाकल किसके बराबर है?",
+  "options_hi": [
+   "a^x / ln(a) + c",
+   "e^x / ln(a) + c",
+   "e^x / ln(ae) + c",
+   "a e^x / ln(a) + c"
+  ],
+  "solution_hi": "e^(x ln a) = a^x है, और a^x dx का समाकल a^x / ln(a) + c है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q96 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If sin theta + cos theta = sqrt(2) cos theta, then what is (cos theta - sin theta) equal to?",
+  "options": [
+   "-sqrt(2) cos theta",
+   "-sqrt(2) sin theta",
+   "sqrt(2) sin theta",
+   "2 sin theta"
+  ],
+  "answer": 2,
+  "solution": "From the condition, sin theta = (sqrt(2) - 1) cos theta. Then cos theta - sin theta = (2 - sqrt(2)) cos theta = sqrt(2)(sqrt(2) - 1) cos theta = sqrt(2) sin theta.",
+  "question_hi": "यदि sin theta + cos theta = sqrt(2) cos theta है, तो (cos theta - sin theta) किसके बराबर है?",
+  "options_hi": [
+   "-sqrt(2) cos theta",
+   "-sqrt(2) sin theta",
+   "sqrt(2) sin theta",
+   "2 sin theta"
+  ],
+  "solution_hi": "शर्त से sin theta = (sqrt(2) - 1) cos theta है। तब cos theta - sin theta = (2 - sqrt(2)) cos theta = sqrt(2)(sqrt(2) - 1) cos theta = sqrt(2) sin theta है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q97 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Mensuration",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a circle of diameter 44 cm, the length of a chord is 22 cm. What is the length of the minor arc of the chord?",
+  "options": [
+   "484/21 cm",
+   "242/21 cm",
+   "121/21 cm",
+   "44/7 cm"
+  ],
+  "answer": 0,
+  "solution": "The chord equals the radius (22 cm), so it subtends 60° = pi/3 at the centre. Arc length = 22 x (22/7) x (1/3) = 484/21 cm (taking pi = 22/7).",
+  "question_hi": "44 cm व्यास वाले वृत्त में एक जीवा की लंबाई 22 cm है। जीवा के लघु चाप की लंबाई क्या है?",
+  "options_hi": [
+   "484/21 cm",
+   "242/21 cm",
+   "121/21 cm",
+   "44/7 cm"
+  ],
+  "solution_hi": "जीवा त्रिज्या (22 cm) के बराबर है, अतः यह केंद्र पर 60° = pi/3 का कोण बनाती है। चाप की लंबाई = 22 x (22/7) x (1/3) = 484/21 cm है (pi = 22/7 लेने पर)।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q98 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If sin theta = -1/2 and tan theta = 1/sqrt(3), then in which quadrant does theta lie?",
+  "options": [
+   "First",
+   "Second",
+   "Third",
+   "Fourth"
+  ],
+  "answer": 2,
+  "solution": "sin theta < 0 places theta in the third or fourth quadrant; tan theta > 0 places it in the first or third. Both hold only in the third quadrant.",
+  "question_hi": "यदि sin theta = -1/2 और tan theta = 1/sqrt(3) है, तो theta किस चतुर्थांश में है?",
+  "options_hi": [
+   "प्रथम",
+   "द्वितीय",
+   "तृतीय",
+   "चतुर्थ"
+  ],
+  "solution_hi": "sin theta < 0 से theta तृतीय या चतुर्थ चतुर्थांश में है; tan theta > 0 से यह प्रथम या तृतीय में है। दोनों केवल तृतीय चतुर्थांश में सत्य हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q99 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Permutations and Combinations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "How many three-digit even numbers can be formed using the digits 1, 2, 3, 4 and 5 when repetition of digits is not allowed?",
+  "options": [
+   "36",
+   "30",
+   "24",
+   "12"
+  ],
+  "answer": 2,
+  "solution": "The units digit must be 2 or 4 (2 ways); the remaining two places can be filled in 4 x 3 = 12 ways. Total = 24.",
+  "question_hi": "अंकों 1, 2, 3, 4 और 5 का प्रयोग करके, अंकों की पुनरावृत्ति के बिना, कितनी तीन-अंकीय सम संख्याएँ बनाई जा सकती हैं?",
+  "options_hi": [
+   "36",
+   "30",
+   "24",
+   "12"
+  ],
+  "solution_hi": "इकाई का अंक 2 या 4 होना चाहिए (2 प्रकार); शेष दो स्थान 4 x 3 = 12 प्रकार से भरे जा सकते हैं। कुल = 24 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q101 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "From a deck of cards, cards are taken out with replacement. What is the probability that the fourteenth card taken out is an ace?",
+  "options": [
+   "1/51",
+   "4/51",
+   "1/52",
+   "1/13"
+  ],
+  "answer": 3,
+  "solution": "With replacement every draw is independent, so the probability is 4/52 = 1/13.",
+  "question_hi": "ताश की गड्डी से प्रतिस्थापन सहित पत्ते निकाले जाते हैं। चौदहवाँ निकाला गया पत्ता इक्का होने की प्रायिकता क्या है?",
+  "options_hi": [
+   "1/51",
+   "4/51",
+   "1/52",
+   "1/13"
+  ],
+  "solution_hi": "प्रतिस्थापन सहित प्रत्येक निकासी स्वतंत्र है, अतः प्रायिकता 4/52 = 1/13 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q102 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If A and B are two events such that P(A) = 0.5, P(B) = 0.6 and P(A ∩ B) = 0.4, then what is P((A ∪ B)') equal to? (where ' denotes complement)",
+  "options": [
+   "0.9",
+   "0.7",
+   "0.5",
+   "0.3"
+  ],
+  "answer": 3,
+  "solution": "P(A ∪ B) = 0.5 + 0.6 - 0.4 = 0.7, so P((A ∪ B)') = 1 - 0.7 = 0.3.",
+  "question_hi": "यदि A और B दो घटनाएँ हैं जिनके P(A) = 0.5, P(B) = 0.6 और P(A ∩ B) = 0.4 हैं, तो P((A ∪ B)') किसके बराबर है? (जहाँ ' पूरक दर्शाता है)",
+  "options_hi": [
+   "0.9",
+   "0.7",
+   "0.5",
+   "0.3"
+  ],
+  "solution_hi": "P(A ∪ B) = 0.5 + 0.6 - 0.4 = 0.7 है, अतः P((A ∪ B)') = 1 - 0.7 = 0.3 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q103 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A problem is given to three students A, B and C whose probabilities of solving the problem are 1/2, 3/4 and 1/4 respectively. What is the probability that the problem will be solved if they all solve the problem independently?",
+  "options": [
+   "29/32",
+   "27/32",
+   "25/32",
+   "23/32"
+  ],
+  "answer": 0,
+  "solution": "The problem stays unsolved with probability (1/2)(1/4)(3/4) = 3/32. So it is solved with probability 1 - 3/32 = 29/32.",
+  "question_hi": "एक प्रश्न तीन विद्यार्थियों A, B और C को दिया गया है जिनके प्रश्न हल करने की प्रायिकताएँ क्रमशः 1/2, 3/4 और 1/4 हैं। यदि वे सभी स्वतंत्र रूप से प्रश्न हल करें, तो प्रश्न के हल होने की प्रायिकता क्या है?",
+  "options_hi": [
+   "29/32",
+   "27/32",
+   "25/32",
+   "23/32"
+  ],
+  "solution_hi": "प्रश्न के हल न होने की प्रायिकता (1/2)(1/4)(3/4) = 3/32 है। अतः हल होने की प्रायिकता 1 - 3/32 = 29/32 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q104 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A pair of fair dice is rolled. What is the probability that the second dice lands on a higher value than does the first?",
+  "options": [
+   "1/4",
+   "1/6",
+   "5/12",
+   "5/18"
+  ],
+  "answer": 2,
+  "solution": "Of 36 outcomes, 6 are ties and the remaining 30 split equally between second higher and first higher, giving 15 favourable. Probability = 15/36 = 5/12.",
+  "question_hi": "निष्पक्ष पासों का एक युग्म फेंका जाता है। दूसरे पासे पर पहले से अधिक मान आने की प्रायिकता क्या है?",
+  "options_hi": [
+   "1/4",
+   "1/6",
+   "5/12",
+   "5/18"
+  ],
+  "solution_hi": "36 परिणामों में 6 बराबर हैं और शेष 30 दूसरे के अधिक और पहले के अधिक में बराबर बँटते हैं, जिससे 15 अनुकूल मिलते हैं। प्रायिकता = 15/36 = 5/12 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q105 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A fair coin is tossed and an unbiased dice is rolled together. What is the probability of getting a 2 or 4 or 6 along with head?",
+  "options": [
+   "1/2",
+   "1/3",
+   "1/4",
+   "1/6"
+  ],
+  "answer": 2,
+  "solution": "The events are independent: P(head) x P(2, 4 or 6) = (1/2)(1/2) = 1/4.",
+  "question_hi": "एक निष्पक्ष सिक्का उछाला जाता है और एक अनभिनत पासा साथ में फेंका जाता है। चित (head) के साथ 2 या 4 या 6 आने की प्रायिकता क्या है?",
+  "options_hi": [
+   "1/2",
+   "1/3",
+   "1/4",
+   "1/6"
+  ],
+  "solution_hi": "घटनाएँ स्वतंत्र हैं: P(चित) x P(2, 4 या 6) = (1/2)(1/2) = 1/4 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q107 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If two variables X and Y are independent, then what is the correlation coefficient between them?",
+  "options": [
+   "1",
+   "-1",
+   "0",
+   "None of the above"
+  ],
+  "answer": 2,
+  "solution": "Independent variables have zero covariance, so their correlation coefficient is 0.",
+  "question_hi": "यदि दो चर X और Y स्वतंत्र हैं, तो उनके बीच सहसंबंध गुणांक क्या है?",
+  "options_hi": [
+   "1",
+   "-1",
+   "0",
+   "उपर्युक्त में से कोई नहीं"
+  ],
+  "solution_hi": "स्वतंत्र चरों का सहप्रसरण शून्य होता है, अतः उनका सहसंबंध गुणांक 0 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q109 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The mean of 100 observations is 50 and the standard deviation is 10. If 5 is subtracted from each observation and then it is divided by 4, then what will be the new mean and the new standard deviation respectively?",
+  "options": [
+   "45, 5",
+   "11.25, 1.25",
+   "11.25, 2.5",
+   "12.5, 2.5"
+  ],
+  "answer": 2,
+  "solution": "New mean = (50 - 5)/4 = 11.25. Subtracting a constant does not change standard deviation; dividing by 4 scales it to 10/4 = 2.5.",
+  "question_hi": "100 प्रेक्षणों का माध्य 50 और मानक विचलन 10 है। यदि प्रत्येक प्रेक्षण से 5 घटाया जाए और फिर उसे 4 से भाग दिया जाए, तो नया माध्य और नया मानक विचलन क्रमशः क्या होंगे?",
+  "options_hi": [
+   "45, 5",
+   "11.25, 1.25",
+   "11.25, 2.5",
+   "12.5, 2.5"
+  ],
+  "solution_hi": "नया माध्य = (50 - 5)/4 = 11.25 है। अचर घटाने से मानक विचलन नहीं बदलता; 4 से भाग देने पर यह 10/4 = 2.5 हो जाता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q110 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If two fair dice are rolled, then what is the conditional probability that the first dice lands on 6 given that the sum of numbers on the dice is 8?",
+  "options": [
+   "1/3",
+   "1/4",
+   "1/5",
+   "1/6"
+  ],
+  "answer": 2,
+  "solution": "Sum 8 has 5 outcomes: (2,6), (3,5), (4,4), (5,3), (6,2). Only (6,2) has 6 on the first dice, so the probability is 1/5.",
+  "question_hi": "यदि दो निष्पक्ष पासे फेंके जाएँ, तो पासों पर संख्याओं का योग 8 दिया होने पर पहले पासे पर 6 आने की सप्रतिबंध प्रायिकता क्या है?",
+  "options_hi": [
+   "1/3",
+   "1/4",
+   "1/5",
+   "1/6"
+  ],
+  "solution_hi": "योग 8 के 5 परिणाम हैं: (2,6), (3,5), (4,4), (5,3), (6,2)। केवल (6,2) में पहले पासे पर 6 है, अतः प्रायिकता 1/5 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q112 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "There are n socks in a drawer, of which 3 socks are red. If 2 of the socks are chosen randomly and the probability that both selected socks are red is 1/2, then what is the value of n?",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 1,
+  "solution": "C(3,2)/C(n,2) = 1/2 gives C(n,2) = 6, so n(n - 1) = 12 and n = 4.",
+  "question_hi": "एक दराज में n मोज़े हैं, जिनमें 3 मोज़े लाल हैं। यदि 2 मोज़े यादृच्छिक रूप से चुने जाएँ और दोनों चुने गए मोज़ों के लाल होने की प्रायिकता 1/2 है, तो n का मान क्या है?",
+  "options_hi": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "solution_hi": "C(3,2)/C(n,2) = 1/2 से C(n,2) = 6 मिलता है, अतः n(n - 1) = 12 और n = 4 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q113 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Two cards are chosen at random from a deck of 52 playing cards. What is the probability that both of them have the same value?",
+  "options": [
+   "1/17",
+   "3/17",
+   "5/17",
+   "7/17"
+  ],
+  "answer": 0,
+  "solution": "After the first card, 3 of the remaining 51 cards share its value. Probability = 3/51 = 1/17.",
+  "question_hi": "52 ताश के पत्तों की गड्डी से दो पत्ते यादृच्छिक रूप से चुने जाते हैं। दोनों का मान समान होने की प्रायिकता क्या है?",
+  "options_hi": [
+   "1/17",
+   "3/17",
+   "5/17",
+   "7/17"
+  ],
+  "solution_hi": "पहले पत्ते के बाद, शेष 51 पत्तों में 3 का मान वही है। प्रायिकता = 3/51 = 1/17 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 Mathematics 21 Apr 2019 Q114 https://www.cavalier.in/nda-pyq/2019-i-maths",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In eight throws of a die, 5 or 6 is considered a success. The mean and standard deviation of the total number of successes are respectively given by",
+  "options": [
+   "8/3, 16/9",
+   "8/3, 4/3",
+   "4/3, 4/3",
+   "4/3, 16/9"
+  ],
+  "answer": 1,
+  "solution": "This is binomial with n = 8, p = 1/3. Mean = np = 8/3; variance = npq = 16/9, so standard deviation = 4/3.",
+  "question_hi": "पासे के आठ फेंकों में, 5 या 6 को सफलता माना जाता है। सफलताओं की कुल संख्या के माध्य और मानक विचलन क्रमशः दिए गए हैं",
+  "options_hi": [
+   "8/3, 16/9",
+   "8/3, 4/3",
+   "4/3, 4/3",
+   "4/3, 16/9"
+  ],
+  "solution_hi": "यह n = 8, p = 1/3 वाला द्विपद वितरण है। माध्य = np = 8/3 है; प्रसरण = npq = 16/9 है, अतः मानक विचलन = 4/3 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q2 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "English",
+  "topic": "Error Spotting",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Identify the part with an error: He was my school-friend, (a) / but becoming a great man, (b) / he has grown proud enough to forget his old friends, (c) / No error. (d)",
+  "options": [
+   "He was my school-friend,",
+   "but becoming a great man,",
+   "he has grown proud enough to forget his old friends,",
+   "No error"
+  ],
+  "answer": 1,
+  "solution": "It should be 'but having become a great man' for a completed action before the main clause.",
+  "question_hi": "त्रुटि वाला भाग पहचानिए: He was my school-friend, (a) / but becoming a great man, (b) / he has grown proud enough to forget his old friends, (c) / No error. (d)",
+  "options_hi": [
+   "He was my school-friend,",
+   "but becoming a great man,",
+   "he has grown proud enough to forget his old friends,",
+   "No error"
+  ],
+  "solution_hi": "मुख्य क्रिया से पहले पूर्ण हुई क्रिया के लिए 'but having become a great man' होना चाहिए।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q4 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "English",
+  "topic": "Error Spotting",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Identify the part with an error: The art of printing was introduced into England (a) / during the reign of Edward IV (b) / by William Caxton, a native of Kent. (c) / No error. (d)",
+  "options": [
+   "The art of printing was introduced into England",
+   "during the reign of Edward IV",
+   "by William Caxton, a native of Kent.",
+   "No error"
+  ],
+  "answer": 3,
+  "solution": "The sentence is grammatically correct; there is no error.",
+  "question_hi": "त्रुटि वाला भाग पहचानिए: The art of printing was introduced into England (a) / during the reign of Edward IV (b) / by William Caxton, a native of Kent. (c) / No error. (d)",
+  "options_hi": [
+   "The art of printing was introduced into England",
+   "during the reign of Edward IV",
+   "by William Caxton, a native of Kent.",
+   "No error"
+  ],
+  "solution_hi": "वाक्य व्याकरण की दृष्टि से सही है; इसमें कोई त्रुटि नहीं है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q7 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "English",
+  "topic": "Error Spotting",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Identify the part with an error: My brother goes (a) / to the office (b) / five day week. (c) / No error. (d)",
+  "options": [
+   "My brother goes",
+   "to the office",
+   "five day week.",
+   "No error"
+  ],
+  "answer": 2,
+  "solution": "The correct phrase is 'a five-day week', with article and hyphenated compound adjective.",
+  "question_hi": "त्रुटि वाला भाग पहचानिए: My brother goes (a) / to the office (b) / five day week. (c) / No error. (d)",
+  "options_hi": [
+   "My brother goes",
+   "to the office",
+   "five day week.",
+   "No error"
+  ],
+  "solution_hi": "सही वाक्यांश 'a five-day week' है, जिसमें article और hyphen वाला संयुक्त विशेषण आवश्यक है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q8 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "English",
+  "topic": "Error Spotting",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Identify the part with an error: If you lend Mohan a pen (a) / he will lend it to someone else (b) / and never you will get it back. (c) / No error. (d)",
+  "options": [
+   "If you lend Mohan a pen",
+   "he will lend it to someone else",
+   "and never you will get it back.",
+   "No error"
+  ],
+  "answer": 2,
+  "solution": "Correct word order is 'you will never get it back' or 'never will you get it back'.",
+  "question_hi": "त्रुटि वाला भाग पहचानिए: If you lend Mohan a pen (a) / he will lend it to someone else (b) / and never you will get it back. (c) / No error. (d)",
+  "options_hi": [
+   "If you lend Mohan a pen",
+   "he will lend it to someone else",
+   "and never you will get it back.",
+   "No error"
+  ],
+  "solution_hi": "सही शब्द-क्रम 'you will never get it back' अथवा 'never will you get it back' है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q10 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "English",
+  "topic": "Error Spotting",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Identify the part with an error: A great part of Arabia (a) / is (b) / desert. (c) / No error. (d)",
+  "options": [
+   "A great part of Arabia",
+   "is",
+   "desert.",
+   "No error"
+  ],
+  "answer": 3,
+  "solution": "The sentence is grammatically correct; 'desert' here denotes desert terrain.",
+  "question_hi": "त्रुटि वाला भाग पहचानिए: A great part of Arabia (a) / is (b) / desert. (c) / No error. (d)",
+  "options_hi": [
+   "A great part of Arabia",
+   "is",
+   "desert.",
+   "No error"
+  ],
+  "solution_hi": "वाक्य व्याकरण की दृष्टि से सही है; यहाँ 'desert' का अर्थ मरुस्थलीय भूमि है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q12 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "English",
+  "topic": "Synonyms",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Choose the word nearest in meaning to the underlined word: This world is full of miseries. (underlined: miseries)",
+  "options": [
+   "indifferent love",
+   "perfect happiness",
+   "great suffering",
+   "moderate sympathies"
+  ],
+  "answer": 2,
+  "solution": "'Miseries' means great distress or suffering.",
+  "question_hi": "रेखांकित शब्द के निकटतम अर्थ वाला शब्द चुनिए: This world is full of miseries. (रेखांकित: miseries)",
+  "options_hi": [
+   "indifferent love",
+   "perfect happiness",
+   "great suffering",
+   "moderate sympathies"
+  ],
+  "solution_hi": "'Miseries' का अर्थ अत्यधिक कष्ट या पीड़ा है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q15 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "English",
+  "topic": "Synonyms",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Choose the word nearest in meaning to the underlined word: The university has constituted a grievance redressal committee to look into the matter. (underlined: grievance)",
+  "options": [
+   "depression",
+   "complaint",
+   "abrasion",
+   "gratefulness"
+  ],
+  "answer": 1,
+  "solution": "'Grievance' means a cause for complaint.",
+  "question_hi": "रेखांकित शब्द के निकटतम अर्थ वाला शब्द चुनिए: The university has constituted a grievance redressal committee to look into the matter. (रेखांकित: grievance)",
+  "options_hi": [
+   "depression",
+   "complaint",
+   "abrasion",
+   "gratefulness"
+  ],
+  "solution_hi": "'Grievance' का अर्थ शिकायत का कारण है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q17 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "English",
+  "topic": "Synonyms",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Choose the word nearest in meaning to the underlined word: Suddenly, the sky was darkened by a gigantic bird. (underlined: gigantic)",
+  "options": [
+   "winged",
+   "small",
+   "tiny",
+   "enormous"
+  ],
+  "answer": 3,
+  "solution": "'Gigantic' means extremely large, i.e. enormous.",
+  "question_hi": "रेखांकित शब्द के निकटतम अर्थ वाला शब्द चुनिए: Suddenly, the sky was darkened by a gigantic bird. (रेखांकित: gigantic)",
+  "options_hi": [
+   "winged",
+   "small",
+   "tiny",
+   "enormous"
+  ],
+  "solution_hi": "'Gigantic' का अर्थ अत्यंत विशाल अर्थात enormous है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q18 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "English",
+  "topic": "Synonyms",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Choose the word nearest in meaning to the underlined word: To abolish poverty would be to destroy the soil upon which mankind produces the virtues conducive to higher civilization. (underlined: abolish)",
+  "options": [
+   "detest",
+   "eradicate",
+   "nurture",
+   "assimilate"
+  ],
+  "answer": 1,
+  "solution": "'Abolish' means to put an end to; 'eradicate' means to eliminate completely.",
+  "question_hi": "रेखांकित शब्द के निकटतम अर्थ वाला शब्द चुनिए: To abolish poverty would be to destroy the soil upon which mankind produces the virtues conducive to higher civilization. (रेखांकित: abolish)",
+  "options_hi": [
+   "detest",
+   "eradicate",
+   "nurture",
+   "assimilate"
+  ],
+  "solution_hi": "'Abolish' का अर्थ समाप्त करना है; 'eradicate' का अर्थ पूर्णतः मिटा देना है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q22 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "English",
+  "topic": "Antonyms",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Choose the word opposite in meaning to the underlined word: Do not indulge in unmindful activities, please. (underlined: unmindful)",
+  "options": [
+   "vigilant",
+   "careless",
+   "stupid",
+   "fatuous"
+  ],
+  "answer": 0,
+  "solution": "'Unmindful' means inattentive; its opposite is 'vigilant' (watchful).",
+  "question_hi": "रेखांकित शब्द के विपरीत अर्थ वाला शब्द चुनिए: Do not indulge in unmindful activities, please. (रेखांकित: unmindful)",
+  "options_hi": [
+   "vigilant",
+   "careless",
+   "stupid",
+   "fatuous"
+  ],
+  "solution_hi": "'Unmindful' का अर्थ असावधान है; इसका विपरीत 'vigilant' अर्थात सतर्क है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q24 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "English",
+  "topic": "Antonyms",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Choose the word opposite in meaning to the underlined word: He was born on a very auspicious day. (underlined: auspicious)",
+  "options": [
+   "propitious",
+   "fortunate",
+   "ominous",
+   "opportune"
+  ],
+  "answer": 2,
+  "solution": "'Auspicious' means favourable; its opposite is 'ominous'.",
+  "question_hi": "रेखांकित शब्द के विपरीत अर्थ वाला शब्द चुनिए: He was born on a very auspicious day. (रेखांकित: auspicious)",
+  "options_hi": [
+   "propitious",
+   "fortunate",
+   "ominous",
+   "opportune"
+  ],
+  "solution_hi": "'Auspicious' का अर्थ शुभ है; इसका विपरीत 'ominous' अर्थात अशुभ-सूचक है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q26 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "English",
+  "topic": "Antonyms",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Choose the word opposite in meaning to the underlined word: His life is rather monotonous. (underlined: monotonous)",
+  "options": [
+   "exciting",
+   "dreary",
+   "tedious",
+   "uneventful"
+  ],
+  "answer": 0,
+  "solution": "'Monotonous' means dull and repetitive; its opposite is 'exciting'.",
+  "question_hi": "रेखांकित शब्द के विपरीत अर्थ वाला शब्द चुनिए: His life is rather monotonous. (रेखांकित: monotonous)",
+  "options_hi": [
+   "exciting",
+   "dreary",
+   "tedious",
+   "uneventful"
+  ],
+  "solution_hi": "'Monotonous' का अर्थ नीरस और एकरस है; इसका विपरीत 'exciting' है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q28 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "English",
+  "topic": "Antonyms",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Choose the word opposite in meaning to the underlined word: The serene beauty of Kashmir had a soothing effect on his mind. (underlined: serene)",
+  "options": [
+   "placid",
+   "pleasing",
+   "tranquil",
+   "turbulent"
+  ],
+  "answer": 3,
+  "solution": "'Serene' means calm and peaceful; its opposite is 'turbulent'.",
+  "question_hi": "रेखांकित शब्द के विपरीत अर्थ वाला शब्द चुनिए: The serene beauty of Kashmir had a soothing effect on his mind. (रेखांकित: serene)",
+  "options_hi": [
+   "placid",
+   "pleasing",
+   "tranquil",
+   "turbulent"
+  ],
+  "solution_hi": "'Serene' का अर्थ शांत है; इसका विपरीत 'turbulent' अर्थात अशांत है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q29 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "English",
+  "topic": "Antonyms",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Choose the word opposite in meaning to the underlined word: Life is transient in nature. (underlined: transient)",
+  "options": [
+   "brief",
+   "momentary",
+   "eternal",
+   "short-lived"
+  ],
+  "answer": 2,
+  "solution": "'Transient' means temporary; its opposite is 'eternal'.",
+  "question_hi": "रेखांकित शब्द के विपरीत अर्थ वाला शब्द चुनिए: Life is transient in nature. (रेखांकित: transient)",
+  "options_hi": [
+   "brief",
+   "momentary",
+   "eternal",
+   "short-lived"
+  ],
+  "solution_hi": "'Transient' का अर्थ क्षणिक है; इसका विपरीत 'eternal' अर्थात शाश्वत है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q32 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "English",
+  "topic": "Idioms and Phrases",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Choose the correct meaning of the idiom: A 'show-stopper'",
+  "options": [
+   "someone who stops the show",
+   "someone who organizes the show",
+   "a performance that is extremely good",
+   "a fashionable person"
+  ],
+  "answer": 2,
+  "solution": "A show-stopper is an outstandingly good performance that draws prolonged applause.",
+  "question_hi": "मुहावरे का सही अर्थ चुनिए: A 'show-stopper'",
+  "options_hi": [
+   "someone who stops the show",
+   "someone who organizes the show",
+   "a performance that is extremely good",
+   "a fashionable person"
+  ],
+  "solution_hi": "Show-stopper अत्यंत उत्कृष्ट प्रस्तुति होती है, जिस पर लंबी तालियाँ बजती हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q34 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "English",
+  "topic": "Idioms and Phrases",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Choose the correct meaning of the idiom: Fight tooth and nail",
+  "options": [
+   "to quarrel with someone",
+   "to attack someone with a lot of force",
+   "to try hard to prevent something from happening",
+   "to try very hard to achieve something"
+  ],
+  "answer": 3,
+  "solution": "'Fight tooth and nail' means to try very hard to achieve something.",
+  "question_hi": "मुहावरे का सही अर्थ चुनिए: Fight tooth and nail",
+  "options_hi": [
+   "to quarrel with someone",
+   "to attack someone with a lot of force",
+   "to try hard to prevent something from happening",
+   "to try very hard to achieve something"
+  ],
+  "solution_hi": "'Fight tooth and nail' का अर्थ किसी लक्ष्य के लिए पूरी शक्ति से प्रयास करना है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q48 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "English",
+  "topic": "Fill in the Blank",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Fill in the blank: A woman got into the car and _____.",
+  "options": [
+   "drove off",
+   "broke down",
+   "rode in",
+   "drove in"
+  ],
+  "answer": 0,
+  "solution": "'Drove off' means left in a vehicle, fitting the context.",
+  "question_hi": "रिक्त स्थान भरिए: A woman got into the car and _____.",
+  "options_hi": [
+   "drove off",
+   "broke down",
+   "rode in",
+   "drove in"
+  ],
+  "solution_hi": "'Drove off' का अर्थ वाहन चलाकर वहाँ से चले जाना है, जो संदर्भ के अनुरूप है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q49 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "English",
+  "topic": "Fill in the Blank",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Fill in the blank: The lecture was not very interesting. In fact I __________ in the middle of it.",
+  "options": [
+   "showed off",
+   "put off",
+   "dozed off",
+   "plugged off"
+  ],
+  "answer": 2,
+  "solution": "'Dozed off' means fell asleep, fitting an uninteresting lecture.",
+  "question_hi": "रिक्त स्थान भरिए: The lecture was not very interesting. In fact I __________ in the middle of it.",
+  "options_hi": [
+   "showed off",
+   "put off",
+   "dozed off",
+   "plugged off"
+  ],
+  "solution_hi": "'Dozed off' का अर्थ झपकी लेना या सो जाना है, जो नीरस व्याख्यान के संदर्भ में उपयुक्त है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q52 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Biology",
+  "topic": "Cell Organelles",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following cell organelles does NOT possess its own genetic material encoding proteins?",
+  "options": [
+   "Ribosome",
+   "Nucleus",
+   "Mitochondria",
+   "Chloroplast"
+  ],
+  "answer": 0,
+  "solution": "Ribosomes have rRNA and proteins but no genome of their own; nucleus, mitochondria and chloroplasts have DNA.",
+  "question_hi": "निम्नलिखित में से किस कोशिकांग के पास प्रोटीन कूटबद्ध करने वाली अपनी आनुवंशिक सामग्री नहीं होती है?",
+  "options_hi": [
+   "राइबोसोम",
+   "केन्द्रक",
+   "माइटोकॉन्ड्रिया",
+   "हरितलवक"
+  ],
+  "solution_hi": "राइबोसोम में rRNA और प्रोटीन होते हैं, परंतु उसका अपना जीनोम नहीं होता; केन्द्रक, माइटोकॉन्ड्रिया और हरितलवक में DNA होता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q53 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Biology",
+  "topic": "Plant Tissues",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following is NOT a component of conducting tissue in plants?",
+  "options": [
+   "Fibres",
+   "Tracheids",
+   "Pericycle",
+   "Sieve tubes"
+  ],
+  "answer": 2,
+  "solution": "Pericycle is a root cell layer giving rise to lateral roots, not a vascular conducting tissue.",
+  "question_hi": "निम्नलिखित में से कौन-सा पादपों के संवहन ऊतक का घटक नहीं है?",
+  "options_hi": [
+   "रेशे (Fibres)",
+   "वाहिनिकाएँ (Tracheids)",
+   "परिरंभ (Pericycle)",
+   "चालनी नलिकाएँ (Sieve tubes)"
+  ],
+  "solution_hi": "परिरंभ जड़ की कोशिका-परत है जिससे पार्श्व जड़ें बनती हैं; यह संवहन ऊतक नहीं है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q147 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Biology",
+  "topic": "Human Physiology",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following statements regarding Electrocardiogram is correct?",
+  "options": [
+   "Electrocardiogram is graphical representation of electrical activity of cornea",
+   "Electrocardiogram is graphical representation of activity of kidney",
+   "Electrocardiogram is graphical representation of activity of brain",
+   "Electrocardiogram is graphical representation of electrical activity of heart"
+  ],
+  "answer": 3,
+  "solution": "An electrocardiogram (ECG) records the electrical activity of the heart over time.",
+  "question_hi": "इलेक्ट्रोकार्डियोग्राम के संबंध में निम्नलिखित में से कौन-सा कथन सही है?",
+  "options_hi": [
+   "इलेक्ट्रोकार्डियोग्राम कॉर्निया की विद्युत गतिविधि का आलेखीय निरूपण है",
+   "इलेक्ट्रोकार्डियोग्राम गुर्दे की गतिविधि का आलेखीय निरूपण है",
+   "इलेक्ट्रोकार्डियोग्राम मस्तिष्क की गतिविधि का आलेखीय निरूपण है",
+   "इलेक्ट्रोकार्डियोग्राम हृदय की विद्युत गतिविधि का आलेखीय निरूपण है"
+  ],
+  "solution_hi": "इलेक्ट्रोकार्डियोग्राम (ECG) समय के साथ हृदय की विद्युत गतिविधि को दर्ज करता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q148 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Biology",
+  "topic": "Antibiotic Resistance",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following statements regarding Penicillin is correct?",
+  "options": [
+   "Penicillin-resistant bacteria can store this antibiotic in vacuole",
+   "Penicillin-resistant bacteria can degrade this antibiotic by an enzyme called beta-lactamase",
+   "Penicillin-resistant bacteria can degrade this antibiotic by an enzyme called lactic acid dehydrogenase",
+   "Penicillin is not absorbed by bacteria; so most bacteria are resistant"
+  ],
+  "answer": 1,
+  "solution": "Resistant bacteria produce beta-lactamase, which breaks penicillin's beta-lactam ring and inactivates it.",
+  "question_hi": "पेनिसिलिन के संबंध में निम्नलिखित में से कौन-सा कथन सही है?",
+  "options_hi": [
+   "पेनिसिलिन-प्रतिरोधी जीवाणु इस प्रतिजैविक को रिक्तिका में संचित कर सकते हैं",
+   "पेनिसिलिन-प्रतिरोधी जीवाणु बीटा-लैक्टामेज़ नामक एंज़ाइम द्वारा इस प्रतिजैविक को नष्ट कर सकते हैं",
+   "पेनिसिलिन-प्रतिरोधी जीवाणु लैक्टिक एसिड डिहाइड्रोजेनेज़ नामक एंज़ाइम द्वारा इस प्रतिजैविक को नष्ट कर सकते हैं",
+   "पेनिसिलिन जीवाणुओं द्वारा अवशोषित नहीं होता; इसलिए अधिकांश जीवाणु प्रतिरोधी हैं"
+  ],
+  "solution_hi": "प्रतिरोधी जीवाणु बीटा-लैक्टामेज़ बनाते हैं, जो पेनिसिलिन की बीटा-लैक्टम वलय तोड़कर उसे निष्क्रिय कर देता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q57 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Physics",
+  "topic": "Energy",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following energy is stored in the links between the atoms?",
+  "options": [
+   "Nuclear energy",
+   "Chemical energy",
+   "Potential energy",
+   "Thermal energy"
+  ],
+  "answer": 1,
+  "solution": "Chemical energy is stored in chemical bonds between atoms and is released or absorbed in reactions.",
+  "question_hi": "परमाणुओं के बीच के बंधनों में निम्नलिखित में से कौन-सी ऊर्जा संचित होती है?",
+  "options_hi": [
+   "नाभिकीय ऊर्जा",
+   "रासायनिक ऊर्जा",
+   "स्थितिज ऊर्जा",
+   "तापीय ऊर्जा"
+  ],
+  "solution_hi": "रासायनिक ऊर्जा परमाणुओं के बीच रासायनिक बंधनों में संचित होती है और अभिक्रियाओं में मुक्त या अवशोषित होती है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q59 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Physics",
+  "topic": "Energy Transformation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The correct sequence of energy transfer that occurs when an apple falls to the ground is",
+  "options": [
+   "Gravitational potential energy to heat energy to air to kinetic energy to heat energy to ground and apple to sound energy",
+   "Gravitational potential energy to sound energy to kinetic energy to heat energy to air + heat energy to ground and apple",
+   "Gravitational potential energy to kinetic energy to heat energy to air to heat energy to ground and apple to sound energy",
+   "Gravitational potential energy to kinetic energy to sound energy to heat energy to air to heat energy to ground and apple"
+  ],
+  "answer": 2,
+  "solution": "Potential energy becomes kinetic energy; air resistance makes heat, and impact produces heat and sound.",
+  "question_hi": "जब एक सेब ज़मीन पर गिरता है, तो ऊर्जा स्थानांतरण का सही क्रम है",
+  "options_hi": [
+   "गुरुत्वीय स्थितिज ऊर्जा से वायु को ऊष्मा ऊर्जा से गतिज ऊर्जा से भूमि व सेब को ऊष्मा ऊर्जा से ध्वनि ऊर्जा",
+   "गुरुत्वीय स्थितिज ऊर्जा से ध्वनि ऊर्जा से गतिज ऊर्जा से वायु को ऊष्मा + भूमि व सेब को ऊष्मा ऊर्जा",
+   "गुरुत्वीय स्थितिज ऊर्जा से गतिज ऊर्जा से वायु को ऊष्मा ऊर्जा से भूमि व सेब को ऊष्मा ऊर्जा से ध्वनि ऊर्जा",
+   "गुरुत्वीय स्थितिज ऊर्जा से गतिज ऊर्जा से ध्वनि ऊर्जा से वायु को ऊष्मा ऊर्जा से भूमि व सेब को ऊष्मा ऊर्जा"
+  ],
+  "solution_hi": "स्थितिज ऊर्जा गतिज ऊर्जा बनती है; वायु-प्रतिरोध से ऊष्मा और टक्कर से ऊष्मा व ध्वनि उत्पन्न होती है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q60 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Physics",
+  "topic": "Nuclear Energy",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following minerals is used as a fuel in nuclear power stations?",
+  "options": [
+   "Bauxite",
+   "Quartz",
+   "Feldspar",
+   "Pitchblende"
+  ],
+  "answer": 3,
+  "solution": "Pitchblende (uraninite) is the primary ore of uranium, the fuel in nuclear fission reactors.",
+  "question_hi": "नाभिकीय विद्युत केंद्रों में ईंधन के रूप में निम्नलिखित में से किस खनिज का उपयोग होता है?",
+  "options_hi": [
+   "बॉक्साइट",
+   "क्वार्ट्ज़",
+   "फेल्डस्पार",
+   "पिचब्लेंड"
+  ],
+  "solution_hi": "पिचब्लेंड (यूरेनिनाइट) यूरेनियम का प्रमुख अयस्क है, जो नाभिकीय विखंडन रिएक्टरों का ईंधन है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q77 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Physics",
+  "topic": "Electrostatics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following can charge an insulator?",
+  "options": [
+   "Current electricity",
+   "Static electricity",
+   "Magnetic field",
+   "Gravitational field"
+  ],
+  "answer": 1,
+  "solution": "Static electricity can charge an insulator, as charge builds up on its surface instead of flowing away.",
+  "question_hi": "निम्नलिखित में से कौन एक कुचालक को आवेशित कर सकता है?",
+  "options_hi": [
+   "धारा विद्युत",
+   "स्थिर विद्युत",
+   "चुंबकीय क्षेत्र",
+   "गुरुत्वाकर्षण क्षेत्र"
+  ],
+  "solution_hi": "स्थिर विद्युत कुचालक को आवेशित कर सकती है, क्योंकि आवेश बहने के बजाय उसकी सतह पर जमा होता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q81 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Physics",
+  "topic": "Nuclear Reactor",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Basic scientific principle behind a nuclear reactor is",
+  "options": [
+   "Nuclear fusion",
+   "Controlled nuclear fusion",
+   "Uncontrolled nuclear fission",
+   "Controlled nuclear fission"
+  ],
+  "answer": 3,
+  "solution": "A nuclear reactor works on controlled nuclear fission, regulating the chain reaction for steady energy release.",
+  "question_hi": "नाभिकीय रिएक्टर के पीछे मूल वैज्ञानिक सिद्धांत है",
+  "options_hi": [
+   "नाभिकीय संलयन",
+   "नियंत्रित नाभिकीय संलयन",
+   "अनियंत्रित नाभिकीय विखंडन",
+   "नियंत्रित नाभिकीय विखंडन"
+  ],
+  "solution_hi": "नाभिकीय रिएक्टर नियंत्रित नाभिकीय विखंडन पर कार्य करता है, जिसमें स्थिर ऊर्जा के लिए शृंखला अभिक्रिया नियंत्रित रहती है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q98 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Physics",
+  "topic": "Units and Measurement",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Light year is a unit of measurement of",
+  "options": [
+   "very large distances",
+   "time interval in years",
+   "amount of light received on earth in a year",
+   "mass of atoms"
+  ],
+  "answer": 0,
+  "solution": "A light year is the distance light travels in one year, used for very large astronomical distances.",
+  "question_hi": "प्रकाश वर्ष निम्नलिखित के मापन की इकाई है",
+  "options_hi": [
+   "बहुत बड़ी दूरियाँ",
+   "वर्षों में समय अंतराल",
+   "एक वर्ष में पृथ्वी पर प्राप्त प्रकाश की मात्रा",
+   "परमाणुओं का द्रव्यमान"
+  ],
+  "solution_hi": "प्रकाश वर्ष वह दूरी है जो प्रकाश एक वर्ष में तय करता है; इसका उपयोग बहुत बड़ी खगोलीय दूरियों के लिए होता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q99 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Physics",
+  "topic": "Optics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The focal length of the objective lens of a telescope is 50 cm. If the magnification of the telescope is 25, then the focal length of the eye-piece is",
+  "options": [
+   "12.5 cm",
+   "5 cm",
+   "2 cm",
+   "10 cm"
+  ],
+  "answer": 2,
+  "solution": "Magnification = objective focal length / eye-piece focal length, so eye-piece = 50/25 = 2 cm.",
+  "question_hi": "एक दूरबीन के अभिदृश्यक लेंस की फोकस दूरी 50 cm है। यदि दूरबीन का आवर्धन 25 है, तो नेत्रिका की फोकस दूरी है",
+  "options_hi": [
+   "12.5 cm",
+   "5 cm",
+   "2 cm",
+   "10 cm"
+  ],
+  "solution_hi": "आवर्धन = अभिदृश्यक की फोकस दूरी / नेत्रिका की फोकस दूरी, अतः नेत्रिका = 50/25 = 2 cm।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q100 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Physics",
+  "topic": "Forces",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following forces is non-central and non-conservative?",
+  "options": [
+   "Frictional force",
+   "Electric force",
+   "Gravitational force",
+   "Mechanical force"
+  ],
+  "answer": 0,
+  "solution": "Friction is non-central and non-conservative; electric and gravitational forces are central and conservative.",
+  "question_hi": "निम्नलिखित में से कौन-सा बल अकेंद्रीय और असंरक्षी है?",
+  "options_hi": [
+   "घर्षण बल",
+   "विद्युत बल",
+   "गुरुत्वाकर्षण बल",
+   "यांत्रिक बल"
+  ],
+  "solution_hi": "घर्षण अकेंद्रीय और असंरक्षी है; विद्युत और गुरुत्वाकर्षण बल केंद्रीय और संरक्षी हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q110 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Physics",
+  "topic": "Gravitation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Suppose there are two planets, 1 and 2, having the same density but their radii are R1 and R2 respectively, where R1 > R2. The accelerations due to gravity on the surface of these planets are related as",
+  "options": [
+   "g1 > g2",
+   "g1 = g2",
+   "g1 < g2",
+   "Can't say anything"
+  ],
+  "answer": 0,
+  "solution": "For equal density, surface gravity is proportional to radius, so the larger planet has larger g.",
+  "question_hi": "मान लीजिए दो ग्रह 1 और 2 हैं, जिनका घनत्व समान है परंतु त्रिज्याएँ क्रमशः R1 और R2 हैं, जहाँ R1 > R2 है। इन ग्रहों की सतह पर गुरुत्वीय त्वरण का संबंध है",
+  "options_hi": [
+   "g1 > g2",
+   "g1 = g2",
+   "g1 < g2",
+   "कुछ नहीं कहा जा सकता"
+  ],
+  "solution_hi": "समान घनत्व पर सतह का गुरुत्व त्रिज्या के समानुपाती होता है, अतः बड़े ग्रह का g अधिक होगा।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q113 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Physics",
+  "topic": "Units and Measurement",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "1 dyne (a unit of force in CGS system) equals to",
+  "options": [
+   "10^3 g cm/s^2",
+   "10^-3 g cm/s^2",
+   "10^5 kg m/s^2",
+   "10^-5 kg m/s^2"
+  ],
+  "answer": 3,
+  "solution": "1 dyne = 1 g cm/s^2 = 10^-5 kg m/s^2.",
+  "question_hi": "1 डाइन (CGS पद्धति में बल की इकाई) बराबर है",
+  "options_hi": [
+   "10^3 g cm/s^2",
+   "10^-3 g cm/s^2",
+   "10^5 kg m/s^2",
+   "10^-5 kg m/s^2"
+  ],
+  "solution_hi": "1 डाइन = 1 g cm/s^2 = 10^-5 kg m/s^2 होता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q116 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Physics",
+  "topic": "Astrophysics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "'Black hole' is a",
+  "options": [
+   "huge black star which has zero acceleration due to gravity on its surface",
+   "star which has moderate acceleration due to gravity on its surface",
+   "star which has collapsed into itself and has large acceleration due to gravity on its surface",
+   "star which has collapsed into itself and has zero acceleration due to gravity on its surface"
+  ],
+  "answer": 2,
+  "solution": "A black hole is a collapsed massive star whose gravity is so large that even light cannot escape.",
+  "question_hi": "'ब्लैक होल' है",
+  "options_hi": [
+   "एक विशाल काला तारा जिसकी सतह पर गुरुत्वीय त्वरण शून्य है",
+   "एक तारा जिसकी सतह पर गुरुत्वीय त्वरण मध्यम है",
+   "एक तारा जो स्वयं में ढह गया है और जिसकी सतह पर गुरुत्वीय त्वरण बहुत अधिक है",
+   "एक तारा जो स्वयं में ढह गया है और जिसकी सतह पर गुरुत्वीय त्वरण शून्य है"
+  ],
+  "solution_hi": "ब्लैक होल ढहा हुआ विशाल तारा है, जिसका गुरुत्व इतना अधिक है कि प्रकाश भी नहीं निकल सकता।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q120 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Physics",
+  "topic": "Electricity",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A fuse wire must be",
+  "options": [
+   "conducting and of low melting point",
+   "conducting and of high melting point",
+   "insulator and of high melting point",
+   "insulator and of low melting point"
+  ],
+  "answer": 0,
+  "solution": "A fuse wire conducts current and melts at low temperature to break the circuit on excess current.",
+  "question_hi": "फ्यूज़ तार होना चाहिए",
+  "options_hi": [
+   "चालक और निम्न गलनांक वाला",
+   "चालक और उच्च गलनांक वाला",
+   "कुचालक और उच्च गलनांक वाला",
+   "कुचालक और निम्न गलनांक वाला"
+  ],
+  "solution_hi": "फ्यूज़ तार धारा का चालन करता है और अधिक धारा पर निम्न तापमान पर पिघलकर परिपथ तोड़ देता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q62 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Chemistry",
+  "topic": "Fuels",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following is an example of a clean fuel?",
+  "options": [
+   "Coke",
+   "Propane",
+   "Petrol",
+   "Wax"
+  ],
+  "answer": 1,
+  "solution": "Propane burns more completely with fewer pollutants than coke, petrol or wax.",
+  "question_hi": "निम्नलिखित में से कौन स्वच्छ ईंधन का उदाहरण है?",
+  "options_hi": [
+   "कोक",
+   "प्रोपेन",
+   "पेट्रोल",
+   "मोम"
+  ],
+  "solution_hi": "प्रोपेन कोक, पेट्रोल या मोम की तुलना में अधिक पूर्ण रूप से और कम प्रदूषकों के साथ जलता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q65 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Chemistry",
+  "topic": "Paints",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following is used as a binder in paints?",
+  "options": [
+   "Titanium dioxide",
+   "Novolac",
+   "Phthalocyanine",
+   "Silicones"
+  ],
+  "answer": 3,
+  "solution": "Silicones are used as binders in paints and coatings; titanium dioxide and phthalocyanine are pigments.",
+  "question_hi": "रंगों (पेंट) में बंधक के रूप में निम्नलिखित में से किसका उपयोग होता है?",
+  "options_hi": [
+   "टाइटेनियम डाइऑक्साइड",
+   "नोवोलैक",
+   "फ्थैलोसायनिन",
+   "सिलिकॉन"
+  ],
+  "solution_hi": "सिलिकॉन पेंट और लेपों में बंधक के रूप में प्रयुक्त होते हैं; टाइटेनियम डाइऑक्साइड और फ्थैलोसायनिन वर्णक हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q84 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Chemistry",
+  "topic": "Chemical Reactions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Dinitrogen (N2) and dioxygen (O2) are the main constituents of air but they do not react with each other to form oxides of nitrogen because",
+  "options": [
+   "the reaction requires initiation by a catalyst",
+   "oxides of nitrogen are unstable",
+   "the reaction is endothermic and requires very high temperature",
+   "the stoichiometry of N2 and O2 in air is not ideal for the reaction to take place"
+  ],
+  "answer": 2,
+  "solution": "Forming nitrogen oxides from N2 and O2 is highly endothermic and needs very high temperature, as in lightning.",
+  "question_hi": "डाइनाइट्रोजन (N2) और डाइऑक्सीजन (O2) वायु के मुख्य घटक हैं, परंतु वे नाइट्रोजन के ऑक्साइड बनाने के लिए परस्पर अभिक्रिया नहीं करते, क्योंकि",
+  "options_hi": [
+   "अभिक्रिया को उत्प्रेरक द्वारा आरंभ करना आवश्यक है",
+   "नाइट्रोजन के ऑक्साइड अस्थायी हैं",
+   "अभिक्रिया ऊष्माशोषी है और उसे बहुत उच्च तापमान चाहिए",
+   "वायु में N2 और O2 का अनुपात अभिक्रिया के लिए आदर्श नहीं है"
+  ],
+  "solution_hi": "N2 और O2 से नाइट्रोजन ऑक्साइड बनना अत्यंत ऊष्माशोषी है और इसके लिए बिजली गिरने जैसा बहुत उच्च तापमान चाहिए।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q86 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Chemistry",
+  "topic": "Equivalent Weight",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The equivalent weight of oxalic acid in C2H2O4.2H2O is",
+  "options": [
+   "45",
+   "63",
+   "90",
+   "126"
+  ],
+  "answer": 1,
+  "solution": "Molar mass of oxalic acid dihydrate is 126 and it is diprotic, so equivalent weight = 126/2 = 63.",
+  "question_hi": "C2H2O4.2H2O में ऑक्सैलिक अम्ल का तुल्यांकी भार है",
+  "options_hi": [
+   "45",
+   "63",
+   "90",
+   "126"
+  ],
+  "solution_hi": "ऑक्सैलिक अम्ल डाइहाइड्रेट का मोलर द्रव्यमान 126 है और यह द्विक्षारकी है, अतः तुल्यांकी भार = 126/2 = 63।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q102 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Chemistry",
+  "topic": "Acids and Carbonates",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following will NOT produce carbon dioxide on reacting with an aqueous solution of hydrochloric acid?",
+  "options": [
+   "Limestone",
+   "Quick Lime",
+   "Chalk",
+   "Marble"
+  ],
+  "answer": 1,
+  "solution": "Quick lime is calcium oxide and gives calcium chloride and water with HCl; the others are calcium carbonate and release CO2.",
+  "question_hi": "निम्नलिखित में से कौन हाइड्रोक्लोरिक अम्ल के जलीय विलयन से अभिक्रिया पर कार्बन डाइऑक्साइड उत्पन्न नहीं करेगा?",
+  "options_hi": [
+   "चूना पत्थर",
+   "बिना बुझा चूना (Quick Lime)",
+   "चॉक",
+   "संगमरमर"
+  ],
+  "solution_hi": "बिना बुझा चूना कैल्शियम ऑक्साइड है और HCl से कैल्शियम क्लोराइड व जल देता है; अन्य कैल्शियम कार्बोनेट हैं और CO2 छोड़ते हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q109 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Chemistry",
+  "topic": "Calcium Compounds",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Tooth enamel is made up of which one of the following calcium compounds?",
+  "options": [
+   "Calcium carbonate",
+   "Calcium sulphate",
+   "Calcium hydroxide",
+   "Calcium phosphate"
+  ],
+  "answer": 3,
+  "solution": "Tooth enamel is mainly hydroxyapatite, a form of calcium phosphate.",
+  "question_hi": "दाँत का इनेमल निम्नलिखित में से किस कैल्शियम यौगिक से बना होता है?",
+  "options_hi": [
+   "कैल्शियम कार्बोनेट",
+   "कैल्शियम सल्फेट",
+   "कैल्शियम हाइड्रॉक्साइड",
+   "कैल्शियम फॉस्फेट"
+  ],
+  "solution_hi": "दाँत का इनेमल मुख्यतः हाइड्रॉक्सीएपेटाइट से बना है, जो कैल्शियम फॉस्फेट का एक रूप है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q66 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Geography",
+  "topic": "Air Mass",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following is NOT true in reference to Air mass?",
+  "options": [
+   "Air mass forms either in tropical or in polar region",
+   "Air mass develops on continents as well as over ocean",
+   "Air mass develops in a cyclonic condition",
+   "Air mass changes the weather conditions"
+  ],
+  "answer": 2,
+  "solution": "Air masses develop under anticyclonic conditions where air stagnates over a source region.",
+  "question_hi": "वायु राशि (Air mass) के संदर्भ में निम्नलिखित में से कौन-सा सत्य नहीं है?",
+  "options_hi": [
+   "वायु राशि उष्णकटिबंधीय या ध्रुवीय क्षेत्र में बनती है",
+   "वायु राशि महाद्वीपों तथा महासागर पर विकसित होती है",
+   "वायु राशि चक्रवातीय स्थिति में विकसित होती है",
+   "वायु राशि मौसम की स्थितियाँ बदलती है"
+  ],
+  "solution_hi": "वायु राशियाँ प्रतिचक्रवातीय स्थितियों में विकसित होती हैं, जहाँ वायु स्रोत क्षेत्र पर स्थिर रहती है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q67 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Geography",
+  "topic": "Institutions",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "National Water Academy, a centre of excellence in training and capacity building in water resource, is located at",
+  "options": [
+   "New Delhi",
+   "Kolkata",
+   "Pune",
+   "Chennai"
+  ],
+  "answer": 2,
+  "solution": "The National Water Academy is located in Pune, Maharashtra, under the Central Water Commission.",
+  "question_hi": "राष्ट्रीय जल अकादमी, जल संसाधन में प्रशिक्षण और क्षमता निर्माण का उत्कृष्टता केंद्र, स्थित है",
+  "options_hi": [
+   "नई दिल्ली",
+   "कोलकाता",
+   "पुणे",
+   "चेन्नई"
+  ],
+  "solution_hi": "राष्ट्रीय जल अकादमी महाराष्ट्र के पुणे में केंद्रीय जल आयोग के अधीन स्थित है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q69 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Geography",
+  "topic": "Agriculture",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "\"Viticulture\" is a common feature of which one of the following Australian cities?",
+  "options": [
+   "Adelaide",
+   "Darwin",
+   "Hobart",
+   "Brisbane"
+  ],
+  "answer": 0,
+  "solution": "Adelaide in South Australia is famous for viticulture, including the Barossa Valley wine region.",
+  "question_hi": "\"अंगूर की खेती (Viticulture)\" निम्नलिखित में से किस ऑस्ट्रेलियाई शहर की सामान्य विशेषता है?",
+  "options_hi": [
+   "एडिलेड",
+   "डार्विन",
+   "होबार्ट",
+   "ब्रिस्बेन"
+  ],
+  "solution_hi": "दक्षिण ऑस्ट्रेलिया का एडिलेड अंगूर की खेती के लिए प्रसिद्ध है, जिसमें बरोसा घाटी शराब क्षेत्र शामिल है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q70 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Geography",
+  "topic": "Local Winds",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "\"Shamal\" warm and dry wind is a \"Local\" wind found in",
+  "options": [
+   "East Asia",
+   "West Coast of Canada",
+   "Sahara of Africa",
+   "Mesopotamia"
+  ],
+  "answer": 3,
+  "solution": "The Shamal is a northwesterly dry wind over Iraq and the Persian Gulf region, i.e. Mesopotamia.",
+  "question_hi": "\"शामल\" गर्म और शुष्क पवन एक \"स्थानीय\" पवन है, जो पाई जाती है",
+  "options_hi": [
+   "पूर्वी एशिया में",
+   "कनाडा के पश्चिमी तट पर",
+   "अफ्रीका के सहारा में",
+   "मेसोपोटामिया में"
+  ],
+  "solution_hi": "शामल इराक और फारस की खाड़ी क्षेत्र अर्थात मेसोपोटामिया पर बहने वाली उत्तर-पश्चिमी शुष्क पवन है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q71 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Geography",
+  "topic": "Rainfall",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "\"Inversion of Rainfall\" is associated with",
+  "options": [
+   "Orographic rainfall",
+   "Convectional rainfall",
+   "Cyclonic rainfall (Tropical)",
+   "Cyclonic rainfall (Temperate)"
+  ],
+  "answer": 3,
+  "solution": "Inversion of rainfall is associated with temperate cyclonic rainfall.",
+  "question_hi": "\"वर्षा का व्युत्क्रमण (Inversion of Rainfall)\" संबंधित है",
+  "options_hi": [
+   "पर्वतीय वर्षा से",
+   "संवहनी वर्षा से",
+   "चक्रवातीय वर्षा (उष्णकटिबंधीय) से",
+   "चक्रवातीय वर्षा (शीतोष्ण) से"
+  ],
+  "solution_hi": "वर्षा का व्युत्क्रमण शीतोष्ण चक्रवातीय वर्षा से संबंधित है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q89 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Geography",
+  "topic": "Rivers of India",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "River Sarda drains in the Northern Plains of Uttar Pradesh. Before entering in the Plains, Sarda is known as",
+  "options": [
+   "Seraawon",
+   "Bhagirathi",
+   "Kali",
+   "Pindar"
+  ],
+  "answer": 2,
+  "solution": "In its upper course in Uttarakhand, the Sarda is known as the Kali river.",
+  "question_hi": "शारदा नदी उत्तर प्रदेश के उत्तरी मैदानों में बहती है। मैदानों में प्रवेश करने से पहले शारदा कहलाती है",
+  "options_hi": [
+   "सेरावोन",
+   "भागीरथी",
+   "काली",
+   "पिंडर"
+  ],
+  "solution_hi": "उत्तराखंड में अपने ऊपरी प्रवाह में शारदा को काली नदी कहा जाता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q104 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Geography",
+  "topic": "Weathering",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following is an example of Salt-Crystal growth?",
+  "options": [
+   "Chemical weathering",
+   "Physical weathering",
+   "Biological weathering",
+   "Bio-chemical weathering"
+  ],
+  "answer": 1,
+  "solution": "Salt-crystal growth is physical (mechanical) weathering, as growing crystals crack rock.",
+  "question_hi": "निम्नलिखित में से कौन लवण-क्रिस्टल वृद्धि का उदाहरण है?",
+  "options_hi": [
+   "रासायनिक अपक्षय",
+   "भौतिक अपक्षय",
+   "जैविक अपक्षय",
+   "जैव-रासायनिक अपक्षय"
+  ],
+  "solution_hi": "लवण-क्रिस्टल वृद्धि भौतिक (यांत्रिक) अपक्षय है, क्योंकि बढ़ते क्रिस्टल चट्टान को तोड़ते हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q106 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Geography",
+  "topic": "Earthquakes",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements relating to Richter scale: 1. It was devised in 1935 by Charles F. Richter 2. It describes the quantity of energy released by a single earthquake 3. Richter Scale has no upper limit. Which of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "1 and 2 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 3,
+  "solution": "All three are correct: devised by Richter in 1935, it measures earthquake energy release and has no theoretical upper limit.",
+  "question_hi": "रिक्टर पैमाने से संबंधित निम्नलिखित कथनों पर विचार कीजिए: 1. इसे 1935 में चार्ल्स एफ. रिक्टर ने बनाया था 2. यह एक भूकंप द्वारा मुक्त ऊर्जा की मात्रा का वर्णन करता है 3. रिक्टर पैमाने की कोई ऊपरी सीमा नहीं है। उपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 1 और 2",
+   "केवल 2 और 3",
+   "1, 2 और 3"
+  ],
+  "solution_hi": "तीनों सही हैं: रिक्टर ने इसे 1935 में बनाया, यह भूकंप की ऊर्जा मापता है और इसकी कोई सैद्धांतिक ऊपरी सीमा नहीं है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q108 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Geography",
+  "topic": "Tides",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the time gap in occurrence of two successive tides at a given place on the ocean surface?",
+  "options": [
+   "12 hours",
+   "12 hours 26 minutes",
+   "24 hours",
+   "24 hours 52 minutes"
+  ],
+  "answer": 1,
+  "solution": "Successive high tides are about 12 hours 26 minutes apart, half the lunar day of 24 hours 52 minutes.",
+  "question_hi": "महासागर की सतह पर किसी स्थान पर दो क्रमागत ज्वारों के बीच समय का अंतर क्या है?",
+  "options_hi": [
+   "12 घंटे",
+   "12 घंटे 26 मिनट",
+   "24 घंटे",
+   "24 घंटे 52 मिनट"
+  ],
+  "solution_hi": "क्रमागत उच्च ज्वार लगभग 12 घंटे 26 मिनट के अंतर पर आते हैं, जो 24 घंटे 52 मिनट के चंद्र दिवस का आधा है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q124 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Geography",
+  "topic": "Drainage",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Brahmaputra and Indus rivers are antecedent rivers. Which one of the following may be the true definition of an antecedent drainage?",
+  "options": [
+   "Which follows the initial slope of the Himalaya",
+   "Which existed before the Himalayan range came into existence",
+   "Which followed the dip or rock beds of the Himalaya",
+   "Which followed the strikes of rock beds of the Himalaya"
+  ],
+  "answer": 1,
+  "solution": "Antecedent rivers existed before the Himalayas rose and cut through the rising range keeping their course.",
+  "question_hi": "ब्रह्मपुत्र और सिंधु नदियाँ पूर्ववर्ती नदियाँ हैं। निम्नलिखित में से कौन पूर्ववर्ती अपवाह की सही परिभाषा हो सकती है?",
+  "options_hi": [
+   "जो हिमालय के प्रारंभिक ढाल का अनुसरण करता है",
+   "जो हिमालय पर्वत श्रेणी के अस्तित्व में आने से पहले विद्यमान था",
+   "जो हिमालय की शैल-परतों के झुकाव का अनुसरण करता था",
+   "जो हिमालय की शैल-परतों की दिशा का अनुसरण करता था"
+  ],
+  "solution_hi": "पूर्ववर्ती नदियाँ हिमालय के उठने से पहले विद्यमान थीं और अपना मार्ग बनाए रखते हुए उठती श्रेणी को काटती रहीं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q73 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "History",
+  "topic": "Revolt of 1857",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The Azamgarh Proclamation of August 25, 1857 stressed on which one of the following issues?",
+  "options": [
+   "Hindu-Muslim divide",
+   "Support to the English Government",
+   "The return of the Badshahi",
+   "The imposition of heavy Jumas (revenue demand)"
+  ],
+  "answer": 3,
+  "solution": "The Azamgarh Proclamation stressed the oppressive heavy revenue (Juma) demands imposed by the British.",
+  "question_hi": "25 अगस्त 1857 की आज़मगढ़ घोषणा में निम्नलिखित में से किस मुद्दे पर बल दिया गया था?",
+  "options_hi": [
+   "हिंदू-मुस्लिम विभाजन",
+   "अंग्रेज़ सरकार का समर्थन",
+   "बादशाही की वापसी",
+   "भारी जुमा (राजस्व माँग) का आरोपण"
+  ],
+  "solution_hi": "आज़मगढ़ घोषणा में अंग्रेज़ों द्वारा लगाई गई भारी राजस्व (जुमा) माँगों पर बल दिया गया था।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q75 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "History",
+  "topic": "Gandhi and Business",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Which Indian businessman favoured 'healthy capitalism' in helping Gandhiji to work towards a 'common object'?",
+  "options": [
+   "Ghanshyam Das Birla",
+   "Ambalal Sarabhai",
+   "Sir Biren Mookerjee",
+   "T. T. Krishnamachari"
+  ],
+  "answer": 0,
+  "solution": "Ghanshyam Das Birla, a close associate of Gandhi, advocated healthy capitalism toward a common national object.",
+  "question_hi": "किस भारतीय व्यवसायी ने 'साझा उद्देश्य' की दिशा में गांधीजी की सहायता हेतु 'स्वस्थ पूंजीवाद' का समर्थन किया था?",
+  "options_hi": [
+   "घनश्याम दास बिड़ला",
+   "अंबालाल साराभाई",
+   "सर बीरेन मुखर्जी",
+   "टी. टी. कृष्णमाचारी"
+  ],
+  "solution_hi": "गांधीजी के निकट सहयोगी घनश्याम दास बिड़ला ने साझा राष्ट्रीय उद्देश्य हेतु स्वस्थ पूंजीवाद का समर्थन किया था।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q93 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "History",
+  "topic": "Mughal India",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Statement I: Abul Fazl shaped, represented and articulated the ideas associated with the reign of Akbar. Statement II: The qualities of Abul Fazl impressed Akbar who found the former suitable as an adviser and spokesperson for his policies.",
+  "options": [
+   "Both the statements are individually true and Statement II is the correct explanation of Statement I",
+   "Both the statements are individually true and Statement II is NOT the correct explanation of Statement I",
+   "Statement I is true but Statement II is false",
+   "Statement I is false but Statement II is true"
+  ],
+  "answer": 0,
+  "solution": "Both are true, and Akbar's trust in Abul Fazl as adviser and spokesperson explains his role in articulating Akbar's ideas.",
+  "question_hi": "कथन I: अबुल फ़ज़ल ने अकबर के शासन से जुड़े विचारों को आकार दिया, प्रस्तुत किया और व्यक्त किया। कथन II: अबुल फ़ज़ल के गुणों से अकबर प्रभावित हुए और उन्होंने उसे अपनी नीतियों के सलाहकार व प्रवक्ता के रूप में उपयुक्त पाया।",
+  "options_hi": [
+   "दोनों कथन अलग-अलग सत्य हैं और कथन II, कथन I की सही व्याख्या है",
+   "दोनों कथन अलग-अलग सत्य हैं और कथन II, कथन I की सही व्याख्या नहीं है",
+   "कथन I सत्य है परंतु कथन II असत्य है",
+   "कथन I असत्य है परंतु कथन II सत्य है"
+  ],
+  "solution_hi": "दोनों सत्य हैं, और सलाहकार व प्रवक्ता के रूप में अबुल फ़ज़ल पर अकबर का विश्वास ही अकबर के विचार व्यक्त करने में उसकी भूमिका की व्याख्या करता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q95 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "History",
+  "topic": "British Administration",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Statement I: The British ruled India through a modern bureaucracy headed by the Indian Civil Service, whose members were recruited through merit based on open competition. Statement II: The Indian Civil Service was based on the wholehearted participation of Indians.",
+  "options": [
+   "Both the statements are individually true and Statement II is the correct explanation of Statement I",
+   "Both the statements are individually true and Statement II is NOT the correct explanation of Statement I",
+   "Statement I is true but Statement II is false",
+   "Statement I is false but Statement II is true"
+  ],
+  "answer": 2,
+  "solution": "The ICS was recruited by open competition, but Indians were largely excluded, so Statement II is false.",
+  "question_hi": "कथन I: अंग्रेज़ों ने भारत पर आधुनिक नौकरशाही के माध्यम से शासन किया, जिसके शीर्ष पर भारतीय सिविल सेवा थी और जिसके सदस्य खुली प्रतियोगिता के आधार पर योग्यता से भर्ती होते थे। कथन II: भारतीय सिविल सेवा भारतीयों की पूर्ण भागीदारी पर आधारित थी।",
+  "options_hi": [
+   "दोनों कथन अलग-अलग सत्य हैं और कथन II, कथन I की सही व्याख्या है",
+   "दोनों कथन अलग-अलग सत्य हैं और कथन II, कथन I की सही व्याख्या नहीं है",
+   "कथन I सत्य है परंतु कथन II असत्य है",
+   "कथन I असत्य है परंतु कथन II सत्य है"
+  ],
+  "solution_hi": "ICS में भर्ती खुली प्रतियोगिता से होती थी, परंतु भारतीय अधिकांशतः बाहर रखे जाते थे, अतः कथन II असत्य है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q126 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "History",
+  "topic": "Napoleonic Wars",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The treaty of Schonbrunn (1809) was signed after which one of the following battles?",
+  "options": [
+   "Battle of Austerlitz",
+   "Battle of Tilsit",
+   "Battle of Wagram",
+   "Battle of Lisbon"
+  ],
+  "answer": 2,
+  "solution": "The Treaty of Schonbrunn (1809) followed Napoleon's victory over Austria at Wagram.",
+  "question_hi": "शॉनब्रुन की संधि (1809) निम्नलिखित में से किस युद्ध के बाद हस्ताक्षरित हुई थी?",
+  "options_hi": [
+   "ऑस्टरलिट्ज़ का युद्ध",
+   "टिलसिट का युद्ध",
+   "वाग्राम का युद्ध",
+   "लिस्बन का युद्ध"
+  ],
+  "solution_hi": "शॉनब्रुन की संधि (1809) वाग्राम में ऑस्ट्रिया पर नेपोलियन की विजय के बाद हुई थी।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q128 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "History",
+  "topic": "Cold War",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The Truman Doctrine of 1947 was announced to achieve which one of the following?",
+  "options": [
+   "Containment of the USSR",
+   "Increasing agricultural production in the USA",
+   "Offering friendship to Europe",
+   "Strengthening the UNO"
+  ],
+  "answer": 0,
+  "solution": "The Truman Doctrine pledged US support against Soviet expansion, founding the containment policy.",
+  "question_hi": "1947 का ट्रूमैन सिद्धांत निम्नलिखित में से किसे प्राप्त करने के लिए घोषित किया गया था?",
+  "options_hi": [
+   "USSR का अवरोध (Containment)",
+   "USA में कृषि उत्पादन बढ़ाना",
+   "यूरोप को मित्रता का प्रस्ताव देना",
+   "UNO को सुदृढ़ करना"
+  ],
+  "solution_hi": "ट्रूमैन सिद्धांत में सोवियत विस्तार के विरुद्ध अमेरिकी समर्थन का वचन था, जिससे अवरोध नीति की नींव पड़ी।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q129 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "History",
+  "topic": "Cold War",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Which of the following statements is/are correct? 1. In 1948, Burma was admitted to the United Nations and immediately supported the USA in the Cold War 2. In 1948, Burma joined the United Nations but refused to denounce China as the aggressor in the Korean War. Select the correct answer using the code given below:",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "solution": "Burma joined the UN in 1948, stayed non-aligned, and refused to denounce China over the Korean War.",
+  "question_hi": "निम्नलिखित में से कौन-सा/से कथन सही है/हैं? 1. 1948 में बर्मा संयुक्त राष्ट्र में शामिल हुआ और तुरंत शीत युद्ध में USA का समर्थन किया 2. 1948 में बर्मा संयुक्त राष्ट्र में शामिल हुआ परंतु कोरियाई युद्ध में चीन को आक्रामक घोषित करने से इनकार कर दिया। नीचे दिए कूट से सही उत्तर चुनिए:",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1 न 2"
+  ],
+  "solution_hi": "बर्मा 1948 में संयुक्त राष्ट्र में शामिल हुआ, गुटनिरपेक्ष रहा और कोरियाई युद्ध पर चीन की निंदा करने से इनकार कर दिया।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q135 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "History",
+  "topic": "Ancient India",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "In the Manusmriti which form of marriage results from the 'voluntary union of a maiden and her lover'?",
+  "options": [
+   "Eighth form",
+   "Fifth form",
+   "Seventh form",
+   "Sixth form"
+  ],
+  "answer": 3,
+  "solution": "The Gandharva marriage, voluntary union of maiden and lover, is the sixth form in the Manusmriti.",
+  "question_hi": "मनुस्मृति में 'कन्या और उसके प्रेमी का स्वैच्छिक मिलन' किस प्रकार के विवाह का परिणाम है?",
+  "options_hi": [
+   "आठवाँ प्रकार",
+   "पाँचवाँ प्रकार",
+   "सातवाँ प्रकार",
+   "छठा प्रकार"
+  ],
+  "solution_hi": "गंधर्व विवाह, अर्थात कन्या और प्रेमी का स्वैच्छिक मिलन, मनुस्मृति में छठा प्रकार है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (I) 2019 GAT 21 Apr 2019 Q143 https://www.cavalier.in/nda-pyq/2019-i-gat",
+  "subject": "Defence",
+  "topic": "Defence Industry",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "India's first private sector Howitzer gun-making unit is located at",
+  "options": [
+   "Surat",
+   "Kolkata",
+   "Hazira",
+   "Sahibabad"
+  ],
+  "answer": 2,
+  "solution": "India's first private-sector howitzer gun unit, set up by L&T, is at Hazira, Gujarat.",
+  "question_hi": "भारत की पहली निजी क्षेत्र की हॉवित्ज़र तोप निर्माण इकाई स्थित है",
+  "options_hi": [
+   "सूरत में",
+   "कोलकाता में",
+   "हज़ीरा में",
+   "साहिबाबाद में"
+  ],
+  "solution_hi": "भारत की पहली निजी क्षेत्र की हॉवित्ज़र तोप इकाई, जो L&T द्वारा स्थापित की गई, गुजरात के हज़ीरा में है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q21 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "English",
+  "topic": "Spotting Errors",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Spot the error in the sentence: He had arrived at Cairo (a) a few months before (b) protests shook the Arab world. (c) No error (d) (parts (a), (b), (c); (d) No error)",
+  "options": [
+   "He had arrived at Cairo",
+   "a few months before",
+   "protests shook the Arab world.",
+   "No error"
+  ],
+  "answer": 0,
+  "solution": "For a city where one stays, 'in' is idiomatic, so 'arrived at Cairo' is the faulty part.",
+  "question_hi": "वाक्य में त्रुटि पहचानिए: He had arrived at Cairo (a) a few months before (b) protests shook the Arab world. (c) No error (d) (भाग (a), (b), (c); (d) कोई त्रुटि नहीं)",
+  "options_hi": [
+   "He had arrived at Cairo",
+   "a few months before",
+   "protests shook the Arab world.",
+   "No error"
+  ],
+  "solution_hi": "जिस शहर में ठहरना हो उसके लिए 'in' का प्रयोग होता है, इसलिए 'arrived at Cairo' भाग त्रुटिपूर्ण है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q22 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "English",
+  "topic": "Spotting Errors",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Spot the error in the sentence: Most of us who are older competitive runners (a) are not able to race anywhere at the same speed (b) as we do when we were 30. (c) No error (d) (parts (a), (b), (c); (d) No error)",
+  "options": [
+   "Most of us who are older competitive runners",
+   "are not able to race anywhere at the same speed",
+   "as we do when we were 30.",
+   "No error"
+  ],
+  "answer": 2,
+  "solution": "The comparison refers to the past, so it should be 'as we did when we were 30'.",
+  "question_hi": "वाक्य में त्रुटि पहचानिए: Most of us who are older competitive runners (a) are not able to race anywhere at the same speed (b) as we do when we were 30. (c) No error (d) (भाग (a), (b), (c); (d) कोई त्रुटि नहीं)",
+  "options_hi": [
+   "Most of us who are older competitive runners",
+   "are not able to race anywhere at the same speed",
+   "as we do when we were 30.",
+   "No error"
+  ],
+  "solution_hi": "तुलना भूतकाल से है, इसलिए 'as we did when we were 30' होना चाहिए।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q24 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "English",
+  "topic": "Spotting Errors",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Spot the error in the sentence: The Eastern Ghats are home of 2600 plant species (a) and this habitat fragmentation (b) can pose a serious threat to endemic plants. (c) No error (d) (parts (a), (b), (c); (d) No error)",
+  "options": [
+   "The Eastern Ghats are home of 2600 plant species",
+   "and this habitat fragmentation",
+   "can pose a serious threat to endemic plants.",
+   "No error"
+  ],
+  "answer": 0,
+  "solution": "The correct idiom is 'home to', not 'home of'.",
+  "question_hi": "वाक्य में त्रुटि पहचानिए: The Eastern Ghats are home of 2600 plant species (a) and this habitat fragmentation (b) can pose a serious threat to endemic plants. (c) No error (d) (भाग (a), (b), (c); (d) कोई त्रुटि नहीं)",
+  "options_hi": [
+   "The Eastern Ghats are home of 2600 plant species",
+   "and this habitat fragmentation",
+   "can pose a serious threat to endemic plants.",
+   "No error"
+  ],
+  "solution_hi": "सही प्रयोग 'home to' है, 'home of' नहीं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q25 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "English",
+  "topic": "Spotting Errors",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Spot the error in the sentence: Turbidity current is a fast-moving current (a) that sweeps down submarine canyons, (b) carrying sand and mud into the deep sea. (c) No error (d) (parts (a), (b), (c); (d) No error)",
+  "options": [
+   "Turbidity current is a fast-moving current",
+   "that sweeps down submarine canyons,",
+   "carrying sand and mud into the deep sea.",
+   "No error"
+  ],
+  "answer": 3,
+  "solution": "Each part is grammatically correct, so there is no error.",
+  "question_hi": "वाक्य में त्रुटि पहचानिए: Turbidity current is a fast-moving current (a) that sweeps down submarine canyons, (b) carrying sand and mud into the deep sea. (c) No error (d) (भाग (a), (b), (c); (d) कोई त्रुटि नहीं)",
+  "options_hi": [
+   "Turbidity current is a fast-moving current",
+   "that sweeps down submarine canyons,",
+   "carrying sand and mud into the deep sea.",
+   "No error"
+  ],
+  "solution_hi": "प्रत्येक भाग व्याकरण की दृष्टि से सही है, इसलिए कोई त्रुटि नहीं है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q27 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "English",
+  "topic": "Spotting Errors",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Spot the error in the sentence: Neither praise nor blame (a) seem (b) to affect him. (c) No error (d) (parts (a), (b), (c); (d) No error)",
+  "options": [
+   "Neither praise nor blame",
+   "seem",
+   "to affect him.",
+   "No error"
+  ],
+  "answer": 1,
+  "solution": "With 'neither...nor' the verb agrees with the nearer subject 'blame', so it should be 'seems'.",
+  "question_hi": "वाक्य में त्रुटि पहचानिए: Neither praise nor blame (a) seem (b) to affect him. (c) No error (d) (भाग (a), (b), (c); (d) कोई त्रुटि नहीं)",
+  "options_hi": [
+   "Neither praise nor blame",
+   "seem",
+   "to affect him.",
+   "No error"
+  ],
+  "solution_hi": "'neither...nor' में क्रिया निकटवर्ती कर्ता 'blame' के अनुसार होगी, इसलिए 'seems' होना चाहिए।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q28 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "English",
+  "topic": "Spotting Errors",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Spot the error in the sentence: Many a man (a) has succumbed (b) to this temptation. (c) No error (d) (parts (a), (b), (c); (d) No error)",
+  "options": [
+   "Many a man",
+   "has succumbed",
+   "to this temptation.",
+   "No error"
+  ],
+  "answer": 3,
+  "solution": "'Many a' takes a singular verb, so 'has succumbed' is right; no error.",
+  "question_hi": "वाक्य में त्रुटि पहचानिए: Many a man (a) has succumbed (b) to this temptation. (c) No error (d) (भाग (a), (b), (c); (d) कोई त्रुटि नहीं)",
+  "options_hi": [
+   "Many a man",
+   "has succumbed",
+   "to this temptation.",
+   "No error"
+  ],
+  "solution_hi": "'Many a' के साथ एकवचन क्रिया आती है, इसलिए 'has succumbed' सही है; कोई त्रुटि नहीं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q29 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "English",
+  "topic": "Spotting Errors",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Spot the error in the sentence: A time slot of fifteen minutes (a) are allowed (b) to each speaker. (c) No error (d) (parts (a), (b), (c); (d) No error)",
+  "options": [
+   "A time slot of fifteen minutes",
+   "are allowed",
+   "to each speaker.",
+   "No error"
+  ],
+  "answer": 1,
+  "solution": "The subject 'a time slot' is singular, so the verb should be 'is allowed'.",
+  "question_hi": "वाक्य में त्रुटि पहचानिए: A time slot of fifteen minutes (a) are allowed (b) to each speaker. (c) No error (d) (भाग (a), (b), (c); (d) कोई त्रुटि नहीं)",
+  "options_hi": [
+   "A time slot of fifteen minutes",
+   "are allowed",
+   "to each speaker.",
+   "No error"
+  ],
+  "solution_hi": "कर्ता 'a time slot' एकवचन है, इसलिए क्रिया 'is allowed' होनी चाहिए।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q30 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "English",
+  "topic": "Spotting Errors",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Spot the error in the sentence: He asked (a) whether either of the brothers (b) were at home. (c) No error (d) (parts (a), (b), (c); (d) No error)",
+  "options": [
+   "He asked",
+   "whether either of the brothers",
+   "were at home.",
+   "No error"
+  ],
+  "answer": 2,
+  "solution": "'Either' is singular, so the verb should be 'was at home'.",
+  "question_hi": "वाक्य में त्रुटि पहचानिए: He asked (a) whether either of the brothers (b) were at home. (c) No error (d) (भाग (a), (b), (c); (d) कोई त्रुटि नहीं)",
+  "options_hi": [
+   "He asked",
+   "whether either of the brothers",
+   "were at home.",
+   "No error"
+  ],
+  "solution_hi": "'Either' एकवचन है, इसलिए क्रिया 'was at home' होनी चाहिए।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q31 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "English",
+  "topic": "Idioms and Phrases",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Choose the most appropriate meaning of the idiom: Be over the hill",
+  "options": [
+   "To be on a mountain top",
+   "To travel in the jungle",
+   "To be too old to do things",
+   "To do something in the most complete way"
+  ],
+  "answer": 2,
+  "solution": "The idiom describes someone past their prime, too old to do things.",
+  "question_hi": "मुहावरे का सबसे उपयुक्त अर्थ चुनिए: Be over the hill",
+  "options_hi": [
+   "पहाड़ की चोटी पर होना",
+   "जंगल में यात्रा करना",
+   "कुछ करने के लिए बहुत बूढ़ा होना",
+   "किसी काम को सबसे पूर्ण तरीके से करना"
+  ],
+  "solution_hi": "यह मुहावरा उस व्यक्ति के लिए है जो अपने उत्कर्ष से आगे निकल चुका है, अर्थात कुछ करने के लिए बहुत बूढ़ा है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q32 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "English",
+  "topic": "Idioms and Phrases",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Choose the most appropriate meaning of the idiom: Bite your tongue",
+  "options": [
+   "To stop yourself from saying something because it would be better not to",
+   "To bite off your tongue while eating",
+   "To feel sorry",
+   "To ask someone something that you want"
+  ],
+  "answer": 0,
+  "solution": "It means to hold back a remark that would be unwise to make.",
+  "question_hi": "मुहावरे का सबसे उपयुक्त अर्थ चुनिए: Bite your tongue",
+  "options_hi": [
+   "कुछ कहने से स्वयं को रोकना क्योंकि न कहना ही बेहतर होगा",
+   "खाते समय अपनी जीभ काट लेना",
+   "खेद महसूस करना",
+   "किसी से वह माँगना जो आप चाहते हैं"
+  ],
+  "solution_hi": "इसका अर्थ है ऐसी बात कहने से रुकना जो कहना उचित न हो।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q34 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "English",
+  "topic": "Idioms and Phrases",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Choose the most appropriate meaning of the phrase: Yellow journalism",
+  "options": [
+   "Paid storytelling",
+   "Government reports published on yellow coloured papers",
+   "Writings in newspapers that try to influence people's opinion by using strong language and false information",
+   "Journalism which agrees completely with the policies of the governments and capitalists"
+  ],
+  "answer": 2,
+  "solution": "Yellow journalism is sensational reporting that sways opinion with exaggerated or false claims.",
+  "question_hi": "वाक्यांश का सबसे उपयुक्त अर्थ चुनिए: Yellow journalism",
+  "options_hi": [
+   "पैसे देकर कराई गई कहानी-प्रस्तुति",
+   "पीले रंग के कागज़ पर प्रकाशित सरकारी रिपोर्ट",
+   "समाचार-पत्रों में वे लेख जो तीव्र भाषा और झूठी सूचना से लोगों की राय प्रभावित करने का प्रयास करते हैं",
+   "ऐसी पत्रकारिता जो सरकारों और पूँजीपतियों की नीतियों से पूर्णतः सहमत हो"
+  ],
+  "solution_hi": "पीत पत्रकारिता सनसनीखेज़ रिपोर्टिंग है जो अतिरंजित या झूठे दावों से राय प्रभावित करती है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q35 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "English",
+  "topic": "Idioms and Phrases",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Choose the most appropriate meaning of the idiom: To be in seventh heaven",
+  "options": [
+   "To fly in the air",
+   "To be extremely happy",
+   "To be completely alone",
+   "To visit a place which is in the list of the seven wonders of the world"
+  ],
+  "answer": 1,
+  "solution": "The phrase means being in a state of extreme happiness.",
+  "question_hi": "मुहावरे का सबसे उपयुक्त अर्थ चुनिए: To be in seventh heaven",
+  "options_hi": [
+   "हवा में उड़ना",
+   "अत्यंत प्रसन्न होना",
+   "पूर्णतः अकेला होना",
+   "सात आश्चर्यों की सूची में शामिल स्थान पर जाना"
+  ],
+  "solution_hi": "इस वाक्यांश का अर्थ अत्यधिक प्रसन्नता की अवस्था में होना है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q36 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "English",
+  "topic": "Ordering of Words in a Sentence",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Rearrange the jumbled parts P, Q, R and S to form a correct sentence: P: closely monitor the situation; Q: by the disturbing allegations; R: we are deeply concerned; S: and will continue to",
+  "options": [
+   "R Q S P",
+   "S P Q R",
+   "S P R Q",
+   "P R S Q"
+  ],
+  "answer": 0,
+  "solution": "'We are deeply concerned by the disturbing allegations and will continue to closely monitor the situation' gives R Q S P.",
+  "question_hi": "उलझे हुए भागों P, Q, R और S को सही वाक्य बनाने के लिए क्रम में लगाइए: P: closely monitor the situation; Q: by the disturbing allegations; R: we are deeply concerned; S: and will continue to",
+  "options_hi": [
+   "R Q S P",
+   "S P Q R",
+   "S P R Q",
+   "P R S Q"
+  ],
+  "solution_hi": "सही वाक्य 'We are deeply concerned by the disturbing allegations and will continue to closely monitor the situation' से क्रम R Q S P मिलता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q37 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "English",
+  "topic": "Ordering of Words in a Sentence",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Rearrange the jumbled parts P, Q, R and S to form a correct sentence: P: relieve nausea, pain and stress; Q: aromatherapy may also help; R: using lavender oil on their skin; S: but patients are cautioned against",
+  "options": [
+   "R Q P S",
+   "S Q P R",
+   "Q P S R",
+   "R P S Q"
+  ],
+  "answer": 2,
+  "solution": "The sentence reads: aromatherapy may also help relieve nausea, pain and stress but patients are cautioned against using lavender oil on their skin (Q P S R).",
+  "question_hi": "उलझे हुए भागों P, Q, R और S को सही वाक्य बनाने के लिए क्रम में लगाइए: P: relieve nausea, pain and stress; Q: aromatherapy may also help; R: using lavender oil on their skin; S: but patients are cautioned against",
+  "options_hi": [
+   "R Q P S",
+   "S Q P R",
+   "Q P S R",
+   "R P S Q"
+  ],
+  "solution_hi": "वाक्य बनता है: aromatherapy may also help relieve nausea, pain and stress but patients are cautioned against using lavender oil on their skin (Q P S R)।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q38 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "English",
+  "topic": "Ordering of Words in a Sentence",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Rearrange the jumbled parts P, Q, R and S to form a correct sentence: P: without any mandate of law; Q: the plea filed through the advocate; R: online is illegal and; S: submitted that the sale of drugs and prescription medicines",
+  "options": [
+   "R Q S P",
+   "Q S R P",
+   "Q R S P",
+   "P R S Q"
+  ],
+  "answer": 1,
+  "solution": "The plea submitted that the sale of drugs and prescription medicines online is illegal and without any mandate of law: Q S R P.",
+  "question_hi": "उलझे हुए भागों P, Q, R और S को सही वाक्य बनाने के लिए क्रम में लगाइए: P: without any mandate of law; Q: the plea filed through the advocate; R: online is illegal and; S: submitted that the sale of drugs and prescription medicines",
+  "options_hi": [
+   "R Q S P",
+   "Q S R P",
+   "Q R S P",
+   "P R S Q"
+  ],
+  "solution_hi": "सही क्रम है: the plea submitted that the sale of drugs and prescription medicines online is illegal and without any mandate of law: Q S R P।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q39 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "English",
+  "topic": "Ordering of Words in a Sentence",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Rearrange the jumbled parts P, Q, R and S to form a correct sentence: P: humans and machines have co-existed; Q: dating back to the invention of; R: the potter's wheel in ancient Mesopotamia; S: at the physical level for millennia",
+  "options": [
+   "R S P Q",
+   "Q S P R",
+   "Q R P S",
+   "P S Q R"
+  ],
+  "answer": 3,
+  "solution": "Humans and machines have co-existed at the physical level for millennia, dating back to the invention of the potter's wheel: P S Q R.",
+  "question_hi": "उलझे हुए भागों P, Q, R और S को सही वाक्य बनाने के लिए क्रम में लगाइए: P: humans and machines have co-existed; Q: dating back to the invention of; R: the potter's wheel in ancient Mesopotamia; S: at the physical level for millennia",
+  "options_hi": [
+   "R S P Q",
+   "Q S P R",
+   "Q R P S",
+   "P S Q R"
+  ],
+  "solution_hi": "सही क्रम है: humans and machines have co-existed at the physical level for millennia, dating back to the invention of the potter's wheel: P S Q R।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q40 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "English",
+  "topic": "Ordering of Words in a Sentence",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Rearrange the jumbled parts P, Q, R and S to form a correct sentence: P: a sell-off as US Treasury yields; Q: surged to multi-year highs; R: on robust economic data; S: global markets also witnessed",
+  "options": [
+   "R S Q P",
+   "P Q S R",
+   "Q R P S",
+   "S P Q R"
+  ],
+  "answer": 3,
+  "solution": "Global markets also witnessed a sell-off as US Treasury yields surged to multi-year highs on robust economic data: S P Q R.",
+  "question_hi": "उलझे हुए भागों P, Q, R और S को सही वाक्य बनाने के लिए क्रम में लगाइए: P: a sell-off as US Treasury yields; Q: surged to multi-year highs; R: on robust economic data; S: global markets also witnessed",
+  "options_hi": [
+   "R S Q P",
+   "P Q S R",
+   "Q R P S",
+   "S P Q R"
+  ],
+  "solution_hi": "सही क्रम है: global markets also witnessed a sell-off as US Treasury yields surged to multi-year highs on robust economic data: S P Q R।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q46 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "English",
+  "topic": "Fill in the Blanks",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Fill in the blank with the most appropriate word: The Election Commission on Saturday _____ that the Assembly elections in five States will be held from November 12 to December 7.",
+  "options": [
+   "pronounced",
+   "announced",
+   "promulgated",
+   "issued"
+  ],
+  "answer": 1,
+  "solution": "A schedule of elections is made public by announcing it.",
+  "question_hi": "रिक्त स्थान में सबसे उपयुक्त शब्द भरिए: The Election Commission on Saturday _____ that the Assembly elections in five States will be held from November 12 to December 7.",
+  "options_hi": [
+   "घोषित किया (pronounced)",
+   "घोषणा की (announced)",
+   "प्रख्यापित किया (promulgated)",
+   "जारी किया (issued)"
+  ],
+  "solution_hi": "चुनाव कार्यक्रम की घोषणा करके उसे सार्वजनिक किया जाता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q47 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "English",
+  "topic": "Fill in the Blanks",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Fill in the blank with the most appropriate word: The victims were fruit vendors and they were going in an auto when they _____ an accident on the way.",
+  "options": [
+   "met with",
+   "ran into",
+   "experienced",
+   "heard"
+  ],
+  "answer": 0,
+  "solution": "'Met with an accident' is the standard idiom.",
+  "question_hi": "रिक्त स्थान में सबसे उपयुक्त शब्द भरिए: The victims were fruit vendors and they were going in an auto when they _____ an accident on the way.",
+  "options_hi": [
+   "met with",
+   "ran into",
+   "experienced",
+   "heard"
+  ],
+  "solution_hi": "'Met with an accident' मानक मुहावरा है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q50 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "English",
+  "topic": "Fill in the Blanks",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Fill in the blank with the most appropriate word: A four-year-old girl got a new lease of life after doctors at a hospital _____ a cancerous tumour from one of her kidneys.",
+  "options": [
+   "rejuvenated",
+   "removed",
+   "displaced",
+   "replaced"
+  ],
+  "answer": 1,
+  "solution": "Doctors removed the tumour surgically, which gave her a new lease of life.",
+  "question_hi": "रिक्त स्थान में सबसे उपयुक्त शब्द भरिए: A four-year-old girl got a new lease of life after doctors at a hospital _____ a cancerous tumour from one of her kidneys.",
+  "options_hi": [
+   "पुनर्जीवित किया",
+   "हटाया",
+   "विस्थापित किया",
+   "बदला"
+  ],
+  "solution_hi": "चिकित्सकों ने शल्य-क्रिया से ट्यूमर हटाया, जिससे उसे नया जीवन मिला।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q52 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "Physics",
+  "topic": "Centre of Mass",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let there be an object having some chemicals in it. It starts moving with a uniform velocity v and a chemical reaction starts happening. Which of the following statement/s is/are correct? 1. Chemical reactions happening in the system cannot change the velocity v of the center of mass of the object. 2. Chemical reactions happening in the system cannot change kinetic energy of the particles inside with respect to the center of mass of object. Select the correct answer using the code given below:",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "solution": "Internal forces cannot alter the centre-of-mass velocity, so 1 is true. Chemical energy can speed up particles relative to the centre of mass, so 2 is false.",
+  "question_hi": "एक वस्तु में कुछ रसायन हैं। वह एकसमान वेग v से चलना शुरू करती है और रासायनिक अभिक्रिया शुरू हो जाती है। निम्नलिखित में से कौन-सा/से कथन सही है/हैं? 1. तंत्र में होने वाली रासायनिक अभिक्रियाएँ वस्तु के द्रव्यमान-केंद्र के वेग v को नहीं बदल सकतीं। 2. तंत्र में होने वाली रासायनिक अभिक्रियाएँ वस्तु के द्रव्यमान-केंद्र के सापेक्ष अंदर के कणों की गतिज ऊर्जा नहीं बदल सकतीं। नीचे दिए गए कूट से सही उत्तर चुनिए:",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1, न 2"
+  ],
+  "solution_hi": "आंतरिक बल द्रव्यमान-केंद्र का वेग नहीं बदल सकते, इसलिए 1 सही है। रासायनिक ऊर्जा द्रव्यमान-केंद्र के सापेक्ष कणों की गति बढ़ा सकती है, इसलिए 2 गलत है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q64 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "Physics",
+  "topic": "Moment of Inertia",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A solid disc and a solid sphere have the same mass and same radius. Which one has the higher moment of inertia about its centre of mass?",
+  "options": [
+   "The disc",
+   "The sphere",
+   "Both have the same moment of inertia",
+   "The information provided is not sufficient to answer the question"
+  ],
+  "answer": 0,
+  "solution": "For equal mass and radius, a disc has I = (1/2)MR^2 and a sphere has I = (2/5)MR^2, so the disc has the larger value.",
+  "question_hi": "एक ठोस चक्रिका और एक ठोस गोले का द्रव्यमान और त्रिज्या समान हैं। अपने द्रव्यमान-केंद्र के परितः किसका जड़त्व-आघूर्ण अधिक है?",
+  "options_hi": [
+   "चक्रिका",
+   "गोला",
+   "दोनों का जड़त्व-आघूर्ण समान है",
+   "प्रश्न का उत्तर देने के लिए दी गई जानकारी पर्याप्त नहीं है"
+  ],
+  "solution_hi": "समान द्रव्यमान और त्रिज्या पर चक्रिका का I = (1/2)MR^2 और गोले का I = (2/5)MR^2 है, इसलिए चक्रिका का मान अधिक है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q65 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "Physics",
+  "topic": "Density",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Two substances of densities rho1 and rho2 are mixed in equal volume and their relative density is 4. When they are mixed in equal masses, relative density is 3. The values of rho1 and rho2 respectively are",
+  "options": [
+   "6, 2",
+   "3, 5",
+   "12, 4",
+   "9, 3"
+  ],
+  "answer": 0,
+  "solution": "Equal volumes give (rho1+rho2)/2 = 4, so sum = 8. Equal masses give 2*rho1*rho2/(rho1+rho2) = 3, so product = 12. Hence 6 and 2.",
+  "question_hi": "घनत्व rho1 और rho2 वाले दो पदार्थ समान आयतन में मिलाए जाते हैं और उनका आपेक्षिक घनत्व 4 है। जब उन्हें समान द्रव्यमान में मिलाया जाता है तो आपेक्षिक घनत्व 3 है। rho1 और rho2 के मान क्रमशः हैं",
+  "options_hi": [
+   "6, 2",
+   "3, 5",
+   "12, 4",
+   "9, 3"
+  ],
+  "solution_hi": "समान आयतन से (rho1+rho2)/2 = 4, अर्थात योग = 8। समान द्रव्यमान से 2*rho1*rho2/(rho1+rho2) = 3, अर्थात गुणनफल = 12। अतः मान 6 और 2 हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q68 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "Physics",
+  "topic": "Measurement",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A student measures certain lengths using a meter scale having least count equal to 1 mm. Which one of the following measurements is more precise?",
+  "options": [
+   "0.50 mm",
+   "29.07 cm",
+   "0.925 m",
+   "910 mm"
+  ],
+  "answer": 2,
+  "solution": "With 1 mm least count, readings are valid to the nearest millimetre; 0.925 m = 925 mm is stated precisely to 1 mm, unlike the others.",
+  "question_hi": "एक विद्यार्थी 1 mm अल्पतमांक वाले मीटर पैमाने से कुछ लंबाइयाँ मापता है। निम्नलिखित में से कौन-सा मापन अधिक परिशुद्ध है?",
+  "options_hi": [
+   "0.50 mm",
+   "29.07 cm",
+   "0.925 m",
+   "910 mm"
+  ],
+  "solution_hi": "1 mm अल्पतमांक पर पाठ्यांक निकटतम मिलीमीटर तक मान्य है; 0.925 m = 925 mm ठीक 1 mm तक बताया गया है, अन्य विकल्पों के विपरीत।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q69 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "Physics",
+  "topic": "Thermodynamics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If the work done on the system or by the system is zero, which one of the following statements for a gas kept at a certain temperature is correct?",
+  "options": [
+   "Change in internal energy of the system is equal to flow of heat in or out of the system.",
+   "Change in internal energy of the system is less than heat transferred.",
+   "Change in internal energy of the system is more than the heat flow.",
+   "Cannot be determined."
+  ],
+  "answer": 0,
+  "solution": "By the first law, change in internal energy = Q - W. With W = 0 it equals the heat exchanged.",
+  "question_hi": "यदि तंत्र पर या तंत्र द्वारा किया गया कार्य शून्य है, तो निश्चित तापमान पर रखी गैस के लिए निम्नलिखित में से कौन-सा कथन सही है?",
+  "options_hi": [
+   "तंत्र की आंतरिक ऊर्जा में परिवर्तन तंत्र में आने या बाहर जाने वाली ऊष्मा के बराबर है।",
+   "तंत्र की आंतरिक ऊर्जा में परिवर्तन स्थानांतरित ऊष्मा से कम है।",
+   "तंत्र की आंतरिक ऊर्जा में परिवर्तन ऊष्मा-प्रवाह से अधिक है।",
+   "निर्धारित नहीं किया जा सकता।"
+  ],
+  "solution_hi": "प्रथम नियम से आंतरिक ऊर्जा में परिवर्तन = Q - W। W = 0 होने पर यह विनिमय हुई ऊष्मा के बराबर है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q72 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "Physics",
+  "topic": "Heat and Calorimetry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "10 g of ice at -10°C is mixed with 10 g of water at 0°C. The amount of heat required to raise the temperature of mixture to 10°C is",
+  "options": [
+   "400 cal",
+   "550 cal",
+   "1050 cal",
+   "1200 cal"
+  ],
+  "answer": 2,
+  "solution": "Ice warms to 0°C: 10 x 0.5 x 10 = 50 cal. Melting: 10 x 80 = 800 cal. Then 20 g water 0°C to 10°C: 200 cal. Total 1050 cal.",
+  "question_hi": "-10°C पर 10 g बर्फ को 0°C पर 10 g पानी में मिलाया जाता है। मिश्रण का तापमान 10°C तक बढ़ाने के लिए आवश्यक ऊष्मा है",
+  "options_hi": [
+   "400 cal",
+   "550 cal",
+   "1050 cal",
+   "1200 cal"
+  ],
+  "solution_hi": "बर्फ 0°C तक गर्म होती है: 10 x 0.5 x 10 = 50 cal। पिघलना: 10 x 80 = 800 cal। फिर 20 g पानी 0°C से 10°C तक: 200 cal। कुल 1050 cal।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q74 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "Physics",
+  "topic": "Surface Tension",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Soaps clean surfaces on the principle based on",
+  "options": [
+   "Viscosity",
+   "Floatation",
+   "Elasticity",
+   "Surface tension"
+  ],
+  "answer": 3,
+  "solution": "Soap lowers the surface tension of water, helping it wet the surface and lift away grease.",
+  "question_hi": "साबुन किस सिद्धांत के आधार पर सतहों को साफ करते हैं?",
+  "options_hi": [
+   "श्यानता",
+   "उत्प्लावन",
+   "प्रत्यास्थता",
+   "पृष्ठ तनाव"
+  ],
+  "solution_hi": "साबुन पानी का पृष्ठ तनाव घटाता है, जिससे वह सतह को भिगोकर चिकनाई हटा देता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q82 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "Physics",
+  "topic": "Heating Effect of Current",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Water is heated with a coil of resistance R connected to domestic supply. The rise of temperature of water will depend on 1. Supply voltage. 2. Current passing through the coil. 3. Time for which voltage is supplied. Select the correct answer from among the following:",
+  "options": [
+   "1, 2 and 3",
+   "1 and 2 only",
+   "1 only",
+   "2 and 3 only"
+  ],
+  "answer": 0,
+  "solution": "Heat produced is V x I x t, so the temperature rise depends on voltage, current and time together.",
+  "question_hi": "घरेलू आपूर्ति से जुड़ी प्रतिरोध R वाली कुंडली से पानी गर्म किया जाता है। पानी के तापमान में वृद्धि निर्भर करेगी: 1. आपूर्ति वोल्टेज। 2. कुंडली से गुजरने वाली धारा। 3. वोल्टेज आपूर्ति का समय। निम्नलिखित में से सही उत्तर चुनिए:",
+  "options_hi": [
+   "1, 2 और 3",
+   "केवल 1 और 2",
+   "केवल 1",
+   "केवल 2 और 3"
+  ],
+  "solution_hi": "उत्पन्न ऊष्मा V x I x t है, इसलिए तापमान-वृद्धि वोल्टेज, धारा और समय तीनों पर निर्भर करती है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q97 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "Physics",
+  "topic": "Energy",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A rigid body of mass 2 kg is dropped from a stationary balloon kept at a height of 50 m from the ground. The speed of the body when it just touches the ground and the total energy when it is dropped from the balloon are respectively (acceleration due to gravity = 9.8 m/s^2)",
+  "options": [
+   "980 m/s and 980 J",
+   "sqrt(980) m/s and sqrt(980) J",
+   "980 m/s and sqrt(980) J",
+   "sqrt(980) m/s and 980 J"
+  ],
+  "answer": 3,
+  "solution": "Speed v = sqrt(2gh) = sqrt(2 x 9.8 x 50) = sqrt(980) m/s. Total energy at release is mgh = 2 x 9.8 x 50 = 980 J.",
+  "question_hi": "2 kg द्रव्यमान की एक दृढ़ वस्तु भूमि से 50 m ऊँचाई पर स्थित स्थिर गुब्बारे से गिराई जाती है। भूमि को ठीक छूते समय वस्तु की चाल और गुब्बारे से गिराए जाने पर कुल ऊर्जा क्रमशः हैं (गुरुत्वीय त्वरण = 9.8 m/s^2)",
+  "options_hi": [
+   "980 m/s और 980 J",
+   "sqrt(980) m/s और sqrt(980) J",
+   "980 m/s और sqrt(980) J",
+   "sqrt(980) m/s और 980 J"
+  ],
+  "solution_hi": "चाल v = sqrt(2gh) = sqrt(2 x 9.8 x 50) = sqrt(980) m/s। छोड़ते समय कुल ऊर्जा mgh = 2 x 9.8 x 50 = 980 J है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q98 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "Physics",
+  "topic": "Temperature Scales",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The temperature of a place on one sunny day is 113 in Fahrenheit scale. The Kelvin scale reading of this temperature will be",
+  "options": [
+   "318 K",
+   "45 K",
+   "62.8 K",
+   "335.8 K"
+  ],
+  "answer": 0,
+  "solution": "C = (113 - 32) x 5/9 = 45°C, and K = 45 + 273 = 318 K.",
+  "question_hi": "एक धूप वाले दिन किसी स्थान का तापमान फ़ारेनहाइट पैमाने पर 113 है। इस तापमान का केल्विन पैमाने पर पाठ्यांक होगा",
+  "options_hi": [
+   "318 K",
+   "45 K",
+   "62.8 K",
+   "335.8 K"
+  ],
+  "solution_hi": "C = (113 - 32) x 5/9 = 45°C, और K = 45 + 273 = 318 K।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q99 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "Physics",
+  "topic": "Solar Radiation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Radiations coming from the Sun are mostly in the form of",
+  "options": [
+   "light only.",
+   "light and long wavelength infrared.",
+   "light and short wavelength infrared.",
+   "both short and long wavelength infrared."
+  ],
+  "answer": 2,
+  "solution": "Most of the Sun's energy reaching Earth lies in visible light and near (short wavelength) infrared radiation.",
+  "question_hi": "सूर्य से आने वाले विकिरण मुख्यतः किस रूप में होते हैं?",
+  "options_hi": [
+   "केवल प्रकाश।",
+   "प्रकाश और दीर्घ तरंगदैर्घ्य अवरक्त।",
+   "प्रकाश और लघु तरंगदैर्घ्य अवरक्त।",
+   "लघु और दीर्घ दोनों तरंगदैर्घ्य अवरक्त।"
+  ],
+  "solution_hi": "पृथ्वी तक पहुँचने वाली सूर्य की अधिकांश ऊर्जा दृश्य प्रकाश और निकट (लघु तरंगदैर्घ्य) अवरक्त विकिरण में होती है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q100 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "Physics",
+  "topic": "Electromagnetic Waves",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following are the characteristics of electromagnetic waves? 1. They are elastic waves. 2. They can also move in vacuum. 3. They have electric and magnetic components which are mutually perpendicular. 4. They move with a speed equal to 3 lakh meters per second. Select the correct answer using the code given below:",
+  "options": [
+   "1, 2, 3 and 4",
+   "1, 2 and 4 only",
+   "2 and 3 only",
+   "3 and 4 only"
+  ],
+  "answer": 2,
+  "solution": "Electromagnetic waves travel in vacuum and have mutually perpendicular electric and magnetic fields. They are not elastic waves, and their speed is 3 lakh kilometres, not metres, per second.",
+  "question_hi": "निम्नलिखित में से विद्युत-चुंबकीय तरंगों के लक्षण कौन-से हैं? 1. ये प्रत्यास्थ तरंगें हैं। 2. ये निर्वात में भी चल सकती हैं। 3. इनके विद्युत और चुंबकीय घटक परस्पर लंबवत होते हैं। 4. ये 3 लाख मीटर प्रति सेकंड की चाल से चलती हैं। नीचे दिए गए कूट से सही उत्तर चुनिए:",
+  "options_hi": [
+   "1, 2, 3 और 4",
+   "केवल 1, 2 और 4",
+   "केवल 2 और 3",
+   "केवल 3 और 4"
+  ],
+  "solution_hi": "विद्युत-चुंबकीय तरंगें निर्वात में चलती हैं और उनके विद्युत व चुंबकीय क्षेत्र परस्पर लंबवत होते हैं। ये प्रत्यास्थ तरंगें नहीं हैं और इनकी चाल 3 लाख किलोमीटर प्रति सेकंड है, मीटर नहीं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q108 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "History",
+  "topic": "Virashaiva Tradition",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the following statements related to the Virashaiva tradition in Karnataka: 1. The Virashaiva movement was led by a Brahmana named Basavanna, a minister in the court of the Kalachuri ruler in the twelfth century. 2. The Virashaivas encouraged practices, approved by the Dharmashastras, like post-puberty marriages and remarriage of widows. Which of the statement/s given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "solution": "Statement 1 is correct. Statement 2 is wrong: the Virashaivas rejected Dharmashastra norms, though they did support such practices.",
+  "question_hi": "कर्नाटक में वीरशैव परंपरा से संबंधित निम्नलिखित कथनों पर विचार कीजिए: 1. वीरशैव आंदोलन का नेतृत्व बसवन्ना नामक ब्राह्मण ने किया था, जो बारहवीं शताब्दी में कलचुरी शासक के दरबार में मंत्री था। 2. वीरशैवों ने धर्मशास्त्रों द्वारा अनुमोदित प्रथाओं, जैसे युवावस्था के बाद विवाह और विधवा पुनर्विवाह, को प्रोत्साहित किया। उपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1, न 2"
+  ],
+  "solution_hi": "कथन 1 सही है। कथन 2 गलत है: वीरशैवों ने धर्मशास्त्रीय मानदंडों को अस्वीकार किया था, यद्यपि उन्होंने ऐसी प्रथाओं का समर्थन किया।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q109 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "History",
+  "topic": "Wellesley Administration",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the following statements related to Wellesley's administration: 1. In the six years of Wellesley's administration, the army accounted for 42.5 percent of the Company's total expenditure. 2. Wellesley's administrative measures were restricted to the affairs of the Company and had nothing to do with the commercial and military affairs of the Indian ruling families. Which of the statement/s given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "solution": "Statement 1 matches the record of heavy military spending. Statement 2 is false since the Subsidiary Alliance brought Indian states' military affairs under Company control.",
+  "question_hi": "वेलेज़ली के प्रशासन से संबंधित निम्नलिखित कथनों पर विचार कीजिए: 1. वेलेज़ली के प्रशासन के छह वर्षों में सेना पर कंपनी के कुल व्यय का 42.5 प्रतिशत खर्च हुआ। 2. वेलेज़ली के प्रशासनिक उपाय कंपनी के मामलों तक सीमित थे और भारतीय शासक परिवारों के वाणिज्यिक व सैन्य मामलों से उनका कोई संबंध नहीं था। उपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1, न 2"
+  ],
+  "solution_hi": "कथन 1 भारी सैन्य व्यय के अभिलेख से मेल खाता है। कथन 2 गलत है क्योंकि सहायक संधि से भारतीय राज्यों के सैन्य मामले कंपनी के नियंत्रण में आ गए थे।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q116 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "Environment",
+  "topic": "Ramsar Sites",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "How many Ramsar conservation sites have been enlisted from India so far (as of November 2019)?",
+  "options": [
+   "12",
+   "16",
+   "27",
+   "62"
+  ],
+  "answer": 2,
+  "solution": "At the time of the examination (November 2019), 27 Indian wetlands were on the Ramsar list.",
+  "question_hi": "भारत से अब तक (नवंबर 2019 तक) कितने रामसर संरक्षण स्थल सूचीबद्ध किए गए हैं?",
+  "options_hi": [
+   "12",
+   "16",
+   "27",
+   "62"
+  ],
+  "solution_hi": "परीक्षा के समय (नवंबर 2019) 27 भारतीय आर्द्रभूमियाँ रामसर सूची में थीं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q129 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "Geography",
+  "topic": "Landforms",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A deep valley characterized by steep step-like slope is known as",
+  "options": [
+   "U-shaped valley.",
+   "Blind valley.",
+   "Gorge.",
+   "Canyon."
+  ],
+  "answer": 3,
+  "solution": "A canyon is a deep valley with steep, step-like sides, as in the Grand Canyon.",
+  "question_hi": "तीव्र सीढ़ीनुमा ढलान वाली गहरी घाटी को क्या कहते हैं?",
+  "options_hi": [
+   "U-आकार की घाटी।",
+   "अंध घाटी।",
+   "गार्ज (महाखड्ड)।",
+   "कैनियन।"
+  ],
+  "solution_hi": "कैनियन तीव्र, सीढ़ीनुमा किनारों वाली गहरी घाटी है, जैसे ग्रैंड कैनियन।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q138 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "General Awareness",
+  "topic": "GI Tag",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Betel leaf of which one of the following States has been accorded a GI tag recently?",
+  "options": [
+   "Andhra Pradesh",
+   "Madhya Pradesh",
+   "Kerala",
+   "Mizoram"
+  ],
+  "answer": 2,
+  "solution": "Kerala's Tirur betel leaf received a Geographical Indication tag in 2019.",
+  "question_hi": "निम्नलिखित में से किस राज्य के पान के पत्ते को हाल ही में GI टैग दिया गया है?",
+  "options_hi": [
+   "आंध्र प्रदेश",
+   "मध्य प्रदेश",
+   "केरल",
+   "मिज़ोरम"
+  ],
+  "solution_hi": "केरल के तिरूर पान के पत्ते को 2019 में भौगोलिक संकेत (GI) टैग मिला।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q149 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "General Awareness",
+  "topic": "Sports",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Aishwarya Pissay excels in which one of the following sports?",
+  "options": [
+   "Badminton",
+   "Boxing",
+   "Motorsports",
+   "Chess"
+  ],
+  "answer": 2,
+  "solution": "Aishwarya Pissay is a motorcycle racer who won an FIM world title in 2019.",
+  "question_hi": "ऐश्वर्या पिस्सय निम्नलिखित में से किस खेल में उत्कृष्ट हैं?",
+  "options_hi": [
+   "बैडमिंटन",
+   "मुक्केबाज़ी",
+   "मोटरस्पोर्ट्स",
+   "शतरंज"
+  ],
+  "solution_hi": "ऐश्वर्या पिस्सय मोटरसाइकिल रेसर हैं जिन्होंने 2019 में FIM विश्व खिताब जीता।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 GAT 17 Nov 2019 Q150 https://www.cavalier.in/nda-pyq/2019-ii-gat",
+  "subject": "Art & Culture",
+  "topic": "National Film Awards",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following films was adjudged as the Best Feature Film in the 66th National Film Awards?",
+  "options": [
+   "Bulbul Can Sing",
+   "Hellaro",
+   "Badhaai Ho",
+   "Uri"
+  ],
+  "answer": 1,
+  "solution": "The Gujarati film Hellaro won the Best Feature Film award at the 66th National Film Awards.",
+  "question_hi": "66वें राष्ट्रीय फिल्म पुरस्कारों में निम्नलिखित में से किस फिल्म को सर्वश्रेष्ठ फीचर फिल्म घोषित किया गया?",
+  "options_hi": [
+   "बुलबुल कैन सिंग",
+   "हेल्लारो",
+   "बधाई हो",
+   "उरी"
+  ],
+  "solution_hi": "गुजराती फिल्म हेल्लारो ने 66वें राष्ट्रीय फिल्म पुरस्कारों में सर्वश्रेष्ठ फीचर फिल्म का पुरस्कार जीता।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 Mathematics 17 Nov 2019 Q28 https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Sets",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let A union B = {x | (x-a)(x-b) > 0, a < b}. What are A and B equal to?",
+  "options": [
+   "A = {x | x > a} and B = {x | x > b}",
+   "A = {x | x < a} and B = {x | x > b}",
+   "A = {x | x < a} and B = {x | x < b}",
+   "A = {x | x > a} and B = {x | x < b}"
+  ],
+  "answer": 1,
+  "solution": "(x-a)(x-b) > 0 with a < b gives x < a or x > b, so the two parts are those rays.",
+  "question_hi": "मान लीजिए A union B = {x | (x-a)(x-b) > 0, a < b}। A और B किसके बराबर हैं?",
+  "options_hi": [
+   "A = {x | x > a} और B = {x | x > b}",
+   "A = {x | x < a} और B = {x | x > b}",
+   "A = {x | x < a} और B = {x | x < b}",
+   "A = {x | x > a} और B = {x | x < b}"
+  ],
+  "solution_hi": "a < b के साथ (x-a)(x-b) > 0 से x < a या x > b मिलता है, इसलिए दोनों भाग यही किरणें हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 Mathematics 17 Nov 2019 Q35 https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Inequalities",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the solution of x <= 4, y >= 0 and x <= -4, y <= 0?",
+  "options": [
+   "x >= -4, y <= 0",
+   "x <= 4, y >= 0",
+   "x <= -4, y = 0",
+   "x >= -4, y = 0"
+  ],
+  "answer": 2,
+  "solution": "Common region needs x <= 4 and x <= -4, i.e. x <= -4, and y >= 0 with y <= 0, i.e. y = 0.",
+  "question_hi": "x <= 4, y >= 0 और x <= -4, y <= 0 का हल क्या है?",
+  "options_hi": [
+   "x >= -4, y <= 0",
+   "x <= 4, y >= 0",
+   "x <= -4, y = 0",
+   "x >= -4, y = 0"
+  ],
+  "solution_hi": "उभयनिष्ठ क्षेत्र के लिए x <= 4 और x <= -4 अर्थात x <= -4, तथा y >= 0 और y <= 0 अर्थात y = 0 चाहिए।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 Mathematics 17 Nov 2019 Q52 https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "What is the angle between the lines x cos(alpha) + y sin(alpha) = a and x sin(beta) - y cos(beta) = a?",
+  "options": [
+   "beta - alpha",
+   "pi + beta - alpha",
+   "(pi + 2beta + 2alpha)/2",
+   "(pi - 2beta + 2alpha)/2"
+  ],
+  "answer": 3,
+  "solution": "Slopes are -cot(alpha) and tan(beta); the angle formula gives tan(phi) = -cot(beta-alpha), so phi = pi/2 + alpha - beta = (pi - 2beta + 2alpha)/2.",
+  "question_hi": "रेखाओं x cos(alpha) + y sin(alpha) = a और x sin(beta) - y cos(beta) = a के बीच का कोण क्या है?",
+  "options_hi": [
+   "beta - alpha",
+   "pi + beta - alpha",
+   "(pi + 2beta + 2alpha)/2",
+   "(pi - 2beta + 2alpha)/2"
+  ],
+  "solution_hi": "ढाल -cot(alpha) और tan(beta) हैं; कोण-सूत्र से tan(phi) = -cot(beta-alpha), इसलिए phi = pi/2 + alpha - beta = (pi - 2beta + 2alpha)/2।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 Mathematics 17 Nov 2019 Q53 https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the distance between the points P(m cos 2alpha, m sin 2alpha) and Q(m cos 2beta, m sin 2beta)?",
+  "options": [
+   "|2m sin(alpha - beta)|",
+   "|2m cos(alpha - beta)|",
+   "|m sin(2alpha - 2beta)|",
+   "|m sin(2alpha - 2beta)|"
+  ],
+  "answer": 0,
+  "solution": "Both points lie on a circle of radius |m| at angles 2alpha, 2beta, so chord length = 2|m| |sin(alpha-beta)| = |2m sin(alpha-beta)|.",
+  "question_hi": "बिंदुओं P(m cos 2alpha, m sin 2alpha) और Q(m cos 2beta, m sin 2beta) के बीच की दूरी क्या है?",
+  "options_hi": [
+   "|2m sin(alpha - beta)|",
+   "|2m cos(alpha - beta)|",
+   "|m sin(2alpha - 2beta)|",
+   "|m sin(2alpha - 2beta)|"
+  ],
+  "solution_hi": "दोनों बिंदु त्रिज्या |m| के वृत्त पर कोणों 2alpha, 2beta पर हैं, इसलिए जीवा की लंबाई = 2|m| |sin(alpha-beta)| = |2m sin(alpha-beta)| है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 Mathematics 17 Nov 2019 Q63 https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If tan A - tan B = x and cot B - cot A = y, then what is the value of cot(A - B)?",
+  "options": [
+   "1/x + 1/y",
+   "1/y - 1/x",
+   "xy/(x + y)",
+   "1 + 1/(xy)"
+  ],
+  "answer": 0,
+  "solution": "y = x/(tan A tan B), so tan A tan B = x/y. Then cot(A-B) = (1 + tan A tan B)/(tan A - tan B) = (1 + x/y)/x = 1/x + 1/y.",
+  "question_hi": "यदि tan A - tan B = x और cot B - cot A = y है, तो cot(A - B) का मान क्या है?",
+  "options_hi": [
+   "1/x + 1/y",
+   "1/y - 1/x",
+   "xy/(x + y)",
+   "1 + 1/(xy)"
+  ],
+  "solution_hi": "y = x/(tan A tan B), इसलिए tan A tan B = x/y। तब cot(A-B) = (1 + tan A tan B)/(tan A - tan B) = (1 + x/y)/x = 1/x + 1/y।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2019,
+  "source": "NDA & NA (II) 2019 Mathematics 17 Nov 2019 Q92 https://www.cavalier.in/nda-pyq/2019-ii-maths",
+  "subject": "Mathematics",
+  "topic": "Functions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let f(x) = x^2 + 2x - 5 and g(x) = 5x + 30. Consider the following statements: 1. f[g(x)] is a polynomial of degree 3. 2. g[g(x)] is a polynomial of degree 2. Which of the above statements is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 3,
+  "solution": "f[g(x)] has degree 2 and g[g(x)] = 25x + 180 has degree 1. Both statements are false.",
+  "question_hi": "मान लीजिए f(x) = x^2 + 2x - 5 और g(x) = 5x + 30। निम्नलिखित कथनों पर विचार कीजिए: 1. f[g(x)] घात 3 का बहुपद है। 2. g[g(x)] घात 2 का बहुपद है। उपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1, न 2"
+  ],
+  "solution_hi": "f[g(x)] की घात 2 है और g[g(x)] = 25x + 180 की घात 1 है। दोनों कथन गलत हैं।"
+ }
+]
