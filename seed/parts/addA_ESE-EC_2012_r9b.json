@@ -1,0 +1,652 @@
+[
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "UPSC ESE 2012 Electronics & Telecommunication Objective Paper-II https://www.scribd.com/doc/242954006/2-EC-IES-Objective-paper-II-2012-pdf; official key unavailable; answer independently solved/verified",
+  "subject": "Computer Organization",
+  "topic": "UART",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The type of device used to interface a parallel data format with external equipments serial format is",
+  "options": [
+   "Key matrix",
+   "UART",
+   "Memory chip",
+   "Serial-in, parallel out"
+  ],
+  "answer": 1,
+  "solution": "A UART converts parallel data to serial format and vice versa for external equipment.",
+  "question_hi": "समानांतर डेटा प्रारूप को बाहरी उपकरणों के श्रेणी प्रारूप से जोड़ने के लिए किस प्रकार की युक्ति उपयोग होती है?",
+  "options_hi": [
+   "कुंजी मैट्रिक्स",
+   "UART",
+   "स्मृति चिप",
+   "श्रेणी-निवेश, समानांतर-निर्गम"
+  ],
+  "solution_hi": "UART समानांतर डेटा को श्रेणी प्रारूप में और विपरीत दिशा में बदलता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "UPSC ESE 2012 Electronics & Telecommunication Objective Paper-II https://www.scribd.com/doc/242954006/2-EC-IES-Objective-paper-II-2012-pdf; official key unavailable; answer independently solved/verified",
+  "subject": "Digital Circuits",
+  "topic": "Counters",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The highest speed counter is",
+  "options": [
+   "Asynchronous counter",
+   "Synchronous counter",
+   "Ripple counter",
+   "Ring counter"
+  ],
+  "answer": 1,
+  "solution": "In a synchronous counter all flip-flops are clocked together, avoiding ripple delay.",
+  "question_hi": "सबसे अधिक गति वाला काउंटर कौन-सा है?",
+  "options_hi": [
+   "अतुल्यकालिक काउंटर",
+   "तुल्यकालिक काउंटर",
+   "रिपल काउंटर",
+   "रिंग काउंटर"
+  ],
+  "solution_hi": "तुल्यकालिक काउंटर में सभी फ्लिप-फ्लॉप एक साथ क्लॉक होते हैं, रिपल विलंब नहीं होता।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "UPSC ESE 2012 Electronics & Telecommunication Objective Paper-II https://www.scribd.com/doc/242954006/2-EC-IES-Objective-paper-II-2012-pdf; official key unavailable; answer independently solved/verified",
+  "subject": "Digital Circuits",
+  "topic": "ADC types",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In which of the following types of A/D converter does the conversion time almost double for every bit added to the device?",
+  "options": [
+   "Counter type A/D converter",
+   "Tracking type A/D converter",
+   "Single-slope integrating type A/D converter",
+   "Successive approximation type A/D converter"
+  ],
+  "answer": 0,
+  "solution": "A counter-type ADC may need up to 2^n counts, so each added bit almost doubles worst-case conversion time.",
+  "question_hi": "किस A/D परिवर्तक में प्रत्येक बिट जोड़ने पर रूपांतरण समय लगभग दुगुना हो जाता है?",
+  "options_hi": [
+   "काउंटर प्रकार A/D परिवर्तक",
+   "ट्रैकिंग प्रकार A/D परिवर्तक",
+   "एकल-ढाल समाकलन प्रकार A/D परिवर्तक",
+   "क्रमिक सन्निकटन प्रकार A/D परिवर्तक"
+  ],
+  "solution_hi": "काउंटर-प्रकार ADC को 2^n तक गिनती चाहिए, इसलिए प्रत्येक बिट अधिकतम रूपांतरण समय लगभग दुगुना करता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "UPSC ESE 2012 Electronics & Telecommunication Objective Paper-II https://www.scribd.com/doc/242954006/2-EC-IES-Objective-paper-II-2012-pdf; official key unavailable; answer independently solved/verified",
+  "subject": "Digital Circuits",
+  "topic": "DAC resolution",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 10-bit DAC provides an analog output which has a maximum value of 10.23 volts. Resolution of the DAC is",
+  "options": [
+   "10 mV",
+   "15 mV",
+   "20 mV",
+   "40 mV"
+  ],
+  "answer": 0,
+  "solution": "Resolution = 10.23 V / (2^10 - 1) = 10.23/1023 = 10 mV.",
+  "question_hi": "10-बिट DAC का अधिकतम एनालॉग निर्गम 10.23 वोल्ट है। DAC का विभेदन है",
+  "options_hi": [
+   "10 mV",
+   "15 mV",
+   "20 mV",
+   "40 mV"
+  ],
+  "solution_hi": "विभेदन = 10.23 V / (2^10 - 1) = 10.23/1023 = 10 mV।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "UPSC ESE 2012 Electronics & Telecommunication Objective Paper-II https://www.scribd.com/doc/242954006/2-EC-IES-Objective-paper-II-2012-pdf; official key unavailable; answer independently solved/verified",
+  "subject": "Digital Circuits",
+  "topic": "Registers and latches",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements regarding registers and latches: 1. Registers are temporary storage devices, whereas latches are not. 2. A latch employs cross-coupled feedback connections. 3. A register stores a binary word, whereas a latch does not. The correct statement(s) is/are",
+  "options": [
+   "1 only",
+   "2 only",
+   "1 and 3",
+   "2 and 3"
+  ],
+  "answer": 1,
+  "solution": "Both registers and latches are temporary storage; a latch is built with cross-coupled feedback. Only statement 2 is correct as stated.",
+  "question_hi": "रजिस्टरों और लैचों के संबंध में कथन: 1. रजिस्टर अस्थायी संग्रहण युक्तियाँ हैं, लैच नहीं। 2. लैच में क्रॉस-युग्मित पुनर्भरण संबंध होते हैं। 3. रजिस्टर द्विआधारी शब्द संचित करता है, लैच नहीं। सही कथन है/हैं",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 3",
+   "2 और 3"
+  ],
+  "solution_hi": "रजिस्टर और लैच दोनों अस्थायी संग्रहण हैं; लैच क्रॉस-युग्मित पुनर्भरण से बनता है। केवल कथन 2 सही है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "UPSC ESE 2012 Electronics & Telecommunication Objective Paper-II https://www.scribd.com/doc/242954006/2-EC-IES-Objective-paper-II-2012-pdf; official key unavailable; answer independently solved/verified",
+  "subject": "Control Systems",
+  "topic": "System type",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The type of system used for determination of static error constants is determined from the number of",
+  "options": [
+   "Zeros at origin for open loop transfer function",
+   "Poles at origin for open loop transfer function",
+   "Zeros at origin for closed loop transfer function",
+   "Poles at origin for closed loop transfer function"
+  ],
+  "answer": 1,
+  "solution": "System type equals the number of open-loop poles at the origin (integrators).",
+  "question_hi": "स्थैतिक त्रुटि स्थिरांकों के निर्धारण के लिए तंत्र का प्रकार किसकी संख्या से तय होता है?",
+  "options_hi": [
+   "खुला-लूप अंतरण फलन के मूलबिंदु पर शून्य",
+   "खुला-लूप अंतरण फलन के मूलबिंदु पर ध्रुव",
+   "बंद-लूप अंतरण फलन के मूलबिंदु पर शून्य",
+   "बंद-लूप अंतरण फलन के मूलबिंदु पर ध्रुव"
+  ],
+  "solution_hi": "तंत्र प्रकार मूलबिंदु पर खुला-लूप ध्रुवों (समाकलकों) की संख्या के बराबर होता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "UPSC ESE 2012 Electronics & Telecommunication Objective Paper-II https://www.scribd.com/doc/242954006/2-EC-IES-Objective-paper-II-2012-pdf; official key unavailable; answer independently solved/verified",
+  "subject": "Control Systems",
+  "topic": "Settling time",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The time taken for the output to settle within 2% of step input for the control system represented by 25/(s^2 + 5s + 25) is given by",
+  "options": [
+   "1.2 s",
+   "1.6 s",
+   "2.0 s",
+   "0.4 s"
+  ],
+  "answer": 1,
+  "solution": "wn = 5 rad/s and 2*zeta*wn = 5 gives zeta = 0.5. Settling time (2%) = 4/(zeta*wn) = 4/2.5 = 1.6 s.",
+  "question_hi": "25/(s^2 + 5s + 25) से निरूपित नियंत्रण तंत्र के निर्गम को चरण निवेश के 2% के भीतर स्थिर होने में लगने वाला समय है",
+  "options_hi": [
+   "1.2 s",
+   "1.6 s",
+   "2.0 s",
+   "0.4 s"
+  ],
+  "solution_hi": "wn = 5 rad/s और 2*zeta*wn = 5 से zeta = 0.5। स्थिरण समय (2%) = 4/(zeta*wn) = 4/2.5 = 1.6 s।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "UPSC ESE 2012 Electronics & Telecommunication Objective Paper-II https://www.scribd.com/doc/242954006/2-EC-IES-Objective-paper-II-2012-pdf; official key unavailable; answer independently solved/verified",
+  "subject": "Control Systems",
+  "topic": "Transient characteristics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The following quantities give a measure of the transient characteristics of a control system, when subjected to unit step excitation: 1. Maximum overshoot 2. Maximum undershoot 3. Overall gain 4. Delay time 5. Rise time 6. Fall time",
+  "options": [
+   "1, 3 and 5",
+   "2, 4 and 5",
+   "2, 4 and 6",
+   "1, 4 and 5"
+  ],
+  "answer": 3,
+  "solution": "Maximum overshoot, delay time and rise time are standard unit-step transient measures.",
+  "question_hi": "इकाई चरण उत्तेजना पर नियंत्रण तंत्र के क्षणिक अभिलक्षणों का माप कौन-सी राशियाँ देती हैं: 1. अधिकतम अतिक्रमण 2. अधिकतम न्यूनक्रमण 3. समग्र लब्धि 4. विलंब समय 5. उत्थान समय 6. पतन समय",
+  "options_hi": [
+   "1, 3 और 5",
+   "2, 4 और 5",
+   "2, 4 और 6",
+   "1, 4 और 5"
+  ],
+  "solution_hi": "अधिकतम अतिक्रमण, विलंब समय और उत्थान समय मानक इकाई-चरण क्षणिक माप हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "UPSC ESE 2012 Electronics & Telecommunication Objective Paper-II https://www.scribd.com/doc/242954006/2-EC-IES-Objective-paper-II-2012-pdf; official key unavailable; answer independently solved/verified",
+  "subject": "Control Systems",
+  "topic": "Damping ratio",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For a second order dynamic system, if the damping ratio is 1 then the poles are",
+  "options": [
+   "Imaginary and complex conjugate",
+   "In the right-half of s-plane",
+   "Equal, negative and real",
+   "Negative and real"
+  ],
+  "answer": 2,
+  "solution": "Critical damping (zeta = 1) gives two equal, negative, real poles.",
+  "question_hi": "द्वितीय क्रम गतिक तंत्र में अवमंदन अनुपात 1 हो तो ध्रुव होते हैं",
+  "options_hi": [
+   "काल्पनिक और सम्मिश्र संयुग्मी",
+   "s-तल के दाएँ अर्ध में",
+   "बराबर, ऋणात्मक और वास्तविक",
+   "ऋणात्मक और वास्तविक"
+  ],
+  "solution_hi": "क्रांतिक अवमंदन (zeta = 1) में दो बराबर, ऋणात्मक, वास्तविक ध्रुव होते हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "UPSC ESE 2012 Electronics & Telecommunication Objective Paper-II https://www.scribd.com/doc/242954006/2-EC-IES-Objective-paper-II-2012-pdf; official key unavailable; answer independently solved/verified",
+  "subject": "Communications",
+  "topic": "White noise",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The spectral density and autocorrelation function of white noise is",
+  "options": [
+   "Delta and uniform",
+   "Uniform and delta",
+   "Gaussian and uniform",
+   "Gaussian and delta"
+  ],
+  "answer": 1,
+  "solution": "White noise has flat (uniform) power spectral density and an impulse (delta) autocorrelation.",
+  "question_hi": "श्वेत शोर का वर्णक्रमीय घनत्व और स्वसहसंबंध फलन है",
+  "options_hi": [
+   "डेल्टा और एकसमान",
+   "एकसमान और डेल्टा",
+   "गाउसीय और एकसमान",
+   "गाउसीय और डेल्टा"
+  ],
+  "solution_hi": "श्वेत शोर का शक्ति वर्णक्रमीय घनत्व सपाट (एकसमान) और स्वसहसंबंध आवेग (डेल्टा) होता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "UPSC ESE 2012 Electronics & Telecommunication Objective Paper-II https://www.scribd.com/doc/242954006/2-EC-IES-Objective-paper-II-2012-pdf; official key unavailable; answer independently solved/verified",
+  "subject": "Communications",
+  "topic": "Information theory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The average information associated with an extremely likely message is zero. What is the average information associated with an extremely unlikely message?",
+  "options": [
+   "Zero",
+   "Infinity",
+   "Depends on total number of messages",
+   "Depends on speed of transmission of the message"
+  ],
+  "answer": 1,
+  "solution": "Information I = log2(1/p); as p tends to 0 for an extremely unlikely message, I tends to infinity.",
+  "question_hi": "अत्यंत संभाव्य संदेश से जुड़ी औसत सूचना शून्य है। अत्यंत असंभाव्य संदेश से जुड़ी औसत सूचना क्या है?",
+  "options_hi": [
+   "शून्य",
+   "अनंत",
+   "संदेशों की कुल संख्या पर निर्भर",
+   "संदेश संचरण गति पर निर्भर"
+  ],
+  "solution_hi": "सूचना I = log2(1/p); अत्यंत असंभाव्य संदेश के लिए p शून्य की ओर जाने पर I अनंत की ओर जाता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "UPSC ESE 2012 Electronics & Telecommunication Objective Paper-II https://www.scribd.com/doc/242954006/2-EC-IES-Objective-paper-II-2012-pdf; official key unavailable; answer independently solved/verified",
+  "subject": "Control Systems",
+  "topic": "Integral controller",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The effect of integral controller on the steady state error (ess) and on the relative stability (RS) of the system are",
+  "options": [
+   "Both are increased",
+   "ess is increased but RS is reduced",
+   "ess is reduced but RS is increased",
+   "Both are reduced"
+  ],
+  "answer": 3,
+  "solution": "Integral action reduces steady-state error but adds phase lag, reducing relative stability.",
+  "question_hi": "समाकल नियंत्रक का स्थायी अवस्था त्रुटि (ess) और आपेक्षिक स्थिरता (RS) पर प्रभाव है",
+  "options_hi": [
+   "दोनों बढ़ते हैं",
+   "ess बढ़ता है परंतु RS घटता है",
+   "ess घटता है परंतु RS बढ़ता है",
+   "दोनों घटते हैं"
+  ],
+  "solution_hi": "समाकल क्रिया स्थायी अवस्था त्रुटि घटाती है परंतु कला पश्च जोड़कर आपेक्षिक स्थिरता घटाती है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "UPSC ESE 2012 Electronics & Telecommunication Objective Paper-II https://www.scribd.com/doc/242954006/2-EC-IES-Objective-paper-II-2012-pdf; official key unavailable; answer independently solved/verified",
+  "subject": "Control Systems",
+  "topic": "PI controller",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A proportional integral (PI) controller results in which of the following?",
+  "options": [
+   "Improves the transient response without affecting steady state response",
+   "Improves the steady state response without affecting transient response",
+   "Improves both transient response and steady state response",
+   "Improves the steady state response while marginally affecting transient response, for well designed control parameters"
+  ],
+  "answer": 3,
+  "solution": "PI control mainly improves steady-state accuracy; with well-chosen parameters the transient response is only marginally affected.",
+  "question_hi": "आनुपातिक समाकल (PI) नियंत्रक का परिणाम क्या होता है?",
+  "options_hi": [
+   "स्थायी अवस्था अनुक्रिया को प्रभावित किए बिना क्षणिक अनुक्रिया सुधारता है",
+   "क्षणिक अनुक्रिया को प्रभावित किए बिना स्थायी अवस्था अनुक्रिया सुधारता है",
+   "क्षणिक और स्थायी अवस्था दोनों अनुक्रियाएँ सुधारता है",
+   "अच्छी तरह अभिकल्पित प्राचलों पर क्षणिक अनुक्रिया को मामूली प्रभावित करते हुए स्थायी अवस्था अनुक्रिया सुधारता है"
+  ],
+  "solution_hi": "PI नियंत्रण मुख्यतः स्थायी अवस्था शुद्धता सुधारता है; अच्छे प्राचलों पर क्षणिक अनुक्रिया मामूली प्रभावित होती है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "UPSC ESE 2012 Electronics & Telecommunication Objective Paper-II https://www.scribd.com/doc/242954006/2-EC-IES-Objective-paper-II-2012-pdf; official key unavailable; answer independently solved/verified",
+  "subject": "Control Systems",
+  "topic": "Lead lag compensators",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Considering the filtering property, the lead compensators and lag compensators are categorized respectively as",
+  "options": [
+   "Low pass and high pass filters",
+   "High pass and low pass filters",
+   "High pass and high pass filters",
+   "Low pass and low pass filters"
+  ],
+  "answer": 1,
+  "solution": "A lead compensator behaves like a high-pass filter and a lag compensator like a low-pass filter.",
+  "question_hi": "फ़िल्टर गुण को देखते हुए अग्र क्षतिपूरक और पश्च क्षतिपूरक क्रमशः किस वर्ग में आते हैं?",
+  "options_hi": [
+   "निम्न-पास और उच्च-पास फ़िल्टर",
+   "उच्च-पास और निम्न-पास फ़िल्टर",
+   "उच्च-पास और उच्च-पास फ़िल्टर",
+   "निम्न-पास और निम्न-पास फ़िल्टर"
+  ],
+  "solution_hi": "अग्र क्षतिपूरक उच्च-पास फ़िल्टर जैसा और पश्च क्षतिपूरक निम्न-पास फ़िल्टर जैसा व्यवहार करता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "UPSC ESE 2012 Electronics & Telecommunication Objective Paper-II https://www.scribd.com/doc/242954006/2-EC-IES-Objective-paper-II-2012-pdf; official key unavailable; answer independently solved/verified",
+  "subject": "Control Systems",
+  "topic": "Phase lead compensator",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A phase lead compensating network has its transfer function Gc(s) = 10(1 + 0.04s)/(1 + 0.01s). The maximum phase lead occurs at a frequency of",
+  "options": [
+   "50 rad/s",
+   "25 rad/s",
+   "10 rad/s",
+   "4 rad/s"
+  ],
+  "answer": 0,
+  "solution": "Maximum lead occurs at wm = 1/sqrt(T*alpha*T) = 1/sqrt(0.04 x 0.01) = 50 rad/s.",
+  "question_hi": "कला-अग्र क्षतिपूर्ति नेटवर्क का अंतरण फलन Gc(s) = 10(1 + 0.04s)/(1 + 0.01s) है। अधिकतम कला-अग्र किस आवृत्ति पर होता है?",
+  "options_hi": [
+   "50 rad/s",
+   "25 rad/s",
+   "10 rad/s",
+   "4 rad/s"
+  ],
+  "solution_hi": "अधिकतम अग्र wm = 1/sqrt(0.04 x 0.01) = 50 rad/s पर होता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "UPSC ESE 2012 Electronics & Telecommunication Objective Paper-II https://www.scribd.com/doc/242954006/2-EC-IES-Objective-paper-II-2012-pdf; official key unavailable; answer independently solved/verified",
+  "subject": "Control Systems",
+  "topic": "Bode plot slope",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For a type 1 system, the low frequency asymptote of its Bode plot will have a slope of",
+  "options": [
+   "0 dB/decade",
+   "6 dB/decade",
+   "20 dB/decade",
+   "-20 dB/decade"
+  ],
+  "answer": 3,
+  "solution": "One integrator (type 1) gives an initial Bode magnitude slope of -20 dB/decade.",
+  "question_hi": "प्रकार 1 तंत्र के बोड आलेख के निम्न आवृत्ति अनंतस्पर्शी का ढाल होगा",
+  "options_hi": [
+   "0 dB/दशक",
+   "6 dB/दशक",
+   "20 dB/दशक",
+   "-20 dB/दशक"
+  ],
+  "solution_hi": "एक समाकलक (प्रकार 1) प्रारंभिक बोड परिमाण ढाल -20 dB/दशक देता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "UPSC ESE 2012 Electronics & Telecommunication Objective Paper-II https://www.scribd.com/doc/242954006/2-EC-IES-Objective-paper-II-2012-pdf; official key unavailable; answer independently solved/verified",
+  "subject": "Control Systems",
+  "topic": "Gain margin",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If root loci plots of a particular control system do not intersect the imaginary axis at any point, then the gain margin of the system will be",
+  "options": [
+   "Zero",
+   "0.707",
+   "1.0",
+   "Infinite"
+  ],
+  "answer": 3,
+  "solution": "If the root locus never crosses the imaginary axis, the system stays stable for all gain: infinite gain margin.",
+  "question_hi": "यदि किसी नियंत्रण तंत्र का मूल स्थान आलेख काल्पनिक अक्ष को किसी बिंदु पर नहीं काटता, तो तंत्र का लब्धि मार्जिन होगा",
+  "options_hi": [
+   "शून्य",
+   "0.707",
+   "1.0",
+   "अनंत"
+  ],
+  "solution_hi": "मूल स्थान काल्पनिक अक्ष को कभी न काटे तो तंत्र सभी लब्धि पर स्थिर रहता है: अनंत लब्धि मार्जिन।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "UPSC ESE 2012 Electronics & Telecommunication Objective Paper-II https://www.scribd.com/doc/242954006/2-EC-IES-Objective-paper-II-2012-pdf; official key unavailable; answer independently solved/verified",
+  "subject": "Control Systems",
+  "topic": "DC gain",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A system is described by the transfer function G(s) = (2s + 5)/((s + 5)(s + 4)). The dc gain of the system is",
+  "options": [
+   "0.25",
+   "0.5",
+   "1",
+   "2"
+  ],
+  "answer": 0,
+  "solution": "DC gain = G(0) = 5/(5 x 4) = 0.25.",
+  "question_hi": "तंत्र का अंतरण फलन G(s) = (2s + 5)/((s + 5)(s + 4)) है। तंत्र की dc लब्धि है",
+  "options_hi": [
+   "0.25",
+   "0.5",
+   "1",
+   "2"
+  ],
+  "solution_hi": "DC लब्धि = G(0) = 5/(5 x 4) = 0.25।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "UPSC ESE 2012 Electronics & Telecommunication Objective Paper-II https://www.scribd.com/doc/242954006/2-EC-IES-Objective-paper-II-2012-pdf; official key unavailable; answer independently solved/verified",
+  "subject": "Control Systems",
+  "topic": "Stability range of K",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The range of K for stability of a unity feedback system whose open-loop transfer function is G(s) = K/(s(s + 1)(s + 2)) is",
+  "options": [
+   "0 < K < 3",
+   "0 < K < 6",
+   "K > 6",
+   "0 > K > 3"
+  ],
+  "answer": 1,
+  "solution": "Characteristic equation s^3 + 3s^2 + 2s + K = 0; Routh gives 6 > K > 0.",
+  "question_hi": "इकाई पुनर्भरण तंत्र, जिसका खुला-लूप अंतरण फलन G(s) = K/(s(s + 1)(s + 2)) है, की स्थिरता के लिए K का परास है",
+  "options_hi": [
+   "0 < K < 3",
+   "0 < K < 6",
+   "K > 6",
+   "0 > K > 3"
+  ],
+  "solution_hi": "अभिलाक्षणिक समीकरण s^3 + 3s^2 + 2s + K = 0; राउथ से 6 > K > 0।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "UPSC ESE 2012 Electronics & Telecommunication Objective Paper-II https://www.scribd.com/doc/242954006/2-EC-IES-Objective-paper-II-2012-pdf; official key unavailable; answer independently solved/verified",
+  "subject": "Communications",
+  "topic": "Threshold effect",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The threshold effect in demodulators is",
+  "options": [
+   "The rapid fall of output SNR when the input SNR falls below a particular value",
+   "Exhibited by all the demodulators when the input SNR is low",
+   "Exhibited by all AM suppressed carrier coherent demodulators",
+   "Exhibited by correlation receivers"
+  ],
+  "answer": 0,
+  "solution": "Below a threshold input SNR, demodulator output SNR falls rapidly: the threshold effect.",
+  "question_hi": "विमॉडुलकों में देहली प्रभाव है",
+  "options_hi": [
+   "निवेश SNR किसी विशेष मान से नीचे जाने पर निर्गम SNR का तीव्र पतन",
+   "निवेश SNR कम होने पर सभी विमॉडुलकों द्वारा प्रदर्शित",
+   "सभी AM दमित-वाहक सुसंगत विमॉडुलकों द्वारा प्रदर्शित",
+   "सहसंबंध अभिग्राहकों द्वारा प्रदर्शित"
+  ],
+  "solution_hi": "देहली निवेश SNR से नीचे विमॉडुलक निर्गम SNR तीव्रता से गिरता है: यही देहली प्रभाव है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "UPSC ESE 2012 Electronics & Telecommunication Objective Paper-II https://www.scribd.com/doc/242954006/2-EC-IES-Objective-paper-II-2012-pdf; official key unavailable; answer independently solved/verified",
+  "subject": "Communications",
+  "topic": "AM power efficiency",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An amplitude modulated signal is [A + 0.5A cos(wm t)] cos(wc t) where wm and wc are respectively modulating and carrier frequencies. The power efficiency is",
+  "options": [
+   "11.11%",
+   "0.25%",
+   "4.32%",
+   "50%"
+  ],
+  "answer": 0,
+  "solution": "Modulation index m = 0.5; efficiency = (m^2/2)/(1 + m^2/2) = 0.125/1.125 = 11.11%.",
+  "question_hi": "आयाम मॉडुलित संकेत [A + 0.5A cos(wm t)] cos(wc t) है, जहाँ wm और wc क्रमशः मॉडुलन और वाहक आवृत्तियाँ हैं। शक्ति दक्षता है",
+  "options_hi": [
+   "11.11%",
+   "0.25%",
+   "4.32%",
+   "50%"
+  ],
+  "solution_hi": "मॉडुलन सूचकांक m = 0.5; दक्षता = (m^2/2)/(1 + m^2/2) = 0.125/1.125 = 11.11%।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "UPSC ESE 2012 Electronics & Telecommunication Objective Paper-II https://www.scribd.com/doc/242954006/2-EC-IES-Objective-paper-II-2012-pdf; official key unavailable; answer independently solved/verified",
+  "subject": "Communications",
+  "topic": "Quantization noise",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In communication systems, noise due to quantization error is",
+  "options": [
+   "Linear and signal dependent",
+   "Non-linear and signal dependent",
+   "Linear and signal independent at low frequencies only",
+   "Non-linear and signal dependent at low frequencies only"
+  ],
+  "answer": 1,
+  "solution": "Quantization is a nonlinear operation and its error depends on the signal.",
+  "question_hi": "संचार तंत्रों में क्वांटाइज़ेशन त्रुटि के कारण शोर है",
+  "options_hi": [
+   "रैखिक और संकेत-निर्भर",
+   "अरैखिक और संकेत-निर्भर",
+   "केवल निम्न आवृत्तियों पर रैखिक और संकेत-स्वतंत्र",
+   "केवल निम्न आवृत्तियों पर अरैखिक और संकेत-निर्भर"
+  ],
+  "solution_hi": "क्वांटाइज़ेशन अरैखिक संक्रिया है और इसकी त्रुटि संकेत पर निर्भर करती है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "UPSC ESE 2012 Electronics & Telecommunication Objective Paper-II https://www.scribd.com/doc/242954006/2-EC-IES-Objective-paper-II-2012-pdf; official key unavailable; answer independently solved/verified",
+  "subject": "Digital Circuits",
+  "topic": "Ripple counter delay",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A pulse train with a frequency of 1 MHz is counted using a mod-1024 ripple counter built with J-K flip-flops. For proper operation of the counter the maximum permissible propagation delay per flip-flop stage is",
+  "options": [
+   "100 ns",
+   "50 ns",
+   "20 ns",
+   "10 ns"
+  ],
+  "answer": 0,
+  "solution": "Mod-1024 needs 10 stages; clock period is 1 us, so delay per stage must be under 1 us/10 = 100 ns.",
+  "question_hi": "1 MHz आवृत्ति की स्पंद श्रेणी J-K फ्लिप-फ्लॉपों से बने mod-1024 रिपल काउंटर से गिनी जाती है। उचित संचालन के लिए प्रति फ्लिप-फ्लॉप चरण अधिकतम अनुमत प्रसार विलंब है",
+  "options_hi": [
+   "100 ns",
+   "50 ns",
+   "20 ns",
+   "10 ns"
+  ],
+  "solution_hi": "Mod-1024 में 10 चरण चाहिए; क्लॉक अवधि 1 us है, इसलिए प्रति चरण विलंब 1 us/10 = 100 ns से कम होना चाहिए।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "UPSC ESE 2012 Electronics & Telecommunication Objective Paper-II https://www.scribd.com/doc/242954006/2-EC-IES-Objective-paper-II-2012-pdf; official key unavailable; answer independently solved/verified",
+  "subject": "Digital Circuits",
+  "topic": "ADC conversion",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An analog voltage of 3.41 V is converted into 8-bit digital form by an A/D converter with a reference voltage of 5 V. The digital output is",
+  "options": [
+   "1001 1001",
+   "1111 0001",
+   "1011 0111",
+   "1010 1110"
+  ],
+  "answer": 3,
+  "solution": "Code = 3.41/5 x 255 = 174 = 1010 1110 in binary.",
+  "question_hi": "3.41 V एनालॉग वोल्टेज 5 V संदर्भ वाले A/D परिवर्तक से 8-बिट डिजिटल रूप में बदला जाता है। डिजिटल निर्गम है",
+  "options_hi": [
+   "1001 1001",
+   "1111 0001",
+   "1011 0111",
+   "1010 1110"
+  ],
+  "solution_hi": "कोड = 3.41/5 x 255 = 174 = द्विआधारी में 1010 1110।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "UPSC ESE 2012 Electronics & Telecommunication Objective Paper-II https://www.scribd.com/doc/242954006/2-EC-IES-Objective-paper-II-2012-pdf; official key unavailable; answer independently solved/verified",
+  "subject": "Digital Circuits",
+  "topic": "ADC type identification",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 12-bit ADC is operating with a 1 us clock period and total conversion time is seen to be 14 us always. The ADC must be of",
+  "options": [
+   "Flash type",
+   "Counting type",
+   "Integrating type",
+   "Successive approximation type"
+  ],
+  "answer": 3,
+  "solution": "Fixed conversion time of about n+2 clock periods (14 us for 12 bits) indicates successive approximation.",
+  "question_hi": "12-बिट ADC 1 us क्लॉक अवधि पर चलता है और कुल रूपांतरण समय सदैव 14 us देखा जाता है। ADC होना चाहिए",
+  "options_hi": [
+   "फ्लैश प्रकार",
+   "गिनती प्रकार",
+   "समाकलन प्रकार",
+   "क्रमिक सन्निकटन प्रकार"
+  ],
+  "solution_hi": "लगभग n+2 क्लॉक अवधियों (12 बिट के लिए 14 us) का निश्चित रूपांतरण समय क्रमिक सन्निकटन दर्शाता है।"
+ }
+]

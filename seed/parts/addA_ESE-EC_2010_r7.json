@@ -1,0 +1,2186 @@
+[
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electric Circuits",
+  "topic": "RL ramp response",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A series network of 1 ohm resistor and 1 henry inductor has input v(t)=t u(t). The current in the network is",
+  "options": [
+   "(t-1+e^(-t))u(t)",
+   "(t^2-t+e^(-t))u(t)",
+   "(t+1+e^(-t))u(t)",
+   "(t-1-e^(-t))u(t)"
+  ],
+  "answer": 0,
+  "solution": "I(s)=1/[s^2(s+1)], inverse is t-1+e^(-t).",
+  "question_hi": "1 ओम और 1 H श्रेणी नेटवर्क में v(t)=t u(t) है। धारा है",
+  "options_hi": [
+   "(t-1+e^(-t))u(t)",
+   "(t^2-t+e^(-t))u(t)",
+   "(t+1+e^(-t))u(t)",
+   "(t-1-e^(-t))u(t)"
+  ],
+  "solution_hi": "I(s)=1/[s²(s+1)], प्रतिलोम t-1+e^(-t)।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electromagnetics",
+  "topic": "Transmission line power",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "When waves travel along a transmission line from a generator to a load, through which region is power transmission taking place?",
+  "options": [
+   "Only through the conducting region",
+   "Only through the non-conducting regions",
+   "Both through conducting and non-conducting regions",
+   "Through conducting regions for half cycle and non-conducting for next half"
+  ],
+  "answer": 1,
+  "solution": "Poynting vector is in dielectric region around conductors.",
+  "question_hi": "संचरण लाइन में शक्ति किस क्षेत्र से संचारित होती है?",
+  "options_hi": [
+   "Only through the conducting region",
+   "Only through the non-conducting regions",
+   "Both through conducting and non-conducting regions",
+   "Through conducting regions for half cycle and non-conducting for next half"
+  ],
+  "solution_hi": "पॉयंटिंग सदिश चालकों के आसपास परावैद्युत क्षेत्र में होता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electric Circuits",
+  "topic": "Parallel resonance",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Statements: 1. Power factor will be unity 2. Current in circuit will be maximum 3. Current in circuit will be minimum. Which are correct for resonance in R-L-C parallel circuit?",
+  "options": [
+   "1,2 and 3",
+   "1 and 2 only",
+   "2 and 3 only",
+   "1 and 3 only"
+  ],
+  "answer": 3,
+  "solution": "Parallel resonance: unity pf and minimum line current.",
+  "question_hi": "समांतर RLC अनुनाद के सही कथन हैं",
+  "options_hi": [
+   "1,2 and 3",
+   "1 and 2 only",
+   "2 and 3 only",
+   "1 and 3 only"
+  ],
+  "solution_hi": "शक्ति गुणांक इकाई और लाइन धारा न्यूनतम।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Signals and Systems",
+  "topic": "State variables",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Number of state variables of discrete time system described by y[n]-(3/4)y[n-1]+(1/8)y[n-2]=x[n] is",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "1"
+  ],
+  "answer": 0,
+  "solution": "Second order system needs two state variables.",
+  "question_hi": "द्वितीय क्रम विविक्त तंत्र में अवस्था चरों की संख्या है",
+  "options_hi": [
+   "2",
+   "3",
+   "4",
+   "1"
+  ],
+  "solution_hi": "दो अवस्था चर चाहिए।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electric Circuits",
+  "topic": "Tank circuit",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which pair of L and C should be used in a tank circuit to obtain resonant frequency 8 kHz? Bandwidth is 800 Hz and winding resistance is 10 ohms.",
+  "options": [
+   "2 mH and 1 microF",
+   "10 H and 0.2 microF",
+   "1.99 mH and 0.2 microF",
+   "1.99 mH and 10 microF"
+  ],
+  "answer": 2,
+  "solution": "Q=10=(1/R)sqrt(L/C) with fo=8 kHz gives L about 1.99 mH, C=0.2 microF.",
+  "question_hi": "8 kHz अनुनाद, 800 Hz बैंडविड्थ, 10 ओम कुंडली हेतु L,C युग्म है",
+  "options_hi": [
+   "2 mH and 1 microF",
+   "10 H and 0.2 microF",
+   "1.99 mH and 0.2 microF",
+   "1.99 mH and 10 microF"
+  ],
+  "solution_hi": "Q=10 से L≈1.99 mH, C=0.2 μF।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electromagnetics",
+  "topic": "Elliptical polarization power",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An elliptically polarized wave in air has Ex=3 sin(omega t-beta z) V/m, Ey=6 sin(omega t-beta z+75 degrees) V/m. Characteristic impedance of air is 360 ohm. Average power per unit area is",
+  "options": [
+   "8 W/m2",
+   "4 W/m2",
+   "62.5 mW/m2",
+   "1 mW/m2"
+  ],
+  "answer": 2,
+  "solution": "P=(3^2+6^2)/(2x360)=62.5 mW/m2.",
+  "question_hi": "दीर्घवृत्तीय ध्रुवित तरंग की औसत शक्ति प्रति इकाई क्षेत्र है",
+  "options_hi": [
+   "8 W/m2",
+   "4 W/m2",
+   "62.5 mW/m2",
+   "1 mW/m2"
+  ],
+  "solution_hi": "P=(9+36)/(720)=62.5 mW/m²।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Measurements",
+  "topic": "Wheatstone bridge",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Resistance measured by Wheatstone bridge is 10.0 kohm using 10.0 V source. Same resistance measured by same bridge using 15.0 V will be",
+  "options": [
+   "15.0 kohm",
+   "15.5 kohm",
+   "16.6 kohm",
+   "10.0 kohm"
+  ],
+  "answer": 3,
+  "solution": "Bridge balance is independent of supply voltage.",
+  "question_hi": "व्हीटस्टोन सेतु से 10 V पर 10 kohm मापा गया। 15 V पर मान होगा",
+  "options_hi": [
+   "15.0 kohm",
+   "15.5 kohm",
+   "16.6 kohm",
+   "10.0 kohm"
+  ],
+  "solution_hi": "सेतु संतुलन आपूर्ति वोल्टेज से स्वतंत्र है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electric Circuits",
+  "topic": "ABCD scaling",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In ABCD parameters, if all impedances in network are doubled, then",
+  "options": [
+   "A and D remain unchanged, C is halved and B is doubled",
+   "A,B,C and D are doubled",
+   "A and B are doubled, C and D unchanged",
+   "A and D unchanged, C doubled and B halved"
+  ],
+  "answer": 0,
+  "solution": "B is impedance-like, C admittance-like, A,D dimensionless.",
+  "question_hi": "सभी प्रतिबाधाएँ दोगुनी करने पर ABCD प्राचल कैसे बदलेंगे?",
+  "options_hi": [
+   "A and D remain unchanged, C is halved and B is doubled",
+   "A,B,C and D are doubled",
+   "A and B are doubled, C and D unchanged",
+   "A and D unchanged, C doubled and B halved"
+  ],
+  "solution_hi": "B दोगुना, C आधा, A,D अपरिवर्तित।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electronic Devices",
+  "topic": "Diffusion length",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The diffusion length for holes Lp is the",
+  "options": [
+   "average distance an injected hole travels before recombining with an electron",
+   "maximum distance traveled by a hole before recombining",
+   "length of region in which diffusion takes place",
+   "minimum distance traveled by a hole before recombining"
+  ],
+  "answer": 0,
+  "solution": "Diffusion length is average distance before recombination.",
+  "question_hi": "होलों की विसरण लंबाई Lp है",
+  "options_hi": [
+   "average distance an injected hole travels before recombining with an electron",
+   "maximum distance traveled by a hole before recombining",
+   "length of region in which diffusion takes place",
+   "minimum distance traveled by a hole before recombining"
+  ],
+  "solution_hi": "पुनर्संयोजन से पहले औसत दूरी।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Signals and Systems",
+  "topic": "State space transfer function",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Transfer function for state representation qdot=Aq+bx, y=cq+dx is",
+  "options": [
+   "c(sI-A)^(-1)b+d",
+   "b(sI-A)^(-1)b+d",
+   "c(sI-A)^(-1)b-d",
+   "d(sI-A)^(-1)b+c"
+  ],
+  "answer": 0,
+  "solution": "Standard state-space transfer function.",
+  "question_hi": "अवस्था-समष्टि निरूपण का स्थानांतरण फलन है",
+  "options_hi": [
+   "c(sI-A)^(-1)b+d",
+   "b(sI-A)^(-1)b+d",
+   "c(sI-A)^(-1)b-d",
+   "d(sI-A)^(-1)b+c"
+  ],
+  "solution_hi": "मानक सूत्र c(sI-A)⁻¹b+d।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Communications",
+  "topic": "Array grating lobes",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Statements: 1. Inter-element spacing more than lambda produces grating lobes in unscanned condition 2. More than lambda/2 but less than lambda produces grating lobe under scanned condition 3. Less than lambda/2 produces no grating lobe 4. More than 1.5 lambda produces no grating lobe. Correct are",
+  "options": [
+   "1 and 2 only",
+   "3 and 4 only",
+   "1,2 and 3 only",
+   "1,2,3 and 4"
+  ],
+  "answer": 2,
+  "solution": "Grating lobes appear when spacing exceeds limits; below lambda/2 none.",
+  "question_hi": "ऐरे एंटेना ग्रेटिंग लोब संबंधी सही कथन हैं",
+  "options_hi": [
+   "1 and 2 only",
+   "3 and 4 only",
+   "1,2 and 3 only",
+   "1,2,3 and 4"
+  ],
+  "solution_hi": "λ/2 से कम दूरी पर ग्रेटिंग लोब नहीं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electric Circuits",
+  "topic": "Two port excitation matching",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Match excitation with two-port parameters: A. I1,I2 B. V1,V2 C. V1,I2 D. I1,V2 with 1. z 2. y 3. g 4. h. Code A B C D is",
+  "options": [
+   "1 2 3 4",
+   "4 2 3 1",
+   "1 3 2 4",
+   "4 3 2 1"
+  ],
+  "answer": 0,
+  "solution": "z uses currents, y voltages, g V1/I2, h I1/V2.",
+  "question_hi": "द्वि-पोर्ट प्राचलों का उत्तेजना मिलान कोड है",
+  "options_hi": [
+   "1 2 3 4",
+   "4 2 3 1",
+   "1 3 2 4",
+   "4 3 2 1"
+  ],
+  "solution_hi": "z धारा, y वोल्टेज, g V1/I2, h I1/V2।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electric Circuits",
+  "topic": "Symmetrical T section",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "For symmetrical T section: 1. Z11=Z22 2. Z12=Z21 3. Z11=Z12 4. Z21=Z22. Correct statements are",
+  "options": [
+   "1 and 2 only",
+   "2 and 3 only",
+   "3 and 4 only",
+   "1,2,3 and 4"
+  ],
+  "answer": 0,
+  "solution": "Symmetry gives Z11=Z22, reciprocity Z12=Z21.",
+  "question_hi": "सममित T खंड के सही कथन हैं",
+  "options_hi": [
+   "1 and 2 only",
+   "2 and 3 only",
+   "3 and 4 only",
+   "1,2,3 and 4"
+  ],
+  "solution_hi": "Z11=Z22 और Z12=Z21।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electromagnetics",
+  "topic": "Vector magnetic potential",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Magnetic flux density B and vector magnetic potential A are related as",
+  "options": [
+   "B=curl A",
+   "A=curl B",
+   "B=div A",
+   "A=div B"
+  ],
+  "answer": 0,
+  "solution": "B is curl of A.",
+  "question_hi": "चुंबकीय फ्लक्स घनत्व B और सदिश विभव A का संबंध है",
+  "options_hi": [
+   "B=curl A",
+   "A=curl B",
+   "B=div A",
+   "A=div B"
+  ],
+  "solution_hi": "B, A का कर्ल है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Measurements",
+  "topic": "Parallel milliammeters",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Two milliammeters with full scale currents 1 mA and 10 mA are connected in parallel and read 0.5 mA and 2.5 mA respectively. Their internal resistances are in ratio",
+  "options": [
+   "1:10",
+   "10:1",
+   "1:5",
+   "5:1"
+  ],
+  "answer": 3,
+  "solution": "Same voltage: R1/R2=I2/I1=5.",
+  "question_hi": "समांतर मिलीअमीटरों के आंतरिक प्रतिरोधों का अनुपात है",
+  "options_hi": [
+   "1:10",
+   "10:1",
+   "1:5",
+   "5:1"
+  ],
+  "solution_hi": "समान वोल्टेज पर अनुपात 5:1।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Signals and Systems",
+  "topic": "Fourier transform unit step",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Fourier transform of unit step sequence u[n] is",
+  "options": [
+   "pi delta(Omega)",
+   "1/(1-e^(-jOmega))",
+   "1/(1-e^(-jOmega))+pi delta(Omega)",
+   "1-e^(-jOmega)"
+  ],
+  "answer": 2,
+  "solution": "DTFT of u[n] includes impulse term at zero.",
+  "question_hi": "इकाई सोपान अनुक्रम का फूरिये रूपांतरण है",
+  "options_hi": [
+   "pi delta(Omega)",
+   "1/(1-e^(-jOmega))",
+   "1/(1-e^(-jOmega))+pi delta(Omega)",
+   "1-e^(-jOmega)"
+  ],
+  "solution_hi": "इसमें शून्य पर आवेग पद भी है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electronic Devices",
+  "topic": "FET statements",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Regarding FET: 1. Operation depends on majority carriers only 2. High input resistance 3. Suitable for high frequency 4. Operation depends on both majority and minority carriers. Correct are",
+  "options": [
+   "1,2,3 and 4",
+   "1 and 2 only",
+   "2 and 3 only",
+   "3 and 4 only"
+  ],
+  "answer": 1,
+  "solution": "FET is unipolar with high input resistance.",
+  "question_hi": "FET संबंधी सही कथन हैं",
+  "options_hi": [
+   "1,2,3 and 4",
+   "1 and 2 only",
+   "2 and 3 only",
+   "3 and 4 only"
+  ],
+  "solution_hi": "यह एकध्रुवीय है और निवेश प्रतिरोध उच्च है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Signals and Systems",
+  "topic": "Impulse Laplace statements",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Statements: 1. Laplace of impulse = s x Laplace of ramp 2. Impulse is derivative of ramp 3. Laplace of impulse = s x Laplace of step 4. Impulse is derivative of step. Correct are",
+  "options": [
+   "1 and 2 only",
+   "3 and 4 only",
+   "2 and 3 only",
+   "1,2,3 and 4"
+  ],
+  "answer": 1,
+  "solution": "Impulse is derivative of step; Laplace 1=s(1/s).",
+  "question_hi": "आवेग फलन संबंधी सही कथन हैं",
+  "options_hi": [
+   "1 and 2 only",
+   "3 and 4 only",
+   "2 and 3 only",
+   "1,2,3 and 4"
+  ],
+  "solution_hi": "आवेग सोपान का अवकलज है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electromagnetics",
+  "topic": "Line charge equipotentials",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Flux and potential functions due to a line charge and two concentric circular conductors are of form",
+  "options": [
+   "concentric circular equipotential lines and straight radial flux lines",
+   "concentric circular flux lines and straight equipotential lines",
+   "equipotentials due to line charge are concentric cylinders and due to two conductors are straight lines",
+   "equipotentials due to line charge are straight surfaces and due to two conductors are concentric cylinders"
+  ],
+  "answer": 0,
+  "solution": "Equipotentials are concentric circles/cylinders, flux lines radial.",
+  "question_hi": "रेखा आवेश के समविभव और फ्लक्स रेखाओं का रूप है",
+  "options_hi": [
+   "concentric circular equipotential lines and straight radial flux lines",
+   "concentric circular flux lines and straight equipotential lines",
+   "equipotentials due to line charge are concentric cylinders and due to two conductors are straight lines",
+   "equipotentials due to line charge are straight surfaces and due to two conductors are concentric cylinders"
+  ],
+  "solution_hi": "समविभव संकेंद्रित वृत्त, फ्लक्स रेखाएँ त्रिज्यीय।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electronic Devices",
+  "topic": "LED",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "LED is a",
+  "options": [
+   "p-n diode",
+   "Thermistor",
+   "Gate",
+   "Transistor"
+  ],
+  "answer": 0,
+  "solution": "LED is a p-n junction diode.",
+  "question_hi": "LED क्या है?",
+  "options_hi": [
+   "p-n diode",
+   "Thermistor",
+   "Gate",
+   "Transistor"
+  ],
+  "solution_hi": "यह p-n संधि डायोड है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electric Circuits",
+  "topic": "RL decay inductance",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For an R-L circuit, v=125e^(-50t) V and i=5e^(-50t) A for t>=0. Value of L will be",
+  "options": [
+   "0.005 H",
+   "0.05 H",
+   "0.5 H",
+   "5 H"
+  ],
+  "answer": 2,
+  "solution": "R=25 ohm, decay rate R/L=50 gives L=0.5 H.",
+  "question_hi": "R-L परिपथ में v और i से L का मान होगा",
+  "options_hi": [
+   "0.005 H",
+   "0.05 H",
+   "0.5 H",
+   "5 H"
+  ],
+  "solution_hi": "R=25 ओम, R/L=50, L=0.5 H।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Signals and Systems",
+  "topic": "Fourier series conditions",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Fourier series of periodic function x(t) can be obtained if: 1. Integral of |x(t)| over period is finite 2. Finite number of discontinuities in finite interval. Correct is",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "solution": "Dirichlet conditions include both.",
+  "question_hi": "फूरिये श्रेणी हेतु डिरिचलेट शर्तें हैं",
+  "options_hi": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "solution_hi": "दोनों शर्तें आवश्यक हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Materials Science",
+  "topic": "Carbon resistor track",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In variable type carbon resistor, carbon track is formed of mixture of carbon, resin and",
+  "options": [
+   "Clay",
+   "Manganese",
+   "Nickel",
+   "Cadmium"
+  ],
+  "answer": 0,
+  "solution": "Clay is filler/binder component.",
+  "question_hi": "परिवर्ती कार्बन प्रतिरोधक की पट्टी कार्बन, रेज़िन और किससे बनती है?",
+  "options_hi": [
+   "Clay",
+   "Manganese",
+   "Nickel",
+   "Cadmium"
+  ],
+  "solution_hi": "मिट्टी पूरक घटक है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electromagnetics",
+  "topic": "Waveguide modes WR-187",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Standard air-filled waveguide WR-187 has a=4.755 cm, b=2.215 cm. At 12 GHz it will support",
+  "options": [
+   "TE10 mode only",
+   "TE10 and TE20 modes only",
+   "TE10, TE20 and TE01 modes only",
+   "TE10, TE20, TE01 and TE11 modes"
+  ],
+  "answer": 3,
+  "solution": "Cutoffs of all four listed modes are below 12 GHz.",
+  "question_hi": "WR-187 वेवगाइड 12 GHz पर कौन से मोड समर्थित करेगा?",
+  "options_hi": [
+   "TE10 mode only",
+   "TE10 and TE20 modes only",
+   "TE10, TE20 and TE01 modes only",
+   "TE10, TE20, TE01 and TE11 modes"
+  ],
+  "solution_hi": "चारों मोडों की कटऑफ 12 GHz से कम है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Measurements",
+  "topic": "Gauge factor",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Strain gauge resistance 120 ohm on steel specimen; length change 3%, resistivity change 0.3%, Poisson ratio 0.3. Gauge factor is",
+  "options": [
+   "1.3",
+   "1.5",
+   "1.7",
+   "2.0"
+  ],
+  "answer": 2,
+  "solution": "GF=1+2mu+(drho/rho)/(dl/l)=1+0.6+0.1=1.7.",
+  "question_hi": "विकृति गेज गुणांक का मान है",
+  "options_hi": [
+   "1.3",
+   "1.5",
+   "1.7",
+   "2.0"
+  ],
+  "solution_hi": "GF=1+0.6+0.1=1.7।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Signals and Systems",
+  "topic": "Pulse maximum time",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Current source generates pulse 5t e^(-4t) A for t>0. At what instant will current attain maximum value?",
+  "options": [
+   "0.25 sec",
+   "0.5 sec",
+   "1 sec",
+   "2 sec"
+  ],
+  "answer": 0,
+  "solution": "Derivative zero at t=1/4 s.",
+  "question_hi": "स्पंद 5t e^(-4t) अधिकतम कब होगा?",
+  "options_hi": [
+   "0.25 sec",
+   "0.5 sec",
+   "1 sec",
+   "2 sec"
+  ],
+  "solution_hi": "अवकलज शून्य t=0.25 s पर।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Signals and Systems",
+  "topic": "Frequency scaling",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Frequency scaling relationship between discrete time frequency Omega and continuous time frequency omega is",
+  "options": [
+   "omega=2 Omega",
+   "omega=Ts/Omega",
+   "Omega=omega/Ts",
+   "Omega=omega Ts"
+  ],
+  "answer": 3,
+  "solution": "Omega=omega Ts.",
+  "question_hi": "विविक्त और सतत आवृत्ति का संबंध है",
+  "options_hi": [
+   "omega=2 Omega",
+   "omega=Ts/Omega",
+   "Omega=omega/Ts",
+   "Omega=omega Ts"
+  ],
+  "solution_hi": "Ω=ωTs।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electromagnetics",
+  "topic": "Intrinsic impedance copper",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Intrinsic impedance of copper at 3 GHz (mu=4pi x10^-7 H/m, sigma=5.8x10^7 mho/m) will be approximately",
+  "options": [
+   "0.02 e^(j pi/4) ohm",
+   "0.02 e^(j pi/2) ohm",
+   "0.2 e^(j pi/2) ohm",
+   "0.2 e^(j pi/4) ohm"
+  ],
+  "answer": 0,
+  "solution": "Good conductor eta=(1+j)sqrt(pi f mu/sigma), magnitude about 0.02 ohm at 45 degrees.",
+  "question_hi": "3 GHz पर ताँबे की आंतरिक प्रतिबाधा लगभग होगी",
+  "options_hi": [
+   "0.02 e^(j pi/4) ohm",
+   "0.02 e^(j pi/2) ohm",
+   "0.2 e^(j pi/2) ohm",
+   "0.2 e^(j pi/4) ohm"
+  ],
+  "solution_hi": "परिमाण लगभग 0.02 ओम, कोण 45°।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electric Circuits",
+  "topic": "Maximum power complex load",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Voltage source 240 V with internal impedance (3-j4) ohm supplies complex load. Maximum power transferred to load is",
+  "options": [
+   "2.4 kW",
+   "3.6 kW",
+   "4.8 kW",
+   "6.0 kW"
+  ],
+  "answer": 2,
+  "solution": "Pmax=V^2/(4R)=240^2/12=4.8 kW.",
+  "question_hi": "240 V स्रोत, आंतरिक प्रतिबाधा 3-j4 ओम, अधिकतम शक्ति है",
+  "options_hi": [
+   "2.4 kW",
+   "3.6 kW",
+   "4.8 kW",
+   "6.0 kW"
+  ],
+  "solution_hi": "Pmax=240²/12=4.8 kW।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Materials Science",
+  "topic": "Silicon atomic number",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Atomic number of silicon is",
+  "options": [
+   "12",
+   "13",
+   "14",
+   "15"
+  ],
+  "answer": 2,
+  "solution": "Silicon atomic number is 14.",
+  "question_hi": "सिलिकॉन का परमाणु क्रमांक है",
+  "options_hi": [
+   "12",
+   "13",
+   "14",
+   "15"
+  ],
+  "solution_hi": "सिलिकॉन का परमाणु क्रमांक 14 है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electromagnetics",
+  "topic": "Radiation resistance",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Short current element length l=0.03 lambda. Radiation resistance for uniform current distribution is",
+  "options": [
+   "0.072 pi^2 ohm",
+   "80 pi^2 ohm",
+   "72 ohm",
+   "80 ohm"
+  ],
+  "answer": 0,
+  "solution": "Rr=80pi^2(l/lambda)^2=0.072pi^2 ohm.",
+  "question_hi": "लघु धारा तत्व की विकिरण प्रतिरोध है",
+  "options_hi": [
+   "0.072 pi^2 ohm",
+   "80 pi^2 ohm",
+   "72 ohm",
+   "80 ohm"
+  ],
+  "solution_hi": "Rr=80π²(0.03)²=0.072π² ओम।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Signals and Systems",
+  "topic": "Orthogonal random processes",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If random processes X(t) and Y(t) are orthogonal then",
+  "options": [
+   "SXY(f)=0",
+   "SXY(f)=SX(f)=SY(f)",
+   "RXY(tau)=h(tau)",
+   "H(f)=0"
+  ],
+  "answer": 0,
+  "solution": "Orthogonal processes have zero cross-correlation/spectrum.",
+  "question_hi": "लंबकोणीय यादृच्छिक प्रक्रमों के लिए सही है",
+  "options_hi": [
+   "SXY(f)=0",
+   "SXY(f)=SX(f)=SY(f)",
+   "RXY(tau)=h(tau)",
+   "H(f)=0"
+  ],
+  "solution_hi": "क्रॉस-स्पेक्ट्रम शून्य होता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Communications",
+  "topic": "Yagi antenna",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In a three element Yagi antenna",
+  "options": [
+   "all three elements are equal length",
+   "driven element and director equal, reflector longer",
+   "reflector longer than driven element which is longer than director",
+   "reflector longer than driven element which is longer than reflector"
+  ],
+  "answer": 2,
+  "solution": "Reflector longest, director shortest.",
+  "question_hi": "तीन तत्व यागी एंटेना में लंबाई क्रम है",
+  "options_hi": [
+   "all three elements are equal length",
+   "driven element and director equal, reflector longer",
+   "reflector longer than driven element which is longer than director",
+   "reflector longer than driven element which is longer than reflector"
+  ],
+  "solution_hi": "परावर्तक सबसे लंबा, निदेशक सबसे छोटा।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electromagnetics",
+  "topic": "Skin depth statements",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Regarding skin depth: 1. Increases as frequency increases 2. Inversely proportional to sqrt(mu sigma) 3. Inversely proportional to sqrt(f) 4. Directly proportional to sqrt(mu sigma). Correct are",
+  "options": [
+   "1 and 2 only",
+   "3 and 4 only",
+   "2 and 3 only",
+   "1,2,3 and 4"
+  ],
+  "answer": 2,
+  "solution": "delta=1/sqrt(pi f mu sigma).",
+  "question_hi": "त्वचा गहराई संबंधी सही कथन हैं",
+  "options_hi": [
+   "1 and 2 only",
+   "3 and 4 only",
+   "2 and 3 only",
+   "1,2,3 and 4"
+  ],
+  "solution_hi": "δ=1/√(πfμσ)।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Signals and Systems",
+  "topic": "Laplace Fourier circuit statements",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Regarding Laplace and Fourier transforms in circuit analysis: 1. Both make solution simple 2. Both applicable for t=-infinity to infinity 3. Both convert differential to algebraic equations 4. Both can be used for transient and steady state. Correct are",
+  "options": [
+   "1,2,3 and 4",
+   "2,3 and 4 only",
+   "1,2 and 4 only",
+   "1,3 and 4 only"
+  ],
+  "answer": 3,
+  "solution": "Statement 2 is not correct for usual Laplace circuit analysis.",
+  "question_hi": "लाप्लास और फूरिये रूपांतरण संबंधी सही कथन हैं",
+  "options_hi": [
+   "1,2,3 and 4",
+   "2,3 and 4 only",
+   "1,2 and 4 only",
+   "1,3 and 4 only"
+  ],
+  "solution_hi": "कथन 2 सही नहीं है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electromagnetics",
+  "topic": "Parallel plate mode",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Mode with lowest cutoff frequency for EM wave propagating between two perfectly conducting parallel plates of infinite extent is",
+  "options": [
+   "TE10",
+   "TM10",
+   "TM01",
+   "TEM"
+  ],
+  "answer": 3,
+  "solution": "TEM has zero cutoff between parallel plates.",
+  "question_hi": "समांतर प्लेटों के बीच न्यूनतम कटऑफ मोड है",
+  "options_hi": [
+   "TE10",
+   "TM10",
+   "TM01",
+   "TEM"
+  ],
+  "solution_hi": "TEM की कटऑफ शून्य है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electromagnetics",
+  "topic": "Circular polarization conditions",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Conditions: 1. Field has two orthogonal linear components 2. Components have same magnitude 3. Time-phase difference odd multiples of 90 degrees. Necessary and sufficient for circular polarization are",
+  "options": [
+   "1 and 2 only",
+   "2 and 3 only",
+   "1,2 and 3",
+   "1 and 3 only"
+  ],
+  "answer": 2,
+  "solution": "All three conditions required.",
+  "question_hi": "वृत्तीय ध्रुवण की आवश्यक और पर्याप्त शर्तें हैं",
+  "options_hi": [
+   "1 and 2 only",
+   "2 and 3 only",
+   "1,2 and 3",
+   "1 and 3 only"
+  ],
+  "solution_hi": "तीनों शर्तें चाहिए।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Signals and Systems",
+  "topic": "Impulse from step response",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Response of LTI system to unit step is (1/2)(1-e^(-2t)). Impulse response is",
+  "options": [
+   "(1/2)(1-e^(-2t))",
+   "e^(-2t)",
+   "1-e^(-2t)",
+   "Constant"
+  ],
+  "answer": 1,
+  "solution": "Differentiate step response: e^(-2t).",
+  "question_hi": "सोपान अनुक्रिया से आवेग अनुक्रिया है",
+  "options_hi": [
+   "(1/2)(1-e^(-2t))",
+   "e^(-2t)",
+   "1-e^(-2t)",
+   "Constant"
+  ],
+  "solution_hi": "अवकलन से e^(-2t)।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Measurements",
+  "topic": "Thermistor statements",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Regarding thermistor: 1. High sensitivity 2. Linear relationship with temperature 3. Resistive device 4. Can be used as time-delay device. Correct are",
+  "options": [
+   "1,2,3 and 4",
+   "2,3 and 4 only",
+   "1,3 and 4 only",
+   "1,2 and 3 only"
+  ],
+  "answer": 2,
+  "solution": "Thermistor is nonlinear resistive device with high sensitivity.",
+  "question_hi": "थर्मिस्टर संबंधी सही कथन हैं",
+  "options_hi": [
+   "1,2,3 and 4",
+   "2,3 and 4 only",
+   "1,3 and 4 only",
+   "1,2 and 3 only"
+  ],
+  "solution_hi": "यह अरैखिक प्रतिरोधी उपकरण है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electronic Devices",
+  "topic": "Transistor recombination",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In a junction transistor, recombination of electrons and holes occurs in",
+  "options": [
+   "base region only",
+   "emitter region only",
+   "collector region only",
+   "all the 3 regions"
+  ],
+  "answer": 3,
+  "solution": "Recombination can occur in all regions, mainly base.",
+  "question_hi": "संधि ट्रांजिस्टर में पुनर्संयोजन कहाँ होता है?",
+  "options_hi": [
+   "base region only",
+   "emitter region only",
+   "collector region only",
+   "all the 3 regions"
+  ],
+  "solution_hi": "सभी क्षेत्रों में हो सकता है, मुख्यतः बेस में।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electromagnetics",
+  "topic": "Stub matching bandwidth",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Given a range of frequencies, which system is best for transmission line load matching?",
+  "options": [
+   "Single stub",
+   "Double stub",
+   "Single stub with adjustable position",
+   "Quarter wave transformer"
+  ],
+  "answer": 1,
+  "solution": "Double stub gives broader matching range.",
+  "question_hi": "आवृत्ति परास हेतु सर्वोत्तम लाइन मिलान तंत्र है",
+  "options_hi": [
+   "Single stub",
+   "Double stub",
+   "Single stub with adjustable position",
+   "Quarter wave transformer"
+  ],
+  "solution_hi": "द्वि-स्टब विस्तृत परास देता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electromagnetics",
+  "topic": "Faraday rotation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Axial magnetic field applied to cylindrical rod gives Faraday rotation 5 degrees. If both field and length are doubled, angle of rotation is",
+  "options": [
+   "40 degrees",
+   "5 degrees",
+   "10 degrees",
+   "20 degrees"
+  ],
+  "answer": 3,
+  "solution": "Rotation proportional to field x length, becomes four times.",
+  "question_hi": "फैराडे घूर्णन 5° है; क्षेत्र और लंबाई दोगुनी करने पर कोण होगा",
+  "options_hi": [
+   "40 degrees",
+   "5 degrees",
+   "10 degrees",
+   "20 degrees"
+  ],
+  "solution_hi": "घूर्णन चार गुना, 20°।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electromagnetics",
+  "topic": "Cavity resonator statements",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Regarding cavity resonator: 1. Does not possess as many modes as corresponding waveguide 2. Resonant frequencies very closely spaced 3. Resonant frequency can be changed by altering dimensions. Correct are",
+  "options": [
+   "2 and 3 only",
+   "2 only",
+   "3 only",
+   "1,2 and 3"
+  ],
+  "answer": 0,
+  "solution": "Cavity has many closely spaced modes, tunable by dimensions.",
+  "question_hi": "गुहा अनुनादक संबंधी सही कथन हैं",
+  "options_hi": [
+   "2 and 3 only",
+   "2 only",
+   "3 only",
+   "1,2 and 3"
+  ],
+  "solution_hi": "मोड निकट होते हैं और आयाम बदलकर समस्वरण होता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electromagnetics",
+  "topic": "Waveguide narrow dimension",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Rectangular waveguide a x b, b narrow dimension, small b: 1. Larger separation between TE01 and TE10 cutoff frequencies 2. Increased attenuation 3. Limits power handling due to breakdown. Correct are",
+  "options": [
+   "1 and 2 only",
+   "1,2 and 3",
+   "2 only",
+   "3 only"
+  ],
+  "answer": 1,
+  "solution": "All three effects occur.",
+  "question_hi": "वेवगाइड की संकरी भुजा छोटी करने के प्रभाव हैं",
+  "options_hi": [
+   "1 and 2 only",
+   "1,2 and 3",
+   "2 only",
+   "3 only"
+  ],
+  "solution_hi": "तीनों प्रभाव होते हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Signals and Systems",
+  "topic": "Ergodic process",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If random process X(t) is ergodic then statistical averages",
+  "options": [
+   "and time averages are different",
+   "and time averages are same",
+   "are greater than time averages",
+   "are smaller than time averages"
+  ],
+  "answer": 1,
+  "solution": "Ergodic means time average equals ensemble average.",
+  "question_hi": "एर्गोडिक प्रक्रम में सांख्यिकीय औसत और समय औसत होते हैं",
+  "options_hi": [
+   "and time averages are different",
+   "and time averages are same",
+   "are greater than time averages",
+   "are smaller than time averages"
+  ],
+  "solution_hi": "दोनों समान होते हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electromagnetics",
+  "topic": "Microstrip TEM",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Correct statement is",
+  "options": [
+   "microstrip lines can support pure TEM but shielded coaxial lines cannot",
+   "microstrip lines cannot support pure TEM but shielded coaxial lines can",
+   "both can support pure TEM",
+   "neither can support pure TEM"
+  ],
+  "answer": 1,
+  "solution": "Microstrip is quasi-TEM, coax supports TEM.",
+  "question_hi": "माइक्रोस्ट्रिप और समाक्षीय लाइन में TEM मोड संबंधी सही कथन है",
+  "options_hi": [
+   "microstrip lines can support pure TEM but shielded coaxial lines cannot",
+   "microstrip lines cannot support pure TEM but shielded coaxial lines can",
+   "both can support pure TEM",
+   "neither can support pure TEM"
+  ],
+  "solution_hi": "माइक्रोस्ट्रिप अर्ध-TEM, समाक्षीय TEM समर्थित करती है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electric Circuits",
+  "topic": "Thevenin from V-I relation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Network terminals AB have relation I=(0.2V-2) A, I delivered by voltage source V. Thevenin voltage Vth and resistance Rth across AB are",
+  "options": [
+   "-10 V, 5 ohm",
+   "10 V, 5 ohm",
+   "-10 V, 0.2 ohm",
+   "10 V, 0.2 ohm"
+  ],
+  "answer": 1,
+  "solution": "I=0 gives Vth=10 V; slope gives Rth=5 ohm.",
+  "question_hi": "संबंध I=0.2V-2 से थेवेनिन वोल्टेज और प्रतिरोध हैं",
+  "options_hi": [
+   "-10 V, 5 ohm",
+   "10 V, 5 ohm",
+   "-10 V, 0.2 ohm",
+   "10 V, 0.2 ohm"
+  ],
+  "solution_hi": "Vth=10 V, Rth=5 ओम।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Signals and Systems",
+  "topic": "Z Laplace relation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Z and Laplace transforms are related by",
+  "options": [
+   "s=ln z",
+   "s=(ln z)/T",
+   "s=z/T",
+   "s=T/ln z"
+  ],
+  "answer": 1,
+  "solution": "z=e^(sT), so s=(ln z)/T.",
+  "question_hi": "Z और लाप्लास रूपांतरण का संबंध है",
+  "options_hi": [
+   "s=ln z",
+   "s=(ln z)/T",
+   "s=z/T",
+   "s=T/ln z"
+  ],
+  "solution_hi": "z=e^(sT), अतः s=(ln z)/T।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electromagnetics",
+  "topic": "VSWR reactive load",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Line of characteristic impedance 50 ohms terminated by +j50 ohms. VSWR on line is",
+  "options": [
+   "1",
+   "infinity",
+   "0",
+   "j"
+  ],
+  "answer": 1,
+  "solution": "Pure reactive load gives |reflection|=1, infinite VSWR.",
+  "question_hi": "50 ओम लाइन का सिरा +j50 ओम है। VSWR है",
+  "options_hi": [
+   "1",
+   "infinity",
+   "0",
+   "j"
+  ],
+  "solution_hi": "शुद्ध प्रतिघाती भार पर VSWR अनंत।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Materials Science",
+  "topic": "Alumina",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Alumina is a",
+  "options": [
+   "Dielectric",
+   "Ceramic",
+   "Semiconductor",
+   "Conductor"
+  ],
+  "answer": 1,
+  "solution": "Alumina is a ceramic material.",
+  "question_hi": "एल्यूमिना क्या है?",
+  "options_hi": [
+   "Dielectric",
+   "Ceramic",
+   "Semiconductor",
+   "Conductor"
+  ],
+  "solution_hi": "यह सिरेमिक पदार्थ है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electromagnetics",
+  "topic": "Short circuited line matching",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "At UHF, short-circuited lossless line: A. l<lambda/4 B. lambda/4<l<lambda/2 C. l=lambda/4 D. l=lambda/2 matched with 1. Capacitive 2. Inductive 3. Zero 4. Infinity. Code A B C D is",
+  "options": [
+   "2 1 4 3",
+   "3 1 4 2",
+   "2 4 1 3",
+   "3 4 1 2"
+  ],
+  "answer": 0,
+  "solution": "Shorted stub inductive below lambda/4, capacitive above, open at lambda/4, short at lambda/2.",
+  "question_hi": "लघुपथित लाइन की प्रतिबाधा मिलान कोड है",
+  "options_hi": [
+   "2 1 4 3",
+   "3 1 4 2",
+   "2 4 1 3",
+   "3 4 1 2"
+  ],
+  "solution_hi": "क्रमशः प्रेरणिक, धारितीय, अनंत, शून्य।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Signals and Systems",
+  "topic": "Convolution Z transform",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Convolution of sequences x1[n] and x2[n] is represented in Z domain as",
+  "options": [
+   "X1(z) * X2(z) convolution",
+   "X1(z) X2(z)",
+   "X1(z)+X2(z)",
+   "X1(z)/X2(z)"
+  ],
+  "answer": 1,
+  "solution": "Convolution in time is multiplication in Z domain.",
+  "question_hi": "अनुक्रमों के संवलन का Z-क्षेत्र निरूपण है",
+  "options_hi": [
+   "X1(z) * X2(z) convolution",
+   "X1(z) X2(z)",
+   "X1(z)+X2(z)",
+   "X1(z)/X2(z)"
+  ],
+  "solution_hi": "समय संवलन Z-क्षेत्र में गुणन है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Communications",
+  "topic": "Half wave dipole field",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Half-wave dipole at 100 MHz in free space radiates 1000 W. Field strength at 10 km in direction of maximum radiation is",
+  "options": [
+   "1.73 mV/m",
+   "2.12 mV/m",
+   "2.22 mV/m",
+   "22.2 mV/m"
+  ],
+  "answer": 3,
+  "solution": "E=sqrt(30 Pt G)/r with G=1.64 gives 22.2 mV/m.",
+  "question_hi": "अर्ध-तरंग द्विध्रुव का 10 km पर क्षेत्र सामर्थ्य है",
+  "options_hi": [
+   "1.73 mV/m",
+   "2.12 mV/m",
+   "2.22 mV/m",
+   "22.2 mV/m"
+  ],
+  "solution_hi": "E=√(30PtG)/r से 22.2 mV/m।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Signals and Systems",
+  "topic": "Decimation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Decimation is the process of",
+  "options": [
+   "retaining sequence values other than zeroes after downsampling selection",
+   "retaining all sequence values",
+   "dividing sequence value by 10",
+   "multiplying sequence value by 10"
+  ],
+  "answer": 0,
+  "solution": "Decimation keeps selected samples and discards others.",
+  "question_hi": "डेसिमेशन प्रक्रिया है",
+  "options_hi": [
+   "retaining sequence values other than zeroes after downsampling selection",
+   "retaining all sequence values",
+   "dividing sequence value by 10",
+   "multiplying sequence value by 10"
+  ],
+  "solution_hi": "चयनित प्रतिदर्श रखकर अन्य हटाए जाते हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electric Circuits",
+  "topic": "Thevenin preferred method",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "To find current through a branch of linear bilateral network without mutual coupling when branch impedance takes four different values, preferred method is",
+  "options": [
+   "Mesh analysis",
+   "Thevenin equivalent circuit",
+   "Nodal analysis",
+   "Superposition theorem"
+  ],
+  "answer": 1,
+  "solution": "Thevenin equivalent simplifies repeated branch changes.",
+  "question_hi": "शाखा प्रतिबाधा बार-बार बदलने पर धारा हेतु पसंदीदा विधि है",
+  "options_hi": [
+   "Mesh analysis",
+   "Thevenin equivalent circuit",
+   "Nodal analysis",
+   "Superposition theorem"
+  ],
+  "solution_hi": "थेवेनिन तुल्य परिपथ।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electric Circuits",
+  "topic": "Maximum power resistive load",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Source internal impedance (9+j12) ohm delivers maximum power to resistive load. Load resistance should be",
+  "options": [
+   "9 ohm",
+   "12 ohm",
+   "15 ohm",
+   "21 ohm"
+  ],
+  "answer": 2,
+  "solution": "For resistive load, R=|Zs|=15 ohm.",
+  "question_hi": "आंतरिक प्रतिबाधा 9+j12 ओम हेतु प्रतिरोधी भार मान है",
+  "options_hi": [
+   "9 ohm",
+   "12 ohm",
+   "15 ohm",
+   "21 ohm"
+  ],
+  "solution_hi": "R=|Zs|=15 ओम।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electromagnetics",
+  "topic": "Plate capacitance ratio",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Two conducting plates sizes 1 m x 1 m and 2 m x 2 m. Ratio of capacitance of second to first is",
+  "options": [
+   "4",
+   "2",
+   "1/2",
+   "1/4"
+  ],
+  "answer": 0,
+  "solution": "Capacitance proportional to area, ratio 4.",
+  "question_hi": "दो प्लेटों की धारिता का अनुपात है",
+  "options_hi": [
+   "4",
+   "2",
+   "1/2",
+   "1/4"
+  ],
+  "solution_hi": "धारिता क्षेत्रफल समानुपाती, अनुपात 4।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electromagnetics",
+  "topic": "Waveguide cutoff matching",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Air-filled rectangular waveguide a=6 cm, b=4 cm. Match A. TE10 B. TE01 C. TE11 D. TM11 with cutoff 1. 2.5 GHz 2. 3.75 GHz 3. 4.506 GHz 4. 4.506 GHz. Code A B C D is",
+  "options": [
+   "1 2 3 4",
+   "4 2 3 1",
+   "1 3 2 4",
+   "4 3 2 1"
+  ],
+  "answer": 0,
+  "solution": "fc TE10=2.5, TE01=3.75, TE11/TM11=4.506 GHz.",
+  "question_hi": "वेवगाइड कटऑफ आवृत्तियों का मिलान कोड है",
+  "options_hi": [
+   "1 2 3 4",
+   "4 2 3 1",
+   "1 3 2 4",
+   "4 3 2 1"
+  ],
+  "solution_hi": "क्रमशः 2.5, 3.75, 4.506, 4.506 GHz।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Signals and Systems",
+  "topic": "Inverse Fourier delta",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If X(omega)=delta(omega-omega0) then x(t) is",
+  "options": [
+   "e^(-j omega0 t)",
+   "delta(t)",
+   "(1/2pi)e^(j omega0 t)",
+   "1/pi"
+  ],
+  "answer": 2,
+  "solution": "Inverse FT of shifted impulse is complex exponential scaled 1/2pi.",
+  "question_hi": "X(ω)=δ(ω-ω0) का x(t) है",
+  "options_hi": [
+   "e^(-j omega0 t)",
+   "delta(t)",
+   "(1/2pi)e^(j omega0 t)",
+   "1/pi"
+  ],
+  "solution_hi": "प्रतिलोम रूपांतरण (1/2π)e^(jω0t)।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electromagnetics",
+  "topic": "Potential field scalar vector",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Electric charge Q at origin. Electric potential V and field intensity E at a point: then",
+  "options": [
+   "E and V both scalars",
+   "E and V both vectors",
+   "E scalar and V vector",
+   "E vector and V scalar"
+  ],
+  "answer": 3,
+  "solution": "E is vector, V scalar.",
+  "question_hi": "विद्युत विभव V और क्षेत्र E की प्रकृति है",
+  "options_hi": [
+   "E and V both scalars",
+   "E and V both vectors",
+   "E scalar and V vector",
+   "E vector and V scalar"
+  ],
+  "solution_hi": "E सदिश, V अदिश।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electromagnetics",
+  "topic": "Distortionless line",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "For distortionless transmission line: 1. Attenuation constant independent of frequency 2. Attenuation varies linearly with frequency 3. Phase shift varies linearly with frequency 4. Phase shift constant. Correct are",
+  "options": [
+   "1,2,3 and 4",
+   "2 and 3 only",
+   "1 and 3 only",
+   "3 and 4 only"
+  ],
+  "answer": 2,
+  "solution": "Alpha constant, beta linear with frequency.",
+  "question_hi": "विकृतिहीन संचरण लाइन के सही कथन हैं",
+  "options_hi": [
+   "1,2,3 and 4",
+   "2 and 3 only",
+   "1 and 3 only",
+   "3 and 4 only"
+  ],
+  "solution_hi": "α नियत, β आवृत्ति समानुपाती।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Measurements",
+  "topic": "Transducer type matching",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Match A. LVDT B. Strain gauge C. Dielectric gauge D. Thermocouple with 1. Resistive 2. Inductive 3. Capacitive 4. Self generating. Code A B C D is",
+  "options": [
+   "2 3 1 4",
+   "4 3 1 2",
+   "2 1 3 4",
+   "4 1 3 2"
+  ],
+  "answer": 2,
+  "solution": "LVDT inductive, strain gauge resistive, dielectric gauge capacitive, thermocouple self-generating.",
+  "question_hi": "ट्रांसड्यूसर प्रकार मिलान कोड है",
+  "options_hi": [
+   "2 3 1 4",
+   "4 3 1 2",
+   "2 1 3 4",
+   "4 1 3 2"
+  ],
+  "solution_hi": "क्रमशः प्रेरणिक, प्रतिरोधी, धारितीय, स्व-उत्पादक।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electromagnetics",
+  "topic": "Parallel plate dielectric change",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Parallel plate capacitor charge held constant while dielectric replaced. Which change: 1. Stored energy 2. Electric field intensity 3. Capacitance?",
+  "options": [
+   "1 only",
+   "1 and 2 only",
+   "2 and 3 only",
+   "1,2 and 3"
+  ],
+  "answer": 3,
+  "solution": "Capacitance changes, so voltage, field and energy change at constant charge.",
+  "question_hi": "नियत आवेश पर परावैद्युत बदलने से क्या बदलता है?",
+  "options_hi": [
+   "1 only",
+   "1 and 2 only",
+   "2 and 3 only",
+   "1,2 and 3"
+  ],
+  "solution_hi": "धारिता, क्षेत्र और ऊर्जा सभी बदलते हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electric Circuits",
+  "topic": "Driving point conditions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Necessary conditions for driving point functions: 1. Coefficients of p(s) and q(s) real 2. Poles and zeroes conjugate pairs if complex 3. Lowest degree terms may differ by at most one. Correct are",
+  "options": [
+   "1,2 and 3",
+   "1 only",
+   "1 and 2 only",
+   "2 and 3 only"
+  ],
+  "answer": 0,
+  "solution": "All are necessary conditions.",
+  "question_hi": "चालन-बिंदु फलन की आवश्यक शर्तें हैं",
+  "options_hi": [
+   "1,2 and 3",
+   "1 only",
+   "1 and 2 only",
+   "2 and 3 only"
+  ],
+  "solution_hi": "तीनों शर्तें हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Signals and Systems",
+  "topic": "Distortionless LTI phase",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "For distortionless transmission through LTI system, phase of H(omega) is",
+  "options": [
+   "constant",
+   "one",
+   "zero",
+   "linearly dependent on omega"
+  ],
+  "answer": 3,
+  "solution": "Linear phase gives constant time delay, hence distortionless transmission.",
+  "question_hi": "विकृतिहीन संचरण हेतु H(ω) का कला है",
+  "options_hi": [
+   "constant",
+   "one",
+   "zero",
+   "linearly dependent on omega"
+  ],
+  "solution_hi": "रैखिक कला नियत विलंब देती है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electromagnetics",
+  "topic": "Electrostatic magnetostatic statements",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Statements: 1. Relative distribution of charges on isolated conducting body depends on total charge 2. Magnetic flux through any closed surface is zero. Correct is",
+  "options": [
+   "neither 1 nor 2",
+   "1 only",
+   "2 only",
+   "both 1 and 2"
+  ],
+  "answer": 2,
+  "solution": "Charge distribution shape independent of total; div B=0.",
+  "question_hi": "स्थिरवैद्युत और चुंबकस्थैतिक कथनों में सही है",
+  "options_hi": [
+   "neither 1 nor 2",
+   "1 only",
+   "2 only",
+   "both 1 and 2"
+  ],
+  "solution_hi": "बंद पृष्ठ से चुंबकीय फ्लक्स शून्य।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Materials Science",
+  "topic": "Van der Waals crystal",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Crystal in which atoms are chemically highly inactive and do not form compounds with other atoms is",
+  "options": [
+   "ionic crystal",
+   "metal",
+   "valence crystal",
+   "Van der Waals crystal"
+  ],
+  "answer": 3,
+  "solution": "Inert atoms form Van der Waals crystals.",
+  "question_hi": "रासायनिक निष्क्रिय परमाणुओं का क्रिस्टल है",
+  "options_hi": [
+   "ionic crystal",
+   "metal",
+   "valence crystal",
+   "Van der Waals crystal"
+  ],
+  "solution_hi": "वान डर वाल्स क्रिस्टल।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electric Circuits",
+  "topic": "ABCD cascade",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Two-port ABCD parameters [[7,8],[3,4]]. Two identical networks cascaded, overall ABCD is",
+  "options": [
+   "[[14,16],[6,8]]",
+   "[[73,88],[33,40]]",
+   "[[1,1],[1,1]]",
+   "[[49,64],[9,16]]"
+  ],
+  "answer": 1,
+  "solution": "Matrix square gives [[73,88],[33,40]].",
+  "question_hi": "दो समान ABCD नेटवर्क श्रेणी में जोड़ने पर समग्र प्राचल हैं",
+  "options_hi": [
+   "[[14,16],[6,8]]",
+   "[[73,88],[33,40]]",
+   "[[1,1],[1,1]]",
+   "[[49,64],[9,16]]"
+  ],
+  "solution_hi": "आव्यूह वर्ग [[73,88],[33,40]]।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Materials Science",
+  "topic": "Ferromagnetic material",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which is not a ferromagnetic material?",
+  "options": [
+   "Cobalt",
+   "Iron",
+   "Nickel",
+   "Bismuth"
+  ],
+  "answer": 3,
+  "solution": "Bismuth is diamagnetic.",
+  "question_hi": "कौन सा लौहचुंबकीय पदार्थ नहीं है?",
+  "options_hi": [
+   "Cobalt",
+   "Iron",
+   "Nickel",
+   "Bismuth"
+  ],
+  "solution_hi": "बिस्मथ प्रतिचुंबकीय है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electronic Devices",
+  "topic": "Donor atoms semiconductor",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "When donor atoms are added to semiconductor, it",
+  "options": [
+   "increases energy band gap",
+   "decreases energy band gap",
+   "introduces new narrow band gap near conduction band",
+   "introduces new discrete energy level below conduction band"
+  ],
+  "answer": 3,
+  "solution": "Donor level lies just below conduction band.",
+  "question_hi": "दाता परमाणु मिलाने पर अर्धचालक में होता है",
+  "options_hi": [
+   "increases energy band gap",
+   "decreases energy band gap",
+   "introduces new narrow band gap near conduction band",
+   "introduces new discrete energy level below conduction band"
+  ],
+  "solution_hi": "चालन बैंड के नीचे दाता स्तर बनता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Signals and Systems",
+  "topic": "Linear system assertion",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Assertion: Linear system gives bounded output if input is bounded. Reason: Roots of characteristic equation have negative real parts and initial-condition response decays. Code a both true R explains A, b both true not explanation, c A true R false, d A false R true is",
+  "options": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "answer": 3,
+  "solution": "Linear alone does not guarantee BIBO stability; reason describes stable system.",
+  "question_hi": "रैखिक तंत्र परिबद्ध निर्गम कथन का कोड है",
+  "options_hi": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "solution_hi": "केवल रैखिकता स्थिरता नहीं देती।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Signals and Systems",
+  "topic": "Nonlinear static assertion",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Assertion: System y^2(t)+2y(t)=x^2(t)+x(t)+c is linear and static. Reason: Dynamic system is characterized by differential equation. Correct code is",
+  "options": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "answer": 3,
+  "solution": "System is nonlinear static; reason true.",
+  "question_hi": "दिए तंत्र के रैखिक/स्थैतिक कथन का कोड है",
+  "options_hi": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "solution_hi": "तंत्र अरैखिक स्थैतिक है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Materials Science",
+  "topic": "Silver copper alloy assertion",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Assertion: Adding 5% silver to copper increases resistivity over pure copper. Reason: Silver has higher resistivity than copper. Correct code is",
+  "options": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "answer": 1,
+  "solution": "Both true but alloy scattering, not reason alone, explains increase.",
+  "question_hi": "ताँबा-चाँदी मिश्रधातु प्रतिरोधकता कथन का कोड है",
+  "options_hi": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "solution_hi": "दोनों सत्य, व्याख्या मिश्रधातु प्रकीर्णन है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Measurements",
+  "topic": "Thermocouple active assertion",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Assertion: Thermocouple is an active component. Reason: It is activated by temperature gradient. Correct code is",
+  "options": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "answer": 0,
+  "solution": "Thermocouple generates emf from temperature gradient.",
+  "question_hi": "तापयुग्म सक्रिय घटक कथन का कोड है",
+  "options_hi": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "solution_hi": "ताप प्रवणता से emf उत्पन्न होता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electronic Devices",
+  "topic": "Intrinsic semiconductor mobility assertion",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Assertion: In intrinsic semiconductor, electron mobility differs from hole mobility. Reason: Electrons and holes are created solely by thermal excitation across energy gap. Correct code is",
+  "options": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "answer": 1,
+  "solution": "Both true, reason does not explain mobility difference.",
+  "question_hi": "नैज अर्धचालक गतिशीलता कथन का कोड है",
+  "options_hi": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "solution_hi": "दोनों सत्य, कारण व्याख्या नहीं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electronic Devices",
+  "topic": "High temperature semiconductor assertion",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Assertion: At very high temperatures, both p and n-type semiconductors behave as intrinsic. Reason: In intrinsic semiconductor numbers of holes and electrons are equal. Correct code is",
+  "options": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "answer": 1,
+  "solution": "Both true; intrinsic carriers dominate at high temperature.",
+  "question_hi": "उच्च ताप पर अर्धचालक व्यवहार कथन का कोड है",
+  "options_hi": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "solution_hi": "नैज वाहक प्रभावी हो जाते हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electromagnetics",
+  "topic": "Parallel plate capacitance assertion",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Assertion: Capacitance between parallel plates area A, separation d is epsilon A/d for large A/d ratio. Reason: Fringing field can be neglected for large A/d ratio. Correct code is",
+  "options": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "answer": 0,
+  "solution": "Both true and reason explains.",
+  "question_hi": "समांतर प्लेट धारिता कथन का कोड है",
+  "options_hi": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "solution_hi": "किनारा क्षेत्र उपेक्षणीय है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electromagnetics",
+  "topic": "Method of images assertion",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Assertion: In solving boundary value problems, method of images is used. Reason: Conducting surfaces can be removed from solution domain. Correct code is",
+  "options": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "answer": 0,
+  "solution": "Both true and reason explains.",
+  "question_hi": "प्रतिबिंब विधि कथन का कोड है",
+  "options_hi": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "solution_hi": "चालक पृष्ठ हटाकर हल किया जाता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electromagnetics",
+  "topic": "Cavity Q assertion",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Assertion: To obtain high Q, resonator should have large volume to surface area ratio. Reason: Volume stores energy and surface area dissipates energy. Correct code is",
+  "options": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "answer": 0,
+  "solution": "Both true and reason explains.",
+  "question_hi": "गुहा Q कथन का कोड है",
+  "options_hi": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "solution_hi": "आयतन ऊर्जा संचित, पृष्ठ क्षय करता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electronic Devices",
+  "topic": "Silicon IC assertion",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Assertion: Si is mainly used for making ICs and not Ge. Reason: SiO2 insulating layer can be formed on Si for isolation; corresponding oxide cannot be formed in Ge. Correct code is",
+  "options": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "answer": 0,
+  "solution": "Both true and reason explains.",
+  "question_hi": "Si IC उपयोग कथन का कोड है",
+  "options_hi": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "solution_hi": "SiO₂ रोधन परत बनती है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electronic Devices",
+  "topic": "BJT current gain assertion",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Assertion: Short-circuit current gain of BJT in common base increases with reverse bias collector-base voltage. Reason: Effective base width decreases. Correct code is",
+  "options": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "answer": 0,
+  "solution": "Base-width modulation increases alpha.",
+  "question_hi": "BJT धारा लाभ कथन का कोड है",
+  "options_hi": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "solution_hi": "प्रभावी बेस चौड़ाई घटती है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electronic Devices",
+  "topic": "NPN frequency response assertion",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Assertion: NPN transistor has better frequency response than PNP of identical construction. Reason: Diffusion constant of electrons is higher than holes. Correct code is",
+  "options": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "answer": 0,
+  "solution": "Electrons are faster carriers.",
+  "question_hi": "NPN आवृत्ति अनुक्रिया कथन का कोड है",
+  "options_hi": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "solution_hi": "इलेक्ट्रॉन तेज वाहक हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electronic Devices",
+  "topic": "Direct bandgap assertion",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Assertion: Semiconductors where conduction band minimum and valence band maximum occur at same k are preferred for optical lenses. Reason: Efficiency of carrier generation and recombination is very high. Correct code is",
+  "options": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "answer": 3,
+  "solution": "Direct bandgap preferred for optoelectronic devices, not lenses; reason true.",
+  "question_hi": "प्रत्यक्ष बैंडगैप कथन का कोड है",
+  "options_hi": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "solution_hi": "यह प्रकाश-इलेक्ट्रॉनिक उपकरणों हेतु है, लेंस हेतु नहीं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2010,
+  "source": "UPSC ESE 2010 Electronics & Telecommunication Objective Paper-I — https://www.iesacademy.com/uploaded_files/download/small-1305271605.pdf ; official key unavailable; coaching paper, answer independently verified",
+  "subject": "Electronic Devices",
+  "topic": "Semiconductor conductivity temperature assertion",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Assertion: At low temperature, conductivity of semiconductor increases with increase in temperature. Reason: Breaking of covalent bonds increases, generating more electrons and holes. Correct code is",
+  "options": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "answer": 0,
+  "solution": "Both true and reason explains.",
+  "question_hi": "अर्धचालक चालकता ताप कथन का कोड है",
+  "options_hi": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "solution_hi": "सहसंयोजक बंध टूटने से वाहक बढ़ते हैं।"
+ }
+]

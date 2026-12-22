@@ -1,0 +1,678 @@
+[
+ {
+  "exam": "CAT",
+  "subject": "Quantitative Aptitude",
+  "topic": "Functions",
+  "year": 2013,
+  "type": "MCQ",
+  "question": "Functions g and h are defined on n constants a0, a1, a2, ..., a(n-1) as follows: g(ap, aq) = a|p-q| if |p-q| ≤ n-4, and = a(n-|p-q|) if |p-q| > n-4; h(ap, aq) = ak, where k is the remainder when p+q is divided by n. If n = 10, find the value of g(g(a2, a8), g(a1, a7)).",
+  "options": [
+   "a9",
+   "a7",
+   "a2",
+   "a0"
+  ],
+  "answer": 3,
+  "difficulty": 2,
+  "solution": "With n = 10, n - 4 = 6. g(a2, a8): |2-8| = 6 ≤ 6, so it equals a6. g(a1, a7): |1-7| = 6, so it also equals a6. Then g(a6, a6) = a0.",
+  "source": "CAT 2013 Paper memory-based reconstruction + https://www.vidhyarthidarpan.com/blog/cat-previous-year-paper-2013/ + answer independently verified",
+  "question_hi": "n स्थिरांकों a0, a1, a2, ..., a(n-1) पर फलन g और h इस प्रकार परिभाषित हैं: यदि |p-q| ≤ n-4 तो g(ap, aq) = a|p-q|, अन्यथा g(ap, aq) = a(n-|p-q|); h(ap, aq) = ak, जहां k, p+q को n से भाग देने पर शेषफल है। यदि n = 10 हो, तो g(g(a2, a8), g(a1, a7)) का मान ज्ञात करें।",
+  "options_hi": [
+   "a9",
+   "a7",
+   "a2",
+   "a0"
+  ],
+  "solution_hi": "n = 10 पर n - 4 = 6 है। g(a2, a8) = a6 और g(a1, a7) = a6, इसलिए g(a6, a6) = a0।"
+ },
+ {
+  "exam": "CAT",
+  "subject": "Quantitative Aptitude",
+  "topic": "Functions",
+  "year": 2013,
+  "type": "MCQ",
+  "question": "Functions g and h are defined on n constants a0, a1, a2, ..., a(n-1) as follows: g(ap, aq) = a|p-q| if |p-q| ≤ n-4, and = a(n-|p-q|) if |p-q| > n-4; h(ap, aq) = ak, where k is the remainder when p+q is divided by n. If h(ak, am) = am for all m, where 1 ≤ m < n and 0 ≤ k < n, find k.",
+  "options": [
+   "0",
+   "1",
+   "n-1",
+   "n-2"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "h(ak, am) = a((k+m) mod n). For this to equal am for every m, we need (k+m) mod n = m for all m, which holds only when k = 0.",
+  "source": "CAT 2013 Paper memory-based reconstruction + https://www.vidhyarthidarpan.com/blog/cat-previous-year-paper-2013/ + answer independently verified",
+  "question_hi": "n स्थिरांकों a0, a1, a2, ..., a(n-1) पर फलन g और h इस प्रकार परिभाषित हैं: यदि |p-q| ≤ n-4 तो g(ap, aq) = a|p-q|, अन्यथा g(ap, aq) = a(n-|p-q|); h(ap, aq) = ak, जहां k, p+q को n से भाग देने पर शेषफल है। यदि सभी m के लिए h(ak, am) = am हो, जहां 1 ≤ m < n और 0 ≤ k < n है, तो k ज्ञात करें।",
+  "options_hi": [
+   "0",
+   "1",
+   "n-1",
+   "n-2"
+  ],
+  "solution_hi": "h(ak, am) = a((k+m) mod n) है। हर m के लिए यह am के बराबर तभी होगा जब k = 0 हो।"
+ },
+ {
+  "exam": "CAT",
+  "subject": "Quantitative Aptitude",
+  "topic": "Number System",
+  "year": 2013,
+  "type": "MCQ",
+  "question": "In a bag there are a total of 150 coins in three denominations — ₹1, ₹2 and ₹5 — with at least one coin of each denomination being present in the bag. The total value of the ₹1 coins is at least 50% of the total value of the coins in the bag. If there are 23 ₹5 coins in the bag and the total value of the ₹2 coins is at least 3% of the total value of the coins in the bag, find the number of ₹2 coins in the bag.",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "1"
+  ],
+  "answer": 2,
+  "difficulty": 3,
+  "solution": "Let there be y coins of ₹2. Then ₹1 coins number 150 - 23 - y = 127 - y, and total value is (127 - y) + 2y + 115 = 242 + y rupees. The ₹1 condition gives 127 - y ≥ (242 + y)/2, i.e. y ≤ 4. The ₹2 condition gives 2y ≥ 0.03(242 + y), i.e. y ≥ 3.68. Hence y = 4.",
+  "source": "CAT 2013 Paper memory-based reconstruction + https://www.vidhyarthidarpan.com/blog/cat-previous-year-paper-2013/ + answer independently verified",
+  "question_hi": "एक थैले में ₹1, ₹2 और ₹5 के कुल 150 सिक्के हैं, प्रत्येक मूल्यवर्ग का कम से कम एक सिक्का है। ₹1 के सिक्कों का कुल मूल्य थैले के कुल मूल्य का कम से कम 50% है। यदि ₹5 के 23 सिक्के हैं और ₹2 के सिक्कों का कुल मूल्य कुल मूल्य का कम से कम 3% है, तो ₹2 के सिक्कों की संख्या ज्ञात करें।",
+  "options_hi": [
+   "2",
+   "3",
+   "4",
+   "1"
+  ],
+  "solution_hi": "मान लें ₹2 के y सिक्के हैं। तब कुल मूल्य 242 + y रुपये है। ₹1 वाली शर्त से y ≤ 4 और ₹2 वाली शर्त से y ≥ 3.68 मिलता है, अतः y = 4।"
+ },
+ {
+  "exam": "CAT",
+  "subject": "Quantitative Aptitude",
+  "topic": "Number System",
+  "year": 2013,
+  "type": "MCQ",
+  "question": "Let P, Q, S, R, T, U and V represent seven distinct digits from 0 to 6, not necessarily in that order. If PQ and RS are both two-digit numbers adding up to the three-digit number TUV, find the value of V.",
+  "options": [
+   "3",
+   "6",
+   "5",
+   "Cannot be determined"
+  ],
+  "answer": 2,
+  "difficulty": 3,
+  "solution": "The sum of two two-digit numbers is at most 65 + 64 = 129 and at least 100, so T = 1. Checking the possible column additions with distinct digits 0 to 6, the only solutions are of the form 42 + 63 = 105 and its variants, in every case giving V = 5.",
+  "source": "CAT 2013 Paper memory-based reconstruction + https://www.vidhyarthidarpan.com/blog/cat-previous-year-paper-2013/ + answer independently verified",
+  "question_hi": "मान लें P, Q, S, R, T, U और V, 0 से 6 तक के सात भिन्न अंक हैं। यदि PQ और RS दोनों दो-अंकीय संख्याएं हैं जिनका योग तीन-अंकीय संख्या TUV है, तो V का मान ज्ञात करें।",
+  "options_hi": [
+   "3",
+   "6",
+   "5",
+   "ज्ञात नहीं किया जा सकता"
+  ],
+  "solution_hi": "दो दो-अंकीय संख्याओं का योग 100 से 129 के बीच होगा, इसलिए T = 1। भिन्न अंकों के साथ संभव हल 42 + 63 = 105 जैसे ही हैं, जिनमें हर बार V = 5 मिलता है।"
+ },
+ {
+  "exam": "CAT",
+  "subject": "Quantitative Aptitude",
+  "topic": "Combinatorics",
+  "year": 2013,
+  "type": "MCQ",
+  "question": "There are five cards lying on a table in one row. Five numbers from among 1 to 100 have to be written on them, one number per card, such that the difference between the numbers on any two adjacent cards is not divisible by 4. The remainder obtained when the number on each card is divided by 4 is written down on another card, i.e. a sixth card, in that order. How many sequences can be written down on the sixth card?",
+  "options": [
+   "2² × 3³",
+   "4 × 3⁴",
+   "4² × 3³",
+   "4² × 3⁴"
+  ],
+  "answer": 1,
+  "difficulty": 3,
+  "solution": "Adjacent numbers must have different remainders on division by 4, since equal remainders would make their difference divisible by 4. The first remainder can be any of 0, 1, 2, 3 (4 choices); each subsequent remainder can be any of the other 3. Hence the number of sequences is 4 × 3⁴.",
+  "source": "CAT 2013 Paper memory-based reconstruction + https://www.vidhyarthidarpan.com/blog/cat-previous-year-paper-2013/ + answer independently verified",
+  "question_hi": "मेज पर एक पंक्ति में पांच कार्ड हैं। उन पर 1 से 100 के बीच की पांच संख्याएं इस प्रकार लिखनी हैं कि किन्हीं दो आसन्न कार्डों की संख्याओं का अंतर 4 से विभाज्य न हो। प्रत्येक संख्या को 4 से भाग देने पर मिले शेषफल को उसी क्रम में छठे कार्ड पर लिखा जाता है। छठे कार्ड पर कितने अनुक्रम लिखे जा सकते हैं?",
+  "options_hi": [
+   "2² × 3³",
+   "4 × 3⁴",
+   "4² × 3³",
+   "4² × 3⁴"
+  ],
+  "solution_hi": "आसन्न संख्याओं के शेषफल भिन्न होने चाहिए। पहला शेषफल 4 प्रकार से और प्रत्येक अगला 3 प्रकार से चुना जा सकता है, अतः कुल अनुक्रम 4 × 3⁴ हैं।"
+ },
+ {
+  "exam": "CAT",
+  "subject": "Quantitative Aptitude",
+  "topic": "Geometry",
+  "year": 2013,
+  "type": "MCQ",
+  "question": "a, b and c are the lengths of the sides of triangle ABC and d, e and f are the lengths of the sides of triangle DEF. If a(a+b+c) = d², b(a+b+c) = e² and c(a+b+c) = f², then which of the following is always true of triangle DEF?",
+  "options": [
+   "It is an acute-angled triangle",
+   "It is a right-angled triangle",
+   "It is an obtuse-angled triangle",
+   "None of the above"
+  ],
+  "answer": 0,
+  "difficulty": 3,
+  "solution": "d² + e² = (a+b)(a+b+c) > c(a+b+c) = f², since a+b > c. Similarly e² + f² > d² and f² + d² > e². Every side squared is less than the sum of the squares of the other two, so triangle DEF is acute-angled.",
+  "source": "CAT 2013 Paper memory-based reconstruction + https://www.vidhyarthidarpan.com/blog/cat-previous-year-paper-2013/ + answer independently verified",
+  "question_hi": "a, b, c त्रिभुज ABC की भुजाओं की लंबाइयां हैं और d, e, f त्रिभुज DEF की भुजाओं की लंबाइयां हैं। यदि a(a+b+c) = d², b(a+b+c) = e² और c(a+b+c) = f² हो, तो त्रिभुज DEF के बारे में निम्नलिखित में से कौन-सा सदैव सत्य है?",
+  "options_hi": [
+   "यह न्यूनकोण त्रिभुज है",
+   "यह समकोण त्रिभुज है",
+   "यह अधिककोण त्रिभुज है",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "d² + e² = (a+b)(a+b+c) > c(a+b+c) = f² है, और इसी प्रकार अन्य दो असमानताएं भी सत्य हैं। अतः त्रिभुज DEF न्यूनकोण है।"
+ },
+ {
+  "exam": "CAT",
+  "subject": "Quantitative Aptitude",
+  "topic": "Number System",
+  "year": 2013,
+  "type": "MCQ",
+  "question": "Sujith looked at the six-digit number on his CAT admit card and said: “If I multiply the first two digits by three, I get all ones. If I multiply the next two digits by six, I get all twos. If I multiply the last two digits by nine, I get all threes.” What is the sum of the digits of the number on Sujith’s admit card?",
+  "options": [
+   "30",
+   "33",
+   "60",
+   "45"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "The first two digits form 111/3 = 37, the next two form 222/6 = 37, and the last two form 333/9 = 37. The number is 373737, whose digits sum to 3+7+3+7+3+7 = 30.",
+  "source": "CAT 2013 Paper memory-based reconstruction + https://www.vidhyarthidarpan.com/blog/cat-previous-year-paper-2013/ + answer independently verified",
+  "question_hi": "सुजीत ने अपने CAT प्रवेश पत्र की छह-अंकीय संख्या देखकर कहा: “यदि मैं पहले दो अंकों को तीन से गुणा करूं तो सभी एक मिलते हैं। अगले दो अंकों को छह से गुणा करूं तो सभी दो मिलते हैं। अंतिम दो अंकों को नौ से गुणा करूं तो सभी तीन मिलते हैं।” उसके प्रवेश पत्र की संख्या के अंकों का योग क्या है?",
+  "options_hi": [
+   "30",
+   "33",
+   "60",
+   "45"
+  ],
+  "solution_hi": "पहले दो अंक 111/3 = 37, अगले दो 222/6 = 37 और अंतिम दो 333/9 = 37 हैं। संख्या 373737 है, अंकों का योग 30 है।"
+ },
+ {
+  "exam": "CAT",
+  "subject": "Quantitative Aptitude",
+  "topic": "Speed Time Distance",
+  "year": 2013,
+  "type": "MCQ",
+  "question": "Two cars P and Q start from two points A and B towards each other simultaneously. They meet for the first time 40 km from B. After meeting they exchange their speeds as well as directions and proceed to their respective starting points. On reaching their starting points, they turn back with the same speeds and meet at a point 20 km from A. Find the distance between A and B.",
+  "options": [
+   "130 km",
+   "100 km",
+   "120 km",
+   "110 km"
+  ],
+  "answer": 1,
+  "difficulty": 3,
+  "solution": "Let AB = L and the initial speeds be u (P) and v (Q). The first meeting gives (L-40)/u = 40/v. After exchanging speeds and directions, Q returns to B quickly and heads back towards A while P is still returning to A; P then turns back towards B. Writing the times for this second meeting, 20 km from A, and solving gives u : v = 3 : 2 and L = 100 km. Check: first meeting after P covers 60 km and Q 40 km; Q returns to B and comes back to the midpoint just as P reaches A, and they then meet 20 km from A.",
+  "source": "CAT 2013 Paper memory-based reconstruction + https://www.vidhyarthidarpan.com/blog/cat-previous-year-paper-2013/ + answer independently verified",
+  "question_hi": "दो कारें P और Q क्रमशः A और B से एक-दूसरे की ओर एक साथ चलती हैं। वे पहली बार B से 40 km दूर मिलती हैं। मिलने के बाद वे अपनी चाल और दिशा बदलकर अपने-अपने प्रारंभिक बिंदुओं की ओर जाती हैं। वहां पहुंचकर वे उसी चाल से वापस मुड़ती हैं और A से 20 km दूर मिलती हैं। A और B के बीच की दूरी ज्ञात करें।",
+  "options_hi": [
+   "130 km",
+   "100 km",
+   "120 km",
+   "110 km"
+  ],
+  "solution_hi": "AB = L मानकर पहली और दूसरी मुलाकात के समयों के समीकरण हल करने पर चालों का अनुपात 3 : 2 और L = 100 km मिलता है।"
+ },
+ {
+  "exam": "CAT",
+  "subject": "Quantitative Aptitude",
+  "topic": "Algebra",
+  "year": 2013,
+  "type": "MCQ",
+  "question": "Consider the two curves in the XY plane: y = 2x³ + 3x² + 4 and y = 3x² - 2x + 8. Which of the following statements is true for -3 ≤ x ≤ 2?",
+  "options": [
+   "The two curves intersect thrice",
+   "The two curves intersect twice",
+   "The two curves intersect once",
+   "The two curves do not intersect"
+  ],
+  "answer": 2,
+  "difficulty": 2,
+  "solution": "At an intersection, 2x³ + 3x² + 4 = 3x² - 2x + 8, i.e. 2x³ + 2x - 4 = 0, or x³ + x - 2 = 0. This factorises as (x-1)(x²+x+2) = 0. The quadratic has no real roots, so the only intersection is at x = 1, which lies in [-3, 2]. The curves intersect once.",
+  "source": "CAT 2013 Paper memory-based reconstruction + https://www.vidhyarthidarpan.com/blog/cat-previous-year-paper-2013/ + answer independently verified",
+  "question_hi": "XY तल में दो वक्र y = 2x³ + 3x² + 4 और y = 3x² - 2x + 8 हैं। -3 ≤ x ≤ 2 के लिए निम्नलिखित में से कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "दोनों वक्र तीन बार प्रतिच्छेद करते हैं",
+   "दोनों वक्र दो बार प्रतिच्छेद करते हैं",
+   "दोनों वक्र एक बार प्रतिच्छेद करते हैं",
+   "दोनों वक्र प्रतिच्छेद नहीं करते"
+  ],
+  "solution_hi": "प्रतिच्छेद पर x³ + x - 2 = 0, अर्थात (x-1)(x²+x+2) = 0 मिलता है। एकमात्र वास्तविक मूल x = 1 है, अतः वक्र एक बार प्रतिच्छेद करते हैं।"
+ },
+ {
+  "exam": "CAT",
+  "subject": "Quantitative Aptitude",
+  "topic": "Mensuration",
+  "year": 2013,
+  "type": "MCQ",
+  "question": "A cuboidal aquarium of base dimensions 100 cm x 80 cm and height 60 cm is filled with water to its brim. The aquarium is now tilted along one of the 80 cm edges and the water begins to spill. The tilting is continued till the water surface touches a line on the base which is at a distance of one-third of the length from (and parallel to) the edge on which the aquarium is being tilted. Now the box is returned to its original position. By how many centimetres has the height of water reduced?",
+  "options": [
+   "50",
+   "40",
+   "20",
+   "10"
+  ],
+  "answer": 0,
+  "difficulty": 3,
+  "solution": "Look at the 100 cm x 60 cm cross-section. When tilted as described, the remaining water forms a triangle whose base is one-third of 100 cm and whose height is 60 cm, so its area is (1/2)(100/3)(60) = 1000 sq cm. Back in the original position this water spreads over the 100 cm length, giving a height of 1000/100 = 10 cm. The height has reduced by 60 - 10 = 50 cm.",
+  "source": "CAT 2013 Paper memory-based reconstruction + https://www.vidhyarthidarpan.com/blog/cat-previous-year-paper-2013/ + answer independently verified",
+  "question_hi": "100 cm x 80 cm आधार और 60 cm ऊंचाई वाला घनाभीय एक्वेरियम पानी से लबालब भरा है। उसे एक 80 cm किनारे पर झुकाया जाता है और झुकाना तब तक जारी रहता है जब तक पानी की सतह आधार की उस रेखा को न छू ले जो झुकाव वाले किनारे से लंबाई के एक-तिहाई दूरी पर है। अब बॉक्स को मूल स्थिति में लौटाया जाता है। पानी की ऊंचाई कितने सेंटीमीटर कम हुई?",
+  "options_hi": [
+   "50",
+   "40",
+   "20",
+   "10"
+  ],
+  "solution_hi": "100 cm x 60 cm अनुप्रस्थ काट में शेष पानी आधार 100/3 cm और ऊंचाई 60 cm वाला त्रिभुज बनाता है, जिसका क्षेत्रफल 1000 वर्ग cm है। मूल स्थिति में ऊंचाई 10 cm रह जाती है, अतः कमी 50 cm है।"
+ },
+ {
+  "exam": "CAT",
+  "subject": "Quantitative Aptitude",
+  "topic": "Combinatorics",
+  "year": 2013,
+  "type": "MCQ",
+  "question": "Some persons are standing at distinct points on a circle, all facing towards the centre. Each possible pair of persons who are not adjacent sing a three-minute song, one pair after another. If the total time taken by all the pairs to finish singing is 1 hour, find the number of persons standing on the circle.",
+  "options": [
+   "5",
+   "7",
+   "9",
+   "8"
+  ],
+  "answer": 3,
+  "difficulty": 2,
+  "solution": "With n persons, the number of non-adjacent pairs is n(n-3)/2. Each sings for 3 minutes and the total is 60 minutes, so n(n-3)/2 = 20, i.e. n² - 3n - 40 = 0, giving n = 8.",
+  "source": "CAT 2013 Paper memory-based reconstruction + https://www.vidhyarthidarpan.com/blog/cat-previous-year-paper-2013/ + answer independently verified",
+  "question_hi": "कुछ व्यक्ति वृत्त पर भिन्न बिंदुओं पर केंद्र की ओर मुख करके खड़े हैं। आसन्न न होने वाले व्यक्तियों का प्रत्येक संभावित युग्म तीन मिनट का गीत गाता है, एक के बाद एक। यदि सभी युग्मों को कुल 1 घंटा लगता है, तो वृत्त पर खड़े व्यक्तियों की संख्या ज्ञात करें।",
+  "options_hi": [
+   "5",
+   "7",
+   "9",
+   "8"
+  ],
+  "solution_hi": "n व्यक्तियों में अनासन्न युग्मों की संख्या n(n-3)/2 है। कुल समय 60 मिनट है, इसलिए n(n-3)/2 = 20, जिससे n = 8 मिलता है।"
+ },
+ {
+  "exam": "CAT",
+  "subject": "Quantitative Aptitude",
+  "topic": "Geometry",
+  "year": 2013,
+  "type": "MCQ",
+  "question": "In a triangle PQR, PQ = 12 cm and PR = 9 cm and angle Q + angle R = 120°. Find the length of QR.",
+  "options": [
+   "15/√2 cm",
+   "3√13 cm",
+   "5√5 cm",
+   "5√17 cm"
+  ],
+  "answer": 1,
+  "difficulty": 2,
+  "solution": "Angle P = 180° - 120° = 60°. By the cosine rule, QR² = PQ² + PR² - 2(PQ)(PR)cos60° = 144 + 81 - 2(12)(9)(1/2) = 225 - 108 = 117. Hence QR = √117 = 3√13 cm.",
+  "source": "CAT 2013 Paper memory-based reconstruction + https://www.vidhyarthidarpan.com/blog/cat-previous-year-paper-2013/ + answer independently verified",
+  "question_hi": "त्रिभुज PQR में PQ = 12 cm, PR = 9 cm और कोण Q + कोण R = 120° है। QR की लंबाई ज्ञात करें।",
+  "options_hi": [
+   "15/√2 cm",
+   "3√13 cm",
+   "5√5 cm",
+   "5√17 cm"
+  ],
+  "solution_hi": "कोण P = 60° है। कोज्या नियम से QR² = 144 + 81 - 108 = 117, अतः QR = 3√13 cm।"
+ },
+ {
+  "exam": "CAT",
+  "subject": "Quantitative Aptitude",
+  "topic": "Geometry",
+  "year": 2013,
+  "type": "MCQ",
+  "question": "In a triangle PQR, PQ = 12 cm and PR = 9 cm and angle Q + angle R = 120°. If the angle bisector of angle P meets QR at M, find the length of PM.",
+  "options": [
+   "28√5/9 cm",
+   "42√5/11 cm",
+   "36√3/7 cm",
+   "4√3 cm"
+  ],
+  "answer": 2,
+  "difficulty": 3,
+  "solution": "Angle P = 60°, so the bisector makes 30° with each of PQ and PR. Equating areas, (1/2)(PQ)(PR)sin60° = (1/2)(PQ)(PM)sin30° + (1/2)(PR)(PM)sin30°. This gives PM = (PQ·PR·sin60°)/((PQ+PR)sin30°) = (12·9·(√3/2))/(21·(1/2)) = 36√3/7 cm.",
+  "source": "CAT 2013 Paper memory-based reconstruction + https://www.vidhyarthidarpan.com/blog/cat-previous-year-paper-2013/ + answer independently verified",
+  "question_hi": "त्रिभुज PQR में PQ = 12 cm, PR = 9 cm और कोण Q + कोण R = 120° है। यदि कोण P का समद्विभाजक QR को M पर मिलता है, तो PM की लंबाई ज्ञात करें।",
+  "options_hi": [
+   "28√5/9 cm",
+   "42√5/11 cm",
+   "36√3/7 cm",
+   "4√3 cm"
+  ],
+  "solution_hi": "कोण P = 60° है। क्षेत्रफलों की समानता से PM = (12·9·sin60°)/((12+9)·sin30°) = 36√3/7 cm मिलता है।"
+ },
+ {
+  "exam": "CAT",
+  "subject": "Quantitative Aptitude",
+  "topic": "Number System",
+  "year": 2013,
+  "type": "MCQ",
+  "question": "Outside a sweet shop, its name “Madhu Sweet House” is displayed using blinking lights. Each word flashes at a regular interval and remains lit for 1 second. After remaining lit for 1 second, “Madhu” remains unlit for 3½ seconds, “Sweet” remains unlit for 5¾ seconds and “House” remains unlit for 9⅛ seconds. If all the words flash together at 8:00 p.m. sharp, find the time interval between the next time the first two words flash together and the next time the last two words flash together.",
+  "options": [
+   "45 seconds",
+   "22.5 seconds",
+   "112 seconds",
+   "6.75 seconds"
+  ],
+  "answer": 3,
+  "difficulty": 3,
+  "solution": "The flash periods are 1 + 3.5 = 4.5 s for Madhu, 1 + 5.75 = 6.75 s for Sweet and 1 + 9.125 = 10.125 s for House. The first two next flash together after LCM(4.5, 6.75) = 13.5 s, and the last two after LCM(6.75, 10.125) = 20.25 s. The interval between these is 20.25 - 13.5 = 6.75 seconds.",
+  "source": "CAT 2013 Paper memory-based reconstruction + https://www.vidhyarthidarpan.com/blog/cat-previous-year-paper-2013/ + answer independently verified",
+  "question_hi": "एक मिठाई की दुकान के बाहर “Madhu Sweet House” नाम चमकती बत्तियों से प्रदर्शित है। प्रत्येक शब्द नियमित अंतराल पर चमकता है और 1 सेकंड तक जलता रहता है। इसके बाद “Madhu” 3½ सेकंड, “Sweet” 5¾ सेकंड और “House” 9⅛ सेकंड तक बुझा रहता है। यदि सभी शब्द रात 8:00 बजे एक साथ चमकते हैं, तो पहले दो शब्दों के अगली बार एक साथ चमकने और अंतिम दो शब्दों के अगली बार एक साथ चमकने के बीच का समय अंतराल ज्ञात करें।",
+  "options_hi": [
+   "45 सेकंड",
+   "22.5 सेकंड",
+   "112 सेकंड",
+   "6.75 सेकंड"
+  ],
+  "solution_hi": "चमकने की अवधियां 4.5, 6.75 और 10.125 सेकंड हैं। पहले दो शब्द 13.5 सेकंड बाद और अंतिम दो 20.25 सेकंड बाद एक साथ चमकेंगे। अंतर 6.75 सेकंड है।"
+ },
+ {
+  "exam": "CAT",
+  "subject": "Quantitative Aptitude",
+  "topic": "Functions",
+  "year": 2013,
+  "type": "MCQ",
+  "question": "If g(x) = p|x| - qx², where p and q are constants, then at x = 0, g(x) will be",
+  "options": [
+   "maximum when p > 0, q > 0",
+   "minimum when p < 0, q < 0",
+   "minimum when p > 0, q < 0",
+   "maximum when p > 0, q < 0"
+  ],
+  "answer": 2,
+  "difficulty": 3,
+  "solution": "g(0) = 0. When p > 0 and q < 0, both p|x| and -qx² are non-negative, so g(x) ≥ 0 = g(0) for all x; hence g has a minimum at x = 0. In the other cases the sign of g near 0 is opposite to what is claimed, since the |x| term dominates the x² term for small x.",
+  "source": "CAT 2013 Paper memory-based reconstruction + https://www.vidhyarthidarpan.com/blog/cat-previous-year-paper-2013/ + answer independently verified",
+  "question_hi": "यदि g(x) = p|x| - qx² हो, जहां p और q अचर हैं, तो x = 0 पर g(x) होगा",
+  "options_hi": [
+   "अधिकतम, जब p > 0, q > 0",
+   "न्यूनतम, जब p < 0, q < 0",
+   "न्यूनतम, जब p > 0, q < 0",
+   "अधिकतम, जब p > 0, q < 0"
+  ],
+  "solution_hi": "g(0) = 0 है। p > 0 और q < 0 होने पर p|x| और -qx² दोनों ऋणेतर हैं, इसलिए g(x) ≥ 0 है और x = 0 पर न्यूनतम है।"
+ },
+ {
+  "exam": "CAT",
+  "subject": "Quantitative Aptitude",
+  "topic": "Linear Programming",
+  "year": 2013,
+  "type": "MCQ",
+  "question": "A television company manufactures two models of televisions, A and B. Each unit of model A requires four hours to manufacture and each unit of model B requires two hours to manufacture. The total time available in a month to manufacture these two models is 1600 hours. The profits generated on selling each unit of model A and each unit of model B are ₹1200 and ₹1000 respectively. Find the number of units of each of model A and model B television to be manufactured to maximize the profit.",
+  "options": [
+   "200 model As and 600 model Bs",
+   "800 model As",
+   "800 model Bs",
+   "None of the above"
+  ],
+  "answer": 2,
+  "difficulty": 2,
+  "solution": "Profit per hour is ₹1200/4 = ₹300 for model A and ₹1000/2 = ₹500 for model B. Since time is the only constraint, all 1600 hours should go to model B, giving 1600/2 = 800 model Bs and no model As.",
+  "source": "CAT 2013 Paper memory-based reconstruction + https://www.vidhyarthidarpan.com/blog/cat-previous-year-paper-2013/ + answer independently verified",
+  "question_hi": "एक टेलीविजन कंपनी दो मॉडल A और B बनाती है। मॉडल A की प्रत्येक इकाई में चार घंटे और मॉडल B की प्रत्येक इकाई में दो घंटे लगते हैं। महीने में कुल उपलब्ध समय 1600 घंटे है। मॉडल A और B की प्रत्येक इकाई पर लाभ क्रमशः ₹1200 और ₹1000 है। लाभ अधिकतम करने के लिए प्रत्येक मॉडल की कितनी इकाइयां बनाई जाएं?",
+  "options_hi": [
+   "200 मॉडल A और 600 मॉडल B",
+   "800 मॉडल A",
+   "800 मॉडल B",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "प्रति घंटा लाभ A के लिए ₹300 और B के लिए ₹500 है। अतः सारा समय B पर लगाना चाहिए, जिससे 800 मॉडल B बनेंगे।"
+ },
+ {
+  "exam": "CAT",
+  "subject": "Quantitative Aptitude",
+  "topic": "Algebra",
+  "year": 2013,
+  "type": "MCQ",
+  "question": "The age of a son, who is more than two years old, is equal to the units digit of the age of his father. After ten years, the age of the father will be thrice the age of the son. What is the sum of the present ages of the son and the father?",
+  "options": [
+   "30 years",
+   "36 years",
+   "40 years",
+   "Cannot be determined"
+  ],
+  "answer": 2,
+  "difficulty": 2,
+  "solution": "Let the son be s years old and the father 10a + s. After ten years, 10a + s + 10 = 3(s + 10), so 5a = s + 10. With s a digit greater than 2, the only possibility is s = 5 and a = 3. The father is 35, so the sum of ages is 40 years.",
+  "source": "CAT 2013 Paper memory-based reconstruction + https://www.vidhyarthidarpan.com/blog/cat-previous-year-paper-2013/ + answer independently verified",
+  "question_hi": "एक पुत्र की आयु, जो दो वर्ष से अधिक है, उसके पिता की आयु के इकाई अंक के बराबर है। दस वर्ष बाद पिता की आयु पुत्र की आयु की तीन गुनी होगी। पुत्र और पिता की वर्तमान आयुओं का योग क्या है?",
+  "options_hi": [
+   "30 वर्ष",
+   "36 वर्ष",
+   "40 वर्ष",
+   "ज्ञात नहीं किया जा सकता"
+  ],
+  "solution_hi": "पुत्र की आयु s और पिता की 10a + s मानने पर 5a = s + 10 मिलता है। s > 2 अंक होने से s = 5, a = 3, पिता 35 वर्ष के हैं। योग 40 वर्ष है।"
+ },
+ {
+  "exam": "CAT",
+  "subject": "Quantitative Aptitude",
+  "topic": "Geometry",
+  "year": 2013,
+  "type": "MCQ",
+  "question": "Each side of a polygon is either parallel to the x-axis or parallel to the y-axis. A corner of the polygon is known as convex if the corresponding internal angle is 90° and as concave if the corresponding internal angle is 270°. If the polygon has 26 convex corners, the number of its concave corners is",
+  "options": [
+   "18",
+   "22",
+   "26",
+   "24"
+  ],
+  "answer": 1,
+  "difficulty": 3,
+  "solution": "For a simple orthogonal polygon, walking around it, each convex corner turns you by +90° and each concave corner by -90°. The total turn is 360°, so (convex - concave) × 90° = 360°, i.e. convex - concave = 4. With 26 convex corners, concave corners number 26 - 4 = 22.",
+  "source": "CAT 2013 Paper memory-based reconstruction + https://www.vidhyarthidarpan.com/blog/cat-previous-year-paper-2013/ + answer independently verified",
+  "question_hi": "एक बहुभुज की प्रत्येक भुजा या तो x-अक्ष के समांतर है या y-अक्ष के। बहुभुज का कोना उत्तल कहलाता है यदि आंतरिक कोण 90° हो और अवतल यदि 270° हो। यदि बहुभुज के 26 उत्तल कोने हैं, तो अवतल कोनों की संख्या है",
+  "options_hi": [
+   "18",
+   "22",
+   "26",
+   "24"
+  ],
+  "solution_hi": "सरल लंबकोणीय बहुभुज में उत्तल और अवतल कोनों का अंतर 4 होता है, क्योंकि कुल मोड़ 360° है। अतः अवतल कोने 26 - 4 = 22 हैं।"
+ },
+ {
+  "exam": "CAT",
+  "subject": "Quantitative Aptitude",
+  "topic": "Mixtures",
+  "year": 2013,
+  "type": "MCQ",
+  "question": "The density of a liquid is defined as the weight per unit volume of the liquid. The densities of two liquids A and B are in the ratio 2 : 1. The liquid B evaporates at a rate (in kg/hr) which is twice as fast compared to that of liquid A, which evaporates at a rate of 1 kg/hour. If 70 kg of liquid A is mixed with 30 kg of liquid B to form a mixture, find the number of hours the mixture needs to be evaporated so that the density of the resultant mixture is 1.04 times that of the original mixture. Assume that there is no chemical reaction between the liquids.",
+  "options": [
+   "2.5",
+   "3",
+   "3.5",
+   "4"
+  ],
+  "answer": 3,
+  "difficulty": 3,
+  "solution": "Take densities 2 and 1. Initial volume = 70/2 + 30/1 = 65 units, mass 100 kg, density 100/65. After t hours, mass = 100 - 3t and volume = 65 - (t/2 + 2t) = 65 - 2.5t. Setting (100 - 3t)/(65 - 2.5t) = 1.04 × 100/65 = 1.6 gives 100 - 3t = 104 - 4t, so t = 4 hours.",
+  "source": "CAT 2013 Paper memory-based reconstruction + https://www.vidhyarthidarpan.com/blog/cat-previous-year-paper-2013/ + answer independently verified",
+  "question_hi": "किसी द्रव का घनत्व प्रति इकाई आयतन भार है। दो द्रवों A और B के घनत्वों का अनुपात 2 : 1 है। द्रव B, A की तुलना में दोगुनी तेज़ी से वाष्पित होता है; A की दर 1 kg/घंटा है। यदि 70 kg A को 30 kg B में मिलाया जाए, तो कितने घंटे वाष्पन करने पर परिणामी मिश्रण का घनत्व मूल मिश्रण के घनत्व का 1.04 गुना होगा? मान लें कि द्रवों के बीच कोई रासायनिक अभिक्रिया नहीं होती।",
+  "options_hi": [
+   "2.5",
+   "3",
+   "3.5",
+   "4"
+  ],
+  "solution_hi": "घनत्व 2 और 1 मानने पर प्रारंभिक आयतन 65 और द्रव्यमान 100 kg है। t घंटे बाद (100 - 3t)/(65 - 2.5t) = 1.6 रखने पर t = 4 घंटे मिलता है।"
+ },
+ {
+  "exam": "CAT",
+  "subject": "Quantitative Aptitude",
+  "topic": "Coordinate Geometry",
+  "year": 2013,
+  "type": "MCQ",
+  "question": "The line L passing through the points (1, 1) and (2, 0) meets the y-axis at A. The line through the point (1/2, 0) and perpendicular to L meets the y-axis at B and L at C. Find the area of triangle ABC.",
+  "options": [
+   "25/16",
+   "16/9",
+   "32/19",
+   "40/23"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "L has equation x + y = 2, so A = (0, 2). The perpendicular through (1/2, 0) has slope 1 and equation y = x - 1/2, so B = (0, -1/2). It meets L where x + x - 1/2 = 2, i.e. C = (5/4, 3/4). Base AB = 5/2 on the y-axis and the horizontal distance of C from the y-axis is 5/4, so area = (1/2)(5/2)(5/4) = 25/16.",
+  "source": "CAT 2013 Paper memory-based reconstruction + https://www.vidhyarthidarpan.com/blog/cat-previous-year-paper-2013/ + answer independently verified",
+  "question_hi": "बिंदुओं (1, 1) और (2, 0) से जाने वाली रेखा L, y-अक्ष को A पर मिलती है। बिंदु (1/2, 0) से जाने वाली और L पर लंब रेखा y-अक्ष को B पर और L को C पर मिलती है। त्रिभुज ABC का क्षेत्रफल ज्ञात करें।",
+  "options_hi": [
+   "25/16",
+   "16/9",
+   "32/19",
+   "40/23"
+  ],
+  "solution_hi": "L का समीकरण x + y = 2 है, इसलिए A = (0, 2)। लंब रेखा y = x - 1/2 है, इसलिए B = (0, -1/2) और C = (5/4, 3/4)। क्षेत्रफल (1/2)(5/2)(5/4) = 25/16 है।"
+ },
+ {
+  "exam": "CAT",
+  "subject": "English",
+  "topic": "Grammar",
+  "year": 2013,
+  "type": "MCQ",
+  "question": "In the question, there are five sentences or parts of sentences that form a paragraph. Identify the sentence(s) or part(s) of sentence(s) that is/are correct in terms of grammar and usage. Then, choose the most appropriate option.\n\n(a) Leonardo da Vinci was a self-taught man and began teaching himself Latin at the early age.\n(b) He became a great engineer and was the first to discover that blood circulated through the body.\n(c) He believed that coarse people of bad habits and shallow judgments did not deserve so beautiful an instrument and such a complex anatomical equipment than the human body.\n(d) They should merely have a sack for taking in food and letting it out again, for they are nothing but the alimentary canal.\n(e) Very fond of animals, he was himself a vegetarian and had the habit of buying caged birds from the market and setting them free immediately.",
+  "options": [
+   "a and c",
+   "b and d",
+   "only a",
+   "only e"
+  ],
+  "answer": 1,
+  "difficulty": 3,
+  "solution": "Sentence (a) wrongly uses “the early age” instead of “an early age”. Sentence (c) needs “as”, not “than”, after “so beautiful an instrument”. Sentence (e) needs “Being very fond of animals” to open correctly. Sentences (b) and (d) are correct.",
+  "source": "CAT 2013 Paper memory-based reconstruction + https://www.vidhyarthidarpan.com/blog/cat-previous-year-paper-2013/ + answer independently verified",
+  "question_hi": "प्रश्न में पांच वाक्य एक अनुच्छेद बनाते हैं। व्याकरण और प्रयोग की दृष्टि से सही वाक्य पहचानें। (a) Leonardo da Vinci was a self-taught man and began teaching himself Latin at the early age. (b) He became a great engineer and was the first to discover that blood circulated through the body. (c) He believed that coarse people did not deserve so beautiful an instrument than the human body. (d) They should merely have a sack for taking in food and letting it out again. (e) Very fond of animals, he was himself a vegetarian.",
+  "options_hi": [
+   "a and c",
+   "b and d",
+   "only a",
+   "only e"
+  ],
+  "solution_hi": "वाक्य (a) में “the early age” के स्थान पर “an early age” चाहिए। (c) में “than” के स्थान पर “as” चाहिए। (e) की शुरुआत “Being very fond” से होनी चाहिए। अतः (b) और (d) सही हैं।"
+ },
+ {
+  "exam": "CAT",
+  "subject": "English",
+  "topic": "Para Jumble",
+  "year": 2013,
+  "type": "MCQ",
+  "question": "From among the four choices given below the question, choose the most logical order of sentences that constructs a coherent paragraph.\n\n(a) Although thoughts are primary, thoughts in themselves have no method of transmission and are therefore dependent on speech.\n(b) If we were to summarize the logo-centric approach to meaning, we should state that what emerges is that speech is the original signifier of meaning.\n(c) Language, the cornerstone of humanity, emerges as a process to allow our thoughts to travel across space and between people.\n(d) Language can then be viewed as a system of verbal signs that signify individual thought.\n(e) Language produces speech to transmit thoughts and writing to transmit speech.",
+  "options": [
+   "cabed",
+   "baced",
+   "beacd",
+   "caledb"
+  ],
+  "answer": 0,
+  "difficulty": 3,
+  "solution": "(c) introduces language as the means for thoughts to travel. (a) adds that thoughts depend on speech for transmission, and (b) summarises this logo-centric view. (e) then states that language produces speech and writing, leading to (d), the concluding definition. The order is cabed.",
+  "source": "CAT 2013 Paper memory-based reconstruction + https://www.vidhyarthidarpan.com/blog/cat-previous-year-paper-2013/ + answer independently verified",
+  "question_hi": "नीचे दिए विकल्पों में से वह क्रम चुनें जो सुसंगत अनुच्छेद बनाता है। (a) विचार प्राथमिक हैं परंतु संचरण के लिए वाणी पर निर्भर हैं। (b) लोगो-केंद्रित दृष्टिकोण में वाणी अर्थ का मूल संकेतक है। (c) भाषा विचारों को लोगों के बीच ले जाने की प्रक्रिया है। (d) भाषा मौखिक संकेतों की प्रणाली है। (e) भाषा वाणी और लेखन उत्पन्न करती है।",
+  "options_hi": [
+   "cabed",
+   "baced",
+   "beacd",
+   "caledb"
+  ],
+  "solution_hi": "(c) भाषा का परिचय देता है, (a) विचारों की वाणी पर निर्भरता बताता है, (b) लोगो-केंद्रित दृष्टिकोण का सार देता है, (e) वाणी और लेखन की बात करता है और (d) निष्कर्ष देता है। क्रम cabed है।"
+ },
+ {
+  "exam": "CAT",
+  "subject": "English",
+  "topic": "Word Usage",
+  "year": 2013,
+  "type": "MCQ",
+  "question": "The word in capitals is used in four different ways. Choose the option in which the usage of the word is INCORRECT or INAPPROPRIATE.\n\nMELT",
+  "options": [
+   "The crowd melted away after the prayer meeting.",
+   "Even the sternest mother’s heart melts at the sight of her baby crying.",
+   "His anxiety melted away when he received an SMS from his daughter confirming that she had reached her destination safely.",
+   "The cries of opposition suddenly melted to cheers when the principal agreed to the demands of the students."
+  ],
+  "answer": 3,
+  "difficulty": 2,
+  "solution": "“Melt away” and a heart “melting” are correct usages. But cries cannot “melt to cheers”; the correct phrasal form would be “melted into cheers” or simply “turned to cheers”. The last option is incorrect.",
+  "source": "CAT 2013 Paper memory-based reconstruction + https://www.vidhyarthidarpan.com/blog/cat-previous-year-paper-2013/ + answer independently verified",
+  "question_hi": "बड़े अक्षरों वाला शब्द चार प्रकार से प्रयुक्त है। गलत प्रयोग वाला विकल्प चुनें: MELT",
+  "options_hi": [
+   "The crowd melted away after the prayer meeting.",
+   "Even the sternest mother’s heart melts at the sight of her baby crying.",
+   "His anxiety melted away when he received an SMS from his daughter confirming that she had reached her destination safely.",
+   "The cries of opposition suddenly melted to cheers when the principal agreed to the demands of the students."
+  ],
+  "solution_hi": "“Melt away” और हृदय का “melt” होना सही प्रयोग हैं। परंतु विरोध की आवाज़ें “melted to cheers” नहीं हो सकतीं; सही रूप “melted into cheers” होगा। अतः अंतिम विकल्प गलत है।"
+ },
+ {
+  "exam": "CAT",
+  "subject": "English",
+  "topic": "Para Jumble",
+  "year": 2013,
+  "type": "MCQ",
+  "question": "The sentences given in the following question, when properly sequenced, form a coherent paragraph. Each sentence is labelled with a letter. From among the four choices given below the question, choose the most logical order of sentences that constructs a coherent paragraph.\n\n(a) Generally speaking, in pre-capitalist societies people produced things directly for other people, not for sale on a market — in Marx’s language they produced for use, not exchange.\n(b) However, producing things for sale (or exchange) creates a new dynamic, different from societies that produce directly for use.\n(c) Capitalism is very different from past modes of production.\n(d) Under capitalism, nearly all of the products of human labour are commodities, that is, they are produced for sale.\n(e) Every system of production has to regulate how much of people’s labour is spent producing one thing versus another, so that society does not expend labour on things that are useless.\n(f) Marx called this ‘generalized commodity production’ — people obtain their needs and wants by purchasing them on a market, and people produce what other people need and want by selling things on a market.",
+  "options": [
+   "dfbeac",
+   "abcdef",
+   "eacdfb",
+   "cdfabe"
+  ],
+  "answer": 2,
+  "difficulty": 3,
+  "solution": "(e) states the general problem every production system must solve. (a) describes pre-capitalist production for use, then (c) contrasts capitalism with past modes and (d) explains commodity production, which (f) names as generalized commodity production. (b) concludes with the new dynamic this creates. The order is eacdfb.",
+  "source": "CAT 2013 Paper memory-based reconstruction + https://www.vidhyarthidarpan.com/blog/cat-previous-year-paper-2013/ + answer independently verified",
+  "question_hi": "निम्नलिखित वाक्यों को सही क्रम में रखने पर सुसंगत अनुच्छेद बनता है। सबसे तार्किक क्रम चुनें। (a) पूर्व-पूंजीवादी समाजों में लोग उपयोग के लिए उत्पादन करते थे, विनिमय के लिए नहीं। (b) बिक्री के लिए उत्पादन नई गतिशीलता पैदा करता है। (c) पूंजीवाद पिछले उत्पादन तरीकों से बहुत भिन्न है। (d) पूंजीवाद में उत्पाद वस्तुएं (commodities) हैं। (e) हर उत्पादन प्रणाली को श्रम का नियमन करना होता है। (f) मार्क्स ने इसे ‘सामान्यीकृत वस्तु उत्पादन’ कहा।",
+  "options_hi": [
+   "dfbeac",
+   "abcdef",
+   "eacdfb",
+   "cdfabe"
+  ],
+  "solution_hi": "(e) सामान्य समस्या बताता है, (a) पूर्व-पूंजीवादी उत्पादन, (c) पूंजीवाद का अंतर, (d) वस्तु उत्पादन, (f) उसका नाम और (b) नई गतिशीलता का निष्कर्ष देता है। क्रम eacdfb है।"
+ },
+ {
+  "exam": "CAT",
+  "subject": "English",
+  "topic": "Para Completion",
+  "year": 2013,
+  "type": "MCQ",
+  "question": "Choose the option that completes the paragraph in the most appropriate way.\n\nThe scientist and the artist are both concerned to change the world — the one the external world of man’s objective relations with nature, the other the internal world of his subjective relations with his fellow men. The scientist discovers a contradiction in his consciousness of the external world and resolves it in a scientific hypothesis; the artist discovers a contradiction in his consciousness of the internal world and resolves it in a work of art. Both are creative acts. The scientist extends our knowledge and hence also our control of nature. ______",
+  "options": [
+   "The artist takes complex explanations and renders them simple.",
+   "In doing so, he proves that there is nothing we cannot do — everything is brought within our reach.",
+   "The artist heightens our sense of ourselves as social beings and so advances the class struggle.",
+   "The artist teaches us to think for ourselves."
+  ],
+  "answer": 2,
+  "difficulty": 3,
+  "solution": "The paragraph sets up a parallel: scientist/external world/control of nature, artist/internal world/relations with fellow men. The completing line must give the artist's corresponding achievement in the social, internal sphere — heightening our sense of ourselves as social beings.",
+  "source": "CAT 2013 Paper memory-based reconstruction + https://www.vidhyarthidarpan.com/blog/cat-previous-year-paper-2013/ + answer independently verified",
+  "question_hi": "अनुच्छेद को सबसे उपयुक्त ढंग से पूरा करने वाला विकल्प चुनें। वैज्ञानिक और कलाकार दोनों संसार बदलना चाहते हैं — एक प्रकृति से वस्तुनिष्ठ संबंधों का बाहरी संसार, दूसरा साथी मनुष्यों से आत्मनिष्ठ संबंधों का आंतरिक संसार। वैज्ञानिक हमारा ज्ञान और प्रकृति पर नियंत्रण बढ़ाता है।",
+  "options_hi": [
+   "The artist takes complex explanations and renders them simple.",
+   "In doing so, he proves that there is nothing we cannot do — everything is brought within our reach.",
+   "The artist heightens our sense of ourselves as social beings and so advances the class struggle.",
+   "The artist teaches us to think for ourselves."
+  ],
+  "solution_hi": "अनुच्छेद समानांतर संरचना बनाता है: वैज्ञानिक/बाहरी संसार/प्रकृति पर नियंत्रण और कलाकार/आंतरिक संसार/सामाजिक संबंध। अतः कलाकार के लिए सामाजिक प्राणी के रूप में हमारी चेतना बढ़ाने वाली पंक्ति उपयुक्त है।"
+ },
+ {
+  "exam": "CAT",
+  "subject": "English",
+  "topic": "Fill in the Blanks",
+  "year": 2013,
+  "type": "MCQ",
+  "question": "In the following question, a part of a sentence is left blank. Choose from among the four options given below the question, the one which would best fill the blank.\n\nWhen we call others dogmatic, what we really object to is ______.",
+  "options": [
+   "their giving the dog a bad name",
+   "their holding beliefs that are different from our own",
+   "the extremism that goes along with it",
+   "the subversion of whatever they actually believe in concomitantly"
+  ],
+  "answer": 1,
+  "difficulty": 2,
+  "solution": "The sentence makes a wry point: we label others dogmatic not for their rigidity in itself but because their beliefs differ from ours. Only the second option captures that meaning.",
+  "source": "CAT 2013 Paper memory-based reconstruction + https://www.vidhyarthidarpan.com/blog/cat-previous-year-paper-2013/ + answer independently verified",
+  "question_hi": "निम्नलिखित वाक्य में रिक्त स्थान के लिए सबसे उपयुक्त विकल्प चुनें: When we call others dogmatic, what we really object to is ______.",
+  "options_hi": [
+   "their giving the dog a bad name",
+   "their holding beliefs that are different from our own",
+   "the extremism that goes along with it",
+   "the subversion of whatever they actually believe in concomitantly"
+  ],
+  "solution_hi": "वाक्य का व्यंग्य यह है कि हम दूसरों को हठधर्मी इसलिए कहते हैं क्योंकि उनके विश्वास हमारे विश्वासों से भिन्न हैं। केवल दूसरा विकल्प यह अर्थ देता है।"
+ }
+]

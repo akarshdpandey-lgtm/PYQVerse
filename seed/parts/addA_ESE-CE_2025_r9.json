@@ -1,0 +1,782 @@
+[
+  {
+    "exam": "ESE-CE",
+    "subject": "Strength of Materials",
+    "topic": "Mohr circle radius",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "The radius of the Mohr’s circle of stress is\nwhere σx and σy are normal stresses, and τ is shear stress.",
+    "options": [
+      "√[((σx + σy)/2)² − τ²]",
+      "√[((σx − σy)/2)² + τ²]",
+      "√[((σx − σy)/2)² − τ²]",
+      "√[((σx + σy)/2)² + τ²]"
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "solution": "The centre is at (σx + σy)/2. The radius is the hypotenuse formed by the half-difference of the normal stresses and the shear stress: √[((σx − σy)/2)² + τ²].",
+    "source": "UPSC ESE 2025 Civil Engineering Paper-II Q17 — official key unavailable; independently solved/verified: https://skill-lync.com/ese/civil-2025-question-paper",
+    "question_hi": "मोहर प्रतिबल वृत्त की त्रिज्या है\nजहाँ σx और σy अभिलंब प्रतिबल हैं तथा τ अपरूपण प्रतिबल है।",
+    "options_hi": [
+      "√[((σx + σy)/2)² − τ²]",
+      "√[((σx − σy)/2)² + τ²]",
+      "√[((σx − σy)/2)² − τ²]",
+      "√[((σx + σy)/2)² + τ²]"
+    ],
+    "solution_hi": "केंद्र (σx + σy)/2 पर होता है। त्रिज्या अभिलंब प्रतिबलों के अर्ध-अंतर और अपरूपण प्रतिबल से बने कर्ण के बराबर होती है: √[((σx − σy)/2)² + τ²]।"
+  },
+  {
+    "exam": "ESE-CE",
+    "subject": "Strength of Materials",
+    "topic": "Theories of failure",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "Which one of the following statements is not correct regarding theories of failure?",
+    "options": [
+      "The cause of failure depends on the properties of the material.",
+      "In case of brittle materials, the maximum principal stress theory should be used.",
+      "For ductile materials, the maximum shear stress theory gives good approximation.",
+      "The cause of failure is not dependent on the stress system to which it is subjected."
+    ],
+    "answer": 3,
+    "difficulty": 1,
+    "solution": "Failure depends both on the material and on the applied stress system. Hence the statement that it is independent of the stress system is incorrect.",
+    "source": "UPSC ESE 2025 Civil Engineering Paper-II Q18 — official key unavailable; independently solved/verified: https://skill-lync.com/ese/civil-2025-question-paper",
+    "question_hi": "विफलता के सिद्धांतों के संबंध में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+    "options_hi": [
+      "विफलता का कारण पदार्थ के गुणों पर निर्भर करता है।",
+      "भंगुर पदार्थों की स्थिति में अधिकतम मुख्य प्रतिबल सिद्धांत का प्रयोग करना चाहिए।",
+      "तन्य पदार्थों के लिए अधिकतम अपरूपण प्रतिबल सिद्धांत अच्छा सन्निकटन देता है।",
+      "विफलता का कारण उस प्रतिबल प्रणाली पर निर्भर नहीं करता जिसके अधीन पदार्थ है।"
+    ],
+    "solution_hi": "विफलता पदार्थ और लगाई गई प्रतिबल प्रणाली दोनों पर निर्भर करती है। अतः प्रतिबल प्रणाली से स्वतंत्र होने का कथन गलत है।"
+  },
+  {
+    "exam": "ESE-CE",
+    "subject": "Strength of Materials",
+    "topic": "Principal stress",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "For a general two-dimensional stress system, the maximum principal stress σ1 is\nwhere σx and σy are direct stresses on mutually perpendicular planes and τxy is shear stress on planes.",
+    "options": [
+      "(σx + σy)/2 − √[((σx + σy)/2)² + τxy²]",
+      "(σx + σy)/2 + √[((σx − σy)/2)² − τxy²]",
+      "(σx + σy)/2 − √[((σx + σy)/2)² − τxy²]",
+      "(σx + σy)/2 + √[((σx − σy)/2)² + τxy²]"
+    ],
+    "answer": 3,
+    "difficulty": 1,
+    "solution": "Maximum principal stress equals the Mohr-circle centre plus its radius: (σx + σy)/2 + √[((σx − σy)/2)² + τxy²].",
+    "source": "UPSC ESE 2025 Civil Engineering Paper-II Q21 — official key unavailable; independently solved/verified: https://skill-lync.com/ese/civil-2025-question-paper",
+    "question_hi": "सामान्य द्विविमीय प्रतिबल प्रणाली के लिए अधिकतम मुख्य प्रतिबल σ1 है\nजहाँ σx और σy परस्पर लंबवत तलों पर प्रत्यक्ष प्रतिबल हैं तथा τxy तलों पर अपरूपण प्रतिबल है।",
+    "options_hi": [
+      "(σx + σy)/2 − √[((σx + σy)/2)² + τxy²]",
+      "(σx + σy)/2 + √[((σx − σy)/2)² − τxy²]",
+      "(σx + σy)/2 − √[((σx + σy)/2)² − τxy²]",
+      "(σx + σy)/2 + √[((σx − σy)/2)² + τxy²]"
+    ],
+    "solution_hi": "अधिकतम मुख्य प्रतिबल मोहर वृत्त के केंद्र और उसकी त्रिज्या के योग के बराबर होता है: (σx + σy)/2 + √[((σx − σy)/2)² + τxy²]।"
+  },
+  {
+    "exam": "ESE-CE",
+    "subject": "Strength of Materials",
+    "topic": "Strongest rectangular section",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "A circular log of timber has diameter D. The ratio of breadth b to depth d (b/d) of the rectangular beam that can be cut from a circular log for strongest section in bending is",
+    "options": [
+      "1 : 1",
+      "1 : √2",
+      "1 : √3",
+      "1 : 2"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "For a rectangle inscribed in a circle, b² + d² = D² and section modulus is bd²/6. Maximising it gives d² = 2b², so b : d = 1 : √2.",
+    "source": "UPSC ESE 2025 Civil Engineering Paper-II Q23 — official key unavailable; independently solved/verified: https://skill-lync.com/ese/civil-2025-question-paper",
+    "question_hi": "लकड़ी के एक वृत्ताकार लट्ठे का व्यास D है। बंकन में सबसे मजबूत परिच्छेद के लिए वृत्ताकार लट्ठे से काटी जा सकने वाली आयताकार धरन की चौड़ाई b और गहराई d का अनुपात (b/d) है",
+    "options_hi": [
+      "1 : 1",
+      "1 : √2",
+      "1 : √3",
+      "1 : 2"
+    ],
+    "solution_hi": "वृत्त में अंतर्लिखित आयत के लिए b² + d² = D² और परिच्छेद मापांक bd²/6 होता है। इसे अधिकतम करने पर d² = 2b² मिलता है, अतः b : d = 1 : √2।"
+  },
+  {
+    "exam": "ESE-CE",
+    "subject": "Strength of Materials",
+    "topic": "Torsional stiffness",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "The torsional stiffness k is given by the relation\nwhere G is rigidity modulus, J is polar moment of inertia and l is length.",
+    "options": [
+      "k = GJ/l",
+      "k = Gl/J",
+      "k = lJ/G",
+      "k = GJ/l²"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "Angle of twist θ = Tl/(GJ). Therefore torsional stiffness k = T/θ = GJ/l.",
+    "source": "UPSC ESE 2025 Civil Engineering Paper-II Q24 — official key unavailable; independently solved/verified: https://skill-lync.com/ese/civil-2025-question-paper",
+    "question_hi": "मरोड़ कठोरता k निम्न संबंध द्वारा दी जाती है\nजहाँ G दृढ़ता मापांक, J ध्रुवीय जड़त्व आघूर्ण और l लंबाई है।",
+    "options_hi": [
+      "k = GJ/l",
+      "k = Gl/J",
+      "k = lJ/G",
+      "k = GJ/l²"
+    ],
+    "solution_hi": "मरोड़ कोण θ = Tl/(GJ) होता है। अतः मरोड़ कठोरता k = T/θ = GJ/l।"
+  },
+  {
+    "exam": "ESE-CE",
+    "subject": "Strength of Materials",
+    "topic": "Shear stress in beams",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "The maximum shear stress τmax for a beam of circular section is\nwhere A is cross-sectional area and V is shear force.",
+    "options": [
+      "5V/(3A)",
+      "3V/(4A)",
+      "3V/(5A)",
+      "4V/(3A)"
+    ],
+    "answer": 3,
+    "difficulty": 1,
+    "solution": "For a solid circular section, shear stress at the neutral axis is 4/3 times the average shear stress V/A, giving τmax = 4V/(3A).",
+    "source": "UPSC ESE 2025 Civil Engineering Paper-II Q27 — official key unavailable; independently solved/verified: https://skill-lync.com/ese/civil-2025-question-paper",
+    "question_hi": "वृत्ताकार परिच्छेद वाली धरन के लिए अधिकतम अपरूपण प्रतिबल τmax है\nजहाँ A अनुप्रस्थ-काट क्षेत्रफल और V अपरूपण बल है।",
+    "options_hi": [
+      "5V/(3A)",
+      "3V/(4A)",
+      "3V/(5A)",
+      "4V/(3A)"
+    ],
+    "solution_hi": "ठोस वृत्ताकार परिच्छेद में उदासीन अक्ष पर अपरूपण प्रतिबल औसत अपरूपण प्रतिबल V/A का 4/3 गुना होता है, अतः τmax = 4V/(3A)।"
+  },
+  {
+    "exam": "ESE-CE",
+    "subject": "Strength of Materials",
+    "topic": "Section modulus",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "Consider a rectangular hollow section having overall width B and overall depth D, and let the width and depth of the symmetrically placed hole be b and d respectively. Then the section modulus (Z) is",
+    "options": [
+      "(BD³ − bd³)/(6d)",
+      "(BD³ − bd³)/(12D)",
+      "(BD³ − bd³)/(12d)",
+      "(BD³ − bd³)/(6D)"
+    ],
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "Moment of inertia I = (BD³ − bd³)/12. With extreme fibre distance D/2, Z = I/(D/2) = (BD³ − bd³)/(6D).",
+    "source": "UPSC ESE 2025 Civil Engineering Paper-II Q28 — official key unavailable; independently solved/verified: https://skill-lync.com/ese/civil-2025-question-paper",
+    "question_hi": "एक आयताकार खोखले परिच्छेद की कुल चौड़ाई B और कुल गहराई D है, तथा सममित रूप से स्थित छिद्र की चौड़ाई और गहराई क्रमशः b और d हैं। तब परिच्छेद मापांक (Z) है",
+    "options_hi": [
+      "(BD³ − bd³)/(6d)",
+      "(BD³ − bd³)/(12D)",
+      "(BD³ − bd³)/(12d)",
+      "(BD³ − bd³)/(6D)"
+    ],
+    "solution_hi": "जड़त्व आघूर्ण I = (BD³ − bd³)/12 होता है। बाह्यतम तंतु की दूरी D/2 होने से Z = I/(D/2) = (BD³ − bd³)/(6D)।"
+  },
+  {
+    "exam": "ESE-CE",
+    "subject": "Structural Engineering",
+    "topic": "Fixed beam moments",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "A fixed beam of span l is subjected to a central concentrated load W. The bending moment at the supports will be",
+    "options": [
+      "Wl/4",
+      "Wl/8",
+      "Wl²/4",
+      "Wl²/8"
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "solution": "For a fixed-fixed beam with a central concentrated load, each fixed-end moment has magnitude Wl/8.",
+    "source": "UPSC ESE 2025 Civil Engineering Paper-II Q30 — official key unavailable; independently solved/verified: https://skill-lync.com/ese/civil-2025-question-paper",
+    "question_hi": "विस्तार l वाली एक आबद्ध धरन पर केंद्र में संकेन्द्रित भार W लगाया गया है। आलंबों पर बंकन आघूर्ण होगा",
+    "options_hi": [
+      "Wl/4",
+      "Wl/8",
+      "Wl²/4",
+      "Wl²/8"
+    ],
+    "solution_hi": "केंद्रीय संकेन्द्रित भार वाली दोनों सिरों से आबद्ध धरन में प्रत्येक आबद्ध-सिरा आघूर्ण का परिमाण Wl/8 होता है।"
+  },
+  {
+    "exam": "ESE-CE",
+    "subject": "Strength of Materials",
+    "topic": "Cantilever deflection",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "The deflection δ at the free end of a cantilever is\nwhere P is point load at the free end, EI is flexural rigidity and L is length of the cantilever.",
+    "options": [
+      "PL²/(2EI)",
+      "PL³/(3EI)",
+      "PL³/(2EI)",
+      "PL²/(3EI)"
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "solution": "Integrating the bending-moment equation for an end-loaded cantilever gives free-end deflection δ = PL³/(3EI).",
+    "source": "UPSC ESE 2025 Civil Engineering Paper-II Q32 — official key unavailable; independently solved/verified: https://skill-lync.com/ese/civil-2025-question-paper/part-2",
+    "question_hi": "कैंटिलीवर के मुक्त सिरे पर विक्षेप δ है\nजहाँ P मुक्त सिरे पर बिंदु भार, EI बंकन दृढ़ता और L कैंटिलीवर की लंबाई है।",
+    "options_hi": [
+      "PL²/(2EI)",
+      "PL³/(3EI)",
+      "PL³/(2EI)",
+      "PL²/(3EI)"
+    ],
+    "solution_hi": "सिरे पर भारित कैंटिलीवर के बंकन-आघूर्ण समीकरण का समाकलन करने पर मुक्त-सिरा विक्षेप δ = PL³/(3EI) मिलता है।"
+  },
+  {
+    "exam": "ESE-CE",
+    "subject": "Strength of Materials",
+    "topic": "Cantilever slope and deflection",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "A cantilever beam of span L is subjected to uniformly distributed load of intensity W. If the flexural rigidity is EI, the slope θ and deflection δ at the free end are respectively",
+    "options": [
+      "−WL³/(8EI) and −WL⁴/(8EI)",
+      "−WL³/(6EI) and −WL⁴/(6EI)",
+      "−WL³/(8EI) and −WL⁴/(6EI)",
+      "−WL³/(6EI) and −WL⁴/(8EI)"
+    ],
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "For a cantilever under uniformly distributed load, free-end slope is WL³/(6EI) and free-end deflection is WL⁴/(8EI), with negative signs in the stated convention.",
+    "source": "UPSC ESE 2025 Civil Engineering Paper-II Q33 — official key unavailable; independently solved/verified: https://skill-lync.com/ese/civil-2025-question-paper/part-2",
+    "question_hi": "विस्तार L वाली कैंटिलीवर धरन पर तीव्रता W का समान रूप से वितरित भार है। यदि बंकन दृढ़ता EI है, तो मुक्त सिरे पर ढलान θ और विक्षेप δ क्रमशः हैं",
+    "options_hi": [
+      "−WL³/(8EI) और −WL⁴/(8EI)",
+      "−WL³/(6EI) और −WL⁴/(6EI)",
+      "−WL³/(8EI) और −WL⁴/(6EI)",
+      "−WL³/(6EI) और −WL⁴/(8EI)"
+    ],
+    "solution_hi": "समान रूप से वितरित भार वाले कैंटिलीवर में मुक्त-सिरा ढलान WL³/(6EI) और मुक्त-सिरा विक्षेप WL⁴/(8EI) होता है; दिए गए चिह्न-परिपाटी में दोनों ऋणात्मक हैं।"
+  },
+  {
+    "exam": "ESE-CE",
+    "subject": "Strength of Materials",
+    "topic": "Strain energy in bending",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "The strain energy U due to bending is\nwhere M is bending moment, EI is flexural rigidity and dx is short length of beam.",
+    "options": [
+      "∫(M² dx/(2EI))",
+      "(∫ M dx/(3EI))²",
+      "∫(M² dx/(3EI))",
+      "(∫ M dx/(2EI))²"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "Bending strain energy stored in length dx is M²dx/(2EI); integrating over the beam gives U = ∫(M² dx/(2EI)).",
+    "source": "UPSC ESE 2025 Civil Engineering Paper-II Q34 — official key unavailable; independently solved/verified: https://skill-lync.com/ese/civil-2025-question-paper/part-2",
+    "question_hi": "बंकन के कारण विकृति ऊर्जा U है\nजहाँ M बंकन आघूर्ण, EI बंकन दृढ़ता और dx धरन की छोटी लंबाई है।",
+    "options_hi": [
+      "∫(M² dx/(2EI))",
+      "(∫ M dx/(3EI))²",
+      "∫(M² dx/(3EI))",
+      "(∫ M dx/(2EI))²"
+    ],
+    "solution_hi": "dx लंबाई में संचित बंकन विकृति ऊर्जा M²dx/(2EI) होती है; धरन पर समाकलन करने से U = ∫(M² dx/(2EI)) मिलता है।"
+  },
+  {
+    "exam": "ESE-CE",
+    "subject": "Structural Engineering",
+    "topic": "Suspension cable pier force",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "When a cable is passed over a pulley on the pier and is stayed at the back, the pier will be subjected to net horizontal force which is given by\nwhere H is horizontal tension in the cable, α is angle made by the cable with vertical and β is angle made by the backstay with vertical at pier.",
+    "options": [
+      "H(1 − sinα·cosecβ)",
+      "H(1 − sinβ·cosecα)",
+      "H(1 + sinα·cosecβ)",
+      "H(1 + sinβ·cosecα)"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "Cable tension T satisfies H = T sinα. The opposing horizontal component of the backstay is T sinβ = H sinβ/sinα, so the net force is H(1 − sinβ·cosecα).",
+    "source": "UPSC ESE 2025 Civil Engineering Paper-II Q36 — official key unavailable; independently solved/verified: https://skill-lync.com/ese/civil-2025-question-paper/part-2",
+    "question_hi": "जब केबल को घाट-स्तंभ पर लगी घिरनी के ऊपर से ले जाकर पीछे स्थिर किया जाता है, तो घाट-स्तंभ पर लगने वाला नेट क्षैतिज बल निम्न द्वारा दिया जाता है\nजहाँ H केबल में क्षैतिज तनाव, α केबल द्वारा ऊर्ध्वाधर से बनाया गया कोण और β घाट-स्तंभ पर पश्च-स्थिरक द्वारा ऊर्ध्वाधर से बनाया गया कोण है।",
+    "options_hi": [
+      "H(1 − sinα·cosecβ)",
+      "H(1 − sinβ·cosecα)",
+      "H(1 + sinα·cosecβ)",
+      "H(1 + sinβ·cosecα)"
+    ],
+    "solution_hi": "केबल तनाव T के लिए H = T sinα होता है। पश्च-स्थिरक का विपरीत क्षैतिज घटक T sinβ = H sinβ/sinα है, अतः नेट बल H(1 − sinβ·cosecα) है।"
+  },
+  {
+    "exam": "ESE-CE",
+    "subject": "Structural Engineering",
+    "topic": "Tension member rupture",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "The design strength of a tension member due to the net section rupture for plates and threaded rods is\nwhere An is net effective area of cross-section, fu is ultimate strength of the material and γm1 is partial safety factor.",
+    "options": [
+      "1.2Anfu/γm1",
+      "0.9Anfu/γm1",
+      "0.6Anfu/γm1",
+      "0.3Anfu/γm1"
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "solution": "IS 800 gives net-section rupture strength of plates and threaded rods as 0.9Anfu/γm1.",
+    "source": "UPSC ESE 2025 Civil Engineering Paper-II Q40 — official key unavailable; independently solved/verified: https://skill-lync.com/ese/civil-2025-question-paper/part-2",
+    "question_hi": "प्लेटों और चूड़ीदार छड़ों के लिए नेट परिच्छेद टूटन के कारण तनाव अवयव की अभिकल्प सामर्थ्य है\nजहाँ An अनुप्रस्थ-काट का नेट प्रभावी क्षेत्रफल, fu पदार्थ की चरम सामर्थ्य और γm1 आंशिक सुरक्षा गुणक है।",
+    "options_hi": [
+      "1.2Anfu/γm1",
+      "0.9Anfu/γm1",
+      "0.6Anfu/γm1",
+      "0.3Anfu/γm1"
+    ],
+    "solution_hi": "IS 800 के अनुसार प्लेटों और चूड़ीदार छड़ों की नेट-परिच्छेद टूटन सामर्थ्य 0.9Anfu/γm1 होती है।"
+  },
+  {
+    "exam": "ESE-CE",
+    "subject": "Structural Engineering",
+    "topic": "Combined tension and bending",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "Which one of the following checks is necessary in the design of uniaxial bending?",
+    "options": [
+      "σat,cal/(0.6fy) + σbt,cal/(0.66fy) ≤ 1.0",
+      "σat,cal/(0.6fy) − σbt,cal/(0.66fy) ≤ 1.0",
+      "σat,cal/(0.6fy) + σbt,cal/(0.66fy) ≥ 1.0",
+      "σat,cal/(0.6fy) − σbt,cal/(0.66fy) ≥ 1.0"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "The working-stress interaction check adds the axial-tension and bending stress ratios and limits their sum to 1.0.",
+    "source": "UPSC ESE 2025 Civil Engineering Paper-II Q41 — official key unavailable; independently solved/verified: https://skill-lync.com/ese/civil-2025-question-paper/part-2",
+    "question_hi": "एकाक्षीय बंकन के अभिकल्प में निम्नलिखित में से कौन-सी जाँच आवश्यक है?",
+    "options_hi": [
+      "σat,cal/(0.6fy) + σbt,cal/(0.66fy) ≤ 1.0",
+      "σat,cal/(0.6fy) − σbt,cal/(0.66fy) ≤ 1.0",
+      "σat,cal/(0.6fy) + σbt,cal/(0.66fy) ≥ 1.0",
+      "σat,cal/(0.6fy) − σbt,cal/(0.66fy) ≥ 1.0"
+    ],
+    "solution_hi": "कार्यकारी-प्रतिबल अन्योन्य-क्रिया जाँच में अक्षीय तनाव और बंकन प्रतिबल अनुपातों को जोड़कर उनका योग 1.0 तक सीमित रखा जाता है।"
+  },
+  {
+    "exam": "ESE-CE",
+    "subject": "Structural Engineering",
+    "topic": "Permissible shear stress in steel",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "The permissible maximum shear stress τvm for a steel beam should not exceed\nwhere fy is yield stress of steel.",
+    "options": [
+      "0.87fy",
+      "0.45fy",
+      "0.65fy",
+      "0.36fy"
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "solution": "In the working-stress provisions, permissible maximum shear stress in a steel beam is 0.45fy; the corresponding average shear-stress limit is 0.40fy.",
+    "source": "UPSC ESE 2025 Civil Engineering Paper-II Q43 — official key unavailable; independently solved/verified: https://skill-lync.com/ese/civil-2025-question-paper/part-2",
+    "question_hi": "इस्पात धरन के लिए अनुमेय अधिकतम अपरूपण प्रतिबल τvm निम्न से अधिक नहीं होना चाहिए\nजहाँ fy इस्पात का पराभव प्रतिबल है।",
+    "options_hi": [
+      "0.87fy",
+      "0.45fy",
+      "0.65fy",
+      "0.36fy"
+    ],
+    "solution_hi": "कार्यकारी-प्रतिबल प्रावधानों में इस्पात धरन का अनुमेय अधिकतम अपरूपण प्रतिबल 0.45fy होता है; संगत औसत अपरूपण-प्रतिबल सीमा 0.40fy है।"
+  },
+  {
+    "exam": "ESE-CE",
+    "subject": "Structural Engineering",
+    "topic": "Design wind pressure",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "It is proposed to design an industrial building 12 m high for a 50-year life. The building size is in the range 20 m to 50 m, the topography of the site is practically plain and the terrain is in the city industrial area. If the risk coefficient k1 = 1, terrain factor k2 = 0.9, topography factor k3 = 1 and wind speed V = 47 m/s, the design wind pressure at the site will be nearly",
+    "options": [
+      "0.6 kN/m²",
+      "1.1 kN/m²",
+      "2.1 kN/m²",
+      "2.6 kN/m²"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "Design wind speed Vz = k1k2k3V = 1 × 0.9 × 1 × 47 = 42.3 m/s. Thus pz = 0.6Vz² ≈ 1074 N/m² ≈ 1.1 kN/m².",
+    "source": "UPSC ESE 2025 Civil Engineering Paper-II Q47 — official key unavailable; independently solved/verified: https://skill-lync.com/ese/civil-2025-question-paper/part-2",
+    "question_hi": "50 वर्ष के जीवनकाल के लिए 12 m ऊँचे औद्योगिक भवन का अभिकल्प प्रस्तावित है। भवन का आकार 20 m से 50 m की सीमा में है, स्थल की स्थलाकृति व्यावहारिक रूप से समतल है और भूभाग नगर औद्योगिक क्षेत्र में है। यदि जोखिम गुणांक k1 = 1, भूभाग गुणांक k2 = 0.9, स्थलाकृति गुणांक k3 = 1 और वायु गति V = 47 m/s है, तो स्थल पर अभिकल्प वायु दाब लगभग होगा",
+    "options_hi": [
+      "0.6 kN/m²",
+      "1.1 kN/m²",
+      "2.1 kN/m²",
+      "2.6 kN/m²"
+    ],
+    "solution_hi": "अभिकल्प वायु गति Vz = k1k2k3V = 1 × 0.9 × 1 × 47 = 42.3 m/s है। अतः pz = 0.6Vz² ≈ 1074 N/m² ≈ 1.1 kN/m²।"
+  },
+  {
+    "exam": "ESE-CE",
+    "subject": "Structural Engineering",
+    "topic": "Restrained slab design",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "Which of the following are the design steps of restrained slabs?\n1. Slabs are considered as divided in each direction into middle strips and edge strips\n2. The middle strips are one-fourth of the width and edge strips are three-quarters of the width\n3. Tension reinforcement provided at mid-span in the middle strip shall extend in lower part of the slab to within 0.25l of continuous edge or 0.15l of a discontinuous edge, where l is the length of the span\nSelect the correct answer.",
+    "options": [
+      "1 and 3 only",
+      "1 and 2 only",
+      "2 and 3 only",
+      "1, 2 and 3"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "Statement 2 reverses the strip proportions: the middle strip is three-quarters of the width and each edge strip is one-eighth. Statements 1 and 3 are correct.",
+    "source": "UPSC ESE 2025 Civil Engineering Paper-II Q51 — official key unavailable; independently solved/verified: https://skill-lync.com/ese/civil-2025-question-paper/part-2",
+    "question_hi": "निम्नलिखित में से कौन-से प्रतिबंधित स्लैब के अभिकल्प चरण हैं?\n1. स्लैब को प्रत्येक दिशा में मध्य पट्टियों और किनारा पट्टियों में विभाजित माना जाता है\n2. मध्य पट्टियाँ चौड़ाई की एक-चौथाई और किनारा पट्टियाँ चौड़ाई की तीन-चौथाई होती हैं\n3. मध्य पट्टी में मध्य-विस्तार पर दिया गया तनाव प्रबलन स्लैब के निचले भाग में सतत किनारे से 0.25l के भीतर या असतत किनारे से 0.15l के भीतर तक विस्तारित होगा, जहाँ l विस्तार की लंबाई है\nसही उत्तर चुनिए।",
+    "options_hi": [
+      "केवल 1 और 3",
+      "केवल 1 और 2",
+      "केवल 2 और 3",
+      "1, 2 और 3"
+    ],
+    "solution_hi": "कथन 2 पट्टी अनुपातों को उलट देता है: मध्य पट्टी चौड़ाई की तीन-चौथाई और प्रत्येक किनारा पट्टी एक-आठवीं होती है। कथन 1 और 3 सही हैं।"
+  },
+  {
+    "exam": "ESE-CE",
+    "subject": "Structural Engineering",
+    "topic": "Modulus of elasticity of concrete",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "The short-term static modulus of elasticity Ec for structural concrete defining the slope of the tangent to the stress-strain diagram may be estimated from\nwhere fck is the characteristic compressive strength of concrete.",
+    "options": [
+      "2000√fck MPa",
+      "3000√fck MPa",
+      "4000√fck MPa",
+      "5000√fck MPa"
+    ],
+    "answer": 3,
+    "difficulty": 1,
+    "solution": "IS 456 gives the short-term static modulus of elasticity of concrete as Ec = 5000√fck MPa.",
+    "source": "UPSC ESE 2025 Civil Engineering Paper-II Q57 — official key unavailable; independently solved/verified: https://skill-lync.com/ese/civil-2025-question-paper/part-2",
+    "question_hi": "संरचनात्मक कंक्रीट के लिए अल्पकालिक स्थैतिक प्रत्यास्थता मापांक Ec, जो प्रतिबल-विकृति आरेख की स्पर्शरेखा की ढलान को परिभाषित करता है, निम्न से अनुमानित किया जा सकता है\nजहाँ fck कंक्रीट की अभिलाक्षणिक संपीडन सामर्थ्य है।",
+    "options_hi": [
+      "2000√fck MPa",
+      "3000√fck MPa",
+      "4000√fck MPa",
+      "5000√fck MPa"
+    ],
+    "solution_hi": "IS 456 के अनुसार कंक्रीट का अल्पकालिक स्थैतिक प्रत्यास्थता मापांक Ec = 5000√fck MPa होता है।"
+  },
+  {
+    "exam": "ESE-CE",
+    "subject": "Fluid Mechanics",
+    "topic": "Total head in pipe flow",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "Water is flowing through a pipe of 5 cm diameter under a pressure of 29.43 N/cm² (gauge) and with mean velocity of 2 m/s. What is the total head of the water at a cross-section, which is 5 m above the datum line? Take the density of water as 1000 kg/m³.",
+    "options": [
+      "38.2 m",
+      "35.2 m",
+      "32.6 m",
+      "28.6 m"
+    ],
+    "answer": 1,
+    "difficulty": 2,
+    "solution": "Pressure head = 29.43 × 10⁴/(1000 × 9.81) = 30 m. Velocity head = 2²/(2 × 9.81) ≈ 0.204 m. Total head = 30 + 0.204 + 5 ≈ 35.2 m.",
+    "source": "UPSC ESE 2025 Civil Engineering Paper-II Q74 — official key unavailable; independently solved/verified: https://skill-lync.com/ese/civil-2025-question-paper/part-3",
+    "question_hi": "5 cm व्यास वाले पाइप में 29.43 N/cm² (गेज) दाब और 2 m/s माध्य वेग से जल बह रहा है। डेटम रेखा से 5 m ऊपर स्थित अनुप्रस्थ-काट पर जल का कुल शीर्ष क्या है? जल का घनत्व 1000 kg/m³ लीजिए।",
+    "options_hi": [
+      "38.2 m",
+      "35.2 m",
+      "32.6 m",
+      "28.6 m"
+    ],
+    "solution_hi": "दाब शीर्ष = 29.43 × 10⁴/(1000 × 9.81) = 30 m है। वेग शीर्ष = 2²/(2 × 9.81) ≈ 0.204 m है। कुल शीर्ष = 30 + 0.204 + 5 ≈ 35.2 m।"
+  },
+  {
+    "exam": "ESE-CE",
+    "subject": "Fluid Mechanics",
+    "topic": "Venturi flume discharge",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "What is the discharge through the venturi flume built in a rectangular channel 1 m wide and having its throat width 0.4 m? The upstream head is 0.57 m, measured head in throat is 0.5 m and the value of Cd is 1.",
+    "options": [
+      "210 L/s",
+      "230 L/s",
+      "250 L/s",
+      "270 L/s"
+    ],
+    "answer": 2,
+    "difficulty": 3,
+    "solution": "A1 = 1 × 0.57 = 0.57 m² and A2 = 0.4 × 0.5 = 0.20 m². Q = Cd[A1A2/√(A1² − A2²)]√[2g(0.57 − 0.50)] ≈ 0.250 m³/s = 250 L/s.",
+    "source": "UPSC ESE 2025 Civil Engineering Paper-II Q78 — official key unavailable; independently solved/verified: https://skill-lync.com/ese/civil-2025-question-paper/part-3",
+    "question_hi": "1 m चौड़े आयताकार चैनल में बने वेंचुरी फ्लूम, जिसकी कंठ चौड़ाई 0.4 m है, से प्रवाह कितना है? ऊपरी शीर्ष 0.57 m, कंठ में मापा गया शीर्ष 0.5 m और Cd का मान 1 है।",
+    "options_hi": [
+      "210 L/s",
+      "230 L/s",
+      "250 L/s",
+      "270 L/s"
+    ],
+    "solution_hi": "A1 = 1 × 0.57 = 0.57 m² और A2 = 0.4 × 0.5 = 0.20 m² है। Q = Cd[A1A2/√(A1² − A2²)]√[2g(0.57 − 0.50)] ≈ 0.250 m³/s = 250 L/s।"
+  },
+  {
+    "exam": "ESE-CE",
+    "subject": "Geotechnical Engineering",
+    "topic": "Compaction test dry unit weight",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "During the compaction test, the weight of compacted soil specimen along with mould is 38.2 N. The volume and weight of mould are 0.95 × 10⁻³ m³ and 20.5 N respectively and the water content is 12%. The dry unit weight of the compacted specimen will be nearly",
+    "options": [
+      "16.6 kN/m³",
+      "14.4 kN/m³",
+      "12.6 kN/m³",
+      "10.4 kN/m³"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "Soil weight = 38.2 − 20.5 = 17.7 N. Bulk unit weight = 17.7/(0.95 × 10⁻³) ≈ 18.63 kN/m³. Dry unit weight = 18.63/1.12 ≈ 16.6 kN/m³.",
+    "source": "UPSC ESE 2025 Civil Engineering Paper-II Q108 — official key unavailable; independently solved/verified: https://skill-lync.com/ese/civil-2025-question-paper/part-4",
+    "question_hi": "संहनन परीक्षण के दौरान साँचे सहित संहनित मृदा नमूने का भार 38.2 N है। साँचे का आयतन और भार क्रमशः 0.95 × 10⁻³ m³ और 20.5 N हैं तथा जलांश 12% है। संहनित नमूने का शुष्क इकाई भार लगभग होगा",
+    "options_hi": [
+      "16.6 kN/m³",
+      "14.4 kN/m³",
+      "12.6 kN/m³",
+      "10.4 kN/m³"
+    ],
+    "solution_hi": "मृदा का भार = 38.2 − 20.5 = 17.7 N है। स्थूल इकाई भार = 17.7/(0.95 × 10⁻³) ≈ 18.63 kN/m³ है। शुष्क इकाई भार = 18.63/1.12 ≈ 16.6 kN/m³।"
+  },
+  {
+    "exam": "ESE-CE",
+    "subject": "Surveying",
+    "topic": "Electromagnetic wave energy",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "In electromagnetic wave theory concept, the energy E is\nwhere h is Planck's constant, λ is wavelength and c is velocity.",
+    "options": [
+      "hc/λ",
+      "λc/h",
+      "h/(λc)",
+      "λh/c"
+    ],
+    "answer": 0,
+    "difficulty": 1,
+    "solution": "Photon energy is E = hν, and ν = c/λ, so E = hc/λ.",
+    "source": "UPSC ESE 2025 Civil Engineering Paper-II Q125 — official key unavailable; independently solved/verified: https://skill-lync.com/ese/civil-2025-question-paper/part-5",
+    "question_hi": "विद्युतचुंबकीय तरंग सिद्धांत की अवधारणा में ऊर्जा E है\nजहाँ h प्लांक स्थिरांक, λ तरंगदैर्घ्य और c वेग है।",
+    "options_hi": [
+      "hc/λ",
+      "λc/h",
+      "h/(λc)",
+      "λh/c"
+    ],
+    "solution_hi": "फोटॉन ऊर्जा E = hν होती है और ν = c/λ है, अतः E = hc/λ।"
+  },
+  {
+    "exam": "ESE-CE",
+    "subject": "Fluid Mechanics",
+    "topic": "Reciprocating pump discharge",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "A double-acting reciprocating pump, running at 40 r.p.m., is discharging 1.0 m³ of water per minute. The pump has a stroke of 400 mm. The diameter of piston is 200 mm. The delivery and suction head are 20 m and 5 m respectively. The theoretical discharge for the double-acting pump is",
+    "options": [
+      "1.6π/300 m³/s",
+      "0.8π/300 m³/s",
+      "2.4π/300 m³/s",
+      "0.4π/300 m³/s"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "For a double-acting pump, Qth = 2ALN/60 = 2 × (π × 0.2²/4) × 0.4 × 40/60 = 1.6π/300 m³/s.",
+    "source": "UPSC ESE 2025 Civil Engineering Paper-II Q129 — official key unavailable; independently solved/verified: https://skill-lync.com/ese/civil-2025-question-paper/part-5",
+    "question_hi": "40 r.p.m. पर चलने वाला एक द्वि-क्रियाशील प्रत्यागामी पंप प्रति मिनट 1.0 m³ जल निकाल रहा है। पंप का स्ट्रोक 400 mm है। पिस्टन का व्यास 200 mm है। वितरण और चूषण शीर्ष क्रमशः 20 m और 5 m हैं। द्वि-क्रियाशील पंप के लिए सैद्धांतिक प्रवाह है",
+    "options_hi": [
+      "1.6π/300 m³/s",
+      "0.8π/300 m³/s",
+      "2.4π/300 m³/s",
+      "0.4π/300 m³/s"
+    ],
+    "solution_hi": "द्वि-क्रियाशील पंप के लिए Qth = 2ALN/60 = 2 × (π × 0.2²/4) × 0.4 × 40/60 = 1.6π/300 m³/s।"
+  },
+  {
+    "exam": "ESE-CE",
+    "subject": "Transportation Engineering",
+    "topic": "Valley transition curve length",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "The total length L of valley transition curve for comfort condition is\nwhere N is deviation angle, v is design speed and C is allowable rate of change of centrifugal acceleration.",
+    "options": [
+      "2[Nv³/C]^(1/2)",
+      "(1/2)[Nv²/C]^(1/2)",
+      "2[Nv²/C]^(1/2)",
+      "(1/2)[Nv³/C]^(1/2)"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "For comfort, the total valley transition-curve length is L = 2√(Nv³/C).",
+    "source": "UPSC ESE 2025 Civil Engineering Paper-II Q132 — official key unavailable; independently solved/verified: https://skill-lync.com/ese/civil-2025-question-paper/part-5",
+    "question_hi": "सुविधा की स्थिति के लिए घाटी संक्रमण वक्र की कुल लंबाई L है\nजहाँ N विचलन कोण, v अभिकल्प गति और C अपकेंद्री त्वरण के परिवर्तन की अनुमेय दर है।",
+    "options_hi": [
+      "2[Nv³/C]^(1/2)",
+      "(1/2)[Nv²/C]^(1/2)",
+      "2[Nv²/C]^(1/2)",
+      "(1/2)[Nv³/C]^(1/2)"
+    ],
+    "solution_hi": "सुविधा के लिए घाटी संक्रमण वक्र की कुल लंबाई L = 2√(Nv³/C) होती है।"
+  },
+  {
+    "exam": "ESE-CE",
+    "subject": "Geotechnical Engineering",
+    "topic": "Boussinesq stress under circular load",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "The vertical stress σz under a uniformly distributed circular load based on Boussinesq's theory is\nwhere p is surface pressure, z is depth at which σz is computed and a is radius of loaded area.",
+    "options": [
+      "p[1 − z³/(a² + z²)^(3/2)]",
+      "p[1 + z³/(a² + z²)^(3/2)]",
+      "p[1 − z²/(a² + z²)^(3/2)]",
+      "p[1 + z²/(a² + z²)^(3/2)]"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "Integrating Boussinesq point-load stress over a uniformly loaded circular area gives, on its axis, σz = p[1 − z³/(a² + z²)^(3/2)].",
+    "source": "UPSC ESE 2025 Civil Engineering Paper-II Q134 — official key unavailable; independently solved/verified: https://skill-lync.com/ese/civil-2025-question-paper/part-5",
+    "question_hi": "बूसिनेस्क सिद्धांत पर आधारित समान रूप से वितरित वृत्ताकार भार के नीचे ऊर्ध्वाधर प्रतिबल σz है\nजहाँ p पृष्ठ दाब, z वह गहराई है जिस पर σz की गणना की जाती है और a भारित क्षेत्र की त्रिज्या है।",
+    "options_hi": [
+      "p[1 − z³/(a² + z²)^(3/2)]",
+      "p[1 + z³/(a² + z²)^(3/2)]",
+      "p[1 − z²/(a² + z²)^(3/2)]",
+      "p[1 + z²/(a² + z²)^(3/2)]"
+    ],
+    "solution_hi": "समान रूप से भारित वृत्ताकार क्षेत्र पर बूसिनेस्क बिंदु-भार प्रतिबल का समाकलन करने से उसके अक्ष पर σz = p[1 − z³/(a² + z²)^(3/2)] मिलता है।"
+  },
+  {
+    "exam": "ESE-CE",
+    "subject": "Transportation Engineering",
+    "topic": "Cumulative standard axle load",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "In the CBR method of pavement design, the mixed commercial vehicles with different axle loads are to be converted in terms of the cumulative number of standard axle load Ns, using the equation\nwhere A is number of vehicles/day for completed construction for number of lanes, r is annual growth rate of commercial vehicles, n is design life of pavement and F is vehicle damage factor.",
+    "options": [
+      "Ns = 365A[(1 + r)^n − 1]/r × F",
+      "Ns = 365A[(1 + r)^n + 1]/r × F",
+      "Ns = 365A[(1 − r)^n − 1]/r × F",
+      "Ns = 365A[(1 − r)^n + 1]/r × F"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "Summing annual traffic A(1 + r)^t over the design life and multiplying by 365F gives Ns = 365A[(1 + r)^n − 1]F/r.",
+    "source": "UPSC ESE 2025 Civil Engineering Paper-II Q135 — official key unavailable; independently solved/verified: https://skill-lync.com/ese/civil-2025-question-paper/part-5",
+    "question_hi": "CBR पद्धति के फुटपाथ अभिकल्प में, विभिन्न धुरी भारों वाले मिश्रित वाणिज्यिक वाहनों को मानक धुरी भार की संचयी संख्या Ns के रूप में निम्न समीकरण से परिवर्तित किया जाता है\nजहाँ A पूर्ण निर्माण के लिए वाहनों की संख्या/दिन (लेनों की संख्या के अनुसार), r वाणिज्यिक वाहनों की वार्षिक वृद्धि दर, n फुटपाथ का अभिकल्प जीवन और F वाहन क्षति गुणक है।",
+    "options_hi": [
+      "Ns = 365A[(1 + r)^n − 1]/r × F",
+      "Ns = 365A[(1 + r)^n + 1]/r × F",
+      "Ns = 365A[(1 − r)^n − 1]/r × F",
+      "Ns = 365A[(1 − r)^n + 1]/r × F"
+    ],
+    "solution_hi": "अभिकल्प जीवन में वार्षिक यातायात A(1 + r)^t का योग करके 365F से गुणा करने पर Ns = 365A[(1 + r)^n − 1]F/r मिलता है।"
+  },
+  {
+    "exam": "ESE-CE",
+    "subject": "Transportation Engineering",
+    "topic": "Transition curve shift and offset",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "A transition curve of 90 m length is to be used to join the ends of 4° circular curve within straight and circular curve. The shift value and the offset value at 30 m are respectively, nearly",
+    "options": [
+      "0.8 m and 11.6 cm",
+      "0.6 m and 11.6 cm",
+      "0.6 m and 15.4 cm",
+      "0.8 m and 15.4 cm"
+    ],
+    "answer": 0,
+    "difficulty": 3,
+    "solution": "For a 4° curve, R ≈ 437.5 m. Shift = L²/(24R) = 90²/(24 × 437.5) ≈ 0.77 m ≈ 0.8 m. Offset at x = 30 m is x³/(6RL) ≈ 0.114 m ≈ 11.6 cm.",
+    "source": "UPSC ESE 2025 Civil Engineering Paper-II Q138 — official key unavailable; independently solved/verified: https://skill-lync.com/ese/civil-2025-question-paper/part-5",
+    "question_hi": "90 m लंबाई के संक्रमण वक्र का उपयोग सीधे भाग और वृत्ताकार वक्र के भीतर 4° वृत्ताकार वक्र के सिरों को जोड़ने के लिए किया जाना है। 30 m पर विस्थापन मान और ऑफसेट मान क्रमशः लगभग हैं",
+    "options_hi": [
+      "0.8 m और 11.6 cm",
+      "0.6 m और 11.6 cm",
+      "0.6 m और 15.4 cm",
+      "0.8 m और 15.4 cm"
+    ],
+    "solution_hi": "4° वक्र के लिए R ≈ 437.5 m है। विस्थापन = L²/(24R) = 90²/(24 × 437.5) ≈ 0.77 m ≈ 0.8 m है। x = 30 m पर ऑफसेट x³/(6RL) ≈ 0.114 m ≈ 11.6 cm है।"
+  },
+  {
+    "exam": "ESE-CE",
+    "subject": "Transportation Engineering",
+    "topic": "Airport terminal site suitability",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "The suitability of an area, as a site for airport terminal building development, is evolved in accordance with",
+    "options": [
+      "small area of car parking",
+      "no direct access to main highways",
+      "distant location with respect to runway",
+      "sufficient area for the first stage of building development with possibility of future expansion"
+    ],
+    "answer": 3,
+    "difficulty": 1,
+    "solution": "A suitable terminal site must provide enough area for the first development stage while allowing future expansion, together with access and a workable relation to the runway.",
+    "source": "UPSC ESE 2025 Civil Engineering Paper-II Q144 — official key unavailable; independently solved/verified: https://skill-lync.com/ese/civil-2025-question-paper/part-5",
+    "question_hi": "हवाई अड्डा टर्मिनल भवन विकास के स्थल के रूप में किसी क्षेत्र की उपयुक्तता निम्न के अनुसार विकसित की जाती है",
+    "options_hi": [
+      "कार पार्किंग का छोटा क्षेत्र",
+      "मुख्य राजमार्गों तक कोई सीधी पहुँच नहीं",
+      "रनवे के संबंध में दूरस्थ स्थिति",
+      "भवन विकास के प्रथम चरण के लिए पर्याप्त क्षेत्र और भविष्य में विस्तार की संभावना"
+    ],
+    "solution_hi": "उपयुक्त टर्मिनल स्थल में प्रथम विकास चरण के लिए पर्याप्त क्षेत्र और भविष्य में विस्तार की संभावना होनी चाहिए, साथ ही पहुँच और रनवे से व्यावहारिक संबंध होना चाहिए।"
+  },
+  {
+    "exam": "ESE-CE",
+    "subject": "Hydrology & Irrigation",
+    "topic": "Soil moisture and groundwater",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "Statement (I):\nThe water below the water table is known as soil moisture and above the water table as groundwater.\nStatement (II):\nExtending down from the ground surface, is the soil zone or root zone, which is defined as being the depth of overburden that is penetrated by the roots of vegetation.",
+    "options": [
+      "Both Statement (I) and Statement (II) are individually true and Statement (II) is the correct explanation of Statement (I)",
+      "Both Statement (I) and Statement (II) are individually true but Statement (II) is not the correct explanation of Statement (I)",
+      "Statement (I) is true but Statement (II) is false",
+      "Statement (I) is false but Statement (II) is true"
+    ],
+    "answer": 3,
+    "difficulty": 1,
+    "solution": "Statement I reverses the terms: water below the water table is groundwater, while water above it in the unsaturated zone is soil moisture. Statement II correctly defines the soil/root zone.",
+    "source": "UPSC ESE 2025 Civil Engineering Paper-II Q145 — official key unavailable; independently solved/verified: https://skill-lync.com/ese/civil-2025-question-paper/part-5",
+    "question_hi": "कथन (I):\nजल स्तर के नीचे के जल को मृदा नमी और जल स्तर के ऊपर के जल को भूजल कहा जाता है।\nकथन (II):\nभूमि पृष्ठ से नीचे की ओर मृदा क्षेत्र या जड़ क्षेत्र होता है, जिसे वनस्पति की जड़ों द्वारा भेदे गए अधिभार की गहराई के रूप में परिभाषित किया जाता है।",
+    "options_hi": [
+      "कथन (I) और कथन (II) दोनों अलग-अलग सत्य हैं और कथन (II), कथन (I) की सही व्याख्या है",
+      "कथन (I) और कथन (II) दोनों अलग-अलग सत्य हैं परंतु कथन (II), कथन (I) की सही व्याख्या नहीं है",
+      "कथन (I) सत्य है परंतु कथन (II) असत्य है",
+      "कथन (I) असत्य है परंतु कथन (II) सत्य है"
+    ],
+    "solution_hi": "कथन I शब्दों को उलट देता है: जल स्तर के नीचे का जल भूजल होता है, जबकि उसके ऊपर असंतृप्त क्षेत्र का जल मृदा नमी होता है। कथन II मृदा/जड़ क्षेत्र को सही परिभाषित करता है।"
+  },
+  {
+    "exam": "ESE-CE",
+    "subject": "Geotechnical Engineering",
+    "topic": "Earth dam downstream slope stability",
+    "year": 2025,
+    "type": "MCQ",
+    "question": "Statement (I):\nThe critical condition of d/s slope occurs when the reservoir is full and percolation is at its maximum rate.\nStatement (II):\nThe direction of seepage forces tends to increase the stability.",
+    "options": [
+      "Both Statement (I) and Statement (II) are individually true and Statement (II) is the correct explanation of Statement (I)",
+      "Both Statement (I) and Statement (II) are individually true but Statement (II) is not the correct explanation of Statement (I)",
+      "Statement (I) is true but Statement (II) is false",
+      "Statement (I) is false but Statement (II) is true"
+    ],
+    "answer": 2,
+    "difficulty": 2,
+    "solution": "Steady seepage with a full reservoir is critical for the downstream slope. Seepage forces there act outward/downward and reduce effective stress and stability, so Statement II is false.",
+    "source": "UPSC ESE 2025 Civil Engineering Paper-II Q149 — official key unavailable; independently solved/verified: https://skill-lync.com/ese/civil-2025-question-paper/part-5",
+    "question_hi": "कथन (I):\nअधोप्रवाह ढलान की क्रांतिक स्थिति तब होती है जब जलाशय भरा होता है और अंतःस्रवण अधिकतम दर पर होता है।\nकथन (II):\nरिसाव बलों की दिशा स्थिरता बढ़ाने की प्रवृत्ति रखती है।",
+    "options_hi": [
+      "कथन (I) और कथन (II) दोनों अलग-अलग सत्य हैं और कथन (II), कथन (I) की सही व्याख्या है",
+      "कथन (I) और कथन (II) दोनों अलग-अलग सत्य हैं परंतु कथन (II), कथन (I) की सही व्याख्या नहीं है",
+      "कथन (I) सत्य है परंतु कथन (II) असत्य है",
+      "कथन (I) असत्य है परंतु कथन (II) सत्य है"
+    ],
+    "solution_hi": "भरे जलाशय के साथ स्थिर रिसाव अधोप्रवाह ढलान के लिए क्रांतिक होता है। वहाँ रिसाव बल बाहर/नीचे की ओर कार्य करके प्रभावी प्रतिबल और स्थिरता घटाते हैं, अतः कथन II असत्य है।"
+  }
+]

@@ -1,0 +1,184 @@
+[
+ {
+  "exam": "ESE-EC",
+  "year": 2013,
+  "source": "UPSC ESE 2013 Electronics Paper 2 — https://testbook.com/question-answer/the-minimum-number-of-nand-gates-required-to-imple--5fa12d047528899df3341d19 ; official key unavailable; solved source, answer independently verified",
+  "subject": "Digital Circuits",
+  "topic": "Boolean simplification",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The minimum number of NAND gates required to implement A + A·B̅ + A·B̅·C is:",
+  "options": [
+   "0",
+   "1",
+   "4",
+   "7"
+  ],
+  "answer": 0,
+  "solution": "A + A·B̅(1+C) = A(1+B̅) = A, so the function is just A and needs no NAND gate.",
+  "question_hi": "A + A·B̅ + A·B̅·C को लागू करने के लिए आवश्यक NAND gates की न्यूनतम संख्या है:",
+  "options_hi": [
+   "0 (शून्य)",
+   "1 (एक)",
+   "4 (चार)",
+   "7 (सात)"
+  ],
+  "solution_hi": "A + A·B̅(1+C) = A(1+B̅) = A, अतः फलन केवल A है और किसी NAND gate की आवश्यकता नहीं है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2013,
+  "source": "UPSC ESE 2013 Electronics Paper 2 — https://testbook.com/question-answer/logic-function-a%cc%85-b-a-b-can-be-reduced-to--5fa12acd07e3bc3107d15803 ; official key unavailable; solved source, answer independently verified",
+  "subject": "Digital Circuits",
+  "topic": "Boolean simplification",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Logic function (A̅ + B)(A + B) can be reduced to:",
+  "options": [
+   "B",
+   "B̅",
+   "A",
+   "A̅"
+  ],
+  "answer": 0,
+  "solution": "(A̅+B)(A+B) = B + AB = B(1+A) = B.",
+  "question_hi": "Logic function (A̅ + B)(A + B) को सरल करने पर प्राप्त होता है:",
+  "options_hi": [
+   "B (बी)",
+   "B̅ (बी बार)",
+   "A (ए)",
+   "A̅ (ए बार)"
+  ],
+  "solution_hi": "(A̅+B)(A+B) = B + AB = B(1+A) = B, अतः उत्तर B है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2013,
+  "source": "UPSC ESE 2013 Electronics Paper 2 — https://testbook.com/question-answer/an-audio-signal-15-sin-2-1500t-amplitude-mo--5fa53244a8b0c0a29fd4484d ; official key unavailable; solved source, answer independently verified",
+  "subject": "Communications",
+  "topic": "Amplitude modulation index",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "An audio signal 15 sin(2π·1500t) amplitude modulates 60 sin(2π·10^3 t). The modulation index will be:",
+  "options": [
+   "20%",
+   "50%",
+   "25%",
+   "100%"
+  ],
+  "answer": 2,
+  "solution": "Modulation index μ = Am/Ac = 15/60 = 0.25, i.e. 25%.",
+  "question_hi": "एक audio signal 15 sin(2π·1500t), 60 sin(2π·10^3 t) को amplitude modulate करता है। Modulation index होगा:",
+  "options_hi": [
+   "20% (प्रतिशत)",
+   "50% (प्रतिशत)",
+   "25% (प्रतिशत)",
+   "100% (प्रतिशत)"
+  ],
+  "solution_hi": "Modulation index μ = Am/Ac = 15/60 = 0.25, अर्थात 25% है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2013,
+  "source": "UPSC ESE 2013 Electronics Paper 2 — https://testbook.com/question-answer/the-waveguide-modes-are-usually-excited-from-a-sig--5fb4fc847d86f2546e3a99dc ; official key unavailable; solved source, answer independently verified",
+  "subject": "Electromagnetics",
+  "topic": "Waveguide excitation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The waveguide modes are usually excited from a signal source through:",
+  "options": [
+   "an antenna",
+   "an aperture",
+   "a coaxial cable",
+   "free-space coupling"
+  ],
+  "answer": 2,
+  "solution": "A coaxial probe/loop inserted into the guide is the usual way to excite waveguide modes from a source.",
+  "question_hi": "Waveguide modes सामान्यतः signal source से किसके द्वारा उत्तेजित किए जाते हैं?",
+  "options_hi": [
+   "एक antenna द्वारा",
+   "एक aperture द्वारा",
+   "एक coaxial cable द्वारा",
+   "free-space coupling द्वारा"
+  ],
+  "solution_hi": "Guide में डाला गया coaxial probe/loop ही source से waveguide modes को उत्तेजित करने का सामान्य तरीका है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2013,
+  "source": "UPSC ESE 2013 Electronics Paper 2 — https://testbook.com/question-answer/a-3-variable-truth-table-has-a-high-output-for-the--5fb4eaeff952d03248dcd088 ; official key unavailable; solved source, answer independently verified",
+  "subject": "Digital Circuits",
+  "topic": "Sum of products",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 3-variable truth table has a high output for the inputs 010, 011 and 110. The Boolean expression for sum of products (SOP) can be written as:",
+  "options": [
+   "A̅B + BC̅",
+   "AB̅ + B̅C",
+   "A̅B̅ + BC",
+   "AB̅ + B̅C̅"
+  ],
+  "answer": 0,
+  "solution": "Minterms are m2, m3, m6; K-map grouping gives the minimal SOP A̅B + BC̅.",
+  "question_hi": "एक 3-variable truth table में inputs 010, 011 और 110 के लिए output high है। Sum of products (SOP) का Boolean व्यंजक लिखा जा सकता है:",
+  "options_hi": [
+   "A̅B + BC̅ (व्यंजक)",
+   "AB̅ + B̅C (व्यंजक)",
+   "A̅B̅ + BC (व्यंजक)",
+   "AB̅ + B̅C̅ (व्यंजक)"
+  ],
+  "solution_hi": "Minterms m2, m3, m6 हैं; K-map से न्यूनतम SOP A̅B + BC̅ प्राप्त होता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2013,
+  "source": "UPSC ESE 2013 Electronics Paper 2 — https://testbook.com/question-answer/hexadecimal-conversion-of-decimal-number-227-will--5fb5005d35c50986d250eea9 ; official key unavailable; solved source, answer independently verified",
+  "subject": "Digital Circuits",
+  "topic": "Number systems",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Hexadecimal conversion of decimal number 227 will be:",
+  "options": [
+   "A3",
+   "E3",
+   "CC",
+   "C3"
+  ],
+  "answer": 1,
+  "solution": "227 = 14×16 + 3, and 14 is E in hexadecimal, so 227 = E3 in base 16.",
+  "question_hi": "Decimal संख्या 227 का hexadecimal रूपांतरण होगा:",
+  "options_hi": [
+   "A3 (हेक्स)",
+   "E3 (हेक्स)",
+   "CC (हेक्स)",
+   "C3 (हेक्स)"
+  ],
+  "solution_hi": "227 = 14×16 + 3, और hexadecimal में 14 = E है, अतः 227 का hexadecimal रूप E3 है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2013,
+  "source": "UPSC ESE 2013 Electronics Paper 2 — https://testbook.com/question-answer/logic-function-ab%cc%85d-ab%cc%85d%cc%85-can-be-reduced-to--5fa12b6655bd47d25461ef31 ; official key unavailable; solved source, answer independently verified",
+  "subject": "Digital Circuits",
+  "topic": "Boolean simplification",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Logic function AB̅D + AB̅D̅ can be reduced to:",
+  "options": [
+   "A̅B̅",
+   "AB̅",
+   "B̅D̅",
+   "AD̅"
+  ],
+  "answer": 1,
+  "solution": "AB̅D + AB̅D̅ = AB̅(D + D̅) = AB̅.",
+  "question_hi": "Logic function AB̅D + AB̅D̅ को सरल करने पर प्राप्त होता है:",
+  "options_hi": [
+   "A̅B̅ (व्यंजक)",
+   "AB̅ (व्यंजक)",
+   "B̅D̅ (व्यंजक)",
+   "AD̅ (व्यंजक)"
+  ],
+  "solution_hi": "AB̅D + AB̅D̅ = AB̅(D + D̅) = AB̅, अतः यही सरल रूप है।"
+ }
+]
