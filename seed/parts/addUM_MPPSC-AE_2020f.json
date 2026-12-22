@@ -1,0 +1,2264 @@
+[
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q51, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Control Systems",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A system is represented by the differential equation M(d2x/dt2) + F(dx/dt) + Kx = u(t). The transfer function relating X(s) and U(s) is",
+  "options": [
+   "M/(Ms^2+Fs+K)",
+   "F/(Ms^2+Fs+K)",
+   "K/(Ms^2+Fs+K)",
+   "1/(Ms^2+Fs+K)"
+  ],
+  "answer": 3,
+  "solution": "Taking Laplace transform, (Ms^2+Fs+K)X(s)=U(s), so X(s)/U(s)=1/(Ms^2+Fs+K).",
+  "question_hi": "एक प्रणाली अवकल समीकरण M(d2x/dt2) + F(dx/dt) + Kx = u(t) द्वारा निरूपित है। X(s) और U(s) को संबंधित करने वाला स्थानांतरण फलन है",
+  "options_hi": [
+   "M/(Ms^2+Fs+K)",
+   "F/(Ms^2+Fs+K)",
+   "K/(Ms^2+Fs+K)",
+   "1/(Ms^2+Fs+K)"
+  ],
+  "solution_hi": "लाप्लास रूपांतरण लेने पर (Ms^2+Fs+K)X(s)=U(s), अतः X(s)/U(s)=1/(Ms^2+Fs+K)।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q52, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Control Systems",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For the system C(s)/R(s) = 16/(s^2+8s+16), the nature of the time response will be",
+  "options": [
+   "Over damped",
+   "Under damped",
+   "Critically damped",
+   "Stability damped"
+  ],
+  "answer": 2,
+  "solution": "Denominator is (s+4)^2, so damping ratio is 1, giving a critically damped response.",
+  "question_hi": "प्रणाली C(s)/R(s) = 16/(s^2+8s+16) के लिए समय अनुक्रिया की प्रकृति होगी",
+  "options_hi": [
+   "अतिअवमंदित",
+   "अल्पअवमंदित",
+   "क्रांतिक रूप से अवमंदित",
+   "स्थिरता अवमंदित"
+  ],
+  "solution_hi": "हर (s+4)^2 है, अतः अवमंदन अनुपात 1 है और अनुक्रिया क्रांतिक रूप से अवमंदित है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q54, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Control Systems",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The stability of a system",
+  "options": [
+   "decreases as the type of the system increases",
+   "increases as the type of the system increases",
+   "does not change as the type of system increases",
+   "none of the above"
+  ],
+  "answer": 0,
+  "solution": "More poles at the origin (higher type) add phase lag, reducing stability.",
+  "question_hi": "किसी प्रणाली की स्थिरता",
+  "options_hi": [
+   "प्रणाली का प्रकार बढ़ने पर घटती है",
+   "प्रणाली का प्रकार बढ़ने पर बढ़ती है",
+   "प्रणाली का प्रकार बढ़ने पर नहीं बदलती",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "मूल बिंदु पर अधिक ध्रुव (उच्च प्रकार) कला पश्चता बढ़ाते हैं, जिससे स्थिरता घटती है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q55, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Control Systems",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The Routh-Hurwitz criterion gives",
+  "options": [
+   "relative stability",
+   "absolute stability",
+   "gain margin",
+   "phase margin"
+  ],
+  "answer": 1,
+  "solution": "Routh-Hurwitz tells whether all roots lie in the left half-plane, i.e. absolute stability.",
+  "question_hi": "राउथ-हर्विट्ज़ मानदंड देता है",
+  "options_hi": [
+   "सापेक्ष स्थिरता",
+   "निरपेक्ष स्थिरता",
+   "गेन मार्जिन",
+   "फेज़ मार्जिन"
+  ],
+  "solution_hi": "राउथ-हर्विट्ज़ बताता है कि सभी मूल बाएँ अर्ध-तल में हैं या नहीं, अर्थात निरपेक्ष स्थिरता।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q56, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Power System Protection",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A three-phase transformer having a line voltage ratio of 400V/33,000V is connected in star-delta. The CTs on the 400V side have a current ratio of 1000/5. What must be the ratio of CTs on the 33,000V side?",
+  "options": [
+   "7/5",
+   "6/7",
+   "3/5",
+   "9/7"
+  ],
+  "answer": 0,
+  "solution": "HV line current for 1000 A on LV side is 1000x400/33000 = 12.12 A; allowing for the star-delta CT connection (divide by sqrt(3)) gives about 7 A, so the CT ratio is 7/5.",
+  "question_hi": "400V/33,000V लाइन वोल्टेज अनुपात वाला त्रि-कला ट्रांसफॉर्मर स्टार-डेल्टा में जुड़ा है। 400V पक्ष पर CT का धारा अनुपात 1000/5 है। 33,000V पक्ष पर CT का अनुपात क्या होना चाहिए?",
+  "options_hi": [
+   "7/5",
+   "6/7",
+   "3/5",
+   "9/7"
+  ],
+  "solution_hi": "LV पक्ष पर 1000 A के लिए HV लाइन धारा 1000x400/33000 = 12.12 A है; स्टार-डेल्टा CT संयोजन के लिए sqrt(3) से भाग देने पर लगभग 7 A मिलता है, अतः CT अनुपात 7/5 है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q57, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Electrical Machines",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If Xa is the armature reactance of a synchronous machine and Xl is the leakage reactance of the same machine, then the synchronous reactance Xs is",
+  "options": [
+   "Xs = (1/2)Xa",
+   "Xs = Xa + Xl",
+   "Xs = (1/2)(Xa - Xl)",
+   "Xs < Xa"
+  ],
+  "answer": 1,
+  "solution": "Synchronous reactance is the sum of armature reaction reactance and leakage reactance: Xs = Xa + Xl.",
+  "question_hi": "यदि Xa तुल्यकालिक मशीन का आर्मेचर प्रतिघात है और Xl उसी मशीन का क्षरण प्रतिघात है, तो तुल्यकालिक प्रतिघात Xs है",
+  "options_hi": [
+   "Xs = (1/2)Xa",
+   "Xs = Xa + Xl",
+   "Xs = (1/2)(Xa - Xl)",
+   "Xs < Xa"
+  ],
+  "solution_hi": "तुल्यकालिक प्रतिघात आर्मेचर प्रतिक्रिया प्रतिघात और क्षरण प्रतिघात का योग है: Xs = Xa + Xl।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q58, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Power Systems",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A long line with no load",
+  "options": [
+   "generates capacitive reactive power",
+   "generates inductive reactive power",
+   "does not generate any power",
+   "generates both active and reactive power"
+  ],
+  "answer": 0,
+  "solution": "Line charging capacitance generates capacitive reactive power at no load (Ferranti effect).",
+  "question_hi": "बिना भार वाली लंबी लाइन",
+  "options_hi": [
+   "धारितीय प्रतिक्रियाशील शक्ति उत्पन्न करती है",
+   "प्रेरकीय प्रतिक्रियाशील शक्ति उत्पन्न करती है",
+   "कोई शक्ति उत्पन्न नहीं करती",
+   "सक्रिय और प्रतिक्रियाशील दोनों शक्ति उत्पन्न करती है"
+  ],
+  "solution_hi": "लाइन चार्जिंग धारिता बिना भार पर धारितीय प्रतिक्रियाशील शक्ति उत्पन्न करती है (फेरांटी प्रभाव)।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q59, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Power Systems",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Four identical alternators each rated for 20 MVA, 11 kV having a subtransient reactance of 16% are working in parallel. The short-circuit level at the bus-bars is",
+  "options": [
+   "500 MVA",
+   "400 MVA",
+   "125 MVA",
+   "80 MVA"
+  ],
+  "answer": 0,
+  "solution": "Each machine contributes 20/0.16 = 125 MVA; four in parallel give 4x125 = 500 MVA.",
+  "question_hi": "प्रत्येक 20 MVA, 11 kV रेटिंग और 16% उपक्षणिक प्रतिघात वाले चार समान अल्टरनेटर समानांतर में कार्यरत हैं। बस-बार पर लघु-परिपथ स्तर है",
+  "options_hi": [
+   "500 MVA",
+   "400 MVA",
+   "125 MVA",
+   "80 MVA"
+  ],
+  "solution_hi": "प्रत्येक मशीन 20/0.16 = 125 MVA देती है; समानांतर में चार मशीनें 4x125 = 500 MVA देती हैं।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q60, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Power System Protection",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the typical value of bias setting of percentage differential relay for generator?",
+  "options": [
+   "20%",
+   "30%",
+   "40%",
+   "10%"
+  ],
+  "answer": 3,
+  "solution": "Generator percentage differential relays typically use a bias setting of about 10%.",
+  "question_hi": "जनित्र के लिए प्रतिशत विभेदी रिले की बायस सेटिंग का सामान्य मान क्या है?",
+  "options_hi": [
+   "20%",
+   "30%",
+   "40%",
+   "10%"
+  ],
+  "solution_hi": "जनित्र प्रतिशत विभेदी रिले में सामान्यतः लगभग 10% बायस सेटिंग उपयोग होती है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q63, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Power Electronics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A chopper is used to convert",
+  "options": [
+   "Constant D.C. to A.C. then into variable D.C. voltage",
+   "Convert fixed frequency A.C. to variable frequency A.C. voltage",
+   "A.C. to D.C. voltage",
+   "Constant D.C. to variable D.C. voltage"
+  ],
+  "answer": 3,
+  "solution": "A chopper is a DC-to-DC converter giving variable DC output from constant DC input.",
+  "question_hi": "चॉपर का उपयोग परिवर्तित करने के लिए होता है",
+  "options_hi": [
+   "स्थिर D.C. को A.C. में फिर परिवर्ती D.C. वोल्टेज में",
+   "स्थिर आवृत्ति A.C. को परिवर्ती आवृत्ति A.C. वोल्टेज में",
+   "A.C. को D.C. वोल्टेज में",
+   "स्थिर D.C. को परिवर्ती D.C. वोल्टेज में"
+  ],
+  "solution_hi": "चॉपर एक DC-से-DC परिवर्तक है जो स्थिर DC निवेश से परिवर्ती DC निर्गम देता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q64, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Power Electronics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In thyristor, the effect of di/dt can be reduced by using",
+  "options": [
+   "Snubber circuit",
+   "Series inductor",
+   "Varistor",
+   "Parallel inductor"
+  ],
+  "answer": 1,
+  "solution": "A series inductor limits the rate of rise of anode current, reducing di/dt stress.",
+  "question_hi": "थायरिस्टर में di/dt का प्रभाव कम किया जा सकता है",
+  "options_hi": [
+   "स्नबर परिपथ द्वारा",
+   "श्रेणी प्रेरक द्वारा",
+   "वैरिस्टर द्वारा",
+   "समांतर प्रेरक द्वारा"
+  ],
+  "solution_hi": "श्रेणी प्रेरक एनोड धारा के बढ़ने की दर सीमित करता है, जिससे di/dt तनाव घटता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q65, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Power Electronics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one is correct for the operation of single phase full converter (full wave)?",
+  "options": [
+   "Operate in I quadrant and IV quadrant",
+   "Operate in II quadrant and IV quadrant",
+   "Operate in III quadrant and I quadrant",
+   "Operate in III quadrant and IV quadrant"
+  ],
+  "answer": 0,
+  "solution": "Load current remains positive while average output voltage can reverse, so operation is in quadrants I and IV.",
+  "question_hi": "एकल कला पूर्ण परिवर्तक (पूर्ण तरंग) के संचालन के लिए कौन-सा सही है?",
+  "options_hi": [
+   "I चतुर्थांश और IV चतुर्थांश में संचालन",
+   "II चतुर्थांश और IV चतुर्थांश में संचालन",
+   "III चतुर्थांश और I चतुर्थांश में संचालन",
+   "III चतुर्थांश और IV चतुर्थांश में संचालन"
+  ],
+  "solution_hi": "भार धारा धनात्मक रहती है जबकि औसत निर्गम वोल्टेज उलट सकता है, अतः संचालन I और IV चतुर्थांश में होता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q66, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Signals and Systems",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The inverse Laplace Transform of the function F(s) = (3s+15)/((s+1)^2+3^2) is given by",
+  "options": [
+   "e^(-3t) cos 3t + 4e^(-3t) sin 3t",
+   "3e^(-t) cos 3t + 4e^(-t) sin 3t",
+   "e^(-t) cos t + 4e^(-t) sin t",
+   "e^(-3t) cos t + 4e^(-3t) sin t"
+  ],
+  "answer": 1,
+  "solution": "Write numerator as 3(s+1)+12; inverse transform is 3e^(-t)cos3t + 4e^(-t)sin3t.",
+  "question_hi": "फलन F(s) = (3s+15)/((s+1)^2+3^2) का व्युत्क्रम लाप्लास रूपांतरण है",
+  "options_hi": [
+   "e^(-3t) cos 3t + 4e^(-3t) sin 3t",
+   "3e^(-t) cos 3t + 4e^(-t) sin 3t",
+   "e^(-t) cos t + 4e^(-t) sin t",
+   "e^(-3t) cos t + 4e^(-3t) sin t"
+  ],
+  "solution_hi": "अंश को 3(s+1)+12 लिखें; व्युत्क्रम रूपांतरण 3e^(-t)cos3t + 4e^(-t)sin3t है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q67, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Network Theory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An expression for time dependent voltage across a 20 microF capacitor is Vc = 10.75 - 1.5 e^(-1000t) Volt. What will be the respective current through the capacitor?",
+  "options": [
+   "0.33 e^(-1000t) Amp",
+   "3.30 e^(-1000t) Amp",
+   "0.30 e^(-1000t) Amp",
+   "0.03 e^(-1000t) Amp"
+  ],
+  "answer": 3,
+  "solution": "i = C dVc/dt = 20x10^-6 x 1500 e^(-1000t) = 0.03 e^(-1000t) A.",
+  "question_hi": "20 microF संधारित्र पर समय-निर्भर वोल्टेज Vc = 10.75 - 1.5 e^(-1000t) Volt है। संधारित्र से धारा क्या होगी?",
+  "options_hi": [
+   "0.33 e^(-1000t) Amp",
+   "3.30 e^(-1000t) Amp",
+   "0.30 e^(-1000t) Amp",
+   "0.03 e^(-1000t) Amp"
+  ],
+  "solution_hi": "i = C dVc/dt = 20x10^-6 x 1500 e^(-1000t) = 0.03 e^(-1000t) A।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q68, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Network Theory",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "One decibel is equal to",
+  "options": [
+   "10.15 N",
+   "0.115 N",
+   "11.15 N",
+   "1.15 N"
+  ],
+  "answer": 1,
+  "solution": "1 neper = 8.686 dB, so 1 dB = 0.115 neper.",
+  "question_hi": "एक डेसिबल बराबर है",
+  "options_hi": [
+   "10.15 N",
+   "0.115 N",
+   "11.15 N",
+   "1.15 N"
+  ],
+  "solution_hi": "1 नेपर = 8.686 dB, अतः 1 dB = 0.115 नेपर।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q69, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Signals and Systems",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Fourier Transform of sgn(t) function is given by",
+  "options": [
+   "2/(j-omega)",
+   "1/(j-omega)",
+   "1/(2j-omega)",
+   "2j-omega"
+  ],
+  "answer": 0,
+  "solution": "The Fourier transform of the signum function is 2/(j-omega).",
+  "question_hi": "sgn(t) फलन का फूरियर रूपांतरण है",
+  "options_hi": [
+   "2/(j-omega)",
+   "1/(j-omega)",
+   "1/(2j-omega)",
+   "2j-omega"
+  ],
+  "solution_hi": "सिग्नम फलन का फूरियर रूपांतरण 2/(j-omega) है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q70, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Signals and Systems",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A triangular waveform f(t) rises linearly from 0 at t=0 to 1 at t=1, falls linearly to 0 at t=2 and remains zero thereafter. It can be mathematically described as",
+  "options": [
+   "f(t) = t u(t) - 2(t-1) u(t-1) + (t-2) u(t-2)",
+   "f(t) = t.u(t) - (t-1).u(t-1) + (t-2).u(t-2)",
+   "f(t) = 2t.u(t) + (t-2).u(t-2)",
+   "f(t) = t.u(t) - (t-1).u(t-1)"
+  ],
+  "answer": 0,
+  "solution": "Slope changes by -2 at t=1 and by +1 at t=2, giving t u(t)-2(t-1)u(t-1)+(t-2)u(t-2).",
+  "question_hi": "त्रिकोणीय तरंगरूप f(t) t=0 पर 0 से रैखिक रूप से बढ़कर t=1 पर 1, फिर घटकर t=2 पर 0 होता है और बाद में शून्य रहता है। इसका गणितीय वर्णन है",
+  "options_hi": [
+   "f(t) = t u(t) - 2(t-1) u(t-1) + (t-2) u(t-2)",
+   "f(t) = t.u(t) - (t-1).u(t-1) + (t-2).u(t-2)",
+   "f(t) = 2t.u(t) + (t-2).u(t-2)",
+   "f(t) = t.u(t) - (t-1).u(t-1)"
+  ],
+  "solution_hi": "ढाल t=1 पर -2 और t=2 पर +1 बदलती है, अतः t u(t)-2(t-1)u(t-1)+(t-2)u(t-2)।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q71, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Microprocessors",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The function of the program counter in microprocessor is",
+  "options": [
+   "To locate data in memory",
+   "To point to the memory address from which the next byte is to be fetched",
+   "To transfer instruction",
+   "To perform arithmetic operations"
+  ],
+  "answer": 1,
+  "solution": "The program counter holds the address of the next instruction byte to be fetched.",
+  "question_hi": "माइक्रोप्रोसेसर में प्रोग्राम काउंटर का कार्य है",
+  "options_hi": [
+   "मेमोरी में डेटा खोजना",
+   "उस मेमोरी पते की ओर संकेत करना जहाँ से अगला बाइट लाया जाना है",
+   "निर्देश स्थानांतरित करना",
+   "अंकगणितीय संक्रियाएँ करना"
+  ],
+  "solution_hi": "प्रोग्राम काउंटर अगले लाए जाने वाले निर्देश बाइट का पता रखता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q72, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Microprocessors",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The number of address lines required to address 64 K-byte memory is",
+  "options": [
+   "11",
+   "16",
+   "31",
+   "10"
+  ],
+  "answer": 1,
+  "solution": "64K = 2^16 locations, so 16 address lines are required.",
+  "question_hi": "64 K-byte मेमोरी को संबोधित करने के लिए आवश्यक पता लाइनों की संख्या है",
+  "options_hi": [
+   "11",
+   "16",
+   "31",
+   "10"
+  ],
+  "solution_hi": "64K = 2^16 स्थान हैं, अतः 16 पता लाइनें आवश्यक हैं।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q73, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Microprocessors",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "EI is a",
+  "options": [
+   "Control signal",
+   "One byte instruction",
+   "Register",
+   "Memory unit"
+  ],
+  "answer": 1,
+  "solution": "EI (Enable Interrupt) is a one-byte instruction in 8085.",
+  "question_hi": "EI है",
+  "options_hi": [
+   "नियंत्रण संकेत",
+   "एक बाइट निर्देश",
+   "रजिस्टर",
+   "मेमोरी इकाई"
+  ],
+  "solution_hi": "EI (Enable Interrupt) 8085 में एक बाइट निर्देश है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q74, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Microprocessors",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The factor which decides a microprocessor as an 8 bit or 16 bit processor is the number of",
+  "options": [
+   "Registers",
+   "Data lines",
+   "Address bus",
+   "Peripheral device"
+  ],
+  "answer": 1,
+  "solution": "Processor word size is decided by the width of its data bus (number of data lines).",
+  "question_hi": "माइक्रोप्रोसेसर को 8 bit या 16 bit प्रोसेसर निर्धारित करने वाला कारक है",
+  "options_hi": [
+   "रजिस्टरों की संख्या",
+   "डेटा लाइनों की संख्या",
+   "पता बस",
+   "परिधीय उपकरण"
+  ],
+  "solution_hi": "प्रोसेसर शब्द आकार उसकी डेटा बस की चौड़ाई (डेटा लाइनों की संख्या) से निर्धारित होता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q75, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Microprocessors",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the addressing mode of the instruction IN 08?",
+  "options": [
+   "Indirect",
+   "Immediate",
+   "Direct",
+   "Register"
+  ],
+  "answer": 2,
+  "solution": "IN port-address uses direct addressing for the port.",
+  "question_hi": "निर्देश IN 08 की संबोधन विधि क्या है?",
+  "options_hi": [
+   "अप्रत्यक्ष",
+   "तात्कालिक",
+   "प्रत्यक्ष",
+   "रजिस्टर"
+  ],
+  "solution_hi": "IN पोर्ट-पता पोर्ट के लिए प्रत्यक्ष संबोधन का उपयोग करता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q78, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Network Theory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The average power delivered to the circuit consisting of an impedance Z = 5 + j8 when the current flowing through the circuit I = 5 angle 30 degrees (amplitude phasor) is",
+  "options": [
+   "60 W",
+   "60.5 W",
+   "6.05 W",
+   "62.5 W"
+  ],
+  "answer": 3,
+  "solution": "P = (1/2)|I|^2 R = 0.5x25x5 = 62.5 W.",
+  "question_hi": "प्रतिबाधा Z = 5 + j8 वाले परिपथ को दी गई औसत शक्ति, जब परिपथ में धारा I = 5 angle 30 degrees (आयाम फेज़र) है",
+  "options_hi": [
+   "60 W",
+   "60.5 W",
+   "6.05 W",
+   "62.5 W"
+  ],
+  "solution_hi": "P = (1/2)|I|^2 R = 0.5x25x5 = 62.5 W।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q79, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Signals and Systems",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The Laplace Transform of a delayed unit ramp function r(t-T) is given by",
+  "options": [
+   "e^(Ts)/s^2",
+   "e^(-Ts)/(2s)",
+   "e^(-Ts)/s^2",
+   "-e^(2Ts)/s"
+  ],
+  "answer": 2,
+  "solution": "Unit ramp transform is 1/s^2; delay T multiplies by e^(-Ts).",
+  "question_hi": "विलंबित इकाई रैंप फलन r(t-T) का लाप्लास रूपांतरण है",
+  "options_hi": [
+   "e^(Ts)/s^2",
+   "e^(-Ts)/(2s)",
+   "e^(-Ts)/s^2",
+   "-e^(2Ts)/s"
+  ],
+  "solution_hi": "इकाई रैंप का रूपांतरण 1/s^2 है; विलंब T से e^(-Ts) का गुणा होता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q80, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Network Theory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The transient in a RLC circuit is oscillatory when",
+  "options": [
+   "R = 2 sqrt(L/C)",
+   "R = 0",
+   "R > 2 sqrt(L/C)",
+   "R < 2 sqrt(L/C)"
+  ],
+  "answer": 3,
+  "solution": "Underdamped (oscillatory) response occurs for R < 2 sqrt(L/C) in a series RLC circuit.",
+  "question_hi": "RLC परिपथ में क्षणिक दोलनी होता है जब",
+  "options_hi": [
+   "R = 2 sqrt(L/C)",
+   "R = 0",
+   "R > 2 sqrt(L/C)",
+   "R < 2 sqrt(L/C)"
+  ],
+  "solution_hi": "श्रेणी RLC परिपथ में R < 2 sqrt(L/C) पर अल्पअवमंदित (दोलनी) अनुक्रिया होती है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q81, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Signals and Systems",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If x(t) is a signal with Nyquist rate omega0, then the Nyquist rate of y(t) = x^2(t) will be",
+  "options": [
+   "omega0/2",
+   "omega0",
+   "2 omega0",
+   "3 omega0"
+  ],
+  "answer": 2,
+  "solution": "Squaring doubles the bandwidth, so the Nyquist rate doubles to 2 omega0.",
+  "question_hi": "यदि x(t) नाइक्विस्ट दर omega0 वाला संकेत है, तो y(t) = x^2(t) की नाइक्विस्ट दर होगी",
+  "options_hi": [
+   "omega0/2",
+   "omega0",
+   "2 omega0",
+   "3 omega0"
+  ],
+  "solution_hi": "वर्ग करने से बैंडविड्थ दोगुनी होती है, अतः नाइक्विस्ट दर 2 omega0 हो जाती है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q82, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Signals and Systems",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The Laplace transform and Region of Convergence (RoC) of the signal g(t) = delta(2t) will be",
+  "options": [
+   "Laplace transform is 1/2 and RoC lies in left half of s-plane",
+   "Laplace transform is 1/2 and RoC lies in right half of s-plane",
+   "Laplace transform is 2 and RoC is the entire s-plane",
+   "Laplace transform is 1/2 and RoC is the entire s-plane"
+  ],
+  "answer": 3,
+  "solution": "delta(2t) = (1/2)delta(t), whose Laplace transform is 1/2 for the entire s-plane.",
+  "question_hi": "संकेत g(t) = delta(2t) का लाप्लास रूपांतरण और अभिसरण क्षेत्र (RoC) होगा",
+  "options_hi": [
+   "लाप्लास रूपांतरण 1/2 है और RoC s-तल के बाएँ अर्ध में है",
+   "लाप्लास रूपांतरण 1/2 है और RoC s-तल के दाएँ अर्ध में है",
+   "लाप्लास रूपांतरण 2 है और RoC संपूर्ण s-तल है",
+   "लाप्लास रूपांतरण 1/2 है और RoC संपूर्ण s-तल है"
+  ],
+  "solution_hi": "delta(2t) = (1/2)delta(t), जिसका लाप्लास रूपांतरण संपूर्ण s-तल के लिए 1/2 है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q83, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Signals and Systems",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The LTI system whose system function is H(s) = 1/(s^2+5s+6), Re{s} > -2. Which of the following is true about the given system?",
+  "options": [
+   "The given system is causal LTI system",
+   "The given system is anticausal LTI system",
+   "The given system is non-causal LTI system",
+   "None"
+  ],
+  "answer": 0,
+  "solution": "Poles are at -2 and -3 and RoC is to the right of the rightmost pole, so the system is causal.",
+  "question_hi": "LTI प्रणाली जिसका प्रणाली फलन H(s) = 1/(s^2+5s+6), Re{s} > -2 है। प्रणाली के बारे में कौन-सा सत्य है?",
+  "options_hi": [
+   "दी गई प्रणाली कारणात्मक LTI प्रणाली है",
+   "दी गई प्रणाली प्रतिकारणात्मक LTI प्रणाली है",
+   "दी गई प्रणाली अकारणात्मक LTI प्रणाली है",
+   "कोई नहीं"
+  ],
+  "solution_hi": "ध्रुव -2 और -3 पर हैं और RoC सबसे दाएँ ध्रुव के दाईं ओर है, अतः प्रणाली कारणात्मक है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q84, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Signals and Systems",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For a finite duration right sided signal, i.e., x[n]=0 for n<0 and n>N1 for some finite N1, the Region of Convergence (RoC) will be",
+  "options": [
+   "Entire z-plane",
+   "A ring in z-plane",
+   "Entire z-plane except z=0",
+   "Entire z-plane except z=infinity"
+  ],
+  "answer": 2,
+  "solution": "A finite-duration right-sided sequence has RoC the entire z-plane except possibly z=0.",
+  "question_hi": "परिमित अवधि दाएँ-पक्षीय संकेत, अर्थात किसी परिमित N1 के लिए n<0 और n>N1 पर x[n]=0, का अभिसरण क्षेत्र (RoC) होगा",
+  "options_hi": [
+   "संपूर्ण z-तल",
+   "z-तल में वलय",
+   "z=0 को छोड़कर संपूर्ण z-तल",
+   "z=infinity को छोड़कर संपूर्ण z-तल"
+  ],
+  "solution_hi": "परिमित-अवधि दाएँ-पक्षीय अनुक्रम का RoC संभवतः z=0 को छोड़कर संपूर्ण z-तल होता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q85, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Signals and Systems",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The unit of amplitude spectral density (X(omega)) is",
+  "options": [
+   "rad/sec",
+   "volt/sec",
+   "volt/rad",
+   "volt/rad/sec"
+  ],
+  "answer": 3,
+  "solution": "X(omega) has unit volt-second, i.e. volt per (rad/sec), written volt/rad/sec.",
+  "question_hi": "आयाम वर्णक्रमीय घनत्व (X(omega)) की इकाई है",
+  "options_hi": [
+   "rad/sec",
+   "volt/sec",
+   "volt/rad",
+   "volt/rad/sec"
+  ],
+  "solution_hi": "X(omega) की इकाई volt-second है, अर्थात volt प्रति (rad/sec), जिसे volt/rad/sec लिखा जाता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q86, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Electromagnetic Theory",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Solid angle subtended by a closed surface at an external point is",
+  "options": [
+   "Zero",
+   "Infinity",
+   "4pi",
+   "2pi"
+  ],
+  "answer": 0,
+  "solution": "A closed surface subtends zero net solid angle at an external point.",
+  "question_hi": "बाहरी बिंदु पर बंद पृष्ठ द्वारा अंतरित घन कोण है",
+  "options_hi": [
+   "शून्य",
+   "अनंत",
+   "4pi",
+   "2pi"
+  ],
+  "solution_hi": "बंद पृष्ठ बाहरी बिंदु पर शून्य नेट घन कोण अंतरित करता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q87, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Electromagnetic Theory",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The variation of electric field E for point charge is proportional to",
+  "options": [
+   "1/r^2",
+   "1/r^3",
+   "1/r",
+   "ln(r2/r1)"
+  ],
+  "answer": 0,
+  "solution": "Point-charge field follows inverse-square law, proportional to 1/r^2.",
+  "question_hi": "बिंदु आवेश के लिए विद्युत क्षेत्र E का परिवर्तन समानुपाती है",
+  "options_hi": [
+   "1/r^2",
+   "1/r^3",
+   "1/r",
+   "ln(r2/r1)"
+  ],
+  "solution_hi": "बिंदु-आवेश क्षेत्र व्युत्क्रम-वर्ग नियम का पालन करता है, 1/r^2 के समानुपाती।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q89, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Electromagnetic Theory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a non-homogeneous region Poisson's equation is",
+  "options": [
+   "nabla . (epsilon nabla V) = -rho_v",
+   "nabla^2 V = -rho_v/epsilon",
+   "nabla^2 V = 0",
+   "All of these"
+  ],
+  "answer": 0,
+  "solution": "With spatially varying epsilon, Poisson's equation is nabla.(epsilon nabla V) = -rho_v.",
+  "question_hi": "असमांगी क्षेत्र में प्वासों समीकरण है",
+  "options_hi": [
+   "nabla . (epsilon nabla V) = -rho_v",
+   "nabla^2 V = -rho_v/epsilon",
+   "nabla^2 V = 0",
+   "ये सभी"
+  ],
+  "solution_hi": "स्थानिक रूप से बदलते epsilon के साथ प्वासों समीकरण nabla.(epsilon nabla V) = -rho_v है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q90, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Electromagnetic Theory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Determine the force per unit length on two long straight parallel conductors if each carries a current of 15 A in the same direction and the distance of separation is 0.5 m.",
+  "options": [
+   "225 x 10^-7 N/m",
+   "450 x 10^-7 N/m",
+   "900 x 10^-7 N/m",
+   "1800 x 10^-7 N/m"
+  ],
+  "answer": 2,
+  "solution": "F/L = mu0 I1 I2/(2pi d) = 2x10^-7 x225/0.5 = 900x10^-7 N/m.",
+  "question_hi": "दो लंबे सीधे समांतर चालकों पर प्रति इकाई लंबाई बल ज्ञात करें यदि प्रत्येक में समान दिशा में 15 A धारा है और पृथक्करण दूरी 0.5 m है।",
+  "options_hi": [
+   "225 x 10^-7 N/m",
+   "450 x 10^-7 N/m",
+   "900 x 10^-7 N/m",
+   "1800 x 10^-7 N/m"
+  ],
+  "solution_hi": "F/L = mu0 I1 I2/(2pi d) = 2x10^-7 x225/0.5 = 900x10^-7 N/m।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q91, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Electrical Machines",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In V/f operation of induction motor control, the constant maximum torque is provided when",
+  "options": [
+   "V/f ratio is not constant",
+   "V/f ratio is constant",
+   "Voltage is increased and frequency is decreased",
+   "Frequency is increased and voltage is decreased"
+  ],
+  "answer": 1,
+  "solution": "Constant V/f keeps flux and hence maximum torque approximately constant.",
+  "question_hi": "प्रेरण मोटर नियंत्रण के V/f संचालन में स्थिर अधिकतम बलाघूर्ण मिलता है जब",
+  "options_hi": [
+   "V/f अनुपात स्थिर नहीं है",
+   "V/f अनुपात स्थिर है",
+   "वोल्टेज बढ़ाया और आवृत्ति घटाई जाती है",
+   "आवृत्ति बढ़ाई और वोल्टेज घटाया जाता है"
+  ],
+  "solution_hi": "स्थिर V/f फ्लक्स और अतः अधिकतम बलाघूर्ण लगभग स्थिर रखता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q92, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Electrical Machines",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 4-point starter is required for starting and control of a",
+  "options": [
+   "dc shunt motor with armature resistance control",
+   "dc shunt motor with field weakening control",
+   "dc series motor",
+   "single phase induction motor"
+  ],
+  "answer": 1,
+  "solution": "A four-point starter allows field weakening (speed control above base speed) of a DC shunt motor.",
+  "question_hi": "4-बिंदु स्टार्टर किसके प्रवर्तन और नियंत्रण के लिए आवश्यक है?",
+  "options_hi": [
+   "आर्मेचर प्रतिरोध नियंत्रण वाली dc शंट मोटर",
+   "क्षेत्र दुर्बलीकरण नियंत्रण वाली dc शंट मोटर",
+   "dc श्रेणी मोटर",
+   "एकल कला प्रेरण मोटर"
+  ],
+  "solution_hi": "चार-बिंदु स्टार्टर DC शंट मोटर का क्षेत्र दुर्बलीकरण (आधार गति से ऊपर गति नियंत्रण) संभव करता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q93, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Electrical Machines",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In synchronous machines with salient poles, the hunting is reduced by",
+  "options": [
+   "Mechanical losses in the rotor",
+   "Compensating winding in stator",
+   "Damper winding in salient poles",
+   "Damper winding in stator"
+  ],
+  "answer": 2,
+  "solution": "Damper (amortisseur) windings in the salient pole faces damp hunting oscillations.",
+  "question_hi": "उभरे ध्रुवों वाली तुल्यकालिक मशीनों में हंटिंग कम होती है",
+  "options_hi": [
+   "रोटर में यांत्रिक हानियों से",
+   "स्टेटर में प्रतिपूरक कुंडली से",
+   "उभरे ध्रुवों में अवमंदक कुंडली से",
+   "स्टेटर में अवमंदक कुंडली से"
+  ],
+  "solution_hi": "उभरे ध्रुव पृष्ठों में अवमंदक कुंडलियाँ हंटिंग दोलनों को अवमंदित करती हैं।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q94, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Electrical Machines",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A universal motor can be run from",
+  "options": [
+   "dc supply only",
+   "ac supply only",
+   "either ac or dc",
+   "ac supply through auto-transformer only"
+  ],
+  "answer": 2,
+  "solution": "A universal (series) motor works on both AC and DC supply.",
+  "question_hi": "यूनिवर्सल मोटर चल सकती है",
+  "options_hi": [
+   "केवल dc आपूर्ति से",
+   "केवल ac आपूर्ति से",
+   "ac या dc दोनों से",
+   "केवल ऑटो-ट्रांसफॉर्मर द्वारा ac आपूर्ति से"
+  ],
+  "solution_hi": "यूनिवर्सल (श्रेणी) मोटर AC और DC दोनों आपूर्ति पर कार्य करती है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q95, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Electrical Machines",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the slip of backward rotating field in single phase induction motors, when using double field revolving theory?",
+  "options": [
+   "1-s",
+   "2-s",
+   "s+1",
+   "zero"
+  ],
+  "answer": 1,
+  "solution": "Backward field slip is 2-s where s is forward slip.",
+  "question_hi": "द्वि-क्षेत्र घूर्णन सिद्धांत का उपयोग करते हुए एकल कला प्रेरण मोटरों में पश्च घूर्णी क्षेत्र की स्लिप क्या है?",
+  "options_hi": [
+   "1-s",
+   "2-s",
+   "s+1",
+   "शून्य"
+  ],
+  "solution_hi": "पश्च क्षेत्र स्लिप 2-s है जहाँ s अग्र स्लिप है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q96, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Microprocessors",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "How many times will the loop be executed? LXI B, 0007H; Loop: DCX B; MOV A,B; ORA C; JNZ Loop",
+  "options": [
+   "8",
+   "7",
+   "9",
+   "3"
+  ],
+  "answer": 1,
+  "solution": "BC starts at 7 and decrements to zero, so the loop executes 7 times.",
+  "question_hi": "लूप कितनी बार निष्पादित होगा? LXI B, 0007H; Loop: DCX B; MOV A,B; ORA C; JNZ Loop",
+  "options_hi": [
+   "8",
+   "7",
+   "9",
+   "3"
+  ],
+  "solution_hi": "BC 7 से शुरू होकर शून्य तक घटता है, अतः लूप 7 बार निष्पादित होता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q98, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Microprocessors",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Whenever the POP H instruction is executed",
+  "options": [
+   "Data bytes in the HL pair are stored on the stack",
+   "Two data bytes at the top of the stack are transferred to the HL register pair",
+   "Two data bytes at the top of the stack are transferred to program counter",
+   "Two data bytes from the HL register that were previously stored on the stack are transferred back to the HL register"
+  ],
+  "answer": 1,
+  "solution": "POP H copies the two bytes at the top of the stack into the HL pair and increments SP by 2.",
+  "question_hi": "जब POP H निर्देश निष्पादित होता है",
+  "options_hi": [
+   "HL युग्म के डेटा बाइट स्टैक पर संग्रहित होते हैं",
+   "स्टैक के शीर्ष पर दो डेटा बाइट HL रजिस्टर युग्म में स्थानांतरित होते हैं",
+   "स्टैक के शीर्ष पर दो डेटा बाइट प्रोग्राम काउंटर में स्थानांतरित होते हैं",
+   "HL रजिस्टर के दो डेटा बाइट जो पहले स्टैक पर संग्रहित थे HL रजिस्टर में वापस स्थानांतरित होते हैं"
+  ],
+  "solution_hi": "POP H स्टैक के शीर्ष के दो बाइट HL युग्म में प्रतिलिपित करता है और SP को 2 बढ़ाता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q99, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Microprocessors",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In 8255, BSR mode is used to set or reset the bits in which of the following ports?",
+  "options": [
+   "B",
+   "C",
+   "A",
+   "E"
+  ],
+  "answer": 1,
+  "solution": "Bit Set/Reset (BSR) mode of 8255 operates on Port C bits.",
+  "question_hi": "8255 में BSR विधि किस पोर्ट के बिट सेट या रीसेट करने के लिए उपयोग होती है?",
+  "options_hi": [
+   "B",
+   "C",
+   "A",
+   "E"
+  ],
+  "solution_hi": "8255 की Bit Set/Reset (BSR) विधि Port C बिटों पर कार्य करती है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q100, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Microprocessors",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Assume that the accumulator contains data byte C2H. After executing CPI 98H instruction, the content of the accumulator is",
+  "options": [
+   "00 H",
+   "C2 H",
+   "98 H",
+   "FF H"
+  ],
+  "answer": 1,
+  "solution": "CPI only compares and sets flags; accumulator content remains C2H.",
+  "question_hi": "मान लें संचायक में डेटा बाइट C2H है। CPI 98H निर्देश निष्पादित करने के बाद संचायक की सामग्री है",
+  "options_hi": [
+   "00 H",
+   "C2 H",
+   "98 H",
+   "FF H"
+  ],
+  "solution_hi": "CPI केवल तुलना करके फ्लैग सेट करता है; संचायक सामग्री C2H रहती है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q101, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Power Systems",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "In a large interconnected power system, consider three buses having short-circuit capacities 1500 MVA (1), 1200 MVA (2) and 1000 MVA (3) respectively. The voltages of all the buses are 1.0 pu. If a 3-phase fault takes place on bus 2, the change in bus voltage is described as",
+  "options": [
+   "delta V1 > delta V2 > delta V3",
+   "delta V1 < delta V3 < delta V2",
+   "delta V1 > delta V3 > delta V2",
+   "none of the above"
+  ],
+  "answer": 1,
+  "solution": "Faulted bus 2 changes most; bus 1 is stronger (higher short-circuit capacity) than bus 3, so its voltage change is smaller.",
+  "question_hi": "बड़ी अंतःसंबद्ध शक्ति प्रणाली में तीन बसों की लघु-परिपथ क्षमताएँ क्रमशः 1500 MVA (1), 1200 MVA (2) और 1000 MVA (3) हैं। सभी बसों के वोल्टेज 1.0 pu हैं। यदि बस 2 पर 3-कला दोष होता है, तो बस वोल्टेज में परिवर्तन वर्णित है",
+  "options_hi": [
+   "delta V1 > delta V2 > delta V3",
+   "delta V1 < delta V3 < delta V2",
+   "delta V1 > delta V3 > delta V2",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "दोषयुक्त बस 2 सबसे अधिक बदलती है; बस 1 बस 3 से प्रबल (अधिक लघु-परिपथ क्षमता) है, अतः उसका वोल्टेज परिवर्तन छोटा है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q102, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Power Systems",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "An air-blast circuit breaker designed to interrupt a transformer magnetizing current of 15A (rms) chops the current at an instantaneous value of 12A. The value of L and C in the circuit are 8H and 0.009 microF. Find the voltage that appears across the circuit breaker. Assume that the inductive energy is transformed to capacitance.",
+  "options": [
+   "358 kV",
+   "355 kV",
+   "356 kV",
+   "352 kV"
+  ],
+  "answer": 0,
+  "solution": "V = I sqrt(L/C) = 12 x sqrt(8/(0.009x10^-6)) = about 358 kV.",
+  "question_hi": "15A (rms) ट्रांसफॉर्मर चुंबकन धारा को बाधित करने के लिए अभिकल्पित वायु-झोंका परिपथ वियोजक धारा को 12A तात्क्षणिक मान पर काटता है। परिपथ में L और C के मान 8H और 0.009 microF हैं। परिपथ वियोजक पर प्रकट वोल्टेज ज्ञात करें। मान लें प्रेरकीय ऊर्जा धारिता में रूपांतरित होती है।",
+  "options_hi": [
+   "358 kV",
+   "355 kV",
+   "356 kV",
+   "352 kV"
+  ],
+  "solution_hi": "V = I sqrt(L/C) = 12 x sqrt(8/(0.009x10^-6)) = लगभग 358 kV।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q103, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Power System Protection",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The number of pilot wires required for protecting 3-phase transmission lines using Translay system of protection is",
+  "options": [
+   "6",
+   "4",
+   "3",
+   "2"
+  ],
+  "answer": 3,
+  "solution": "The Translay pilot-wire scheme needs two pilot wires.",
+  "question_hi": "ट्रांसले सुरक्षा प्रणाली का उपयोग करके 3-कला संचरण लाइनों की सुरक्षा के लिए आवश्यक पायलट तारों की संख्या है",
+  "options_hi": [
+   "6",
+   "4",
+   "3",
+   "2"
+  ],
+  "solution_hi": "ट्रांसले पायलट-तार योजना में दो पायलट तार चाहिए।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q104, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Power Systems",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For a single line to ground fault the zero sequence current is given by j 3.0 pu. The current carried by neutral during the fault is",
+  "options": [
+   "j 1.0 pu",
+   "j 3.0 pu",
+   "j 9.0 pu",
+   "j 6.0 pu"
+  ],
+  "answer": 2,
+  "solution": "Neutral current is 3 times zero-sequence current: 3 x j3.0 = j9.0 pu.",
+  "question_hi": "एकल लाइन-भू दोष के लिए शून्य अनुक्रम धारा j 3.0 pu दी गई है। दोष के दौरान न्यूट्रल द्वारा वहन धारा है",
+  "options_hi": [
+   "j 1.0 pu",
+   "j 3.0 pu",
+   "j 9.0 pu",
+   "j 6.0 pu"
+  ],
+  "solution_hi": "न्यूट्रल धारा शून्य-अनुक्रम धारा की 3 गुनी है: 3 x j3.0 = j9.0 pu।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q105, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Power Systems",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A transformer rated for 500 kVA, 11 kV/0.4 kV has an impedance of 10% and is connected to an infinite bus. The fault level of transformer is",
+  "options": [
+   "500 kVA",
+   "5000 kVA",
+   "500 sqrt(3) kVA",
+   "none of the above"
+  ],
+  "answer": 1,
+  "solution": "Fault level = rated kVA / per-unit impedance = 500/0.10 = 5000 kVA.",
+  "question_hi": "500 kVA, 11 kV/0.4 kV रेटिंग वाले ट्रांसफॉर्मर की प्रतिबाधा 10% है और वह अनंत बस से जुड़ा है। ट्रांसफॉर्मर का दोष स्तर है",
+  "options_hi": [
+   "500 kVA",
+   "5000 kVA",
+   "500 sqrt(3) kVA",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "दोष स्तर = रेटेड kVA / प्रति-इकाई प्रतिबाधा = 500/0.10 = 5000 kVA।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q106, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Electronic Devices",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following diode has a negative resistance characteristic?",
+  "options": [
+   "Schottky diode",
+   "Tunnel diode",
+   "Laser diode",
+   "Hot-carrier diode"
+  ],
+  "answer": 1,
+  "solution": "The tunnel diode exhibits a negative-resistance region in its V-I characteristic.",
+  "question_hi": "निम्नलिखित में से किस डायोड में ऋणात्मक प्रतिरोध अभिलक्षण है?",
+  "options_hi": [
+   "शॉटकी डायोड",
+   "टनल डायोड",
+   "लेसर डायोड",
+   "हॉट-कैरियर डायोड"
+  ],
+  "solution_hi": "टनल डायोड अपने V-I अभिलक्षण में ऋणात्मक-प्रतिरोध क्षेत्र दर्शाता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q108, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Analog Electronics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The OP-AMP comprises of",
+  "options": [
+   "Direct coupled multi-stage amplifier",
+   "RC coupled multi-stage amplifier",
+   "Transformer coupled multi-stage amplifier",
+   "Only single stage differential amplifier"
+  ],
+  "answer": 0,
+  "solution": "An op-amp is a direct-coupled multistage amplifier, allowing DC amplification.",
+  "question_hi": "OP-AMP में होता है",
+  "options_hi": [
+   "प्रत्यक्ष युग्मित बहु-चरण प्रवर्धक",
+   "RC युग्मित बहु-चरण प्रवर्धक",
+   "ट्रांसफॉर्मर युग्मित बहु-चरण प्रवर्धक",
+   "केवल एकल चरण विभेदी प्रवर्धक"
+  ],
+  "solution_hi": "ऑप-एम्प प्रत्यक्ष-युग्मित बहुचरण प्रवर्धक है, जिससे DC प्रवर्धन संभव है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q109, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Digital Electronics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "To implement a MOD 17 down counter minimum ______ number of flip-flops will be required.",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 2,
+  "solution": "2^4=16 is insufficient for 17 states; 2^5=32, so 5 flip-flops are needed.",
+  "question_hi": "MOD 17 डाउन काउंटर बनाने के लिए न्यूनतम ______ फ्लिप-फ्लॉप आवश्यक होंगे।",
+  "options_hi": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "solution_hi": "2^4=16, 17 अवस्थाओं के लिए अपर्याप्त है; 2^5=32, अतः 5 फ्लिप-फ्लॉप चाहिए।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q110, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Analog Electronics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An op-amp differential amplifier has V1=2V applied through 10 kilo-ohm to the inverting input with 10 kilo-ohm feedback, and V2=-2V applied through 10 kilo-ohm to the non-inverting input with 10 kilo-ohm to ground. The output will be",
+  "options": [
+   "4V",
+   "8V",
+   "-4V",
+   "-8V"
+  ],
+  "answer": 2,
+  "solution": "V+ = -1V; output = (1+10/10)(-1) - (10/10)(2) = -4V.",
+  "question_hi": "ऑप-एम्प विभेदी प्रवर्धक में V1=2V, 10 kilo-ohm द्वारा प्रतिलोमी निवेश पर 10 kilo-ohm फीडबैक सहित, और V2=-2V, 10 kilo-ohm द्वारा अप्रतिलोमी निवेश पर भूमि से 10 kilo-ohm सहित लगाया गया है। निर्गम होगा",
+  "options_hi": [
+   "4V",
+   "8V",
+   "-4V",
+   "-8V"
+  ],
+  "solution_hi": "V+ = -1V; निर्गम = (1+10/10)(-1) - (10/10)(2) = -4V।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q111, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Engineering Materials",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A superconductor is a perfect diamagnetic with the magnetic susceptibility equal to",
+  "options": [
+   "-1",
+   "0",
+   "1",
+   "2"
+  ],
+  "answer": 0,
+  "solution": "Perfect diamagnetism (Meissner effect) corresponds to susceptibility chi = -1.",
+  "question_hi": "अतिचालक पूर्ण प्रतिचुंबकीय होता है जिसकी चुंबकीय प्रवृत्ति बराबर है",
+  "options_hi": [
+   "-1",
+   "0",
+   "1",
+   "2"
+  ],
+  "solution_hi": "पूर्ण प्रतिचुंबकत्व (माइस्नर प्रभाव) प्रवृत्ति chi = -1 के संगत है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q112, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Engineering Materials",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The materials having energy gap below 2-3 eV are called",
+  "options": [
+   "Insulators",
+   "Conductors",
+   "Semiconductors",
+   "Superconductors"
+  ],
+  "answer": 2,
+  "solution": "Materials with a small band gap below about 2-3 eV are semiconductors.",
+  "question_hi": "2-3 eV से कम ऊर्जा अंतराल वाली सामग्रियाँ कहलाती हैं",
+  "options_hi": [
+   "विद्युतरोधी",
+   "चालक",
+   "अर्धचालक",
+   "अतिचालक"
+  ],
+  "solution_hi": "लगभग 2-3 eV से कम छोटे बैंड अंतराल वाली सामग्रियाँ अर्धचालक हैं।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q114, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Engineering Materials",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The limits of super conductivity are defined by",
+  "options": [
+   "The critical temperature",
+   "Critical magnetic field",
+   "Critical current density",
+   "All of these"
+  ],
+  "answer": 3,
+  "solution": "Superconductivity is bounded by critical temperature, critical field and critical current density.",
+  "question_hi": "अतिचालकता की सीमाएँ परिभाषित होती हैं",
+  "options_hi": [
+   "क्रांतिक तापमान से",
+   "क्रांतिक चुंबकीय क्षेत्र से",
+   "क्रांतिक धारा घनत्व से",
+   "ये सभी"
+  ],
+  "solution_hi": "अतिचालकता क्रांतिक तापमान, क्रांतिक क्षेत्र और क्रांतिक धारा घनत्व से सीमित होती है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q115, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Electronic Devices",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The reverse recovery time of P-N junction diode is",
+  "options": [
+   "Storage time (ts)",
+   "Transition time (tt)",
+   "Sum of (ts + tt)",
+   "None of these"
+  ],
+  "answer": 2,
+  "solution": "Reverse recovery time trr = ts + tt.",
+  "question_hi": "P-N संधि डायोड का पश्च पुनर्प्राप्ति समय है",
+  "options_hi": [
+   "संचय समय (ts)",
+   "संक्रमण समय (tt)",
+   "(ts + tt) का योग",
+   "इनमें से कोई नहीं"
+  ],
+  "solution_hi": "पश्च पुनर्प्राप्ति समय trr = ts + tt है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q116, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Power Electronics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following statements about power MOSFETs is not correct?",
+  "options": [
+   "Power MOSFETs can be put in parallel to handle large current",
+   "Power MOSFETs do not experience any minority carrier storage",
+   "Power MOSFETs are voltage controlled devices",
+   "Power MOSFETs have negative temperature coefficient for resistance"
+  ],
+  "answer": 3,
+  "solution": "Power MOSFET on-resistance has a positive temperature coefficient, so statement D is not correct.",
+  "question_hi": "Power MOSFET के बारे में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+  "options_hi": [
+   "बड़ी धारा संभालने के लिए Power MOSFET समांतर लगाए जा सकते हैं",
+   "Power MOSFET में अल्पसंख्यक वाहक संचय नहीं होता",
+   "Power MOSFET वोल्टेज नियंत्रित उपकरण हैं",
+   "Power MOSFET के प्रतिरोध का ऋणात्मक तापमान गुणांक होता है"
+  ],
+  "solution_hi": "Power MOSFET चालू-प्रतिरोध का धनात्मक तापमान गुणांक होता है, अतः कथन D सही नहीं है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q117, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Electronic Devices",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "BJT operates as a switch, in which of the following region?",
+  "options": [
+   "Breakdown region",
+   "Drift region",
+   "Saturation region",
+   "Emitter region"
+  ],
+  "answer": 2,
+  "solution": "As a closed switch the BJT is driven into saturation (and cutoff for off state).",
+  "question_hi": "BJT स्विच के रूप में किस क्षेत्र में कार्य करता है?",
+  "options_hi": [
+   "भंजन क्षेत्र",
+   "अपवाह क्षेत्र",
+   "संतृप्ति क्षेत्र",
+   "उत्सर्जक क्षेत्र"
+  ],
+  "solution_hi": "बंद स्विच के रूप में BJT संतृप्ति में चलाया जाता है (और बंद अवस्था के लिए कटऑफ)।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q118, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Power Electronics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "After firing a SCR, if the GATE pulse is removed, the anode to cathode conduction current of SCR will",
+  "options": [
+   "Remain same",
+   "Immediately fall to zero",
+   "Rise up",
+   "Rise and then fall to zero"
+  ],
+  "answer": 0,
+  "solution": "Once latched, SCR conduction continues without gate pulse until current falls below holding current.",
+  "question_hi": "SCR को फायर करने के बाद यदि GATE स्पंद हटा दिया जाए, तो SCR की एनोड से कैथोड चालन धारा",
+  "options_hi": [
+   "वही रहेगी",
+   "तुरंत शून्य हो जाएगी",
+   "बढ़ जाएगी",
+   "बढ़कर फिर शून्य हो जाएगी"
+  ],
+  "solution_hi": "एक बार लैच होने पर SCR चालन गेट स्पंद के बिना जारी रहता है जब तक धारा धारण धारा से नीचे न गिर जाए।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q119, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Power Electronics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A circuit that produces only one pulse of load current during one cycle of source voltage is",
+  "options": [
+   "Single phase half wave rectifier",
+   "Single phase full wave rectifier",
+   "Single phase dual converter",
+   "Three phase semi converter"
+  ],
+  "answer": 0,
+  "solution": "A single-phase half-wave rectifier conducts in only one half-cycle, giving one current pulse per cycle.",
+  "question_hi": "वह परिपथ जो स्रोत वोल्टेज के एक चक्र में भार धारा का केवल एक स्पंद उत्पन्न करता है",
+  "options_hi": [
+   "एकल कला अर्ध तरंग दिष्टकारी",
+   "एकल कला पूर्ण तरंग दिष्टकारी",
+   "एकल कला द्वैध परिवर्तक",
+   "त्रि कला अर्ध परिवर्तक"
+  ],
+  "solution_hi": "एकल-कला अर्ध-तरंग दिष्टकारी केवल एक अर्ध-चक्र में चालित होता है, प्रति चक्र एक धारा स्पंद देता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q120, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Power Electronics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In the phase controlled rectifier circuit, beta (Beta) is called as",
+  "options": [
+   "Delay angle",
+   "Firing angle",
+   "Extinction angle",
+   "Conduction angle"
+  ],
+  "answer": 2,
+  "solution": "Beta denotes the extinction angle in phase-controlled rectifiers.",
+  "question_hi": "कला नियंत्रित दिष्टकारी परिपथ में beta (Beta) कहलाता है",
+  "options_hi": [
+   "विलंब कोण",
+   "फायरिंग कोण",
+   "विलोपन कोण",
+   "चालन कोण"
+  ],
+  "solution_hi": "Beta कला-नियंत्रित दिष्टकारियों में विलोपन कोण दर्शाता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q122, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Digital Electronics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Following switching functions have to be implemented using an active high decoder. f1 = sum m(1,2,4,8,10,14); f2 = sum m(2,5,9,11) and f3 = sum m(2,4,5,6,7). What shall be the minimum size of decoder required to implement all expressions?",
+  "options": [
+   "2:4",
+   "3:8",
+   "4:16",
+   "5:32"
+  ],
+  "answer": 2,
+  "solution": "Largest minterm is 14, requiring 4 variables, so a 4:16 decoder is needed.",
+  "question_hi": "निम्नलिखित स्विचिंग फलन सक्रिय उच्च डिकोडर द्वारा बनाए जाने हैं। f1 = sum m(1,2,4,8,10,14); f2 = sum m(2,5,9,11) और f3 = sum m(2,4,5,6,7)। सभी व्यंजकों के लिए न्यूनतम डिकोडर आकार क्या होगा?",
+  "options_hi": [
+   "2:4",
+   "3:8",
+   "4:16",
+   "5:32"
+  ],
+  "solution_hi": "सबसे बड़ा मिनटर्म 14 है, जिसके लिए 4 चर चाहिए, अतः 4:16 डिकोडर आवश्यक है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q123, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Analog Electronics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 5V breakdown (zener) diode is in parallel with R1=2 kilo-ohm, fed from an input voltage varying between 6 to 12V through series resistor R2=5 kilo-ohm. Find the maximum current through R2.",
+  "options": [
+   "3.5 mA",
+   "1 mA",
+   "1.4 mA",
+   "0.2 mA"
+  ],
+  "answer": 2,
+  "solution": "Maximum at 12V input: (12-5)/5 kilo-ohm = 1.4 mA.",
+  "question_hi": "5V भंजन (जेनर) डायोड R1=2 kilo-ohm के समांतर है, जिसे श्रेणी प्रतिरोध R2=5 kilo-ohm द्वारा 6 से 12V तक बदलते निवेश वोल्टेज से आपूर्ति मिलती है। R2 से अधिकतम धारा ज्ञात करें।",
+  "options_hi": [
+   "3.5 mA",
+   "1 mA",
+   "1.4 mA",
+   "0.2 mA"
+  ],
+  "solution_hi": "12V निवेश पर अधिकतम: (12-5)/5 kilo-ohm = 1.4 mA।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q124, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Analog Electronics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In a Class-A amplifier, the current in the output circuits flows for",
+  "options": [
+   "360 degrees",
+   "180 degrees",
+   "90 degrees",
+   "60 degrees to 170 degrees"
+  ],
+  "answer": 0,
+  "solution": "Class-A devices conduct for the full 360 degrees of the cycle.",
+  "question_hi": "Class-A प्रवर्धक में निर्गम परिपथों में धारा बहती है",
+  "options_hi": [
+   "360 degrees",
+   "180 degrees",
+   "90 degrees",
+   "60 degrees to 170 degrees"
+  ],
+  "solution_hi": "Class-A उपकरण चक्र के पूरे 360 degrees तक चालित रहते हैं।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q126, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Control Systems",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The root locus branches for the open-loop transfer function G(s) = K/(s(s+1)(s+3)) of a unity feedback system intersects s-plane imaginary axis at",
+  "options": [
+   "s = +/- j1.732",
+   "s = +/- j0.866",
+   "s = +/- j1.414",
+   "s = +/- j0.707"
+  ],
+  "answer": 0,
+  "solution": "Characteristic s^3+4s^2+3s+K=0; Routh gives K=12 and auxiliary 4s^2+12=0, so s=+/-j1.732.",
+  "question_hi": "इकाई फीडबैक प्रणाली के खुले-लूप स्थानांतरण फलन G(s) = K/(s(s+1)(s+3)) की मूल बिंदुपथ शाखाएँ s-तल काल्पनिक अक्ष को काटती हैं",
+  "options_hi": [
+   "s = +/- j1.732",
+   "s = +/- j0.866",
+   "s = +/- j1.414",
+   "s = +/- j0.707"
+  ],
+  "solution_hi": "अभिलाक्षणिक s^3+4s^2+3s+K=0; राउथ से K=12 और सहायक 4s^2+12=0, अतः s=+/-j1.732।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q127, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Control Systems",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "For the open loop transfer function G(s)H(s) = K/(s(s^2+4s+5)) the number of breakaway point is/are",
+  "options": [
+   "Two",
+   "One",
+   "Three",
+   "Nil"
+  ],
+  "answer": 3,
+  "solution": "dK/ds=0 gives no real breakaway point on the real-axis root locus segments, so none.",
+  "question_hi": "खुले लूप स्थानांतरण फलन G(s)H(s) = K/(s(s^2+4s+5)) के लिए ब्रेकअवे बिंदुओं की संख्या है",
+  "options_hi": [
+   "दो",
+   "एक",
+   "तीन",
+   "कोई नहीं"
+  ],
+  "solution_hi": "dK/ds=0 से वास्तविक-अक्ष मूल बिंदुपथ खंडों पर कोई वास्तविक ब्रेकअवे बिंदु नहीं मिलता, अतः कोई नहीं।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q128, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Control Systems",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The lead compensation network is considered to be",
+  "options": [
+   "High pass filter",
+   "Low pass filter",
+   "Equalizer",
+   "None of the above"
+  ],
+  "answer": 0,
+  "solution": "A lead compensator behaves like a high-pass filter, adding phase lead.",
+  "question_hi": "लीड प्रतिपूरण नेटवर्क माना जाता है",
+  "options_hi": [
+   "उच्च पारक फिल्टर",
+   "निम्न पारक फिल्टर",
+   "समकारी",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "लीड प्रतिपूरक उच्च-पारक फिल्टर जैसा व्यवहार करता है और कला अग्रता जोड़ता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q129, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Control Systems",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In the case of over damped system rise time is considered as the time required to reach the unit step response",
+  "options": [
+   "0 to 100% of final value",
+   "10% to 90% of final value",
+   "0 to 90% of final value",
+   "10% to 100% of final value"
+  ],
+  "answer": 1,
+  "solution": "For overdamped systems rise time is measured from 10% to 90% of final value.",
+  "question_hi": "अतिअवमंदित प्रणाली में उत्थान समय इकाई पद अनुक्रिया के पहुँचने का समय माना जाता है",
+  "options_hi": [
+   "अंतिम मान के 0 से 100% तक",
+   "अंतिम मान के 10% से 90% तक",
+   "अंतिम मान के 0 से 90% तक",
+   "अंतिम मान के 10% से 100% तक"
+  ],
+  "solution_hi": "अतिअवमंदित प्रणालियों में उत्थान समय अंतिम मान के 10% से 90% तक मापा जाता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q130, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Control Systems",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The frequency at which the magnitude of the Bode plot crosses 0 dB axis is termed as",
+  "options": [
+   "natural frequency",
+   "phase crossover frequency",
+   "gain crossover frequency",
+   "corner frequency"
+  ],
+  "answer": 2,
+  "solution": "The 0 dB crossing frequency is the gain crossover frequency.",
+  "question_hi": "वह आवृत्ति जिस पर बोड आलेख का परिमाण 0 dB अक्ष को काटता है, कहलाती है",
+  "options_hi": [
+   "प्राकृतिक आवृत्ति",
+   "कला क्रॉसओवर आवृत्ति",
+   "गेन क्रॉसओवर आवृत्ति",
+   "कोना आवृत्ति"
+  ],
+  "solution_hi": "0 dB काटने वाली आवृत्ति गेन क्रॉसओवर आवृत्ति है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q131, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Measurements and Instrumentation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The term that describes an instrument's degree of freedom from random errors is called",
+  "options": [
+   "Accuracy",
+   "Repeatability",
+   "Reproducibility",
+   "Precision"
+  ],
+  "answer": 3,
+  "solution": "Precision describes freedom from random errors (scatter of readings).",
+  "question_hi": "यंत्र की यादृच्छिक त्रुटियों से मुक्ति की मात्रा बताने वाला पद कहलाता है",
+  "options_hi": [
+   "यथार्थता",
+   "पुनरावृत्तीयता",
+   "पुनरुत्पादनीयता",
+   "परिशुद्धता"
+  ],
+  "solution_hi": "परिशुद्धता यादृच्छिक त्रुटियों से मुक्ति (पाठ्यांकों का प्रकीर्णन) बताती है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q132, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Measurements and Instrumentation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Three separate sources of systematic errors are identified in a measurement system and after reducing the magnitude of these errors as much as possible the magnitudes of the three errors are estimated to be: System loading: +/-1.2%, Environmental changes: 0.8%, Calibration error: 0.5%. What is the value of likely system error?",
+  "options": [
+   "+/-2.5%",
+   "+/-0.5%",
+   "+/-1.53%",
+   "+/-3.6%"
+  ],
+  "answer": 2,
+  "solution": "Likely error is root-sum-square: sqrt(1.2^2+0.8^2+0.5^2) = 1.53%.",
+  "question_hi": "मापन प्रणाली में व्यवस्थित त्रुटियों के तीन अलग स्रोत पहचाने गए हैं और त्रुटियों को यथासंभव घटाने के बाद तीनों त्रुटियों के परिमाण अनुमानित हैं: प्रणाली भारण: +/-1.2%, पर्यावरणीय परिवर्तन: 0.8%, अंशांकन त्रुटि: 0.5%। संभावित प्रणाली त्रुटि का मान क्या है?",
+  "options_hi": [
+   "+/-2.5%",
+   "+/-0.5%",
+   "+/-1.53%",
+   "+/-3.6%"
+  ],
+  "solution_hi": "संभावित त्रुटि वर्गों के योग का वर्गमूल है: sqrt(1.2^2+0.8^2+0.5^2) = 1.53%।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q133, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Measurements and Instrumentation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A null-type bridge with d.c. excitation is commonly known as",
+  "options": [
+   "Wheatstone bridge",
+   "Null-type impedance bridge",
+   "Maxwell bridge",
+   "Deflection type a.c. bridge"
+  ],
+  "answer": 0,
+  "solution": "The DC null bridge is the Wheatstone bridge.",
+  "question_hi": "d.c. उत्तेजना वाला शून्य-प्रकार सेतु सामान्यतः कहलाता है",
+  "options_hi": [
+   "व्हीटस्टोन सेतु",
+   "शून्य-प्रकार प्रतिबाधा सेतु",
+   "मैक्सवेल सेतु",
+   "विक्षेप प्रकार a.c. सेतु"
+  ],
+  "solution_hi": "DC शून्य सेतु व्हीटस्टोन सेतु है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q134, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Measurements and Instrumentation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The Maxwell Bridge is commonly used to measure",
+  "options": [
+   "Unknown resistance",
+   "Unknown inductance",
+   "Unknown capacitance",
+   "Unknown conductance"
+  ],
+  "answer": 1,
+  "solution": "Maxwell bridge measures unknown inductance in terms of known capacitance.",
+  "question_hi": "मैक्सवेल सेतु सामान्यतः मापने के लिए उपयोग होता है",
+  "options_hi": [
+   "अज्ञात प्रतिरोध",
+   "अज्ञात प्रेरकत्व",
+   "अज्ञात धारिता",
+   "अज्ञात चालकत्व"
+  ],
+  "solution_hi": "मैक्सवेल सेतु ज्ञात धारिता के पदों में अज्ञात प्रेरकत्व मापता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q135, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Measurements and Instrumentation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The Lissajous patterns are generated in an oscilloscope to measure",
+  "options": [
+   "Voltage",
+   "Current",
+   "Frequency",
+   "Distance"
+  ],
+  "answer": 2,
+  "solution": "Lissajous figures compare frequencies (and phase) of two signals.",
+  "question_hi": "दोलनदर्शी में लिसाजू प्रतिरूप मापने के लिए उत्पन्न किए जाते हैं",
+  "options_hi": [
+   "वोल्टेज",
+   "धारा",
+   "आवृत्ति",
+   "दूरी"
+  ],
+  "solution_hi": "लिसाजू आकृतियाँ दो संकेतों की आवृत्तियों (और कला) की तुलना करती हैं।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q136, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Electrical Machines",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a transformer, zero voltage regulation is",
+  "options": [
+   "Possible at unity power factor load",
+   "Possible at leading power factor load",
+   "Possible at lagging power factor load",
+   "Not possible"
+  ],
+  "answer": 1,
+  "solution": "Zero (and negative) regulation occurs at leading power factor load.",
+  "question_hi": "ट्रांसफॉर्मर में शून्य वोल्टेज नियमन",
+  "options_hi": [
+   "इकाई शक्ति गुणांक भार पर संभव है",
+   "अग्रगामी शक्ति गुणांक भार पर संभव है",
+   "पश्चगामी शक्ति गुणांक भार पर संभव है",
+   "संभव नहीं है"
+  ],
+  "solution_hi": "शून्य (और ऋणात्मक) नियमन अग्रगामी शक्ति गुणांक भार पर होता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q137, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Electrical Machines",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which harmonic current is dominating in transformer magnetizing current?",
+  "options": [
+   "3rd Harmonic",
+   "5th Harmonic",
+   "7th Harmonic",
+   "13th Harmonic"
+  ],
+  "answer": 0,
+  "solution": "Saturation makes the third harmonic dominant in magnetizing current.",
+  "question_hi": "ट्रांसफॉर्मर चुंबकन धारा में कौन-सी हार्मोनिक धारा प्रधान है?",
+  "options_hi": [
+   "3rd Harmonic",
+   "5th Harmonic",
+   "7th Harmonic",
+   "13th Harmonic"
+  ],
+  "solution_hi": "संतृप्ति चुंबकन धारा में तृतीय हार्मोनिक को प्रधान बनाती है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q138, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Electrical Machines",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "An induction motor operates as generator when",
+  "options": [
+   "Slip is zero",
+   "Slip is greater than zero",
+   "Slip is less than zero",
+   "Slip is infinite"
+  ],
+  "answer": 2,
+  "solution": "Above synchronous speed slip is negative and the machine generates.",
+  "question_hi": "प्रेरण मोटर जनित्र के रूप में कार्य करती है जब",
+  "options_hi": [
+   "स्लिप शून्य है",
+   "स्लिप शून्य से अधिक है",
+   "स्लिप शून्य से कम है",
+   "स्लिप अनंत है"
+  ],
+  "solution_hi": "तुल्यकालिक गति से ऊपर स्लिप ऋणात्मक होती है और मशीन जनन करती है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q139, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Electrical Machines",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "When a two-winding transformer is connected as an auto-transformer, its kVA rating as an auto-transformer compared to its two winding rating is",
+  "options": [
+   "same",
+   "greater",
+   "lower",
+   "zero"
+  ],
+  "answer": 1,
+  "solution": "Conductive transfer adds to inductive transfer, so autotransformer kVA rating is greater.",
+  "question_hi": "जब द्वि-कुंडली ट्रांसफॉर्मर ऑटो-ट्रांसफॉर्मर के रूप में जोड़ा जाता है, तो द्वि-कुंडली रेटिंग की तुलना में ऑटो-ट्रांसफॉर्मर के रूप में उसकी kVA रेटिंग है",
+  "options_hi": [
+   "समान",
+   "अधिक",
+   "कम",
+   "शून्य"
+  ],
+  "solution_hi": "चालकीय स्थानांतरण प्रेरकीय स्थानांतरण में जुड़ता है, अतः ऑटोट्रांसफॉर्मर kVA रेटिंग अधिक होती है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q140, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Electrical Machines",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In which of the following motors, the direction of rotation can not be reversed externally?",
+  "options": [
+   "Stepper motors",
+   "Capacitor start single phase induction motors",
+   "Shaded pole motors",
+   "DC series motors"
+  ],
+  "answer": 2,
+  "solution": "Shaded-pole motor direction is fixed by the shading ring position and cannot be reversed externally.",
+  "question_hi": "निम्नलिखित में से किस मोटर में घूर्णन दिशा बाह्य रूप से उलटी नहीं जा सकती?",
+  "options_hi": [
+   "स्टेपर मोटर",
+   "संधारित्र प्रवर्तन एकल कला प्रेरण मोटर",
+   "शेडेड पोल मोटर",
+   "DC श्रेणी मोटर"
+  ],
+  "solution_hi": "शेडेड-पोल मोटर की दिशा शेडिंग वलय स्थिति से स्थिर होती है और बाह्य रूप से उलटी नहीं जा सकती।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q141, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Signals and Systems",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following signals is a power signal?",
+  "options": [
+   "x(t) = A[u(t+a)-u(t-a)], a>0",
+   "x(t) = e^(-a|t|), a>0",
+   "x(t) = A sin t",
+   "x(t) = t u(t)"
+  ],
+  "answer": 2,
+  "solution": "A sinusoid has finite average power and infinite energy, so it is a power signal.",
+  "question_hi": "निम्नलिखित में से कौन-सा संकेत शक्ति संकेत है?",
+  "options_hi": [
+   "x(t) = A[u(t+a)-u(t-a)], a>0",
+   "x(t) = e^(-a|t|), a>0",
+   "x(t) = A sin t",
+   "x(t) = t u(t)"
+  ],
+  "solution_hi": "ज्यावक्रीय संकेत की औसत शक्ति परिमित और ऊर्जा अनंत होती है, अतः वह शक्ति संकेत है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q142, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Signals and Systems",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The input-output relationship of the following two systems is given as y1(t)=x(2t), y2(t)=sin(x(t)). Then which of the following statements is true?",
+  "options": [
+   "y1(t) is a non-causal and y2(t) is a causal system",
+   "y1(t) is a causal and y2(t) is a non-causal system",
+   "Both y1(t) and y2(t) are non-causal systems",
+   "Both y1(t) and y2(t) are causal systems"
+  ],
+  "answer": 0,
+  "solution": "x(2t) needs future input for t>0 (non-causal); sin(x(t)) depends only on present input (causal).",
+  "question_hi": "दो प्रणालियों का निवेश-निर्गम संबंध y1(t)=x(2t), y2(t)=sin(x(t)) दिया गया है। कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "y1(t) अकारणात्मक और y2(t) कारणात्मक प्रणाली है",
+   "y1(t) कारणात्मक और y2(t) अकारणात्मक प्रणाली है",
+   "y1(t) और y2(t) दोनों अकारणात्मक प्रणालियाँ हैं",
+   "y1(t) और y2(t) दोनों कारणात्मक प्रणालियाँ हैं"
+  ],
+  "solution_hi": "x(2t) को t>0 के लिए भविष्य निवेश चाहिए (अकारणात्मक); sin(x(t)) केवल वर्तमान निवेश पर निर्भर है (कारणात्मक)।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q143, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Signals and Systems",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The value of integral from -1 to 1 of delta(t^2-4) dt is",
+  "options": [
+   "-4",
+   "-2",
+   "infinite",
+   "zero"
+  ],
+  "answer": 3,
+  "solution": "Impulses of delta(t^2-4) are at t=+/-2, outside [-1,1], so integral is zero.",
+  "question_hi": "-1 से 1 तक delta(t^2-4) dt के समाकल का मान है",
+  "options_hi": [
+   "-4",
+   "-2",
+   "अनंत",
+   "शून्य"
+  ],
+  "solution_hi": "delta(t^2-4) के आवेग t=+/-2 पर हैं, [-1,1] के बाहर, अतः समाकल शून्य है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q144, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Signals and Systems",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The convolution of x(t) and delta(t-5) is",
+  "options": [
+   "delta(t-5)",
+   "x(t-5)",
+   "x(t+5)",
+   "delta(t+5)"
+  ],
+  "answer": 1,
+  "solution": "Convolution with a delayed impulse delays the signal by 5.",
+  "question_hi": "x(t) और delta(t-5) का संवलन है",
+  "options_hi": [
+   "delta(t-5)",
+   "x(t-5)",
+   "x(t+5)",
+   "delta(t+5)"
+  ],
+  "solution_hi": "विलंबित आवेग से संवलन संकेत को 5 विलंबित करता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q145, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Signals and Systems",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The DFT of the sequence x[n] = {1,0,-1,2} is",
+  "options": [
+   "X(K) = (2, -2+2j, 2, 2+2j)",
+   "X(K) = (2, 2+2j, -2, 2-2j)",
+   "X(K) = (2, -2+2j, -2, 2-2j)",
+   "X(K) = (-2, -2-2j, -2, -2-2j)"
+  ],
+  "answer": 1,
+  "solution": "4-point DFT gives X = {2, 2+2j, -2, 2-2j}.",
+  "question_hi": "अनुक्रम x[n] = {1,0,-1,2} का DFT है",
+  "options_hi": [
+   "X(K) = (2, -2+2j, 2, 2+2j)",
+   "X(K) = (2, 2+2j, -2, 2-2j)",
+   "X(K) = (2, -2+2j, -2, 2-2j)",
+   "X(K) = (-2, -2-2j, -2, -2-2j)"
+  ],
+  "solution_hi": "4-बिंदु DFT से X = {2, 2+2j, -2, 2-2j} मिलता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q147, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Measurements and Instrumentation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A Complementary Metal Oxide Semiconductor (CMOS) sensor converts",
+  "options": [
+   "Electric charge into light",
+   "Light into electric charge",
+   "Light into magnetic charge",
+   "Magnetic charge into light"
+  ],
+  "answer": 1,
+  "solution": "CMOS image sensors convert incident light into electric charge.",
+  "question_hi": "पूरक धातु ऑक्साइड अर्धचालक (CMOS) संवेदक परिवर्तित करता है",
+  "options_hi": [
+   "विद्युत आवेश को प्रकाश में",
+   "प्रकाश को विद्युत आवेश में",
+   "प्रकाश को चुंबकीय आवेश में",
+   "चुंबकीय आवेश को प्रकाश में"
+  ],
+  "solution_hi": "CMOS छवि संवेदक आपतित प्रकाश को विद्युत आवेश में परिवर्तित करते हैं।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q149, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Measurements and Instrumentation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The Hay Bridge is commonly used to measure",
+  "options": [
+   "Self inductance",
+   "Mutual inductance",
+   "Coupling inductance",
+   "Leakage inductance"
+  ],
+  "answer": 0,
+  "solution": "Hay bridge measures self-inductance, especially of high-Q coils.",
+  "question_hi": "हे सेतु सामान्यतः मापने के लिए उपयोग होता है",
+  "options_hi": [
+   "स्व-प्रेरकत्व",
+   "पारस्परिक प्रेरकत्व",
+   "युग्मन प्रेरकत्व",
+   "क्षरण प्रेरकत्व"
+  ],
+  "solution_hi": "हे सेतु स्व-प्रेरकत्व मापता है, विशेषकर उच्च-Q कुंडलियों का।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2020,
+  "source": "MPPSC State Engineering Service Exam 2020, Electrical Engineering, Section-B, Set A (SEE/EE/2020-A), held 14-11-2021, Q150, Official Final Answer Key dated 09-12-2021 | https://examelite.com/exam-print/electrical-engineering-18/official/17596?package=madhya-pradesh-mppsc-previous-year-papers&lang=1",
+  "subject": "Electrical Engineering",
+  "topic": "Measurements and Instrumentation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the maximum error of a displacement sensor with a range between 0 and 100 mm with an accuracy of +/-0.5% full scale?",
+  "options": [
+   "0 mm",
+   "0.5 mm",
+   "50 mm",
+   "100 mm"
+  ],
+  "answer": 1,
+  "solution": "0.5% of 100 mm full scale is 0.5 mm.",
+  "question_hi": "0 और 100 mm के बीच परास और +/-0.5% पूर्ण स्केल यथार्थता वाले विस्थापन संवेदक की अधिकतम त्रुटि क्या है?",
+  "options_hi": [
+   "0 mm",
+   "0.5 mm",
+   "50 mm",
+   "100 mm"
+  ],
+  "solution_hi": "100 mm पूर्ण स्केल का 0.5% = 0.5 mm है।"
+ }
+]
