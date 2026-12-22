@@ -2,7 +2,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Computer Networks",
-  "topic": "Network Layers",
+  "topic": "Application Layer Protocols",
   "year": 2012,
   "type": "MCQ",
   "question": "The protocol data unit (PDU) for the application layer in the Internet stack is",
@@ -28,7 +28,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Computer Networks",
-  "topic": "Transport Layer Protocols",
+  "topic": "Application Layer Protocols",
   "year": 2012,
   "type": "MCQ",
   "question": "Which of the following transport layer protocols is used to support electronic mail?",
@@ -80,7 +80,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Computer Networks",
-  "topic": "Delay Calculations",
+  "topic": "Mixed Computer Networks",
   "year": 2012,
   "type": "MCQ",
   "question": "Consider a source computer (S) transmitting a file of size 10^6 bits to a destination computer (D) over a network of two routers (R1 and R2) and three links (L1, L2, and L3). L1 connects S to R1; L2 connects R1 to R2; and L3 connects R2 to D. Let each link be of length 100 km. Assume signals travel over each link at a speed of 10^8 meters per second. Assume that the link bandwidth on each link is 1 Mbps. Let the file be broken down into 1000 packets each of size 1000 bits. Find the total sum of transmission and propagation delays in transmitting the file from S to D?",
@@ -106,7 +106,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Computer Networks",
-  "topic": "CIDR and Subnetting",
+  "topic": "Mixed Computer Networks",
   "year": 2012,
   "type": "MCQ",
   "question": "An Internet Service Provider (ISP) has the following chunk of CIDR-based IP addresses available with it: 245.248.128.0/20. The ISP wants to give half of this chunk of addresses to Organization A, and a quarter to Organization B, while retaining the remaining with itself. Which of the following is a valid allocation of addresses to A and B?",
@@ -210,7 +210,7 @@
  {
   "exam": "GATE-CS",
   "subject": "DBMS",
-  "topic": "ER and Relational Models",
+  "topic": "ER Model and Relational Algebra",
   "year": 2012,
   "type": "MCQ",
   "question": "Given the basic ER and relational models, which of the following is INCORRECT?",
@@ -236,7 +236,7 @@
  {
   "exam": "GATE-CS",
   "subject": "DBMS",
-  "topic": "Referential Integrity",
+  "topic": "Normalization",
   "year": 2012,
   "type": "MCQ",
   "question": "Suppose R1(A, B) and R2(C, D) are two relation schemas. Let r1 and r2 be the corresponding relation instances. B is a foreign key that refers to C in R2. If data in r1 and r2 satisfy referential integrity constraints, which of the following is ALWAYS TRUE?",
@@ -288,7 +288,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Data Structures and Algorithms",
-  "topic": "Recurrence Relations",
+  "topic": "Sorting, Searching and Hashing",
   "year": 2012,
   "type": "MCQ",
   "question": "The recurrence relation capturing the optimal execution time of the Towers of Hanoi problem with n discs is",
@@ -314,7 +314,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Data Structures and Algorithms",
-  "topic": "Asymptotic Analysis",
+  "topic": "Sorting, Searching and Hashing",
   "year": 2012,
   "type": "MCQ",
   "question": "Let W(n) and A(n) denote respectively, the worst case and average case running time of an algorithm executed on an input of size n. Which of the following is ALWAYS TRUE?",
@@ -340,7 +340,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Data Structures and Algorithms",
-  "topic": "Queues",
+  "topic": "Linked Lists",
   "year": 2012,
   "type": "MCQ",
   "question": "Suppose a circular queue of capacity (n-1) elements is implemented with an array of n elements. Assume that the insertion and deletion operations are carried out using REAR and FRONT as array index variables, respectively. Initially, REAR = FRONT = 0. The conditions to detect queue full and queue empty are",
@@ -365,8 +365,8 @@
  },
  {
   "exam": "GATE-CS",
-  "subject": "Digital Logic",
-  "topic": "Boolean Functions",
+  "subject": "Digital Circuits",
+  "topic": "Boolean Algebra",
   "year": 2012,
   "type": "MCQ",
   "question": "The truth table with rows (X,Y,f(X,Y)) = (0,0,0), (0,1,0), (1,0,1), (1,1,1) represents the Boolean function",
@@ -391,8 +391,8 @@
  },
  {
   "exam": "GATE-CS",
-  "subject": "Digital Logic",
-  "topic": "ROM and Combinational Circuits",
+  "subject": "Digital Circuits",
+  "topic": "Combinational and Sequential Circuits",
   "year": 2012,
   "type": "MCQ",
   "question": "The amount of ROM needed to implement a 4 bit multiplier is",
@@ -418,7 +418,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Discrete Mathematics",
-  "topic": "Propositional Logic",
+  "topic": "Discrete Mathematics and Graph Theory",
   "year": 2012,
   "type": "MCQ",
   "question": "Consider the following logical inferences. I1: If it rains then the cricket match will not be played. The cricket match was played. Inference: There was no rain. I2: If it rains then the cricket match will not be played. It did not rain. Inference: The cricket match was played. Which of the following is TRUE?",
@@ -444,7 +444,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Discrete Mathematics",
-  "topic": "Predicate Logic",
+  "topic": "Discrete Mathematics and Graph Theory",
   "year": 2012,
   "type": "MCQ",
   "question": "What is the correct translation of the following statement into mathematical logic? 'Some real numbers are rational'",
@@ -470,7 +470,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Discrete Mathematics",
-  "topic": "Graph Theory",
+  "topic": "Discrete Mathematics and Graph Theory",
   "year": 2012,
   "type": "MCQ",
   "question": "Let G be a simple undirected planar graph on 10 vertices with 15 edges. If G is a connected graph, then the number of bounded faces in any embedding of G on the plane is equal to",
@@ -496,7 +496,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Discrete Mathematics",
-  "topic": "Functions and Counting",
+  "topic": "Sets, Relations and Functions",
   "year": 2012,
   "type": "MCQ",
   "question": "How many onto (or surjective) functions are there from an n-element (n >= 2) set to a 2-element set?",
@@ -522,7 +522,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Engineering Mathematics",
-  "topic": "Eigenvalues",
+  "topic": "Matrices, Determinants and Vectors",
   "year": 2012,
   "type": "MCQ",
   "question": "Let A be the 2x2 matrix with elements a11 = a12 = a21 = +1 and a22 = -1. Then the eigenvalues of the matrix A^19 are",
@@ -548,7 +548,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Engineering Mathematics",
-  "topic": "Probability Distributions",
+  "topic": "Permutations, Combinations and Probability",
   "year": 2012,
   "type": "MCQ",
   "question": "Consider a random variable X that takes values +1 and -1 with probability 0.5 each. The values of the cumulative distribution function F(x) at x = -1 and +1 are",
@@ -574,7 +574,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Engineering Mathematics",
-  "topic": "Probability",
+  "topic": "Permutations, Combinations and Probability",
   "year": 2012,
   "type": "MCQ",
   "question": "Suppose a fair six-sided die is rolled once. If the value on the die is 1, 2, or 3, the die is rolled a second time. What is the probability that the sum total of values that turn up is at least 6?",
@@ -600,7 +600,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Operating Systems",
-  "topic": "Processes and Fork",
+  "topic": "Mixed Operating Systems",
   "year": 2012,
   "type": "MCQ",
   "question": "A process executes the code: fork(); fork(); fork(); The total number of child processes created is",
@@ -626,7 +626,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Operating Systems",
-  "topic": "File Systems",
+  "topic": "Deadlock and File Systems",
   "year": 2012,
   "type": "MCQ",
   "question": "A file system with 300 GByte disk uses a file descriptor with 8 direct block addresses, 1 indirect block address and 1 doubly indirect block address. The size of each disk block is 128 Bytes and the size of each disk block address is 8 Bytes. The maximum possible file size in this file system is",
@@ -678,7 +678,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Theory of Computation",
-  "topic": "Complexity Classes",
+  "topic": "Recursive and Recursively Enumerable Languages",
   "year": 2012,
   "type": "MCQ",
   "question": "Assuming P != NP, which of the following is TRUE?",
@@ -704,7 +704,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Theory of Computation",
-  "topic": "Decidability",
+  "topic": "Regular Languages",
   "year": 2012,
   "type": "MCQ",
   "question": "Which of the following problems are decidable? 1) Does a given program ever produce an output? 2) If L is a context-free language, then, is complement of L also context-free? 3) If L is a regular language, then, is complement of L also regular? 4) If L is a recursive language, then, is complement of L also recursive?",
@@ -782,7 +782,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Computer Networks",
-  "topic": "Routing Protocols",
+  "topic": "Application Layer Protocols",
   "year": 2014,
   "type": "MCQ",
   "question": "Consider the following three statements about link state and distance vector routing protocols, for a large network with 500 network nodes and 4000 links. [S1] The computational overhead in link state protocols is higher than in distance vector protocols. [S2] A distance vector protocol (with split horizon) avoids persistent routing loops, but not a link state protocol. [S3] After a topology change, a link state protocol will converge faster than a distance vector protocol. Which one of the following is correct about S1, S2, and S3?",
@@ -850,7 +850,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Computer Networks",
-  "topic": "Sliding Window Protocols",
+  "topic": "Application Layer Protocols",
   "year": 2014,
   "type": "NAT",
   "question": "Consider a selective repeat sliding window protocol that uses a frame size of 1 KB to send data on a 1.5 Mbps link with a one-way latency of 50 msec. To achieve a link utilization of 60%, the minimum number of bits required to represent the sequence number field is ________.",
@@ -898,7 +898,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Computer Organization",
-  "topic": "Processor Performance",
+  "topic": "Mixed Computer Organization",
   "year": 2014,
   "type": "NAT",
   "question": "Consider two processors P1 and P2 executing the same instruction set. Assume that under identical conditions, for the same input, a program running on P2 takes 25% less time but incurs 20% more CPI (clock cycles per instruction) as compared to the program running on P1. If the clock frequency of P1 is 1 GHz, then the clock frequency of P2 (in GHz) is ______.",
@@ -914,7 +914,7 @@
  {
   "exam": "GATE-CS",
   "subject": "DBMS",
-  "topic": "Transactions and Serializability",
+  "topic": "Transactions",
   "year": 2014,
   "type": "MCQ",
   "question": "Consider the following four schedules due to three transactions (indicated by the subscript) using read and write on a data item x, denoted by r(x) and w(x) respectively. Which one of them is conflict serializable?",
@@ -966,7 +966,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Data Structures and Algorithms",
-  "topic": "Graph Theory",
+  "topic": "Graph Traversals",
   "year": 2014,
   "type": "MCQ",
   "question": "Let G = (V, E) be a directed graph where V is the set of vertices and E the set of edges. Then which one of the following graphs has the same strongly connected components as G?",
@@ -1034,7 +1034,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Data Structures and Algorithms",
-  "topic": "Sorting",
+  "topic": "Sorting, Searching and Hashing",
   "year": 2014,
   "type": "MCQ",
   "question": "Let P be quicksort program to sort numbers in ascending order using the first element as the pivot. Let t1 and t2 be the number of comparisons made by P for the inputs [1 2 3 4 5] and [4 1 5 3 2] respectively. Which one of the following holds?",
@@ -1060,7 +1060,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Data Structures and Algorithms",
-  "topic": "Searching and Comparisons",
+  "topic": "Sorting, Searching and Hashing",
   "year": 2014,
   "type": "NAT",
   "question": "The minimum number of comparisons required to find the minimum and the maximum of 100 numbers is _________________.",
@@ -1076,7 +1076,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Data Structures and Algorithms",
-  "topic": "Hashing",
+  "topic": "Sorting, Searching and Hashing",
   "year": 2014,
   "type": "MCQ",
   "question": "Consider a hash table with 9 slots. The hash function is h(k) = k mod 9. The collisions are resolved by chaining. The following 9 keys are inserted in the order: 5, 28, 19, 15, 20, 33, 12, 17, 10. The maximum, minimum, and average chain lengths in the hash table, respectively, are",
@@ -1101,8 +1101,8 @@
  },
  {
   "exam": "GATE-CS",
-  "subject": "Digital Logic",
-  "topic": "Number Systems",
+  "subject": "Digital Circuits",
+  "topic": "Number System",
   "year": 2014,
   "type": "NAT",
   "question": "The base (or radix) of the number system such that the following equation holds is ____________. 312/20 = 13.1",
@@ -1118,7 +1118,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Discrete Mathematics",
-  "topic": "Predicate Logic",
+  "topic": "Discrete Mathematics and Graph Theory",
   "year": 2014,
   "type": "MCQ",
   "question": "Consider the statement 'Not all that glitters is gold'. Predicate glitters(x) is true if x glitters and predicate gold(x) is true if x is gold. Which one of the following logical formulae represents the above statement?",
@@ -1144,7 +1144,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Discrete Mathematics",
-  "topic": "Counting",
+  "topic": "Sets, Relations and Functions",
   "year": 2014,
   "type": "NAT",
   "question": "There are 5 bags labeled 1 to 5. All the coins in a given bag have the same weight. Some bags have coins of weight 10 gm, others have coins of weight 11 gm. I pick 1, 2, 4, 8, 16 coins respectively from bags 1 to 5. Their total weight comes out to 323 gm. Then the product of the labels of the bags having 11 gm coins is ___.",
@@ -1160,7 +1160,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Discrete Mathematics",
-  "topic": "Recurrence Relations",
+  "topic": "Sets, Relations and Functions",
   "year": 2014,
   "type": "NAT",
   "question": "A pennant is a sequence of numbers, each number being 1 or 2. An n-pennant is a sequence of numbers with sum equal to n. For example, (1, 1, 2) is a 4-pennant. The set of all possible 1-pennants is {(1)}, the set of all possible 2-pennants is {(2), (1, 1)} and the set of all 3-pennants is {(2, 1), (1, 1, 1), (1, 2)}. Note that the pennant (1, 2) is not the same as the pennant (2, 1). The number of 10-pennants is ______________.",
@@ -1176,7 +1176,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Discrete Mathematics",
-  "topic": "Graph Theory",
+  "topic": "Discrete Mathematics and Graph Theory",
   "year": 2014,
   "type": "MCQ",
   "question": "An ordered n-tuple (d1, d2, ..., dn) with d1 >= d2 >= ... >= dn is called graphic if there exists a simple undirected graph with n vertices having degrees d1, d2, ..., dn respectively. Which one of the following 6-tuples is NOT graphic?",
@@ -1202,7 +1202,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Discrete Mathematics",
-  "topic": "Propositional Logic",
+  "topic": "Discrete Mathematics and Graph Theory",
   "year": 2014,
   "type": "MCQ",
   "question": "Which one of the following propositional logic formulas is TRUE when exactly two of p, q and r are TRUE?",
@@ -1228,7 +1228,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Engineering Mathematics",
-  "topic": "Probability",
+  "topic": "Permutations, Combinations and Probability",
   "year": 2014,
   "type": "NAT",
   "question": "Suppose you break a stick of unit length at a point chosen uniformly at random. Then the expected length of the shorter stick is ________.",
@@ -1244,7 +1244,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Engineering Mathematics",
-  "topic": "Linear Algebra",
+  "topic": "Permutations, Combinations and Probability",
   "year": 2014,
   "type": "NAT",
   "question": "The value of the dot product of the eigenvectors corresponding to any pair of different eigenvalues of a 4-by-4 symmetric positive definite matrix is _____________________.",
@@ -1276,7 +1276,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Engineering Mathematics",
-  "topic": "Probability",
+  "topic": "Permutations, Combinations and Probability",
   "year": 2014,
   "type": "NAT",
   "question": "Four fair six-sided dice are rolled. The probability that the sum of the results being 22 is X/1296. The value of X is _______",
@@ -1402,7 +1402,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Computer Networks",
-  "topic": "TCP",
+  "topic": "TCP Congestion Control",
   "year": 2015,
   "type": "MCQ",
   "question": "Suppose two hosts use a TCP connection to transfer a large file. Which of the following statements is/are FALSE with respect to the TCP connection? I. If the sequence number of a segment is m, then the sequence number of the subsequent segment is always m+1. II. If the estimated round trip time at any given point of time is t sec, the value of the retransmission timeout is always set to greater than or equal to t sec. III. The size of the advertised window never changes during the course of the TCP connection. IV. The number of unacknowledged bytes at the sender is always less than or equal to the advertised window.",
@@ -1428,7 +1428,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Computer Networks",
-  "topic": "Network Security",
+  "topic": "Mixed Computer Networks",
   "year": 2015,
   "type": "MCQ",
   "question": "Suppose that everyone in a group of N people wants to communicate secretly with the N-1 others using symmetric key cryptographic system. The communication between any two persons should not be decodable by the others in the group. The number of keys required in the system as a whole to satisfy the confidentiality requirement is",
@@ -1454,7 +1454,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Computer Networks",
-  "topic": "IP Protocol",
+  "topic": "Application Layer Protocols",
   "year": 2015,
   "type": "MCQ",
   "question": "Which one of the following fields of an IP header is NOT modified by a typical IP router?",
@@ -1548,7 +1548,7 @@
  {
   "exam": "GATE-CS",
   "subject": "DBMS",
-  "topic": "SQL and Relational Algebra",
+  "topic": "Relational Algebra",
   "year": 2015,
   "type": "MCQ",
   "question": "SELECT operation in SQL is equivalent to",
@@ -1600,7 +1600,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Data Structures and Algorithms",
-  "topic": "Algorithm Design Paradigms",
+  "topic": "Graph Algorithms",
   "year": 2015,
   "type": "MCQ",
   "question": "Match the following: (P) Prim's algorithm for minimum spanning tree, (Q) Floyd-Warshall algorithm for all pairs shortest paths, (R) Mergesort, (S) Hamiltonian circuit, with (i) Backtracking, (ii) Greedy method, (iii) Dynamic programming, (iv) Divide and conquer.",
@@ -1626,7 +1626,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Data Structures and Algorithms",
-  "topic": "Sorting and Recurrences",
+  "topic": "Sorting, Searching and Hashing",
   "year": 2015,
   "type": "MCQ",
   "question": "Which one of the following is the recurrence equation for the worst case time complexity of the Quicksort algorithm for sorting n (>= 2) numbers? In the recurrence equations given in the options below, c is a constant.",
@@ -1782,7 +1782,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Data Structures and Algorithms",
-  "topic": "Data Structures and Complexity",
+  "topic": "Recursion and Complexity",
   "year": 2015,
   "type": "MCQ",
   "question": "An algorithm performs (log N)^(1/2) find operations, N insert operations, (log N)^(1/2) delete operations, and (log N)^(1/2) decrease-key operations on a set of data items with keys drawn from a linearly ordered set. For a delete operation, a pointer is provided to the record that must be deleted. For the decrease-key operation, a pointer is provided to the record that has its key decreased. Which one of the following data structures is the most suited for the algorithm to use, if the goal is to achieve the best total asymptotic complexity considering all the operations?",
@@ -1834,7 +1834,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Discrete Mathematics",
-  "topic": "Propositional Logic",
+  "topic": "Discrete Mathematics and Graph Theory",
   "year": 2015,
   "type": "MCQ",
   "question": "Which one of the following is NOT equivalent to p <-> q?",
@@ -1860,7 +1860,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Discrete Mathematics",
-  "topic": "Set Theory",
+  "topic": "Discrete Mathematics and Graph Theory",
   "year": 2015,
   "type": "MCQ",
   "question": "For a set A, the power set of A is denoted by 2^A. If A = {5, {6}, {7}}, which of the following options are TRUE? I. Empty set belongs to 2^A. II. Empty set is a subset of 2^A. III. {5, {6}} belongs to 2^A. IV. {5, {6}} is a subset of 2^A.",
@@ -1886,7 +1886,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Discrete Mathematics",
-  "topic": "Propositional Logic",
+  "topic": "Discrete Mathematics and Graph Theory",
   "year": 2015,
   "type": "MCQ",
   "question": "The binary operator != is defined by the truth table: (p, q, p != q) = (0, 0, 0), (0, 1, 1), (1, 0, 1), (1, 1, 0). Which one of the following is true about the binary operator !=?",
@@ -1912,7 +1912,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Discrete Mathematics",
-  "topic": "Graph Theory",
+  "topic": "Discrete Mathematics and Graph Theory",
   "year": 2015,
   "type": "NAT",
   "question": "Let G be a connected planar graph with 10 vertices. If the number of edges on each face is three, then the number of edges in G is ___________.",
@@ -1928,7 +1928,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Engineering Mathematics",
-  "topic": "Functions",
+  "topic": "Permutations, Combinations and Probability",
   "year": 2015,
   "type": "MCQ",
   "question": "If g(x) = 1 - x and h(x) = x/(x - 1), then g(h(x))/h(g(x)) is:",
@@ -1980,7 +1980,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Engineering Mathematics",
-  "topic": "Linear Algebra",
+  "topic": "Permutations, Combinations and Probability",
   "year": 2015,
   "type": "NAT",
   "question": "In the LU decomposition of the matrix [[2, 2], [4, 9]], if the diagonal elements of U are both 1, then the lower diagonal entry l22 of L is ________.",
@@ -1996,7 +1996,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Engineering Mathematics",
-  "topic": "Series",
+  "topic": "Permutations, Combinations and Probability",
   "year": 2015,
   "type": "NAT",
   "question": "The sum of 1/(x(x+1)) for x = 1 to 99 = ____________.",
@@ -2028,7 +2028,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Engineering Mathematics",
-  "topic": "Eigenvalues",
+  "topic": "Matrices, Determinants and Vectors",
   "year": 2015,
   "type": "MCQ",
   "question": "Consider the following 2x2 matrix A where two elements are unknown and are marked by a and b. The eigenvalues of this matrix are -1 and 7. What are the values of a and b? A = [[1, 4], [b, a]]",
@@ -2138,7 +2138,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Compiler Design",
-  "topic": "Syntax-Directed Translation",
+  "topic": "Syntax Directed Translation",
   "year": 2016,
   "type": "MCQ",
   "question": "Consider the following Syntax Directed Translation Scheme (SDTS), with non-terminals {S, A} and terminals {a, b}. S -> aA {print 1}; S -> a {print 2}; A -> Sb {print 3}. Using the above SDTS, the output printed by a bottom-up parser, for the input aab, is:",
@@ -2164,7 +2164,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Computer Networks",
-  "topic": "Network Protocols",
+  "topic": "Application Layer Protocols",
   "year": 2016,
   "type": "MCQ",
   "question": "Which one of the following protocols is NOT used to resolve one form of address to another one?",
@@ -2216,7 +2216,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Computer Networks",
-  "topic": "Network Security",
+  "topic": "Mixed Computer Networks",
   "year": 2016,
   "type": "MCQ",
   "question": "Consider that B wants to send a message m that is digitally signed to A. Let the pair of private and public keys for A and B be denoted by Kx- and Kx+ for x = A, B, respectively. Let Kx(m) represent the operation of encrypting m with a key Kx and H(m) represent the message digest. Which one of the following indicates the CORRECT way of sending the message m along with the digital signature to A?",
@@ -2242,7 +2242,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Computer Networks",
-  "topic": "IP Fragmentation",
+  "topic": "TCP Congestion Control",
   "year": 2016,
   "type": "NAT",
   "question": "An IP datagram of size 1000 bytes arrives at a router. The router has to forward this packet on a link whose MTU (maximum transmission unit) is 100 bytes. Assume that the size of the IP header is 20 bytes. The number of fragments that the IP datagram will be divided into for transmission is ___________.",
@@ -2258,7 +2258,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Computer Networks",
-  "topic": "Congestion Control",
+  "topic": "TCP Congestion Control",
   "year": 2016,
   "type": "NAT",
   "question": "For a host machine that uses the token bucket algorithm for congestion control, the token bucket has a capacity of 1 megabyte and the maximum output rate is 20 megabytes per second. Tokens arrive at a rate to sustain output at a rate of 10 megabytes per second. The token bucket is currently full and the machine needs to send 12 megabytes of data. The minimum time required to transmit the data is ________ seconds.",
@@ -2290,7 +2290,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Computer Organization",
-  "topic": "Memory Addressing",
+  "topic": "Cache Memory",
   "year": 2016,
   "type": "NAT",
   "question": "A processor can support a maximum memory of 4 GB, where the memory is word-addressable (a word consists of two bytes). The size of the address bus of the processor is at least __________ bits.",
@@ -2306,7 +2306,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Computer Organization",
-  "topic": "DMA and Interrupts",
+  "topic": "Interrupts",
   "year": 2016,
   "type": "NAT",
   "question": "The size of the data count register of a DMA controller is 16 bits. The processor needs to transfer a file of 29,154 kilobytes from disk to main memory. The memory is byte addressable. The minimum number of times the DMA controller needs to get the control of the system bus from the processor to transfer the file from the disk to main memory is _________.",
@@ -2338,7 +2338,7 @@
  {
   "exam": "GATE-CS",
   "subject": "DBMS",
-  "topic": "Keys",
+  "topic": "Normalization",
   "year": 2016,
   "type": "MCQ",
   "question": "Which of the following is NOT a superkey in a relational schema with attributes V, W, X, Y, Z and primary key VY?",
@@ -2416,7 +2416,7 @@
  {
   "exam": "GATE-CS",
   "subject": "DBMS",
-  "topic": "Transactions and Concurrency Control",
+  "topic": "Transactions",
   "year": 2016,
   "type": "MCQ",
   "question": "Consider the following two phase locking protocol. Suppose a transaction T accesses (for read or write operations) a certain set of objects {O1, ..., Ok} in this manner: Step 1. T acquires exclusive locks to O1, ..., Ok in increasing order of their addresses. Step 2. The required operations are performed. Step 3. All locks are released. This protocol will",
@@ -2442,7 +2442,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Data Structures and Algorithms",
-  "topic": "Queues",
+  "topic": "Linked Lists",
   "year": 2016,
   "type": "MCQ",
   "question": "A queue is implemented using an array such that ENQUEUE and DEQUEUE operations are performed efficiently. Which one of the following statements is CORRECT (n refers to the number of items in the queue)?",
@@ -2468,7 +2468,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Data Structures and Algorithms",
-  "topic": "Sorting",
+  "topic": "Sorting, Searching and Hashing",
   "year": 2016,
   "type": "MCQ",
   "question": "The worst case running times of Insertion sort, Merge sort and Quick sort, respectively, are:",
@@ -2577,7 +2577,7 @@
  },
  {
   "exam": "GATE-CS",
-  "subject": "Digital Logic",
+  "subject": "Digital Circuits",
   "topic": "Number Representation",
   "year": 2016,
   "type": "NAT",
@@ -2593,8 +2593,8 @@
  },
  {
   "exam": "GATE-CS",
-  "subject": "Digital Logic",
-  "topic": "Adders",
+  "subject": "Digital Circuits",
+  "topic": "Mixed Digital Logic",
   "year": 2016,
   "type": "MCQ",
   "question": "Consider a carry lookahead adder for adding two n-bit integers, built using gates of fan-in at most two. The time to perform addition using this adder is",
@@ -2620,7 +2620,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Discrete Mathematics",
-  "topic": "Propositional Logic",
+  "topic": "Discrete Mathematics and Graph Theory",
   "year": 2016,
   "type": "NAT",
   "question": "Let p, q, r, s represent the following propositions. p: x is in {8, 9, 10, 11, 12}. q: x is a composite number. r: x is a perfect square. s: x is a prime number. The integer x >= 2 which satisfies NOT((p => q) AND ((not r) OR (not s))) is _____________.",
@@ -2636,7 +2636,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Discrete Mathematics",
-  "topic": "Recurrence Relations",
+  "topic": "Sets, Relations and Functions",
   "year": 2016,
   "type": "MCQ",
   "question": "Let a_n be the number of n-bit strings that do NOT contain two consecutive 1s. Which one of the following is the recurrence relation for a_n?",
@@ -2662,7 +2662,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Discrete Mathematics",
-  "topic": "Generating Functions",
+  "topic": "Sets, Relations and Functions",
   "year": 2016,
   "type": "NAT",
   "question": "The coefficient of x^12 in (x^3 + x^4 + x^5 + x^6 + ...)^3 is ___________ .",
@@ -2678,7 +2678,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Discrete Mathematics",
-  "topic": "Recurrence Relations",
+  "topic": "Sets, Relations and Functions",
   "year": 2016,
   "type": "NAT",
   "question": "Consider the recurrence relation a_1 = 8, a_n = 6n^2 + 2n + a_(n-1). Let a_99 = K x 10^4. The value of K is ________.",
@@ -2710,7 +2710,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Engineering Mathematics",
-  "topic": "Probability Distributions",
+  "topic": "Permutations, Combinations and Probability",
   "year": 2016,
   "type": "NAT",
   "question": "A probability density function on the interval [a, 1] is given by 1/x^2 and outside this interval the value of the function is zero. The value of a is ______.",
@@ -2726,7 +2726,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Engineering Mathematics",
-  "topic": "Eigenvalues",
+  "topic": "Matrices, Determinants and Vectors",
   "year": 2016,
   "type": "NAT",
   "question": "Two eigenvalues of a 3x3 real matrix P are (2 + sqrt(-1)) and 3. The determinant of P is ______.",
@@ -2742,7 +2742,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Engineering Mathematics",
-  "topic": "Probability",
+  "topic": "Permutations, Combinations and Probability",
   "year": 2016,
   "type": "NAT",
   "question": "Consider the following experiment. Step 1. Flip a fair coin twice. Step 2. If the outcomes are (TAILS, HEADS) then output Y and stop. Step 3. If the outcomes are either (HEADS, HEADS) or (HEADS, TAILS), then output N and stop. Step 4. If the outcomes are (TAILS, TAILS), then go to Step 1. The probability that the output of the experiment is Y is (up to two decimal places) _____.",
@@ -2816,7 +2816,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Theory of Computation",
-  "topic": "Context-Free Grammars",
+  "topic": "Context-Free Languages",
   "year": 2016,
   "type": "MCQ",
   "question": "Which of the following languages is generated by the given grammar? S -> aS | bS | epsilon",
@@ -2842,7 +2842,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Theory of Computation",
-  "topic": "Undecidability",
+  "topic": "Regular Languages",
   "year": 2016,
   "type": "MCQ",
   "question": "Which of the following decision problems are undecidable? I. Given NFAs N1 and N2, is L(N1) intersect L(N2) = empty set? II. Given a CFG G = (N, Sigma, P, S) and a string x in Sigma*, does x belong to L(G)? III. Given CFGs G1 and G2, is L(G1) = L(G2)? IV. Given a TM M, is L(M) = empty set?",
@@ -2868,7 +2868,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Theory of Computation",
-  "topic": "Regular Expressions",
+  "topic": "Regular Languages",
   "year": 2016,
   "type": "MCQ",
   "question": "Which one of the following regular expressions represents the language: the set of all binary strings having two consecutive 0s and two consecutive 1s?",
@@ -2894,7 +2894,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Theory of Computation",
-  "topic": "Context-Free Grammars",
+  "topic": "Context-Free Languages",
   "year": 2016,
   "type": "MCQ",
   "question": "Consider the following context-free grammars: G1: S -> aS | B, B -> b | bB. G2: S -> aA | bB, A -> aA | B | epsilon, B -> bB | epsilon. Which one of the following pairs of languages is generated by G1 and G2, respectively?",
@@ -2946,7 +2946,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Compiler Design",
-  "topic": "Intermediate Code",
+  "topic": "Intermediate Code Generation",
   "year": 2017,
   "type": "MCQ",
   "question": "Consider the following intermediate program in three address code: p = a - b; q = p * c; p = u * v; q = p + q. Which one of the following corresponds to a static single assignment form of the above code?",
@@ -2998,7 +2998,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Compiler Design",
-  "topic": "Control Flow",
+  "topic": "Mixed Compiler Design",
   "year": 2017,
   "type": "NAT",
   "question": "Consider the grammar: stmt -> if expr then expr else expr; stmt | epsilon; expr -> term relop term | term; term -> id | number; id -> a | b | c; number -> [0-9], where relop is a relational operator, epsilon refers to the empty statement, and if, then, else are terminals. Consider a program P following the above grammar containing ten if terminals. The number of control flow paths in P is ________. For example, the program 'if e1 then e2 else e3' has 2 control flow paths.",
@@ -3014,7 +3014,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Compiler Design",
-  "topic": "Code Generation",
+  "topic": "Intermediate Code Generation",
   "year": 2017,
   "type": "NAT",
   "question": "Consider the expression (a-1) * (((b+c)/3)+d). Let X be the minimum number of registers required by an optimal code generation (without any register spill) algorithm for a load/store architecture, in which 1. only load and store instructions can have memory operands and 2. arithmetic instructions can have only register or immediate operands. The value of X is _____________.",
@@ -3030,7 +3030,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Computer Networks",
-  "topic": "TCP Connection Management",
+  "topic": "TCP Congestion Control",
   "year": 2017,
   "type": "MCQ",
   "question": "Consider a TCP client and a TCP server running on two different machines. After completing data transfer, the TCP client calls close to terminate the connection and a FIN segment is sent to the TCP server. Server-side TCP responds by sending an ACK, which is received by the client-side TCP. As per the TCP connection state diagram (RFC 793), in which state does the client-side TCP connection wait for the FIN from the server-side TCP?",
@@ -3056,7 +3056,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Computer Networks",
-  "topic": "Error Detection and Correction",
+  "topic": "Application Layer Protocols",
   "year": 2017,
   "type": "MCQ",
   "question": "A computer network uses polynomials over GF(2) for error checking with 8 bits as information bits and uses x^3 + x + 1 as the generator polynomial to generate the check bits. In this network, the message 01011011 is transmitted as:",
@@ -3082,7 +3082,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Computer Networks",
-  "topic": "Network Security",
+  "topic": "Mixed Computer Networks",
   "year": 2017,
   "type": "NAT",
   "question": "In a RSA cryptosystem, a participant A uses two prime numbers p = 13 and q = 17 to generate her public and private keys. If the public key of A is 35, then the private key of A is __________.",
@@ -3114,7 +3114,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Computer Organization",
-  "topic": "Addressing Modes",
+  "topic": "Cache Memory",
   "year": 2017,
   "type": "MCQ",
   "question": "Consider the C struct: struct data { int marks[100]; char grade; int cnumber; }; struct data student; The base address of student is available in register R1. The field student.grade can be accessed efficiently using:",
@@ -3156,7 +3156,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Computer Organization",
-  "topic": "Instruction Formats and Addressing",
+  "topic": "Instruction Formats",
   "year": 2017,
   "type": "NAT",
   "question": "Consider a RISC machine where each instruction is exactly 4 bytes long. Conditional and unconditional branch instructions use PC-relative addressing mode with Offset specified in bytes to the target location of the branch instruction. Further the Offset is always with respect to the address of the next instruction in the program sequence. Consider the instruction sequence: i: add R2, R3, R4; i+1: sub R5, R6, R7; i+2: cmp R1, R9, R10; i+3: beq R1, Offset. If the target of the branch instruction is i, then the decimal value of the Offset is ____________.",
@@ -3188,7 +3188,7 @@
  {
   "exam": "GATE-CS",
   "subject": "DBMS",
-  "topic": "Functional Dependencies",
+  "topic": "Normalization",
   "year": 2017,
   "type": "MCQ",
   "question": "The following functional dependencies hold true for the relational schema R{V, W, X, Y, Z}: V -> W, VW -> X, Y -> VX, Y -> Z. Which of the following is irreducible equivalent for this set of functional dependencies?",
@@ -3214,7 +3214,7 @@
  {
   "exam": "GATE-CS",
   "subject": "DBMS",
-  "topic": "Transactions and Concurrency Control",
+  "topic": "Transactions",
   "year": 2017,
   "type": "MCQ",
   "question": "In a database system, unique timestamps are assigned to each transaction using Lamport's logical clock. Let TS(T1) and TS(T2) be the timestamps of transactions T1 and T2 respectively. Besides, T1 holds a lock on the resource R, and T2 has requested a conflicting lock on the same resource R. The following algorithm is used to prevent deadlocks assuming that a killed transaction is restarted with the same timestamp: if TS(T2) < TS(T1) then T1 is killed else T2 waits. Assume any transaction that is not killed terminates eventually. Which of the following is TRUE about the database system that uses the above algorithm to prevent deadlocks?",
@@ -3256,7 +3256,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Data Structures and Algorithms",
-  "topic": "Asymptotic Analysis",
+  "topic": "Sorting, Searching and Hashing",
   "year": 2017,
   "type": "MCQ",
   "question": "Consider the following functions from positive integers to real numbers: 10, sqrt(n), n, log2(n), 100/n. The CORRECT arrangement of the above functions in increasing order of asymptotic complexity is:",
@@ -3282,7 +3282,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Data Structures and Algorithms",
-  "topic": "Algorithm Design Paradigms",
+  "topic": "Graph Algorithms",
   "year": 2017,
   "type": "MCQ",
   "question": "Match the algorithms to the design paradigms they are based on. Algorithms: P. Kruskal, Q. Quicksort, R. Floyd-Warshall. Design Paradigms: i. Divide and Conquer, ii. Greedy, iii. Dynamic Programming.",
@@ -3360,7 +3360,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Data Structures and Algorithms",
-  "topic": "Searching",
+  "topic": "Sorting, Searching and Hashing",
   "year": 2017,
   "type": "NAT",
   "question": "Let A be an array of 31 numbers consisting of a sequence of 0's followed by a sequence of 1's. The problem is to find the smallest index i such that A[i] is 1 by probing the minimum number of locations in A. The worst case number of probes performed by an optimal algorithm is ____________.",
@@ -3375,7 +3375,7 @@
  },
  {
   "exam": "GATE-CS",
-  "subject": "Digital Logic",
+  "subject": "Digital Circuits",
   "topic": "Number Representation",
   "year": 2017,
   "type": "MCQ",
@@ -3401,7 +3401,7 @@
  },
  {
   "exam": "GATE-CS",
-  "subject": "Digital Logic",
+  "subject": "Digital Circuits",
   "topic": "Binary Arithmetic",
   "year": 2017,
   "type": "MCQ",
@@ -3428,7 +3428,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Discrete Mathematics",
-  "topic": "Propositional Logic",
+  "topic": "Discrete Mathematics and Graph Theory",
   "year": 2017,
   "type": "MCQ",
   "question": "The statement (not p) => (not q) is logically equivalent to which of the statements below? I. p => q. II. q => p. III. (not q) OR p. IV. (not p) OR q.",
@@ -3454,7 +3454,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Discrete Mathematics",
-  "topic": "Predicate Logic",
+  "topic": "Discrete Mathematics and Graph Theory",
   "year": 2017,
   "type": "MCQ",
   "question": "Consider the first-order logic sentence F: for all x (exists y R(x, y)). Assuming non-empty logical domains, which of the sentences below are implied by F? I. exists y (exists x R(x, y)). II. exists y (for all x R(x, y)). III. for all y (exists x R(x, y)). IV. not exists x (for all y not R(x, y)).",
@@ -3480,7 +3480,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Discrete Mathematics",
-  "topic": "Graph Theory",
+  "topic": "Discrete Mathematics and Graph Theory",
   "year": 2017,
   "type": "NAT",
   "question": "Let T be a tree with 10 vertices. The sum of the degrees of all the vertices in T is ________.",
@@ -3496,7 +3496,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Discrete Mathematics",
-  "topic": "Propositional Logic",
+  "topic": "Discrete Mathematics and Graph Theory",
   "year": 2017,
   "type": "MCQ",
   "question": "Let p, q and r be propositions and the expression (p -> q) -> r be a contradiction. Then, the expression (r -> p) -> q is",
@@ -3522,7 +3522,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Discrete Mathematics",
-  "topic": "Counting and Inclusion-Exclusion",
+  "topic": "Sets, Relations and Functions",
   "year": 2017,
   "type": "NAT",
   "question": "The number of integers between 1 and 500 (both inclusive) that are divisible by 3 or 5 or 7 is ____________.",
@@ -3538,7 +3538,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Engineering Mathematics",
-  "topic": "Probability Distributions",
+  "topic": "Permutations, Combinations and Probability",
   "year": 2017,
   "type": "NAT",
   "question": "Let X be a Gaussian random variable with mean 0 and variance sigma^2. Let Y = max(X, 0) where max(a, b) is the maximum of a and b. The median of Y is ______________.",
@@ -3580,7 +3580,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Engineering Mathematics",
-  "topic": "Linear Algebra",
+  "topic": "Permutations, Combinations and Probability",
   "year": 2017,
   "type": "MCQ",
   "question": "Let u and v be two vectors in R^2 whose Euclidean norms satisfy ||u|| = 2||v||. What is the value of alpha such that w = u + alpha*v bisects the angle between u and v?",
@@ -3606,7 +3606,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Operating Systems",
-  "topic": "Threads",
+  "topic": "Mixed Operating Systems",
   "year": 2017,
   "type": "MCQ",
   "question": "Threads of a process share",
@@ -3700,7 +3700,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Theory of Computation",
-  "topic": "Context-Free Grammars",
+  "topic": "Context-Free Languages",
   "year": 2017,
   "type": "MCQ",
   "question": "Consider the following context-free grammar over the alphabet {a, b, c} with S as the start symbol: S -> abScT | abcT, T -> bT | b. Which one of the following represents the language generated by the above grammar?",
@@ -3726,7 +3726,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Theory of Computation",
-  "topic": "Finite Automata",
+  "topic": "Regular Languages and Finite Automata",
   "year": 2017,
   "type": "NAT",
   "question": "Consider the language L given by the regular expression (a+b)* b (a+b) over the alphabet {a, b}. The smallest number of states needed in a deterministic finite-state automaton (DFA) accepting L is ___________.",
@@ -3794,7 +3794,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Compiler Design",
-  "topic": "Phases of Compilation",
+  "topic": "Phases of Compiler",
   "year": 2018,
   "type": "MCQ",
   "question": "Which one of the following statements is FALSE?",
@@ -3820,7 +3820,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Compiler Design",
-  "topic": "Lexical Analysis",
+  "topic": "Mixed Compiler Design",
   "year": 2018,
   "type": "MCQ",
   "question": "A lexical analyzer uses the following patterns to recognize three tokens T1, T2, and T3 over the alphabet {a, b, c}. T1: a? (b|c)* a. T2: b? (a|c)* b. T3: c? (b|a)* c. Note that 'x?' means 0 or 1 occurrence of the symbol x. Note also that the analyzer outputs the token that matches the longest possible prefix. If the string bbaacabc is processed by the analyzer, which one of the following is the sequence of tokens it outputs?",
@@ -3846,7 +3846,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Computer Networks",
-  "topic": "Protocol Headers",
+  "topic": "Application Layer Protocols",
   "year": 2018,
   "type": "MCQ",
   "question": "Match the following: P. UDP Header's Port Number, Q. Ethernet MAC Address, R. IPv6 Next Header, S. TCP Header's Sequence Number, with I. 48, II. 8, III. 32, IV. 16 (sizes in bits).",
@@ -3898,7 +3898,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Computer Networks",
-  "topic": "TCP Sequence Numbers",
+  "topic": "TCP Congestion Control",
   "year": 2018,
   "type": "NAT",
   "question": "Consider a long-lived TCP session with an end-to-end bandwidth of 1 Gbps (= 10^9 bits per second). The session starts with a sequence number of 1234. The minimum time (in seconds, rounded to the closest integer) before this sequence number can be used again is _______.",
@@ -3914,7 +3914,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Computer Networks",
-  "topic": "IP Fragmentation",
+  "topic": "TCP Congestion Control",
   "year": 2018,
   "type": "NAT",
   "question": "Consider an IP packet with a length of 4,500 bytes that includes a 20-byte IPv4 header and a 40-byte TCP header. The packet is forwarded to an IPv4 router that supports a Maximum Transmission Unit (MTU) of 600 bytes. Assume that the length of the IP header in all the outgoing fragments of this packet is 20 bytes. Assume that the fragmentation offset value stored in the first fragment is 0. The fragmentation offset value stored in the third fragment is _______.",
@@ -3930,7 +3930,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Computer Organization",
-  "topic": "RISC Architecture",
+  "topic": "Instruction Formats",
   "year": 2018,
   "type": "MCQ",
   "question": "Consider the following processor design characteristics. I. Register-to-register arithmetic operations only. II. Fixed-length instruction format. III. Hardwired control unit. Which of the characteristics above are used in the design of a RISC processor?",
@@ -4014,7 +4014,7 @@
  {
   "exam": "GATE-CS",
   "subject": "DBMS",
-  "topic": "ER Model",
+  "topic": "ER Model and Relational Algebra",
   "year": 2018,
   "type": "MCQ",
   "question": "In an Entity-Relationship (ER) model, suppose R is a many-to-one relationship from entity set E1 to entity set E2. Assume that E1 and E2 participate totally in R and that the cardinality of E1 is greater than the cardinality of E2. Which one of the following is true about R?",
@@ -4040,7 +4040,7 @@
  {
   "exam": "GATE-CS",
   "subject": "DBMS",
-  "topic": "SQL Joins",
+  "topic": "Relational Algebra",
   "year": 2018,
   "type": "MCQ",
   "question": "Consider the tables Book(isbn, bname) and Stock(isbn, copies) and four queries: Query 1 joins Book and Stock with INNER JOIN on isbn, Query 2 with LEFT OUTER JOIN, Query 3 with RIGHT OUTER JOIN, and Query 4 with FULL OUTER JOIN, each selecting B.isbn and S.copies. Which one of the queries is certain to have an output that is a superset of the outputs of the other three queries?",
@@ -4092,7 +4092,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Data Structures and Algorithms",
-  "topic": "Queues and Linked Lists",
+  "topic": "Linked Lists",
   "year": 2018,
   "type": "MCQ",
   "question": "A queue is implemented using a non-circular singly linked list. The queue has a head pointer and a tail pointer. Let n denote the number of nodes in the queue. Let enqueue be implemented by inserting a new node at the head, and dequeue be implemented by deletion of a node from the tail. Which one of the following is the time complexity of the most time-efficient implementation of enqueue and dequeue, respectively, for this data structure?",
@@ -4118,7 +4118,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Data Structures and Algorithms",
-  "topic": "Tree Traversals",
+  "topic": "Binary Search Trees",
   "year": 2018,
   "type": "NAT",
   "question": "The postorder traversal of a binary tree is 8, 9, 6, 7, 4, 5, 2, 3, 1. The inorder traversal of the same tree is 8, 6, 9, 4, 7, 2, 5, 1, 3. The height of a tree is the length of the longest path from the root to any leaf. The height of the binary tree above is ______.",
@@ -4191,7 +4191,7 @@
  },
  {
   "exam": "GATE-CS",
-  "subject": "Digital Logic",
+  "subject": "Digital Circuits",
   "topic": "Boolean Algebra",
   "year": 2018,
   "type": "MCQ",
@@ -4217,7 +4217,7 @@
  },
  {
   "exam": "GATE-CS",
-  "subject": "Digital Logic",
+  "subject": "Digital Circuits",
   "topic": "Number Representation",
   "year": 2018,
   "type": "MCQ",
@@ -4244,7 +4244,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Discrete Mathematics",
-  "topic": "Generating Functions",
+  "topic": "Sets, Relations and Functions",
   "year": 2018,
   "type": "MCQ",
   "question": "Which one of the following is a closed form expression for the generating function of the sequence {a_n}, where a_n = 2n + 3 for all n = 0, 1, 2, ...?",
@@ -4270,7 +4270,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Discrete Mathematics",
-  "topic": "Group Theory",
+  "topic": "Discrete Mathematics and Graph Theory",
   "year": 2018,
   "type": "NAT",
   "question": "Let G be a finite group on 84 elements. The size of a largest possible proper subgroup of G is ________.",
@@ -4286,7 +4286,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Discrete Mathematics",
-  "topic": "Countability",
+  "topic": "Discrete Mathematics and Graph Theory",
   "year": 2018,
   "type": "MCQ",
   "question": "Let N be the set of natural numbers. Consider the following sets. P: Set of rational numbers (positive and negative). Q: Set of functions from {0, 1} to N. R: Set of functions from N to {0, 1}. S: Set of finite subsets of N. Which of the sets above are countable?",
@@ -4312,7 +4312,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Discrete Mathematics",
-  "topic": "Graph Theory",
+  "topic": "Discrete Mathematics and Graph Theory",
   "year": 2018,
   "type": "NAT",
   "question": "Let G be a graph with 100! vertices, with each vertex labelled by a distinct permutation of the numbers 1, 2, ..., 100. There is an edge between vertices u and v if and only if the label of u can be obtained by swapping two adjacent numbers in the label of v. Let y denote the degree of a vertex in G, and z denote the number of connected components in G. Then, y + 10z = _____.",
@@ -4328,7 +4328,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Engineering Mathematics",
-  "topic": "Probability",
+  "topic": "Permutations, Combinations and Probability",
   "year": 2018,
   "type": "NAT",
   "question": "Two people, P and Q, decide to independently roll two identical dice, each with 6 faces, numbered 1 to 6. The person with the lower number wins. In case of a tie, they roll the dice repeatedly until there is no tie. Define a trial as a throw of the dice by P and Q. Assume that all 6 numbers on each dice are equi-probable and that all trials are independent. The probability (rounded to 3 decimal places) that one of them wins on the third trial is _____.",
@@ -4360,7 +4360,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Engineering Mathematics",
-  "topic": "Eigenvalues",
+  "topic": "Matrices, Determinants and Vectors",
   "year": 2018,
   "type": "NAT",
   "question": "Consider a matrix A = u v^T where u = (1, 2) as a column vector and v = (1, 1) as a column vector. Note that v^T denotes the transpose of v. The largest eigenvalue of A is _____.",
@@ -4376,7 +4376,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Engineering Mathematics",
-  "topic": "Eigenvalues and Diagonalization",
+  "topic": "Matrices, Determinants and Vectors",
   "year": 2018,
   "type": "MCQ",
   "question": "Consider a matrix P whose only eigenvectors are the multiples of (1, 4) as a column vector. Consider the following statements. (I) P does not have an inverse. (II) P has a repeated eigenvalue. (III) P cannot be diagonalized. Which one of the following options is correct?",
@@ -4402,7 +4402,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Operating Systems",
-  "topic": "Interrupts",
+  "topic": "Mixed Operating Systems",
   "year": 2018,
   "type": "MCQ",
   "question": "The following are some events that occur after a device controller issues an interrupt while process L is under execution. (P) The processor pushes the process status of L onto the control stack. (Q) The processor finishes the execution of the current instruction. (R) The processor executes the interrupt service routine. (S) The processor pops the process status of L from the control stack. (T) The processor loads the new PC value based on the interrupt. Which one of the following is the correct order in which the events above occur?",
@@ -4470,7 +4470,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Theory of Computation",
-  "topic": "Finite Automata",
+  "topic": "Regular Languages and Finite Automata",
   "year": 2018,
   "type": "MCQ",
   "question": "Let N be an NFA with n states. Let k be the number of states of a minimal DFA which is equivalent to N. Which one of the following is necessarily true?",
@@ -4548,7 +4548,7 @@
  {
   "exam": "GATE-CS",
   "subject": "Theory of Computation",
-  "topic": "Undecidability",
+  "topic": "Regular Languages",
   "year": 2018,
   "type": "MCQ",
   "question": "Consider the following problems. L(G) denotes the language generated by a grammar G. L(M) denotes the language accepted by a machine M. (I) For an unrestricted grammar G and a string w, whether w is in L(G). (II) Given a Turing machine M, whether L(M) is regular. (III) Given two grammars G1 and G2, whether L(G1) = L(G2). (IV) Given an NFA N, whether there is a deterministic PDA P such that N and P accept the same language. Which one of the following statements is correct?",
