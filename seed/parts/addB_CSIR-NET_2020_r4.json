@@ -1,0 +1,210 @@
+[
+ {
+  "exam": "CSIR-NET",
+  "year": 2020,
+  "source": "CSIR-UGC NET Mathematical Sciences held 26 Nov 2020, solved question https://testbook.com/question-answer/the-seriessum_n1infty-frac-1n--637af78309d33c79cb019eb2",
+  "subject": "Mathematics",
+  "topic": "Real Analysis",
+  "type": "MCQ",
+  "difficulty": "Hard",
+  "question": "The series Σ_{n=1}^{∞} (-1)^n sin(nx) / n^{log_e n}, x ∈ ℝ, converges",
+  "options": [
+   "only for x = 0",
+   "uniformly only for x ∈ [-π, π]",
+   "uniformly only for x ∈ ℝ \\ {nπ : n ∈ ℤ}",
+   "uniformly for all x ∈ ℝ"
+  ],
+  "answer": 3,
+  "solution": "For large n, n^{log n} grows faster than n^2, so terms are bounded by 1/n^2 eventually; Weierstrass M-test gives uniform convergence on ℝ.",
+  "question_hi": "श्रेणी Σ_{n=1}^{∞} (-1)^n sin(nx) / n^{log_e n}, x ∈ ℝ, अभिसरित होती है",
+  "options_hi": [
+   "केवल x = 0 के लिए",
+   "एकसमानतः केवल x ∈ [-π, π] के लिए",
+   "एकसमानतः केवल x ∈ ℝ \\ {nπ : n ∈ ℤ} के लिए",
+   "सभी x ∈ ℝ के लिए एकसमानतः"
+  ],
+  "solution_hi": "बड़े n के लिए n^{log n}, n^2 से तेज़ बढ़ता है, अतः पद अंततः 1/n^2 से परिबद्ध हैं; वीयरस्ट्रास M-परीक्षण से ℝ पर एकसमान अभिसरण मिलता है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2020,
+  "source": "CSIR-UGC NET Mathematical Sciences held 26 Nov 2020, solved question https://testbook.com/question-answer/if-aleftbeginarrayll3-2-2-amp--637afe8ed90bbe04bd08bf3f",
+  "subject": "Mathematics",
+  "topic": "Linear Algebra",
+  "type": "MCQ",
+  "difficulty": "Medium",
+  "question": "If A = [[3, -2], [2, -1]], then A^20 equals",
+  "options": [
+   "[[41, 40], [-40, -39]]",
+   "[[41, -40], [40, -39]]",
+   "[[41, -40], [-40, -39]]",
+   "[[41, 40], [40, -39]]"
+  ],
+  "answer": 1,
+  "solution": "Induction gives A^n = [[2n+1, -2n], [2n, -(2n-1)]]; for n = 20 this is [[41, -40], [40, -39]].",
+  "question_hi": "यदि A = [[3, -2], [2, -1]], तो A^20 बराबर है",
+  "options_hi": [
+   "[[41, 40], [-40, -39]]",
+   "[[41, -40], [40, -39]]",
+   "[[41, -40], [-40, -39]]",
+   "[[41, 40], [40, -39]]"
+  ],
+  "solution_hi": "आगमन से A^n = [[2n+1, -2n], [2n, -(2n-1)]]; n = 20 के लिए यह [[41, -40], [40, -39]] है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2020,
+  "source": "CSIR-UGC NET Mathematical Sciences held 26 Nov 2020, solved question https://testbook.com/question-answer/let-enbe-a-sequence-of-subsets-of-mathb--637af0bd16aecd8cf2bc8b63",
+  "subject": "Mathematics",
+  "topic": "Real Analysis",
+  "type": "MCQ",
+  "difficulty": "Medium",
+  "question": "Let {E_n} be a sequence of subsets of ℝ. Define limsup_n E_n = ∩_{k=1}^{∞} ∪_{n=k}^{∞} E_n and liminf_n E_n = ∪_{k=1}^{∞} ∩_{n=k}^{∞} E_n. Which of the following statements is true?",
+  "options": [
+   "limsup_n E_n = liminf_n E_n",
+   "limsup_n E_n = {x : x ∈ E_n for some n}",
+   "liminf_n E_n = {x : x ∈ E_n for all but finitely many n}",
+   "liminf_n E_n = {x : x ∈ E_n for infinitely many n}"
+  ],
+  "answer": 2,
+  "solution": "x ∈ liminf E_n iff x belongs to all E_n from some index onward, i.e. for all but finitely many n.",
+  "question_hi": "मान लीजिए {E_n} ℝ के उपसमुच्चयों का अनुक्रम है। limsup_n E_n = ∩_{k=1}^{∞} ∪_{n=k}^{∞} E_n और liminf_n E_n = ∪_{k=1}^{∞} ∩_{n=k}^{∞} E_n परिभाषित करें। निम्न में से कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "limsup_n E_n = liminf_n E_n",
+   "limsup_n E_n = {x : किसी n के लिए x ∈ E_n}",
+   "liminf_n E_n = {x : परिमिततः अनेक को छोड़कर सभी n के लिए x ∈ E_n}",
+   "liminf_n E_n = {x : अनंततः अनेक n के लिए x ∈ E_n}"
+  ],
+  "solution_hi": "x ∈ liminf E_n तभी जब x किसी सूचकांक से आगे सभी E_n में हो, अर्थात परिमिततः अनेक को छोड़कर सभी n के लिए।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2020,
+  "source": "CSIR-UGC NET Mathematical Sciences held 26 Nov 2020, solved question https://testbook.com/question-answer/let-kbe-a-positive-integer-consider-the-dif--637b56406f68e9fb24d61d17",
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": "Hard",
+  "question": "Let k be a positive integer. Consider the differential equation dy/dt = y^{5k/(5k+2)} for t > 0, y(0) = 0. Which of the following statements is true?",
+  "options": [
+   "It has a unique solution which is continuously differentiable on (0, ∞).",
+   "It has at most two solutions which are continuously differentiable on (0, ∞).",
+   "It has infinitely many solutions which are continuously differentiable on (0, ∞).",
+   "It has no continuously differentiable solution on (0, ∞)."
+  ],
+  "answer": 2,
+  "solution": "The exponent 5k/(5k+2) < 1, so f(y) is not Lipschitz at y=0; besides y=0 there are solutions that stay 0 up to any time and then grow, giving infinitely many.",
+  "question_hi": "मान लीजिए k धनात्मक पूर्णांक है। अवकल समीकरण dy/dt = y^{5k/(5k+2)}, t > 0, y(0) = 0 पर विचार करें। निम्न में से कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "इसका एक अद्वितीय हल है जो (0, ∞) पर सतततः अवकलनीय है।",
+   "इसके अधिकतम दो हल हैं जो (0, ∞) पर सतततः अवकलनीय हैं।",
+   "इसके अनंततः अनेक हल हैं जो (0, ∞) पर सतततः अवकलनीय हैं।",
+   "इसका (0, ∞) पर कोई सतततः अवकलनीय हल नहीं है।"
+  ],
+  "solution_hi": "घातांक 5k/(5k+2) < 1 है, अतः f(y) y=0 पर लिपशिट्ज़ नहीं है; y=0 के अलावा ऐसे हल हैं जो किसी समय तक 0 रहकर फिर बढ़ते हैं, जिससे अनंत हल मिलते हैं।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2020,
+  "source": "CSIR-UGC NET Mathematical Sciences held 26 Nov 2020, solved question https://testbook.com/question-answer/the-general-solution-of-the-equationx-fracp--637b5abc101618d806ca5449",
+  "subject": "Mathematics",
+  "topic": "Partial Differential Equations",
+  "type": "MCQ",
+  "difficulty": "Medium",
+  "question": "The general solution of the equation x ∂z/∂x + y ∂z/∂y = 0 is",
+  "options": [
+   "z = φ(|x|/|y|), φ ∈ C^1(ℝ)",
+   "z = φ((x-1)/y), φ ∈ C^1(ℝ)",
+   "z = φ((x+1)/y), φ ∈ C^1(ℝ)",
+   "z = φ(|x| + |y|), φ ∈ C^1(ℝ)"
+  ],
+  "answer": 0,
+  "solution": "Characteristics give dx/x = dy/y, so x/y is constant along characteristics and z is an arbitrary C^1 function of |x|/|y|.",
+  "question_hi": "समीकरण x ∂z/∂x + y ∂z/∂y = 0 का व्यापक हल है",
+  "options_hi": [
+   "z = φ(|x|/|y|), φ ∈ C^1(ℝ)",
+   "z = φ((x-1)/y), φ ∈ C^1(ℝ)",
+   "z = φ((x+1)/y), φ ∈ C^1(ℝ)",
+   "z = φ(|x| + |y|), φ ∈ C^1(ℝ)"
+  ],
+  "solution_hi": "अभिलाक्षणिकों से dx/x = dy/y, अतः अभिलाक्षणिकों पर x/y अचर है और z, |x|/|y| का स्वेच्छ C^1 फलन है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2020,
+  "source": "CSIR-UGC NET Mathematical Sciences held 26 Nov 2020, solved question https://testbook.com/question-answer/given-f-g-are-continuous-functions-on-0-1-such--637afacb60c9bfb6efc81a78",
+  "subject": "Mathematics",
+  "topic": "Real Analysis",
+  "type": "MCQ",
+  "difficulty": "Medium",
+  "question": "Given f, g are continuous functions on [0, 1] such that f(0) = f(1) = 0, g(0) = g(1) = 1 and f(1/2) > g(1/2). Which of the following statements is true?",
+  "options": [
+   "There is no t ∈ [0, 1] such that f(t) = g(t).",
+   "There is exactly one t ∈ [0, 1] such that f(t) = g(t).",
+   "There are at least two t ∈ [0, 1] such that f(t) = g(t).",
+   "There are always infinitely many t ∈ [0, 1] such that f(t) = g(t)."
+  ],
+  "answer": 2,
+  "solution": "h = f - g is negative at 0 and 1 and positive at 1/2, so by the intermediate value theorem h has a zero in (0, 1/2) and another in (1/2, 1).",
+  "question_hi": "दिया है f, g [0, 1] पर सतत फलन हैं जिनके लिए f(0) = f(1) = 0, g(0) = g(1) = 1 और f(1/2) > g(1/2)। निम्न में से कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "कोई t ∈ [0, 1] नहीं है जिसके लिए f(t) = g(t)।",
+   "ठीक एक t ∈ [0, 1] है जिसके लिए f(t) = g(t)।",
+   "कम से कम दो t ∈ [0, 1] हैं जिनके लिए f(t) = g(t)।",
+   "हमेशा अनंततः अनेक t ∈ [0, 1] हैं जिनके लिए f(t) = g(t)।"
+  ],
+  "solution_hi": "h = f - g, 0 और 1 पर ऋणात्मक तथा 1/2 पर धनात्मक है, अतः मध्यवर्ती मान प्रमेय से h का एक शून्य (0, 1/2) में और दूसरा (1/2, 1) में है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2020,
+  "source": "CSIR-UGC NET Mathematical Sciences held 26 Nov 2020, solved question https://testbook.com/question-answer/for-a-positive-integer-p-consider-the-holomorphic--637b3a1c39dd32fb7d37e7e5",
+  "subject": "Mathematics",
+  "topic": "Complex Analysis",
+  "type": "MCQ",
+  "difficulty": "Hard",
+  "question": "For a positive integer p, consider the holomorphic function f(z) = sin z / z^p for z ∈ ℂ \\ {0}. For which values of p does there exist a holomorphic function g : ℂ \\ {0} → ℂ such that f(z) = g'(z) for z ∈ ℂ \\ {0}?",
+  "options": [
+   "All even integers",
+   "All odd integers",
+   "All multiples of 3",
+   "All multiples of 4"
+  ],
+  "answer": 1,
+  "solution": "An antiderivative exists iff the residue at 0 is zero. sin z / z^p has a 1/z term only when p is even, so the residue vanishes exactly for odd p.",
+  "question_hi": "धनात्मक पूर्णांक p के लिए, z ∈ ℂ \\ {0} पर होलोमॉर्फिक फलन f(z) = sin z / z^p पर विचार करें। p के किन मानों के लिए होलोमॉर्फिक फलन g : ℂ \\ {0} → ℂ विद्यमान है जिससे z ∈ ℂ \\ {0} के लिए f(z) = g'(z) हो?",
+  "options_hi": [
+   "सभी सम पूर्णांक",
+   "सभी विषम पूर्णांक",
+   "3 के सभी गुणज",
+   "4 के सभी गुणज"
+  ],
+  "solution_hi": "प्रतिअवकलज तभी विद्यमान है जब 0 पर अवशेष शून्य हो। sin z / z^p में 1/z पद केवल p सम होने पर है, अतः अवशेष ठीक विषम p के लिए शून्य है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2020,
+  "source": "CSIR-UGC NET Mathematical Sciences held 26 Nov 2020, solved question https://testbook.com/question-answer/let-x1-x2-xn-be-i-i-d-with-the-common-prob--637cb50540584a96d2c92748",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": "Hard",
+  "question": "Let X1, X2, ..., Xn be i.i.d. with the common probability mass function p(x|θ) = θ^x (1-θ)^{1-x}, x = 0 or 1, and 0 ≤ θ ≤ 1/2. Then",
+  "options": [
+   "the method of moments estimator of θ is (1/(2n)) Σ_{i=1}^n Xi",
+   "the MLE of θ is min_{1≤i≤n} Xi",
+   "the method of moments estimator of θ is min_{1≤i≤n} Xi",
+   "the MLE of θ is min{(1/n) Σ_{i=1}^n Xi, 1/2}"
+  ],
+  "answer": 3,
+  "solution": "The unconstrained Bernoulli MLE is the sample mean; with θ restricted to [0, 1/2] it is capped at 1/2, giving min{X̄, 1/2}.",
+  "question_hi": "मान लीजिए X1, X2, ..., Xn i.i.d. हैं जिनका उभयनिष्ठ प्रायिकता द्रव्यमान फलन p(x|θ) = θ^x (1-θ)^{1-x}, x = 0 या 1, और 0 ≤ θ ≤ 1/2 है। तब",
+  "options_hi": [
+   "θ का आघूर्ण-विधि आकलक (1/(2n)) Σ_{i=1}^n Xi है",
+   "θ का MLE min_{1≤i≤n} Xi है",
+   "θ का आघूर्ण-विधि आकलक min_{1≤i≤n} Xi है",
+   "θ का MLE min{(1/n) Σ_{i=1}^n Xi, 1/2} है"
+  ],
+  "solution_hi": "अप्रतिबंधित बर्नूली MLE प्रतिदर्श माध्य है; θ ∈ [0, 1/2] प्रतिबंध से यह 1/2 पर सीमित होता है, अर्थात min{X̄, 1/2}।"
+ }
+]
