@@ -1,0 +1,184 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 1998,
+  "source": "GATE-CS 1998 Q1.3 — https://gateforum.com/wp-content/uploads/2013/01/CS-1998.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Numerical Methods",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following statements applies to the bisection method used for finding roots of functions:",
+  "options": [
+   "converges within a few iterations",
+   "guaranteed to work for all continuous functions",
+   "is faster than the Newton-Raphson method",
+   "requires that there be no error in determining the sign of the function"
+  ],
+  "answer": 3,
+  "solution": "Bisection relies on the sign change across the interval, so the sign of f must be determined correctly. It is slow and needs a sign-changing bracket, not just continuity.",
+  "question_hi": "फलनों के मूल ज्ञात करने की bisection विधि पर निम्नलिखित में से कौन-सा कथन लागू होता है:",
+  "options_hi": [
+   "कुछ ही iterations में अभिसरित होती है",
+   "सभी सतत फलनों के लिए कार्य करने की गारंटी है",
+   "Newton-Raphson विधि से तेज़ है",
+   "फलन का चिह्न निर्धारित करने में कोई त्रुटि नहीं होनी चाहिए"
+  ],
+  "solution_hi": "Bisection अंतराल में चिह्न परिवर्तन पर निर्भर है, इसलिए f का चिह्न सही निर्धारित होना चाहिए। यह धीमी है और इसे केवल सततता नहीं, चिह्न-परिवर्तन वाला bracket चाहिए।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1998,
+  "source": "GATE-CS 1998 Q1.15 — https://gateforum.com/wp-content/uploads/2013/01/CS-1998.pdf",
+  "subject": "Digital Circuits",
+  "topic": "TTL Logic",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The threshold level for logic 1 in the TTL family is",
+  "options": [
+   "any voltage above 2.5 V",
+   "any voltage between 0.8 V and 5.0 V",
+   "any voltage below 5.0 V",
+   "any voltage below Vcc but above 2.8 V"
+  ],
+  "answer": 3,
+  "solution": "For TTL, a logic 1 output level is above 2.8 V (and below the supply Vcc) in the convention used in this question.",
+  "question_hi": "TTL family में logic 1 के लिए threshold level है",
+  "options_hi": [
+   "2.5 V से ऊपर कोई भी voltage",
+   "0.8 V और 5.0 V के बीच कोई भी voltage",
+   "5.0 V से नीचे कोई भी voltage",
+   "Vcc से नीचे परंतु 2.8 V से ऊपर कोई भी voltage"
+  ],
+  "solution_hi": "TTL के लिए, इस प्रश्न की परिपाटी में logic 1 output level 2.8 V से ऊपर (और supply Vcc से नीचे) होता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1998,
+  "source": "GATE-CS 1998 Q1.16 — https://gateforum.com/wp-content/uploads/2013/01/CS-1998.pdf",
+  "subject": "Computer Networks",
+  "topic": "Serial Communication",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In serial communication employing 8 data bits, a parity bit and 2 stop bits, the minimum baud rate required to sustain a transfer rate of 300 characters per second is",
+  "options": [
+   "2400 baud",
+   "19200 baud",
+   "4800 baud",
+   "1200 baud"
+  ],
+  "answer": 2,
+  "solution": "Each character needs 1 start + 8 data + 1 parity + 2 stop = 12 bits, so 300 characters/s need 3600 baud; the minimum standard rate among the options that sustains this is 4800 baud.",
+  "question_hi": "8 data bits, एक parity bit और 2 stop bits वाली serial communication में, 300 characters प्रति second की transfer rate बनाए रखने के लिए न्यूनतम baud rate है",
+  "options_hi": [
+   "2400 baud",
+   "19200 baud",
+   "4800 baud",
+   "1200 baud"
+  ],
+  "solution_hi": "प्रत्येक character को 1 start + 8 data + 1 parity + 2 stop = 12 bits चाहिए, इसलिए 300 characters/s को 3600 baud चाहिए; विकल्पों में इसे बनाए रखने वाली न्यूनतम मानक दर 4800 baud है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1998,
+  "source": "GATE-CS 1998 Q1.23 — https://gateforum.com/wp-content/uploads/2013/01/CS-1998.pdf",
+  "subject": "Discrete Mathematics",
+  "topic": "Combinatorics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "How many substrings of different lengths (non-zero) can be formed from a character string of length n?",
+  "options": [
+   "n",
+   "n^2",
+   "2^n",
+   "n(n+1)/2"
+  ],
+  "answer": 3,
+  "solution": "There are n substrings of length 1, n-1 of length 2, ..., 1 of length n, totalling n(n+1)/2.",
+  "question_hi": "लंबाई n की character string से भिन्न लंबाइयों (अशून्य) की कितनी substrings बनाई जा सकती हैं?",
+  "options_hi": [
+   "n",
+   "n^2",
+   "2^n",
+   "n(n+1)/2"
+  ],
+  "solution_hi": "लंबाई 1 की n, लंबाई 2 की n-1, ..., लंबाई n की 1 substring है, कुल n(n+1)/2।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1998,
+  "source": "GATE-CS 1998 Q1.28 — https://gateforum.com/wp-content/uploads/2013/01/CS-1998.pdf",
+  "subject": "Compiler Design",
+  "topic": "Linker",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A linker reads four modules whose lengths are 200, 800, 600 and 500 words, respectively. If they are loaded in that order, what are the relocation constants?",
+  "options": [
+   "0, 200, 500, 600",
+   "0, 200, 1000, 1600",
+   "200, 500, 600, 800",
+   "200, 700, 1300, 2100"
+  ],
+  "answer": 1,
+  "solution": "Relocation constants are cumulative starting addresses: 0, 200, 200+800=1000, and 1000+600=1600.",
+  "question_hi": "एक linker चार modules पढ़ता है जिनकी लंबाइयाँ क्रमशः 200, 800, 600 और 500 words हैं। यदि वे उसी क्रम में load हों, तो relocation constants क्या हैं?",
+  "options_hi": [
+   "0, 200, 500, 600",
+   "0, 200, 1000, 1600",
+   "200, 500, 600, 800",
+   "200, 700, 1300, 2100"
+  ],
+  "solution_hi": "Relocation constants संचयी प्रारंभिक addresses हैं: 0, 200, 200+800=1000, और 1000+600=1600।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1998,
+  "source": "GATE-CS 1998 Q2.10 — https://gateforum.com/wp-content/uploads/2013/01/CS-1998.pdf",
+  "subject": "Computer Organization",
+  "topic": "8086 Architecture",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The address space of 8086 CPU is",
+  "options": [
+   "one Megabyte",
+   "256 Kilobytes",
+   "1 K Megabytes",
+   "64 Kilobytes"
+  ],
+  "answer": 0,
+  "solution": "The 8086 has a 20-bit address bus, so it can address 2^20 = 1 megabyte.",
+  "question_hi": "8086 CPU का address space है",
+  "options_hi": [
+   "एक Megabyte",
+   "256 Kilobytes",
+   "1 K Megabytes",
+   "64 Kilobytes"
+  ],
+  "solution_hi": "8086 में 20-bit address bus है, इसलिए यह 2^20 = 1 megabyte को address कर सकता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1998,
+  "source": "GATE-CS 1998 Q2.20 — https://gateforum.com/wp-content/uploads/2013/01/CS-1998.pdf",
+  "subject": "DBMS",
+  "topic": "Storage",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Suppose the domain set of an attribute consists of signed four digit numbers. What is the percentage of reduction in storage space of this attribute if it is stored as an integer rather than in character form?",
+  "options": [
+   "80%",
+   "20%",
+   "60%",
+   "40%"
+  ],
+  "answer": 2,
+  "solution": "In character form a signed four-digit number takes 5 bytes; as a 2-byte integer it takes 2 bytes. Reduction is (5-2)/5 = 60%.",
+  "question_hi": "मान लें किसी attribute का domain set signed चार अंकों की संख्याओं का है। यदि इसे character form के बजाय integer के रूप में store किया जाए, तो storage space में प्रतिशत कमी क्या है?",
+  "options_hi": [
+   "80%",
+   "20%",
+   "60%",
+   "40%"
+  ],
+  "solution_hi": "Character form में signed चार अंकों की संख्या 5 bytes लेती है; 2-byte integer के रूप में 2 bytes। कमी (5-2)/5 = 60% है।"
+ }
+]

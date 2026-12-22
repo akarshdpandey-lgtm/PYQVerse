@@ -1,0 +1,964 @@
+[
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q2 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Electronics",
+  "topic": "Transistor thermal dissipation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If T_A = 50°C, T_J = 200°C and thermal resistance is 100°C/W, the power that a transistor 2N1701 can safely dissipate in free air will be",
+  "options": [
+   "0.5 W",
+   "1.5 W",
+   "2.5 W",
+   "3.5 W"
+  ],
+  "answer": 1,
+  "solution": "P = (T_J - T_A)/theta = (200-50)/100 = 1.5 W.",
+  "question_hi": "यदि T_A = 50°C, T_J = 200°C और thermal resistance 100°C/W है, तो transistor 2N1701 मुक्त वायु में सुरक्षित रूप से कितनी power dissipate कर सकता है?",
+  "options_hi": [
+   "0.5 W",
+   "1.5 W",
+   "2.5 W",
+   "3.5 W"
+  ],
+  "solution_hi": "P = (T_J - T_A)/theta = (200-50)/100 = 1.5 W।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q14 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Communications",
+  "topic": "Thermal noise voltage",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A device has 200 ohm equivalent noise resistance, 300 ohm input resistor and the bandwidth of the amplifier is 6 MHz. If the operating temperature of the amplifier is 290 K, the noise voltage at the input of a television RF amplifier will be nearly",
+  "options": [
+   "7 microV",
+   "5 microV",
+   "3 microV",
+   "1 microV"
+  ],
+  "answer": 0,
+  "solution": "Total R = 500 ohm; V_n = sqrt(4kTRB) = sqrt(4 x 1.38e-23 x 290 x 500 x 6e6) = about 6.9 microV, nearly 7 microV.",
+  "question_hi": "एक device का equivalent noise resistance 200 ohm, input resistor 300 ohm और amplifier की bandwidth 6 MHz है। Amplifier का operating temperature 290 K हो तो television RF amplifier के input पर noise voltage लगभग होगा",
+  "options_hi": [
+   "7 microV",
+   "5 microV",
+   "3 microV",
+   "1 microV"
+  ],
+  "solution_hi": "कुल R = 500 ohm; V_n = sqrt(4kTRB) लगभग 6.9 microV, अर्थात् लगभग 7 microV।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q16 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Communications",
+  "topic": "FM bandwidth",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A frequency modulated signal with single-tone modulation has a frequency deviation of 15 kHz and bandwidth of 50 kHz. The frequency of the modulating signal will be",
+  "options": [
+   "5 kHz",
+   "10 kHz",
+   "20 kHz",
+   "30 kHz"
+  ],
+  "answer": 1,
+  "solution": "Carson rule: BW = 2(delta f + f_m); 50 = 2(15 + f_m), so f_m = 10 kHz.",
+  "question_hi": "Single-tone modulation वाले frequency modulated signal का frequency deviation 15 kHz और bandwidth 50 kHz है। Modulating signal की frequency होगी",
+  "options_hi": [
+   "5 kHz",
+   "10 kHz",
+   "20 kHz",
+   "30 kHz"
+  ],
+  "solution_hi": "Carson rule: BW = 2(delta f + f_m); 50 = 2(15 + f_m), अतः f_m = 10 kHz।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q19 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Communications",
+  "topic": "PCM quantization levels",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The temperature of a particular place varies between 14°C and 34°C. For transmitting the temperature record using PCM, samples are quantized. If the error due to quantization is not to exceed 1% of the dynamic range, the minimum number of quantization levels that can be used will be",
+  "options": [
+   "40",
+   "50",
+   "60",
+   "70"
+  ],
+  "answer": 1,
+  "solution": "Dynamic range = 20°C; allowed error = 0.2°C = step/2, so step = 0.4°C and levels = 20/0.4 = 50.",
+  "question_hi": "किसी स्थान का temperature 14°C से 34°C के बीच बदलता है। PCM से temperature record transmit करने के लिए samples quantized किए जाते हैं। यदि quantization error dynamic range के 1% से अधिक न हो, तो quantization levels की न्यूनतम संख्या होगी",
+  "options_hi": [
+   "40",
+   "50",
+   "60",
+   "70"
+  ],
+  "solution_hi": "Dynamic range = 20°C; अनुमत error = 0.2°C = step/2, step = 0.4°C, levels = 20/0.4 = 50।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q20 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Communications",
+  "topic": "PCM levels for SNR",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A telephone signal band limited to 4 kHz is to be transmitted by PCM. If the signal to quantization noise ratio is to be at least 40 dB, the number of levels into which the signal is to be encoded will be",
+  "options": [
+   "32",
+   "64",
+   "81",
+   "128"
+  ],
+  "answer": 3,
+  "solution": "SNR_q approx 6n + 1.8 dB >= 40 gives n >= 6.4, so 7 bits and 128 levels.",
+  "question_hi": "4 kHz तक band limited telephone signal PCM द्वारा transmit किया जाना है। यदि signal to quantization noise ratio कम से कम 40 dB हो, तो signal को कितने levels में encode करना होगा?",
+  "options_hi": [
+   "32",
+   "64",
+   "81",
+   "128"
+  ],
+  "solution_hi": "SNR_q लगभग 6n + 1.8 dB >= 40 से n >= 6.4, अतः 7 bits और 128 levels।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q22 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Communications",
+  "topic": "Bandwidth-efficient modulation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If bandwidth is of primary concern, which one of the following schemes is generally not considered?",
+  "options": [
+   "PSK",
+   "ASK",
+   "DPSK",
+   "FSK"
+  ],
+  "answer": 3,
+  "solution": "FSK needs larger bandwidth than PSK/ASK/DPSK for the same bit rate, so it is not preferred when bandwidth is primary.",
+  "question_hi": "यदि bandwidth मुख्य चिंता है, तो निम्नलिखित में से कौन-सी scheme सामान्यतः नहीं चुनी जाती?",
+  "options_hi": [
+   "PSK",
+   "ASK",
+   "DPSK",
+   "FSK"
+  ],
+  "solution_hi": "समान bit rate पर FSK को PSK/ASK/DPSK से अधिक bandwidth चाहिए, इसलिए bandwidth प्राथमिक होने पर यह नहीं चुना जाता।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q26 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Signals and Systems",
+  "topic": "Step response",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Step response of the system is defined as: 1. The output due to a unit step input signal. 2. The running sum of impulse response. 3. The running integral of impulse response for a continuous-time system.",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 3,
+  "solution": "Step response is output to unit step; it equals running sum (discrete) / running integral (continuous) of impulse response.",
+  "question_hi": "System का step response परिभाषित है: 1. Unit step input signal के कारण output. 2. Impulse response का running sum. 3. Continuous-time system के लिए impulse response का running integral.",
+  "options_hi": [
+   "केवल 1 और 2",
+   "केवल 1 और 3",
+   "केवल 2 और 3",
+   "1, 2 और 3"
+  ],
+  "solution_hi": "Step response unit step का output है; यह impulse response के running sum/integral के बराबर होता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q30 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Signals and Systems",
+  "topic": "Time invariance",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following statements are correct? 1. A continuous time system is said to be time invariant if the parameters of the system do not change with time. 2. The characteristics of time-invariant system are fixed over time. 3. If the input to the time invariant system is delayed by t0 seconds, the output response is also delayed by t0 seconds.",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 3,
+  "solution": "All three statements express time invariance.",
+  "question_hi": "निम्नलिखित में से कौन-से कथन सही हैं? 1. Continuous time system time invariant है यदि उसके parameters समय के साथ न बदलें. 2. Time-invariant system की characteristics समय पर fixed रहती हैं. 3. यदि input t0 seconds delayed हो तो output response भी t0 seconds delayed होता है.",
+  "options_hi": [
+   "केवल 1 और 2",
+   "केवल 1 और 3",
+   "केवल 2 और 3",
+   "1, 2 और 3"
+  ],
+  "solution_hi": "तीनों कथन time invariance को व्यक्त करते हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q31 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Control Systems",
+  "topic": "Instability condition",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If any root of the characteristic equation has a positive real part or if there is a repeated root on the jw-axis, then the system is",
+  "options": [
+   "Limitedly stable",
+   "Conditionally stable",
+   "Stable",
+   "Unstable"
+  ],
+  "answer": 3,
+  "solution": "A right-half-plane root, or repeated jw-axis root, makes the system unstable.",
+  "question_hi": "यदि characteristic equation के किसी root का real part positive हो या jw-axis पर repeated root हो, तो system है",
+  "options_hi": [
+   "Limitedly stable",
+   "Conditionally stable",
+   "Stable",
+   "Unstable"
+  ],
+  "solution_hi": "Right-half-plane root या repeated jw-axis root system को unstable बनाता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q45 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Computer Organization",
+  "topic": "MMU components",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What are the components of a memory management unit? 1. A facility for dynamic storage relocation. 2. Provision for preventing users from sharing programs stored in memory by different users. 3. Protection of information against unauthorized access. 4. Provision for users for changing operating system functions.",
+  "options": [
+   "1 and 3 only",
+   "1 and 4 only",
+   "2 and 3 only",
+   "2 and 4 only"
+  ],
+  "answer": 0,
+  "solution": "MMU provides dynamic relocation and memory protection.",
+  "question_hi": "Memory management unit के components क्या हैं? 1. Dynamic storage relocation की सुविधा. 2. Users को अन्य users के programs share करने से रोकना. 3. Unauthorized access से information की सुरक्षा. 4. Users को operating system functions बदलने की सुविधा.",
+  "options_hi": [
+   "केवल 1 और 3",
+   "केवल 1 और 4",
+   "केवल 2 और 3",
+   "केवल 2 और 4"
+  ],
+  "solution_hi": "MMU dynamic relocation और memory protection देता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q77 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Electrical Engineering",
+  "topic": "Transformer full-load currents",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 200 kVA, 3300/240 V, 50 Hz single-phase transformer has 80 turns on the secondary winding. Assuming an ideal transformer, the primary current I1 and secondary current I2 on full load are nearly",
+  "options": [
+   "60.6 A and 833 A",
+   "72.2 A and 833 A",
+   "60.6 A and 720 A",
+   "72.2 A and 720 A"
+  ],
+  "answer": 0,
+  "solution": "I1 = 200000/3300 = 60.6 A; I2 = 200000/240 = 833 A.",
+  "question_hi": "200 kVA, 3300/240 V, 50 Hz single-phase transformer की secondary winding में 80 turns हैं। Ideal transformer मानकर full load पर primary current I1 और secondary current I2 लगभग हैं",
+  "options_hi": [
+   "60.6 A and 833 A",
+   "72.2 A and 833 A",
+   "60.6 A and 720 A",
+   "72.2 A and 720 A"
+  ],
+  "solution_hi": "I1 = 200000/3300 = 60.6 A; I2 = 200000/240 = 833 A।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q85 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Materials Science",
+  "topic": "High-technology materials",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following materials are used for high-technology applications? 1. Semi conductors 2. Bio materials 3. Smart materials",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 3,
+  "solution": "Semiconductors, biomaterials and smart materials are all high-technology materials.",
+  "question_hi": "निम्नलिखित में से कौन-से materials high-technology applications में प्रयुक्त होते हैं? 1. Semi conductors 2. Bio materials 3. Smart materials",
+  "options_hi": [
+   "केवल 1 और 2",
+   "केवल 1 और 3",
+   "केवल 2 और 3",
+   "1, 2 और 3"
+  ],
+  "solution_hi": "Semiconductors, biomaterials और smart materials सभी high-technology materials हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q90 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Materials Science",
+  "topic": "Glass viscosity points",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following points are important on the viscosity scale in the fabrication and processing of glasses? 1. Softening point 2. Working point 3. Melting point",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 3,
+  "solution": "Softening, working and melting points all lie on the glass viscosity scale.",
+  "question_hi": "Glasses के fabrication और processing में viscosity scale पर कौन-से points महत्वपूर्ण हैं? 1. Softening point 2. Working point 3. Melting point",
+  "options_hi": [
+   "केवल 1 और 2",
+   "केवल 1 और 3",
+   "केवल 2 और 3",
+   "1, 2 और 3"
+  ],
+  "solution_hi": "Softening, working और melting points सभी glass viscosity scale पर होते हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q99 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Signals and Systems",
+  "topic": "FIR linear phase multipliers",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In the realization of a length M FIR filter for a linear phase structure, the number of multipliers required is",
+  "options": [
+   "(M+1)/2",
+   "2M",
+   "M",
+   "M-1"
+  ],
+  "answer": 0,
+  "solution": "Linear-phase symmetry h(n)=h(M-1-n) halves multipliers to about (M+1)/2.",
+  "question_hi": "Linear phase structure के लिए length M FIR filter के realization में आवश्यक multipliers की संख्या है",
+  "options_hi": [
+   "(M+1)/2",
+   "2M",
+   "M",
+   "M-1"
+  ],
+  "solution_hi": "Linear-phase symmetry h(n)=h(M-1-n) multipliers को लगभग (M+1)/2 कर देती है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q100 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Computer Organization",
+  "topic": "Virtual memory usage",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following statements is not correct regarding a usage of virtual memory?",
+  "options": [
+   "To free user programs from the need to carry out storage allocation and to permit efficient sharing of the available memory space among different users",
+   "To make program independent of the configuration and capacity of the physical memory for their execution",
+   "To achieve higher CPU performance",
+   "To achieve the very low access time and cost per bit that is possible with a memory hierarchy"
+  ],
+  "answer": 2,
+  "solution": "Virtual memory eases allocation/sharing and independence from physical memory; it does not by itself give higher CPU performance.",
+  "question_hi": "Virtual memory के उपयोग के संबंध में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+  "options_hi": [
+   "User programs को storage allocation से मुक्त करना और memory space का कुशल sharing",
+   "Program को physical memory की configuration और capacity से स्वतंत्र बनाना",
+   "उच्च CPU performance प्राप्त करना",
+   "Memory hierarchy से संभव बहुत कम access time और cost per bit प्राप्त करना"
+  ],
+  "solution_hi": "Virtual memory allocation/sharing आसान करता है; स्वयं उच्च CPU performance नहीं देता।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q110 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Communications",
+  "topic": "Energy per bit",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For a total transmit power Pt of 1000 W and for a transmission rate of 50 Mbps, the energy per bit will be",
+  "options": [
+   "10 microJ",
+   "20 microJ",
+   "30 microJ",
+   "40 microJ"
+  ],
+  "answer": 1,
+  "solution": "Eb = Pt/Rb = 1000/(50 x 10^6) = 20 microJ.",
+  "question_hi": "कुल transmit power Pt = 1000 W और transmission rate 50 Mbps के लिए energy per bit होगी",
+  "options_hi": [
+   "10 microJ",
+   "20 microJ",
+   "30 microJ",
+   "40 microJ"
+  ],
+  "solution_hi": "Eb = Pt/Rb = 1000/(50 x 10^6) = 20 microJ।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q113 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Communications",
+  "topic": "Optical fibre bandwidth",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For a 300 m optical fibre cable with BLP of 600 MHz-km, the bandwidth will be",
+  "options": [
+   "8 GHz",
+   "6 GHz",
+   "4 GHz",
+   "2 GHz"
+  ],
+  "answer": 3,
+  "solution": "BW = 600 MHz-km / 0.3 km = 2000 MHz = 2 GHz.",
+  "question_hi": "600 MHz-km BLP वाले 300 m optical fibre cable की bandwidth होगी",
+  "options_hi": [
+   "8 GHz",
+   "6 GHz",
+   "4 GHz",
+   "2 GHz"
+  ],
+  "solution_hi": "BW = 600/0.3 = 2000 MHz = 2 GHz।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q116 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Digital Circuits",
+  "topic": "PLA logic levels",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Statement (I): Control logic in CMOS is constructed using two-level SOP logic and multilevel logic. Statement (II): Typical PLA uses multi-level logic.",
+  "options": [
+   "Both Statement (I) and Statement (II) are individually true and Statement (II) is the correct explanation of Statement (I)",
+   "Both Statement (I) and Statement (II) are individually true but Statement (II) is NOT the correct explanation of Statement (I)",
+   "Statement (I) is true but Statement (II) is false",
+   "Statement (I) is false but Statement (II) is true"
+  ],
+  "answer": 2,
+  "solution": "Statement I is true; a PLA is a two-level AND-OR structure, so II is false.",
+  "question_hi": "Statement (I): CMOS में control logic two-level SOP logic और multilevel logic से बनता है. Statement (II): Typical PLA multi-level logic उपयोग करता है.",
+  "options_hi": [
+   "Statement (I) और (II) दोनों individually true हैं और (II), (I) का correct explanation है",
+   "Statement (I) और (II) दोनों individually true हैं पर (II), (I) का correct explanation नहीं है",
+   "Statement (I) true है पर (II) false है",
+   "Statement (I) false है पर (II) true है"
+  ],
+  "solution_hi": "Statement I true है; PLA two-level AND-OR structure है, अतः II false है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q118 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Signals and Systems",
+  "topic": "STFT",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Statement (I): Non-stationary signals such as an image require time-frequency analysis. Statement (II): The short time Fourier transform (STFT) can map a one dimensional function f(t) into the two-dimensional function STFT(f).",
+  "options": [
+   "Both Statement (I) and Statement (II) are individually true and Statement (II) is the correct explanation of Statement (I)",
+   "Both Statement (I) and Statement (II) are individually true but Statement (II) is NOT the correct explanation of Statement (I)",
+   "Statement (I) is true but Statement (II) is false",
+   "Statement (I) is false but Statement (II) is true"
+  ],
+  "answer": 1,
+  "solution": "Both are true; II does not by itself explain I.",
+  "question_hi": "Statement (I): Image जैसे non-stationary signals को time-frequency analysis चाहिए. Statement (II): Short time Fourier transform (STFT) one dimensional function f(t) को two-dimensional function में map कर सकता है.",
+  "options_hi": [
+   "Statement (I) और (II) दोनों individually true हैं और (II), (I) का correct explanation है",
+   "Statement (I) और (II) दोनों individually true हैं पर (II), (I) का correct explanation नहीं है",
+   "Statement (I) true है पर (II) false है",
+   "Statement (I) false है पर (II) true है"
+  ],
+  "solution_hi": "दोनों true हैं; II स्वयं I का explanation नहीं है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q120 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Control Systems",
+  "topic": "Gain and phase margin",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Statement (I): For an unstable feedback system, the gain margin is negative or the phase margin is positive. Statement (II): For a stable feedback system, both gain margin and phase margin must be positive.",
+  "options": [
+   "Both Statement (I) and Statement (II) are individually true and Statement (II) is the correct explanation of Statement (I)",
+   "Both Statement (I) and Statement (II) are individually true but Statement (II) is NOT the correct explanation of Statement (I)",
+   "Statement (I) is true but Statement (II) is false",
+   "Statement (I) is false but Statement (II) is true"
+  ],
+  "answer": 3,
+  "solution": "Unstable system has negative gain/phase margin, so I false; II true.",
+  "question_hi": "Statement (I): Unstable feedback system के लिए gain margin negative या phase margin positive होता है. Statement (II): Stable feedback system के लिए gain margin और phase margin दोनों positive होने चाहिए.",
+  "options_hi": [
+   "Statement (I) और (II) दोनों individually true हैं और (II), (I) का correct explanation है",
+   "Statement (I) और (II) दोनों individually true हैं पर (II), (I) का correct explanation नहीं है",
+   "Statement (I) true है पर (II) false है",
+   "Statement (I) false है पर (II) true है"
+  ],
+  "solution_hi": "Unstable system में gain/phase margin negative होता है, अतः I false; II true है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q121 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Materials Science",
+  "topic": "Piezoelectric ceramic",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following is commonly used piezoelectric ceramics?",
+  "options": [
+   "Yttrium oxide (Y2O3)",
+   "Boron carbide (B4C)",
+   "Barium titanate (BaTiO3)",
+   "Tungsten carbide (WC)"
+  ],
+  "answer": 2,
+  "solution": "Barium titanate BaTiO3 is a common piezoelectric ceramic.",
+  "question_hi": "निम्नलिखित में से कौन commonly used piezoelectric ceramic है?",
+  "options_hi": [
+   "Yttrium oxide (Y2O3)",
+   "Boron carbide (B4C)",
+   "Barium titanate (BaTiO3)",
+   "Tungsten carbide (WC)"
+  ],
+  "solution_hi": "Barium titanate BaTiO3 common piezoelectric ceramic है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q124 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Electrical Engineering",
+  "topic": "Transformer iron loss",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "In a 440 V, 50 Hz transformer, the total iron loss is 2300 W. When the applied voltage is 220 V at 25 Hz, the total iron loss is 750 W. The eddy current loss at the normal voltage and frequency will be",
+  "options": [
+   "1600 W",
+   "1400 W",
+   "1200 W",
+   "1000 W"
+  ],
+  "answer": 0,
+  "solution": "At half V and half f, flux density is same: hysteresis halves, eddy quarters. H+E=2300 and H/2+E/4=750 give E=1600 W.",
+  "question_hi": "440 V, 50 Hz transformer में total iron loss 2300 W है। जब applied voltage 220 V, 25 Hz पर है तो total iron loss 750 W है। Normal voltage और frequency पर eddy current loss होगा",
+  "options_hi": [
+   "1600 W",
+   "1400 W",
+   "1200 W",
+   "1000 W"
+  ],
+  "solution_hi": "आधे V और आधी f पर flux density समान: hysteresis आधा, eddy चौथाई। H+E=2300 और H/2+E/4=750 से E=1600 W।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q125 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Materials Science",
+  "topic": "Meissner effect",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Type-I classified superconducting materials on the basis of magnetic response are completely in diamagnetic state where magnetic field is excluded from the body of material due to the phenomenon, known as",
+  "options": [
+   "Anisotropic effect",
+   "Meissner effect",
+   "Magnetic effect",
+   "Electrical effect"
+  ],
+  "answer": 1,
+  "solution": "Expulsion of magnetic field from a superconductor is the Meissner effect.",
+  "question_hi": "Magnetic response के आधार पर Type-I superconducting materials पूर्णतः diamagnetic state में होते हैं जहाँ magnetic field material से बाहर रहता है; इस phenomenon को कहते हैं",
+  "options_hi": [
+   "Anisotropic effect",
+   "Meissner effect",
+   "Magnetic effect",
+   "Electrical effect"
+  ],
+  "solution_hi": "Superconductor से magnetic field का निष्कासन Meissner effect है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q127 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Measurements",
+  "topic": "Precision",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following is composed of two characteristics: conformity and the number of significant figures to which measurement may be made?",
+  "options": [
+   "Sensitivity",
+   "Resolution",
+   "Accuracy",
+   "Precision"
+  ],
+  "answer": 3,
+  "solution": "Precision combines conformity (repeatability) and significant figures.",
+  "question_hi": "निम्नलिखित में से कौन दो characteristics से बनता है: conformity और significant figures की संख्या जिन तक measurement किया जा सके?",
+  "options_hi": [
+   "Sensitivity",
+   "Resolution",
+   "Accuracy",
+   "Precision"
+  ],
+  "solution_hi": "Precision में conformity (repeatability) और significant figures दोनों आते हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q128 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Measurements",
+  "topic": "Ammeter shunt",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 1-mA meter movement with an internal resistance of 100 ohm is to be converted into a 0-100 mA ammeter. The value of shunt resistance will be",
+  "options": [
+   "2.41 ohm",
+   "2.01 ohm",
+   "1.41 ohm",
+   "1.01 ohm"
+  ],
+  "answer": 3,
+  "solution": "R_sh = R_m/(n-1) = 100/(100-1) = 1.01 ohm.",
+  "question_hi": "100 ohm internal resistance वाले 1-mA meter movement को 0-100 mA ammeter में बदलना है। Shunt resistance का मान होगा",
+  "options_hi": [
+   "2.41 ohm",
+   "2.01 ohm",
+   "1.41 ohm",
+   "1.01 ohm"
+  ],
+  "solution_hi": "R_sh = R_m/(n-1) = 100/99 = 1.01 ohm।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q131 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Measurements",
+  "topic": "Static correction",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A thermometer reads 95.45°C and the static correction given in the correction curve is -0.08°C. The true value of temperature will be",
+  "options": [
+   "95.37°C",
+   "95.45°C",
+   "95.65°C",
+   "95.73°C"
+  ],
+  "answer": 0,
+  "solution": "True value = reading + correction = 95.45 - 0.08 = 95.37°C.",
+  "question_hi": "Thermometer 95.45°C पढ़ता है और correction curve में static correction -0.08°C है। Temperature का true value होगा",
+  "options_hi": [
+   "95.37°C",
+   "95.45°C",
+   "95.65°C",
+   "95.73°C"
+  ],
+  "solution_hi": "True value = reading + correction = 95.45 - 0.08 = 95.37°C।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q133 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Measurements",
+  "topic": "Resistance potentiometer",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What are the advantages of resistance potentiometer? 1. They are inexpensive 2. They are useful for measurement of large amplitudes of displacement 3. Their electrical efficiency is very high and they provide sufficient output to permit control operations without further amplification",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 3,
+  "solution": "All three are listed advantages of resistance potentiometers.",
+  "question_hi": "Resistance potentiometer के लाभ क्या हैं? 1. ये inexpensive हैं 2. Large amplitudes of displacement के measurement में उपयोगी हैं 3. इनकी electrical efficiency बहुत high है और बिना further amplification control operations के लिए पर्याप्त output देते हैं",
+  "options_hi": [
+   "केवल 1 और 2",
+   "केवल 1 और 3",
+   "केवल 2 और 3",
+   "1, 2 और 3"
+  ],
+  "solution_hi": "तीनों resistance potentiometers के लाभ हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q134 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Measurements",
+  "topic": "Thermistor features",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What are the salient features of thermistors? 1. They are compact, rugged and inexpensive 2. They have good stability when properly aged 3. The response time of thermistors can vary from a fraction of a second to minutes, depending on the size of the detecting mass and thermal capacity of the thermistor",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 3,
+  "solution": "All three are salient thermistor features.",
+  "question_hi": "Thermistors की salient features क्या हैं? 1. Compact, rugged और inexpensive 2. Properly aged होने पर good stability 3. Response time detecting mass के size और thermal capacity के अनुसार fraction of second से minutes तक बदल सकता है",
+  "options_hi": [
+   "केवल 1 और 2",
+   "केवल 1 और 3",
+   "केवल 2 और 3",
+   "1, 2 और 3"
+  ],
+  "solution_hi": "तीनों thermistor की salient features हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q135 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Measurements",
+  "topic": "Land line telemetry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following land line telemetry systems are available? 1. Voltage telemetry systems 2. Current telemetry systems 3. Position telemetry systems 4. Resistive telemetry systems",
+  "options": [
+   "1, 2 and 3 only",
+   "1, 2 and 4 only",
+   "1, 3 and 4 only",
+   "2, 3 and 4 only"
+  ],
+  "answer": 0,
+  "solution": "Voltage, current and position telemetry are the land-line types listed.",
+  "question_hi": "निम्नलिखित में से कौन-से land line telemetry systems उपलब्ध हैं? 1. Voltage telemetry 2. Current telemetry 3. Position telemetry 4. Resistive telemetry",
+  "options_hi": [
+   "केवल 1, 2 और 3",
+   "केवल 1, 2 और 4",
+   "केवल 1, 3 और 4",
+   "केवल 2, 3 और 4"
+  ],
+  "solution_hi": "Voltage, current और position telemetry land-line types हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q136 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Measurements",
+  "topic": "Platinum thermometer",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A platinum thermometer has a resistance of 100 ohm at 25°C. The resistance at 65°C for its resistance temperature coefficient of 0.00392/°C will be nearly",
+  "options": [
+   "107.3 ohm",
+   "115.7 ohm",
+   "123.3 ohm",
+   "131.7 ohm"
+  ],
+  "answer": 1,
+  "solution": "R = 100[1 + 0.00392(65-25)] = 100 x 1.1568 = 115.7 ohm.",
+  "question_hi": "Platinum thermometer का resistance 25°C पर 100 ohm है। Resistance temperature coefficient 0.00392/°C के लिए 65°C पर resistance लगभग होगा",
+  "options_hi": [
+   "107.3 ohm",
+   "115.7 ohm",
+   "123.3 ohm",
+   "131.7 ohm"
+  ],
+  "solution_hi": "R = 100[1 + 0.00392 x 40] = 115.7 ohm।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q138 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Measurements",
+  "topic": "Capacitive transducer advantages",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What are the advantages of capacitive transducers? 1. They are extremely sensitive 2. They have a high input impedance and, therefore the loading effects are minimum 3. They have a good frequency response",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 3,
+  "solution": "All three are advantages of capacitive transducers.",
+  "question_hi": "Capacitive transducers के लाभ क्या हैं? 1. अत्यधिक sensitive 2. High input impedance, इसलिए loading effects minimum 3. Good frequency response",
+  "options_hi": [
+   "केवल 1 और 2",
+   "केवल 1 और 3",
+   "केवल 2 और 3",
+   "1, 2 और 3"
+  ],
+  "solution_hi": "तीनों capacitive transducers के लाभ हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q139 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Electric Circuits",
+  "topic": "Network tree properties",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What are the properties of a tree in a network graph? 1. It consists of all the nodes of the graph. 2. If the graph has N number of nodes, the tree will have (N-1) branches. 3. There will be only one closed path in the tree.",
+  "options": [
+   "1, 2 and 3",
+   "1 and 3 only",
+   "1 and 2 only",
+   "2 and 3 only"
+  ],
+  "answer": 2,
+  "solution": "A tree includes all nodes with N-1 branches and no closed path.",
+  "question_hi": "Network graph में tree की properties क्या हैं? 1. इसमें graph के सभी nodes होते हैं. 2. Graph में N nodes हों तो tree में (N-1) branches होंगी. 3. Tree में केवल एक closed path होगा.",
+  "options_hi": [
+   "1, 2 और 3",
+   "केवल 1 और 3",
+   "केवल 1 और 2",
+   "केवल 2 और 3"
+  ],
+  "solution_hi": "Tree में सभी nodes, N-1 branches और कोई closed path नहीं होता।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q141 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Signals and Systems",
+  "topic": "Initial value theorem",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The Laplace transform of a function f(t) is F(s) = (s+2)/[(s+2)^2 + 10]. The value of f(0) will be",
+  "options": [
+   "-1",
+   "0",
+   "1",
+   "2"
+  ],
+  "answer": 2,
+  "solution": "Initial value f(0) = lim s->infinity sF(s) = 1.",
+  "question_hi": "Function f(t) का Laplace transform F(s) = (s+2)/[(s+2)^2 + 10] है। f(0) का मान होगा",
+  "options_hi": [
+   "-1",
+   "0",
+   "1",
+   "2"
+  ],
+  "solution_hi": "Initial value f(0) = lim s->infinity sF(s) = 1।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q143 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Electric Circuits",
+  "topic": "Two-port Z parameters",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider experimental readings for a two-port network: output open, V1=100 V, V2=60 V, I1=10 A, I2=0; input open, V1=30 V, V2=40 V, I1=0, I2=3 A. The values of Z11, Z12, Z21 and Z22 respectively are",
+  "options": [
+   "10 ohm, 10 ohm, 6 ohm and 13.33 ohm",
+   "6 ohm, 10 ohm, 10 ohm and 6 ohm",
+   "10 ohm, 6 ohm, 10 ohm and 13.33 ohm",
+   "6 ohm, 10 ohm, 6 ohm and 10 ohm"
+  ],
+  "answer": 0,
+  "solution": "Z11=100/10=10, Z21=60/10=6, Z12=30/3=10, Z22=40/3=13.33 ohm.",
+  "question_hi": "Two-port network के experimental readings: output open, V1=100 V, V2=60 V, I1=10 A, I2=0; input open, V1=30 V, V2=40 V, I1=0, I2=3 A. Z11, Z12, Z21 और Z22 के मान क्रमशः हैं",
+  "options_hi": [
+   "10 ohm, 10 ohm, 6 ohm and 13.33 ohm",
+   "6 ohm, 10 ohm, 10 ohm and 6 ohm",
+   "10 ohm, 6 ohm, 10 ohm and 13.33 ohm",
+   "6 ohm, 10 ohm, 6 ohm and 10 ohm"
+  ],
+  "solution_hi": "Z11=10, Z21=6, Z12=10, Z22=13.33 ohm।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q146 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Electric Circuits",
+  "topic": "Reciprocity h-parameters",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For a two-port network, the condition of reciprocity in terms of h-parameters is",
+  "options": [
+   "h12 = h21",
+   "h12 = h22",
+   "h12 = -h21",
+   "h12 = -h22"
+  ],
+  "answer": 2,
+  "solution": "Reciprocity in h-parameters: h12 = -h21.",
+  "question_hi": "Two-port network के लिए h-parameters में reciprocity की condition है",
+  "options_hi": [
+   "h12 = h21",
+   "h12 = h22",
+   "h12 = -h21",
+   "h12 = -h22"
+  ],
+  "solution_hi": "h-parameters में reciprocity: h12 = -h21।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q149 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Electric Circuits",
+  "topic": "RL impedance",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A 4 ohm resistor is connected in series with a 10 mH inductor, across a 100 V, 50 Hz voltage source. The impedance of the circuit will be",
+  "options": [
+   "5 - j3.14 ohm",
+   "5 + j3.14 ohm",
+   "4 - j3.14 ohm",
+   "4 + j3.14 ohm"
+  ],
+  "answer": 3,
+  "solution": "XL = 2 pi x 50 x 0.01 = 3.14 ohm; Z = 4 + j3.14 ohm.",
+  "question_hi": "4 ohm resistor 10 mH inductor के series में 100 V, 50 Hz voltage source से जुड़ा है। Circuit का impedance होगा",
+  "options_hi": [
+   "5 - j3.14 ohm",
+   "5 + j3.14 ohm",
+   "4 - j3.14 ohm",
+   "4 + j3.14 ohm"
+  ],
+  "solution_hi": "XL = 3.14 ohm; Z = 4 + j3.14 ohm।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q150 — https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf ; coaching key labelled, independently verified; no official UPSC key found",
+  "subject": "Electric Circuits",
+  "topic": "Series RLC current",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 100 V, 50 Hz a.c. supply is applied across a series RLC circuit having R = 10 ohm, L = 100 mH and C = 1000 microF. The current through the circuit will be",
+  "options": [
+   "4.33 angle -70.5 degree A",
+   "3.33 angle -70.5 degree A",
+   "2.33 angle -50.5 degree A",
+   "1.33 angle -50.5 degree A"
+  ],
+  "answer": 1,
+  "solution": "XL=31.4, XC=3.18 ohm; Z=10+j28.2, |Z|=29.9 ohm; I=100/29.9=3.33 A at -70.5 degree.",
+  "question_hi": "100 V, 50 Hz a.c. supply series RLC circuit पर लगाया गया है जिसमें R = 10 ohm, L = 100 mH और C = 1000 microF है। Circuit में current होगा",
+  "options_hi": [
+   "4.33 angle -70.5 degree A",
+   "3.33 angle -70.5 degree A",
+   "2.33 angle -50.5 degree A",
+   "1.33 angle -50.5 degree A"
+  ],
+  "solution_hi": "XL=31.4, XC=3.18 ohm; |Z|=29.9 ohm; I=3.33 A, angle -70.5 degree।"
+ }
+]

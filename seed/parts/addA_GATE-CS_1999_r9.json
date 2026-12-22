@@ -1,0 +1,28 @@
+[
+ {
+  "exam": "GATE-CS",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Sorting",
+  "year": 1999,
+  "type": "MCQ",
+  "question": "Suppose we want to arrange the n numbers stored in an array such that all negative values occur before all positive ones. Minimum number of exchanges required in the worst case is",
+  "options": [
+   "n - 1",
+   "n",
+   "n + 1",
+   "None of the above"
+  ],
+  "answer": 3,
+  "difficulty": 2,
+  "solution": "Each exchange can place one negative value into the negative region and one positive value into the positive region. In the worst case (positives first, negatives later) floor(n/2) exchanges are necessary and sufficient, which is none of n-1, n, n+1.",
+  "source": "GATE-CS 1999 Q (negative before positive) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1999/IFPPLXW40x5oloRM; official key not available, independently verified",
+  "question_hi": "मान लीजिए हम किसी array में रखी n संख्याओं को इस प्रकार व्यवस्थित करना चाहते हैं कि सभी ऋणात्मक मान सभी धनात्मक मानों से पहले आएँ। सबसे खराब स्थिति में आवश्यक विनिमयों (exchanges) की न्यूनतम संख्या है",
+  "options_hi": [
+   "n - 1",
+   "n",
+   "n + 1",
+   "उपर्युक्त में से कोई नहीं"
+  ],
+  "solution_hi": "प्रत्येक विनिमय एक ऋणात्मक मान को ऋणात्मक क्षेत्र में और एक धनात्मक मान को धनात्मक क्षेत्र में रख सकता है। सबसे खराब स्थिति में floor(n/2) विनिमय आवश्यक और पर्याप्त हैं, जो n-1, n, n+1 में से कोई नहीं है।"
+ }
+]

@@ -1,0 +1,54 @@
+[
+ {
+  "exam": "GATE-CS",
+  "subject": "Engineering Mathematics",
+  "topic": "Linear Algebra",
+  "year": 2000,
+  "type": "MCQ",
+  "question": "An n x n array v is defined as follows: v[i, j] = i - j for all i, j, 1 <= i <= n, 1 <= j <= n. The sum of the elements of the array v is",
+  "options": [
+   "0",
+   "n - 1",
+   "n^2 - 3n + 2",
+   "n^2 (n + 1)/2"
+  ],
+  "answer": 0,
+  "difficulty": 1,
+  "solution": "Sum over all i, j of (i - j) = n x (1 + 2 + ... + n) - n x (1 + 2 + ... + n) = 0.",
+  "source": "GATE-CS 2000 Q1.2 https://questions.examside.com/past-years/gate/question/an-n-times-n-array-v-is-defined-as-follows-vi-j-i-j-for-all-gate-cse-2000-marks-1-5xrulcn9rhlq0441.htm; official key not available, independently verified",
+  "question_hi": "एक n x n array v इस प्रकार परिभाषित है: v[i, j] = i - j, सभी i, j के लिए, 1 <= i <= n, 1 <= j <= n। array v के अवयवों का योग है",
+  "options_hi": [
+   "0",
+   "n - 1",
+   "n^2 - 3n + 2",
+   "n^2 (n + 1)/2"
+  ],
+  "solution_hi": "सभी i, j पर (i - j) का योग = n x (1 + 2 + ... + n) - n x (1 + 2 + ... + n) = 0 है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "subject": "Computer Organization",
+  "topic": "Memory",
+  "year": 2000,
+  "type": "MCQ",
+  "question": "A graphics card has on board memory of 1 MB. Which of the following modes can the card not support?",
+  "options": [
+   "1600 x 400 resolution with 256 colours on a 17-inch monitor",
+   "1600 x 400 resolution with 16 million colours on a 14-inch monitor",
+   "800 x 400 resolution with 16 million colours on a 17-inch monitor",
+   "800 x 800 resolution with 256 colours on a 14-inch monitor"
+  ],
+  "answer": 1,
+  "difficulty": 2,
+  "solution": "256 colours need 1 byte per pixel and 16 million colours need 3 bytes per pixel; monitor size does not matter. Memory needed: 1600x400x1 = 640 KB, 1600x400x3 = 1.92 MB, 800x400x3 = 960 KB, 800x800x1 = 640 KB. Only the second mode exceeds 1 MB.",
+  "source": "GATE-CS 2000 Q2.13 https://www.geeksforgeeks.org/questions/a-graphics-card-has-on-board-memory-of-1/; official key not available, independently verified",
+  "question_hi": "एक graphics card में 1 MB onboard memory है। निम्नलिखित में से कौन-सा mode card support नहीं कर सकता?",
+  "options_hi": [
+   "17-inch monitor पर 256 रंगों के साथ 1600 x 400 resolution",
+   "14-inch monitor पर 16 million रंगों के साथ 1600 x 400 resolution",
+   "17-inch monitor पर 16 million रंगों के साथ 800 x 400 resolution",
+   "14-inch monitor पर 256 रंगों के साथ 800 x 800 resolution"
+  ],
+  "solution_hi": "256 रंगों के लिए प्रति pixel 1 byte और 16 million रंगों के लिए 3 bytes चाहिए; monitor का आकार मायने नहीं रखता। आवश्यक memory: 1600x400x1 = 640 KB, 1600x400x3 = 1.92 MB, 800x400x3 = 960 KB, 800x800x1 = 640 KB। केवल दूसरा mode 1 MB से अधिक है।"
+ }
+]

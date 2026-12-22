@@ -1,0 +1,28 @@
+[
+  {
+    "exam": "GATE-CH",
+    "year": 2016,
+    "source": "GATE CH 2016 Q40 | https://msubbu.in/gate-ch/ht/HeatExchangers.htm | key independently verified",
+    "subject": "Heat Transfer",
+    "topic": "Heat exchanger performance",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "In a 1-1 pass shell and tube exchanger, steam is condensing in the shell side at a temperature (T_s) of 135oC and the cold fluid is heated from a temperature (T_1) of 20oC to a temperature (T_2) of 90oC. The energy balance equation for this heat exchanger is ln((T_s-T_1)/(T_s-T_2)) = UA/(m_dot C_P), where U is the overall heat transfer coefficient, A is the heat transfer area, m_dot is the mass flow rate of the cold fluid and C_P is its specific heat. Tube side fluid is in a turbulent flow and the heat transfer coefficient can be estimated from Nu = 0.023 (Re)^0.8 (Pr)^1/3. The condensing heat transfer coefficient in the shell side is significantly higher than the tube side heat transfer coefficient. The resistance of the wall to heat transfer is negligible. If only the mass flow rate of the cold fluid is doubled, what is the outlet temperature (in oC) of the cold fluid at steady state?",
+    "options": [
+      "80.2",
+      "84.2",
+      "87.4",
+      "88.6"
+    ],
+    "answer": 1,
+    "solution": "Initially UA/(mCp) = ln(115/45) = 0.938. Doubling flow raises h and U by 2^0.8, so new UA/(2mCp) = 0.938 x 2^0.8/2 = 0.817. Then 115/(135-T2) = e^0.817, giving T2 approx 84.2oC.",
+    "question_hi": "1-1 पास शेल-ट्यूब विनिमायक में, भाप शेल पक्ष में तापमान (T_s) 135oC पर संघनित हो रही है और ठंडा द्रव तापमान (T_1) 20oC से तापमान (T_2) 90oC तक गर्म होता है। इस ऊष्मा विनिमायक का ऊर्जा संतुलन समीकरण ln((T_s-T_1)/(T_s-T_2)) = UA/(m_dot C_P) है, जहाँ U समग्र ऊष्मा स्थानांतरण गुणांक है, A ऊष्मा स्थानांतरण क्षेत्रफल है, m_dot ठंडे द्रव की द्रव्यमान प्रवाह दर है और C_P उसकी विशिष्ट ऊष्मा है। ट्यूब-पक्ष द्रव विक्षुब्ध प्रवाह में है और ऊष्मा स्थानांतरण गुणांक Nu = 0.023 (Re)^0.8 (Pr)^1/3 से अनुमानित किया जा सकता है। शेल पक्ष में संघनन ऊष्मा स्थानांतरण गुणांक ट्यूब-पक्ष ऊष्मा स्थानांतरण गुणांक से काफी अधिक है। दीवार का ऊष्मा स्थानांतरण प्रतिरोध नगण्य है। यदि केवल ठंडे द्रव की द्रव्यमान प्रवाह दर दोगुनी कर दी जाए, तो स्थिर अवस्था में ठंडे द्रव का निर्गम तापमान (oC में) क्या है?",
+    "options_hi": [
+      "80.2",
+      "84.2",
+      "87.4",
+      "88.6"
+    ],
+    "solution_hi": "प्रारंभ में UA/(mCp) = ln(115/45) = 0.938। प्रवाह दोगुना करने से h और U, 2^0.8 गुना बढ़ते हैं, इसलिए नया UA/(2mCp) = 0.938 x 2^0.8/2 = 0.817। तब 115/(135-T2) = e^0.817, जिससे T2 लगभग 84.2oC मिलता है।"
+  }
+]

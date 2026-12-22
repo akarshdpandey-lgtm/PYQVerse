@@ -1,0 +1,340 @@
+[
+ {
+  "exam": "ESE-EE",
+  "year": 2024,
+  "source": "ESE 2024 Electrical Engineering Paper-II Series A Q107 — https://skill-lync.com/ese/electrical-2024-question-paper/part-6 ; official key unavailable; solved/independently verified",
+  "subject": "Digital Circuits",
+  "topic": "Disk rotational delay",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the approximate rotational delay if the disk drive has 8 surfaces, each surface has 1024 tracks, each track has 64 sectors, each sector can hold 512 bytes and rotation speed of 6000 r.p.m.? (It is assumed that the sector is away from head half of the track)",
+  "options": [
+   "0.005 s",
+   "0.050 s",
+   "0.500 s",
+   "0.505 s"
+  ],
+  "answer": 0,
+  "solution": "At 6000 rpm one revolution takes 60/6000=0.01 s. Half a track away means half a revolution, 0.005 s.",
+  "question_hi": "यदि डिस्क ड्राइव में 8 सतहें हैं, प्रत्येक सतह में 1024 ट्रैक, प्रत्येक ट्रैक में 64 सेक्टर, प्रत्येक सेक्टर 512 बाइट रख सकता है और घूर्णन गति 6000 r.p.m. है, तो अनुमानित घूर्णन विलंब क्या है? (माना गया है कि सेक्टर हेड से आधा ट्रैक दूर है)",
+  "options_hi": [
+   "विकल्प: 0.005 s",
+   "विकल्प: 0.050 s",
+   "विकल्प: 0.500 s",
+   "विकल्प: 0.505 s"
+  ],
+  "solution_hi": "6000 rpm पर एक चक्कर 60/6000=0.01 s लेता है। आधा ट्रैक दूर होने का अर्थ आधा चक्कर, अर्थात 0.005 s है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2024,
+  "source": "ESE 2024 Electrical Engineering Paper-II Series A Q108 — https://skill-lync.com/ese/electrical-2024-question-paper/part-6 ; official key unavailable; solved/independently verified",
+  "subject": "Digital Circuits",
+  "topic": "Pages in virtual disk",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "How many pages are in the disk, if the capacity of a virtual disk is 2 MB and each page is 2 kB in a byte-addressable system?",
+  "options": [
+   "2048",
+   "1024",
+   "100",
+   "500"
+  ],
+  "answer": 1,
+  "solution": "Number of pages = 2 MB / 2 kB = 1024.",
+  "question_hi": "यदि आभासी डिस्क की क्षमता 2 MB है और बाइट-पतायोग्य तंत्र में प्रत्येक पृष्ठ 2 kB है, तो डिस्क में कितने पृष्ठ हैं?",
+  "options_hi": [
+   "विकल्प: 2048",
+   "विकल्प: 1024",
+   "विकल्प: 100",
+   "विकल्प: 500"
+  ],
+  "solution_hi": "पृष्ठों की संख्या = 2 MB / 2 kB = 1024 है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2024,
+  "source": "ESE 2024 Electrical Engineering Paper-II Series A Q109 — https://skill-lync.com/ese/electrical-2024-question-paper/part-6 ; official key unavailable; solved/independently verified",
+  "subject": "Digital Circuits",
+  "topic": "Logging program statistics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following is used to keep the track of program statistics that may be a valuable tool for system administrators who wish to reconfigure the system to improve computing services?",
+  "options": [
+   "Programming table",
+   "Spooling",
+   "Logging",
+   "Making file"
+  ],
+  "answer": 2,
+  "solution": "Logging/accounting records program and resource usage statistics for administrators.",
+  "question_hi": "प्रोग्राम आँकड़ों का रिकॉर्ड रखने हेतु निम्न में से किसका उपयोग होता है, जो तंत्र प्रशासकों हेतु कंप्यूटिंग सेवाएँ सुधारने के लिए तंत्र पुनर्विन्यास में मूल्यवान साधन हो सकता है?",
+  "options_hi": [
+   "प्रोग्रामिंग तालिका",
+   "स्पूलिंग",
+   "लॉगिंग",
+   "फ़ाइल बनाना"
+  ],
+  "solution_hi": "लॉगिंग/लेखांकन प्रशासकों हेतु प्रोग्राम व संसाधन उपयोग आँकड़े रिकॉर्ड करता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2024,
+  "source": "ESE 2024 Electrical Engineering Paper-II Series A Q110 — https://skill-lync.com/ese/electrical-2024-question-paper/part-6 ; official key unavailable; solved/independently verified",
+  "subject": "Digital Circuits",
+  "topic": "Zero capacity message queue",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If communicating processes reside in a temporary queue and the queue has a maximum length of zero, then the link cannot have any messages waiting in it. The sender must block until the recipient receives the message. In what way can such queues be implemented?",
+  "options": [
+   "Bounded capacity",
+   "Unbounded capacity",
+   "Non-zero capacity",
+   "Zero capacity"
+  ],
+  "answer": 3,
+  "solution": "A maximum length of zero is the zero-capacity queue: no waiting messages, sender blocks until receiver receives.",
+  "question_hi": "यदि संचार प्रक्रियाएँ अस्थायी कतार में हैं और कतार की अधिकतम लंबाई शून्य है, तो लिंक में कोई संदेश प्रतीक्षा नहीं कर सकता। प्रेषक को प्राप्तकर्ता द्वारा संदेश लेने तक रुकना होगा। ऐसी कतारें किस प्रकार कार्यान्वित हो सकती हैं?",
+  "options_hi": [
+   "परिबद्ध क्षमता",
+   "अपरिबद्ध क्षमता",
+   "अशून्य क्षमता",
+   "शून्य क्षमता"
+  ],
+  "solution_hi": "अधिकतम लंबाई शून्य शून्य-क्षमता कतार है: कोई प्रतीक्षारत संदेश नहीं, प्रेषक प्राप्तकर्ता के लेने तक रुकता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2024,
+  "source": "ESE 2024 Electrical Engineering Paper-II Series A Q111 — https://skill-lync.com/ese/electrical-2024-question-paper/part-6 ; official key unavailable; solved/independently verified",
+  "subject": "Digital Circuits",
+  "topic": "Round-robin average waiting time",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider processes arriving at time 0 with CPU burst times 24 ms, 3 ms and 3 ms respectively. What is the average waiting time under Round-Robin Scheduling, if we use a time quantum of 4 milliseconds?",
+  "options": [
+   "5.66 milliseconds",
+   "3.50 milliseconds",
+   "7.00 milliseconds",
+   "6.55 milliseconds"
+  ],
+  "answer": 0,
+  "solution": "Schedule: first runs 0-4, second 4-7, third 7-10, first finishes 10-30. Waiting times are 6, 4 and 7 ms, average 17/3 = 5.66 ms.",
+  "question_hi": "समय 0 पर आने वाली प्रक्रियाओं के CPU बर्स्ट समय क्रमशः 24 ms, 3 ms और 3 ms हैं। 4 मिलीसेकंड समय क्वांटम के साथ राउंड-रॉबिन शेड्यूलिंग में औसत प्रतीक्षा समय क्या है?",
+  "options_hi": [
+   "विकल्प: 5.66 milliseconds",
+   "विकल्प: 3.50 milliseconds",
+   "विकल्प: 7.00 milliseconds",
+   "विकल्प: 6.55 milliseconds"
+  ],
+  "solution_hi": "अनुसूची: पहली 0-4, दूसरी 4-7, तीसरी 7-10 चलती है, पहली 10-30 में समाप्त होती है। प्रतीक्षा समय 6, 4 व 7 ms हैं, औसत 17/3 = 5.66 ms है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2024,
+  "source": "ESE 2024 Electrical Engineering Paper-II Series A Q85 — https://skill-lync.com/ese/electrical-2024-question-paper/part-5 ; official key unavailable; solved/independently verified",
+  "subject": "Measurements",
+  "topic": "Oscilloscope bandwidth and rise time",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If the bandwidth of an oscilloscope is given as direct current to 10 MHz, what is the fastest rise time a sine wave can have to be accurately reproduced by the instrument?",
+  "options": [
+   "35 ns",
+   "17.5 ns",
+   "0.175 s",
+   "35 s"
+  ],
+  "answer": 0,
+  "solution": "Rise time x bandwidth is about 0.35, so tr=0.35/(10 MHz)=35 ns.",
+  "question_hi": "यदि ऑसिलोस्कोप की बैंडविड्थ दिष्ट धारा से 10 MHz तक दी गई है, तो उपकरण द्वारा यथार्थ पुनरुत्पादन हेतु साइन तरंग का सबसे तेज़ उत्थान समय क्या हो सकता है?",
+  "options_hi": [
+   "विकल्प: 35 ns",
+   "विकल्प: 17.5 ns",
+   "विकल्प: 0.175 s",
+   "विकल्प: 35 s"
+  ],
+  "solution_hi": "उत्थान समय x बैंडविड्थ लगभग 0.35 होता है, अतः tr=0.35/(10 MHz)=35 ns है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2024,
+  "source": "ESE 2024 Electrical Engineering Paper-II Series A Q86 — https://skill-lync.com/ese/electrical-2024-question-paper/part-5 ; official key unavailable; solved/independently verified",
+  "subject": "Measurements",
+  "topic": "Transducer selection characteristics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the key factor that must be considered while selecting a transducer for a particular application?",
+  "options": [
+   "Only the input characteristics should be considered",
+   "Only the output characteristics should be considered",
+   "Only the transfer characteristics should be considered",
+   "Input, output and transfer characteristics should be considered"
+  ],
+  "answer": 3,
+  "solution": "Selection must match the measured quantity, give a usable output signal, and have suitable sensitivity, linearity and frequency response; all three characteristic sets matter.",
+  "question_hi": "किसी विशेष अनुप्रयोग हेतु ट्रांसड्यूसर चुनते समय कौन-सा मुख्य कारक विचार करना चाहिए?",
+  "options_hi": [
+   "केवल निवेश अभिलक्षण विचार करने चाहिए",
+   "केवल निर्गम अभिलक्षण विचार करने चाहिए",
+   "केवल अंतरण अभिलक्षण विचार करने चाहिए",
+   "निवेश, निर्गम व अंतरण अभिलक्षण विचार करने चाहिए"
+  ],
+  "solution_hi": "चयन मापी राशि से मेल खाना चाहिए, उपयोगी निर्गम संकेत देना चाहिए और उपयुक्त संवेदनशीलता, रैखिकता व आवृत्ति अनुक्रिया रखना चाहिए; तीनों अभिलक्षण महत्वपूर्ण हैं।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2024,
+  "source": "ESE 2024 Electrical Engineering Paper-II Series A Q87 — https://skill-lync.com/ese/electrical-2024-question-paper/part-5 ; official key unavailable; solved/independently verified",
+  "subject": "Measurements",
+  "topic": "Transducer output impedance source behaviour",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If a transducer has an output impedance of 1 ohm and a load resistance of 1 kohm, it behaves as",
+  "options": [
+   "A constant current source",
+   "A constant voltage source",
+   "A constant power source",
+   "A constant energy source"
+  ],
+  "answer": 1,
+  "solution": "Load voltage is 1000/1001 of open-circuit voltage, almost independent of load, so it behaves as a constant voltage source.",
+  "question_hi": "यदि ट्रांसड्यूसर की निर्गम प्रतिबाधा 1 ohm और भार प्रतिरोध 1 kohm है, तो यह व्यवहार करता है",
+  "options_hi": [
+   "स्थिर धारा स्रोत जैसा",
+   "स्थिर वोल्टेज स्रोत जैसा",
+   "स्थिर शक्ति स्रोत जैसा",
+   "स्थिर ऊर्जा स्रोत जैसा"
+  ],
+  "solution_hi": "भार वोल्टेज खुले-परिपथ वोल्टेज का 1000/1001 भाग है, लगभग भार से स्वतंत्र, अतः यह स्थिर वोल्टेज स्रोत जैसा व्यवहार करता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2024,
+  "source": "ESE 2024 Electrical Engineering Paper-II Series A Q95 — https://skill-lync.com/ese/electrical-2024-question-paper/part-5 ; official key unavailable; solved/independently verified",
+  "subject": "Electrical Machines",
+  "topic": "Induction motor gross mechanical power",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The rotor input of a three-phase induction motor running with a slip of 10% is 100 kW. What is the value of the gross power developed by the rotor?",
+  "options": [
+   "10 kW",
+   "80 kW",
+   "90 kW",
+   "95 kW"
+  ],
+  "answer": 2,
+  "solution": "Gross mechanical power=(1-s) x rotor input=0.9x100=90 kW.",
+  "question_hi": "10% सर्पण से चल रही तीन-फेज प्रेरण मोटर का रोटर निवेश 100 kW है। रोटर द्वारा विकसित सकल शक्ति का मान क्या है?",
+  "options_hi": [
+   "विकल्प: 10 kW",
+   "विकल्प: 80 kW",
+   "विकल्प: 90 kW",
+   "विकल्प: 95 kW"
+  ],
+  "solution_hi": "सकल यांत्रिक शक्ति=(1-s) x रोटर निवेश=0.9x100=90 kW है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2024,
+  "source": "ESE 2024 Electrical Engineering Paper-II Series A Q96 — https://skill-lync.com/ese/electrical-2024-question-paper/part-5 ; official key unavailable; solved/independently verified",
+  "subject": "Electrical Machines",
+  "topic": "Alternator voltage regulation leading pf",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the value of percentage voltage regulation of an alternator having 0.75 leading power factor loads, when the no-load induced e.m.f. is 2400 V and the rated terminal voltage is 3000 V?",
+  "options": [
+   "20%",
+   "-20%",
+   "25%",
+   "-25%"
+  ],
+  "answer": 1,
+  "solution": "Regulation=(E0-V)/V x100=(2400-3000)/3000x100=-20 percent; negative at leading power factor.",
+  "question_hi": "0.75 अग्रगामी शक्ति गुणांक भार वाले प्रत्यावर्तक के प्रतिशत वोल्टेज नियमन का मान क्या है, जब बिना-भार प्रेरित e.m.f. 2400 V और रेटेड टर्मिनल वोल्टेज 3000 V है?",
+  "options_hi": [
+   "विकल्प: 20%",
+   "विकल्प: -20%",
+   "विकल्प: 25%",
+   "विकल्प: -25%"
+  ],
+  "solution_hi": "नियमन=(2400-3000)/3000x100=-20 प्रतिशत है; अग्रगामी शक्ति गुणांक पर ऋणात्मक होता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2024,
+  "source": "ESE 2024 Electrical Engineering Paper-II Series A Q97 — https://skill-lync.com/ese/electrical-2024-question-paper/part-5 ; official key unavailable; solved/independently verified",
+  "subject": "Electrical Machines",
+  "topic": "Parallel alternators excitation increase",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Two identical alternators are running in parallel and carry equal loads. What will happen if the excitation of one alternator is increased without changing its steam supply?",
+  "options": [
+   "It will keep supplying almost the same load",
+   "kVAR supplied by it would decrease",
+   "kVA supplied by it would decrease",
+   "Its power factor will increase"
+  ],
+  "answer": 0,
+  "solution": "Real power is set by prime-mover steam input; raising excitation mainly increases lagging kVAR share, keeping kW load almost same.",
+  "question_hi": "दो समान प्रत्यावर्तक समानांतर चल रहे हैं और समान भार ले रहे हैं। यदि एक प्रत्यावर्तक का उत्तेजन भाप आपूर्ति बदले बिना बढ़ाया जाए तो क्या होगा?",
+  "options_hi": [
+   "यह लगभग समान भार देता रहेगा",
+   "इसके द्वारा दिया kVAR घटेगा",
+   "इसके द्वारा दिया kVA घटेगा",
+   "इसका शक्ति गुणांक बढ़ेगा"
+  ],
+  "solution_hi": "वास्तविक शक्ति प्राइम-मूवर भाप निवेश से तय होती है; उत्तेजन बढ़ाने से मुख्यतः पश्चगामी kVAR हिस्सा बढ़ता है, kW भार लगभग समान रहता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2024,
+  "source": "ESE 2024 Electrical Engineering Paper-II Series A Q98 — https://skill-lync.com/ese/electrical-2024-question-paper/part-5 ; official key unavailable; solved/independently verified",
+  "subject": "Electrical Machines",
+  "topic": "Synchronous motor excitation power factor",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A synchronous motor connected to infinite bus-bar has, at constant full load, 100% excitation and unity power factor. When there is a change in excitation only, the armature current will have",
+  "options": [
+   "Leading power factor with under-excitation",
+   "Lagging power factor with over-excitation",
+   "Leading power factor with over-excitation",
+   "No change in power factor"
+  ],
+  "answer": 2,
+  "solution": "At constant load, over-excitation moves a synchronous motor to leading power factor on the V-curve; under-excitation gives lagging.",
+  "question_hi": "अनंत बस-बार से जुड़ी तुल्यकालिक मोटर का स्थिर पूर्ण भार पर 100% उत्तेजन और इकाई शक्ति गुणांक है। केवल उत्तेजन बदलने पर आर्मेचर धारा का होगा",
+  "options_hi": [
+   "अल्प-उत्तेजन से अग्रगामी शक्ति गुणांक",
+   "अति-उत्तेजन से पश्चगामी शक्ति गुणांक",
+   "अति-उत्तेजन से अग्रगामी शक्ति गुणांक",
+   "शक्ति गुणांक में कोई परिवर्तन नहीं"
+  ],
+  "solution_hi": "स्थिर भार पर अति-उत्तेजन तुल्यकालिक मोटर को V-वक्र पर अग्रगामी शक्ति गुणांक की ओर ले जाता है; अल्प-उत्तेजन पश्चगामी देता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2024,
+  "source": "ESE 2024 Electrical Engineering Paper-II Series A Q100 — https://skill-lync.com/ese/electrical-2024-question-paper/part-5 ; official key unavailable; solved/independently verified",
+  "subject": "Electrical Machines",
+  "topic": "Ideal transformer statements",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the following statements regarding ideal transformer: 1. The winding resistances of the primary and secondary of the transformer are zero. 2. The eddy current loss of the transformer is zero. 3. The core of the transformer is having a finite permeability. Which of the above statements is/are not correct?",
+  "options": [
+   "1 and 3",
+   "2 only",
+   "3 only",
+   "1 and 2"
+  ],
+  "answer": 2,
+  "solution": "Ideal transformer has zero winding resistance and zero core loss, but infinite core permeability; statement 3 only is not correct.",
+  "question_hi": "आदर्श ट्रांसफॉर्मर संबंधी कथनों पर विचार करें: 1. प्राथमिक व द्वितीयक वाइंडिंग प्रतिरोध शून्य हैं। 2. भँवर धारा हानि शून्य है। 3. कोर की पारगम्यता परिमित है। कौन-सा कथन सही नहीं है?",
+  "options_hi": [
+   "विकल्प: 1 and 3",
+   "विकल्प: 2 only",
+   "विकल्प: 3 only",
+   "विकल्प: 1 and 2"
+  ],
+  "solution_hi": "आदर्श ट्रांसफॉर्मर में वाइंडिंग प्रतिरोध व कोर हानि शून्य होते हैं, पर कोर पारगम्यता अनंत होती है; केवल कथन 3 सही नहीं है।"
+ }
+]

@@ -1,0 +1,158 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 1992,
+  "source": "GATE CSE 1992 Q2, independently solved, https://scomcreater.com/gate-cse-1992-previous-year-questions-pyqs/ (i)",
+  "subject": "Digital Circuits",
+  "topic": "Boolean operations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The operation which is commutative but not associative is:",
+  "options": [
+   "AND",
+   "OR",
+   "EX-OR",
+   "NAND"
+  ],
+  "answer": 3,
+  "solution": "AND, OR and EX-OR are both commutative and associative. NAND is commutative, but (a NAND b) NAND c differs in general from a NAND (b NAND c).",
+  "question_hi": "वह संक्रिया जो क्रमविनिमेय है परंतु साहचर्य नहीं है:",
+  "options_hi": [
+   "AND",
+   "OR",
+   "EX-OR",
+   "NAND"
+  ],
+  "solution_hi": "AND, OR और EX-OR क्रमविनिमेय और साहचर्य दोनों हैं। NAND क्रमविनिमेय है, परंतु सामान्यतः (a NAND b) NAND c, a NAND (b NAND c) से भिन्न होता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1992,
+  "source": "GATE CSE 1992 Q2, independently solved, https://scomcreater.com/gate-cse-1992-previous-year-questions-pyqs/ (ii)",
+  "subject": "Digital Circuits",
+  "topic": "Multiplexers",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "All digital circuits can be realized using only",
+  "options": [
+   "EX-OR gates",
+   "Multiplexers",
+   "Half adders",
+   "OR gates"
+  ],
+  "answer": 1,
+  "solution": "A multiplexer with suitable constant/select inputs can realize any Boolean function (e.g. a 2:1 mux gives NOT, AND, OR), so multiplexers alone are universal; the other single gate types are not.",
+  "question_hi": "सभी डिजिटल परिपथ केवल निम्नलिखित से बनाए जा सकते हैं:",
+  "options_hi": [
+   "EX-OR गेट",
+   "मल्टीप्लेक्सर",
+   "हाफ ऐडर",
+   "OR गेट"
+  ],
+  "solution_hi": "उचित स्थिरांक/चयन निवेशों वाला मल्टीप्लेक्सर कोई भी बूलियन फलन बना सकता है (जैसे 2:1 मल्टीप्लेक्सर से NOT, AND, OR), अतः अकेले मल्टीप्लेक्सर सार्वभौमिक हैं; अन्य एकल गेट प्रकार नहीं हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1992,
+  "source": "GATE CSE 1992 Q2, independently solved, https://scomcreater.com/gate-cse-1992-previous-year-questions-pyqs/ (iv)",
+  "subject": "Computer Organization",
+  "topic": "8085 instruction set",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "PCHL is an instruction in 8085 which transfers the contents of the register pair HL to PC. This is not a very commonly used instruction as it changes the flow of control in rather 'unstructured' fashion. This instruction can be useful in implementing",
+  "options": [
+   "if ... then ... else ... construct",
+   "while ... construct",
+   "case ... construct",
+   "call ... construct"
+  ],
+  "answer": 2,
+  "solution": "Loading HL with a computed target address and executing PCHL gives a computed jump, which is exactly what a multi-way case (switch) dispatch needs.",
+  "question_hi": "PCHL 8085 का एक निर्देश है जो रजिस्टर युग्म HL की सामग्री को PC में स्थानांतरित करता है। यह नियंत्रण प्रवाह को 'असंरचित' ढंग से बदलता है। यह निर्देश निम्नलिखित को लागू करने में उपयोगी हो सकता है:",
+  "options_hi": [
+   "if ... then ... else ... संरचना",
+   "while ... संरचना",
+   "case ... संरचना",
+   "call ... संरचना"
+  ],
+  "solution_hi": "HL में गणना किया गया लक्ष्य पता रखकर PCHL चलाने से गणना-आधारित छलांग मिलती है, जो बहु-विकल्प case (switch) प्रेषण के लिए ठीक आवश्यक है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1992,
+  "source": "GATE CSE 1992 Q2, independently solved, https://scomcreater.com/gate-cse-1992-previous-year-questions-pyqs/ (xv)",
+  "subject": "Discrete Mathematics",
+  "topic": "Predicate logic",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following predicate calculus statements is valid?",
+  "options": [
+   "(∀x)P(x) ∨ (∀x)Q(x) → (∀x){P(x) ∨ Q(x)}",
+   "(∃x)P(x) ∧ (∃x)Q(x) → (∃x){P(x) ∧ Q(x)}",
+   "(∀x){P(x) ∨ Q(x)} → (∀x)P(x) ∨ (∀x)Q(x)",
+   "(∃x){P(x) ∨ Q(x)} → ¬(∀x)P(x) ∨ (∃x)Q(x)"
+  ],
+  "answer": 0,
+  "solution": "If every x satisfies P, or every x satisfies Q, then every x satisfies P∨Q, so the first implication is valid. The others fail: witnesses for P and Q may differ; P and Q may hold for different elements; and a single element satisfying only P falsifies the last.",
+  "question_hi": "निम्नलिखित विधेय कलन कथनों में से कौन-सा वैध है?",
+  "options_hi": [
+   "(∀x)P(x) ∨ (∀x)Q(x) → (∀x){P(x) ∨ Q(x)}",
+   "(∃x)P(x) ∧ (∃x)Q(x) → (∃x){P(x) ∧ Q(x)}",
+   "(∀x){P(x) ∨ Q(x)} → (∀x)P(x) ∨ (∀x)Q(x)",
+   "(∃x){P(x) ∨ Q(x)} → ¬(∀x)P(x) ∨ (∃x)Q(x)"
+  ],
+  "solution_hi": "यदि प्रत्येक x, P को संतुष्ट करता है या प्रत्येक x, Q को संतुष्ट करता है, तो प्रत्येक x, P∨Q को संतुष्ट करता है, अतः पहला निहितार्थ वैध है। शेष असफल होते हैं क्योंकि P और Q के साक्षी भिन्न हो सकते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1992,
+  "source": "GATE CSE 1992 Q2, independently solved, https://scomcreater.com/gate-cse-1992-previous-year-questions-pyqs/ (xvi)",
+  "subject": "Discrete Mathematics",
+  "topic": "Propositional logic",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following is a tautology: a ∨ b → b ∧ c, a ∧ b → b ∨ c, a ∨ b → (b → c), or a → b → (b → c)?",
+  "options": [
+   "a ∨ b → b ∧ c",
+   "a ∧ b → b ∨ c",
+   "a ∨ b → (b → c)",
+   "a → b → (b → c)"
+  ],
+  "answer": 1,
+  "solution": "If a∧b is true then b is true, so b∨c is true; hence a∧b → b∨c is always true. Each other formula is false for a=b=1, c=0 (with implication right-associative in the last).",
+  "question_hi": "निम्नलिखित में से कौन-सा पुनरुक्ति (tautology) है: a ∨ b → b ∧ c, a ∧ b → b ∨ c, a ∨ b → (b → c), या a → b → (b → c)?",
+  "options_hi": [
+   "a ∨ b → b ∧ c",
+   "a ∧ b → b ∨ c",
+   "a ∨ b → (b → c)",
+   "a → b → (b → c)"
+  ],
+  "solution_hi": "यदि a∧b सत्य है तो b सत्य है, इसलिए b∨c सत्य है; अतः a∧b → b∨c सदैव सत्य है। अन्य प्रत्येक सूत्र a=b=1, c=0 पर असत्य है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1992,
+  "source": "GATE CSE 1992 Q2, independently solved, https://scomcreater.com/gate-cse-1992-previous-year-questions-pyqs/ (xviii)",
+  "subject": "Theory of Computation",
+  "topic": "Chomsky normal form",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If G is a context-free grammar and w is a string of length l in L(G), how long is a derivation of w in G, if G is in Chomsky normal form?",
+  "options": [
+   "2l",
+   "2l + 1",
+   "2l - 1",
+   "l"
+  ],
+  "answer": 2,
+  "solution": "In CNF each production is A→BC or A→a. A derivation tree for w has l leaves, needing l terminal productions and l-1 binary productions, i.e. 2l-1 steps in all.",
+  "question_hi": "यदि G एक संदर्भ-मुक्त व्याकरण है और w, L(G) में लंबाई l की स्ट्रिंग है, तो G के चॉम्स्की सामान्य रूप में होने पर w की व्युत्पत्ति कितनी लंबी होगी?",
+  "options_hi": [
+   "2l",
+   "2l + 1",
+   "2l - 1",
+   "l"
+  ],
+  "solution_hi": "CNF में प्रत्येक उत्पादन A→BC या A→a होता है। w के व्युत्पत्ति वृक्ष में l पत्ते होते हैं, जिनके लिए l टर्मिनल उत्पादन और l-1 द्विआधारी उत्पादन चाहिए, अर्थात कुल 2l-1 चरण।"
+ }
+]

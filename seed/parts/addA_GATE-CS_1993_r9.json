@@ -1,0 +1,54 @@
+[
+ {
+  "exam": "GATE-CS",
+  "subject": "Discrete Mathematics",
+  "topic": "Propositional Logic",
+  "year": 1993,
+  "type": "MCQ",
+  "question": "The proposition p ∧ (~p ∨ q) is",
+  "options": [
+   "a tautology",
+   "logically equivalent to (p ∧ q)",
+   "logically equivalent to (p ∨ q)",
+   "a contradiction"
+  ],
+  "answer": 1,
+  "difficulty": 1,
+  "solution": "p ∧ (~p ∨ q) = (p ∧ ~p) ∨ (p ∧ q) = false ∨ (p ∧ q) = p ∧ q.",
+  "source": "GATE-CS 1993 Q (proposition) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1993/ZDMExAwA0QavGV6f; official key not available, independently verified",
+  "question_hi": "प्रतिज्ञप्ति p ∧ (~p ∨ q) है",
+  "options_hi": [
+   "एक टॉटोलॉजी",
+   "(p ∧ q) के तार्किक रूप से समतुल्य",
+   "(p ∨ q) के तार्किक रूप से समतुल्य",
+   "एक विरोधाभास"
+  ],
+  "solution_hi": "p ∧ (~p ∨ q) = (p ∧ ~p) ∨ (p ∧ q) = असत्य ∨ (p ∧ q) = p ∧ q, अतः यह (p ∧ q) के समतुल्य है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "subject": "Operating Systems",
+  "topic": "CPU Scheduling",
+  "year": 1993,
+  "type": "MCQ",
+  "question": "Jobs P, Q, R, S, T arrive at time 0+ in this order, with CPU burst times 4, 1, 8, 1, 2 respectively. Scheduling is round robin with time slice 1. What is the departure (completion) time of job P?",
+  "options": [
+   "4",
+   "10",
+   "11",
+   "12"
+  ],
+  "answer": 2,
+  "difficulty": 2,
+  "solution": "Slices: P Q R S T P R T P R P. P runs in slices ending at times 1, 6, 9 and 11, so P completes at time 11.",
+  "source": "GATE-CS 1993 Q (round robin) https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1993/2s2brI7mpVdx41wG; official key not available, independently verified",
+  "question_hi": "जॉब P, Q, R, S, T समय 0+ पर इसी क्रम में आते हैं, CPU बर्स्ट समय क्रमशः 4, 1, 8, 1, 2 हैं। टाइम स्लाइस 1 के साथ राउंड रॉबिन शेड्यूलिंग है। जॉब P का प्रस्थान (पूर्णता) समय क्या है?",
+  "options_hi": [
+   "4",
+   "10",
+   "11",
+   "12"
+  ],
+  "solution_hi": "स्लाइस क्रम: P Q R S T P R T P R P। P के स्लाइस समय 1, 6, 9 और 11 पर समाप्त होते हैं, अतः P समय 11 पर पूर्ण होता है।"
+ }
+]

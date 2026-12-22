@@ -1,0 +1,80 @@
+[
+  {
+    "exam": "GATE-CH",
+    "year": 1998,
+    "source": "GATE CH 1998 | https://msubbu.in/gate-ch/ctrl/StabilityAnalysis.htm | answer per source/independently verified",
+    "subject": "Instrumentation Engineering",
+    "topic": "Root locus branches",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "The root locus plot of the roots of the characteristic equation of a closed loop system having the open loop transfer function K(s+1)/(s(2s+1)(3s+1)) will have a definite number of loci for variation of K from 0 to infinity. The number of loci is",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "2"
+    ],
+    "answer": 1,
+    "solution": "Number of root-locus branches equals number of open-loop poles = 3 (at 0, -1/2, -1/3).",
+    "question_hi": "खुला-पाश स्थानांतरण फलन K(s+1)/(s(2s+1)(3s+1)) वाले बंद पाश निकाय के मूल पथ में पथों की संख्या है",
+    "options_hi": [
+      "1",
+      "3",
+      "4",
+      "2"
+    ],
+    "solution_hi": "मूल पथ शाखाओं की संख्या खुले-पाश ध्रुवों की संख्या के बराबर है, अर्थात 3।"
+  },
+  {
+    "exam": "GATE-CH",
+    "year": 1998,
+    "source": "GATE CH 1998 | https://msubbu.in/gate-ch/math/LaplaceTransform.htm | answer per source/independently verified",
+    "subject": "Engineering Mathematics",
+    "topic": "Laplace transform",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "The Laplace transform of the function e^(-at) has the form:",
+    "options": [
+      "1/(s+1)",
+      "1/(s(s+a))",
+      "a/s",
+      "1/(s+a)"
+    ],
+    "answer": 3,
+    "solution": "L{e^(-at)} = integral_0^infinity e^(-(s+a)t) dt = 1/(s+a).",
+    "question_hi": "फलन e^(-at) का लाप्लास रूपांतरण है:",
+    "options_hi": [
+      "1/(s+1)",
+      "1/(s(s+a))",
+      "a/s",
+      "1/(s+a)"
+    ],
+    "solution_hi": "L{e^(-at)} = 1/(s+a) होता है।"
+  },
+  {
+    "exam": "GATE-CH",
+    "year": 1998,
+    "source": "GATE CH 1998 | https://msubbu.in/gate-ch/ctrl/FeedBackControl.htm | answer per source/independently verified",
+    "subject": "Instrumentation Engineering",
+    "topic": "PI controller response",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "A proportional plus integral controller with proportional sensitivity Kc = 1 mA/mA and integral time tau_I = 1 min is initially at steady state with error signal e = 0 and controller output I at 10 mA. At time t = 0, a step change of 1 mA is given in the error signal. The output will show one of the following responses. Identify the correct one.",
+    "options": [
+      "I jumps instantaneously to 11 mA and remains at that value thereafter",
+      "I increases at a linear rate of 1 mA/min",
+      "I jumps to 11 mA and then falls exponentially at the rate of e^(-t/I)",
+      "I jumps instantaneously to 11 mA and then increases linearly at the rate of 1 mA/min"
+    ],
+    "answer": 3,
+    "solution": "Proportional action gives an instant jump Kc*e = 1 mA to 11 mA; integral action then ramps at (Kc/tau_I)e = 1 mA/min.",
+    "question_hi": "आनुपातिक संवेदनशीलता Kc = 1 mA/mA और समाकलन समय 1 min वाले PI नियंत्रक का निर्गत 10 mA है। त्रुटि में 1 mA का सोपान परिवर्तन देने पर सही प्रतिक्रिया पहचानें।",
+    "options_hi": [
+      "I तुरंत 11 mA होकर वहीं रहता है",
+      "I 1 mA/min की रैखिक दर से बढ़ता है",
+      "I 11 mA होकर चरघातांकी रूप से घटता है",
+      "I तुरंत 11 mA होकर फिर 1 mA/min की रैखिक दर से बढ़ता है"
+    ],
+    "solution_hi": "आनुपातिक क्रिया से निर्गत तुरंत 11 mA हो जाता है और समाकलन क्रिया से 1 mA/min की दर से बढ़ता है।"
+  }
+]

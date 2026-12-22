@@ -1,0 +1,80 @@
+[
+ {
+  "exam": "GATE-CH",
+  "subject": "Engineering Mathematics",
+  "topic": "Numerical Methods",
+  "year": 2017,
+  "type": "MCQ",
+  "question": "Match the problem type in Group-1 with the numerical method in Group-2. Group-1: P) System of linear algebraic equations, Q) Non-linear algebraic equations, R) Ordinary differential equations, S) Numerical integration. Group-2: I) Newton-Raphson, II) Gauss-Seidel, III) Simpson's rule, IV) Runge-Kutta. Choose the correct set of combinations.",
+  "options": [
+   "P-II, Q-I, R-III, S-IV",
+   "P-I, Q-II, R-IV, S-III",
+   "P-IV, Q-III, R-II, S-I",
+   "P-II, Q-I, R-IV, S-III"
+  ],
+  "answer": 3,
+  "difficulty": 1,
+  "solution": "Linear-Gauss-Seidel, non-linear-Newton-Raphson, ODE-Runge-Kutta, integration-Simpson.",
+  "source": "GATE CH 2017 Q38 | https://www.qualifygate.com/gate-previous-years-papers/ch/2017/ | independently solved/verified",
+  "question_hi": "समूह-1 के समस्या प्रकार को समूह-2 की संख्यात्मक विधि से मिलाएँ। समूह-1: P) रैखिक बीजगणितीय समीकरणों की प्रणाली, Q) अरैखिक बीजगणितीय समीकरण, R) साधारण अवकल समीकरण, S) संख्यात्मक समाकलन। समूह-2: I) न्यूटन-रैफसन, II) गॉस-सीडल, III) सिम्पसन नियम, IV) रुंगे-कुट्टा। संयोजनों का सही समुच्चय चुनें।",
+  "options_hi": [
+   "P-II, Q-I, R-III, S-IV",
+   "P-I, Q-II, R-IV, S-III",
+   "P-IV, Q-III, R-II, S-I",
+   "P-II, Q-I, R-IV, S-III"
+  ],
+  "solution_hi": "रैखिक-गॉस-सीडल, अरैखिक-न्यूटन-रैफसन, ODE-रुंगे-कुट्टा, समाकलन-सिम्पसन।"
+ },
+ {
+  "exam": "GATE-CH",
+  "subject": "Fluid Mechanics and Mechanical Operations",
+  "topic": "Friction Factor",
+  "year": 2017,
+  "type": "MCQ",
+  "question": "Four sets of Fanning friction factor data are given for Reynolds numbers 10^2, 10^3, 10^5, 10^5 with roughness factors k/D of 0, 0.001, 0, 0.001 respectively. Set I: f = 0.16, 0.016, 16x10^-5, 16x10^-5. Set II: f = 0.016, 0.16, 0.0055, 0.0045. Set III: f = 0.16, 0.016, 0.0045, 0.0055. Set IV: f = 0.0045, 0.0055, 0.016, 0.16. Which of the above sets of friction factor data is correct?",
+  "options": [
+   "Set I",
+   "Set II",
+   "Set III",
+   "Set IV"
+  ],
+  "answer": 2,
+  "difficulty": 2,
+  "solution": "Laminar f = 16/Re gives 0.16 and 0.016; turbulent smooth f is lower than rough, so Set III is correct.",
+  "source": "GATE CH 2017 Q46 | https://www.qualifygate.com/gate-previous-years-papers/ch/2017/ | independently solved/verified",
+  "question_hi": "रेनॉल्ड्स संख्याओं 10^2, 10^3, 10^5, 10^5 और क्रमशः खुरदरापन गुणकों k/D 0, 0.001, 0, 0.001 के लिए फैन्निंग घर्षण गुणांक आँकड़ों के चार समुच्चय दिए गए हैं। समुच्चय I: f = 0.16, 0.016, 16x10^-5, 16x10^-5। समुच्चय II: f = 0.016, 0.16, 0.0055, 0.0045। समुच्चय III: f = 0.16, 0.016, 0.0045, 0.0055। समुच्चय IV: f = 0.0045, 0.0055, 0.016, 0.16। उपर्युक्त घर्षण गुणांक आँकड़ों में से कौन-सा समुच्चय सही है?",
+  "options_hi": [
+   "समुच्चय I",
+   "समुच्चय II",
+   "समुच्चय III",
+   "समुच्चय IV"
+  ],
+  "solution_hi": "पटलीय f = 16/Re से 0.16 और 0.016 मिलते हैं; विक्षुब्ध चिकना f खुरदरे से कम होता है, अतः समुच्चय III सही है।"
+ },
+ {
+  "exam": "GATE-CH",
+  "subject": "Heat Transfer",
+  "topic": "Convection",
+  "year": 2017,
+  "type": "MCQ",
+  "question": "A fluid flows over a heated horizontal plate maintained at temperature T_w. The bulk temperature of the fluid is T_infinity. The temperature profile in the thermal boundary layer is given by T = T_w + (T_w - T_infinity)[(1/2)(y/delta_t)^3 - (3/2)(y/delta_t)], 0 <= y <= delta_t. Here y is the vertical distance from the plate, delta_t is the thickness of the thermal boundary layer and k is the thermal conductivity of the fluid. The local heat transfer coefficient is given by",
+  "options": [
+   "k/(2 delta_t)",
+   "k/delta_t",
+   "(3/2) k/delta_t",
+   "2 k/delta_t"
+  ],
+  "answer": 2,
+  "difficulty": 2,
+  "solution": "h = -k (dT/dy at y=0)/(T_w - T_infinity) = (3/2) k/delta_t.",
+  "source": "GATE CH 2017 Q50 | https://www.qualifygate.com/gate-previous-years-papers/ch/2017/ | independently solved/verified",
+  "question_hi": "तापमान T_w पर रखी गर्म क्षैतिज प्लेट पर तरल बहता है। तरल का बल्क तापमान T_infinity है। ऊष्मीय सीमा परत में तापमान प्रोफ़ाइल T = T_w + (T_w - T_infinity)[(1/2)(y/delta_t)^3 - (3/2)(y/delta_t)], 0 <= y <= delta_t द्वारा दी जाती है। यहाँ y प्लेट से ऊर्ध्वाधर दूरी, delta_t ऊष्मीय सीमा परत की मोटाई और k तरल की ऊष्मा चालकता है। स्थानीय ऊष्मा स्थानांतरण गुणांक दिया जाता है",
+  "options_hi": [
+   "k/(2 delta_t)",
+   "k/delta_t",
+   "(3/2) k/delta_t",
+   "2 k/delta_t"
+  ],
+  "solution_hi": "h = -k (y=0 पर dT/dy)/(T_w - T_infinity) = (3/2) k/delta_t।"
+ }
+]

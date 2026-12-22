@@ -1,0 +1,158 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 1999,
+  "source": "GATE CS 1999 paper Q1.9 (gateforum paper PDF; answer verified via GATE Overflow/ExamSIDE) https://gateforum.com/wp-content/uploads/2013/01/CS-1999.pdf",
+  "subject": "Operating Systems",
+  "topic": "OS abstractions and hardware",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Listed below are some operating system abstractions (left column) and hardware components (right column): (A) Thread, (B) Virtual address space, (C) File system, (D) Signal; 1. Interrupt, 2. Memory, 3. CPU, 4. Disk. Which matching is correct?",
+  "options": [
+   "(A)-2, (B)-4, (C)-3, (D)-1",
+   "(A)-1, (B)-2, (C)-3, (D)-4",
+   "(A)-3, (B)-2, (C)-4, (D)-1",
+   "(A)-4, (B)-1, (C)-2, (D)-3"
+  ],
+  "answer": 2,
+  "solution": "Thread is a virtual CPU (3), virtual address space abstracts memory (2), file system abstracts disk (4), and signal abstracts interrupt (1).",
+  "question_hi": "नीचे कुछ ऑपरेटिंग सिस्टम अमूर्तताएँ (बायाँ स्तंभ) और हार्डवेयर घटक (दायाँ स्तंभ) दिए गए हैं: (A) Thread, (B) Virtual address space, (C) File system, (D) Signal; 1. Interrupt, 2. Memory, 3. CPU, 4. Disk. सही मिलान कौन-सा है?",
+  "options_hi": [
+   "(A)-2, (B)-4, (C)-3, (D)-1",
+   "(A)-1, (B)-2, (C)-3, (D)-4",
+   "(A)-3, (B)-2, (C)-4, (D)-1",
+   "(A)-4, (B)-1, (C)-2, (D)-3"
+  ],
+  "solution_hi": "Thread आभासी CPU है (3), virtual address space मेमोरी का अमूर्तन है (2), file system डिस्क का (4) और signal इंटरप्ट का (1) अमूर्तन है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1999,
+  "source": "GATE CS 1999 paper Q1.23 (gateforum paper PDF; answer verified via GATE Overflow/ExamSIDE) https://gateforum.com/wp-content/uploads/2013/01/CS-1999.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Newton-Raphson method",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The Newton-Raphson method is to be used to find the root of the equation f(x)=0, where x0 is the initial approximation and f' is the derivative of f. The method converges",
+  "options": [
+   "always",
+   "only if f is a polynomial",
+   "only if f(x0) < 0",
+   "None of the above"
+  ],
+  "answer": 3,
+  "solution": "Convergence depends on the function and the starting point being close enough to a simple root; none of the stated conditions is necessary or sufficient.",
+  "question_hi": "समीकरण f(x)=0 का मूल ज्ञात करने के लिए Newton-Raphson विधि का उपयोग करना है, जहाँ x0 प्रारंभिक सन्निकटन है और f' , f का अवकलज है। यह विधि अभिसरित होती है",
+  "options_hi": [
+   "हमेशा",
+   "केवल यदि f बहुपद हो",
+   "केवल यदि f(x0) < 0 हो",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "अभिसरण फलन और प्रारंभिक बिंदु के मूल के पर्याप्त निकट होने पर निर्भर करता है; दी गई कोई शर्त आवश्यक या पर्याप्त नहीं है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1999,
+  "source": "GATE CS 1999 paper Q1.25 (gateforum paper PDF; answer verified via GATE Overflow/ExamSIDE) https://gateforum.com/wp-content/uploads/2013/01/CS-1999.pdf",
+  "subject": "DBMS",
+  "topic": "B-trees and B+ trees",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following is correct about B-trees and B+ trees?",
+  "options": [
+   "B-trees are for storing data on disk and B+ trees are for main memory",
+   "Range queries are faster on B+ trees",
+   "B-trees are for primary indexes and B+ trees are for secondary indexes",
+   "The height of a B+ tree is independent of the number of records"
+  ],
+  "answer": 1,
+  "solution": "In a B+ tree all keys are at the leaf level and leaves are linked in sorted order, so a range query descends once and then scans the leaf chain.",
+  "question_hi": "B-trees और B+ trees के बारे में निम्नलिखित में से कौन-सा सही है?",
+  "options_hi": [
+   "B-trees डिस्क पर डेटा रखने के लिए और B+ trees मुख्य मेमोरी के लिए होते हैं",
+   "B+ trees पर range queries तेज़ होती हैं",
+   "B-trees primary indexes के लिए और B+ trees secondary indexes के लिए होते हैं",
+   "B+ tree की ऊँचाई रिकॉर्डों की संख्या से स्वतंत्र होती है"
+  ],
+  "solution_hi": "B+ tree में सभी keys leaf स्तर पर होती हैं और leaves क्रम में जुड़ी होती हैं, इसलिए range query एक बार नीचे उतरकर leaf श्रृंखला को स्कैन करती है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1999,
+  "source": "GATE CS 1999 paper Q2.3 (gateforum paper PDF; combined options/answer via GeeksforGeeks GATE CS 1999 Q28) https://gateforum.com/wp-content/uploads/2013/01/CS-1999.pdf",
+  "subject": "Discrete Mathematics",
+  "topic": "Posets and lattices",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let L be a set with a relation R which is transitive, anti-symmetric and reflexive, and for any two elements a, b in L let the least upper bound lub(a,b) and the greatest lower bound glb(a,b) exist. Consider: (a) L is a poset, (b) L is a Boolean algebra, (c) L is a lattice, (d) None of the above. Which of the following is/are true?",
+  "options": [
+   "(a) and (b)",
+   "(a) and (c)",
+   "Only (c)",
+   "Only (b)"
+  ],
+  "answer": 1,
+  "solution": "Reflexive, anti-symmetric and transitive relation is a partial order, so L is a poset; lub and glb for every pair make it a lattice. Boolean algebra needs extra properties not given.",
+  "question_hi": "मान लीजिए L एक समुच्चय है जिस पर संबंध R संक्रामक, प्रति-सममित और स्वतुल्य है, और L के किन्हीं दो अवयवों a, b के लिए least upper bound lub(a,b) और greatest lower bound glb(a,b) विद्यमान हैं। विचार करें: (a) L एक poset है, (b) L एक Boolean algebra है, (c) L एक lattice है, (d) उपरोक्त में से कोई नहीं। निम्नलिखित में से कौन-सा/से सत्य है/हैं?",
+  "options_hi": [
+   "(a) और (b)",
+   "(a) और (c)",
+   "केवल (c)",
+   "केवल (b)"
+  ],
+  "solution_hi": "स्वतुल्य, प्रति-सममित और संक्रामक संबंध आंशिक क्रम होता है, इसलिए L poset है; हर युग्म के लिए lub और glb होने से यह lattice है। Boolean algebra के लिए अतिरिक्त गुण चाहिए जो नहीं दिए गए।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1999,
+  "source": "GATE CS 1999 paper Q2.19 (gateforum paper PDF; answer via GATE Overflow) https://gateoverflow.in/1497/gate-cse-1999-question-2-19",
+  "subject": "Computer Organization",
+  "topic": "Control unit speed",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Arrange the following configurations for CPU in decreasing order of operating speeds: hardwired control, vertical microprogramming, horizontal microprogramming.",
+  "options": [
+   "Hardwired control, vertical microprogramming, horizontal microprogramming",
+   "Hardwired control, horizontal microprogramming, vertical microprogramming",
+   "Horizontal microprogramming, vertical microprogramming, hardwired control",
+   "Vertical microprogramming, horizontal microprogramming, hardwired control"
+  ],
+  "answer": 1,
+  "solution": "Hardwired control is fastest; horizontal microprogramming drives control lines directly, while vertical microprogramming needs decoding, so it is slower.",
+  "question_hi": "CPU के निम्नलिखित विन्यासों को कार्य-गति के घटते क्रम में व्यवस्थित करें: hardwired control, vertical microprogramming, horizontal microprogramming।",
+  "options_hi": [
+   "Hardwired control, vertical microprogramming, horizontal microprogramming",
+   "Hardwired control, horizontal microprogramming, vertical microprogramming",
+   "Horizontal microprogramming, vertical microprogramming, hardwired control",
+   "Vertical microprogramming, horizontal microprogramming, hardwired control"
+  ],
+  "solution_hi": "Hardwired control सबसे तेज़ है; horizontal microprogramming नियंत्रण लाइनों को सीधे चलाती है, जबकि vertical microprogramming में decoding चाहिए, इसलिए वह धीमी है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1999,
+  "source": "GATE CS 1999 paper Q2.21 (gateforum paper PDF; answer via GATE Overflow) https://gateoverflow.in/1498/gate-cse-1999-question-2-21",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Recurrence relations",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If T1 = O(1), give the correct matching for: (M) Tn = T(n-1) + n, (N) Tn = T(n/2) + n, (O) Tn = T(n/2) + n log n, (P) Tn = T(n-1) + log n; (U) Tn = O(n), (V) Tn = O(n log n), (W) Tn = O(n^2), (X) Tn = O(log^2 n).",
+  "options": [
+   "M-W, N-V, O-U, P-X",
+   "M-W, N-U, O-X, P-V",
+   "M-V, N-W, O-X, P-U",
+   "M-W, N-U, O-V, P-V"
+  ],
+  "answer": 3,
+  "solution": "M sums 1..n giving O(n^2); N is O(n) by Master theorem; O is O(n log n); P sums log 1..log n = log(n!) = Theta(n log n).",
+  "question_hi": "यदि T1 = O(1) है, तो सही मिलान दें: (M) Tn = T(n-1) + n, (N) Tn = T(n/2) + n, (O) Tn = T(n/2) + n log n, (P) Tn = T(n-1) + log n; (U) Tn = O(n), (V) Tn = O(n log n), (W) Tn = O(n^2), (X) Tn = O(log^2 n)।",
+  "options_hi": [
+   "M-W, N-V, O-U, P-X",
+   "M-W, N-U, O-X, P-V",
+   "M-V, N-W, O-X, P-U",
+   "M-W, N-U, O-V, P-V"
+  ],
+  "solution_hi": "M में 1..n का योग O(n^2) है; N Master theorem से O(n) है; O, O(n log n) है; P में log 1..log n का योग log(n!) = Theta(n log n) है।"
+ }
+]

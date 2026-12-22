@@ -1,0 +1,80 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 1993,
+  "source": "GATE CSE 1993 Section A Q1, independently solved, https://scomcreater.com/gate-cse-1993-previous-year-questions-pyqs/",
+  "subject": "Programming",
+  "topic": "FORTRAN 77",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following is a valid FORTRAN 77 statement?",
+  "options": [
+   "DO 13 I = 1",
+   "A = DIM ***7",
+   "READ = 15.0",
+   "GO TO 3 = 10"
+  ],
+  "answer": 2,
+  "solution": "In FORTRAN, READ is not a reserved word and can be used as a variable name, so READ = 15.0 is a valid assignment. The DO statement lacks its limit, *** is not an operator, and GO TO cannot be assigned to.",
+  "question_hi": "निम्नलिखित में से कौन-सा वैध FORTRAN 77 कथन है?",
+  "options_hi": [
+   "DO 13 I = 1",
+   "A = DIM ***7",
+   "READ = 15.0",
+   "GO TO 3 = 10"
+  ],
+  "solution_hi": "FORTRAN में READ आरक्षित शब्द नहीं है और चर नाम के रूप में प्रयुक्त हो सकता है, अतः READ = 15.0 वैध असाइनमेंट है। DO कथन में सीमा नहीं है, *** संकारक नहीं है, और GO TO को असाइन नहीं किया जा सकता।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1993,
+  "source": "GATE CSE 1993 Section A Q1, independently solved, https://scomcreater.com/gate-cse-1993-previous-year-questions-pyqs/",
+  "subject": "Engineering Mathematics",
+  "topic": "Fourier series",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "From the Fourier series of the periodic function (period 2π) defined by f(x)=0 for -π<x<0 and f(x)=x for 0<x<π, by putting x=π one can deduce that the sum of the series 1 + 1/3^2 + 1/5^2 + 1/7^2 + ... is",
+  "options": [
+   "π^2/4",
+   "π^2/6",
+   "π^2/8",
+   "π^2/12"
+  ],
+  "answer": 2,
+  "solution": "The sum of reciprocals of squares of odd positive integers equals π^2/8 (it is 3/4 of ζ(2)=π^2/6, since the even terms contribute 1/4 of ζ(2)).",
+  "question_hi": "आवर्ती फलन (आवर्त 2π) f(x)=0 (-π<x<0) और f(x)=x (0<x<π) की फूरिये श्रेणी में x=π रखने पर श्रेणी 1 + 1/3^2 + 1/5^2 + 1/7^2 + ... का योग निकाला जा सकता है, जो है:",
+  "options_hi": [
+   "π^2/4",
+   "π^2/6",
+   "π^2/8",
+   "π^2/12"
+  ],
+  "solution_hi": "विषम धनात्मक पूर्णांकों के वर्गों के व्युत्क्रमों का योग π^2/8 है (यह ζ(2)=π^2/6 का 3/4 है, क्योंकि सम पद ζ(2) का 1/4 देते हैं)।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1993,
+  "source": "GATE CSE 1993 Section A Q1, independently solved, https://scomcreater.com/gate-cse-1993-previous-year-questions-pyqs/",
+  "subject": "Engineering Mathematics",
+  "topic": "Improper integrals",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Which of the following improper integrals is convergent?",
+  "options": [
+   "∫_0^1 sin x/(1 - cos x) dx",
+   "∫_0^∞ cos x/(1 + x) dx",
+   "∫_0^∞ x/(1 + x^2) dx",
+   "∫_0^1 (1 - cos x)/(x^5/2) dx"
+  ],
+  "answer": 1,
+  "solution": "∫_0^∞ cos x/(1+x) dx converges by Dirichlet's test. The first integrand behaves like 2/x near 0, the third like 1/x at infinity, and the fourth like 1/x^3 near 0, so those diverge.",
+  "question_hi": "निम्नलिखित अनुचित समाकलों में से कौन-सा अभिसारी है?",
+  "options_hi": [
+   "∫_0^1 sin x/(1 - cos x) dx",
+   "∫_0^∞ cos x/(1 + x) dx",
+   "∫_0^∞ x/(1 + x^2) dx",
+   "∫_0^1 (1 - cos x)/(x^5/2) dx"
+  ],
+  "solution_hi": "∫_0^∞ cos x/(1+x) dx डिरिख्ले परीक्षण से अभिसरित होता है। पहला समाकल्य 0 के पास 2/x जैसा, तीसरा अनंत पर 1/x जैसा और चौथा 0 के पास 1/x^3 जैसा व्यवहार करता है, अतः वे अपसरित होते हैं।"
+ }
+]

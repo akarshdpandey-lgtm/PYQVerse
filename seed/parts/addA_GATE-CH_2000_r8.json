@@ -1,0 +1,54 @@
+[
+  {
+    "exam": "GATE-CH",
+    "year": 2000,
+    "source": "GATE CH 2000 Q2-1 | https://msubbu.in/gate-ch/math/Calculus.htm | key independently verified",
+    "subject": "Engineering Mathematics",
+    "topic": "Line integrals",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "The line integral of integral_C { y/(x^2+y^2) dx - x/(x^2+y^2) dy }, where C is the unit circle around the origin traversed once in the counter-clockwise direction, is",
+    "options": [
+      "-2pi",
+      "0",
+      "2pi",
+      "pi"
+    ],
+    "answer": 0,
+    "solution": "With x=cos t, y=sin t, the integrand becomes -dt, integrated from 0 to 2pi gives -2pi.",
+    "question_hi": "integral_C { y/(x^2+y^2) dx - x/(x^2+y^2) dy } का रेखा समाकल, जहाँ C मूलबिंदु के चारों ओर वामावर्त एक बार तय किया गया एकक वृत्त है, है",
+    "options_hi": [
+      "-2pi",
+      "0",
+      "2pi",
+      "pi"
+    ],
+    "solution_hi": "x=cos t, y=sin t रखने पर समाकल्य -dt बन जाता है, 0 से 2pi तक समाकलन से -2pi मिलता है।"
+  },
+  {
+    "exam": "GATE-CH",
+    "year": 2000,
+    "source": "GATE CH 2000 Q1-3 | https://msubbu.in/gate-ch/math/DifferentialEquations.htm | key independently verified",
+    "subject": "Engineering Mathematics",
+    "topic": "Integrating factor",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "The integrating factor for the differential equation: (cos^2 x) dy/dx + y = tan x, is",
+    "options": [
+      "e^(tan x)",
+      "cos 2x",
+      "e^(-tan x)",
+      "sin 2x"
+    ],
+    "answer": 0,
+    "solution": "Divide by cos^2 x: dy/dx + sec^2 x y = tan x sec^2 x. Integrating factor = exp(integral sec^2 x dx) = e^(tan x).",
+    "question_hi": "अवकल समीकरण (cos^2 x) dy/dx + y = tan x के लिए समाकलन गुणक है",
+    "options_hi": [
+      "e^(tan x)",
+      "cos 2x",
+      "e^(-tan x)",
+      "sin 2x"
+    ],
+    "solution_hi": "cos^2 x से भाग देने पर: dy/dx + sec^2 x y = tan x sec^2 x। समाकलन गुणक = exp(integral sec^2 x dx) = e^(tan x)।"
+  }
+]

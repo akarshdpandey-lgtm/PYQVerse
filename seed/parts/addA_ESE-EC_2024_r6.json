@@ -1,0 +1,522 @@
+[
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II (Series A) — https://examarc.in/upsc-ese/q/a-cell-site-transmitter-generates-15-dbm-rf-si-upsc-ese-electronics-and-telecommunication-engineering-2024-ce9cf3a2 ; official key unavailable; solved source, answer independently verified",
+  "subject": "Communications",
+  "topic": "Link budget",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A cell-site transmitter generates +15 dBm RF signal and is connected to an antenna using an RF coaxial cable that induces a 3 dB loss. The cable has two connectors at its either end that induce a loss of 2 dB each. What is the signal level at the input of the antenna?",
+  "options": [
+   "+5 dBm",
+   "+6 dBm",
+   "+7 dBm",
+   "+8 dBm"
+  ],
+  "answer": 3,
+  "solution": "Total loss = 3 + 2+2 = 7 dB; antenna input = 15 − 7 = +8 dBm.",
+  "question_hi": "Cell-site transmitter +15 dBm RF signal उत्पन्न करता है और RF coaxial cable द्वारा antenna से जुड़ा है जिसमें 3 dB loss होता है। Cable के दोनों सिरों पर दो connectors हैं जिनमें प्रत्येक में 2 dB loss होता है। Antenna के input पर signal level क्या है?",
+  "options_hi": [
+   "+5 dBm (स्तर)",
+   "+6 dBm (स्तर)",
+   "+7 dBm (स्तर)",
+   "+8 dBm (स्तर)"
+  ],
+  "solution_hi": "कुल loss = 3 + 2+2 = 7 dB; antenna input = 15 − 7 = +8 dBm है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II (Series A) — https://examarc.in/upsc-ese/q/which-one-of-the-following-is-not-the-proper-upsc-ese-electronics-and-telecommunication-engineering-2024-2d30af60 ; official key unavailable; solved source, answer independently verified",
+  "subject": "Communications",
+  "topic": "Flooding routing",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following is not the property of flooding?",
+  "options": [
+   "An effective routing approach when the information in the routing tables is not available.",
+   "It may easily swamp the network as one packet creates multiple packets that in turn create multiples of multiple packets, generating an exponential growth rate.",
+   "TTL is used to reduce the resource consumption in the network.",
+   "It requires the network to provide multiple paths for each source-destination pair."
+  ],
+  "answer": 3,
+  "solution": "Flooding does not require pre-provided multiple paths; it simply forwards packets on all links except the incoming one.",
+  "question_hi": "निम्नलिखित में से कौन flooding का गुण नहीं है?",
+  "options_hi": [
+   "Routing tables में जानकारी उपलब्ध न होने पर प्रभावी routing approach।",
+   "यह network को आसानी से भर सकता है क्योंकि एक packet अनेक packets बनाता है जो फिर अनेक packets बनाते हैं, जिससे exponential वृद्धि होती है।",
+   "Network में resource consumption घटाने के लिए TTL प्रयुक्त होता है।",
+   "इसके लिए network को प्रत्येक source-destination pair के लिए अनेक paths देने होते हैं।"
+  ],
+  "solution_hi": "Flooding को पहले से दिए गए अनेक paths नहीं चाहिए; यह incoming link छोड़कर सभी links पर packets भेजता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II (Series A) — https://examarc.in/upsc-ese/q/which-one-of-the-following-statements-is-correct-upsc-ese-electronics-and-telecommunication-engineering-2024-e854da65 ; official key unavailable; solved source, answer independently verified",
+  "subject": "Communications",
+  "topic": "Optical connectors",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following statements is correct for ST connector?",
+  "options": [
+   "It uses a ceramic ferrule and a rugged metal housing. It is latched in place by twisting.",
+   "It has a shockproof plastic housing with a retractable shroud to protect the ceramic ferrules from damage.",
+   "It is designed for multimode data communication applications and it is used for instrumentation connections.",
+   "It allows high-density connections between network equipment in telecommunication rooms."
+  ],
+  "answer": 0,
+  "solution": "The ST connector has a ceramic ferrule in a metal housing with a bayonet (twist) latch.",
+  "question_hi": "ST connector के लिए निम्नलिखित में से कौन-सा कथन सही है?",
+  "options_hi": [
+   "इसमें ceramic ferrule और मजबूत metal housing होता है। यह घुमाकर latch होता है।",
+   "इसमें ceramic ferrules की सुरक्षा के लिए retractable shroud सहित shockproof plastic housing होता है।",
+   "यह multimode data communication applications के लिए बना है और instrumentation connections में प्रयुक्त होता है।",
+   "यह telecommunication rooms में network equipment के बीच high-density connections देता है।"
+  ],
+  "solution_hi": "ST connector में metal housing में ceramic ferrule और bayonet (twist) latch होता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II (Series A) — https://examarc.in/upsc-ese/q/network-and-switching-subsystem-does-not-hav-upsc-ese-electronics-and-telecommunication-engineering-2024-6951a7ff ; official key unavailable; solved source, answer independently verified",
+  "subject": "Communications",
+  "topic": "GSM NSS",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Network and switching subsystem does not have which one of the following switches and databases?",
+  "options": [
+   "Mobile services switching center",
+   "Home location register",
+   "Visitor location register",
+   "Operation and maintenance center"
+  ],
+  "answer": 3,
+  "solution": "NSS contains MSC, HLR and VLR; the operation and maintenance centre belongs to the OSS, not NSS.",
+  "question_hi": "Network and switching subsystem में निम्नलिखित में से कौन-सा switch/database नहीं होता?",
+  "options_hi": [
+   "Mobile services switching center (केंद्र)",
+   "Home location register (रजिस्टर)",
+   "Visitor location register (रजिस्टर)",
+   "Operation and maintenance center (केंद्र)"
+  ],
+  "solution_hi": "NSS में MSC, HLR और VLR होते हैं; operation and maintenance centre OSS से संबंधित है, NSS से नहीं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II (Series A) — https://examarc.in/upsc-ese/q/consider-the-following-statements-regarding-comm-upsc-ese-electronics-and-telecommunication-engineering-2024-3eeafc82 ; official key unavailable; solved source, answer independently verified",
+  "subject": "Analog Circuits",
+  "topic": "Common collector",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the following statements regarding common collector configuration: 1. The common-collector configuration is used primarily for impedance-matching purposes. 2. It has a high input impedance and low output impedance, opposite to that of the common-base configuration. 3. A common-collector circuit configuration is provided with the load resistor connected from emitter to ground. Which of the above statements are correct?",
+  "options": [
+   "1 and 2 only",
+   "2 and 3 only",
+   "1 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 3,
+  "solution": "Emitter follower: load at emitter, high input and low output impedance, used for impedance matching — all three hold.",
+  "question_hi": "Common collector configuration के संबंध में निम्नलिखित कथनों पर विचार करें: 1. Common-collector configuration मुख्यतः impedance-matching के लिए प्रयुक्त होता है। 2. इसकी input impedance अधिक और output impedance कम होती है। 3. Load emitter terminal पर जुड़ा होता है। उपरोक्त में से कौन-से कथन सही हैं?",
+  "options_hi": [
+   "केवल 1 और 2",
+   "केवल 2 और 3",
+   "केवल 1 और 3",
+   "1, 2 और 3"
+  ],
+  "solution_hi": "Emitter follower में load emitter पर होता है, input impedance अधिक और output impedance कम होती है, और यह impedance matching के लिए प्रयुक्त होता है — तीनों सही हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II (Series A) — https://examarc.in/upsc-ese/q/which-one-of-the-following-mid-band-frequency-of-upsc-ese-electronics-and-telecommunication-engineering-2024-055bb51d ; official key unavailable; solved source, answer independently verified",
+  "subject": "Communications",
+  "topic": "FM receiver IF",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following mid-band frequencies of IF section is used in FM radio?",
+  "options": [
+   "100.7 MHz",
+   "10.7 MHz",
+   "0.455 MHz",
+   "455 MHz"
+  ],
+  "answer": 1,
+  "solution": "FM receivers use a standard IF of 10.7 MHz.",
+  "question_hi": "FM radio में IF section की निम्नलिखित में से कौन-सी mid-band frequency प्रयुक्त होती है?",
+  "options_hi": [
+   "100.7 MHz (आवृत्ति)",
+   "10.7 MHz (आवृत्ति)",
+   "0.455 MHz (आवृत्ति)",
+   "455 MHz (आवृत्ति)"
+  ],
+  "solution_hi": "FM receivers में मानक IF 10.7 MHz होती है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II (Series A) — https://examarc.in/upsc-ese/q/the-conversion-efficiency-of-fuel-cells-is-appro-upsc-ese-electronics-and-telecommunication-engineering-2024-d7852109 ; official key unavailable; solved source, answer independently verified",
+  "subject": "Electronics",
+  "topic": "Fuel cells",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The conversion efficiency of fuel cells is approximately:",
+  "options": [
+   "50%",
+   "60%",
+   "70%",
+   "80%"
+  ],
+  "answer": 1,
+  "solution": "Fuel cells convert chemical energy to electricity at roughly 60% efficiency.",
+  "question_hi": "Fuel cells की conversion efficiency लगभग होती है:",
+  "options_hi": [
+   "50% (प्रतिशत)",
+   "60% (प्रतिशत)",
+   "70% (प्रतिशत)",
+   "80% (प्रतिशत)"
+  ],
+  "solution_hi": "Fuel cells रासायनिक ऊर्जा को लगभग 60% efficiency से विद्युत में बदलती हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II (Series A) — https://examarc.in/upsc-ese/q/consider-the-following-drawbacks-of-avalanche-ph-upsc-ese-electronics-and-telecommunication-engineering-2024-749fe320 ; official key unavailable; solved source, answer independently verified",
+  "subject": "Electronic Devices",
+  "topic": "Avalanche photodiode",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the following drawbacks of avalanche photodiodes: 1. Fabrication difficulties due to their more complex structure and hence increased cost. 2. The random nature of the gain mechanism which gives an additional noise contribution. 3. The high bias voltages required particularly for silicon devices (150 to 400 V) which although lower for germanium and InGaAs APDs (20 to 40 V) are similarly wavelength dependent. Which of the above drawbacks is/are correct?",
+  "options": [
+   "1 and 3 only",
+   "2 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 3,
+  "solution": "APDs are complex/costly to fabricate, have excess noise from random multiplication, and need high bias — all three.",
+  "question_hi": "Avalanche photodiodes की निम्नलिखित कमियों पर विचार करें: 1. अधिक जटिल संरचना के कारण fabrication कठिनाइयाँ और लागत वृद्धि। 2. Gain mechanism की यादृच्छिक प्रकृति जो excess noise देती है। 3. उच्च bias voltage आवश्यक। उपरोक्त में से कौन-से कथन सही हैं?",
+  "options_hi": [
+   "केवल 1 और 3",
+   "केवल 2",
+   "केवल 2 और 3",
+   "1, 2 और 3"
+  ],
+  "solution_hi": "APDs बनाना जटिल/महँगा है, यादृच्छिक multiplication से excess noise होता है और उच्च bias चाहिए — तीनों सही हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II (Series A) — https://examarc.in/upsc-ese/q/consider-the-following-statements-regarding-the-upsc-ese-electronics-and-telecommunication-engineering-2024-da314679 ; official key unavailable; solved source, answer independently verified",
+  "subject": "Electronic Devices",
+  "topic": "BJT vs FET",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements regarding the BJT and FET: 1. BJT is a voltage-controlled device and FET is a current-controlled device. 2. In both BJT and FET, the output current is the controlled variable. 3. Due to high input characteristics of FETs, the ac equivalent model is somewhat complex than that employed for the BJTs. Which of the above statements is/are not correct?",
+  "options": [
+   "1 only",
+   "1 and 2",
+   "1 and 3",
+   "2 and 3"
+  ],
+  "answer": 2,
+  "solution": "Statement 1 reverses BJT/FET control; statement 3 is wrong because high FET input impedance makes its ac model simpler. Statement 2 is correct.",
+  "question_hi": "BJT और FET के संबंध में निम्नलिखित कथनों पर विचार करें: 1. BJT voltage-controlled device है और FET current-controlled device है। 2. BJT और FET दोनों में output current नियंत्रित राशि है। 3. FETs की उच्च input characteristics के कारण ac equivalent model BJTs के model से कुछ जटिल होता है। उपरोक्त में से कौन-से कथन सही नहीं हैं?",
+  "options_hi": [
+   "केवल 1",
+   "1 और 2",
+   "1 और 3",
+   "2 और 3"
+  ],
+  "solution_hi": "कथन 1 BJT/FET नियंत्रण को उलट देता है; कथन 3 गलत है क्योंकि उच्च FET input impedance उसका ac model सरल बनाती है। कथन 2 सही है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II (Series A) — https://examarc.in/upsc-ese/q/how-many-numbers-of-unique-states-are-possible-i-upsc-ese-electronics-and-telecommunication-engineering-2024-93249be7 ; official key unavailable; solved source, answer independently verified",
+  "subject": "Digital Circuits",
+  "topic": "Twisted ring counter",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "How many unique states are possible in a twisted ring counter with 5 flip-flops?",
+  "options": [
+   "32",
+   "5",
+   "10",
+   "16"
+  ],
+  "answer": 2,
+  "solution": "A twisted-ring (Johnson) counter with n flip-flops has 2n states; for n = 5, 10 states.",
+  "question_hi": "5 flip-flops वाले twisted ring counter में कितने unique states संभव हैं?",
+  "options_hi": [
+   "32 (अवस्थाएँ)",
+   "5 (अवस्थाएँ)",
+   "10 (अवस्थाएँ)",
+   "16 (अवस्थाएँ)"
+  ],
+  "solution_hi": "n flip-flops वाले twisted-ring (Johnson) counter में 2n states होते हैं; n = 5 के लिए 10 states हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II (Series A) — https://examarc.in/upsc-ese/q/matched-z-transformation-method-is-used-to-desig-upsc-ese-electronics-and-telecommunication-engineering-2024-09b11bc4 ; official key unavailable; solved source, answer independently verified",
+  "subject": "Signals and Systems",
+  "topic": "IIR filter design",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Matched-z transformation method is used to design:",
+  "options": [
+   "Inverse Chebyshev filter",
+   "Non-recursive filters",
+   "All-pole filters",
+   "Recursive filters"
+  ],
+  "answer": 3,
+  "solution": "Matched-z transform maps analog poles/zeros to design recursive (IIR) digital filters.",
+  "question_hi": "Matched-z transformation method किसे design करने में प्रयुक्त होती है?",
+  "options_hi": [
+   "Inverse Chebyshev filter (छननी)",
+   "Non-recursive filters (छननी)",
+   "All-pole filters (छननी)",
+   "Recursive filters (छननी)"
+  ],
+  "solution_hi": "Matched-z transform analog poles/zeros को map करके recursive (IIR) digital filters design करता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II (Series A) — https://examarc.in/upsc-ese/q/consider-the-following-statements-regarding-the-upsc-ese-electronics-and-telecommunication-engineering-2024-3656bf89 ; official key unavailable; solved source, answer independently verified",
+  "subject": "Electromagnetics",
+  "topic": "Antenna arrays",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements regarding antenna arrays: 1. A broadside array has its maximum radiation directed along the axis of the array. 2. An end-fire array has its maximum radiation directed along the axis of the array. 3. The resultant pattern for an array, known as pattern multiplication, is the product of the unit pattern and the group pattern. Which of the above statements is/are correct?",
+  "options": [
+   "1 and 2",
+   "1 and 3",
+   "2 and 3",
+   "2 only"
+  ],
+  "answer": 2,
+  "solution": "Broadside maximum is perpendicular to the axis (1 false); end-fire maximum is along the axis and pattern multiplication holds (2, 3 true).",
+  "question_hi": "Antenna arrays के संबंध में निम्नलिखित कथनों पर विचार करें: 1. Broadside array का अधिकतम radiation array के axis की दिशा में होता है। 2. End-fire array का अधिकतम radiation array के axis की दिशा में होता है। 3. Array का परिणामी pattern, जिसे pattern multiplication कहते हैं, unit pattern और group pattern का गुणनफल होता है। उपरोक्त में से कौन-से कथन सही हैं?",
+  "options_hi": [
+   "1 और 2",
+   "1 और 3",
+   "2 और 3",
+   "केवल 2"
+  ],
+  "solution_hi": "Broadside अधिकतम axis के लंबवत होता है (कथन 1 असत्य); end-fire अधिकतम axis की दिशा में होता है और pattern multiplication सही है (कथन 2, 3 सत्य)।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II (Series A) — https://examarc.in/upsc-ese/q/in-angle-modulation-which-of-the-following-two-upsc-ese-electronics-and-telecommunication-engineering-2024-139d7c9b ; official key unavailable; solved source, answer independently verified",
+  "subject": "Communications",
+  "topic": "Angle modulation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In angle modulation, which of the following two factors limit the value of the modulation index β?",
+  "options": [
+   "Channel bandwidth and received power",
+   "Pre-emphasis and de-emphasis",
+   "Received noise power and signal power",
+   "Pre-emphasis and received noise power"
+  ],
+  "answer": 0,
+  "solution": "Larger β widens bandwidth and demands more received power, so channel bandwidth and received power limit β.",
+  "question_hi": "Angle modulation में निम्नलिखित में से कौन-से दो कारक modulation index β का मान सीमित करते हैं?",
+  "options_hi": [
+   "Channel bandwidth और received power",
+   "Pre-emphasis और de-emphasis",
+   "Received noise power और signal power",
+   "Pre-emphasis और received noise power"
+  ],
+  "solution_hi": "बड़ा β bandwidth बढ़ाता है और अधिक received power माँगता है, अतः channel bandwidth और received power β को सीमित करते हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II (Series A) — https://examarc.in/upsc-ese/q/in-a-4-bit-serial-in-serial-out-shift-right-mod-upsc-ese-electronics-and-telecommunication-engineering-2024-d8a9848a ; official key unavailable; solved source, answer independently verified",
+  "subject": "Digital Circuits",
+  "topic": "Shift register",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a 4-bit serial-in serial-out (shift right mode) shift register using D flip-flops (negative edge triggered), all the flip-flops initially are in reset condition, i.e. Q3Q2Q1Q0 = 0000. The number of negative edges required to store the binary bit pattern 1110 is:",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 1,
+  "solution": "Shifting in 1, 1, 1 successively (starting from reset) stores 1110 after 3 negative edges.",
+  "question_hi": "D flip-flops (negative edge triggered) वाले 4-bit serial-in serial-out (shift right mode) shift register में सभी flip-flops प्रारंभ में reset अवस्था में हैं, अर्थात Q3Q2Q1Q0 = 0000। Binary bit pattern 1110 संग्रहित करने के लिए आवश्यक negative edges की संख्या है:",
+  "options_hi": [
+   "2 (किनारे)",
+   "3 (किनारे)",
+   "4 (किनारे)",
+   "5 (किनारे)"
+  ],
+  "solution_hi": "Reset से शुरू करके 1, 1, 1 क्रमशः shift करने पर 3 negative edges के बाद 1110 संग्रहित होता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II (Series A) — https://examarc.in/upsc-ese/q/an-amplifier-without-any-feedback-has-midband-ga-upsc-ese-electronics-and-telecommunication-engineering-2024-e4b4aa87 ; official key unavailable; solved source, answer independently verified",
+  "subject": "Analog Circuits",
+  "topic": "Feedback bandwidth",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An amplifier without any feedback has midband gain of −1000, lower 3-dB frequency f1 = 5 kHz and upper 3-dB frequency f2 = 50 kHz. If a voltage-series negative feedback with feedback factor of −0.1 is used in the amplifier, then the lower and upper 3-dB frequencies of the resultant amplifier are respectively:",
+  "options": [
+   "4.94 Hz and 5.05 kHz",
+   "5.05 MHz and 49.50 MHz",
+   "49.50 kHz and 49.50 MHz",
+   "49.50 Hz and 5.05 MHz"
+  ],
+  "answer": 3,
+  "solution": "Loop gain magnitude = 100, so bandwidth widens by 101: fL = 5 kHz/101 ≈ 49.5 Hz and fH = 50 kHz×101 = 5.05 MHz.",
+  "question_hi": "बिना feedback वाले amplifier का midband gain −1000, lower 3-dB frequency f1 = 5 kHz और upper 3-dB frequency f2 = 50 kHz है। यदि −0.1 feedback factor वाला voltage-series negative feedback प्रयुक्त हो, तो परिणामी amplifier की lower और upper 3-dB frequencies क्रमशः हैं:",
+  "options_hi": [
+   "4.94 Hz और 5.05 kHz (आवृत्तियाँ)",
+   "5.05 MHz और 49.50 MHz (आवृत्तियाँ)",
+   "49.50 kHz और 49.50 MHz (आवृत्तियाँ)",
+   "49.50 Hz और 5.05 MHz (आवृत्तियाँ)"
+  ],
+  "solution_hi": "Loop gain परिमाण = 100 है, अतः bandwidth 101 गुना बढ़ती है: fL = 5 kHz/101 ≈ 49.5 Hz और fH = 50 kHz×101 = 5.05 MHz है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II (Series A) — https://examarc.in/upsc-ese/q/consider-the-following-relations-of-continuous-t-upsc-ese-electronics-and-telecommunication-engineering-2024-d4011d29 ; official key unavailable; solved source, answer independently verified",
+  "subject": "Signals and Systems",
+  "topic": "Impulse function",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following relations of continuous-time unit impulse function: 1. δ(t) = δ(−t) 2. ∫ x(t)δ(t)dt over −∞ to +∞ = x(0) = 0 3. δ(at) = (1/|a|)δ(t). Which of the above relations is/are correct?",
+  "options": [
+   "2 only",
+   "1 and 2",
+   "1 and 3",
+   "2 and 3"
+  ],
+  "answer": 2,
+  "solution": "δ is even and δ(at) = δ(t)/|a|; relation 2 is wrong because the integral equals x(0), not necessarily 0.",
+  "question_hi": "Continuous-time unit impulse function के निम्नलिखित संबंधों पर विचार करें: 1. δ(t) = δ(−t) 2. −∞ से +∞ तक ∫ x(t)δ(t)dt = x(0) = 0 3. δ(at) = (1/|a|)δ(t)। उपरोक्त में से कौन-से संबंध सही हैं?",
+  "options_hi": [
+   "केवल 2",
+   "1 और 2",
+   "1 और 3",
+   "2 और 3"
+  ],
+  "solution_hi": "δ सम फलन है और δ(at) = δ(t)/|a| होता है; संबंध 2 गलत है क्योंकि integral x(0) के बराबर होता है, आवश्यक रूप से 0 नहीं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II (Series A) — https://examarc.in/upsc-ese/q/the-system-represented-by-5s-6-8s-5-12s-4-upsc-ese-electronics-and-telecommunication-engineering-2024-d33d7ee1 ; official key unavailable; solved source, answer independently verified",
+  "subject": "Control Systems",
+  "topic": "Routh stability",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The system represented by 5s^6 + 8s^5 + 12s^4 + 20s^3 + 100s^2 + 150s + 200 = 0 is:",
+  "options": [
+   "a stable system having all poles in the right half of the s-plane",
+   "an unstable system having one pole in the right half of the s-plane",
+   "a stable system having one pole in the right half of the s-plane",
+   "an unstable system having two poles in the right half of the s-plane"
+  ],
+  "answer": 3,
+  "solution": "Routh array (checked by root computation) gives two sign changes, i.e. two right-half-plane poles, so the system is unstable.",
+  "question_hi": "5s^6 + 8s^5 + 12s^4 + 20s^3 + 100s^2 + 150s + 200 = 0 द्वारा दर्शाया गया system है:",
+  "options_hi": [
+   "Stable system जिसके सभी poles s-plane के right half में हैं",
+   "Unstable system जिसका एक pole s-plane के right half में है",
+   "Stable system जिसका एक pole s-plane के right half में है",
+   "Unstable system जिसके दो poles s-plane के right half में हैं"
+  ],
+  "solution_hi": "Routh array (root गणना से जाँचा गया) दो sign changes देता है, अर्थात दो right-half-plane poles हैं, अतः system अस्थिर है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II (Series A) — https://examarc.in/upsc-ese/q/consider-the-following-statements-1-the-coord-upsc-ese-electronics-and-telecommunication-engineering-2024-29118250 ; official key unavailable; solved source, answer independently verified",
+  "subject": "Electronic Devices",
+  "topic": "Crystal structure",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements: 1. The coordination number and atomic packing factor for HCP crystal structure are less than BCC crystal structure. 2. The coordination number and atomic packing factor for HCP crystal structure are greater than FCC crystal structure. 3. The coordination number and atomic packing factor for HCP crystal structure are equal to FCC crystal structure. Which of the above statements is/are not correct?",
+  "options": [
+   "1 only",
+   "1 and 2 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 1,
+  "solution": "HCP and FCC both have coordination 12 and APF 0.74, above BCC (8, 0.68); so statements 1 and 2 are not correct.",
+  "question_hi": "निम्नलिखित कथनों पर विचार करें: 1. HCP crystal structure के coordination number और atomic packing factor BCC से कम हैं। 2. HCP के coordination number और atomic packing factor FCC से अधिक हैं। 3. HCP के coordination number और atomic packing factor FCC के बराबर हैं। उपरोक्त में से कौन-से कथन सही नहीं हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 1 और 2",
+   "केवल 2 और 3",
+   "1, 2 और 3"
+  ],
+  "solution_hi": "HCP और FCC दोनों का coordination 12 और APF 0.74 है, BCC (8, 0.68) से अधिक; अतः कथन 1 और 2 सही नहीं हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II (Series A) — https://examarc.in/upsc-ese/q/consider-the-following-statements-regarding-esse-upsc-ese-electronics-and-telecommunication-engineering-2024-e0e8cc65 ; official key unavailable; solved source, answer independently verified",
+  "subject": "Analog Circuits",
+  "topic": "Op-amp characteristics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the following statements regarding essential characteristics of a practical op-amp: 1. The open-loop voltage gain AOL is negatively infinite. 2. The input impedance between terminals 1 and 2 is infinitely large and the input current is zero. 3. The output impedance is zero and the output voltage is independent of the load. Which of the above statements are correct?",
+  "options": [
+   "1 and 2 only",
+   "2 and 3 only",
+   "1 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 3,
+  "solution": "Idealised op-amp: infinite open-loop gain magnitude, infinite input impedance with zero input current, and zero output impedance.",
+  "question_hi": "Practical op-amp की आवश्यक विशेषताओं के संबंध में निम्नलिखित कथनों पर विचार करें: 1. Open-loop voltage gain AOL ऋणात्मक अनंत है। 2. Terminals 1 और 2 के बीच input impedance अनंत रूप से बड़ी है और input current शून्य है। 3. Output impedance शून्य है और output voltage load से स्वतंत्र है। उपरोक्त में से कौन-से कथन सही हैं?",
+  "options_hi": [
+   "केवल 1 और 2",
+   "केवल 2 और 3",
+   "केवल 1 और 3",
+   "1, 2 और 3"
+  ],
+  "solution_hi": "आदर्श op-amp में open-loop gain परिमाण अनंत, input impedance अनंत व input current शून्य, और output impedance शून्य होती है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II (Series A) — https://examarc.in/upsc-ese/q/consider-the-following-statements-1-smoke-tes-upsc-ese-electronics-and-telecommunication-engineering-2024-927e59f8 ; official key unavailable; solved source, answer independently verified",
+  "subject": "Microprocessors",
+  "topic": "Software testing",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements: 1. Smoke test is a non-exhaustive test to ensure that the crucial requirements for the product are functioning. 2. Sanity testing is superficial testing performed to test the durability of the product. 3. Scalability test is used to test the performance aspects of the product after integration. Which of the above statements are not correct?",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 2,
+  "solution": "Sanity testing checks basic functionality after changes, not durability; scalability testing is about handling growth, not merely post-integration performance. Statement 1 is correct.",
+  "question_hi": "निम्नलिखित कथनों पर विचार करें: 1. Smoke test एक non-exhaustive test है जो सुनिश्चित करता है कि product की महत्वपूर्ण आवश्यकताएँ कार्य कर रही हैं। 2. Sanity testing product की durability जाँचने के लिए किया जाने वाला superficial testing है। 3. Scalability test integration के बाद product के performance पहलुओं को जाँचने में प्रयुक्त होता है। उपरोक्त में से कौन-से कथन सही नहीं हैं?",
+  "options_hi": [
+   "केवल 1 और 2",
+   "केवल 1 और 3",
+   "केवल 2 और 3",
+   "1, 2 और 3"
+  ],
+  "solution_hi": "Sanity testing परिवर्तनों के बाद मूल functionality जाँचता है, durability नहीं; scalability testing वृद्धि संभालने के बारे में है। कथन 1 सही है।"
+ }
+]

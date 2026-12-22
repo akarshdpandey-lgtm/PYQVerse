@@ -1,0 +1,392 @@
+[
+ {
+  "exam": "ESE-EE",
+  "year": 2023,
+  "source": "ESE 2023 Electrical Engineering Paper-II Series A Q139 — https://skill-lync.com/ese/electrical-2023-question-paper/part-6 ; official key unavailable; solved/independently verified",
+  "subject": "Signals and Systems",
+  "topic": "Causality and linearity of y(t)=x(sin t)",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following is correct for the system represented by the relation y(t) = x(sin t), where x(t) and y(t) are input and output respectively?",
+  "options": [
+   "It is causal and linear.",
+   "It is non-causal and linear.",
+   "It is causal and non-linear.",
+   "It is non-causal and non-linear."
+  ],
+  "answer": 1,
+  "solution": "Sampling the input is a linear operation, but at some t, sin t exceeds t (for example t negative), so output can depend on future input; it is non-causal and linear.",
+  "question_hi": "y(t) = x(sin t) संबंध से दर्शाए तंत्र हेतु, जहाँ x(t) और y(t) क्रमशः निवेश व निर्गम हैं, निम्न में से कौन-सा सही है?",
+  "options_hi": [
+   "यह कारणात्मक और रैखिक है।",
+   "यह अकारणात्मक और रैखिक है।",
+   "यह कारणात्मक और अरैखिक है।",
+   "यह अकारणात्मक और अरैखिक है।"
+  ],
+  "solution_hi": "निवेश का नमूनाकरण रैखिक क्रिया है, परंतु कुछ t पर sin t, t से अधिक होता है, अतः निर्गम भविष्य के निवेश पर निर्भर कर सकता है; तंत्र अकारणात्मक व रैखिक है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2023,
+  "source": "ESE 2023 Electrical Engineering Paper-II Series A Q140 — https://skill-lync.com/ese/electrical-2023-question-paper/part-6 ; official key unavailable; solved/independently verified",
+  "subject": "Signals and Systems",
+  "topic": "Fourier series orthogonal functions",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The Fourier series representations are based on using",
+  "options": [
+   "Constant coefficients",
+   "Cosine functions only",
+   "Sine functions only",
+   "Orthogonal functions"
+  ],
+  "answer": 3,
+  "solution": "Fourier series expands a periodic signal in the orthogonal set of harmonic sines and cosines; orthogonality lets each coefficient be found independently.",
+  "question_hi": "फूरियर श्रेणी निरूपण आधारित है",
+  "options_hi": [
+   "स्थिर गुणांकों पर",
+   "केवल कोसाइन फलनों पर",
+   "केवल साइन फलनों पर",
+   "लंबकोणीय फलनों पर"
+  ],
+  "solution_hi": "फूरियर श्रेणी आवर्ती संकेत को हार्मोनिक साइन व कोसाइन के लंबकोणीय समुच्चय में विस्तारित करती है; लंबकोणीयता से प्रत्येक गुणांक स्वतंत्र रूप से मिलता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2023,
+  "source": "ESE 2023 Electrical Engineering Paper-II Series A Q145 — https://skill-lync.com/ese/electrical-2023-question-paper/part-6 ; official key unavailable; solved/independently verified",
+  "subject": "Analog Circuits",
+  "topic": "Zener diode operating region",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Statement (I): Diodes designed expressly to operate in the forward biased region are called zener diodes. Statement (II): The principal operating region for a zener diode is negative in terms of both voltage and current.",
+  "options": [
+   "Both Statement (I) and Statement (II) are individually true and Statement (II) is the correct explanation of Statement (I).",
+   "Both Statement (I) and Statement (II) are individually true, but Statement (II) is not the correct explanation of Statement (I).",
+   "Statement (I) is true, but Statement (II) is false.",
+   "Statement (I) is false, but Statement (II) is true."
+  ],
+  "answer": 3,
+  "solution": "Zener diodes are designed for reverse breakdown, so Statement (I) is false; their operating region has negative voltage and current, so Statement (II) is true.",
+  "question_hi": "कथन (I): अग्र अभिनति क्षेत्र में कार्य हेतु विशेष रूप से बनाए डायोड जेनर डायोड कहलाते हैं। कथन (II): जेनर डायोड का प्रमुख कार्य क्षेत्र वोल्टेज व धारा दोनों में ऋणात्मक होता है।",
+  "options_hi": [
+   "कथन (I) और कथन (II) दोनों व्यक्तिगत रूप से सत्य हैं और कथन (II), कथन (I) की सही व्याख्या है।",
+   "कथन (I) और कथन (II) दोनों व्यक्तिगत रूप से सत्य हैं, परंतु कथन (II), कथन (I) की सही व्याख्या नहीं है।",
+   "कथन (I) सत्य है, परंतु कथन (II) असत्य है।",
+   "कथन (I) असत्य है, परंतु कथन (II) सत्य है।"
+  ],
+  "solution_hi": "जेनर डायोड पश्च भंजन हेतु बनाए जाते हैं, अतः कथन (I) असत्य है; उनके कार्य क्षेत्र में वोल्टेज व धारा ऋणात्मक होते हैं, अतः कथन (II) सत्य है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2023,
+  "source": "ESE 2023 Electrical Engineering Paper-II Series A Q146 — https://skill-lync.com/ese/electrical-2023-question-paper/part-6 ; official key unavailable; solved/independently verified",
+  "subject": "Analog Circuits",
+  "topic": "BJT small-signal model and pnp gain",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Statement (I): A small-signal equivalent circuit of a BJT that applies to both n-p-n and p-n-p transistors is valid at lower frequencies by ignoring capacitance effects. Statement (II): Despite the structural similarities, a p-n-p BJT has higher current gain than a comparable n-p-n BJT because holes are less mobile than electrons.",
+  "options": [
+   "Both Statement (I) and Statement (II) are individually true and Statement (II) is the correct explanation of Statement (I).",
+   "Both Statement (I) and Statement (II) are individually true, but Statement (II) is not the correct explanation of Statement (I).",
+   "Statement (I) is true, but Statement (II) is false.",
+   "Statement (I) is false, but Statement (II) is true."
+  ],
+  "answer": 2,
+  "solution": "The low-frequency small-signal model ignoring capacitances applies to both polarities. An n-p-n usually has higher gain because electrons are more mobile than holes, so Statement (II) is false.",
+  "question_hi": "कथन (I): n-p-n व p-n-p दोनों ट्रांजिस्टरों पर लागू BJT का लघु-संकेत तुल्य परिपथ निम्न आवृत्तियों पर धारिता प्रभावों की उपेक्षा करके वैध है। कथन (II): संरचनात्मक समानता के बावजूद p-n-p BJT का धारा लाभ तुलनीय n-p-n BJT से अधिक होता है क्योंकि होल इलेक्ट्रॉनों से कम गतिशील हैं।",
+  "options_hi": [
+   "कथन (I) और कथन (II) दोनों व्यक्तिगत रूप से सत्य हैं और कथन (II), कथन (I) की सही व्याख्या है।",
+   "कथन (I) और कथन (II) दोनों व्यक्तिगत रूप से सत्य हैं, परंतु कथन (II), कथन (I) की सही व्याख्या नहीं है।",
+   "कथन (I) सत्य है, परंतु कथन (II) असत्य है।",
+   "कथन (I) असत्य है, परंतु कथन (II) सत्य है।"
+  ],
+  "solution_hi": "धारिताओं की उपेक्षा वाला निम्न-आवृत्ति लघु-संकेत मॉडल दोनों ध्रुवताओं पर लागू होता है। इलेक्ट्रॉन होलों से अधिक गतिशील होने से n-p-n का लाभ सामान्यतः अधिक होता है, अतः कथन (II) असत्य है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2023,
+  "source": "ESE 2023 Electrical Engineering Paper-II Series A Q147 — https://skill-lync.com/ese/electrical-2023-question-paper/part-6 ; official key unavailable; solved/independently verified",
+  "subject": "Digital Circuits",
+  "topic": "MOSFET versus JFET and CMOS",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Statement (I): MOSFETs are preferred over JFETs for digital integrated circuits, either p-channel metal-oxide semiconductor or n-channel metal-oxide semiconductor logic circuits can be constructed. Statement (II): The usage of a p-channel MOSFET as the active load for an n-channel MOSFET leads to a logic family known as complementary-symmetry MOS or CMOS.",
+  "options": [
+   "Both Statement (I) and Statement (II) are individually true and Statement (II) is the correct explanation of Statement (I).",
+   "Both Statement (I) and Statement (II) are individually true, but Statement (II) is not the correct explanation of Statement (I).",
+   "Statement (I) is true, but Statement (II) is false.",
+   "Statement (I) is false, but Statement (II) is true."
+  ],
+  "answer": 1,
+  "solution": "Both statements are true: MOSFETs dominate digital ICs and PMOS/NMOS logic exists; a PMOS load with NMOS driver is CMOS, but that does not explain the preference over JFETs.",
+  "question_hi": "कथन (I): डिजिटल एकीकृत परिपथों हेतु MOSFET, JFET से अधिक पसंद किए जाते हैं; p-चैनल या n-चैनल मेटल-ऑक्साइड सेमीकंडक्टर लॉजिक परिपथ बनाए जा सकते हैं। कथन (II): n-चैनल MOSFET के सक्रिय भार के रूप में p-चैनल MOSFET का उपयोग पूरक-सममिति MOS या CMOS लॉजिक परिवार देता है।",
+  "options_hi": [
+   "कथन (I) और कथन (II) दोनों व्यक्तिगत रूप से सत्य हैं और कथन (II), कथन (I) की सही व्याख्या है।",
+   "कथन (I) और कथन (II) दोनों व्यक्तिगत रूप से सत्य हैं, परंतु कथन (II), कथन (I) की सही व्याख्या नहीं है।",
+   "कथन (I) सत्य है, परंतु कथन (II) असत्य है।",
+   "कथन (I) असत्य है, परंतु कथन (II) सत्य है।"
+  ],
+  "solution_hi": "दोनों कथन सत्य हैं: MOSFET डिजिटल IC में प्रमुख हैं और PMOS भार व NMOS ड्राइवर CMOS बनाता है, परंतु यह JFET पर वरीयता की व्याख्या नहीं करता।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2023,
+  "source": "ESE 2023 Electrical Engineering Paper-II Series A Q149 — https://skill-lync.com/ese/electrical-2023-question-paper/part-6 ; official key unavailable; solved/independently verified",
+  "subject": "Control Systems",
+  "topic": "Root locus and frequency response definitions",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Statement (I): The root locus is the path of the roots of the characteristic equation traced out in the s-plane as a system parameter varies from zero to infinity. Statement (II): The frequency response of a system is defined as the steady-state response of the system to a non-sinusoidal unique input signal, and the resulting output signal for a linear system is sinusoidal in the steady-state; it differs from the input only in amplitude and phase angle.",
+  "options": [
+   "Both Statement (I) and Statement (II) are individually true and Statement (II) is the correct explanation of Statement (I).",
+   "Both Statement (I) and Statement (II) are individually true, but Statement (II) is not the correct explanation of Statement (I).",
+   "Statement (I) is true, but Statement (II) is false.",
+   "Statement (I) is false, but Statement (II) is true."
+  ],
+  "answer": 2,
+  "solution": "Statement (I) is the root-locus definition. Frequency response is defined for a sinusoidal input, not a non-sinusoidal one, so Statement (II) is false.",
+  "question_hi": "कथन (I): मूल पथ अभिलक्षणिक समीकरण के मूलों का s-तल में वह पथ है जो तंत्र प्राचल के शून्य से अनंत तक बदलने पर बनता है। कथन (II): तंत्र की आवृत्ति अनुक्रिया असाइनुसॉइडल अद्वितीय निवेश संकेत के प्रति स्थायी-अवस्था अनुक्रिया के रूप में परिभाषित है, और रैखिक तंत्र का निर्गम स्थायी अवस्था में साइनुसॉइडल होता है; यह निवेश से केवल आयाम व कला कोण में भिन्न होता है।",
+  "options_hi": [
+   "कथन (I) और कथन (II) दोनों व्यक्तिगत रूप से सत्य हैं और कथन (II), कथन (I) की सही व्याख्या है।",
+   "कथन (I) और कथन (II) दोनों व्यक्तिगत रूप से सत्य हैं, परंतु कथन (II), कथन (I) की सही व्याख्या नहीं है।",
+   "कथन (I) सत्य है, परंतु कथन (II) असत्य है।",
+   "कथन (I) असत्य है, परंतु कथन (II) सत्य है।"
+  ],
+  "solution_hi": "कथन (I) मूल पथ की परिभाषा है। आवृत्ति अनुक्रिया साइनुसॉइडल निवेश हेतु परिभाषित है, असाइनुसॉइडल हेतु नहीं, अतः कथन (II) असत्य है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2023,
+  "source": "ESE 2023 Electrical Engineering Paper-II Series A Q150 — https://skill-lync.com/ese/electrical-2023-question-paper/part-6 ; official key unavailable; solved/independently verified",
+  "subject": "Electrical Machines",
+  "topic": "Transformer core non-linearity harmonics and inrush",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Statement (I): Transformers take advantage of the high magnetic energy density of ferromagnetic material to allow economical device design, however, the non-linear nature of ferromagnetic material leads to introduction of harmonics in current or voltage. Statement (II): The non-linear nature of the transformer magnetizing inductance can lead to a transient inrush current significantly greater than the rated value of current upon energizing a transformer.",
+  "options": [
+   "Both Statement (I) and Statement (II) are individually true and Statement (II) is the correct explanation of Statement (I).",
+   "Both Statement (I) and Statement (II) are individually true, but Statement (II) is not the correct explanation of Statement (I).",
+   "Statement (I) is true, but Statement (II) is false.",
+   "Statement (I) is false, but Statement (II) is true."
+  ],
+  "answer": 1,
+  "solution": "Both are true: core saturation makes magnetising current harmonic-rich, and energising can drive the core into saturation causing large inrush; inrush does not explain steady-state harmonics.",
+  "question_hi": "कथन (I): ट्रांसफॉर्मर किफायती डिज़ाइन हेतु लौहचुंबकीय पदार्थ के उच्च चुंबकीय ऊर्जा घनत्व का लाभ लेते हैं, परंतु लौहचुंबकीय पदार्थ की अरैखिक प्रकृति धारा या वोल्टेज में हार्मोनिक लाती है। कथन (II): ट्रांसफॉर्मर चुंबकन प्रेरकत्व की अरैखिक प्रकृति ट्रांसफॉर्मर ऊर्जित करने पर रेटेड धारा से काफी अधिक क्षणिक अंतर्वाह धारा ला सकती है।",
+  "options_hi": [
+   "कथन (I) और कथन (II) दोनों व्यक्तिगत रूप से सत्य हैं और कथन (II), कथन (I) की सही व्याख्या है।",
+   "कथन (I) और कथन (II) दोनों व्यक्तिगत रूप से सत्य हैं, परंतु कथन (II), कथन (I) की सही व्याख्या नहीं है।",
+   "कथन (I) सत्य है, परंतु कथन (II) असत्य है।",
+   "कथन (I) असत्य है, परंतु कथन (II) सत्य है।"
+  ],
+  "solution_hi": "दोनों सत्य हैं: कोर संतृप्ति चुंबकन धारा को हार्मोनिक-समृद्ध बनाती है और ऊर्जन कोर को संतृप्ति में ले जाकर बड़ा अंतर्वाह ला सकता है; अंतर्वाह स्थायी-अवस्था हार्मोनिक की व्याख्या नहीं करता।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2023,
+  "source": "ESE 2023 Electrical Engineering Paper-II Series A Q116 — https://skill-lync.com/ese/electrical-2023-question-paper/part-5 ; official key unavailable; solved/independently verified",
+  "subject": "Power Electronics",
+  "topic": "Slip-ring motor speed control cranes",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A wound rotor or slip-ring asynchronous motor is commonly used as drive in overhead cranes and load equalization. Which of the following speed controls is adopted?",
+  "options": [
+   "Stator current control",
+   "Static rotor resistance control",
+   "Stator voltage control",
+   "Stator voltage and frequency control"
+  ],
+  "answer": 1,
+  "solution": "The wound rotor gives access to the rotor circuit; static (chopper) control of external rotor resistance gives smooth speed control and load equalisation in cranes.",
+  "question_hi": "वाउंड रोटर या स्लिप-रिंग असिंक्रोनस मोटर ओवरहेड क्रेन व भार समकरण में सामान्यतः ड्राइव के रूप में उपयोग होती है। निम्न में से कौन-सा गति नियंत्रण अपनाया जाता है?",
+  "options_hi": [
+   "स्टेटर धारा नियंत्रण",
+   "स्थैतिक रोटर प्रतिरोध नियंत्रण",
+   "स्टेटर वोल्टेज नियंत्रण",
+   "स्टेटर वोल्टेज व आवृत्ति नियंत्रण"
+  ],
+  "solution_hi": "वाउंड रोटर रोटर परिपथ तक पहुँच देता है; बाह्य रोटर प्रतिरोध का स्थैतिक नियंत्रण क्रेन में सुचारु गति नियंत्रण व भार समकरण देता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2023,
+  "source": "ESE 2023 Electrical Engineering Paper-II Series A Q117 — https://skill-lync.com/ese/electrical-2023-question-paper/part-5 ; official key unavailable; solved/independently verified",
+  "subject": "Power Electronics",
+  "topic": "Series resonant converter statement",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following statements is correct in a series resonant converter?",
+  "options": [
+   "The load current is a square waveform.",
+   "The output voltage waveform depends on the damping factor of load impedance.",
+   "The trigger frequency is higher than the damped resonant frequency.",
+   "The output voltage waveform does not depend on the damping factor of load impedance."
+  ],
+  "answer": 1,
+  "solution": "The series RLC response amplitude and decay depend on the damping factor of the load impedance, so the output waveform depends on it; load current rings sinusoidally, not square.",
+  "question_hi": "श्रेणी अनुनादी परिवर्तक में निम्न में से कौन-सा कथन सही है?",
+  "options_hi": [
+   "भार धारा वर्ग तरंगरूप है।",
+   "निर्गम वोल्टेज तरंगरूप भार प्रतिबाधा के अवमंदन गुणांक पर निर्भर करता है।",
+   "ट्रिगर आवृत्ति अवमंदित अनुनादी आवृत्ति से अधिक है।",
+   "निर्गम वोल्टेज तरंगरूप भार प्रतिबाधा के अवमंदन गुणांक पर निर्भर नहीं करता।"
+  ],
+  "solution_hi": "श्रेणी RLC अनुक्रिया का आयाम व क्षय भार प्रतिबाधा के अवमंदन गुणांक पर निर्भर करता है, अतः निर्गम तरंगरूप उस पर निर्भर है; भार धारा वर्ग नहीं, साइनुसॉइडल बजती है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2023,
+  "source": "ESE 2023 Electrical Engineering Paper-II Series A Q118 — https://skill-lync.com/ese/electrical-2023-question-paper/part-5 ; official key unavailable; solved/independently verified",
+  "subject": "Power Electronics",
+  "topic": "Resonant converter switching technique",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following switching techniques is commonly opted in resonant converters?",
+  "options": [
+   "Frequency switching",
+   "Voltage switching",
+   "Zero voltage switching or zero current switching",
+   "Current switching"
+  ],
+  "answer": 2,
+  "solution": "Resonant converters switch when voltage or current crosses zero, giving ZVS or ZCS and low switching loss.",
+  "question_hi": "अनुनादी परिवर्तकों में सामान्यतः कौन-सी स्विचिंग तकनीक चुनी जाती है?",
+  "options_hi": [
+   "आवृत्ति स्विचिंग",
+   "वोल्टेज स्विचिंग",
+   "शून्य वोल्टेज स्विचिंग या शून्य धारा स्विचिंग",
+   "धारा स्विचिंग"
+  ],
+  "solution_hi": "अनुनादी परिवर्तक वोल्टेज या धारा के शून्य-पार पर स्विच करते हैं, जिससे ZVS या ZCS व निम्न स्विचिंग हानि मिलती है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2023,
+  "source": "ESE 2023 Electrical Engineering Paper-II Series A Q119 — https://skill-lync.com/ese/electrical-2023-question-paper/part-5 ; official key unavailable; solved/independently verified",
+  "subject": "Power Electronics",
+  "topic": "Static transfer switch UPS function",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The function of static transfer switch in a multimodular Uninterruptible Power Supply (UPS) system is to change over",
+  "options": [
+   "The power supply to the critical load from the UPS to power line",
+   "The battery bank to the critical load",
+   "The power supply to UPS",
+   "The battery bank to the UPS from the power line"
+  ],
+  "answer": 0,
+  "solution": "The static transfer switch moves the critical load between UPS inverter output and the bypass power line without a break.",
+  "question_hi": "बहु-मॉड्यूलर निर्बाध शक्ति आपूर्ति (UPS) तंत्र में स्थैतिक अंतरण स्विच का कार्य बदलना है",
+  "options_hi": [
+   "क्रांतिक भार की शक्ति आपूर्ति UPS से पावर लाइन पर",
+   "बैटरी बैंक को क्रांतिक भार पर",
+   "UPS की शक्ति आपूर्ति",
+   "बैटरी बैंक को पावर लाइन से UPS पर"
+  ],
+  "solution_hi": "स्थैतिक अंतरण स्विच क्रांतिक भार को UPS इन्वर्टर निर्गम व बायपास पावर लाइन के बीच बिना विराम बदलता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2023,
+  "source": "ESE 2023 Electrical Engineering Paper-II Series A Q127 — https://skill-lync.com/ese/electrical-2023-question-paper/part-5 ; official key unavailable; solved/independently verified",
+  "subject": "Analog Circuits",
+  "topic": "Amplifier noise factor",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The signal power and noise power measured at the input of an amplifier are 150 microW and 1.5 microW respectively. If the signal power at the output is 1.5 W and noise power is 40 mW, what is the amplifier noise factor?",
+  "options": [
+   "2.666",
+   "3.750",
+   "4.266",
+   "5.625"
+  ],
+  "answer": 0,
+  "solution": "Input SNR=150/1.5=100. Output SNR=1.5/0.040=37.5. Noise factor=100/37.5=2.666.",
+  "question_hi": "प्रवर्धक निवेश पर मापी संकेत शक्ति व शोर शक्ति क्रमशः 150 microW व 1.5 microW हैं। यदि निर्गम संकेत शक्ति 1.5 W व शोर शक्ति 40 mW है, तो प्रवर्धक शोर गुणक क्या है?",
+  "options_hi": [
+   "विकल्प: 2.666",
+   "विकल्प: 3.750",
+   "विकल्प: 4.266",
+   "विकल्प: 5.625"
+  ],
+  "solution_hi": "निवेश SNR=100 और निर्गम SNR=37.5 है। शोर गुणक=100/37.5=2.666 है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2023,
+  "source": "ESE 2023 Electrical Engineering Paper-II Series A Q129 — https://skill-lync.com/ese/electrical-2023-question-paper/part-5 ; official key unavailable; solved/independently verified",
+  "subject": "Digital Circuits",
+  "topic": "8086 AND instruction conditions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "According to the description of the AND instruction of 8086 microprocessor, what are the essential conditions to be satisfied while executing it? 1. The source can be a register or a memory location. 2. The destination can be a register or a memory location. 3. The source and destination must both be bytes or be words. 4. The source and the destination cannot both be memory locations in an instruction. Select the correct answer using the code given below.",
+  "options": [
+   "1 and 2 only",
+   "1 and 4 only",
+   "1, 2, 3 and 4",
+   "1, 2 and 3 only"
+  ],
+  "answer": 2,
+  "solution": "8086 AND allows register/memory source and destination of equal size, but has no memory-to-memory form; all four conditions hold.",
+  "question_hi": "8086 माइक्रोप्रोसेसर के AND निर्देश के विवरण अनुसार, उसके निष्पादन में कौन-सी आवश्यक दशाएँ पूरी होनी चाहिए? 1. स्रोत रजिस्टर या मेमोरी स्थान हो सकता है। 2. गंतव्य रजिस्टर या मेमोरी स्थान हो सकता है। 3. स्रोत व गंतव्य दोनों बाइट या दोनों वर्ड होने चाहिए। 4. स्रोत व गंतव्य दोनों मेमोरी स्थान नहीं हो सकते। सही उत्तर चुनें।",
+  "options_hi": [
+   "विकल्प: 1 and 2 only",
+   "विकल्प: 1 and 4 only",
+   "विकल्प: 1, 2, 3 and 4",
+   "विकल्प: 1, 2 and 3 only"
+  ],
+  "solution_hi": "8086 AND समान आकार के रजिस्टर/मेमोरी स्रोत व गंतव्य देता है, पर मेमोरी-से-मेमोरी रूप नहीं है; चारों दशाएँ सही हैं।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2023,
+  "source": "ESE 2023 Electrical Engineering Paper-II Series A Q132 — https://skill-lync.com/ese/electrical-2023-question-paper/part-5 ; official key unavailable; solved/independently verified",
+  "subject": "Analog Circuits",
+  "topic": "Thermal noise voltage input resistor",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An amplifier has a bandwidth of 4 MHz with 10 kohm as the input resistor. What is the rms noise voltage at the input to this amplifier if the room temperature is 25 degrees C?",
+  "options": [
+   "35.23 microV",
+   "40.55 microV",
+   "25.65 microV",
+   "14.62 microV"
+  ],
+  "answer": 2,
+  "solution": "Thermal noise Vrms=sqrt(4kTRB)=sqrt(4x1.38e-23x298x10000x4e6)=25.65 microV approx.",
+  "question_hi": "एक प्रवर्धक की बैंडविड्थ 4 MHz और निवेश प्रतिरोध 10 kohm है। कमरे का ताप 25 डिग्री C हो तो प्रवर्धक निवेश पर rms शोर वोल्टेज क्या है?",
+  "options_hi": [
+   "विकल्प: 35.23 microV",
+   "विकल्प: 40.55 microV",
+   "विकल्प: 25.65 microV",
+   "विकल्प: 14.62 microV"
+  ],
+  "solution_hi": "तापीय शोर Vrms=sqrt(4kTRB) लगभग 25.65 microV है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2023,
+  "source": "ESE 2023 Electrical Engineering Paper-II Series A Q133 — https://skill-lync.com/ese/electrical-2023-question-paper/part-5 ; official key unavailable; solved/independently verified",
+  "subject": "Signals and Systems",
+  "topic": "FFT multiplications 64 point",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "How many numbers of multiplications is needed in the calculation of FFT with 64 point sequence?",
+  "options": [
+   "160",
+   "172",
+   "192",
+   "200"
+  ],
+  "answer": 2,
+  "solution": "Radix-2 FFT multiplications=(N/2) log2 N=(64/2)x6=192.",
+  "question_hi": "64 बिंदु अनुक्रम के FFT परिकलन में कितने गुणन आवश्यक हैं?",
+  "options_hi": [
+   "विकल्प: 160",
+   "विकल्प: 172",
+   "विकल्प: 192",
+   "विकल्प: 200"
+  ],
+  "solution_hi": "रेडिक्स-2 FFT गुणन=(N/2) log2 N=32x6=192 हैं।"
+ }
+]

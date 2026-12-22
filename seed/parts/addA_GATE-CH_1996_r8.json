@@ -1,0 +1,54 @@
+[
+  {
+    "exam": "GATE-CH",
+    "year": 1996,
+    "source": "GATE CH 1996 Q1-3 | https://msubbu.in/gate-ch/cre/ReactionMechanism.htm | key independently verified",
+    "subject": "Chemical Reaction Engineering",
+    "topic": "Collision theory",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "From collision theory, the reaction rate constant is proportional to",
+    "options": [
+      "exp(-E/RT)",
+      "exp(-E/2RT)",
+      "sqrt(T)",
+      "T^m exp(-E/RT)"
+    ],
+    "answer": 3,
+    "solution": "Collision theory gives k proportional to T^(1/2) exp(-E/RT), which is of the form T^m exp(-E/RT) with m=1/2.",
+    "question_hi": "संघट्ट सिद्धांत से, अभिक्रिया दर स्थिरांक समानुपाती है",
+    "options_hi": [
+      "exp(-E/RT)",
+      "exp(-E/2RT)",
+      "sqrt(T)",
+      "T^m exp(-E/RT)"
+    ],
+    "solution_hi": "संघट्ट सिद्धांत से k, T^(1/2) exp(-E/RT) के समानुपाती होता है, जो m=1/2 के साथ T^m exp(-E/RT) के रूप का है।"
+  },
+  {
+    "exam": "GATE-CH",
+    "year": 1996,
+    "source": "GATE CH 1996 Q2-15 | https://msubbu.in/gate-ch/ctrl/FeedBackControl.htm | key independently verified",
+    "subject": "Instrumentation Engineering",
+    "topic": "PI controller",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "The transfer function for an ideal proportional plus reset controller (Reset time tau) is",
+    "options": [
+      "Kc(1 + 1/(tau s))",
+      "Kc(1 + tau s)",
+      "Kc/(1 + tau s)",
+      "Kc/(1 + s/tau)"
+    ],
+    "answer": 0,
+    "solution": "Reset action is integral action, so a PI controller has transfer function Kc(1 + 1/(tau s)).",
+    "question_hi": "आदर्श समानुपाती-सह-पुनःस्थापना (reset) नियंत्रक (पुनःस्थापना समय tau) का स्थानांतरण फलन है",
+    "options_hi": [
+      "Kc(1 + 1/(tau s))",
+      "Kc(1 + tau s)",
+      "Kc/(1 + tau s)",
+      "Kc/(1 + s/tau)"
+    ],
+    "solution_hi": "पुनःस्थापना क्रिया समाकल क्रिया है, इसलिए PI नियंत्रक का स्थानांतरण फलन Kc(1 + 1/(tau s)) होता है।"
+  }
+]

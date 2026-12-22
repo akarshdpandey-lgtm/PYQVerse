@@ -1,0 +1,54 @@
+[
+  {
+    "exam": "GATE-CH",
+    "year": 2012,
+    "source": "GATE CH 2012 Q14 | https://msubbu.in/gate-ch/ht/Conduction.htm | key independently verified",
+    "subject": "Heat Transfer",
+    "topic": "Biot number",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "For heat transfer across a solid-fluid interface, which one of the following statement is NOT true when the Biot number is very small compared to 1?",
+    "options": [
+      "Conduction resistance in the solid is very small compared to convection resistance in the fluid",
+      "Temperature profile within the solid is nearly uniform",
+      "Temperature drop in the fluid is significant",
+      "Temperature drop in the solid is significant"
+    ],
+    "answer": 3,
+    "solution": "Small Biot number means negligible internal resistance, so temperature drop in the solid is insignificant, not significant.",
+    "question_hi": "ठोस-द्रव अंतरापृष्ठ के आर-पार ऊष्मा स्थानांतरण के लिए, जब बायोट संख्या 1 की तुलना में बहुत छोटी हो तो निम्न में से कौन सा कथन सत्य नहीं है?",
+    "options_hi": [
+      "ठोस में चालन प्रतिरोध द्रव में संवहन प्रतिरोध की तुलना में बहुत छोटा है",
+      "ठोस के भीतर तापमान प्रोफ़ाइल लगभग एकसमान है",
+      "द्रव में तापमान पात महत्वपूर्ण है",
+      "ठोस में तापमान पात महत्वपूर्ण है"
+    ],
+    "solution_hi": "छोटी बायोट संख्या का अर्थ नगण्य आंतरिक प्रतिरोध है, इसलिए ठोस में तापमान पात महत्वपूर्ण नहीं, नगण्य होता है।"
+  },
+  {
+    "exam": "GATE-CH",
+    "year": 2012,
+    "source": "GATE CH 2012 Q26 | https://msubbu.in/gate-ch/ht/Conduction.htm | key independently verified",
+    "subject": "Heat Transfer",
+    "topic": "Conduction equation",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "The one-dimensional unsteady state heat conduction equation for a hollow cylinder with a constant heat source q is dT/dt = (1/r) d/dr (r dT/dr) + q. If A and B are arbitrary constants, then the steady state solution to the above equation is",
+    "options": [
+      "T(r) = -q r^2/2 + A/r + B",
+      "T(r) = -q r^2/4 + A ln r + B",
+      "T(r) = A ln r + B",
+      "T(r) = q r^2/4 + A ln r + B"
+    ],
+    "answer": 1,
+    "solution": "Steady state: (1/r) d/dr(r dT/dr) = -q. Integrating twice gives T = -q r^2/4 + A ln r + B.",
+    "question_hi": "स्थिर ऊष्मा स्रोत q वाले खोखले बेलन के लिए एकविमीय अस्थिर अवस्था ऊष्मा चालन समीकरण dT/dt = (1/r) d/dr (r dT/dr) + q है। यदि A और B स्वेच्छ स्थिरांक हैं, तो उपरोक्त समीकरण का स्थिर अवस्था हल है",
+    "options_hi": [
+      "T(r) = -q r^2/2 + A/r + B",
+      "T(r) = -q r^2/4 + A ln r + B",
+      "T(r) = A ln r + B",
+      "T(r) = q r^2/4 + A ln r + B"
+    ],
+    "solution_hi": "स्थिर अवस्था: (1/r) d/dr(r dT/dr) = -q। दो बार समाकलन करने पर T = -q r^2/4 + A ln r + B मिलता है।"
+  }
+]

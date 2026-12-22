@@ -1,0 +1,80 @@
+[
+  {
+    "exam": "GATE-CE",
+    "subject": "Geotechnical Engineering",
+    "topic": "Earth Pressure",
+    "year": 2000,
+    "type": "MCQ",
+    "question": "To have zero active pressure intensity at the top of a wall in cohesive soil, one should apply a uniform surcharge intensity of: (Here c is cohesion and alpha = 45 degrees + phi/2.)",
+    "options": [
+      "2c tan(alpha)",
+      "2c cot(alpha)",
+      "-2c tan(alpha)",
+      "-2c cot(alpha)"
+    ],
+    "answer": 0,
+    "difficulty": 2,
+    "solution": "Active pressure at the top (z = 0) with surcharge q is pa = Ka q - 2c sqrt(Ka). Setting pa = 0 gives q = 2c/sqrt(Ka) = 2c tan(45 degrees + phi/2) = 2c tan(alpha).",
+    "source": "GATE CE 2000 paper, ExamSIDE archive: https://questions.examside.com/past-years/year-wise/gate/gate-ce/gate-ce-2000/mvv9ocs3 (key independently solved/verified)",
+    "question_hi": "संसंजक मृदा में दीवार के शीर्ष पर सक्रिय दाब तीव्रता शून्य रखने के लिए कितनी एकसमान अधिभार तीव्रता लगानी चाहिए? (यहाँ c संसंजन है और alpha = 45 डिग्री + phi/2 है।)",
+    "options_hi": [
+      "2c tan(alpha)",
+      "2c cot(alpha)",
+      "-2c tan(alpha)",
+      "-2c cot(alpha)"
+    ],
+    "solution_hi": "अधिभार q के साथ शीर्ष (z = 0) पर सक्रिय दाब pa = Ka q - 2c sqrt(Ka) होता है। pa = 0 रखने पर q = 2c/sqrt(Ka) = 2c tan(45 डिग्री + phi/2) = 2c tan(alpha) मिलता है।"
+  },
+  {
+    "exam": "GATE-CE",
+    "subject": "Structural Engineering",
+    "topic": "Methods of Structural Analysis",
+    "year": 2000,
+    "type": "MCQ",
+    "question": "Identify the FALSE statement pertaining to methods of structural analysis.",
+    "options": [
+      "Influence lines for stress resultants in beams can be drawn using Muller-Breslau's principle.",
+      "The Moment Distribution Method is a force method of analysis, not a displacement method.",
+      "The Principle of Virtual Displacements can be used to establish a condition of equilibrium.",
+      "The Substitute Frame Method is not applicable to frames subjected to significant side sway."
+    ],
+    "answer": 1,
+    "difficulty": 1,
+    "solution": "The Moment Distribution Method is a displacement (stiffness) method of analysis, not a force method. Hence the second statement is false; the other statements are correct.",
+    "source": "GATE CE 2000 paper, ExamSIDE archive: https://questions.examside.com/past-years/year-wise/gate/gate-ce/gate-ce-2000/e4EOTfG5K0gZdFnk (key independently solved/verified)",
+    "question_hi": "संरचनात्मक विश्लेषण की विधियों से संबंधित गलत कथन पहचानिए।",
+    "options_hi": [
+      "बीमों में प्रतिबल परिणामी के लिए प्रभाव रेखाएँ मुलर-ब्रेसलाउ सिद्धांत से खींची जा सकती हैं।",
+      "आघूर्ण वितरण विधि विश्लेषण की बल विधि है, विस्थापन विधि नहीं।",
+      "आभासी विस्थापन सिद्धांत का उपयोग साम्यावस्था की शर्त स्थापित करने में किया जा सकता है।",
+      "प्रतिस्थापी फ्रेम विधि महत्वपूर्ण पार्श्व विस्थापन वाले फ्रेमों पर लागू नहीं होती।"
+    ],
+    "solution_hi": "आघूर्ण वितरण विधि विश्लेषण की विस्थापन (दृढ़ता) विधि है, बल विधि नहीं। अतः दूसरा कथन गलत है; अन्य कथन सही हैं।"
+  },
+  {
+    "exam": "GATE-CE",
+    "subject": "Structural Engineering",
+    "topic": "Plastic Analysis",
+    "year": 2000,
+    "type": "MCQ",
+    "question": "A cantilever beam of length L and cross-section shape factor f supports a concentrated load P at the free end. When the maximum bending moment equals the plastic moment Mp, the length Lp of the plastic zone is given by:",
+    "options": [
+      "Lp/L = 1/f",
+      "Lp/L = L(1 - f)",
+      "Lp/L = 1 - 1/sqrt(f)",
+      "Lp/L = 1 - 1/f"
+    ],
+    "answer": 3,
+    "difficulty": 2,
+    "solution": "Yield moment My = Mp/f. Bending moment varies linearly from zero at the free end to Mp at the fixed end, reaching My at distance L/f from the free end. Hence plastic zone length Lp = L - L/f, i.e. Lp/L = 1 - 1/f.",
+    "source": "GATE CE 2000 paper, ExamSIDE archive: https://questions.examside.com/past-years/year-wise/gate/gate-ce/gate-ce-2000/1ZJsGM7tBmRdaibp (key independently solved/verified)",
+    "question_hi": "लंबाई L और अनुप्रस्थ काट आकार गुणांक f वाली कैंटिलीवर बीम के मुक्त सिरे पर संकेंद्रित भार P है। जब अधिकतम बंकन आघूर्ण प्लास्टिक आघूर्ण Mp के बराबर हो, तो प्लास्टिक क्षेत्र की लंबाई Lp कितनी होगी?",
+    "options_hi": [
+      "Lp/L = 1/f",
+      "Lp/L = L(1 - f)",
+      "Lp/L = 1 - 1/sqrt(f)",
+      "Lp/L = 1 - 1/f"
+    ],
+    "solution_hi": "पराभव आघूर्ण My = Mp/f होता है। बंकन आघूर्ण मुक्त सिरे पर शून्य से स्थिर सिरे पर Mp तक रैखिक रूप से बदलता है और मुक्त सिरे से L/f दूरी पर My तक पहुँचता है। अतः प्लास्टिक क्षेत्र की लंबाई Lp = L - L/f, अर्थात Lp/L = 1 - 1/f।"
+  }
+]

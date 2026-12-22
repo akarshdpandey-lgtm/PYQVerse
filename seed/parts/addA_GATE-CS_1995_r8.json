@@ -1,0 +1,262 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 1995,
+  "source": "GATE-CS 1995 Q1.1 — https://www.onestopgate.com/sample-papers/gate-cs-1995-computer-science-25",
+  "subject": "Computer Organization",
+  "topic": "8085 Assembly",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A single instruction to clear the lower four bits of the accumulator in 8085 assembly language is",
+  "options": [
+   "XRI 0FH",
+   "ANI F0H",
+   "XRI F0H",
+   "ANI 0FH"
+  ],
+  "answer": 1,
+  "solution": "ANI F0H ANDs the accumulator with 11110000, clearing the lower four bits and keeping the upper four.",
+  "question_hi": "8085 असेंबली भाषा में एक्यूमुलेटर के निचले चार बिट साफ़ करने का एकल निर्देश है",
+  "options_hi": [
+   "XRI 0FH",
+   "ANI F0H",
+   "XRI F0H",
+   "ANI 0FH"
+  ],
+  "solution_hi": "ANI F0H एक्यूमुलेटर का 11110000 से AND करता है, जिससे निचले चार बिट साफ़ हो जाते हैं और ऊपरी चार बने रहते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1995,
+  "source": "GATE-CS 1995 Q1.2 — https://www.onestopgate.com/sample-papers/gate-cs-1995-computer-science-25",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Stack",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following statements is true? (a) ROM is a Read/Write memory (b) PC points to the last instruction that was executed (c) Stack works on the principle of LIFO (d) All instructions affect the flags",
+  "options": [
+   "ROM is a Read/Write memory",
+   "PC points to the last instruction that was executed",
+   "Stack works on the principle of LIFO",
+   "All instructions affect the flags"
+  ],
+  "answer": 2,
+  "solution": "A stack is last-in-first-out: the most recently pushed element is popped first.",
+  "question_hi": "निम्नलिखित में से कौन-सा कथन सत्य है? (a) ROM एक Read/Write मेमोरी है (b) PC अंतिम निष्पादित निर्देश की ओर संकेत करता है (c) स्टैक LIFO सिद्धांत पर कार्य करता है (d) सभी निर्देश फ्लैग को प्रभावित करते हैं",
+  "options_hi": [
+   "ROM एक Read/Write मेमोरी है",
+   "PC अंतिम निष्पादित निर्देश की ओर संकेत करता है",
+   "स्टैक LIFO सिद्धांत पर कार्य करता है",
+   "सभी निर्देश फ्लैग को प्रभावित करते हैं"
+  ],
+  "solution_hi": "स्टैक last-in-first-out होता है: सबसे हाल में पुश किया गया तत्व सबसे पहले पॉप होता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1995,
+  "source": "GATE-CS 1995 Q1.4 — https://www.onestopgate.com/sample-papers/gate-cs-1995-computer-science-25",
+  "subject": "Programming",
+  "topic": "Pascal Program",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In the following Pascal program segment, what is the value of X after the execution of the program segment? X := -10; Y := 20; If X > Y then if X < 0 then X := abs(X) else X := 2*X;",
+  "options": [
+   "10",
+   "-20",
+   "-10",
+   "None"
+  ],
+  "answer": 2,
+  "solution": "X > Y is false (-10 > 20 is false), so no assignment to X is executed and X remains -10.",
+  "question_hi": "निम्नलिखित Pascal प्रोग्राम खंड के निष्पादन के बाद X का मान क्या है? X := -10; Y := 20; If X > Y then if X < 0 then X := abs(X) else X := 2*X;",
+  "options_hi": [
+   "10",
+   "-20",
+   "-10",
+   "कोई नहीं"
+  ],
+  "solution_hi": "X > Y असत्य है (-10 > 20 असत्य है), इसलिए X को कोई नया मान नहीं मिलता और X = -10 रहता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1995,
+  "source": "GATE-CS 1995 Q1.25 — https://www.onestopgate.com/sample-papers/gate-cs-1995-computer-science-25",
+  "subject": "Discrete Mathematics",
+  "topic": "Graph Theory",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The minimum number of edges in a connected cyclic graph on n vertices is:",
+  "options": [
+   "n - 1",
+   "n",
+   "n + 1",
+   "None of the above"
+  ],
+  "answer": 1,
+  "solution": "A connected graph needs at least n-1 edges (a tree); one extra edge is needed to create a cycle, giving n edges.",
+  "question_hi": "n शीर्षों वाले संबद्ध चक्रीय ग्राफ़ में किनारों की न्यूनतम संख्या है:",
+  "options_hi": [
+   "n - 1",
+   "n",
+   "n + 1",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "संबद्ध ग्राफ़ के लिए कम से कम n-1 किनारे चाहिए (वृक्ष); चक्र बनाने के लिए एक अतिरिक्त किनारा चाहिए, अतः कुल n किनारे।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1995,
+  "source": "GATE-CS 1995 Q2.1 — https://www.onestopgate.com/sample-papers/gate-cs-1995-computer-science-25",
+  "subject": "Computer Organization",
+  "topic": "8085 Assembly",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A sequence of two instructions that multiplies the contents of the DE register pair by 2 and stores the result in the HL register pair (in 8085 assembly language) is:",
+  "options": [
+   "XCHG and DAD B",
+   "XTHL and DAD H",
+   "PCHL and DAD D",
+   "XCHG and DAD H"
+  ],
+  "answer": 3,
+  "solution": "XCHG moves DE into HL; DAD H adds HL to itself, doubling it, so HL holds 2 times the original DE.",
+  "question_hi": "दो निर्देशों का वह क्रम जो DE रजिस्टर युग्म की सामग्री को 2 से गुणा करके परिणाम HL रजिस्टर युग्म में रखता है (8085 असेंबली भाषा में) है:",
+  "options_hi": [
+   "XCHG and DAD B",
+   "XTHL and DAD H",
+   "PCHL and DAD D",
+   "XCHG and DAD H"
+  ],
+  "solution_hi": "XCHG DE को HL में ले जाता है; DAD H HL को स्वयं में जोड़कर दोगुना कर देता है, इसलिए HL में मूल DE का दोगुना आ जाता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1995,
+  "source": "GATE-CS 1995 Q2.3 — https://www.onestopgate.com/sample-papers/gate-cs-1995-computer-science-25",
+  "subject": "Programming",
+  "topic": "Pascal Program",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Assume that X and Y are non-zero positive integers. What does the following Pascal program segment do? while X <> Y do if X > Y then X := X - Y else Y := Y - X; write(X);",
+  "options": [
+   "Computes the LCM of two numbers",
+   "Divides the larger number by the smaller number",
+   "Computes the GCD of two numbers",
+   "None of the above"
+  ],
+  "answer": 2,
+  "solution": "Repeatedly subtracting the smaller from the larger is the subtraction form of Euclid’s algorithm, ending with the GCD.",
+  "question_hi": "मान लें X और Y अशून्य धनात्मक पूर्णांक हैं। निम्नलिखित Pascal प्रोग्राम खंड क्या करता है? while X <> Y do if X > Y then X := X - Y else Y := Y - X; write(X);",
+  "options_hi": [
+   "दो संख्याओं का LCM निकालता है",
+   "बड़ी संख्या को छोटी संख्या से भाग देता है",
+   "दो संख्याओं का GCD निकालता है",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "बड़ी संख्या से छोटी को बार-बार घटाना यूक्लिड एल्गोरिथ्म का घटाव रूप है, जो GCD पर समाप्त होता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1995,
+  "source": "GATE-CS 1995 Q2.4 — https://www.onestopgate.com/sample-papers/gate-cs-1995-computer-science-25",
+  "subject": "Programming",
+  "topic": "Parameter Passing",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the value of X printed by the following program? program COMPUTE (input, output); var X: integer; procedure FIND (X: real); begin X := sqrt(X); end; begin X := 2; FIND(X); Writeln(X); end",
+  "options": [
+   "2",
+   "sqrt(2)",
+   "Run time error",
+   "None of the above"
+  ],
+  "answer": 0,
+  "solution": "The parameter of FIND is passed by value, so modifying it inside FIND does not change the caller’s X, which remains 2.",
+  "question_hi": "निम्नलिखित प्रोग्राम द्वारा छपा X का मान क्या है? program COMPUTE (input, output); var X: integer; procedure FIND (X: real); begin X := sqrt(X); end; begin X := 2; FIND(X); Writeln(X); end",
+  "options_hi": [
+   "2",
+   "sqrt(2)",
+   "रन टाइम त्रुटि",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "FIND का पैरामीटर मान द्वारा पास होता है, इसलिए FIND के अंदर बदलाव से कॉलर का X नहीं बदलता और 2 रहता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1995,
+  "source": "GATE-CS 1995 Q2.9 — https://www.onestopgate.com/sample-papers/gate-cs-1995-computer-science-25",
+  "subject": "Programming",
+  "topic": "String Operations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A language with string manipulation facilities uses the following operations: head(s): first character of a string; tail(s): all but the first character of a string; concat(s1, s2): s1 s2. For the string s = acbc, what will be the output of concat(head(s), head(tail(tail(s))))?",
+  "options": [
+   "ac",
+   "bc",
+   "ab",
+   "cc"
+  ],
+  "answer": 2,
+  "solution": "head(s) = a. tail(tail(acbc)) = bc, whose head is b. Concatenating gives ab.",
+  "question_hi": "स्ट्रिंग संक्रिया वाली भाषा में ये संक्रियाएँ हैं: head(s): स्ट्रिंग का पहला अक्षर; tail(s): पहले अक्षर को छोड़कर शेष; concat(s1, s2): s1 s2। s = acbc के लिए concat(head(s), head(tail(tail(s)))) का आउटपुट क्या होगा?",
+  "options_hi": [
+   "ac",
+   "bc",
+   "ab",
+   "cc"
+  ],
+  "solution_hi": "head(s) = a। tail(tail(acbc)) = bc, जिसका head b है। जोड़ने पर ab मिलता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1995,
+  "source": "GATE-CS 1995 Q2.11 — https://www.onestopgate.com/sample-papers/gate-cs-1995-computer-science-25",
+  "subject": "Programming",
+  "topic": "Variant Records",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A variant record in Pascal is defined by: type varirec = record number: integer; case (var1, var2) of var1: (x, y: integer); var2: (p, q: real) end end. Suppose an array of 100 records was declared on a machine which uses 4 bytes for an integer and 8 bytes for a real. How much space would the compiler have to reserve for the array?",
+  "options": [
+   "2800",
+   "2400",
+   "2000",
+   "1200"
+  ],
+  "answer": 2,
+  "solution": "Each record needs 4 bytes for number plus the largest variant, max(2*4, 2*8) = 16 bytes, total 20 bytes. For 100 records: 2000 bytes.",
+  "question_hi": "Pascal में variant record इस प्रकार है: type varirec = record number: integer; case (var1, var2) of var1: (x, y: integer); var2: (p, q: real) end end। 100 records की ऐरे के लिए, जहाँ integer 4 bytes और real 8 bytes का है, कंपाइलर को कितना स्थान आरक्षित करना होगा?",
+  "options_hi": [
+   "2800",
+   "2400",
+   "2000",
+   "1200"
+  ],
+  "solution_hi": "प्रत्येक record को number के 4 bytes और सबसे बड़े variant max(2*4, 2*8) = 16 bytes चाहिए, कुल 20 bytes। 100 records के लिए 2000 bytes।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1995,
+  "source": "GATE-CS 1995 Q2.23 — https://www.onestopgate.com/sample-papers/gate-cs-1995-computer-science-25",
+  "subject": "Theory of Computation",
+  "topic": "Finite Automata",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A finite state machine with the following state table has a single input x and a single output z. Present state A: next state, z for x=1 is D, 0 and for x=0 is B, 0. Present state B: x=1 gives B, 1 and x=0 gives C, 1. Present state C: x=1 gives B, 0 and x=0 gives D, 1. Present state D: x=1 gives B, 1 and x=0 gives C, 0. If the initial state is unknown, then the shortest input sequence to reach the final state C is:",
+  "options": [
+   "01",
+   "10",
+   "101",
+   "110"
+  ],
+  "answer": 1,
+  "solution": "Input 1 takes A to D, B to B, C to B and D to B, so the state is D or B. Then input 0 takes D to C and B to C. Hence 10 reaches C from any start, and no single input does.",
+  "question_hi": "निम्नलिखित state table वाली finite state machine में एक इनपुट x और एक आउटपुट z है। A: x=1 पर D, 0 और x=0 पर B, 0। B: x=1 पर B, 1 और x=0 पर C, 1। C: x=1 पर B, 0 और x=0 पर D, 1। D: x=1 पर B, 1 और x=0 पर C, 0। यदि प्रारंभिक अवस्था अज्ञात है, तो अंतिम अवस्था C तक पहुँचने का सबसे छोटा इनपुट क्रम है:",
+  "options_hi": [
+   "01",
+   "10",
+   "101",
+   "110"
+  ],
+  "solution_hi": "इनपुट 1 से A से D, B से B, C से B और D से B मिलता है, अर्थात अवस्था D या B है। फिर इनपुट 0 से D से C और B से C मिलता है। अतः 10 किसी भी प्रारंभ से C तक पहुँचाता है और कोई एकल इनपुट ऐसा नहीं करता।"
+ }
+]

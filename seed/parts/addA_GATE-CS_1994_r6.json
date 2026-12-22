@@ -1,0 +1,54 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 1994,
+  "source": "GATE CSE 1994 Section A Q1, independently solved, https://scomcreater.com/gate-cse-1994-previous-year-questions-pyq/",
+  "subject": "Compiler Design",
+  "topic": "Storage allocation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "FORTRAN implementations do not permit recursion because",
+  "options": [
+   "they use static allocation for variables",
+   "they use dynamic allocation for variables",
+   "stacks are not available on all machines",
+   "it is not possible to implement recursion on all machines"
+  ],
+  "answer": 0,
+  "solution": "Traditional FORTRAN allocates variables statically, so a recursive call would overwrite the caller's variables; recursion needs dynamic (stack) allocation of activation records.",
+  "question_hi": "FORTRAN कार्यान्वयन पुनरावर्तन की अनुमति नहीं देते क्योंकि",
+  "options_hi": [
+   "वे चरों के लिए स्थैतिक आवंटन का उपयोग करते हैं",
+   "वे चरों के लिए गतिशील आवंटन का उपयोग करते हैं",
+   "सभी मशीनों पर स्टैक उपलब्ध नहीं होते",
+   "सभी मशीनों पर पुनरावर्तन लागू करना संभव नहीं है"
+  ],
+  "solution_hi": "पारंपरिक FORTRAN चरों को स्थैतिक रूप से आवंटित करता है, इसलिए पुनरावर्ती कॉल कॉलर के चरों को अधिलेखित कर देगी; पुनरावर्तन के लिए सक्रियण अभिलेखों का गतिशील (स्टैक) आवंटन चाहिए।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1994,
+  "source": "GATE CSE 1994 Section A Q1, independently solved, https://scomcreater.com/gate-cse-1994-previous-year-questions-pyq/",
+  "subject": "Engineering Mathematics",
+  "topic": "Numerical methods",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Backward Euler method for solving the differential equation dy/dx = f(x, y) is specified by",
+  "options": [
+   "y_{n+1} = y_n + h f(x_n, y_n)",
+   "y_{n+1} = y_n + h f(x_{n+1}, y_{n+1})",
+   "y_{n+1} = y_{n-1} + 2h f(x_n, y_n)",
+   "y_{n+1} = (1 + h) f(x_{n+1}, y_{n+1})"
+  ],
+  "answer": 1,
+  "solution": "Backward (implicit) Euler evaluates the slope at the new point: y_{n+1} = y_n + h f(x_{n+1}, y_{n+1}).",
+  "question_hi": "अवकल समीकरण dy/dx = f(x, y) को हल करने की पश्चगामी ऑयलर विधि निम्न द्वारा निर्दिष्ट है:",
+  "options_hi": [
+   "y_{n+1} = y_n + h f(x_n, y_n)",
+   "y_{n+1} = y_n + h f(x_{n+1}, y_{n+1})",
+   "y_{n+1} = y_{n-1} + 2h f(x_n, y_n)",
+   "y_{n+1} = (1 + h) f(x_{n+1}, y_{n+1})"
+  ],
+  "solution_hi": "पश्चगामी (अंतर्निहित) ऑयलर ढाल का मूल्यांकन नए बिंदु पर करता है: y_{n+1} = y_n + h f(x_{n+1}, y_{n+1})।"
+ }
+]

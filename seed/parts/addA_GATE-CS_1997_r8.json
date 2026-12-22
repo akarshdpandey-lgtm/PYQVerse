@@ -1,0 +1,314 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 1997,
+  "source": "GATE-CS 1997 Q1.2 — http://www.gpcet.ac.in/wp-content/uploads/2019/06/1997-gate.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Numerical Methods",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The Newton-Raphson method is used to find the root of the equation x^2 - 2 = 0. If the iterations are started from -1, the iterations will",
+  "options": [
+   "converge to -1",
+   "converge to sqrt(2)",
+   "converge to -sqrt(2)",
+   "not converge"
+  ],
+  "answer": 2,
+  "solution": "Starting from a negative value, Newton iterates for x^2 - 2 stay negative and converge to the negative root -sqrt(2).",
+  "question_hi": "Newton-Raphson विधि से समीकरण x^2 - 2 = 0 का मूल ज्ञात किया जाता है। यदि iterations -1 से शुरू हों, तो iterations",
+  "options_hi": [
+   "-1 पर अभिसरित होंगे",
+   "sqrt(2) पर अभिसरित होंगे",
+   "-sqrt(2) पर अभिसरित होंगे",
+   "अभिसरित नहीं होंगे"
+  ],
+  "solution_hi": "ऋणात्मक मान से शुरू करने पर x^2 - 2 के Newton iterates ऋणात्मक रहते हैं और ऋणात्मक मूल -sqrt(2) पर अभिसरित होते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1997,
+  "source": "GATE-CS 1997 Q1.9 — http://www.gpcet.ac.in/wp-content/uploads/2019/06/1997-gate.pdf",
+  "subject": "Compiler Design",
+  "topic": "Macro Processor",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The conditional expansion facility of macro processor is provided to",
+  "options": [
+   "test a condition during the execution of the expanded program",
+   "expand certain model statements depending upon the value of a condition during the execution of the expanded program",
+   "implement recursion",
+   "expand certain model statements depending upon the value of a condition during the process of macro expansion"
+  ],
+  "answer": 3,
+  "solution": "Conditional macro expansion is decided at macro-expansion (assembly) time, not when the expanded program runs.",
+  "question_hi": "Macro processor की conditional expansion सुविधा इसलिए दी जाती है कि",
+  "options_hi": [
+   "विस्तारित प्रोग्राम के निष्पादन के दौरान शर्त की जाँच हो",
+   "विस्तारित प्रोग्राम के निष्पादन के दौरान शर्त के मान के अनुसार कुछ model statements विस्तारित हों",
+   "recursion लागू हो",
+   "macro expansion की प्रक्रिया के दौरान शर्त के मान के अनुसार कुछ model statements विस्तारित हों"
+  ],
+  "solution_hi": "Conditional macro expansion का निर्णय macro-expansion (assembly) समय पर होता है, विस्तारित प्रोग्राम के चलने पर नहीं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1997,
+  "source": "GATE-CS 1997 Q2.2 — http://www.gpcet.ac.in/wp-content/uploads/2019/06/1997-gate.pdf",
+  "subject": "Computer Organization",
+  "topic": "8085 Interrupts",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "RST 7.5 interrupt in 8085 microprocessor executes the interrupt service routine from interrupt vector location",
+  "options": [
+   "0000H",
+   "0075H",
+   "003CH",
+   "0034H"
+  ],
+  "answer": 2,
+  "solution": "The RST 7.5 vector address is 7.5 x 8 = 60 decimal = 003CH.",
+  "question_hi": "8085 microprocessor में RST 7.5 interrupt, interrupt service routine को किस interrupt vector location से निष्पादित करता है",
+  "options_hi": [
+   "0000H",
+   "0075H",
+   "003CH",
+   "0034H"
+  ],
+  "solution_hi": "RST 7.5 का vector address 7.5 x 8 = 60 दशमलव = 003CH है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1997,
+  "source": "GATE-CS 1997 Q2.3 — http://www.gpcet.ac.in/wp-content/uploads/2019/06/1997-gate.pdf",
+  "subject": "Computer Networks",
+  "topic": "Serial Communication",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Purpose of a start bit in RS-232 serial communication protocol is",
+  "options": [
+   "to synchronize receiver for receiving every byte",
+   "to synchronize receiver for receiving a sequence of bytes",
+   "a parity bit",
+   "to synchronize receiver for receiving the last byte"
+  ],
+  "answer": 0,
+  "solution": "Each asynchronous character frame begins with a start bit so the receiver can synchronize for that byte.",
+  "question_hi": "RS-232 serial communication protocol में start bit का उद्देश्य है",
+  "options_hi": [
+   "प्रत्येक byte प्राप्त करने के लिए receiver को synchronize करना",
+   "bytes के क्रम को प्राप्त करने के लिए receiver को synchronize करना",
+   "parity bit",
+   "अंतिम byte प्राप्त करने के लिए receiver को synchronize करना"
+  ],
+  "solution_hi": "प्रत्येक asynchronous character frame start bit से शुरू होता है ताकि receiver उस byte के लिए synchronize हो सके।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1997,
+  "source": "GATE-CS 1997 Q2.4 — http://www.gpcet.ac.in/wp-content/uploads/2019/06/1997-gate.pdf",
+  "subject": "Computer Organization",
+  "topic": "I/O and Cache",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The correct matching for the following pairs is: (A) DMA I/O, (B) Cache, (C) Interrupt I/O, (D) Condition Code Register, with (1) High speed RAM, (2) Disk, (3) Printer, (4) ALU.",
+  "options": [
+   "A-4, B-3, C-1, D-2",
+   "A-2, B-1, C-3, D-4",
+   "A-4, B-3, C-2, D-1",
+   "A-2, B-3, C-4, D-1"
+  ],
+  "answer": 1,
+  "solution": "DMA is used with disks, cache is high-speed RAM, interrupt I/O suits a printer, and the condition code register is set by the ALU: A-2, B-1, C-3, D-4.",
+  "question_hi": "निम्नलिखित युग्मों का सही मिलान है: (A) DMA I/O, (B) Cache, (C) Interrupt I/O, (D) Condition Code Register, के साथ (1) High speed RAM, (2) Disk, (3) Printer, (4) ALU।",
+  "options_hi": [
+   "A-4, B-3, C-1, D-2",
+   "A-2, B-1, C-3, D-4",
+   "A-4, B-3, C-2, D-1",
+   "A-2, B-3, C-4, D-1"
+  ],
+  "solution_hi": "DMA disk के साथ, cache high-speed RAM है, interrupt I/O printer के लिए उपयुक्त है, और condition code register ALU द्वारा set होता है: A-2, B-1, C-3, D-4।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1997,
+  "source": "GATE-CS 1997 Q3.1 — http://www.gpcet.ac.in/wp-content/uploads/2019/06/1997-gate.pdf",
+  "subject": "Discrete Mathematics",
+  "topic": "Algebraic Structures",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let (Z, *) be an algebraic structure where Z is the set of integers and the operation * is defined by n * m = maximum(n, m). Which of the following statements is true for (Z, *)?",
+  "options": [
+   "(Z, *) is a monoid",
+   "(Z, *) is an Abelian group",
+   "(Z, *) is a group",
+   "None of the above"
+  ],
+  "answer": 3,
+  "solution": "Maximum is associative and commutative, but there is no identity element in Z (it would have to be -infinity), so it is not a monoid or a group.",
+  "question_hi": "(Z, *) एक algebraic structure है जहाँ Z पूर्णांकों का समुच्चय है और संक्रिया * इस प्रकार है: n * m = maximum(n, m)। (Z, *) के लिए कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "(Z, *) एक monoid है",
+   "(Z, *) एक Abelian group है",
+   "(Z, *) एक group है",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "Maximum associative और commutative है, परंतु Z में कोई identity element नहीं है (वह -infinity होना चाहिए), इसलिए यह monoid या group नहीं है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1997,
+  "source": "GATE-CS 1997 Q4.4 — http://www.gpcet.ac.in/wp-content/uploads/2019/06/1997-gate.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Polynomials",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A polynomial p(x) is such that p(0) = 5, p(1) = 4, p(2) = 9 and p(3) = 20. The minimum degree it can have is",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 1,
+  "solution": "The values fit p(x) = 3x^2 - 4x + 5, a quadratic, and no line fits all four points. So the minimum degree is 2.",
+  "question_hi": "एक बहुपद p(x) ऐसा है कि p(0) = 5, p(1) = 4, p(2) = 9 और p(3) = 20। इसकी न्यूनतम degree हो सकती है",
+  "options_hi": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "solution_hi": "मान p(x) = 3x^2 - 4x + 5, एक द्विघात, में बैठते हैं और कोई रेखा चारों बिंदुओं में नहीं बैठती। अतः न्यूनतम degree 2 है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1997,
+  "source": "GATE-CS 1997 Q4.9 — http://www.gpcet.ac.in/wp-content/uploads/2019/06/1997-gate.pdf",
+  "subject": "Compiler Design",
+  "topic": "Code Generation",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The expression (a * b) * c op .... where 'op' is one of '+', '*' and '↑' (exponentiation) can be evaluated on a CPU with a single register without storing the value of (a * b) if",
+  "options": [
+   "'op' is '+' or '*'",
+   "'op' is '↑' or '*'",
+   "'op' is '↑' or '+'",
+   "not possible to evaluate without storing"
+  ],
+  "answer": 0,
+  "solution": "Exponentiation has higher precedence, so for op = ↑ the right side must be evaluated first, forcing (a*b) to be stored. For + or *, evaluation proceeds left to right in one register.",
+  "question_hi": "व्यंजक (a * b) * c op .... जहाँ 'op' '+', '*' और '↑' (घातांक) में से एक है, एकल register वाले CPU पर (a * b) का मान store किए बिना मूल्यांकित किया जा सकता है यदि",
+  "options_hi": [
+   "'op' '+' या '*' है",
+   "'op' '↑' या '*' है",
+   "'op' '↑' या '+' है",
+   "store किए बिना मूल्यांकन संभव नहीं है"
+  ],
+  "solution_hi": "घातांक की precedence अधिक है, इसलिए op = ↑ होने पर दायाँ पक्ष पहले मूल्यांकित करना पड़ता है और (a*b) store करना पड़ता है। + या * के लिए मूल्यांकन एक register में बाएँ से दाएँ चलता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1997,
+  "source": "GATE-CS 1997 Q4.10 — http://www.gpcet.ac.in/wp-content/uploads/2019/06/1997-gate.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Numerical Integration",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The trapezoidal method to numerically obtain the integral of f(x) from a to b has an error E bounded by ((b-a)/12) h^2 max f″(x), x in [a, b], where h is the width of the trapezoids. The minimum number of trapezoids guaranteed to ensure E <= 10^-4 in computing ln 7 using f = 1/x is",
+  "options": [
+   "60",
+   "100",
+   "600",
+   "10000"
+  ],
+  "answer": 2,
+  "solution": "Here a=1, b=7 and max |f″| = 2 at x=1. The bound is (6/12) h^2 * 2 = h^2 with h = 6/n, so 36/n^2 <= 10^-4 gives n >= 600.",
+  "question_hi": "Trapezoidal विधि से a से b तक f(x) का integral निकालने में त्रुटि E, ((b-a)/12) h^2 max f″(x), x in [a, b], से bounded है, जहाँ h trapezoids की चौड़ाई है। f = 1/x से ln 7 निकालने में E <= 10^-4 सुनिश्चित करने के लिए trapezoids की न्यूनतम संख्या है",
+  "options_hi": [
+   "60",
+   "100",
+   "600",
+   "10000"
+  ],
+  "solution_hi": "यहाँ a=1, b=7 और max |f″| = 2, x=1 पर। Bound (6/12) h^2 * 2 = h^2 है, h = 6/n के साथ, इसलिए 36/n^2 <= 10^-4 से n >= 600 मिलता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1997,
+  "source": "GATE-CS 1997 Q5.2 — http://www.gpcet.ac.in/wp-content/uploads/2019/06/1997-gate.pdf",
+  "subject": "Computer Organization",
+  "topic": "8085 Assembly",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Contents of A register after the execution of the following 8085 microprocessor program is: MVI A, 55H; MVI C, 25H; ADD C; DAA",
+  "options": [
+   "7AH",
+   "80H",
+   "50H",
+   "22H"
+  ],
+  "answer": 1,
+  "solution": "55H + 25H = 7AH; DAA adjusts the BCD sum 55 + 25 = 80, giving 80H in A.",
+  "question_hi": "निम्नलिखित 8085 microprocessor प्रोग्राम के निष्पादन के बाद A register की सामग्री है: MVI A, 55H; MVI C, 25H; ADD C; DAA",
+  "options_hi": [
+   "7AH",
+   "80H",
+   "50H",
+   "22H"
+  ],
+  "solution_hi": "55H + 25H = 7AH; DAA BCD योग 55 + 25 = 80 को समायोजित करके A में 80H देता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1997,
+  "source": "GATE-CS 1997 Q6.1 — http://www.gpcet.ac.in/wp-content/uploads/2019/06/1997-gate.pdf",
+  "subject": "Discrete Mathematics",
+  "topic": "Partial Orders",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A partial order <= is defined on the set S = {x, a1, a2, ..., an, y} as x <= ai for all i and ai <= y for all i, where n >= 1. The number of total orders on the set S which contain the partial order <= is",
+  "options": [
+   "n!",
+   "n + 2",
+   "n",
+   "1"
+  ],
+  "answer": 0,
+  "solution": "In any linear extension x must be first and y last, while a1 to an can appear in any of n! orders.",
+  "question_hi": "समुच्चय S = {x, a1, a2, ..., an, y} पर partial order <= इस प्रकार है: सभी i के लिए x <= ai और ai <= y, जहाँ n >= 1। S पर उन total orders की संख्या जो इस partial order को contain करते हैं, है",
+  "options_hi": [
+   "n!",
+   "n + 2",
+   "n",
+   "1"
+  ],
+  "solution_hi": "किसी भी linear extension में x सबसे पहले और y सबसे अंत में होना चाहिए, जबकि a1 से an किसी भी n! क्रम में आ सकते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1997,
+  "source": "GATE-CS 1997 Q6.4 — http://www.gpcet.ac.in/wp-content/uploads/2019/06/1997-gate.pdf",
+  "subject": "Theory of Computation",
+  "topic": "Regular Expressions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following regular expressions over {0, 1} denotes the set of all strings not containing 100 as a substring?",
+  "options": [
+   "0*(1+0)*",
+   "0*1010*",
+   "0*1*01*",
+   "0*(10+1)*"
+  ],
+  "answer": 3,
+  "solution": "After the leading zeros, every 1 can be followed by at most one 0 before the next 1, giving 0*(10+1)*. The other expressions either generate 100 or miss valid strings.",
+  "question_hi": "{0, 1} पर निम्नलिखित regular expressions में से कौन उन सभी strings के समुच्चय को दर्शाता है जिनमें 100 substring के रूप में नहीं है?",
+  "options_hi": [
+   "0*(1+0)*",
+   "0*1010*",
+   "0*1*01*",
+   "0*(10+1)*"
+  ],
+  "solution_hi": "प्रारंभिक शून्यों के बाद, प्रत्येक 1 के बाद अगले 1 से पहले अधिकतम एक 0 आ सकता है, जिससे 0*(10+1)* मिलता है। अन्य व्यंजक या तो 100 उत्पन्न करते हैं या वैध strings छोड़ देते हैं।"
+ }
+]

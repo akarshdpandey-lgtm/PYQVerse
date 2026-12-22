@@ -1,0 +1,28 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 1991,
+  "source": "GATE CSE 1991 Q3-iv, independently solved, https://scomcreater.com/gate-cse-1991-previous-year-questions/",
+  "subject": "Computer Organization",
+  "topic": "8085 interrupts",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The TRAP interrupt mechanism of the 8085 microprocessor:",
+  "options": [
+   "executes an instruction supplied by an external device through the INTA signal",
+   "executes an instruction from memory location 20H",
+   "executes a NOP",
+   "none of the above"
+  ],
+  "answer": 3,
+  "solution": "TRAP is a vectored interrupt whose service routine starts at 0024H, not 20H; it neither takes an instruction via INTA nor executes a NOP. Hence none of the above.",
+  "question_hi": "8085 माइक्रोप्रोसेसर की TRAP इंटरप्ट व्यवस्था:",
+  "options_hi": [
+   "INTA सिग्नल द्वारा बाहरी डिवाइस से दिया गया निर्देश चलाती है",
+   "मेमोरी स्थान 20H से निर्देश चलाती है",
+   "NOP चलाती है",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "TRAP एक वेक्टर इंटरप्ट है जिसकी सेवा दिनचर्या 0024H से शुरू होती है, 20H से नहीं; यह न INTA से निर्देश लेती है और न NOP चलाती है। अतः उपरोक्त में से कोई नहीं।"
+ }
+]

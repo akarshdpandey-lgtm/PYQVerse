@@ -1,0 +1,132 @@
+[
+  {
+    "exam": "GATE-CH",
+    "year": 1999,
+    "source": "GATE CH 1999 | https://msubbu.in/gate-ch/chtech/Petroleum.htm | answer per source/independently verified",
+    "subject": "Chemical Technology",
+    "topic": "Natural gas heating value",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "The gas which contributes the maximum to the heating value of natural gas is",
+    "options": [
+      "CO",
+      "CO2",
+      "H2",
+      "CH4"
+    ],
+    "answer": 3,
+    "solution": "Natural gas is predominantly methane, CH4, which provides essentially all its heating value; CO2 is inert.",
+    "question_hi": "प्राकृतिक गैस के ऊष्मीय मान में सबसे अधिक योगदान देने वाली गैस है",
+    "options_hi": [
+      "CO",
+      "CO2",
+      "H2",
+      "CH4"
+    ],
+    "solution_hi": "प्राकृतिक गैस मुख्यतः मीथेन CH4 है, जो इसका लगभग सारा ऊष्मीय मान देती है।"
+  },
+  {
+    "exam": "GATE-CH",
+    "year": 1999,
+    "source": "GATE CH 1999 | https://msubbu.in/gate-ch/ctrl/StabilityAnalysis.htm | answer per source/independently verified",
+    "subject": "Instrumentation Engineering",
+    "topic": "Stability of transfer functions",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "Which of the systems having the following transfer functions is stable?",
+    "options": [
+      "1/(s^2 + 2)",
+      "1/(s^2 - 2s + 3)",
+      "1/(s^2 + 2s + 2)",
+      "e^(-20s)/(s^2 + 2s - 1)"
+    ],
+    "answer": 2,
+    "solution": "Only 1/(s^2+2s+2) has both poles in the left half plane (-1±i); the others have imaginary-axis or right-half-plane poles.",
+    "question_hi": "निम्न स्थानांतरण फलनों वाले निकायों में से कौन-सा स्थिर है?",
+    "options_hi": [
+      "1/(s^2 + 2)",
+      "1/(s^2 - 2s + 3)",
+      "1/(s^2 + 2s + 2)",
+      "e^(-20s)/(s^2 + 2s - 1)"
+    ],
+    "solution_hi": "केवल 1/(s^2+2s+2) के दोनों ध्रुव बाएँ अर्ध-तल में हैं।"
+  },
+  {
+    "exam": "GATE-CH",
+    "year": 1999,
+    "source": "GATE CH 1999 | https://msubbu.in/gate-ch/cre/NonIdealReactors.htm | answer per source/independently verified",
+    "subject": "Chemical Reaction Engineering",
+    "topic": "Exit age distribution of ideal CSTR",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "The exit age distribution curve E(t) for an ideal CSTR with the average residence time tau is given by",
+    "options": [
+      "e^(-t/tau)",
+      "(1/tau)e^(-t/tau)",
+      "1 - e^(-t/tau)",
+      "1 - (1/tau)e^(-t/tau)"
+    ],
+    "answer": 1,
+    "solution": "For an ideal CSTR, E(t) = (1/tau) e^(-t/tau), which integrates to unity over t from 0 to infinity.",
+    "question_hi": "औसत निवास समय tau वाले आदर्श CSTR के लिए निकास आयु वितरण वक्र E(t) है",
+    "options_hi": [
+      "e^(-t/tau)",
+      "(1/tau)e^(-t/tau)",
+      "1 - e^(-t/tau)",
+      "1 - (1/tau)e^(-t/tau)"
+    ],
+    "solution_hi": "आदर्श CSTR के लिए E(t) = (1/tau) e^(-t/tau) होता है।"
+  },
+  {
+    "exam": "GATE-CH",
+    "year": 1999,
+    "source": "GATE CH 1999 | https://msubbu.in/gate-ch/ctrl/OpenLoopResponse.htm | answer per source/independently verified",
+    "subject": "Instrumentation Engineering",
+    "topic": "Underdamped physical system example",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "A typical example of a physical system with under-damped characteristics is a",
+    "options": [
+      "U-tube manometer",
+      "spring-loaded diaphragm valve",
+      "CSTR with first-order reaction",
+      "thermocouple kept immersed in a liquid-filled thermowell"
+    ],
+    "answer": 0,
+    "solution": "A U-tube manometer is the classic second-order underdamped system; the others are first-order/overdamped.",
+    "question_hi": "अल्प-अवमंदित विशेषताओं वाले भौतिक निकाय का विशिष्ट उदाहरण है",
+    "options_hi": [
+      "U-नली दाबमापी",
+      "स्प्रिंग-भारित डायाफ्राम वाल्व",
+      "प्रथम-कोटि अभिक्रिया वाला CSTR",
+      "द्रव-भरे थर्मोवेल में रखा थर्मोकपल"
+    ],
+    "solution_hi": "U-नली दाबमापी द्वितीय-कोटि अल्प-अवमंदित निकाय का उत्कृष्ट उदाहरण है।"
+  },
+  {
+    "exam": "GATE-CH",
+    "year": 1999,
+    "source": "GATE CH 1999 | https://msubbu.in/gate-ch/ctrl/OpenLoopResponse.htm | answer per source/independently verified",
+    "subject": "Instrumentation Engineering",
+    "topic": "Initial value theorem",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "A control system has the following transfer function F(s) = (s - 1)(s + 1)/(s(s - 2)(s + 4)). The initial value of the corresponding time function is",
+    "options": [
+      "1",
+      "1/8",
+      "7/8",
+      "-1"
+    ],
+    "answer": 0,
+    "solution": "Initial value = limit as s tends to infinity of sF(s) = limit (s^2-1)/((s-2)(s+4)) = 1.",
+    "question_hi": "नियंत्रण निकाय का स्थानांतरण फलन F(s) = (s - 1)(s + 1)/(s(s - 2)(s + 4)) है। संगत समय फलन का प्रारंभिक मान है",
+    "options_hi": [
+      "1",
+      "1/8",
+      "7/8",
+      "-1"
+    ],
+    "solution_hi": "प्रारंभिक मान = sF(s) की s→∞ पर सीमा = 1 है।"
+  }
+]

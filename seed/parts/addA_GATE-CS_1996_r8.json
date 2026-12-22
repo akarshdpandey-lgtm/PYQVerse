@@ -1,0 +1,158 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 1996,
+  "source": "GATE-CS 1996 Q1.25 — https://gateforum.com/wp-content/uploads/2013/01/CS-1996.pdf",
+  "subject": "Digital Circuits",
+  "topic": "Floating Point Representation",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider a floating-point number representation in which bits 31 to 24 are the exponent and bits 23 to 0 are the mantissa. The exponent is in 2’s complement representation and the mantissa is in the sign-magnitude representation. The range of the magnitude of the normalized numbers in this representation is",
+  "options": [
+   "0 to 1",
+   "0.5 to 1",
+   "2^-23 to 0.5",
+   "0.5 to 1 - 2^-23"
+  ],
+  "answer": 3,
+  "solution": "A normalized sign-magnitude mantissa has its first fraction bit 1, so its magnitude lies from 0.5 up to just below 1; with 23 fraction bits the maximum is 1 - 2^-23.",
+  "question_hi": "एक floating-point निरूपण पर विचार करें जिसमें bits 31 से 24 exponent और bits 23 से 0 mantissa हैं। Exponent 2’s complement में और mantissa sign-magnitude में है। इस निरूपण में normalized संख्याओं के परिमाण की सीमा है",
+  "options_hi": [
+   "0 से 1",
+   "0.5 से 1",
+   "2^-23 से 0.5",
+   "0.5 से 1 - 2^-23"
+  ],
+  "solution_hi": "Normalized sign-magnitude mantissa का पहला fraction bit 1 होता है, इसलिए परिमाण 0.5 से 1 से ठीक नीचे तक होता है; 23 fraction bits के साथ अधिकतम 1 - 2^-23 है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1996,
+  "source": "GATE-CS 1996 Q2.8 — https://gateforum.com/wp-content/uploads/2013/01/CS-1996.pdf",
+  "subject": "Theory of Computation",
+  "topic": "Context-Free Languages",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If L1 and L2 are context free languages and R is a regular set, one of the languages below is not necessarily a context free language. Which one?",
+  "options": [
+   "L1 L2",
+   "L1 ∩ L2",
+   "L1 ∩ R",
+   "L1 ∪ L2"
+  ],
+  "answer": 1,
+  "solution": "Context-free languages are closed under concatenation and union, and intersection with a regular set stays context-free, but intersection of two context-free languages need not be context-free.",
+  "question_hi": "यदि L1 और L2 context free भाषाएँ हैं और R एक regular समुच्चय है, तो नीचे दी भाषाओं में से एक आवश्यक रूप से context free नहीं है। कौन-सी?",
+  "options_hi": [
+   "L1 L2",
+   "L1 ∩ L2",
+   "L1 ∩ R",
+   "L1 ∪ L2"
+  ],
+  "solution_hi": "Context-free भाषाएँ concatenation और union के अंतर्गत बंद हैं, और regular समुच्चय से intersection भी context-free रहता है, परंतु दो context-free भाषाओं का intersection आवश्यक रूप से context-free नहीं होता।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1996,
+  "source": "GATE-CS 1996 Q2.9 — https://gateforum.com/wp-content/uploads/2013/01/CS-1996.pdf",
+  "subject": "Theory of Computation",
+  "topic": "Context-Free Languages",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Define init(L) = {u | uv is in L for some v}, the set of prefixes of L. Let L = {w | w is nonempty and has an equal number of 0’s and 1’s}. Then init(L) is",
+  "options": [
+   "the set of all binary strings with unequal number of 0’s and 1’s",
+   "the set of all binary strings including the null string",
+   "the set of all binary strings with exactly one more 0 than the number of 1’s or one more 1 than the number of 0’s",
+   "None of the above"
+  ],
+  "answer": 1,
+  "solution": "Any binary string u can be extended by adding enough 0s or 1s to balance the counts, and the empty string is a prefix of, for example, 01. So init(L) is all binary strings.",
+  "question_hi": "init(L) = {u | किसी v के लिए uv, L में है}, अर्थात L के prefixes का समुच्चय। L = {w | w अरिक्त है और उसमें 0 और 1 की संख्या बराबर है}। तब init(L) है",
+  "options_hi": [
+   "सभी binary strings जिनमें 0 और 1 की संख्या असमान है",
+   "सभी binary strings, null string सहित",
+   "सभी binary strings जिनमें 1 से ठीक एक अधिक 0 या 0 से ठीक एक अधिक 1 है",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "किसी भी binary string u को पर्याप्त 0 या 1 जोड़कर संतुलित किया जा सकता है, और रिक्त string उदाहरणतः 01 का prefix है। अतः init(L) सभी binary strings हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1996,
+  "source": "GATE-CS 1996 Q2.16 — https://gateforum.com/wp-content/uploads/2013/01/CS-1996.pdf",
+  "subject": "Compiler Design",
+  "topic": "Macro Processor",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Which of the following macros can put a macro assembler into an infinite loop? (i) MACRO M1, X; IF EQ, X (if X = 0) then M1 X+1; ENDC; IF NE, X (if X <> 0) then WORD X; ENDC; ENDM. (ii) MACRO M2, X; IF EQ, X then M2 X; ENDC; IF NE, X then WORD X+1; ENDC; ENDM.",
+  "options": [
+   "(ii) only",
+   "(i) only",
+   "both (i) and (ii)",
+   "None of the above"
+  ],
+  "answer": 0,
+  "solution": "In (i), a call with X = 0 recurses with X+1 = 1, which then terminates. In (ii), a call with X = 0 recurses with the same X = 0 forever.",
+  "question_hi": "निम्नलिखित में से कौन-सा macro, macro assembler को अनंत loop में डाल सकता है? (i) MACRO M1, X; IF EQ, X (यदि X = 0) तो M1 X+1; ENDC; IF NE, X (यदि X <> 0) तो WORD X; ENDC; ENDM। (ii) MACRO M2, X; IF EQ, X तो M2 X; ENDC; IF NE, X तो WORD X+1; ENDC; ENDM।",
+  "options_hi": [
+   "केवल (ii)",
+   "केवल (i)",
+   "(i) और (ii) दोनों",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "(i) में X = 0 पर call, X+1 = 1 से पुनरावर्ती होती है और फिर समाप्त हो जाती है। (ii) में X = 0 पर call उसी X = 0 से सदा पुनरावर्ती होती रहती है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1996,
+  "source": "GATE-CS 1996 Q2.23 — https://gateforum.com/wp-content/uploads/2013/01/CS-1996.pdf",
+  "subject": "Theory of Computation",
+  "topic": "Finite Automata",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following state table for a sequential machine, where each entry is next state and output. Present state A: input 0 gives D, 0; input 1 gives B, 1. Present state B: input 0 gives A, 0; input 1 gives C, 1. Present state C: input 0 gives A, 0; input 1 gives B, 1. Present state D: input 0 gives A, 1; input 1 gives C, 1. The number of states in the minimized machine will be",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "1"
+  ],
+  "answer": 1,
+  "solution": "States B and C have identical outputs and go to A on 0 and to each other on 1, so they merge. A and D differ in output on input 0, and neither merges with B/C. Hence 3 states remain.",
+  "question_hi": "एक sequential machine की निम्नलिखित state table पर विचार करें, जहाँ प्रत्येक प्रविष्टि अगली अवस्था और आउटपुट है। A: इनपुट 0 पर D, 0; इनपुट 1 पर B, 1। B: इनपुट 0 पर A, 0; इनपुट 1 पर C, 1। C: इनपुट 0 पर A, 0; इनपुट 1 पर B, 1। D: इनपुट 0 पर A, 1; इनपुट 1 पर C, 1। Minimized machine में अवस्थाओं की संख्या होगी",
+  "options_hi": [
+   "4",
+   "3",
+   "2",
+   "1"
+  ],
+  "solution_hi": "B और C के आउटपुट समान हैं और दोनों 0 पर A तथा 1 पर एक-दूसरे की ओर जाते हैं, इसलिए वे मिल जाते हैं। A और D इनपुट 0 पर आउटपुट में भिन्न हैं और कोई भी B/C से नहीं मिलता। अतः 3 अवस्थाएँ रहती हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1996,
+  "source": "GATE-CS 1996 Q2.25 — https://gateforum.com/wp-content/uploads/2013/01/CS-1996.pdf",
+  "subject": "Computer Organization",
+  "topic": "Microprogramming",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A microprogram control unit is required to generate a total of 25 control signals. Assume that during any microinstruction, at most two control signals are active. Minimum number of bits required in the control word to generate the required control signals will be",
+  "options": [
+   "2",
+   "2.5",
+   "10",
+   "12"
+  ],
+  "answer": 2,
+  "solution": "Use two encoded fields, one for each active signal. Each field must encode 25 signals plus none, i.e. 26 choices, needing 5 bits. Two fields need 10 bits.",
+  "question_hi": "एक microprogram control unit को कुल 25 control signals उत्पन्न करने हैं। मान लें किसी microinstruction में अधिकतम दो control signals सक्रिय होते हैं। आवश्यक control signals उत्पन्न करने के लिए control word में न्यूनतम bits होंगे",
+  "options_hi": [
+   "2",
+   "2.5",
+   "10",
+   "12"
+  ],
+  "solution_hi": "दो encoded fields उपयोग करें, प्रत्येक सक्रिय signal के लिए एक। प्रत्येक field को 25 signals और none, अर्थात 26 विकल्प encode करने हैं, जिनके लिए 5 bits चाहिए। दो fields के लिए 10 bits चाहिए।"
+ }
+]
