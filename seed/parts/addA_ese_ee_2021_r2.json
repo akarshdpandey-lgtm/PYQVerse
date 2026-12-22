@@ -1,0 +1,2992 @@
+[
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q1 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electric Circuits",
+  "topic": "Electrostatic field",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A point charge of 10^-9 C is placed at a point A in free space. What is the intensity of electrostatic field on the surface of a sphere of radius 5 cm at centre A? (Take 1/(4πϵ0) = 9×10^9 in SI units)",
+  "options": [
+   "1800 V/m",
+   "3600 V/m",
+   "5360 V/m",
+   "2820 V/m"
+  ],
+  "answer": 1,
+  "solution": "E = 9×10^9×10^-9/(0.05)^2 = 3600 V/m.",
+  "question_hi": "मुक्त स्थान में बिंदु A पर 10^-9 C का बिंदु आवेश रखा है। केंद्र A वाले 5 cm त्रिज्या के गोले की सतह पर electrostatic field की तीव्रता क्या है? (1/(4πϵ0) = 9×10^9 SI मात्रक में लें)",
+  "options_hi": [
+   "1800 V/m",
+   "3600 V/m",
+   "5360 V/m",
+   "2820 V/m"
+  ],
+  "solution_hi": "E = 9×10^9×10^-9/(0.05)^2 = 3600 V/m।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q2 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electric Circuits",
+  "topic": "Generator efficiency",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A generator develops 250 V and has an internal resistance of 100 ohm. If the load resistance is 100 ohm, then what is the efficiency of the generator?",
+  "options": [
+   "80%",
+   "50%",
+   "60%",
+   "70%"
+  ],
+  "answer": 1,
+  "solution": "Equal internal and load resistances split the power equally, so efficiency = 50%.",
+  "question_hi": "एक generator 250 V उत्पन्न करता है और उसका internal resistance 100 ohm है। यदि load resistance 100 ohm है, तो generator की दक्षता क्या है?",
+  "options_hi": [
+   "80%",
+   "50%",
+   "60%",
+   "70%"
+  ],
+  "solution_hi": "समान internal और load resistance शक्ति को बराबर बाँटते हैं, अतः दक्षता = 50%।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q3 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electric Circuits",
+  "topic": "RL transient",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A coil of resistance 30 Ω and inductance 0.6 H is switched on to a 240 V supply. What are the rate of change of current at the instant of closing the switch at t = 0 and the magnitude of the final steady state current respectively?",
+  "options": [
+   "80 A/sec and 80 A",
+   "400 A/sec and 8 A",
+   "8 A/sec and 80 A",
+   "400 A/sec and 80 A"
+  ],
+  "answer": 1,
+  "solution": "At t=0, di/dt = V/L = 240/0.6 = 400 A/s; steady current = V/R = 240/30 = 8 A.",
+  "question_hi": "30 Ω resistance और 0.6 H inductance वाली coil को 240 V supply से जोड़ा जाता है। t = 0 पर switch बंद करने के क्षण current के परिवर्तन की दर और अंतिम steady state current का परिमाण क्रमशः क्या हैं?",
+  "options_hi": [
+   "80 A/sec और 80 A",
+   "400 A/sec और 8 A",
+   "8 A/sec और 80 A",
+   "400 A/sec और 80 A"
+  ],
+  "solution_hi": "t=0 पर di/dt = V/L = 240/0.6 = 400 A/s; steady current = V/R = 240/30 = 8 A।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q4 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electric Circuits",
+  "topic": "Resistance and reactance",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A current of 10 A flows in a circuit with a 30° angle of lag when the applied voltage is 100 V. What are the values of resistance and reactance in the circuit respectively?",
+  "options": [
+   "8.66 Ω and 5 Ω",
+   "5 Ω and 8.66 Ω",
+   "6.66 Ω and 4 Ω",
+   "4 Ω and 6.66 Ω"
+  ],
+  "answer": 0,
+  "solution": "|Z| = 100/10 = 10 Ω; R = 10 cos30° = 8.66 Ω, X = 10 sin30° = 5 Ω.",
+  "question_hi": "100 V voltage लगाने पर किसी circuit में 30° lag कोण के साथ 10 A current बहता है। Circuit में resistance और reactance के मान क्रमशः क्या हैं?",
+  "options_hi": [
+   "8.66 Ω और 5 Ω",
+   "5 Ω और 8.66 Ω",
+   "6.66 Ω और 4 Ω",
+   "4 Ω और 6.66 Ω"
+  ],
+  "solution_hi": "|Z| = 100/10 = 10 Ω; R = 10 cos30° = 8.66 Ω, X = 10 sin30° = 5 Ω।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q5 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electric Circuits",
+  "topic": "Reciprocity theorem",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements regarding reciprocity theorem: 1. In any passive linear bilateral network, if the single voltage source Vx in branch x produces the current response Iy in branch y, then the removal of the voltage source from branch x and its insertion in branch y will produce the current response Iy in branch x. 2. The interchange of an ideal voltage source and an ideal ammeter in any passive, linear, bilateral circuit will not change the ammeter reading. 3. The interchange of an ideal current source and an ideal voltmeter in any passive linear bilateral circuit will change the voltmeter reading. Which of the above statements are correct?",
+  "options": [
+   "1 and 3 only",
+   "1 and 2 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 1,
+  "solution": "Reciprocity keeps the transferred response unchanged on interchange, so 1 and 2 are true; 3 is false because the voltmeter reading also stays unchanged.",
+  "question_hi": "Reciprocity theorem के बारे में निम्न कथनों पर विचार करें: 1. किसी passive linear bilateral network में, यदि branch x में एकल voltage source Vx branch y में current response Iy उत्पन्न करता है, तो voltage source को branch x से हटाकर branch y में लगाने से branch x में current response Iy उत्पन्न होगा। 2. किसी passive, linear, bilateral circuit में ideal voltage source और ideal ammeter की अदला-बदली से ammeter reading नहीं बदलेगी। 3. किसी passive linear bilateral circuit में ideal current source और ideal voltmeter की अदला-बदली से voltmeter reading बदल जाएगी। उपरोक्त में से कौन से कथन सही हैं?",
+  "options_hi": [
+   "केवल 1 और 3",
+   "केवल 1 और 2",
+   "केवल 2 और 3",
+   "1, 2 और 3"
+  ],
+  "solution_hi": "अदला-बदली पर reciprocity transferred response को अपरिवर्तित रखता है, अतः 1 और 2 सत्य हैं; 3 असत्य है क्योंकि voltmeter reading भी अपरिवर्तित रहती है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q7 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electric Circuits",
+  "topic": "Network graph",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A network has 8 branches and 4 independent loops. How many nodes are there in the network?",
+  "options": [
+   "11",
+   "13",
+   "5",
+   "3"
+  ],
+  "answer": 2,
+  "solution": "Independent loops = branches − nodes + 1, so 4 = 8 − n + 1 gives n = 5.",
+  "question_hi": "एक network में 8 branches और 4 independent loops हैं। Network में कितने nodes हैं?",
+  "options_hi": [
+   "11",
+   "13",
+   "5",
+   "3"
+  ],
+  "solution_hi": "Independent loops = branches − nodes + 1, अतः 4 = 8 − n + 1 से n = 5।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q10 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electric Circuits",
+  "topic": "Energy and voltage",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "An energy source forces a constant current of 2 A for 10 s to flow through a light bulb. If 2.3 kJ is given off in the form of light and heat energy, what is the voltage drop across the bulb?",
+  "options": [
+   "120 V",
+   "115 V",
+   "110 V",
+   "105 V"
+  ],
+  "answer": 1,
+  "solution": "Energy = VIt, so V = 2300/(2×10) = 115 V.",
+  "question_hi": "एक energy source light bulb में 10 s तक 2 A का नियत current बहाता है। यदि प्रकाश और ऊष्मा ऊर्जा के रूप में 2.3 kJ निकलती है, तो bulb के across voltage drop क्या है?",
+  "options_hi": [
+   "120 V",
+   "115 V",
+   "110 V",
+   "105 V"
+  ],
+  "solution_hi": "ऊर्जा = VIt, अतः V = 2300/(2×10) = 115 V।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q12 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electrical Machines",
+  "topic": "Three-phase motor power factor",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A three-phase motor can be regarded as a balanced Y-load. A three-phase motor draws 5.6 kW, when the line voltage is 220 V and the line current is 18.2 A. What is the power factor of the motor?",
+  "options": [
+   "0.8075",
+   "0.6134",
+   "0.9593",
+   "0.7947"
+  ],
+  "answer": 0,
+  "solution": "pf = P/(√3 VL IL) = 5600/(√3×220×18.2) ≈ 0.8075.",
+  "question_hi": "Three-phase motor को balanced Y-load माना जा सकता है। Line voltage 220 V और line current 18.2 A होने पर three-phase motor 5.6 kW लेता है। Motor का power factor क्या है?",
+  "options_hi": [
+   "0.8075",
+   "0.6134",
+   "0.9593",
+   "0.7947"
+  ],
+  "solution_hi": "pf = P/(√3 VL IL) = 5600/(√3×220×18.2) ≈ 0.8075।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q13 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Measurements",
+  "topic": "Limiting error",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A 0–150 V voltmeter has a guaranteed accuracy of 1% of full scale reading. The voltage measured by this instrument is 75 V. What is the percentage of limiting error?",
+  "options": [
+   "1%",
+   "2%",
+   "3%",
+   "4%"
+  ],
+  "answer": 1,
+  "solution": "Absolute error = 1% of 150 = 1.5 V; limiting error = 1.5/75 × 100 = 2%.",
+  "question_hi": "0–150 V voltmeter की guaranteed accuracy full scale reading की 1% है। इस instrument से मापा गया voltage 75 V है। Limiting error का प्रतिशत क्या है?",
+  "options_hi": [
+   "1%",
+   "2%",
+   "3%",
+   "4%"
+  ],
+  "solution_hi": "Absolute error = 150 का 1% = 1.5 V; limiting error = 1.5/75 × 100 = 2%।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q14 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Measurements",
+  "topic": "Ammeter shunt",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the value of shunt resistance of an ammeter, if the range is extended from 1 mA to 10 mA and metre has a resistance of 27 Ω?",
+  "options": [
+   "3 Ω",
+   "4 Ω",
+   "2.5 Ω",
+   "3.5 Ω"
+  ],
+  "answer": 0,
+  "solution": "Shunt carries 9 mA at the meter voltage 1 mA×27 Ω, so Rsh = 27/9 = 3 Ω.",
+  "question_hi": "Ammeter के shunt resistance का मान क्या है, यदि range 1 mA से 10 mA तक बढ़ाई जाती है और metre का resistance 27 Ω है?",
+  "options_hi": [
+   "3 Ω",
+   "4 Ω",
+   "2.5 Ω",
+   "3.5 Ω"
+  ],
+  "solution_hi": "Shunt metre voltage 1 mA×27 Ω पर 9 mA लेता है, अतः Rsh = 27/9 = 3 Ω।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q15 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Measurements",
+  "topic": "Dynamometer wattmeter error",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a dynamometer type wattmeter at low power factor, the inductance of the pressure coil introduces a serious error. This error can be minimized by",
+  "options": [
+   "connecting a high resistance in series with it and connecting a capacitor across a part of this resistance.",
+   "connecting a high resistance in parallel with it and connecting a capacitor across a part of this resistance.",
+   "connecting a low resistance in series with it and connecting a capacitor across a part of this resistance.",
+   "connecting a low resistance in parallel with it and connecting a capacitor across a part of this resistance."
+  ],
+  "answer": 0,
+  "solution": "A high series resistance with a capacitor across part of it compensates the pressure-coil inductance phase error.",
+  "question_hi": "Low power factor पर dynamometer type wattmeter में pressure coil की inductance गंभीर error लाती है। इस error को न्यूनतम किया जा सकता है",
+  "options_hi": [
+   "इसके series में high resistance जोड़कर और इस resistance के एक भाग के across capacitor जोड़कर।",
+   "इसके parallel में high resistance जोड़कर और इस resistance के एक भाग के across capacitor जोड़कर।",
+   "इसके series में low resistance जोड़कर और इस resistance के एक भाग के across capacitor जोड़कर।",
+   "इसके parallel में low resistance जोड़कर और इस resistance के एक भाग के across capacitor जोड़कर।"
+  ],
+  "solution_hi": "इसके एक भाग के across capacitor सहित high series resistance pressure-coil inductance के phase error की पूर्ति करता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q16 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Measurements",
+  "topic": "Moving iron instrument",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following instruments is the most sensitive of the moving iron mechanism and has the most linear scale?",
+  "options": [
+   "Moving coil",
+   "Hot wire",
+   "Electrodynamometer",
+   "Radial vane repulsion"
+  ],
+  "answer": 3,
+  "solution": "The radial vane repulsion moving-iron instrument gives the most sensitive and most linear scale among moving-iron types.",
+  "question_hi": "निम्न में से कौन सा instrument moving iron mechanism का सबसे sensitive है और उसका scale सबसे linear है?",
+  "options_hi": [
+   "Moving coil",
+   "Hot wire",
+   "Electrodynamometer",
+   "Radial vane repulsion"
+  ],
+  "solution_hi": "Radial vane repulsion moving-iron instrument moving-iron प्रकारों में सबसे sensitive और सबसे linear scale देता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q17 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Measurements",
+  "topic": "Voltmeter frequency error",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A voltmeter has a resistance of 300 Ω and inductance of 0.12 H. This instrument reads correctly on DC. What is the reading on AC at 100 V when the frequency is 25 Hz?",
+  "options": [
+   "99.80 V",
+   "120.36 V",
+   "142.00 V",
+   "151.00 V"
+  ],
+  "answer": 0,
+  "solution": "|Z| = √(300² + (2π×25×0.12)²) ≈ 300.59 Ω; indicated = 100×300/300.59 ≈ 99.80 V.",
+  "question_hi": "Voltmeter का resistance 300 Ω और inductance 0.12 H है। यह instrument DC पर सही पढ़ता है। Frequency 25 Hz होने पर AC 100 V पर reading क्या है?",
+  "options_hi": [
+   "99.80 V",
+   "120.36 V",
+   "142.00 V",
+   "151.00 V"
+  ],
+  "solution_hi": "|Z| = √(300² + (2π×25×0.12)²) ≈ 300.59 Ω; दर्शाया गया मान = 100×300/300.59 ≈ 99.80 V।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q18 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Measurements",
+  "topic": "Voltmeter multiplier",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A voltmeter has a resistance of 20 kΩ and is connected in series with an external resistance across a 230 V supply. If the instrument reads 160 V, then the value of external resistance is",
+  "options": [
+   "6745 Ω",
+   "7748 Ω",
+   "8750 Ω",
+   "9752 Ω"
+  ],
+  "answer": 2,
+  "solution": "Total resistance = 20 kΩ×230/160 = 28.75 kΩ, so external resistance = 8.75 kΩ = 8750 Ω.",
+  "question_hi": "Voltmeter का resistance 20 kΩ है और वह 230 V supply के across external resistance के series में जुड़ा है। यदि instrument 160 V पढ़ता है, तो external resistance का मान है",
+  "options_hi": [
+   "6745 Ω",
+   "7748 Ω",
+   "8750 Ω",
+   "9752 Ω"
+  ],
+  "solution_hi": "कुल resistance = 20 kΩ×230/160 = 28.75 kΩ, अतः external resistance = 8.75 kΩ = 8750 Ω।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q19 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Measurements",
+  "topic": "Voltmeter multiplier",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A moving coil instrument gives full-scale deflection with 15 mA and has a resistance of 5 Ω. The value of resistance to be connected in series to enable it to read up to 100 V is",
+  "options": [
+   "6666.66 Ω",
+   "6660.66 Ω",
+   "6661.60 Ω",
+   "6662.60 Ω"
+  ],
+  "answer": 2,
+  "solution": "Series resistance = 100/0.015 − 5 ≈ 6661.7 Ω, closest to 6661.60 Ω.",
+  "question_hi": "Moving coil instrument 15 mA पर full-scale deflection देता है और उसका resistance 5 Ω है। उसे 100 V तक पढ़ने योग्य बनाने के लिए series में जोड़ने वाले resistance का मान है",
+  "options_hi": [
+   "6666.66 Ω",
+   "6660.66 Ω",
+   "6661.60 Ω",
+   "6662.60 Ω"
+  ],
+  "solution_hi": "Series resistance = 100/0.015 − 5 ≈ 6661.7 Ω, जो 6661.60 Ω के सबसे निकट है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q21 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Measurements",
+  "topic": "Measurement system sensitivity",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider a measuring system consisting of a sensor, an amplifier and an oscilloscope. The sensitivity of each equipment is as follows: Sensor sensitivity: 0.4 mV/°C, Amplifier gain: 5.0 V/mV, and Oscilloscope sensitivity: 10 mV/V. What is the sensitivity of complete measurement system?",
+  "options": [
+   "5.0 V/mV",
+   "10 mV/V",
+   "15.4 mV/°C",
+   "20 mV/°C"
+  ],
+  "answer": 3,
+  "solution": "Overall = 0.4 mV/°C × 5.0 V/mV × 10 mV/V = 20 mV/°C.",
+  "question_hi": "Sensor, amplifier और oscilloscope से बने measuring system पर विचार करें। प्रत्येक equipment की sensitivity इस प्रकार है: Sensor sensitivity: 0.4 mV/°C, Amplifier gain: 5.0 V/mV, और Oscilloscope sensitivity: 10 mV/V। संपूर्ण measurement system की sensitivity क्या है?",
+  "options_hi": [
+   "5.0 V/mV",
+   "10 mV/V",
+   "15.4 mV/°C",
+   "20 mV/°C"
+  ],
+  "solution_hi": "कुल = 0.4 mV/°C × 5.0 V/mV × 10 mV/V = 20 mV/°C।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q22 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Measurements",
+  "topic": "Voltmeter multiplier",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A moving coil meter of 50 Ω resistance reads up to 25 mA. What is the value of series resistance, so that it can be read up to 10 V?",
+  "options": [
+   "300 Ω",
+   "250 Ω",
+   "350 Ω",
+   "400 Ω"
+  ],
+  "answer": 2,
+  "solution": "Series resistance = 10/0.025 − 50 = 400 − 50 = 350 Ω.",
+  "question_hi": "50 Ω resistance वाला moving coil meter 25 mA तक पढ़ता है। Series resistance का मान क्या है, ताकि वह 10 V तक पढ़ सके?",
+  "options_hi": [
+   "300 Ω",
+   "250 Ω",
+   "350 Ω",
+   "400 Ω"
+  ],
+  "solution_hi": "Series resistance = 10/0.025 − 50 = 400 − 50 = 350 Ω।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q23 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Measurements",
+  "topic": "ADC type",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following analog to digital conversion methods is called potentiometric type analog to digital converter?",
+  "options": [
+   "Successive approximation method",
+   "Voltage to time conversion method",
+   "Voltage to frequency conversion method",
+   "Dual slope integration method"
+  ],
+  "answer": 0,
+  "solution": "The successive approximation ADC, which compares the input against a DAC-generated reference, is the potentiometric type.",
+  "question_hi": "निम्न analog to digital conversion methods में से किसे potentiometric type analog to digital converter कहा जाता है?",
+  "options_hi": [
+   "Successive approximation method",
+   "Voltage to time conversion method",
+   "Voltage to frequency conversion method",
+   "Dual slope integration method"
+  ],
+  "solution_hi": "Successive approximation ADC, जो input की तुलना DAC-generated reference से करता है, potentiometric type है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q24 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Measurements",
+  "topic": "Piezoelectric transducer time constant",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A piezoelectric transducer has a capacitance of 1500 pF and leakage resistance of 10^5 MΩ. The oscilloscope used for read-out has a resistance of 1 MΩ in parallel with a capacitance of 500 pF. What is the time constant of the entire system?",
+  "options": [
+   "0.002 s",
+   "0.20 s",
+   "20 s",
+   "200 s"
+  ],
+  "answer": 0,
+  "solution": "R ≈ 1 MΩ (parallel combination) and C = 2000 pF, so τ = 10^6×2000×10^-12 = 0.002 s.",
+  "question_hi": "Piezoelectric transducer की capacitance 1500 pF और leakage resistance 10^5 MΩ है। Read-out के लिए प्रयुक्त oscilloscope का resistance 500 pF capacitance के parallel में 1 MΩ है। संपूर्ण system का time constant क्या है?",
+  "options_hi": [
+   "0.002 s",
+   "0.20 s",
+   "20 s",
+   "200 s"
+  ],
+  "solution_hi": "R ≈ 1 MΩ (parallel संयोजन) और C = 2000 pF, अतः τ = 10^6×2000×10^-12 = 0.002 s।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q25 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Computer",
+  "topic": "BCD arithmetic",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the following regarding the drawbacks of BCD arithmetic over binary arithmetic: 1. Perform arithmetic operations indirectly on decimal data. 2. Take more time for execution. 3. Less efficient use of memory. 4. Small number of computations are required. Which of the above drawbacks are correct?",
+  "options": [
+   "1 and 4 only",
+   "2 and 3 only",
+   "1, 2 and 3 only",
+   "1, 2, 3 and 4"
+  ],
+  "answer": 2,
+  "solution": "BCD is indirect, slower and memory-inefficient; statement 4 is not a drawback, so 1, 2 and 3 only.",
+  "question_hi": "Binary arithmetic की तुलना में BCD arithmetic की कमियों के बारे में निम्न पर विचार करें: 1. Decimal data पर arithmetic operations अप्रत्यक्ष रूप से करना। 2. Execution में अधिक समय लेना। 3. Memory का कम कुशल उपयोग। 4. कम संख्या में computations आवश्यक हैं। उपरोक्त कमियों में से कौन सी सही हैं?",
+  "options_hi": [
+   "केवल 1 और 4",
+   "केवल 2 और 3",
+   "केवल 1, 2 और 3",
+   "1, 2, 3 और 4"
+  ],
+  "solution_hi": "BCD अप्रत्यक्ष, धीमा और memory-अकुशल है; कथन 4 कमी नहीं है, अतः केवल 1, 2 और 3।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q26 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Computer",
+  "topic": "Accumulator register",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following registers holds the data on which the system has to operate, intermediate results and results of operations performed?",
+  "options": [
+   "Program control register",
+   "Accumulator register",
+   "Instruction register",
+   "Input/output register"
+  ],
+  "answer": 1,
+  "solution": "The accumulator holds operands, intermediate results and final results of operations.",
+  "question_hi": "निम्न registers में से कौन सा वह data रखता है जिस पर system को operate करना है, intermediate results और किए गए operations के results?",
+  "options_hi": [
+   "Program control register",
+   "Accumulator register",
+   "Instruction register",
+   "Input/output register"
+  ],
+  "solution_hi": "Accumulator operands, intermediate results और operations के अंतिम results रखता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q27 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Computer",
+  "topic": "Machine cycle",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following is not a general operation of machine cycle in a central processing unit?",
+  "options": [
+   "Fetch",
+   "Decode",
+   "Return",
+   "Store"
+  ],
+  "answer": 2,
+  "solution": "Fetch, decode and store are general machine-cycle operations; return is not.",
+  "question_hi": "निम्न में से कौन सा central processing unit में machine cycle का सामान्य operation नहीं है?",
+  "options_hi": [
+   "Fetch",
+   "Decode",
+   "Return",
+   "Store"
+  ],
+  "solution_hi": "Fetch, decode और store सामान्य machine-cycle operations हैं; return नहीं है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q28 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Computer",
+  "topic": "Memory write operation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the following statements in order to perform a write operation into a specified memory location, the MDR and MAR: 1. The word to be stored into the memory location is first loaded by the CPU into MDR. 2. The address of the location into which the word is to be stored is loaded by the CPU into MAR. 3. A write signal is issued by the CPU. Which of the above statements are correct?",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 3,
+  "solution": "A memory write loads MDR with data, MAR with address, then issues the write signal: all three are correct.",
+  "question_hi": "निर्दिष्ट memory location में write operation करने के लिए MDR और MAR के बारे में निम्न कथनों पर विचार करें: 1. Memory location में store किया जाने वाला word पहले CPU द्वारा MDR में load किया जाता है। 2. जिस location में word store किया जाना है उसका address CPU द्वारा MAR में load किया जाता है। 3. CPU द्वारा write signal जारी किया जाता है। उपरोक्त कथनों में से कौन से सही हैं?",
+  "options_hi": [
+   "केवल 1 और 2",
+   "केवल 1 और 3",
+   "केवल 2 और 3",
+   "1, 2 और 3"
+  ],
+  "solution_hi": "Memory write MDR में data, MAR में address load करता है, फिर write signal जारी करता है: तीनों सही हैं।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q29 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Computer",
+  "topic": "DMA mode",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In which one of the following modes does the DMA controller keep control of the bus until all the data has been transferred to (from) memory from (to) the peripheral device?",
+  "options": [
+   "Burst mode",
+   "Transfer mode",
+   "Mice mode",
+   "Addressing mode"
+  ],
+  "answer": 0,
+  "solution": "In burst mode the DMA controller holds the bus until the whole block is transferred.",
+  "question_hi": "निम्न modes में से किसमें DMA controller bus का नियंत्रण तब तक रखता है जब तक सारा data peripheral device से memory में (या memory से peripheral device में) transfer न हो जाए?",
+  "options_hi": [
+   "Burst mode",
+   "Transfer mode",
+   "Mice mode",
+   "Addressing mode"
+  ],
+  "solution_hi": "Burst mode में DMA controller पूरा block transfer होने तक bus अपने पास रखता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q30 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Computer",
+  "topic": "Addressing mode",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following addressing modes leads to poor programming practice?",
+  "options": [
+   "Direct addressing mode",
+   "Indirect addressing mode",
+   "Immediate addressing mode",
+   "Implied addressing mode"
+  ],
+  "answer": 0,
+  "solution": "Direct addressing hard-codes absolute addresses, which is poor programming practice.",
+  "question_hi": "निम्न addressing modes में से कौन सा खराब programming practice की ओर ले जाता है?",
+  "options_hi": [
+   "Direct addressing mode",
+   "Indirect addressing mode",
+   "Immediate addressing mode",
+   "Implied addressing mode"
+  ],
+  "solution_hi": "Direct addressing absolute addresses को hard-code करता है, जो खराब programming practice है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q31 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Computer",
+  "topic": "Assembler",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the following statements for a simple assembler: 1. It scans the entire assembly program twice, where each scan is called a pass. 2. It generates a table that includes all symbols and their binary values. 3. It will use the symbol table and other tables to generate the object program and output some information that will be needed by the linker. Which of the above statements are correct?",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 3,
+  "solution": "A two-pass assembler builds the symbol table in pass one and generates the object program in pass two: all three are correct.",
+  "question_hi": "Simple assembler के लिए निम्न कथनों पर विचार करें: 1. यह संपूर्ण assembly program को दो बार scan करता है, जहाँ प्रत्येक scan को pass कहा जाता है। 2. यह एक table बनाता है जिसमें सभी symbols और उनके binary values शामिल हैं। 3. यह symbol table और अन्य tables का उपयोग करके object program बनाएगा और linker के लिए आवश्यक कुछ जानकारी output करेगा। उपरोक्त कथनों में से कौन से सही हैं?",
+  "options_hi": [
+   "केवल 1 और 2",
+   "केवल 1 और 3",
+   "केवल 2 और 3",
+   "1, 2 और 3"
+  ],
+  "solution_hi": "Two-pass assembler पहले pass में symbol table बनाता है और दूसरे pass में object program बनाता है: तीनों सही हैं।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q32 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Computer",
+  "topic": "Daisy chaining",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Daisy-chaining method is used for",
+  "options": [
+   "establishing priority.",
+   "data transfer.",
+   "initiating input and output.",
+   "direct memory access."
+  ],
+  "answer": 0,
+  "solution": "Daisy chaining establishes interrupt priority by device position in the chain.",
+  "question_hi": "Daisy-chaining method का उपयोग किसके लिए किया जाता है?",
+  "options_hi": [
+   "priority स्थापित करने के लिए।",
+   "data transfer के लिए।",
+   "input और output शुरू करने के लिए।",
+   "direct memory access के लिए।"
+  ],
+  "solution_hi": "Daisy chaining chain में device की स्थिति द्वारा interrupt priority स्थापित करता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q33 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Computer",
+  "topic": "Cache memory performance",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The performance of cache memory is measured in terms of",
+  "options": [
+   "Read ratio",
+   "Reference ratio",
+   "Hit ratio",
+   "Locality ratio"
+  ],
+  "answer": 2,
+  "solution": "Cache performance is measured by the hit ratio.",
+  "question_hi": "Cache memory का performance किसके रूप में मापा जाता है?",
+  "options_hi": [
+   "Read ratio",
+   "Reference ratio",
+   "Hit ratio",
+   "Locality ratio"
+  ],
+  "solution_hi": "Cache performance hit ratio द्वारा मापा जाता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q34 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Computer",
+  "topic": "Belady anomaly",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "According to the Belady's anomaly, the page-fault rate may",
+  "options": [
+   "increase as the number of allocated frames increases.",
+   "increase as the number of allocated frames decreases.",
+   "not change as the number of allocated frames increases.",
+   "not change as the number of allocated frames decreases."
+  ],
+  "answer": 0,
+  "solution": "Belady's anomaly: more frames can increase the page-fault rate under FIFO.",
+  "question_hi": "Belady's anomaly के अनुसार, page-fault rate",
+  "options_hi": [
+   "allocated frames की संख्या बढ़ने पर बढ़ सकती है।",
+   "allocated frames की संख्या घटने पर बढ़ सकती है।",
+   "allocated frames की संख्या बढ़ने पर नहीं बदल सकती।",
+   "allocated frames की संख्या घटने पर नहीं बदल सकती।"
+  ],
+  "solution_hi": "Belady's anomaly: FIFO के अंतर्गत अधिक frames page-fault rate बढ़ा सकते हैं।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q35 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Computer",
+  "topic": "Channel capacity",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the maximum bit rate of a noiseless channel with a bandwidth of 1000 Hz transmitting a signal with two signal levels?",
+  "options": [
+   "2000 bps",
+   "3000 bps",
+   "4000 bps",
+   "6000 bps"
+  ],
+  "answer": 0,
+  "solution": "Nyquist rate = 2B log2(2) = 2×1000 = 2000 bps.",
+  "question_hi": "1000 Hz bandwidth वाले noiseless channel की अधिकतम bit rate क्या है जो दो signal levels वाला signal transmit करता है?",
+  "options_hi": [
+   "2000 bps",
+   "3000 bps",
+   "4000 bps",
+   "6000 bps"
+  ],
+  "solution_hi": "Nyquist rate = 2B log2(2) = 2×1000 = 2000 bps।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q36 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Computer",
+  "topic": "Bit rate",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A signal has eight data levels with a pulse duration of 1 ms. What is the bit rate?",
+  "options": [
+   "1000 bps",
+   "2000 bps",
+   "3000 bps",
+   "4000 bps"
+  ],
+  "answer": 2,
+  "solution": "8 levels = 3 bits per pulse; 1000 pulses/s gives 3000 bps.",
+  "question_hi": "Signal में आठ data levels हैं और pulse duration 1 ms है। Bit rate क्या है?",
+  "options_hi": [
+   "1000 bps",
+   "2000 bps",
+   "3000 bps",
+   "4000 bps"
+  ],
+  "solution_hi": "8 levels = प्रति pulse 3 bits; 1000 pulses/s से 3000 bps मिलता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q37 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "BJT currents",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In a CB configuration, the current amplification factor is 0.97. If the emitter current is 1 mA, the value of base current is",
+  "options": [
+   "0.97 mA",
+   "1.0 mA",
+   "0.03 mA",
+   "1.03 mA"
+  ],
+  "answer": 2,
+  "solution": "IC = 0.97 mA, so IB = IE − IC = 1 − 0.97 = 0.03 mA.",
+  "question_hi": "CB configuration में current amplification factor 0.97 है। यदि emitter current 1 mA है, तो base current का मान है",
+  "options_hi": [
+   "0.97 mA",
+   "1.0 mA",
+   "0.03 mA",
+   "1.03 mA"
+  ],
+  "solution_hi": "IC = 0.97 mA, अतः IB = IE − IC = 1 − 0.97 = 0.03 mA।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q38 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Power amplifier class",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The power amplifiers in which the operating point is so adjusted that the collector current flows only during the positive half-cycle of the input signal are known as",
+  "options": [
+   "Class-B amplifiers.",
+   "Class-A amplifiers.",
+   "Class-AB amplifiers.",
+   "Class-C amplifiers."
+  ],
+  "answer": 0,
+  "solution": "Collector current flowing for one half-cycle (180°) defines class-B operation.",
+  "question_hi": "वे power amplifiers जिनमें operating point इस प्रकार समायोजित किया जाता है कि collector current केवल input signal के positive half-cycle के दौरान बहता है, कहलाते हैं",
+  "options_hi": [
+   "Class-B amplifiers।",
+   "Class-A amplifiers।",
+   "Class-AB amplifiers।",
+   "Class-C amplifiers।"
+  ],
+  "solution_hi": "एक half-cycle (180°) तक बहने वाला collector current class-B operation को परिभाषित करता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q39 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Multistage amplifier gain",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A multistage amplifier employs four stages, each of which has a voltage gain of 40. The overall gain of the amplifier is approximately",
+  "options": [
+   "32 dB",
+   "64 dB",
+   "96 dB",
+   "128 dB"
+  ],
+  "answer": 3,
+  "solution": "Each stage gives 20 log10(40) ≈ 32 dB; four stages give about 128 dB.",
+  "question_hi": "Multistage amplifier में चार stages हैं, जिनमें से प्रत्येक का voltage gain 40 है। Amplifier का overall gain लगभग है",
+  "options_hi": [
+   "32 dB",
+   "64 dB",
+   "96 dB",
+   "128 dB"
+  ],
+  "solution_hi": "प्रत्येक stage 20 log10(40) ≈ 32 dB देता है; चार stages लगभग 128 dB देते हैं।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q40 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "RC coupled amplifier",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the following statements regarding R-C coupled amplifiers: 1. The cost of R-C coupled amplifier is low because of low cost of coupling capacitors and resistors. 2. They occupy less space because of small size of resistors and capacitors. 3. They have better frequency response. Which of the above statements are correct?",
+  "options": [
+   "1 and 2 only",
+   "2 and 3 only",
+   "1, 2 and 3",
+   "1 and 3 only"
+  ],
+  "answer": 2,
+  "solution": "RC coupling is cheap, compact and gives good frequency response: all three are correct.",
+  "question_hi": "R-C coupled amplifiers के बारे में निम्न कथनों पर विचार करें: 1. R-C coupled amplifier की लागत कम है क्योंकि coupling capacitors और resistors की लागत कम है। 2. वे कम स्थान घेरते हैं क्योंकि resistors और capacitors का आकार छोटा है। 3. उनकी frequency response बेहतर है। उपरोक्त कथनों में से कौन से सही हैं?",
+  "options_hi": [
+   "केवल 1 और 2",
+   "केवल 2 और 3",
+   "1, 2 और 3",
+   "केवल 1 और 3"
+  ],
+  "solution_hi": "RC coupling सस्ता, compact है और अच्छी frequency response देता है: तीनों सही हैं।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q41 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Depletion MOSFET",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For depletion type MOSFET: ID = 4.5 mA at VGS = –2 V. What is the value of IDSS if VP = –5 V?",
+  "options": [
+   "5.5 mA",
+   "12.5 mA",
+   "5.0 mA",
+   "15 mA"
+  ],
+  "answer": 1,
+  "solution": "ID = IDSS(1 − VGS/VP)² = IDSS(1 − 0.4)² = 0.36 IDSS, so IDSS = 4.5/0.36 = 12.5 mA.",
+  "question_hi": "Depletion type MOSFET के लिए: VGS = –2 V पर ID = 4.5 mA। यदि VP = –5 V है तो IDSS का मान क्या है?",
+  "options_hi": [
+   "5.5 mA",
+   "12.5 mA",
+   "5.0 mA",
+   "15 mA"
+  ],
+  "solution_hi": "ID = IDSS(1 − VGS/VP)² = IDSS(1 − 0.4)² = 0.36 IDSS, अतः IDSS = 4.5/0.36 = 12.5 mA।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q42 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "MOSFET structure",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following consists of a layer of metal at the top named gate, a silicon dioxide layer below it, and a semiconductor substrate as the bottom-most layer?",
+  "options": [
+   "JFET",
+   "BJT",
+   "MOSFET",
+   "DMOSFET"
+  ],
+  "answer": 2,
+  "solution": "Metal gate over silicon dioxide over semiconductor substrate is the MOSFET structure.",
+  "question_hi": "निम्न में से किसमें सबसे ऊपर gate नामक metal की परत, उसके नीचे silicon dioxide परत, और सबसे नीचे semiconductor substrate होता है?",
+  "options_hi": [
+   "JFET",
+   "BJT",
+   "MOSFET",
+   "DMOSFET"
+  ],
+  "solution_hi": "Semiconductor substrate के ऊपर silicon dioxide के ऊपर metal gate MOSFET संरचना है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q43 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "BJT base current",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a common base configuration, the alpha of the transistor is 0.99, its collector current is 1 mA and the collector to base current with emitter open is 1 μA. The value of base current is",
+  "options": [
+   "29 μA",
+   "19 μA",
+   "9 μA",
+   "39 μA"
+  ],
+  "answer": 2,
+  "solution": "IE = (IC − ICBO)/α ≈ (1000 − 1)/0.99 ≈ 1009 μA, so IB = IE − IC ≈ 9 μA.",
+  "question_hi": "Common base configuration में transistor का alpha 0.99 है, उसका collector current 1 mA है और emitter open होने पर collector to base current 1 μA है। Base current का मान है",
+  "options_hi": [
+   "29 μA",
+   "19 μA",
+   "9 μA",
+   "39 μA"
+  ],
+  "solution_hi": "IE = (IC − ICBO)/α ≈ (1000 − 1)/0.99 ≈ 1009 μA, अतः IB = IE − IC ≈ 9 μA।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q44 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "MOSFET cut-off",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The MOSFET is in the cut-off state, when the gate source voltage is",
+  "options": [
+   "less than gate to source voltage.",
+   "greater than gate to source voltage.",
+   "less than the threshold voltage.",
+   "greater than the threshold voltage."
+  ],
+  "answer": 2,
+  "solution": "A MOSFET is cut off when VGS is below the threshold voltage.",
+  "question_hi": "MOSFET cut-off state में होता है, जब gate source voltage",
+  "options_hi": [
+   "gate to source voltage से कम होता है।",
+   "gate to source voltage से अधिक होता है।",
+   "threshold voltage से कम होता है।",
+   "threshold voltage से अधिक होता है।"
+  ],
+  "solution_hi": "MOSFET तब cut off होता है जब VGS threshold voltage से नीचे होता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q45 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Power supply regulation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "For an ideal power supply, the output voltage is independent of the load and the percentage regulation is",
+  "options": [
+   "equal to zero.",
+   "equal to unity.",
+   "greater than unity.",
+   "less than unity but not zero."
+  ],
+  "answer": 0,
+  "solution": "An ideal supply holds output voltage constant with load, so percentage regulation is zero.",
+  "question_hi": "Ideal power supply के लिए output voltage load से स्वतंत्र होता है और percentage regulation",
+  "options_hi": [
+   "शून्य के बराबर होता है।",
+   "unity के बराबर होता है।",
+   "unity से अधिक होता है।",
+   "unity से कम लेकिन शून्य नहीं होता है।"
+  ],
+  "solution_hi": "Ideal supply load के साथ output voltage नियत रखता है, अतः percentage regulation शून्य है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q47 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Op-amp integrator",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the output voltage for an integrator when input is a step voltage for 0 < t < 2, R1CF = 3 sec and Vin = 6 V?",
+  "options": [
+   "–4 V",
+   "–6 V",
+   "–8 V",
+   "–10 V"
+  ],
+  "answer": 0,
+  "solution": "Vout = −Vin×t/(R1CF) = −6×2/3 = −4 V.",
+  "question_hi": "Integrator के लिए output voltage क्या है जब input 0 < t < 2 के लिए step voltage है, R1CF = 3 sec और Vin = 6 V है?",
+  "options_hi": [
+   "–4 V",
+   "–6 V",
+   "–8 V",
+   "–10 V"
+  ],
+  "solution_hi": "Vout = −Vin×t/(R1CF) = −6×2/3 = −4 V।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q48 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Hall effect",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the following statements related to Hall effect: 1. Hall effect is used to determine whether a semiconductor is n-type or p-type. 2. To find the carrier concentration. 3. Measuring the conductivity, the mobility can be calculated. 4. The Hall effect has been incorporated into a magnetic field meter. Which of the above statements are correct?",
+  "options": [
+   "1 and 2 only",
+   "2, 3 and 4 only",
+   "1, 3 and 4 only",
+   "1, 2, 3 and 4"
+  ],
+  "answer": 3,
+  "solution": "Hall measurements give carrier type, concentration and mobility, and are used in magnetic field meters: all four.",
+  "question_hi": "Hall effect से संबंधित निम्न कथनों पर विचार करें: 1. Hall effect का उपयोग यह निर्धारित करने के लिए किया जाता है कि semiconductor n-type है या p-type। 2. Carrier concentration ज्ञात करने के लिए। 3. Conductivity मापकर mobility की गणना की जा सकती है। 4. Hall effect को magnetic field meter में शामिल किया गया है। उपरोक्त कथनों में से कौन से सही हैं?",
+  "options_hi": [
+   "केवल 1 और 2",
+   "केवल 2, 3 और 4",
+   "केवल 1, 3 और 4",
+   "1, 2, 3 और 4"
+  ],
+  "solution_hi": "Hall माप carrier type, concentration और mobility देते हैं, और magnetic field meters में प्रयुक्त होते हैं: चारों।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q53 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Engineering Mathematics",
+  "topic": "Eigenvectors orthogonal",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In which matrix are eigenvectors corresponding to different eigenvalues orthogonal?",
+  "options": [
+   "Singular matrix",
+   "Non-singular matrix",
+   "Symmetric matrix",
+   "Non-symmetric matrix"
+  ],
+  "answer": 2,
+  "solution": "For a real symmetric matrix, eigenvectors for distinct eigenvalues are orthogonal.",
+  "question_hi": "किस matrix में भिन्न eigenvalues के संगत eigenvectors orthogonal होते हैं?",
+  "options_hi": [
+   "Singular matrix",
+   "Non-singular matrix",
+   "Symmetric matrix",
+   "Non-symmetric matrix"
+  ],
+  "solution_hi": "Real symmetric matrix के लिए भिन्न eigenvalues के eigenvectors orthogonal होते हैं।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q54 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Engineering Mathematics",
+  "topic": "Characteristic root zero",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "'0' is a characteristic root of a matrix, if and only if, the matrix is",
+  "options": [
+   "Idempotent matrix.",
+   "Periodic matrix.",
+   "Nilpotent matrix.",
+   "Singular matrix."
+  ],
+  "answer": 3,
+  "solution": "Zero is an eigenvalue exactly when the determinant is zero, i.e. the matrix is singular.",
+  "question_hi": "'0' किसी matrix का characteristic root है, यदि और केवल यदि, matrix है",
+  "options_hi": [
+   "Idempotent matrix।",
+   "Periodic matrix।",
+   "Nilpotent matrix।",
+   "Singular matrix।"
+  ],
+  "solution_hi": "शून्य eigenvalue ठीक तब होता है जब determinant शून्य हो, अर्थात matrix singular हो।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q56 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Engineering Mathematics",
+  "topic": "Conformal mapping",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The image of the line Im(z) = 1 under the mapping w = z² is",
+  "options": [
+   "u² = 4(v + 1)",
+   "v² = 4(u + 1)",
+   "u = 4(v + 1)",
+   "v = 4(u + 1)"
+  ],
+  "answer": 1,
+  "solution": "z = x + i gives u = x² − 1, v = 2x, so v² = 4x² = 4(u + 1).",
+  "question_hi": "Mapping w = z² के अंतर्गत रेखा Im(z) = 1 का image है",
+  "options_hi": [
+   "u² = 4(v + 1)",
+   "v² = 4(u + 1)",
+   "u = 4(v + 1)",
+   "v = 4(u + 1)"
+  ],
+  "solution_hi": "z = x + i से u = x² − 1, v = 2x मिलता है, अतः v² = 4x² = 4(u + 1)।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q57 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Engineering Mathematics",
+  "topic": "Poisson distribution",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The number of emergency admissions each day to a hospital is found to have Poisson's distribution with mean 4. What is the probability that on a particular day there will be no emergency admissions?",
+  "options": [
+   "e^-4",
+   "e^-2",
+   "e^2",
+   "e^4"
+  ],
+  "answer": 0,
+  "solution": "P(0) = e^-λ = e^-4 for Poisson mean λ = 4.",
+  "question_hi": "अस्पताल में प्रत्येक दिन emergency admissions की संख्या का Poisson distribution है जिसका mean 4 है। किसी विशेष दिन कोई emergency admission न होने की probability क्या है?",
+  "options_hi": [
+   "e^-4",
+   "e^-2",
+   "e^2",
+   "e^4"
+  ],
+  "solution_hi": "Poisson mean λ = 4 के लिए P(0) = e^-λ = e^-4।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q58 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Engineering Mathematics",
+  "topic": "Pendulum clock error",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "How many seconds would a clock lose per day if the length of its pendulum was increased in the ratio of 900 : 901?",
+  "options": [
+   "48",
+   "25",
+   "16",
+   "56"
+  ],
+  "answer": 0,
+  "solution": "Period rises by factor √(901/900) ≈ 1 + 1/1800, losing 86400/1800 = 48 s per day.",
+  "question_hi": "घड़ी प्रतिदिन कितने seconds खोएगी यदि उसके pendulum की लंबाई 900 : 901 के अनुपात में बढ़ाई जाए?",
+  "options_hi": [
+   "48",
+   "25",
+   "16",
+   "56"
+  ],
+  "solution_hi": "Period √(901/900) ≈ 1 + 1/1800 गुना बढ़ता है, जिससे प्रतिदिन 86400/1800 = 48 s की हानि होती है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q59 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Engineering Mathematics",
+  "topic": "Measurement error cost",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In estimating the cost of a pile of bricks measured as 2 m × 15 m × 1.2 m, the tape is stretched 1% beyond the standard length. If the count is 450 bricks to 1 cu.m. and bricks cost Rs. 530 per 1000, what is the approximate error in the cost?",
+  "options": [
+   "Rs. 257.58",
+   "Rs. 152.65",
+   "Rs. 345.41",
+   "Rs. 329.49"
+  ],
+  "answer": 0,
+  "solution": "Volume = 36 m³ gives 16200 bricks costing Rs. 8586; 1% length error gives about 3% volume/cost error ≈ Rs. 257.58.",
+  "question_hi": "2 m × 15 m × 1.2 m मापे गए ईंटों के ढेर की लागत का अनुमान लगाने में tape standard length से 1% अधिक खिंचा है। यदि count 450 bricks प्रति 1 cu.m. है और bricks की लागत Rs. 530 प्रति 1000 है, तो लागत में अनुमानित error क्या है?",
+  "options_hi": [
+   "Rs. 257.58",
+   "Rs. 152.65",
+   "Rs. 345.41",
+   "Rs. 329.49"
+  ],
+  "solution_hi": "Volume = 36 m³ से 16200 bricks मिलती हैं जिनकी लागत Rs. 8586 है; 1% length error से लगभग 3% volume/cost error ≈ Rs. 257.58 होता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q60 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Engineering Mathematics",
+  "topic": "Average speed",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Three cities A, B, C are equidistant from each other. One motorist travels from A to B at 20 km/hr, from B to C at 40 km/hr, from C to A at 50 km/hr. What is the average speed?",
+  "options": [
+   "38.3 km/hr",
+   "31.6 km/hr",
+   "39.2 km/hr",
+   "34.6 km/hr"
+  ],
+  "answer": 1,
+  "solution": "Average speed = 3/(1/20 + 1/40 + 1/50) ≈ 31.6 km/hr.",
+  "question_hi": "तीन शहर A, B, C एक-दूसरे से समान दूरी पर हैं। एक motorist A से B तक 20 km/hr, B से C तक 40 km/hr, C से A तक 50 km/hr की गति से यात्रा करता है। औसत गति क्या है?",
+  "options_hi": [
+   "38.3 km/hr",
+   "31.6 km/hr",
+   "39.2 km/hr",
+   "34.6 km/hr"
+  ],
+  "solution_hi": "औसत गति = 3/(1/20 + 1/40 + 1/50) ≈ 31.6 km/hr।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q61 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electrical Materials",
+  "topic": "Dislocation line energy",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "What is the line energy of dislocations on BCC iron? The Burgers' vector in iron is of the 1/2 <111> type. The shear modulus of iron is 80.2 GN/m². Given that the lattice parameter of BCC iron, a = 2.87 Å.",
+  "options": [
+   "1.40 × 10^-9 J/m",
+   "3.12 × 10^-9 J/m",
+   "2.476 × 10^-9 J/m",
+   "6.544 × 10^-9 J/m"
+  ],
+  "answer": 2,
+  "solution": "b = a√3/2 ≈ 2.49×10^-10 m; line energy ≈ ½Gb² ≈ 2.476×10^-9 J/m.",
+  "question_hi": "BCC iron पर dislocations की line energy क्या है? Iron में Burgers' vector 1/2 <111> type का है। Iron का shear modulus 80.2 GN/m² है। दिया है कि BCC iron का lattice parameter a = 2.87 Å है।",
+  "options_hi": [
+   "1.40 × 10^-9 J/m",
+   "3.12 × 10^-9 J/m",
+   "2.476 × 10^-9 J/m",
+   "6.544 × 10^-9 J/m"
+  ],
+  "solution_hi": "b = a√3/2 ≈ 2.49×10^-10 m; line energy ≈ ½Gb² ≈ 2.476×10^-9 J/m।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q63 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Power Systems",
+  "topic": "Bundle conductors",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following statements is not correct regarding bundle conductors?",
+  "options": [
+   "Voltage stress at the conductor surface is reduced by using bundle conductors.",
+   "Corona loss is smaller by using bundle conductors.",
+   "Current carrying capacity is decreased in bundle conductors as compared with a single conductor of equivalent cross-sectional area.",
+   "The line having bundle conductors is less liable to cause radio interference."
+  ],
+  "answer": 2,
+  "solution": "Bundling increases, not decreases, current carrying capacity for the same total cross-section.",
+  "question_hi": "Bundle conductors के बारे में निम्न में से कौन सा कथन सही नहीं है?",
+  "options_hi": [
+   "Bundle conductors का उपयोग करके conductor surface पर voltage stress कम होता है।",
+   "Bundle conductors का उपयोग करके corona loss कम होता है।",
+   "समतुल्य cross-sectional area वाले single conductor की तुलना में bundle conductors में current carrying capacity घट जाती है।",
+   "Bundle conductors वाली line radio interference उत्पन्न करने के लिए कम उत्तरदायी होती है।"
+  ],
+  "solution_hi": "समान कुल cross-section के लिए bundling current carrying capacity घटाती नहीं, बढ़ाती है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q64 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electrical Materials",
+  "topic": "Hysteresis loss",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the loss of energy per hour in a ferromagnetic specimen when it is subjected to 50 Hz magnetisation, if the specimen weighs 50 kg, area of hysteresis loop is 200 joules per m³ and density of iron is 7500 kg/m³?",
+  "options": [
+   "2.4 × 10^5 J",
+   "3.9 × 10^4 J",
+   "2.9 × 10^4 J",
+   "4.5 × 10^5 J"
+  ],
+  "answer": 0,
+  "solution": "Volume = 50/7500 m³; energy/cycle = 200×volume = 1.33 J; per hour = 1.33×50×3600 = 2.4×10^5 J.",
+  "question_hi": "Ferromagnetic specimen में प्रति घंटा ऊर्जा की हानि क्या है जब वह 50 Hz magnetisation के अधीन है, यदि specimen का भार 50 kg है, hysteresis loop का क्षेत्रफल 200 joules प्रति m³ है और iron का घनत्व 7500 kg/m³ है?",
+  "options_hi": [
+   "2.4 × 10^5 J",
+   "3.9 × 10^4 J",
+   "2.9 × 10^4 J",
+   "4.5 × 10^5 J"
+  ],
+  "solution_hi": "Volume = 50/7500 m³; ऊर्जा/cycle = 200×volume = 1.33 J; प्रति घंटा = 1.33×50×3600 = 2.4×10^5 J।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q65 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electrical Materials",
+  "topic": "Heater element length",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A heater element is made of nichrome wire having resistivity equal to 100 × 10^-8 Ω·m. The diameter of the wire is 0.4 mm. The length of the wire required to get a resistance of 40 Ω and 1000 W is",
+  "options": [
+   "5.0 metres",
+   "4.5 metres",
+   "5.5 metres",
+   "4.0 metres"
+  ],
+  "answer": 0,
+  "solution": "l = RA/ρ = 40×π(0.2×10^-3)²/(100×10^-8) ≈ 5.0 m.",
+  "question_hi": "Heater element nichrome wire से बना है जिसकी resistivity 100 × 10^-8 Ω·m है। Wire का diameter 0.4 mm है। 40 Ω resistance और 1000 W प्राप्त करने के लिए आवश्यक wire की लंबाई है",
+  "options_hi": [
+   "5.0 metres",
+   "4.5 metres",
+   "5.5 metres",
+   "4.0 metres"
+  ],
+  "solution_hi": "l = RA/ρ = 40×π(0.2×10^-3)²/(100×10^-8) ≈ 5.0 m।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q67 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electrical Materials",
+  "topic": "Lattice constant FCC",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the approximate lattice constant 'a' of a substance having FCC lattice, molecular weight 60.2 and density 6250 kg/m³? (Consider N = 6.02 × 10^26 /kg-mole)",
+  "options": [
+   "5 × 10^-10 m",
+   "3 × 10^-10 m",
+   "4 × 10^-10 m",
+   "8 × 10^-10 m"
+  ],
+  "answer": 2,
+  "solution": "Cell mass = 4×60.2/(6.02×10^26) = 4×10^-25 kg; a³ = mass/density = 6.4×10^-29, so a = 4×10^-10 m.",
+  "question_hi": "FCC lattice, molecular weight 60.2 और घनत्व 6250 kg/m³ वाले पदार्थ का अनुमानित lattice constant 'a' क्या है? (N = 6.02 × 10^26 /kg-mole मानें)",
+  "options_hi": [
+   "5 × 10^-10 m",
+   "3 × 10^-10 m",
+   "4 × 10^-10 m",
+   "8 × 10^-10 m"
+  ],
+  "solution_hi": "Cell mass = 4×60.2/(6.02×10^26) = 4×10^-25 kg; a³ = mass/density = 6.4×10^-29, अतः a = 4×10^-10 m।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q68 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electrical Materials",
+  "topic": "Dielectric loss",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following statements is not correct regarding dielectric loss?",
+  "options": [
+   "The loss increases proportionately with the frequency of applied voltage.",
+   "Presence of humidity increases the loss.",
+   "Temperature rise normally decreases the loss.",
+   "Voltage increase causes increased dielectric loss."
+  ],
+  "answer": 2,
+  "solution": "Temperature rise normally increases dielectric loss, so statement (c) is not correct.",
+  "question_hi": "Dielectric loss के बारे में निम्न में से कौन सा कथन सही नहीं है?",
+  "options_hi": [
+   "हानि applied voltage की frequency के अनुपात में बढ़ती है।",
+   "Humidity की उपस्थिति हानि बढ़ाती है।",
+   "Temperature rise सामान्यतः हानि घटाता है।",
+   "Voltage वृद्धि dielectric loss बढ़ाती है।"
+  ],
+  "solution_hi": "Temperature rise सामान्यतः dielectric loss बढ़ाता है, अतः कथन (c) सही नहीं है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q69 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electrical Materials",
+  "topic": "Hysteresis losses frequency",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In a ferromagnetic material, the losses due to hysteresis are",
+  "options": [
+   "directly proportional to the supply frequency.",
+   "inversely proportional to the supply frequency.",
+   "inversely proportional to square of the supply frequency.",
+   "directly proportional to square of the supply frequency."
+  ],
+  "answer": 0,
+  "solution": "Hysteresis loss per cycle is fixed, so power loss is directly proportional to frequency.",
+  "question_hi": "Ferromagnetic material में hysteresis के कारण हानियाँ",
+  "options_hi": [
+   "supply frequency के सीधे अनुपात में होती हैं।",
+   "supply frequency के व्युत्क्रम अनुपात में होती हैं।",
+   "supply frequency के वर्ग के व्युत्क्रम अनुपात में होती हैं।",
+   "supply frequency के वर्ग के सीधे अनुपात में होती हैं।"
+  ],
+  "solution_hi": "प्रति cycle hysteresis loss नियत है, अतः power loss frequency के सीधे अनुपात में है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q70 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electrical Materials",
+  "topic": "Tungsten filament",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following statements is not correct regarding tungsten, which is used as filament material?",
+  "options": [
+   "It has the highest melting point amongst all metals.",
+   "It can be drawn into very thin wires.",
+   "It has very high tensile strength in its thinnest form.",
+   "It becomes brittle at high temperature."
+  ],
+  "answer": 3,
+  "solution": "Tungsten is brittle at room temperature and ductile at high temperature, so (d) is not correct.",
+  "question_hi": "Tungsten के बारे में, जो filament material के रूप में प्रयुक्त होता है, निम्न में से कौन सा कथन सही नहीं है?",
+  "options_hi": [
+   "सभी metals में इसका melting point सबसे अधिक है।",
+   "इसे बहुत पतले wires में खींचा जा सकता है।",
+   "अपने सबसे पतले रूप में इसकी tensile strength बहुत अधिक है।",
+   "यह उच्च temperature पर brittle हो जाता है।"
+  ],
+  "solution_hi": "Tungsten room temperature पर brittle और उच्च temperature पर ductile होता है, अतः (d) सही नहीं है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q71 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electrical Materials",
+  "topic": "Spontaneous magnetization",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The spontaneous magnetization is the most important characteristic of",
+  "options": [
+   "paramagnetic materials.",
+   "ferromagnetic materials.",
+   "diamagnetic materials.",
+   "permalloy."
+  ],
+  "answer": 1,
+  "solution": "Spontaneous magnetization below the Curie temperature characterises ferromagnetic materials.",
+  "question_hi": "Spontaneous magnetization किसकी सबसे महत्वपूर्ण विशेषता है?",
+  "options_hi": [
+   "paramagnetic materials की।",
+   "ferromagnetic materials की।",
+   "diamagnetic materials की।",
+   "permalloy की।"
+  ],
+  "solution_hi": "Curie temperature से नीचे spontaneous magnetization ferromagnetic materials की विशेषता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q72 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electrical Materials",
+  "topic": "Temperature coefficient",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the temperature coefficient of resistance of material used in a resistor if the resistance at 25°C is 50 Ω and at 70°C is 57.2 Ω?",
+  "options": [
+   "1/168.5 per °C",
+   "1/378.5 per °C",
+   "1/463.5 per °C",
+   "1/287.5 per °C"
+  ],
+  "answer": 3,
+  "solution": "From R_t = R_0(1+α_0 t), 57.2/50 = (1+70α_0)/(1+25α_0) gives α_0 = 1/287.5 per °C.",
+  "question_hi": "Resistor में प्रयुक्त material के resistance का temperature coefficient क्या है यदि 25°C पर resistance 50 Ω और 70°C पर 57.2 Ω है?",
+  "options_hi": [
+   "1/168.5 per °C",
+   "1/378.5 per °C",
+   "1/463.5 per °C",
+   "1/287.5 per °C"
+  ],
+  "solution_hi": "R_t = R_0(1+α_0 t) से, 57.2/50 = (1+70α_0)/(1+25α_0) से α_0 = 1/287.5 per °C मिलता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q73 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Control Systems",
+  "topic": "Feedback purpose",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "One of the primary purposes of using feedback in control systems is to",
+  "options": [
+   "increase the sensitivity of the system to parameter variations.",
+   "reduce the sensitivity of the system to parameter variations.",
+   "increase the effect of distortion.",
+   "reduce the bandwidth of the system."
+  ],
+  "answer": 1,
+  "solution": "Negative feedback reduces sensitivity to parameter variations.",
+  "question_hi": "Control systems में feedback उपयोग करने का एक प्राथमिक उद्देश्य है",
+  "options_hi": [
+   "parameter variations के प्रति system की sensitivity बढ़ाना।",
+   "parameter variations के प्रति system की sensitivity घटाना।",
+   "distortion का प्रभाव बढ़ाना।",
+   "system की bandwidth घटाना।"
+  ],
+  "solution_hi": "Negative feedback parameter variations के प्रति sensitivity घटाता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q74 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Control Systems",
+  "topic": "Corner frequencies",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Transfer function of the system is given by G(s) = 1000/[(1 + 0.1s)(1 + 0.001s)]. The corner frequency ω1 and ω2 for the system are respectively,",
+  "options": [
+   "2 rad/sec and 4 rad/sec",
+   "8 rad/sec and 10 rad/sec",
+   "100 rad/sec and 10 rad/sec",
+   "10 rad/sec and 1000 rad/sec"
+  ],
+  "answer": 3,
+  "solution": "Corner frequencies are 1/0.1 = 10 rad/s and 1/0.001 = 1000 rad/s.",
+  "question_hi": "System का transfer function G(s) = 1000/[(1 + 0.1s)(1 + 0.001s)] दिया गया है। System के लिए corner frequency ω1 और ω2 क्रमशः हैं,",
+  "options_hi": [
+   "2 rad/sec और 4 rad/sec",
+   "8 rad/sec और 10 rad/sec",
+   "100 rad/sec और 10 rad/sec",
+   "10 rad/sec और 1000 rad/sec"
+  ],
+  "solution_hi": "Corner frequencies 1/0.1 = 10 rad/s और 1/0.001 = 1000 rad/s हैं।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q75 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Control Systems",
+  "topic": "Lead compensator",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following statements is not correct with respect to cascade lead compensator?",
+  "options": [
+   "The undamped natural frequency ωn is increased considerably which reduces the settling time.",
+   "It is used to improve the transient response of the given system.",
+   "It is used to improve the steady state performance of the given system.",
+   "The phase angle contribution to the root loci is positive at the dominant pole position."
+  ],
+  "answer": 2,
+  "solution": "Lead compensation improves transient response; steady-state improvement is the role of lag compensation.",
+  "question_hi": "Cascade lead compensator के संबंध में निम्न में से कौन सा कथन सही नहीं है?",
+  "options_hi": [
+   "Undamped natural frequency ωn काफी बढ़ जाती है जिससे settling time घटता है।",
+   "इसका उपयोग दिए गए system की transient response सुधारने के लिए किया जाता है।",
+   "इसका उपयोग दिए गए system के steady state performance सुधारने के लिए किया जाता है।",
+   "Dominant pole position पर root loci में phase angle contribution positive होता है।"
+  ],
+  "solution_hi": "Lead compensation transient response सुधारता है; steady-state सुधार lag compensation की भूमिका है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q76 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Control Systems",
+  "topic": "Nyquist criterion",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following is a powerful frequency domain method of extracting the information regarding stability as well as relative stability of a system without the need to evaluate roots of the characteristic equation?",
+  "options": [
+   "Routh criterion only",
+   "Root locus method only",
+   "Both Routh criterion and Root locus method",
+   "Nyquist criterion"
+  ],
+  "answer": 3,
+  "solution": "The Nyquist criterion gives stability and relative stability from the frequency response without finding characteristic roots.",
+  "question_hi": "निम्न में से कौन सी characteristic equation के roots निकाले बिना system की stability तथा relative stability की जानकारी निकालने की शक्तिशाली frequency domain विधि है?",
+  "options_hi": [
+   "केवल Routh criterion",
+   "केवल Root locus method",
+   "Routh criterion और Root locus method दोनों",
+   "Nyquist criterion"
+  ],
+  "solution_hi": "Nyquist criterion characteristic roots निकाले बिना frequency response से stability और relative stability देता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q78 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Control Systems",
+  "topic": "PD controller",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following is not correct with reference to proportional-derivative (PD) controller?",
+  "options": [
+   "PD control action reduces rise time of the system.",
+   "PD control action improves the damping.",
+   "PD control action decreases the bandwidth.",
+   "PD control action reduces the overshoot."
+  ],
+  "answer": 2,
+  "solution": "PD action increases bandwidth; it does not decrease it.",
+  "question_hi": "Proportional-derivative (PD) controller के संदर्भ में निम्न में से कौन सा सही नहीं है?",
+  "options_hi": [
+   "PD control action system का rise time घटाता है।",
+   "PD control action damping सुधारता है।",
+   "PD control action bandwidth घटाता है।",
+   "PD control action overshoot घटाता है।"
+  ],
+  "solution_hi": "PD action bandwidth बढ़ाता है; यह उसे घटाता नहीं है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q79 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Control Systems",
+  "topic": "Lag-lead compensator",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements for lag-lead compensator: 1. It is a combination of a lag compensator and a lead compensator. 2. The lag-section has one real pole and one real zero with the pole to the right of the zero. 3. The lead-section has one real pole and one real zero with the zero to the right of the pole. Which of the above statements are correct?",
+  "options": [
+   "1 and 3 only",
+   "2 and 3 only",
+   "1 and 2 only",
+   "1, 2 and 3"
+  ],
+  "answer": 3,
+  "solution": "Lag section pole is nearer the origin (right of its zero) and lead section zero is nearer the origin (right of its pole): all three correct.",
+  "question_hi": "Lag-lead compensator के लिए निम्न कथनों पर विचार करें: 1. यह lag compensator और lead compensator का संयोजन है। 2. Lag-section में एक real pole और एक real zero होता है जिसमें pole zero के दाईं ओर होता है। 3. Lead-section में एक real pole और एक real zero होता है जिसमें zero pole के दाईं ओर होता है। उपरोक्त कथनों में से कौन से सही हैं?",
+  "options_hi": [
+   "केवल 1 और 3",
+   "केवल 2 और 3",
+   "केवल 1 और 2",
+   "1, 2 और 3"
+  ],
+  "solution_hi": "Lag section pole origin के निकट (अपने zero के दाईं ओर) और lead section zero origin के निकट (अपने pole के दाईं ओर) होता है: तीनों सही।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q82 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Control Systems",
+  "topic": "Stability statements",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements related to stability of the control system: 1. Poles in right half-plane (rhp) yield pure exponential decaying natural response. 2. If poles of multiplicity greater than one are present on the imaginary axis, then the system is marginally stable. 3. If one pole is present in right-half plane, the system is unstable. 4. A system is stable if the natural response approaches zero as time approaches infinity. Which of the above statements is/are not correct?",
+  "options": [
+   "1 and 4 only",
+   "1 and 2 only",
+   "1 only",
+   "3 and 4 only"
+  ],
+  "answer": 1,
+  "solution": "RHP poles give growing response and repeated imaginary-axis poles are unstable, so 1 and 2 are not correct.",
+  "question_hi": "Control system की stability से संबंधित निम्न कथनों पर विचार करें: 1. Right half-plane (rhp) में poles pure exponential decaying natural response देते हैं। 2. यदि imaginary axis पर एक से अधिक multiplicity के poles उपस्थित हैं, तो system marginally stable है। 3. यदि right-half plane में एक pole उपस्थित है, तो system unstable है। 4. System stable है यदि natural response समय के अनंत की ओर जाने पर शून्य की ओर जाता है। उपरोक्त कथनों में से कौन सा/से सही नहीं है/हैं?",
+  "options_hi": [
+   "केवल 1 और 4",
+   "केवल 1 और 2",
+   "केवल 1",
+   "केवल 3 और 4"
+  ],
+  "solution_hi": "RHP poles बढ़ती response देते हैं और repeated imaginary-axis poles unstable होते हैं, अतः 1 और 2 सही नहीं हैं।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q84 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Control Systems",
+  "topic": "Minimum phase",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In minimum phase transfer function, the transfer functions have",
+  "options": [
+   "neither poles nor zeros in the right-half s-plane.",
+   "poles in right-half s-plane and zeros in left-half s-plane.",
+   "poles in left-half s-plane and zeros in right-half s-plane.",
+   "poles and zeros in the right-half s-plane."
+  ],
+  "answer": 0,
+  "solution": "Minimum-phase systems have neither poles nor zeros in the right-half s-plane.",
+  "question_hi": "Minimum phase transfer function में transfer functions में",
+  "options_hi": [
+   "right-half s-plane में न poles होते हैं न zeros।",
+   "right-half s-plane में poles और left-half s-plane में zeros होते हैं।",
+   "left-half s-plane में poles और right-half s-plane में zeros होते हैं।",
+   "right-half s-plane में poles और zeros होते हैं।"
+  ],
+  "solution_hi": "Minimum-phase systems में right-half s-plane में न poles होते हैं न zeros।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q85 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electrical Machines",
+  "topic": "Lap and wave winding",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following statements is not correct regarding lap and wave winding?",
+  "options": [
+   "Lap-winding is suitable for high-voltage but low-current generators.",
+   "Lap-winding is suitable for low-voltage but high-current generators.",
+   "Wave-winding is used for high-voltage, low-current machines.",
+   "When large currents are required, it is necessary to use lap-winding."
+  ],
+  "answer": 0,
+  "solution": "Lap winding suits low-voltage high-current machines; statement (a) reverses this and is not correct.",
+  "question_hi": "Lap और wave winding के बारे में निम्न में से कौन सा कथन सही नहीं है?",
+  "options_hi": [
+   "Lap-winding high-voltage लेकिन low-current generators के लिए उपयुक्त है।",
+   "Lap-winding low-voltage लेकिन high-current generators के लिए उपयुक्त है।",
+   "Wave-winding high-voltage, low-current machines के लिए प्रयुक्त होती है।",
+   "जब बड़े currents आवश्यक होते हैं, तो lap-winding का उपयोग आवश्यक होता है।"
+  ],
+  "solution_hi": "Lap winding low-voltage high-current machines के लिए उपयुक्त है; कथन (a) इसे उलट देता है और सही नहीं है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q86 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electrical Machines",
+  "topic": "DC shunt generator current",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "An 8-pole DC shunt generator with 778 wave-connected armature conductors and running at 500 rpm supplies a load of 12.5 Ω resistance at terminal voltage of 250 V. The armature resistance is 0.24 Ω and field resistance is 250 Ω. The magnitude of armature current is",
+  "options": [
+   "20 A",
+   "10 A",
+   "21 A",
+   "11 A"
+  ],
+  "answer": 2,
+  "solution": "Load current = 250/12.5 = 20 A and field current = 250/250 = 1 A, so armature current = 21 A.",
+  "question_hi": "778 wave-connected armature conductors वाला 8-pole DC shunt generator 500 rpm पर चलकर 250 V terminal voltage पर 12.5 Ω resistance के load को supply करता है। Armature resistance 0.24 Ω और field resistance 250 Ω है। Armature current का परिमाण है",
+  "options_hi": [
+   "20 A",
+   "10 A",
+   "21 A",
+   "11 A"
+  ],
+  "solution_hi": "Load current = 250/12.5 = 20 A और field current = 250/250 = 1 A, अतः armature current = 21 A।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q87 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electrical Machines",
+  "topic": "Alternator induction motor speed",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 12-pole, 3-phase alternator driven at a speed of 500 rpm, supplies power to an 8-pole, 3-phase induction motor. If the slip of the motor at full-load is 3%, what is the full-load speed of the motor?",
+  "options": [
+   "525.5 rpm",
+   "627.5 rpm",
+   "727.5 rpm",
+   "826.5 rpm"
+  ],
+  "answer": 2,
+  "solution": "Frequency = 12×500/120 = 50 Hz; motor Ns = 120×50/8 = 750 rpm; full-load speed = 750×0.97 = 727.5 rpm.",
+  "question_hi": "500 rpm गति से चलाया गया 12-pole, 3-phase alternator 8-pole, 3-phase induction motor को power supply करता है। यदि full-load पर motor की slip 3% है, तो motor की full-load speed क्या है?",
+  "options_hi": [
+   "525.5 rpm",
+   "627.5 rpm",
+   "727.5 rpm",
+   "826.5 rpm"
+  ],
+  "solution_hi": "Frequency = 12×500/120 = 50 Hz; motor Ns = 120×50/8 = 750 rpm; full-load speed = 750×0.97 = 727.5 rpm।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q88 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electrical Machines",
+  "topic": "Transformer efficiency",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A 300 kVA, single-phase transformer is designed to have a resistance of 1.5% and maximum efficiency occurs at a load of 173.2 kVA. What is the efficiency when supplying full-load at 0.8 pf lagging at normal voltage and frequency?",
+  "options": [
+   "68.2%",
+   "76.3%",
+   "89.1%",
+   "97.6%"
+  ],
+  "answer": 3,
+  "solution": "Full-load copper loss = 1.5% of 300 = 4.5 kW; iron loss = (173.2/300)²×4.5 = 1.5 kW; efficiency = 240/(240+6) = 97.6%.",
+  "question_hi": "300 kVA, single-phase transformer को 1.5% resistance के साथ design किया गया है और अधिकतम दक्षता 173.2 kVA load पर होती है। सामान्य voltage और frequency पर 0.8 pf lagging पर full-load supply करते समय दक्षता क्या है?",
+  "options_hi": [
+   "68.2%",
+   "76.3%",
+   "89.1%",
+   "97.6%"
+  ],
+  "solution_hi": "Full-load copper loss = 300 का 1.5% = 4.5 kW; iron loss = (173.2/300)²×4.5 = 1.5 kW; दक्षता = 240/(240+6) = 97.6%।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q89 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electrical Machines",
+  "topic": "Transformer induced emf",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A sinusoidal flux 0.02 Wb links with 55 turns of a transformer secondary. What is the rms value of the induced emf in the secondary, if the supply frequency is 50 Hz?",
+  "options": [
+   "244.2 V",
+   "334.2 V",
+   "414.2 V",
+   "504.2 V"
+  ],
+  "answer": 0,
+  "solution": "E = 4.44 f N Φm = 4.44×50×55×0.02 = 244.2 V.",
+  "question_hi": "Sinusoidal flux 0.02 Wb transformer secondary के 55 turns से link करता है। Secondary में induced emf का rms मान क्या है, यदि supply frequency 50 Hz है?",
+  "options_hi": [
+   "244.2 V",
+   "334.2 V",
+   "414.2 V",
+   "504.2 V"
+  ],
+  "solution_hi": "E = 4.44 f N Φm = 4.44×50×55×0.02 = 244.2 V।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q90 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electrical Machines",
+  "topic": "Stepper motor speed",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A stepper motor with a step angle of 15° has a stepping frequency of 300 steps/sec. What is the motor speed?",
+  "options": [
+   "750 rpm",
+   "650 rpm",
+   "780 rpm",
+   "950 rpm"
+  ],
+  "answer": 0,
+  "solution": "Speed = 300×15/360 rev/s = 12.5 rev/s = 750 rpm.",
+  "question_hi": "15° step angle वाले stepper motor की stepping frequency 300 steps/sec है। Motor speed क्या है?",
+  "options_hi": [
+   "750 rpm",
+   "650 rpm",
+   "780 rpm",
+   "950 rpm"
+  ],
+  "solution_hi": "Speed = 300×15/360 rev/s = 12.5 rev/s = 750 rpm।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q91 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electrical Machines",
+  "topic": "Transformer losses ratio",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If P1 and P2 be the iron and copper losses of a transformer on full-load, what is the ratio of P1 and P2 such that maximum efficiency occurs at 75% full-load?",
+  "options": [
+   "4/3",
+   "3/4",
+   "5/7",
+   "9/16"
+  ],
+  "answer": 3,
+  "solution": "At maximum efficiency iron loss = (0.75)²×full-load copper loss, so P1/P2 = 9/16.",
+  "question_hi": "यदि P1 और P2 full-load पर transformer की iron और copper losses हैं, तो P1 और P2 का अनुपात क्या है ताकि अधिकतम दक्षता 75% full-load पर हो?",
+  "options_hi": [
+   "4/3",
+   "3/4",
+   "5/7",
+   "9/16"
+  ],
+  "solution_hi": "अधिकतम दक्षता पर iron loss = (0.75)²×full-load copper loss, अतः P1/P2 = 9/16।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q92 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electrical Machines",
+  "topic": "Simplex lap winding",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following statements is not correct regarding simplex lap winding of a DC machine?",
+  "options": [
+   "The total number of brushes is equal to the number of poles.",
+   "The number of parallel paths in the armature is two.",
+   "The emf between the positive and the negative brushes is equal to the emf generated in any one of the parallel paths.",
+   "If Z is the total number of armature conductors and P is the number of poles, then the number of armature conductors in any parallel path is Z/P."
+  ],
+  "answer": 1,
+  "solution": "In simplex lap winding parallel paths equal the number of poles, not two, so (b) is not correct.",
+  "question_hi": "DC machine की simplex lap winding के बारे में निम्न में से कौन सा कथन सही नहीं है?",
+  "options_hi": [
+   "Brushes की कुल संख्या poles की संख्या के बराबर होती है।",
+   "Armature में parallel paths की संख्या दो होती है।",
+   "Positive और negative brushes के बीच emf किसी एक parallel path में उत्पन्न emf के बराबर होता है।",
+   "यदि Z armature conductors की कुल संख्या है और P poles की संख्या है, तो किसी parallel path में armature conductors की संख्या Z/P होती है।"
+  ],
+  "solution_hi": "Simplex lap winding में parallel paths poles की संख्या के बराबर होते हैं, दो नहीं, अतः (b) सही नहीं है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q94 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electrical Machines",
+  "topic": "Field energy coenergy",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If the flux linkage-current characteristic is linear, then",
+  "options": [
+   "the field energy is greater than the coenergy.",
+   "the field energy is less than the coenergy.",
+   "the field energy is equal to the coenergy.",
+   "the field energy and the coenergy do not have any dependence on flux linkage-current characteristic."
+  ],
+  "answer": 2,
+  "solution": "For a linear λ–i characteristic, field energy and coenergy are equal (both ½λi).",
+  "question_hi": "यदि flux linkage-current characteristic linear है, तो",
+  "options_hi": [
+   "field energy coenergy से अधिक होती है।",
+   "field energy coenergy से कम होती है।",
+   "field energy coenergy के बराबर होती है।",
+   "field energy और coenergy का flux linkage-current characteristic पर कोई निर्भरता नहीं होती।"
+  ],
+  "solution_hi": "Linear λ–i characteristic के लिए field energy और coenergy बराबर होते हैं (दोनों ½λi)।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q97 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Power Systems",
+  "topic": "Power system function",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The main function of electric power system is to",
+  "options": [
+   "transmit energy with maximum efficiency.",
+   "generate energy with minimum efficiency.",
+   "store energy with maximum efficiency.",
+   "convert energy with minimum efficiency."
+  ],
+  "answer": 0,
+  "solution": "The main function of an electric power system is to transmit energy with maximum efficiency.",
+  "question_hi": "Electric power system का मुख्य कार्य है",
+  "options_hi": [
+   "अधिकतम दक्षता के साथ ऊर्जा transmit करना।",
+   "न्यूनतम दक्षता के साथ ऊर्जा generate करना।",
+   "अधिकतम दक्षता के साथ ऊर्जा store करना।",
+   "न्यूनतम दक्षता के साथ ऊर्जा convert करना।"
+  ],
+  "solution_hi": "Electric power system का मुख्य कार्य अधिकतम दक्षता के साथ ऊर्जा transmit करना है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q98 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Power Systems",
+  "topic": "Cable heat sources",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following are the sources of heat generation within the cables? 1. I²R losses in the conductor. 2. Dielectric losses in the cable insulation. 3. Losses in the metallic sheath and armourings. Select the correct answer using the code given below:",
+  "options": [
+   "1 and 2 only",
+   "1, 2 and 3",
+   "2 and 3 only",
+   "1 and 3 only"
+  ],
+  "answer": 1,
+  "solution": "Conductor I²R, dielectric and sheath/armour losses all generate heat in cables.",
+  "question_hi": "निम्न में से कौन से cables के भीतर heat generation के स्रोत हैं? 1. Conductor में I²R losses। 2. Cable insulation में dielectric losses। 3. Metallic sheath और armourings में losses। नीचे दिए गए code का उपयोग करके सही उत्तर चुनें:",
+  "options_hi": [
+   "केवल 1 और 2",
+   "1, 2 और 3",
+   "केवल 2 और 3",
+   "केवल 1 और 3"
+  ],
+  "solution_hi": "Conductor I²R, dielectric और sheath/armour losses सभी cables में heat उत्पन्न करते हैं।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q99 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Power Systems",
+  "topic": "Radial distribution",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The radial distribution is simple and economical, but the reliability of the system is poor and leads to",
+  "options": [
+   "evacuating of energy supply if there is fault in the line.",
+   "transmission of energy supply if there is fault in the line.",
+   "distribution of energy supply if there is fault in the line.",
+   "interruption of energy supply if there is fault in the line."
+  ],
+  "answer": 3,
+  "solution": "A fault on a radial feeder interrupts supply to consumers beyond the fault.",
+  "question_hi": "Radial distribution सरल और economical है, लेकिन system की reliability खराब है और इससे होता है",
+  "options_hi": [
+   "line में fault होने पर energy supply का evacuating।",
+   "line में fault होने पर energy supply का transmission।",
+   "line में fault होने पर energy supply का distribution।",
+   "line में fault होने पर energy supply का interruption।"
+  ],
+  "solution_hi": "Radial feeder पर fault fault के आगे के consumers की supply बाधित करता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q100 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Power Systems",
+  "topic": "Sequence components",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following statements is correct regarding fault analysis?",
+  "options": [
+   "Balanced three-phase voltages contain zero-sequence components.",
+   "Balanced three-phase voltages do not contain negative sequence components.",
+   "Balanced three-phase voltages contain only negative sequence components.",
+   "Balanced three-phase voltages contain positive and negative sequence components."
+  ],
+  "answer": 1,
+  "solution": "Balanced three-phase voltages contain only positive-sequence components, hence no negative-sequence components.",
+  "question_hi": "Fault analysis के बारे में निम्न में से कौन सा कथन सही है?",
+  "options_hi": [
+   "Balanced three-phase voltages में zero-sequence components होते हैं।",
+   "Balanced three-phase voltages में negative sequence components नहीं होते।",
+   "Balanced three-phase voltages में केवल negative sequence components होते हैं।",
+   "Balanced three-phase voltages में positive और negative sequence components होते हैं।"
+  ],
+  "solution_hi": "Balanced three-phase voltages में केवल positive-sequence components होते हैं, अतः negative-sequence components नहीं होते।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q101 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Power Systems",
+  "topic": "Single line to ground fault",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "For a single-line to ground fault, the terminal conditions are",
+  "options": [
+   "Va = 0, Ib = Ic = 0",
+   "Ib = –Ic, Va = Vc",
+   "Ia = Ic, Vb = Vc",
+   "Ia = 0, Vb = Vc"
+  ],
+  "answer": 0,
+  "solution": "For an a-phase to ground fault, Va = 0 and the healthy phase currents Ib = Ic = 0.",
+  "question_hi": "Single-line to ground fault के लिए terminal conditions हैं",
+  "options_hi": [
+   "Va = 0, Ib = Ic = 0",
+   "Ib = –Ic, Va = Vc",
+   "Ia = Ic, Vb = Vc",
+   "Ia = 0, Vb = Vc"
+  ],
+  "solution_hi": "a-phase to ground fault के लिए Va = 0 और स्वस्थ phase currents Ib = Ic = 0 होते हैं।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q102 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Power Systems",
+  "topic": "Per unit impedance",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The per unit impedance of a circuit element is x. If the base kV and base MVA are doubled, then the new value of the per unit impedance of the circuit element is",
+  "options": [
+   "x",
+   "x/2",
+   "2x",
+   "x/4"
+  ],
+  "answer": 1,
+  "solution": "Base impedance = kV²/MVA doubles when both bases double, so per-unit impedance becomes x/2.",
+  "question_hi": "Circuit element की per unit impedance x है। यदि base kV और base MVA दोगुने कर दिए जाएँ, तो circuit element की per unit impedance का नया मान है",
+  "options_hi": [
+   "x",
+   "x/2",
+   "2x",
+   "x/4"
+  ],
+  "solution_hi": "दोनों bases दोगुने होने पर base impedance = kV²/MVA दोगुना हो जाता है, अतः per-unit impedance x/2 हो जाती है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q103 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Power Systems",
+  "topic": "Photovoltaic fill factor",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The fill factor of a photovoltaic module is 0.8. A single cell in a module has an open circuit voltage of 0.6 V and short circuit current of 8 A. The module has 48 cells connected in series. If the voltage at maximum power is 0.9 times open circuit voltage, the current at maximum power is",
+  "options": [
+   "8.21 A",
+   "7.11 A",
+   "6.32 A",
+   "5.45 A"
+  ],
+  "answer": 1,
+  "solution": "Pmax per cell = 0.8×0.6×8 = 3.84 W; Vmp = 0.54 V, so Imp = 3.84/0.54 = 7.11 A.",
+  "question_hi": "Photovoltaic module का fill factor 0.8 है। Module में single cell का open circuit voltage 0.6 V और short circuit current 8 A है। Module में 48 cells series में जुड़े हैं। यदि maximum power पर voltage open circuit voltage का 0.9 गुना है, तो maximum power पर current है",
+  "options_hi": [
+   "8.21 A",
+   "7.11 A",
+   "6.32 A",
+   "5.45 A"
+  ],
+  "solution_hi": "प्रति cell Pmax = 0.8×0.6×8 = 3.84 W; Vmp = 0.54 V, अतः Imp = 3.84/0.54 = 7.11 A।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q104 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Power Systems",
+  "topic": "Photovoltaic equivalent circuit",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The equivalent circuit of a photovoltaic module is presented in the paper. The requirements for more power production are",
+  "options": [
+   "IL should be maximum, RS should be large, Rsh should be small",
+   "IL should be minimum, RS should be small, Rsh should be large",
+   "IL should be maximum, RS should be small, Rsh should be large",
+   "IL should be minimum, RS should be large, Rsh should be small"
+  ],
+  "answer": 2,
+  "solution": "More PV power needs maximum photocurrent IL, small series resistance RS and large shunt resistance Rsh.",
+  "question_hi": "Photovoltaic module का equivalent circuit paper में प्रस्तुत है। अधिक power production की आवश्यकताएँ हैं",
+  "options_hi": [
+   "IL अधिकतम होना चाहिए, RS बड़ा होना चाहिए, Rsh छोटा होना चाहिए",
+   "IL न्यूनतम होना चाहिए, RS छोटा होना चाहिए, Rsh बड़ा होना चाहिए",
+   "IL अधिकतम होना चाहिए, RS छोटा होना चाहिए, Rsh बड़ा होना चाहिए",
+   "IL न्यूनतम होना चाहिए, RS बड़ा होना चाहिए, Rsh छोटा होना चाहिए"
+  ],
+  "solution_hi": "अधिक PV power के लिए अधिकतम photocurrent IL, छोटा series resistance RS और बड़ा shunt resistance Rsh चाहिए।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q105 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Power Systems",
+  "topic": "Three-phase supply operation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Electricity supply systems are invariably three-phase and they are so designed and loaded that the operation is",
+  "options": [
+   "star connected.",
+   "balanced three-phase.",
+   "unbalanced three-phase.",
+   "delta connected."
+  ],
+  "answer": 1,
+  "solution": "Supply systems are designed and loaded for balanced three-phase operation.",
+  "question_hi": "Electricity supply systems invariably three-phase होते हैं और वे इस प्रकार design और load किए जाते हैं कि operation",
+  "options_hi": [
+   "star connected हो।",
+   "balanced three-phase हो।",
+   "unbalanced three-phase हो।",
+   "delta connected हो।"
+  ],
+  "solution_hi": "Supply systems balanced three-phase operation के लिए design और load किए जाते हैं।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q107 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electrical Machines",
+  "topic": "Synchronous motor power factor",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "When a synchronous motor runs at no load with adjustable excitation over a wide range, power factor can be improved by varying the excitation of its",
+  "options": [
+   "field winding.",
+   "armature winding.",
+   "commutator winding.",
+   "compound winding."
+  ],
+  "answer": 0,
+  "solution": "Varying synchronous motor field excitation controls reactive power and improves power factor.",
+  "question_hi": "जब synchronous motor wide range में adjustable excitation के साथ no load पर चलता है, तो किसकी excitation बदलकर power factor सुधारा जा सकता है?",
+  "options_hi": [
+   "field winding की।",
+   "armature winding की।",
+   "commutator winding की।",
+   "compound winding की।"
+  ],
+  "solution_hi": "Synchronous motor field excitation बदलना reactive power नियंत्रित करता है और power factor सुधारता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q108 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Power Systems",
+  "topic": "Wiring points per circuit",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the maximum number of points of light, fans and 5 A socket outlets that can be connected in one circuit as per recommendation of Indian Standards?",
+  "options": [
+   "8",
+   "10",
+   "12",
+   "9"
+  ],
+  "answer": 1,
+  "solution": "Indian Standards recommend a maximum of 10 light/fan/5 A socket points per circuit.",
+  "question_hi": "Indian Standards की recommendation के अनुसार एक circuit में light, fans और 5 A socket outlets के अधिकतम कितने points जोड़े जा सकते हैं?",
+  "options_hi": [
+   "8",
+   "10",
+   "12",
+   "9"
+  ],
+  "solution_hi": "Indian Standards प्रति circuit अधिकतम 10 light/fan/5 A socket points की recommendation देते हैं।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q109 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Power Electronics",
+  "topic": "Thyristor gate pulse width",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A DC supply of 100 V feeds an inductance of 10 H through a thyristor. What is the minimum width of the gate pulse so that the thyristor is triggered, if the latching current of thyristor is 80 mA?",
+  "options": [
+   "More than 8 ms",
+   "Less than 8 ms",
+   "Exact 6 ms",
+   "Less than 6 ms"
+  ],
+  "answer": 0,
+  "solution": "t = L·IL/V = 10×0.08/100 = 8 ms, so the gate pulse must be more than 8 ms (cross-checked with Testbook solution).",
+  "question_hi": "100 V DC supply thyristor के माध्यम से 10 H inductance को feed करती है। Gate pulse की न्यूनतम width क्या है ताकि thyristor trigger हो, यदि thyristor का latching current 80 mA है?",
+  "options_hi": [
+   "8 ms से अधिक",
+   "8 ms से कम",
+   "ठीक 6 ms",
+   "6 ms से कम"
+  ],
+  "solution_hi": "t = L·IL/V = 10×0.08/100 = 8 ms, अतः gate pulse 8 ms से अधिक होना चाहिए (Testbook solution से cross-check किया गया)।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q112 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Power Electronics",
+  "topic": "UJT turn off",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If RE = 1 kΩ, VE = 2 V and IV = 5 mA, what is the value of VEE which will cause the UJT to turn 'off'?",
+  "options": [
+   "2 V",
+   "5 V",
+   "9 V",
+   "7 V"
+  ],
+  "answer": 3,
+  "solution": "VEE = IV·RE + VE = 5×10^-3×1×10^3 + 2 = 7 V (cross-checked with Testbook solution).",
+  "question_hi": "यदि RE = 1 kΩ, VE = 2 V और IV = 5 mA है, तो VEE का वह मान क्या है जो UJT को 'off' कर देगा?",
+  "options_hi": [
+   "2 V",
+   "5 V",
+   "9 V",
+   "7 V"
+  ],
+  "solution_hi": "VEE = IV·RE + VE = 5×10^-3×1×10^3 + 2 = 7 V (Testbook solution से cross-check किया गया)।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q114 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electrical Machines",
+  "topic": "Induction motor torque frequency",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A three-phase, squirrel-cage induction motor is developing torque of 1500 sync. watts at 50 Hz and 1400 rpm (synchronous speed is 1500 rpm). If the motor frequency is now increased to 75 Hz using constant power mode, what is the new value of torque developed by the motor at constant slip?",
+  "options": [
+   "1500 sync. watts",
+   "7500 sync. watts",
+   "1000 sync. watts",
+   "2250 sync. watts"
+  ],
+  "answer": 2,
+  "solution": "In constant-power mode torque falls inversely with frequency: 1500×50/75 = 1000 sync. watts.",
+  "question_hi": "Three-phase, squirrel-cage induction motor 50 Hz और 1400 rpm पर 1500 sync. watts torque विकसित कर रहा है (synchronous speed 1500 rpm है)। यदि constant power mode का उपयोग करके motor frequency अब 75 Hz तक बढ़ाई जाती है, तो constant slip पर motor द्वारा विकसित torque का नया मान क्या है?",
+  "options_hi": [
+   "1500 sync. watts",
+   "7500 sync. watts",
+   "1000 sync. watts",
+   "2250 sync. watts"
+  ],
+  "solution_hi": "Constant-power mode में torque frequency के व्युत्क्रम में घटता है: 1500×50/75 = 1000 sync. watts।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q115 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Power Electronics",
+  "topic": "UPS inverter rating",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A UPS is driving a 600 W load which has a lagging power factor of 0.8. The efficiency of the inverter is 80%. The battery voltage is 24 V DC. Assume that there is a separate charger for the battery. What is the rating of the inverter?",
+  "options": [
+   "1.5 kVA",
+   "0.5 kVA",
+   "0.75 kVA",
+   "2.5 kVA"
+  ],
+  "answer": 2,
+  "solution": "Inverter VA rating = 600/0.8 = 750 VA = 0.75 kVA.",
+  "question_hi": "UPS 600 W load चला रहा है जिसका lagging power factor 0.8 है। Inverter की दक्षता 80% है। Battery voltage 24 V DC है। मान लें battery के लिए अलग charger है। Inverter की rating क्या है?",
+  "options_hi": [
+   "1.5 kVA",
+   "0.5 kVA",
+   "0.75 kVA",
+   "2.5 kVA"
+  ],
+  "solution_hi": "Inverter VA rating = 600/0.8 = 750 VA = 0.75 kVA।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q116 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Power Electronics",
+  "topic": "Boost converter duty ratio one",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A boost converter having an input voltage of 20 V is connected to a resistive load. The value of inductance is 1 mH with an equivalent series resistance of 0.1 Ω. If the duty ratio of the converter is one, then the output voltage is",
+  "options": [
+   "zero",
+   "20 V",
+   "40 V",
+   "infinite"
+  ],
+  "answer": 0,
+  "solution": "At duty ratio one the switch is always on and the diode never conducts, so output voltage is zero.",
+  "question_hi": "20 V input voltage वाला boost converter resistive load से जुड़ा है। Inductance का मान 1 mH है जिसकी equivalent series resistance 0.1 Ω है। यदि converter का duty ratio एक है, तो output voltage है",
+  "options_hi": [
+   "शून्य",
+   "20 V",
+   "40 V",
+   "अनंत"
+  ],
+  "solution_hi": "Duty ratio एक पर switch हमेशा on रहता है और diode कभी conduct नहीं करता, अतः output voltage शून्य है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q118 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Power Electronics",
+  "topic": "DC chopper time ratio",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A DC chopper circuit connected to a 100 V DC source supplies an inductive load having 40 mH in series with a resistance of 5 Ω. A freewheeling diode is placed across the load. The load current varies between the limits of 10 A and 12 A. What is the time ratio of the chopper?",
+  "options": [
+   "12.22",
+   "1.222",
+   "2.111",
+   "21.11"
+  ],
+  "answer": 1,
+  "solution": "Average load voltage = 11×5 = 55 V, duty = 0.55, time ratio Ton/Toff = 0.55/0.45 = 1.222.",
+  "question_hi": "100 V DC source से जुड़ा DC chopper circuit 5 Ω resistance के series में 40 mH वाले inductive load को supply करता है। Load के across freewheeling diode रखा है। Load current 10 A और 12 A सीमाओं के बीच बदलता है। Chopper का time ratio क्या है?",
+  "options_hi": [
+   "12.22",
+   "1.222",
+   "2.111",
+   "21.11"
+  ],
+  "solution_hi": "औसत load voltage = 11×5 = 55 V, duty = 0.55, time ratio Ton/Toff = 0.55/0.45 = 1.222।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q120 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electrical Machines",
+  "topic": "DC motor armature voltage control",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 220 V, 960 rpm, 80 A separately excited DC motor has an armature resistance 0.06 Ω. Under rated conditions, the motor is driving a load whose torque is constant and independent of speed. The speeds below the rated speed are obtained with armature voltage control and the speeds above the rated speed are obtained by field control. What is the motor terminal voltage, when the speed is 620 rpm?",
+  "options": [
+   "68.98 V",
+   "143.78 V",
+   "215.22 V",
+   "320.11 V"
+  ],
+  "answer": 1,
+  "solution": "Rated Eb = 220 − 80×0.06 = 215.2 V; at 620 rpm Eb = 215.2×620/960 = 139 V; terminal voltage = 139 + 4.8 = 143.78 V.",
+  "question_hi": "220 V, 960 rpm, 80 A separately excited DC motor का armature resistance 0.06 Ω है। Rated conditions में motor ऐसा load चला रहा है जिसका torque नियत और speed से स्वतंत्र है। Rated speed से नीचे की speeds armature voltage control से और rated speed से ऊपर की speeds field control से प्राप्त की जाती हैं। Speed 620 rpm होने पर motor terminal voltage क्या है?",
+  "options_hi": [
+   "68.98 V",
+   "143.78 V",
+   "215.22 V",
+   "320.11 V"
+  ],
+  "solution_hi": "Rated Eb = 220 − 80×0.06 = 215.2 V; 620 rpm पर Eb = 215.2×620/960 = 139 V; terminal voltage = 139 + 4.8 = 143.78 V।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q121 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "AM detector function",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The function of an AM detector is to demodulate the AM signal and recover",
+  "options": [
+   "the original source information with same frequencies and same relative amplitude characteristics.",
+   "the original source information with upconverted frequencies.",
+   "the original signal with amplified output voltage.",
+   "the original source information with various frequencies and different amplitude characteristics."
+  ],
+  "answer": 0,
+  "solution": "An AM detector recovers the original information with the same frequencies and relative amplitudes.",
+  "question_hi": "AM detector का कार्य AM signal को demodulate करना और recover करना है",
+  "options_hi": [
+   "समान frequencies और समान relative amplitude characteristics के साथ मूल source information को।",
+   "upconverted frequencies के साथ मूल source information को।",
+   "amplified output voltage के साथ मूल signal को।",
+   "विभिन्न frequencies और भिन्न amplitude characteristics के साथ मूल source information को।"
+  ],
+  "solution_hi": "AM detector समान frequencies और relative amplitudes के साथ मूल information recover करता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q122 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Active filter op-amp",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following statements is correct for the active filter using op-amps?",
+  "options": [
+   "High frequency response is limited by the gain bandwidth product and slew-rate of the op-amp.",
+   "Op-amps are not providing any gain.",
+   "Due to the low input impedance of the op-amp, large value resistors can be used.",
+   "High frequency active filters are not more expensive than passive filters."
+  ],
+  "answer": 0,
+  "solution": "Op-amp gain-bandwidth product and slew rate limit the high-frequency response of active filters.",
+  "question_hi": "Op-amps का उपयोग करने वाले active filter के लिए निम्न में से कौन सा कथन सही है?",
+  "options_hi": [
+   "High frequency response op-amp के gain bandwidth product और slew-rate द्वारा सीमित होती है।",
+   "Op-amps कोई gain प्रदान नहीं करते।",
+   "Op-amp की low input impedance के कारण बड़े मान के resistors प्रयुक्त किए जा सकते हैं।",
+   "High frequency active filters passive filters से अधिक महंगे नहीं होते।"
+  ],
+  "solution_hi": "Op-amp gain-bandwidth product और slew rate active filters की high-frequency response सीमित करते हैं।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q123 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Digital Circuits",
+  "topic": "DAC full scale output",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the value of the full scale output for an 8-bit digital to analog converter for 0 V to 10 V range?",
+  "options": [
+   "6.961 V",
+   "7.891 V",
+   "8.961 V",
+   "9.961 V"
+  ],
+  "answer": 3,
+  "solution": "Full-scale output = 10×(255/256) = 9.961 V.",
+  "question_hi": "0 V से 10 V range के लिए 8-bit digital to analog converter के full scale output का मान क्या है?",
+  "options_hi": [
+   "6.961 V",
+   "7.891 V",
+   "8.961 V",
+   "9.961 V"
+  ],
+  "solution_hi": "Full-scale output = 10×(255/256) = 9.961 V।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q124 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Lead frequency compensation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Lead frequency compensation is a technique used to increase",
+  "options": [
+   "the phase margin",
+   "the gain",
+   "the bandwidth",
+   "the slew rate"
+  ],
+  "answer": 0,
+  "solution": "Lead compensation adds phase lead and increases phase margin.",
+  "question_hi": "Lead frequency compensation किसे बढ़ाने के लिए प्रयुक्त तकनीक है?",
+  "options_hi": [
+   "phase margin को",
+   "gain को",
+   "bandwidth को",
+   "slew rate को"
+  ],
+  "solution_hi": "Lead compensation phase lead जोड़ता है और phase margin बढ़ाता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q125 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Computer",
+  "topic": "8086 AAA instruction",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following is not correct for the AAA instruction in 8086 microprocessors?",
+  "options": [
+   "It works only on the AL register.",
+   "It updates AF and CF.",
+   "It checks the result for correct unpacked BCD.",
+   "It updates all the flags."
+  ],
+  "answer": 3,
+  "solution": "AAA updates AF and CF (others undefined); it does not update all flags, so (d) is not correct.",
+  "question_hi": "8086 microprocessors में AAA instruction के लिए निम्न में से कौन सा सही नहीं है?",
+  "options_hi": [
+   "यह केवल AL register पर कार्य करता है।",
+   "यह AF और CF update करता है।",
+   "यह सही unpacked BCD के लिए result जाँचता है।",
+   "यह सभी flags update करता है।"
+  ],
+  "solution_hi": "AAA AF और CF update करता है (अन्य undefined); यह सभी flags update नहीं करता, अतः (d) सही नहीं है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q126 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Signals and Systems",
+  "topic": "Signal recovery filter",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following filters is used to recover original signal from its sample?",
+  "options": [
+   "Low pass filter",
+   "High pass filter",
+   "Band pass filter",
+   "Band reject filter"
+  ],
+  "answer": 0,
+  "solution": "A low-pass reconstruction filter recovers the original signal from its samples.",
+  "question_hi": "Sample से मूल signal recover करने के लिए निम्न filters में से कौन सा प्रयुक्त होता है?",
+  "options_hi": [
+   "Low pass filter",
+   "High pass filter",
+   "Band pass filter",
+   "Band reject filter"
+  ],
+  "solution_hi": "Low-pass reconstruction filter samples से मूल signal recover करता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q127 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "First order low pass filter",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In the first order low pass filter, which one of the following statements is not correct?",
+  "options": [
+   "It has the maximum gain at frequency of 0 Hz.",
+   "At higher cutoff frequency, the gain falls to 0.707 times the maximum gain.",
+   "For frequency greater than higher cutoff frequency, the gain decreases at a constant rate of –20 dB/decade.",
+   "It has the maximum gain in stop band."
+  ],
+  "answer": 3,
+  "solution": "Maximum gain is in the pass band at 0 Hz, not in the stop band, so (d) is not correct.",
+  "question_hi": "First order low pass filter में निम्न में से कौन सा कथन सही नहीं है?",
+  "options_hi": [
+   "0 Hz frequency पर इसका gain अधिकतम होता है।",
+   "Higher cutoff frequency पर gain अधिकतम gain का 0.707 गुना रह जाता है।",
+   "Higher cutoff frequency से अधिक frequency के लिए gain –20 dB/decade की नियत दर से घटता है।",
+   "Stop band में इसका gain अधिकतम होता है।"
+  ],
+  "solution_hi": "अधिकतम gain 0 Hz पर pass band में होता है, stop band में नहीं, अतः (d) सही नहीं है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q128 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Signals and Systems",
+  "topic": "Quantization error",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The quantization error is equivalent to",
+  "options": [
+   "internal noise generated within system.",
+   "impulse noise.",
+   "inter modulation noise as it produces harmonics.",
+   "additive white noise as it alters the signal amplitude."
+  ],
+  "answer": 3,
+  "solution": "Quantization error is modelled as additive white noise altering the signal amplitude.",
+  "question_hi": "Quantization error किसके समतुल्य है?",
+  "options_hi": [
+   "system के भीतर उत्पन्न internal noise के।",
+   "impulse noise के।",
+   "inter modulation noise के क्योंकि यह harmonics उत्पन्न करता है।",
+   "additive white noise के क्योंकि यह signal amplitude बदलता है।"
+  ],
+  "solution_hi": "Quantization error को signal amplitude बदलने वाले additive white noise के रूप में model किया जाता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q129 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "FDM bandwidth",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A frequency division multiplexing system is used to multiplex 24 independent voice signals. Single sideband modulation is used for the transmission. Each voice signal is allotted a bandwidth of 4 kHz. What is the overall transmission bandwidth of the channel?",
+  "options": [
+   "4 kHz",
+   "6 kHz",
+   "24 kHz",
+   "96 kHz"
+  ],
+  "answer": 3,
+  "solution": "Overall bandwidth = 24×4 kHz = 96 kHz with SSB.",
+  "question_hi": "Frequency division multiplexing system का उपयोग 24 independent voice signals को multiplex करने के लिए किया जाता है। Transmission के लिए single sideband modulation प्रयुक्त होता है। प्रत्येक voice signal को 4 kHz bandwidth आवंटित है। Channel की overall transmission bandwidth क्या है?",
+  "options_hi": [
+   "4 kHz",
+   "6 kHz",
+   "24 kHz",
+   "96 kHz"
+  ],
+  "solution_hi": "SSB के साथ overall bandwidth = 24×4 kHz = 96 kHz।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q130 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "TDM timing",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A Time Division Multiplexing system is used to multiplex four independent voice signals using pulse amplitude modulation. Each voice signal is sampled at the rate of 8 kHz. The system incorporates a synchronizing pulse train for its proper operation. What is the timing between the synchronizing pulse trains and the impulse trains used to sample the four voice signals?",
+  "options": [
+   "5 μs",
+   "10 μs",
+   "15 μs",
+   "25 μs"
+  ],
+  "answer": 3,
+  "solution": "Frame period = 1/8 kHz = 125 μs shared by 5 slots (4 channels + sync), giving 25 μs spacing.",
+  "question_hi": "Time Division Multiplexing system का उपयोग pulse amplitude modulation का उपयोग करके चार independent voice signals को multiplex करने के लिए किया जाता है। प्रत्येक voice signal 8 kHz दर पर sample किया जाता है। System अपने उचित operation के लिए synchronizing pulse train शामिल करता है। Synchronizing pulse trains और चार voice signals को sample करने के लिए प्रयुक्त impulse trains के बीच timing क्या है?",
+  "options_hi": [
+   "5 μs",
+   "10 μs",
+   "15 μs",
+   "25 μs"
+  ],
+  "solution_hi": "Frame period = 1/8 kHz = 125 μs जो 5 slots (4 channels + sync) में साझा होता है, जिससे 25 μs spacing मिलती है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q131 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Full amplitude modulation spectrum",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following statements is correct for full amplitude modulation?",
+  "options": [
+   "The spectrum consists of two sidebands (one termed the upper sideband and the other termed the lower sideband).",
+   "The spectrum consists of one sideband (termed the upper sideband).",
+   "The spectrum consists of one sideband (termed the lower sideband).",
+   "The spectrum consists of three sidebands (one termed the upper sideband, the second termed the lower sideband, and the third termed the lowest sideband)."
+  ],
+  "answer": 0,
+  "solution": "Full AM spectrum has carrier plus upper and lower sidebands: two sidebands.",
+  "question_hi": "Full amplitude modulation के लिए निम्न में से कौन सा कथन सही है?",
+  "options_hi": [
+   "Spectrum में दो sidebands होते हैं (एक को upper sideband और दूसरे को lower sideband कहा जाता है)।",
+   "Spectrum में एक sideband होता है (जिसे upper sideband कहा जाता है)।",
+   "Spectrum में एक sideband होता है (जिसे lower sideband कहा जाता है)।",
+   "Spectrum में तीन sidebands होते हैं (एक को upper sideband, दूसरे को lower sideband, और तीसरे को lowest sideband कहा जाता है)।"
+  ],
+  "solution_hi": "Full AM spectrum में carrier के साथ upper और lower sidebands होते हैं: दो sidebands।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q132 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Signals and Systems",
+  "topic": "Speech sampling rate",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The highest frequency component of a speech signal needed for telephonic communications is about 3.1 kHz. What is the suitable value for the sampling rate?",
+  "options": [
+   "1 kHz",
+   "2 kHz",
+   "4 kHz",
+   "8 kHz"
+  ],
+  "answer": 3,
+  "solution": "Sampling must exceed 2×3.1 = 6.2 kHz; the standard suitable rate is 8 kHz.",
+  "question_hi": "Telephonic communications के लिए आवश्यक speech signal का उच्चतम frequency component लगभग 3.1 kHz है। Sampling rate का उपयुक्त मान क्या है?",
+  "options_hi": [
+   "1 kHz",
+   "2 kHz",
+   "4 kHz",
+   "8 kHz"
+  ],
+  "solution_hi": "Sampling 2×3.1 = 6.2 kHz से अधिक होना चाहिए; मानक उपयुक्त दर 8 kHz है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q133 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Signals and Systems",
+  "topic": "FIR filter advantage",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following is the advantage of FIR filter over IIR filter?",
+  "options": [
+   "FIR filter can have an exact linear phase.",
+   "FIR filter is always unstable.",
+   "For FIR filter, the design methods are non-linear.",
+   "FIR filter cannot be realized efficiently in hardware."
+  ],
+  "answer": 0,
+  "solution": "FIR filters can have exact linear phase, their key advantage over IIR filters.",
+  "question_hi": "IIR filter की तुलना में FIR filter का लाभ निम्न में से कौन सा है?",
+  "options_hi": [
+   "FIR filter में exact linear phase हो सकता है।",
+   "FIR filter हमेशा unstable होता है।",
+   "FIR filter के लिए design methods non-linear होते हैं।",
+   "FIR filter hardware में कुशलतापूर्वक realize नहीं किया जा सकता।"
+  ],
+  "solution_hi": "FIR filters में exact linear phase हो सकता है, जो IIR filters की तुलना में उनका मुख्य लाभ है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q134 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Signals and Systems",
+  "topic": "Periodic signal spectra",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the following statements for a periodic signal: 1. Both the magnitude and phase spectra are line spectra. 2. For real-valued signals, the magnitude spectrum has even symmetry. 3. For real-valued signals, the phase has odd symmetry. Which of the above statements are correct?",
+  "options": [
+   "1 and 2 only",
+   "1, 2 and 3",
+   "2 and 3 only",
+   "1 and 3 only"
+  ],
+  "answer": 1,
+  "solution": "Periodic signals have line spectra; for real signals magnitude is even and phase is odd: all three correct.",
+  "question_hi": "Periodic signal के लिए निम्न कथनों पर विचार करें: 1. Magnitude और phase spectra दोनों line spectra हैं। 2. Real-valued signals के लिए magnitude spectrum में even symmetry होती है। 3. Real-valued signals के लिए phase में odd symmetry होती है। उपरोक्त कथनों में से कौन से सही हैं?",
+  "options_hi": [
+   "केवल 1 और 2",
+   "1, 2 और 3",
+   "केवल 2 और 3",
+   "केवल 1 और 3"
+  ],
+  "solution_hi": "Periodic signals में line spectra होते हैं; real signals के लिए magnitude even और phase odd होता है: तीनों सही।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q135 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Signals and Systems",
+  "topic": "Signal power and energy",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the following statements regarding power of a continuous-time and discrete-time signals: 1. Power is the time average of energy. 2. A signal with finite energy has zero power. 3. A signal with finite power has infinite energy. 4. All finite periodic signals are power signals. Which of the above statements are correct?",
+  "options": [
+   "1, 2, 3 and 4",
+   "1, 2 and 3 only",
+   "2, 3 and 4 only",
+   "1 and 4 only"
+  ],
+  "answer": 0,
+  "solution": "Finite-energy signals have zero average power, finite-power signals have infinite energy, and finite periodic signals are power signals: all four as intended.",
+  "question_hi": "Continuous-time और discrete-time signals की power के बारे में निम्न कथनों पर विचार करें: 1. Power energy का time average है। 2. Finite energy वाले signal की power शून्य होती है। 3. Finite power वाले signal की energy अनंत होती है। 4. सभी finite periodic signals power signals हैं। उपरोक्त कथनों में से कौन से सही हैं?",
+  "options_hi": [
+   "1, 2, 3 और 4",
+   "केवल 1, 2 और 3",
+   "केवल 2, 3 और 4",
+   "केवल 1 और 4"
+  ],
+  "solution_hi": "Finite-energy signals की औसत power शून्य, finite-power signals की energy अनंत होती है, और finite periodic signals power signals हैं: आशय अनुसार चारों।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q136 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Signals and Systems",
+  "topic": "Comb filter MTI radar",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following filters is used for reduction of power line harmonics, suppression of clutter from fixed objects in moving target indication radar?",
+  "options": [
+   "NOTCH filter",
+   "IIR filter",
+   "FIR filter",
+   "COMB filter"
+  ],
+  "answer": 3,
+  "solution": "Comb filters reject power-line harmonics and fixed clutter in MTI radar.",
+  "question_hi": "Power line harmonics घटाने, moving target indication radar में fixed objects से clutter suppress करने के लिए निम्न filters में से कौन सा प्रयुक्त होता है?",
+  "options_hi": [
+   "NOTCH filter",
+   "IIR filter",
+   "FIR filter",
+   "COMB filter"
+  ],
+  "solution_hi": "Comb filters MTI radar में power-line harmonics और fixed clutter reject करते हैं।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q145 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electrical Materials",
+  "topic": "Ferromagnetic properties statement",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Statement (I): Ferromagnetic properties are confined almost entirely to iron, nickel and cobalt and their alloys. Statement (II): By substituting the basic ferrite of magnetite with other divalent oxides, a wide range of ferrimagnetic compounds with useful properties can be produced, which have high electrical resistivity to minimize eddy currents at high frequencies.",
+  "options": [
+   "Both Statement (I) and Statement (II) are individually true and Statement (II) is the correct explanation of Statement (I).",
+   "Both Statement (I) and Statement (II) are individually true, but Statement (II) is not the correct explanation of Statement (I).",
+   "Statement (I) is true, but Statement (II) is false.",
+   "Statement (I) is false, but Statement (II) is true."
+  ],
+  "answer": 1,
+  "solution": "Both statements are true, but ferrite substitution does not explain why ferromagnetism is confined to Fe, Ni and Co.",
+  "question_hi": "कथन (I): Ferromagnetic properties लगभग पूरी तरह iron, nickel और cobalt और उनके alloys तक सीमित हैं। कथन (II): Magnetite के basic ferrite को अन्य divalent oxides से प्रतिस्थापित करके उपयोगी properties वाले ferrimagnetic compounds की विस्तृत श्रृंखला बनाई जा सकती है, जिनमें उच्च frequencies पर eddy currents न्यूनतम करने के लिए उच्च electrical resistivity होती है।",
+  "options_hi": [
+   "कथन (I) और कथन (II) दोनों व्यक्तिगत रूप से सत्य हैं और कथन (II) कथन (I) की सही व्याख्या है।",
+   "कथन (I) और कथन (II) दोनों व्यक्तिगत रूप से सत्य हैं, लेकिन कथन (II) कथन (I) की सही व्याख्या नहीं है।",
+   "कथन (I) सत्य है, लेकिन कथन (II) असत्य है।",
+   "कथन (I) असत्य है, लेकिन कथन (II) सत्य है।"
+  ],
+  "solution_hi": "दोनों कथन सत्य हैं, लेकिन ferrite substitution यह नहीं समझाता कि ferromagnetism Fe, Ni और Co तक सीमित क्यों है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q146 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electrical Materials",
+  "topic": "Suspension insulators statement",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Statement (I): The inorganic materials are used to manufacture suspension insulators for high-voltage overhead lines and bushings on high voltage transformers and switchgear. Statement (II): The ceramic and glass materials are formed into a series of flanged discs to decrease the creepage distance along the surface of the complete insulator.",
+  "options": [
+   "Both Statement (I) and Statement (II) are individually true and Statement (II) is the correct explanation of Statement (I).",
+   "Both Statement (I) and Statement (II) are individually true, but Statement (II) is not the correct explanation of Statement (I).",
+   "Statement (I) is true, but Statement (II) is false.",
+   "Statement (I) is false, but Statement (II) is true."
+  ],
+  "answer": 2,
+  "solution": "Inorganic ceramic/glass insulators are used as stated, but flanged discs increase, not decrease, creepage distance.",
+  "question_hi": "कथन (I): Inorganic materials का उपयोग high-voltage overhead lines के लिए suspension insulators और high voltage transformers और switchgear पर bushings बनाने के लिए किया जाता है। कथन (II): Ceramic और glass materials को flanged discs की श्रृंखला में बनाया जाता है ताकि संपूर्ण insulator की सतह के साथ creepage distance घटे।",
+  "options_hi": [
+   "कथन (I) और कथन (II) दोनों व्यक्तिगत रूप से सत्य हैं और कथन (II) कथन (I) की सही व्याख्या है।",
+   "कथन (I) और कथन (II) दोनों व्यक्तिगत रूप से सत्य हैं, लेकिन कथन (II) कथन (I) की सही व्याख्या नहीं है।",
+   "कथन (I) सत्य है, लेकिन कथन (II) असत्य है।",
+   "कथन (I) असत्य है, लेकिन कथन (II) सत्य है।"
+  ],
+  "solution_hi": "Inorganic ceramic/glass insulators बताए अनुसार प्रयुक्त होते हैं, लेकिन flanged discs creepage distance घटाते नहीं, बढ़ाते हैं।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q147 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electric Circuits",
+  "topic": "Resonant circuits statement",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Statement (I): In resonant circuits, the capacitor voltage or inductor current could be much lower than the source voltage or source current, and a large input signal can produce a small output signal when resonance appears in a circuit. Statement (II): In resonant circuits, the quality factor for a coil is defined as the ratio of the inductive reactance and the winding resistance, which is a dimensionless parameter.",
+  "options": [
+   "Both Statement (I) and Statement (II) are individually true and Statement (II) is the correct explanation of Statement (I).",
+   "Both Statement (I) and Statement (II) are individually true, but Statement (II) is not the correct explanation of Statement (I).",
+   "Statement (I) is true, but Statement (II) is false.",
+   "Statement (I) is false, but Statement (II) is true."
+  ],
+  "answer": 3,
+  "solution": "At resonance capacitor voltage/inductor current can be much higher (Q times), so I is false; Q = XL/R is dimensionless and true.",
+  "question_hi": "कथन (I): Resonant circuits में capacitor voltage या inductor current source voltage या source current से बहुत कम हो सकता है, और circuit में resonance आने पर बड़ा input signal छोटा output signal उत्पन्न कर सकता है। कथन (II): Resonant circuits में coil के लिए quality factor inductive reactance और winding resistance के अनुपात के रूप में परिभाषित है, जो dimensionless parameter है।",
+  "options_hi": [
+   "कथन (I) और कथन (II) दोनों व्यक्तिगत रूप से सत्य हैं और कथन (II) कथन (I) की सही व्याख्या है।",
+   "कथन (I) और कथन (II) दोनों व्यक्तिगत रूप से सत्य हैं, लेकिन कथन (II) कथन (I) की सही व्याख्या नहीं है।",
+   "कथन (I) सत्य है, लेकिन कथन (II) असत्य है।",
+   "कथन (I) असत्य है, लेकिन कथन (II) सत्य है।"
+  ],
+  "solution_hi": "Resonance पर capacitor voltage/inductor current बहुत अधिक (Q गुना) हो सकता है, अतः I असत्य है; Q = XL/R dimensionless और सत्य है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q148 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Electric Circuits",
+  "topic": "Electric field lines statement",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Statement (I): The pattern of the electric field lines strongly depends on the geometric arrangement of charge carriers and the field lines always enter or exit the charge carrier vertically. Statement (II): From the field pattern, a small distance between adjacent field lines (high field line density) indicates low field strength.",
+  "options": [
+   "Both Statement (I) and Statement (II) are individually true and Statement (II) is the correct explanation of Statement (I).",
+   "Both Statement (I) and Statement (II) are individually true, but Statement (II) is not the correct explanation of Statement (I).",
+   "Statement (I) is true, but Statement (II) is false.",
+   "Statement (I) is false, but Statement (II) is true."
+  ],
+  "answer": 2,
+  "solution": "Field lines meet conductors perpendicularly, but high field-line density indicates high, not low, field strength.",
+  "question_hi": "कथन (I): Electric field lines का pattern charge carriers की geometric arrangement पर दृढ़ता से निर्भर करता है और field lines हमेशा charge carrier में vertically प्रवेश करती या निकलती हैं। कथन (II): Field pattern से, adjacent field lines के बीच छोटी दूरी (उच्च field line density) निम्न field strength दर्शाती है।",
+  "options_hi": [
+   "कथन (I) और कथन (II) दोनों व्यक्तिगत रूप से सत्य हैं और कथन (II) कथन (I) की सही व्याख्या है।",
+   "कथन (I) और कथन (II) दोनों व्यक्तिगत रूप से सत्य हैं, लेकिन कथन (II) कथन (I) की सही व्याख्या नहीं है।",
+   "कथन (I) सत्य है, लेकिन कथन (II) असत्य है।",
+   "कथन (I) असत्य है, लेकिन कथन (II) सत्य है।"
+  ],
+  "solution_hi": "Field lines conductors से perpendicular मिलती हैं, लेकिन उच्च field-line density निम्न नहीं, उच्च field strength दर्शाती है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electrical Engineering Paper-II Q149 — https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/2188c9e9-4a48-417c-b578-4fd983e81e53.pdf; answer independently verified, official key not available online",
+  "subject": "Measurements",
+  "topic": "Pressure sensor statement",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Statement (I): A strain gauge pressure sensor converts the physical quantity 'pressure' into an electrical signal and electrical resistance of the strain gauge changes with the tensile strain. Statement (II): Bourdon tube pressure sensors work on the principle of change of any form of deformation, the cross-sectional tubing tends to recover its circular form under the action of pressure, which is used as mechanical pressure measuring instrument.",
+  "options": [
+   "Both Statement (I) and Statement (II) are individually true and Statement (II) is the correct explanation of Statement (I).",
+   "Both Statement (I) and Statement (II) are individually true, but Statement (II) is not the correct explanation of Statement (I).",
+   "Statement (I) is true, but Statement (II) is false.",
+   "Statement (I) is false, but Statement (II) is true."
+  ],
+  "answer": 1,
+  "solution": "Both sensor descriptions are true, but the Bourdon tube principle does not explain the strain gauge statement.",
+  "question_hi": "कथन (I): Strain gauge pressure sensor भौतिक राशि 'pressure' को electrical signal में बदलता है और strain gauge का electrical resistance tensile strain के साथ बदलता है। कथन (II): Bourdon tube pressure sensors किसी भी प्रकार के deformation के परिवर्तन के सिद्धांत पर कार्य करते हैं, cross-sectional tubing pressure की क्रिया के अंतर्गत अपना circular रूप पुनः प्राप्त करने की प्रवृत्ति रखती है, जिसका उपयोग mechanical pressure measuring instrument के रूप में किया जाता है।",
+  "options_hi": [
+   "कथन (I) और कथन (II) दोनों व्यक्तिगत रूप से सत्य हैं और कथन (II) कथन (I) की सही व्याख्या है।",
+   "कथन (I) और कथन (II) दोनों व्यक्तिगत रूप से सत्य हैं, लेकिन कथन (II) कथन (I) की सही व्याख्या नहीं है।",
+   "कथन (I) सत्य है, लेकिन कथन (II) असत्य है।",
+   "कथन (I) असत्य है, लेकिन कथन (II) सत्य है।"
+  ],
+  "solution_hi": "दोनों sensor विवरण सत्य हैं, लेकिन Bourdon tube सिद्धांत strain gauge कथन की व्याख्या नहीं करता।"
+ }
+]

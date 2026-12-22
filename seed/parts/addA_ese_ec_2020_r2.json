@@ -1,0 +1,1068 @@
+[
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q49 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Electric Circuits",
+  "topic": "Two-port z-parameters from measurements",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following experimental readings for a two-port network: Output open: V1 = 100 V, V2 = 60 V, I1 = 10 A, I2 = 0. Input open: V1 = 30 V, V2 = 40 V, I1 = 0, I2 = 3 A. The values of Z11, Z12, Z21, and Z22 respectively are",
+  "options": [
+   "10 Ω, 10 Ω, 6 Ω and 13.33 Ω",
+   "6 Ω, 10 Ω, 10 Ω and 6 Ω",
+   "10 Ω, 6 Ω, 10 Ω and 13.33 Ω",
+   "6 Ω, 10 Ω, 6 Ω and 10 Ω"
+  ],
+  "answer": 0,
+  "solution": "Output open: Z11 = 100/10 = 10 Ω, Z21 = 60/10 = 6 Ω. Input open: Z12 = 30/3 = 10 Ω, Z22 = 40/3 = 13.33 Ω.",
+  "question_hi": "Two-port network की readings: Output open पर V1 = 100 V, V2 = 60 V, I1 = 10 A, I2 = 0; Input open पर V1 = 30 V, V2 = 40 V, I1 = 0, I2 = 3 A। Z11, Z12, Z21, Z22 क्रमशः कितने हैं?",
+  "options_hi": [
+   "10 Ω, 10 Ω, 6 Ω and 13.33 Ω",
+   "6 Ω, 10 Ω, 10 Ω and 6 Ω",
+   "10 Ω, 6 Ω, 10 Ω and 13.33 Ω",
+   "6 Ω, 10 Ω, 6 Ω and 10 Ω"
+  ],
+  "solution_hi": "Output open: Z11 = 100/10 = 10 Ω, Z21 = 60/10 = 6 Ω। Input open: Z12 = 30/3 = 10 Ω, Z22 = 40/3 = 13.33 Ω।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q51 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Electric Circuits",
+  "topic": "Two-port symmetry condition",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "For a two-port network, the condition of symmetry in terms of z-parameters is",
+  "options": [
+   "z12 = z21",
+   "z11 = z22",
+   "z11 = z21",
+   "z12 = z22"
+  ],
+  "answer": 1,
+  "solution": "A symmetrical two-port has z11 = z22.",
+  "question_hi": "Two-port network की symmetry की शर्त z-parameters में क्या है?",
+  "options_hi": [
+   "z12 = z21",
+   "z11 = z22",
+   "z11 = z21",
+   "z12 = z22"
+  ],
+  "solution_hi": "Symmetrical two-port में z11 = z22 होता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q52 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Electric Circuits",
+  "topic": "Two-port reciprocity condition",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "For a two-port network, the condition of reciprocity in terms of h-parameter is",
+  "options": [
+   "h12 = h21",
+   "h11 = h22",
+   "h12 = −h21",
+   "h12 = −h22"
+  ],
+  "answer": 2,
+  "solution": "Reciprocity in h-parameters requires h12 = −h21.",
+  "question_hi": "Two-port network की reciprocity की शर्त h-parameters में क्या है?",
+  "options_hi": [
+   "h12 = h21",
+   "h11 = h22",
+   "h12 = −h21",
+   "h12 = −h22"
+  ],
+  "solution_hi": "h-parameters में reciprocity के लिए h12 = −h21 आवश्यक है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q53 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Electric Circuits",
+  "topic": "Inductor Laplace transform",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The initial current is i(0+), clockwise, and the circuit current is i(t). The above representation in Laplace transform is",
+  "options": [
+   "V(s) = [sL I(s) − L i(0+)]",
+   "V(s) = [sL I(s)]",
+   "V(s) = [L i(0+)]",
+   "V(s) = [sL I(0+) + L i(s)]"
+  ],
+  "answer": 0,
+  "solution": "For an inductor, v = L di/dt transforms to V(s) = sL I(s) − L i(0+).",
+  "question_hi": "Initial current i(0+) और circuit current i(t) हो तो inductor का Laplace transform representation क्या है?",
+  "options_hi": [
+   "V(s) = [sL I(s) − L i(0+)]",
+   "V(s) = [sL I(s)]",
+   "V(s) = [L i(0+)]",
+   "V(s) = [sL I(0+) + L i(s)]"
+  ],
+  "solution_hi": "Inductor के लिए v = L di/dt का transform V(s) = sL I(s) − L i(0+) होता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q54 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Electric Circuits",
+  "topic": "Series RL phase angle",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In a series R-L circuit, R is 10 Ω and L is 20 mH. If the circuit current is 10 sin 314t A, the phase angle θ between v and i will be",
+  "options": [
+   "tan⁻¹(0.2π)",
+   "tan⁻¹(0.4π)",
+   "tan⁻¹(0.6π)",
+   "tan⁻¹(0.8π)"
+  ],
+  "answer": 0,
+  "solution": "XL = 314 × 0.02 = 6.28 Ω; tan θ = XL/R = 0.628 = 0.2π.",
+  "question_hi": "Series R-L circuit में R = 10 Ω, L = 20 mH और current 10 sin 314t A है। v और i के बीच phase angle θ कितना होगा?",
+  "options_hi": [
+   "tan⁻¹(0.2π)",
+   "tan⁻¹(0.4π)",
+   "tan⁻¹(0.6π)",
+   "tan⁻¹(0.8π)"
+  ],
+  "solution_hi": "XL = 314 × 0.02 = 6.28 Ω है; tan θ = XL/R = 0.628 = 0.2π है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q55 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Electric Circuits",
+  "topic": "Series RL impedance",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A 4 Ω resistor is connected in series with a 10 mH inductor, across a 100 V, 50 Hz voltage source. The impedance of the circuit will be",
+  "options": [
+   "5 − j3.14",
+   "5 + j3.14",
+   "4 − j3.14",
+   "4 + j3.14"
+  ],
+  "answer": 3,
+  "solution": "XL = 2π×50×0.01 = 3.14 Ω, so Z = 4 + j3.14 Ω.",
+  "question_hi": "4 Ω resistor 10 mH inductor के series में 100 V, 50 Hz source से जुड़ा है। Circuit का impedance कितना होगा?",
+  "options_hi": [
+   "5 − j3.14",
+   "5 + j3.14",
+   "4 − j3.14",
+   "4 + j3.14"
+  ],
+  "solution_hi": "XL = 2π×50×0.01 = 3.14 Ω है, इसलिए Z = 4 + j3.14 Ω है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q56 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Electric Circuits",
+  "topic": "Series RLC current",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 100 V, 50 Hz A.C. supply is applied across a series RLC circuit having R = 10 Ω, L = 100 mH and C = 1000 μF. The current through the circuit will be",
+  "options": [
+   "4.33 ∠ −70.5° A",
+   "3.33 ∠ −70.5° A",
+   "2.33 ∠ −50.5° A",
+   "1.33 ∠ −50.5° A"
+  ],
+  "answer": 1,
+  "solution": "XL = 31.4 Ω, XC = 3.18 Ω, |Z| = √(10² + 28.2²) ≈ 30 Ω; I = 100/30 = 3.33 A at angle −tan⁻¹(28.2/10) = −70.5°.",
+  "question_hi": "100 V, 50 Hz supply series RLC circuit (R = 10 Ω, L = 100 mH, C = 1000 μF) पर लगाई गई है। Circuit current कितना होगा?",
+  "options_hi": [
+   "4.33 ∠ −70.5° A",
+   "3.33 ∠ −70.5° A",
+   "2.33 ∠ −50.5° A",
+   "1.33 ∠ −50.5° A"
+  ],
+  "solution_hi": "XL = 31.4 Ω, XC = 3.18 Ω, |Z| ≈ 30 Ω है; I = 100/30 = 3.33 A और angle −70.5° है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q58 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Transistor power dissipation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If TA = 50°C, TJ = 200°C, and θJ−A = 100°C/W, the power that a transistor 2N1701 can safely dissipate in free air will be",
+  "options": [
+   "0.5 W",
+   "1.5 W",
+   "2.5 W",
+   "3.5 W"
+  ],
+  "answer": 1,
+  "solution": "P = (TJ − TA)/θJ−A = (200 − 50)/100 = 1.5 W.",
+  "question_hi": "TA = 50°C, TJ = 200°C और θJ−A = 100°C/W हो तो transistor free air में सुरक्षित रूप से कितनी power dissipate कर सकता है?",
+  "options_hi": [
+   "0.5 W",
+   "1.5 W",
+   "2.5 W",
+   "3.5 W"
+  ],
+  "solution_hi": "P = (TJ − TA)/θJ−A = (200 − 50)/100 = 1.5 W है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q59 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Differential amplifier CMRR",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "In a differential amplifier, there are two sets of input signals. In first set, v1 = +50 μV and v2 = −50 μV and in second set, v1 = 1050 μV and v2 = 950 μV. If the common-mode rejection ratio is 100, the percentage difference in the output voltage for the two sets of input signals will be",
+  "options": [
+   "10%",
+   "15%",
+   "20%",
+   "25%"
+  ],
+  "answer": 0,
+  "solution": "Differential input is 100 μV in both; common-mode is 0 then 1000 μV. Extra output = (Ad/100) × 1000 μV = 10% of Ad × 100 μV.",
+  "question_hi": "Differential amplifier में पहले set में v1 = +50 μV, v2 = −50 μV और दूसरे में v1 = 1050 μV, v2 = 950 μV है। CMRR = 100 हो तो output voltages में प्रतिशत अंतर कितना होगा?",
+  "options_hi": [
+   "10%",
+   "15%",
+   "20%",
+   "25%"
+  ],
+  "solution_hi": "दोनों में differential input 100 μV है; common-mode 0 फिर 1000 μV है। अतिरिक्त output = (Ad/100) × 1000 μV = Ad × 100 μV का 10% है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q61 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Digital Circuits",
+  "topic": "DAC full-scale output",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "An 8-bit DAC produces Vout = 0.05 V for a digital input of 00000001. The full scale output will be nearly",
+  "options": [
+   "12.8 V",
+   "17.8 V",
+   "22.8 V",
+   "27.8 V"
+  ],
+  "answer": 0,
+  "solution": "Full scale = 255 × 0.05 = 12.75 V ≈ 12.8 V.",
+  "question_hi": "8-bit DAC digital input 00000001 पर Vout = 0.05 V देता है। Full scale output लगभग कितना होगा?",
+  "options_hi": [
+   "12.8 V",
+   "17.8 V",
+   "22.8 V",
+   "27.8 V"
+  ],
+  "solution_hi": "Full scale = 255 × 0.05 = 12.75 V ≈ 12.8 V है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q62 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Digital Circuits",
+  "topic": "Master-slave flip-flop name",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Master-Slave flip-flop is also called",
+  "options": [
+   "Pulse triggered flip-flop",
+   "Latch",
+   "Level triggered flip-flop",
+   "Buffer"
+  ],
+  "answer": 0,
+  "solution": "A master-slave flip-flop is a pulse-triggered flip-flop.",
+  "question_hi": "Master-Slave flip-flop को और क्या कहते हैं?",
+  "options_hi": [
+   "Pulse triggered flip-flop",
+   "Latch",
+   "Level triggered flip-flop",
+   "Buffer"
+  ],
+  "solution_hi": "Master-slave flip-flop pulse-triggered flip-flop कहलाता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q63 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Digital Circuits",
+  "topic": "DAC resolution",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The resolution of a 6-bit DAC will be nearly",
+  "options": [
+   "4.6%",
+   "3.2%",
+   "1.6%",
+   "1.2%"
+  ],
+  "answer": 2,
+  "solution": "Resolution = 1/(2⁶ − 1) = 1/63 ≈ 1.6%.",
+  "question_hi": "6-bit DAC का resolution लगभग कितना होगा?",
+  "options_hi": [
+   "4.6%",
+   "3.2%",
+   "1.6%",
+   "1.2%"
+  ],
+  "solution_hi": "Resolution = 1/(2⁶ − 1) = 1/63 ≈ 1.6% है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q65 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Digital Circuits",
+  "topic": "K-map use",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "K-map is used to minimize the number of",
+  "options": [
+   "Flip-flops in digital circuits",
+   "Layout spaces in digital circuits for fabrication",
+   "Functions of 3, 4, 5 or 6 variables",
+   "Registers in CPU"
+  ],
+  "answer": 2,
+  "solution": "K-maps minimize Boolean functions of a few variables.",
+  "question_hi": "K-map किसे minimize करने में उपयोग होता है?",
+  "options_hi": [
+   "Flip-flops in digital circuits",
+   "Layout spaces in digital circuits for fabrication",
+   "Functions of 3, 4, 5 or 6 variables",
+   "Registers in CPU"
+  ],
+  "solution_hi": "K-map कुछ variables वाले Boolean functions को minimize करता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q66 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Digital Circuits",
+  "topic": "Finite state machine",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A finite state machine",
+  "options": [
+   "is same as that of an abstract model of a sequential circuit",
+   "consists of combinational logic circuits only",
+   "contains an infinite number of memory devices",
+   "does not exist in practice"
+  ],
+  "answer": 0,
+  "solution": "An FSM is the abstract model of a sequential circuit.",
+  "question_hi": "Finite state machine क्या है?",
+  "options_hi": [
+   "is same as that of an abstract model of a sequential circuit",
+   "consists of combinational logic circuits only",
+   "contains an infinite number of memory devices",
+   "does not exist in practice"
+  ],
+  "solution_hi": "FSM sequential circuit का abstract model है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q67 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Digital Circuits",
+  "topic": "Multiplexer definition",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A logic circuit that accepts several data inputs and allows only one of them at a time to get through to the output is called",
+  "options": [
+   "Multiplexer",
+   "De-multiplexer",
+   "Transmitter",
+   "Receiver"
+  ],
+  "answer": 0,
+  "solution": "That circuit is a multiplexer.",
+  "question_hi": "कई data inputs में से एक समय में केवल एक को output तक जाने देने वाला logic circuit क्या कहलाता है?",
+  "options_hi": [
+   "Multiplexer",
+   "De-multiplexer",
+   "Transmitter",
+   "Receiver"
+  ],
+  "solution_hi": "ऐसा circuit multiplexer कहलाता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q68 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Digital Circuits",
+  "topic": "Lowest power memory technology",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The memory technology which needs the least power is",
+  "options": [
+   "ECL",
+   "MOS",
+   "CMOS",
+   "TTL"
+  ],
+  "answer": 2,
+  "solution": "CMOS consumes the least power among the listed technologies.",
+  "question_hi": "सबसे कम power किस memory technology को चाहिए?",
+  "options_hi": [
+   "ECL",
+   "MOS",
+   "CMOS",
+   "TTL"
+  ],
+  "solution_hi": "सूचीबद्ध technologies में CMOS सबसे कम power लेता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q69 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "Random variable definition",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The mapping function that assigns a number to each outcome is called",
+  "options": [
+   "Sample space",
+   "Random variable",
+   "Discrete variable",
+   "Event"
+  ],
+  "answer": 1,
+  "solution": "A function assigning a number to each outcome is a random variable.",
+  "question_hi": "प्रत्येक outcome को एक संख्या देने वाला mapping function क्या कहलाता है?",
+  "options_hi": [
+   "Sample space",
+   "Random variable",
+   "Discrete variable",
+   "Event"
+  ],
+  "solution_hi": "प्रत्येक outcome को संख्या देने वाला function random variable कहलाता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q70 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "Thermal noise voltage",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A device has 200 Ω equivalent noise resistance, 300 Ω input resistor, and the bandwidth of the amplifier is 6 MHz. If the operating temperature of the amplifier is 290 K, the noise voltage at the input of a television RF amplifier will be nearly",
+  "options": [
+   "7 μV",
+   "5 μV",
+   "3 μV",
+   "1 μV"
+  ],
+  "answer": 0,
+  "solution": "Vn = √(4kTB(R1+R2)) = √(4×1.38×10⁻²³×290×6×10⁶×500) ≈ 7 μV.",
+  "question_hi": "Device का equivalent noise resistance 200 Ω, input resistor 300 Ω, bandwidth 6 MHz और temperature 290 K है। Input noise voltage लगभग कितना होगा?",
+  "options_hi": [
+   "7 μV",
+   "5 μV",
+   "3 μV",
+   "1 μV"
+  ],
+  "solution_hi": "Vn = √(4kTB(R1+R2)) से लगभग 7 μV मिलता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q71 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "AM modulation index from antenna current",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "When an unmodulated carrier alone is transmitted, the antenna current is 9 A. When sinusoidal modulation is present, the antenna current is 11 A. The modulation index used will be nearly",
+  "options": [
+   "0.994",
+   "0.764",
+   "0.546",
+   "0.326"
+  ],
+  "answer": 0,
+  "solution": "It/Ic = √(1 + m²/2); (11/9)² = 1 + m²/2 gives m ≈ 0.994.",
+  "question_hi": "Unmodulated carrier पर antenna current 9 A और sinusoidal modulation पर 11 A है। Modulation index लगभग कितना है?",
+  "options_hi": [
+   "0.994",
+   "0.764",
+   "0.546",
+   "0.326"
+  ],
+  "solution_hi": "It/Ic = √(1 + m²/2) है; (11/9)² = 1 + m²/2 से m ≈ 0.994 मिलता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q72 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "FM modulating frequency",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Frequency modulated signal with single-tone modulation has a frequency deviation of 15 kHz and bandwidth of 50 kHz. The frequency of the modulating signal will be",
+  "options": [
+   "05 kHz",
+   "10 kHz",
+   "20 kHz",
+   "30 kHz"
+  ],
+  "answer": 1,
+  "solution": "Carson bandwidth 2(Δf + fm) = 50 kHz gives fm = 25 − 15 = 10 kHz.",
+  "question_hi": "Single-tone FM signal का frequency deviation 15 kHz और bandwidth 50 kHz है। Modulating signal की frequency कितनी होगी?",
+  "options_hi": [
+   "05 kHz",
+   "10 kHz",
+   "20 kHz",
+   "30 kHz"
+  ],
+  "solution_hi": "Carson bandwidth 2(Δf + fm) = 50 kHz से fm = 25 − 15 = 10 kHz मिलती है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q73 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "AM power saving SSB",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "When the carrier and one of the sidebands are suppressed in an AM wave modulated to a depth of 50%, the power saving will be",
+  "options": [
+   "84.4%",
+   "88.6%",
+   "94.4%",
+   "98.6%"
+  ],
+  "answer": 2,
+  "solution": "Total power = Pc(1 + m²/2) = 1.125Pc; remaining sideband = Pc m²/4 = 0.0625Pc; saving = 1.0625/1.125 = 94.4%.",
+  "question_hi": "50% modulation depth वाली AM wave में carrier और एक sideband suppress करने पर power saving कितनी होगी?",
+  "options_hi": [
+   "84.4%",
+   "88.6%",
+   "94.4%",
+   "98.6%"
+  ],
+  "solution_hi": "कुल power = 1.125Pc और शेष sideband = 0.0625Pc है; saving = 1.0625/1.125 = 94.4% है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q75 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "PCM quantization levels",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The temperature of a particular place varies between 14°C and 34°C. For the purpose of transmitting the temperature record of that place using PCM the record is sampled at an appropriate sampling rate and the samples are quantized. If the error in the representation of the samples due to quantization is not to exceed ±1% of the dynamic range, the minimum number of quantization levels that can be used will be",
+  "options": [
+   "40",
+   "50",
+   "60",
+   "70"
+  ],
+  "answer": 1,
+  "solution": "Dynamic range 20°C; max error 0.2°C means step ≤ 0.4°C, so levels ≥ 20/0.4 = 50.",
+  "question_hi": "तापमान 14°C से 34°C तक बदलता है। PCM quantization error dynamic range के ±1% से अधिक न हो तो quantization levels की न्यूनतम संख्या कितनी होगी?",
+  "options_hi": [
+   "40",
+   "50",
+   "60",
+   "70"
+  ],
+  "solution_hi": "Dynamic range 20°C है; अधिकतम error 0.2°C अर्थात step ≤ 0.4°C, इसलिए levels ≥ 20/0.4 = 50 हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q76 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "PCM levels for SNR",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A telephone signal band-limited to 4 kHz is to be transmitted by PCM. If the signal to quantization noise is to be at least 40 dB, the number of levels into which the signal is to be encoded will be",
+  "options": [
+   "32",
+   "64",
+   "81",
+   "128"
+  ],
+  "answer": 3,
+  "solution": "SNRq ≈ 1.76 + 6.02n ≥ 40 dB needs n ≥ 7 bits, i.e. 128 levels.",
+  "question_hi": "4 kHz band-limited telephone signal को PCM से भेजना है। Signal to quantization noise कम से कम 40 dB हो तो encoding levels कितने होंगे?",
+  "options_hi": [
+   "32",
+   "64",
+   "81",
+   "128"
+  ],
+  "solution_hi": "SNRq ≈ 1.76 + 6.02n ≥ 40 dB के लिए n ≥ 7 bits अर्थात 128 levels चाहिए।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q78 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "Bandwidth efficient modulation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If bandwidth is of primary concern, which one of the following scheme is generally not considered?",
+  "options": [
+   "PSK",
+   "ASK",
+   "DPSK",
+   "FSK"
+  ],
+  "answer": 3,
+  "solution": "FSK occupies more bandwidth and is generally not chosen when bandwidth is the primary concern.",
+  "question_hi": "यदि bandwidth मुख्य चिंता हो तो निम्न में से कौन-सी scheme सामान्यतः नहीं चुनी जाती?",
+  "options_hi": [
+   "PSK",
+   "ASK",
+   "DPSK",
+   "FSK"
+  ],
+  "solution_hi": "FSK अधिक bandwidth लेता है, इसलिए bandwidth मुख्य चिंता होने पर सामान्यतः नहीं चुना जाता।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q79 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "Quantization definition",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The process of assigning to each one of the sample values of the message signal, a discrete value from a prescribed set of a finite number of such discrete values is called",
+  "options": [
+   "Filtering",
+   "Noise removal",
+   "Decoding",
+   "Quantization"
+  ],
+  "answer": 3,
+  "solution": "Assigning discrete values to sample values is quantization.",
+  "question_hi": "Message signal के प्रत्येक sample value को finite discrete values के set से एक मान देने की प्रक्रिया क्या कहलाती है?",
+  "options_hi": [
+   "Filtering",
+   "Noise removal",
+   "Decoding",
+   "Quantization"
+  ],
+  "solution_hi": "Sample values को discrete मान देना quantization कहलाता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q82 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "Step response definition",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Step response of the system is defined as 1. The output due to a unit step input signal 2. The running sum of the impulse response 3. The running integral of the impulse response for a continuous-time system",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 1,
+  "solution": "For continuous-time systems step response is the output to a unit step and the running integral of impulse response.",
+  "question_hi": "System का step response कैसे परिभाषित होता है? 1. Unit step input पर output 2. Impulse response का running sum 3. Continuous-time system में impulse response का running integral",
+  "options_hi": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "solution_hi": "Continuous-time systems में step response unit step पर output और impulse response का running integral होता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q83 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Control Systems",
+  "topic": "Signal flow graph construction",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The signal flow graph of a system is constructed from its",
+  "options": [
+   "Differential equations",
+   "Algebraic equations",
+   "Algebraic equations through the cause-and-effect relations",
+   "Differential equations through the cause-and-effect relations"
+  ],
+  "answer": 2,
+  "solution": "Signal flow graphs are built from algebraic equations arranged in cause-and-effect form.",
+  "question_hi": "System का signal flow graph किससे बनाया जाता है?",
+  "options_hi": [
+   "Differential equations",
+   "Algebraic equations",
+   "Algebraic equations through the cause-and-effect relations",
+   "Differential equations through the cause-and-effect relations"
+  ],
+  "solution_hi": "Signal flow graph cause-and-effect रूप में रखे algebraic equations से बनाया जाता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q84 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Control Systems",
+  "topic": "Characteristic roots and stability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If all the roots of the characteristic equation have negative real parts, the system is",
+  "options": [
+   "Stable",
+   "Unstable",
+   "Marginally stable",
+   "Conditionally stable"
+  ],
+  "answer": 0,
+  "solution": "All poles in the left-half plane means the system is stable.",
+  "question_hi": "यदि characteristic equation के सभी roots के real parts ऋणात्मक हों तो system कैसा है?",
+  "options_hi": [
+   "Stable",
+   "Unstable",
+   "Marginally stable",
+   "Conditionally stable"
+  ],
+  "solution_hi": "सभी poles left-half plane में होने का अर्थ है system stable है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q86 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "Time-invariant system",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following statements are correct? 1. A continuous-time system is said to be time-invariant if the parameters of the system do not change with time. 2. The characteristics of a time-invariant system are fixed over time. 3. If the input to the time-invariant system is delayed by t0 seconds, the characteristics of the output response are also delayed by t0 seconds.",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 3,
+  "solution": "All three statements describe time invariance correctly.",
+  "question_hi": "कौन-से कथन सही हैं? 1. Parameters समय के साथ न बदलें तो system time-invariant है। 2. Time-invariant system की characteristics समय पर स्थिर रहती हैं। 3. Input t0 seconds delay हो तो output भी t0 seconds delay होता है।",
+  "options_hi": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "solution_hi": "तीनों कथन time invariance का सही वर्णन करते हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q87 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Control Systems",
+  "topic": "Unstable system condition",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If any root of the characteristic equation has a positive real part or if there is a repeated root on the jω-axis, then the system is",
+  "options": [
+   "Limitedly stable",
+   "Conditionally stable",
+   "Stable",
+   "Unstable"
+  ],
+  "answer": 3,
+  "solution": "A right-half-plane root or repeated jω-axis root makes the system unstable.",
+  "question_hi": "यदि characteristic equation का कोई root positive real part रखे या jω-axis पर repeated root हो तो system कैसा है?",
+  "options_hi": [
+   "Limitedly stable",
+   "Conditionally stable",
+   "Stable",
+   "Unstable"
+  ],
+  "solution_hi": "Right-half-plane root या repeated jω-axis root system को unstable बनाता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q88 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Control Systems",
+  "topic": "Root locus departure angle",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The angle of departure from a real open-loop pole and the angle of arrival at a real open-loop zero is always equal to",
+  "options": [
+   "0° only",
+   "90° only",
+   "180° only",
+   "0° or 180°"
+  ],
+  "answer": 3,
+  "solution": "From a real pole or to a real zero the locus leaves/arrives along the real axis: 0° or 180°.",
+  "question_hi": "Real open-loop pole से departure angle और real open-loop zero पर arrival angle हमेशा कितना होता है?",
+  "options_hi": [
+   "0° only",
+   "90° only",
+   "180° only",
+   "0° or 180°"
+  ],
+  "solution_hi": "Real pole से या real zero पर locus real axis के साथ 0° या 180° पर जाता/आता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q89 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Control Systems",
+  "topic": "Feedback system aspects",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The important aspects in the study of feedback systems are to control 1. Sensitivity 2. Effect of an internal disturbance 3. Distortion in a nonlinear system",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 3,
+  "solution": "Feedback controls sensitivity, disturbance effects and nonlinear distortion.",
+  "question_hi": "Feedback systems के अध्ययन में किन्हें control करना महत्वपूर्ण है? 1. Sensitivity 2. Internal disturbance का प्रभाव 3. Nonlinear system में distortion",
+  "options_hi": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "solution_hi": "Feedback sensitivity, disturbance प्रभाव और nonlinear distortion तीनों को control करता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q91 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Control Systems",
+  "topic": "Lag compensator",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The compensator required to improve the steady state response of a system is",
+  "options": [
+   "Lag",
+   "Lead",
+   "Lag-lead",
+   "Zero"
+  ],
+  "answer": 0,
+  "solution": "A lag compensator improves steady-state response.",
+  "question_hi": "System की steady state response सुधारने के लिए कौन-सा compensator चाहिए?",
+  "options_hi": [
+   "Lag",
+   "Lead",
+   "Lag-lead",
+   "Zero"
+  ],
+  "solution_hi": "Lag compensator steady-state response सुधारता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q92 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Control Systems",
+  "topic": "Integral controller name",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following types of controller is sometimes called automatic reset?",
+  "options": [
+   "Proportional",
+   "Integral",
+   "Derivative",
+   "PID"
+  ],
+  "answer": 1,
+  "solution": "Integral control is called automatic reset.",
+  "question_hi": "किस controller को कभी-कभी automatic reset कहते हैं?",
+  "options_hi": [
+   "Proportional",
+   "Integral",
+   "Derivative",
+   "PID"
+  ],
+  "solution_hi": "Integral control को automatic reset कहते हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q94 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Computer Organization",
+  "topic": "Processor core components",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A core of processor chip consists of 1. ALU 2. Instruction logic 3. Load/store logic 4. L3 cache 5. L1 data cache",
+  "options": [
+   "1, 2, 3 and 4 only",
+   "1, 2, 3 and 5 only",
+   "2, 3, 4 and 5 only",
+   "1, 4 and 5 only"
+  ],
+  "answer": 1,
+  "solution": "A core contains ALU, instruction logic, load/store logic and L1 data cache; L3 is shared outside the core.",
+  "question_hi": "Processor chip के core में क्या होता है? 1. ALU 2. Instruction logic 3. Load/store logic 4. L3 cache 5. L1 data cache",
+  "options_hi": [
+   "1, 2, 3 and 4 only",
+   "1, 2, 3 and 5 only",
+   "2, 3, 4 and 5 only",
+   "1, 4 and 5 only"
+  ],
+  "solution_hi": "Core में ALU, instruction logic, load/store logic और L1 data cache होते हैं; L3 core के बाहर shared होता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q95 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Computer Organization",
+  "topic": "Internal interrupt causes",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following will cause an internal interrupt to the CPU? 1. Stack overflow 2. Attempt to divide by zero 3. I/O device finished transfer of data 4. Power failure",
+  "options": [
+   "1 and 2 only",
+   "2 and 3 only",
+   "3 and 4 only",
+   "1 and 4 only"
+  ],
+  "answer": 0,
+  "solution": "Stack overflow and divide-by-zero are internal (exception) interrupts.",
+  "question_hi": "निम्न में से कौन CPU में internal interrupt उत्पन्न करेगा? 1. Stack overflow 2. शून्य से भाग का प्रयास 3. I/O device का data transfer पूर्ण होना 4. Power failure",
+  "options_hi": [
+   "1 and 2 only",
+   "2 and 3 only",
+   "3 and 4 only",
+   "1 and 4 only"
+  ],
+  "solution_hi": "Stack overflow और divide-by-zero internal (exception) interrupts हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q96 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-2-2020.html; answer independently verified, official key not available online",
+  "subject": "Computer Organization",
+  "topic": "END pseudo instruction",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In an assembly language program END is a/an",
+  "options": [
+   "Machine instruction",
+   "Pseudo instruction",
+   "Micro instruction",
+   "Interrupt"
+  ],
+  "answer": 1,
+  "solution": "END is an assembler directive, i.e. a pseudo instruction.",
+  "question_hi": "Assembly language program में END क्या है?",
+  "options_hi": [
+   "Machine instruction",
+   "Pseudo instruction",
+   "Micro instruction",
+   "Interrupt"
+  ],
+  "solution_hi": "END assembler directive अर्थात pseudo instruction है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II Q97 — https://www.examrace.com/IES/Prelims/Past-Papers/Electronics-and-Telecommunication-Engineering/IES-Prelims-Electronics-and-Telecommunication-Engineering-Part-3-2020.html ; answer cross-checked against Testbook solved question, official key not available online",
+  "subject": "Computer Organization",
+  "topic": "Booth algorithm",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Booth algorithm is associated with",
+  "options": [
+   "Binary division",
+   "Binary integer multiplication",
+   "Sorting binary integers",
+   "Searching of binary data"
+  ],
+  "answer": 1,
+  "solution": "Booth's algorithm multiplies signed binary integers in two's complement form.",
+  "question_hi": "Booth algorithm किससे संबंधित है?",
+  "options_hi": [
+   "Binary division",
+   "Binary integer multiplication",
+   "Sorting binary integers",
+   "Searching of binary data"
+  ],
+  "solution_hi": "Booth's algorithm two's complement रूप में signed binary integers का गुणन करता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II — https://www.adda247.com/engineering-jobs/upsc-ese-previous-year-papers/ ; question number not shown on Testbook page; answer cross-checked against Testbook solved question, official key not available online",
+  "subject": "Computer Organization",
+  "topic": "NIC MAC address",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Network Interface Card (NIC) has a unique six-byte permanent address as",
+  "options": [
+   "IP address",
+   "MAC address",
+   "DNS address",
+   "Local address"
+  ],
+  "answer": 1,
+  "solution": "The six-byte (48-bit) permanent hardware address of a NIC is its MAC address.",
+  "question_hi": "Network Interface Card (NIC) का unique six-byte permanent address क्या है?",
+  "options_hi": [
+   "IP address",
+   "MAC address",
+   "DNS address",
+   "Local address"
+  ],
+  "solution_hi": "NIC का six-byte (48-bit) permanent hardware address उसका MAC address है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II — https://www.adda247.com/engineering-jobs/upsc-ese-previous-year-papers/ ; question number not shown on Testbook page; answer cross-checked against Testbook solved question, official key not available online",
+  "subject": "Communications",
+  "topic": "Earth station chip code",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Each earth station's transmission is encoded with a unique binary word called",
+  "options": [
+   "Station code",
+   "Chip code",
+   "Access code",
+   "Gold code"
+  ],
+  "answer": 1,
+  "solution": "Each earth station's transmission is encoded with a unique binary word called chip code.",
+  "question_hi": "प्रत्येक earth station का transmission एक unique binary word से encode होता है, जिसे क्या कहते हैं?",
+  "options_hi": [
+   "Station code",
+   "Chip code",
+   "Access code",
+   "Gold code"
+  ],
+  "solution_hi": "प्रत्येक earth station का transmission unique binary word अर्थात chip code से encode होता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "UPSC ESE (Preliminary) 2020 Electronics & Telecommunication Paper-II — https://www.adda247.com/engineering-jobs/upsc-ese-previous-year-papers/ ; question number not shown on Testbook page; answer cross-checked against Testbook solved question, official key not available online",
+  "subject": "Computer Organization",
+  "topic": "Superscalar processor",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Superscalar processor consists of",
+  "options": [
+   "Single pipeline for instruction execution",
+   "Multiple-instruction pipelines for instruction execution",
+   "No pipelines for instruction execution",
+   "Multiple combinations of hardware for execution"
+  ],
+  "answer": 1,
+  "solution": "A superscalar processor uses multiple instruction pipelines to execute instructions in parallel.",
+  "question_hi": "Superscalar processor में क्या होता है?",
+  "options_hi": [
+   "Single pipeline for instruction execution",
+   "Multiple-instruction pipelines for instruction execution",
+   "No pipelines for instruction execution",
+   "Multiple combinations of hardware for execution"
+  ],
+  "solution_hi": "Superscalar processor instructions को parallel चलाने के लिए multiple instruction pipelines उपयोग करता है।"
+ }
+]

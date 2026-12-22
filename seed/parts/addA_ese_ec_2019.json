@@ -1,0 +1,2030 @@
+[
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q1 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "BJT collector and emitter current",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A common-emitter current gain β = 150 and base current I_B = 15 µA. If the transistor is biased in the forward active mode, the collector and emitter currents will be",
+  "options": [
+   "2.25 mA and 2.27 mA",
+   "3.25 mA and 2.27 mA",
+   "2.25 mA and 1.37 mA",
+   "3.25 mA and 1.37 mA"
+  ],
+  "answer": 0,
+  "solution": "I_C = βI_B = 150×15 µA = 2.25 mA and I_E = I_C + I_B ≈ 2.27 mA.",
+  "question_hi": "Common-emitter current gain β = 150 और base current I_B = 15 µA है। Transistor forward active mode में हो तो collector और emitter currents होंगे",
+  "options_hi": [
+   "2.25 mA and 2.27 mA",
+   "3.25 mA and 2.27 mA",
+   "2.25 mA and 1.37 mA",
+   "3.25 mA and 1.37 mA"
+  ],
+  "solution_hi": "I_C = βI_B = 150×15 µA = 2.25 mA और I_E = I_C + I_B ≈ 2.27 mA।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q2 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Bridge rectifier with capacitor filter",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The input to a bridge rectifier is 230 V (r.m.s.), 50 Hz. The d.c. output voltage and the ripple factor with R_L of 100 Ω and capacitor filter of 1000 µF are",
+  "options": [
+   "207 V and 0.028",
+   "325 V and 0.028",
+   "207 V and 0.020",
+   "325 V and 0.020"
+  ],
+  "answer": 0,
+  "solution": "V_dc ≈ 0.9×230 = 207 V. Ripple (peak-to-peak) ≈ I_dc/(2fC) = 2.07/(100×1000×10⁻⁶) ≈ 20.7 V, giving ripple factor ≈ 20.7/(2√3×207) ≈ 0.028.",
+  "question_hi": "Bridge rectifier का input 230 V (r.m.s.), 50 Hz है। R_L = 100 Ω और capacitor filter 1000 µF के साथ d.c. output voltage और ripple factor हैं",
+  "options_hi": [
+   "207 V and 0.028",
+   "325 V and 0.028",
+   "207 V and 0.020",
+   "325 V and 0.020"
+  ],
+  "solution_hi": "V_dc ≈ 0.9×230 = 207 V। Ripple (peak-to-peak) ≈ I_dc/(2fC) = 2.07/(100×1000×10⁻⁶) ≈ 20.7 V, अतः ripple factor ≈ 20.7/(2√3×207) ≈ 0.028।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q4 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "D-MOSFET drain current",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the drain current for a D-MOSFET having I_DSS of 10 mA, V_GS(off) of −4 V and V_GS of +2 V?",
+  "options": [
+   "22.5 mA",
+   "17.5 mA",
+   "12.5 mA",
+   "2.5 mA"
+  ],
+  "answer": 0,
+  "solution": "I_D = I_DSS(1 − V_GS/V_GS(off))² = 10(1 − 2/(−4))² = 10×(1.5)² = 22.5 mA.",
+  "question_hi": "D-MOSFET के लिए I_DSS = 10 mA, V_GS(off) = −4 V और V_GS = +2 V हो तो drain current कितना है?",
+  "options_hi": [
+   "22.5 mA",
+   "17.5 mA",
+   "12.5 mA",
+   "2.5 mA"
+  ],
+  "solution_hi": "I_D = I_DSS(1 − V_GS/V_GS(off))² = 10(1 − 2/(−4))² = 10×(1.5)² = 22.5 mA।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q9 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Ideal op-amp",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The ideal op-amp has",
+  "options": [
+   "infinite voltage gain and zero input impedance",
+   "infinite voltage gain and infinite bandwidth",
+   "zero voltage gain and infinite CMRR",
+   "zero output impedance and zero CMRR"
+  ],
+  "answer": 1,
+  "solution": "An ideal op-amp has infinite gain, infinite bandwidth, infinite input impedance, zero output impedance and infinite CMRR; of the choices only (b) states correct ideal properties.",
+  "question_hi": "Ideal op-amp में होता है",
+  "options_hi": [
+   "infinite voltage gain and zero input impedance",
+   "infinite voltage gain and infinite bandwidth",
+   "zero voltage gain and infinite CMRR",
+   "zero output impedance and zero CMRR"
+  ],
+  "solution_hi": "Ideal op-amp में infinite gain, infinite bandwidth, infinite input impedance, zero output impedance और infinite CMRR होता है; विकल्पों में केवल (b) सही ideal गुण बताता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q10 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Voltage regulation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A d.c. voltage supply provides 60 V when the output is unloaded. When connected to a load, the output drops to 56 V. The value of the voltage regulation is",
+  "options": [
+   "3.7%",
+   "5.7%",
+   "7.1%",
+   "9.1%"
+  ],
+  "answer": 2,
+  "solution": "Voltage regulation = (V_no-load − V_full-load)/V_full-load × 100 = (60−56)/56 × 100 ≈ 7.1%.",
+  "question_hi": "एक d.c. voltage supply बिना load के 60 V देती है। Load जोड़ने पर output 56 V रह जाता है। Voltage regulation का मान है",
+  "options_hi": [
+   "3.7%",
+   "5.7%",
+   "7.1%",
+   "9.1%"
+  ],
+  "solution_hi": "Voltage regulation = (V_no-load − V_full-load)/V_full-load × 100 = (60−56)/56 × 100 ≈ 7.1%।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q12 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electromagnetics",
+  "topic": "Light intensity from a lamp",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The light intensity 3 m from a lamp that emits 25 W of light energy will be",
+  "options": [
+   "243 mW/m²",
+   "232 mW/m²",
+   "221 mW/m²",
+   "210 mW/m²"
+  ],
+  "answer": 2,
+  "solution": "Intensity = P/(4πr²) = 25/(4π×9) ≈ 0.221 W/m² = 221 mW/m².",
+  "question_hi": "25 W light energy उत्सर्जित करने वाले lamp से 3 m दूर light intensity होगी",
+  "options_hi": [
+   "243 mW/m²",
+   "232 mW/m²",
+   "221 mW/m²",
+   "210 mW/m²"
+  ],
+  "solution_hi": "Intensity = P/(4πr²) = 25/(4π×9) ≈ 0.221 W/m² = 221 mW/m²।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q13 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electric Circuits",
+  "topic": "Parallel resistances and power",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Two resistances, one of 30 Ω and another of unknown value, are connected in parallel. The total power dissipated in the circuit is 450 W when the applied voltage is 90 V. The unknown resistance is",
+  "options": [
+   "45 Ω",
+   "35 Ω",
+   "30 Ω",
+   "20 Ω"
+  ],
+  "answer": 0,
+  "solution": "Equivalent resistance = V²/P = 8100/450 = 18 Ω. With 30 Ω in parallel, 1/R = 1/18 − 1/30 = 1/45, so R = 45 Ω.",
+  "question_hi": "दो resistances, एक 30 Ω और दूसरा अज्ञात, parallel में जुड़े हैं। Applied voltage 90 V पर कुल power dissipation 450 W है। अज्ञात resistance है",
+  "options_hi": [
+   "45 Ω",
+   "35 Ω",
+   "30 Ω",
+   "20 Ω"
+  ],
+  "solution_hi": "Equivalent resistance = V²/P = 8100/450 = 18 Ω। 30 Ω के parallel में 1/R = 1/18 − 1/30 = 1/45, अतः R = 45 Ω।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q14 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electrical Engineering",
+  "topic": "Electric kettle heating",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An electric kettle contains 1.5 kg of water at 15 °C. It takes 15 minutes to raise the temperature of water to 95 °C. If the heat loss due to radiations and heating the kettle is 15 kilocalories and the supply voltage is 100 V, the current taken will be",
+  "options": [
+   "8.0 A",
+   "7.1 A",
+   "6.3 A",
+   "5.4 A"
+  ],
+  "answer": 2,
+  "solution": "Heat needed = 1.5×80 + 15 = 135 kcal ≈ 564 kJ. Power = 564000/900 ≈ 627 W, so current = 627/100 ≈ 6.3 A.",
+  "question_hi": "Electric kettle में 15 °C पर 1.5 kg पानी है। पानी का तापमान 95 °C तक बढ़ाने में 15 minutes लगते हैं। Radiation और kettle गर्म होने से heat loss 15 kilocalories और supply voltage 100 V हो तो current होगा",
+  "options_hi": [
+   "8.0 A",
+   "7.1 A",
+   "6.3 A",
+   "5.4 A"
+  ],
+  "solution_hi": "आवश्यक ऊष्मा = 1.5×80 + 15 = 135 kcal ≈ 564 kJ। Power = 564000/900 ≈ 627 W, अतः current = 627/100 ≈ 6.3 A।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q16 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electromagnetics",
+  "topic": "Motional EMF in car axle",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A car is travelling at 72 km/h. If the length of an axle is 2 m and the vertical component of the earth's magnetic field is 40 µWb/m², the e.m.f. generated in the axle of the car is",
+  "options": [
+   "2.6 mV",
+   "2.2 mV",
+   "1.6 mV",
+   "1.2 mV"
+  ],
+  "answer": 2,
+  "solution": "e = Bvl = 40×10⁻⁶ × 20 m/s × 2 m = 1.6×10⁻³ V = 1.6 mV.",
+  "question_hi": "Car 72 km/h से चल रही है। Axle की लंबाई 2 m और पृथ्वी के magnetic field का vertical component 40 µWb/m² हो तो axle में उत्पन्न e.m.f. है",
+  "options_hi": [
+   "2.6 mV",
+   "2.2 mV",
+   "1.6 mV",
+   "1.2 mV"
+  ],
+  "solution_hi": "e = Bvl = 40×10⁻⁶ × 20 m/s × 2 m = 1.6×10⁻³ V = 1.6 mV।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q18 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electric Circuits",
+  "topic": "Parallel RL-C power",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "An inductor of 0.5 H inductance and 90 Ω resistance is connected in parallel with a 20 µF capacitor. A voltage of 230 V at 50 Hz is maintained across the circuit. The total power taken from the source is nearly",
+  "options": [
+   "588 W",
+   "145 W",
+   "135 W",
+   "125 W"
+  ],
+  "answer": 1,
+  "solution": "X_L = 2π×50×0.5 ≈ 157 Ω. Power is dissipated only in the 90 Ω resistor: P = V²R/(R²+X_L²) = 230²×90/(90²+157²) ≈ 145 W.",
+  "question_hi": "0.5 H inductance और 90 Ω resistance वाला inductor 20 µF capacitor के parallel में जुड़ा है। Circuit पर 230 V, 50 Hz voltage है। Source से ली गई कुल power लगभग है",
+  "options_hi": [
+   "588 W",
+   "145 W",
+   "135 W",
+   "125 W"
+  ],
+  "solution_hi": "X_L = 2π×50×0.5 ≈ 157 Ω। Power केवल 90 Ω resistor में खर्च होती है: P = V²R/(R²+X_L²) = 230²×90/(90²+157²) ≈ 145 W।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q19 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electrical Engineering",
+  "topic": "Shunt motor speed control",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A 240 V shunt motor with armature resistance 0.1 Ω runs at 850 r.p.m. for an armature current of 70 A. If its speed is to be reduced to 650 r.p.m., the resistance to be placed in series for an armature current of 50 A is nearly",
+  "options": [
+   "0.82 Ω",
+   "1.14 Ω",
+   "1.24 Ω",
+   "1.34 Ω"
+  ],
+  "answer": 1,
+  "solution": "E_b1 = 240 − 70×0.1 = 233 V. At 650 r.p.m. E_b2 = 233×650/850 ≈ 178 V. So 240 − 50(0.1+R) = 178, giving R ≈ 1.14 Ω.",
+  "question_hi": "240 V shunt motor, armature resistance 0.1 Ω, armature current 70 A पर 850 r.p.m. चलती है। Speed 650 r.p.m. करने के लिए, armature current 50 A पर, series में लगाने वाला resistance लगभग है",
+  "options_hi": [
+   "0.82 Ω",
+   "1.14 Ω",
+   "1.24 Ω",
+   "1.34 Ω"
+  ],
+  "solution_hi": "E_b1 = 240 − 70×0.1 = 233 V। 650 r.p.m. पर E_b2 = 233×650/850 ≈ 178 V। अतः 240 − 50(0.1+R) = 178, जिससे R ≈ 1.14 Ω।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q20 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electrical Engineering",
+  "topic": "Shunt motor flux reduction",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A 200 V d.c. shunt motor with armature resistance 0.2 Ω and carrying a current of 50 A is running at 960 r.p.m. If the flux is reduced by 10% at constant torque and with negligible iron and friction losses, the speed will be nearly",
+  "options": [
+   "1280 r.p.m.",
+   "1170 r.p.m.",
+   "1100 r.p.m.",
+   "1060 r.p.m"
+  ],
+  "answer": 3,
+  "solution": "Constant torque with flux 0.9 of before needs I_a = 50/0.9 ≈ 55.6 A. E_b changes from 190 V to 200 − 55.6×0.2 ≈ 188.9 V, so speed = 960×(188.9/190)/0.9 ≈ 1060 r.p.m.",
+  "question_hi": "200 V d.c. shunt motor, armature resistance 0.2 Ω, current 50 A, 960 r.p.m. चल रही है। Constant torque पर flux 10% घटाया जाए (iron/friction losses नगण्य) तो speed लगभग होगी",
+  "options_hi": [
+   "1280 r.p.m.",
+   "1170 r.p.m.",
+   "1100 r.p.m.",
+   "1060 r.p.m"
+  ],
+  "solution_hi": "Flux पहले का 0.9 होने पर constant torque के लिए I_a = 50/0.9 ≈ 55.6 A चाहिए। E_b 190 V से 200 − 55.6×0.2 ≈ 188.9 V हो जाता है, अतः speed = 960×(188.9/190)/0.9 ≈ 1060 r.p.m.।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q21 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electrical Engineering",
+  "topic": "DC shunt motor properties",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following statements are correct for a d.c. shunt motor? 1. Speed of a shunt motor is sufficiently constant. 2. For the same current input, its starting torque is not as high as that of a series motor. 3. The motor can be directly coupled to a load such as a fan whose torque increases with speed.",
+  "options": [
+   "2 and 3 only",
+   "1 and 3 only",
+   "1 and 2 only",
+   "1, 2 and 3"
+  ],
+  "answer": 3,
+  "solution": "All three are standard shunt-motor properties: nearly constant speed, lower starting torque than a series motor, and suitability for fan-type loads.",
+  "question_hi": "D.C. shunt motor के लिए कौन-से कथन सही हैं? 1. Shunt motor की speed पर्याप्त स्थिर रहती है। 2. समान current input पर इसका starting torque series motor जितना अधिक नहीं होता। 3. Motor को fan जैसे load से सीधे जोड़ा जा सकता है, जिसका torque speed के साथ बढ़ता है।",
+  "options_hi": [
+   "2 and 3 only",
+   "1 and 3 only",
+   "1 and 2 only",
+   "1, 2 and 3"
+  ],
+  "solution_hi": "तीनों shunt-motor के मानक गुण हैं: लगभग स्थिर speed, series motor से कम starting torque, और fan-type loads के लिए उपयुक्तता।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q25 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Materials Science",
+  "topic": "Triclinic crystal system",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which crystal system requires six lattice parameters to fully specify its unit cell?",
+  "options": [
+   "Triclinic",
+   "Monoclinic",
+   "Cubic",
+   "Hexagonal"
+  ],
+  "answer": 0,
+  "solution": "Triclinic has a ≠ b ≠ c and α ≠ β ≠ γ ≠ 90°, so all six lattice parameters are needed.",
+  "question_hi": "किस crystal system के unit cell को पूरी तरह बताने के लिए छह lattice parameters चाहिए?",
+  "options_hi": [
+   "Triclinic",
+   "Monoclinic",
+   "Cubic",
+   "Hexagonal"
+  ],
+  "solution_hi": "Triclinic में a ≠ b ≠ c और α ≠ β ≠ γ ≠ 90° होता है, अतः सभी छह lattice parameters चाहिए।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q26 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Materials Science",
+  "topic": "Radius ratio and coordination number",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The minimum cation-to-anion radius ratio for the coordination number 3 is",
+  "options": [
+   "0.175",
+   "0.155",
+   "0.135",
+   "0.115"
+  ],
+  "answer": 1,
+  "solution": "For triangular coordination (CN = 3) the limiting radius ratio is 0.155.",
+  "question_hi": "Coordination number 3 के लिए cation-to-anion radius ratio का न्यूनतम मान है",
+  "options_hi": [
+   "0.175",
+   "0.155",
+   "0.135",
+   "0.115"
+  ],
+  "solution_hi": "Triangular coordination (CN = 3) के लिए limiting radius ratio 0.155 है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q28 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Materials Science",
+  "topic": "Equilibrium vacancies in copper",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "For copper: energy for vacancy formation is 0.9 eV/atom, atomic weight 63.5 g/mol, density 8.4 g/cm³ at 1000 °C. The equilibrium number of vacancies per cubic metre at 1000 °C will be",
+  "options": [
+   "3.2×10²⁰",
+   "3.2×10²⁵",
+   "2.2×10²⁰",
+   "2.2×10²⁵"
+  ],
+  "answer": 3,
+  "solution": "Sites per m³ = (8.4×10⁶/63.5)×6.022×10²³ ≈ 7.97×10²⁸. Vacancy fraction = exp(−0.9/(8.617×10⁻⁵×1273)) ≈ 2.7×10⁻⁴, giving ≈ 2.2×10²⁵ vacancies/m³.",
+  "question_hi": "Copper के लिए: vacancy formation energy 0.9 eV/atom, atomic weight 63.5 g/mol, 1000 °C पर density 8.4 g/cm³ है। 1000 °C पर प्रति cubic metre equilibrium vacancies की संख्या होगी",
+  "options_hi": [
+   "3.2×10²⁰",
+   "3.2×10²⁵",
+   "2.2×10²⁰",
+   "2.2×10²⁵"
+  ],
+  "solution_hi": "प्रति m³ sites = (8.4×10⁶/63.5)×6.022×10²³ ≈ 7.97×10²⁸। Vacancy fraction = exp(−0.9/(8.617×10⁻⁵×1273)) ≈ 2.7×10⁻⁴, अतः ≈ 2.2×10²⁵ vacancies/m³।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q30 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Materials Science",
+  "topic": "Energy gap of insulators",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The magnitude of the energy gap for an insulator is",
+  "options": [
+   "less than 1 eV",
+   "between 2 eV to 3 eV",
+   "more than 3 eV",
+   "between 1 eV to 2 eV"
+  ],
+  "answer": 2,
+  "solution": "Insulators have a wide band gap, typically more than about 3 eV.",
+  "question_hi": "Insulator के energy gap का परिमाण होता है",
+  "options_hi": [
+   "less than 1 eV",
+   "between 2 eV to 3 eV",
+   "more than 3 eV",
+   "between 1 eV to 2 eV"
+  ],
+  "solution_hi": "Insulators का band gap चौड़ा होता है, सामान्यतः लगभग 3 eV से अधिक।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q32 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electrical Engineering",
+  "topic": "Hysteresis loss calculation",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A transformer core is wound with a coil carrying alternating current at 50 Hz. The hysteresis loop has an area of 60000 units when the axes are drawn in units of 10⁻⁴ Wb/m² and 10² A/m. If the magnetization is uniform throughout the core volume of 0.01 m³, the hysteresis loss will be",
+  "options": [
+   "200 W",
+   "230 W",
+   "270 W",
+   "300 W"
+  ],
+  "answer": 3,
+  "solution": "Energy per cycle per m³ = loop area = 60000×10⁻⁴×10² = 600 J/m³. For 0.01 m³ at 50 Hz: loss = 600×0.01×50 = 300 W.",
+  "question_hi": "Transformer core पर 50 Hz alternating current वाली coil लिपटी है। Hysteresis loop का क्षेत्रफल 60000 units है, जब axes 10⁻⁴ Wb/m² और 10² A/m units में हैं। Core volume 0.01 m³ में magnetization uniform हो तो hysteresis loss होगा",
+  "options_hi": [
+   "200 W",
+   "230 W",
+   "270 W",
+   "300 W"
+  ],
+  "solution_hi": "प्रति cycle प्रति m³ ऊर्जा = loop क्षेत्रफल = 60000×10⁻⁴×10² = 600 J/m³। 0.01 m³ और 50 Hz पर loss = 600×0.01×50 = 300 W।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q33 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Materials Science",
+  "topic": "Gas-phase condensation of nanoparticles",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The process of evaporating a metal in an inert atmosphere and allowing it to condense on the surface of a cold finger kept at liquid nitrogen temperature (77 K) is known as",
+  "options": [
+   "d.c. arc method",
+   "gas-phase condensation",
+   "sonohydrolysis",
+   "flame pyrolysis"
+  ],
+  "answer": 1,
+  "solution": "Evaporation in inert gas followed by condensation on a cold surface is gas-phase condensation, a nanoparticle synthesis route.",
+  "question_hi": "Inert atmosphere में धातु को वाष्पित करके liquid nitrogen तापमान (77 K) पर रखी cold finger की सतह पर संघनित होने देने की प्रक्रिया कहलाती है",
+  "options_hi": [
+   "d.c. arc method",
+   "gas-phase condensation",
+   "sonohydrolysis",
+   "flame pyrolysis"
+  ],
+  "solution_hi": "Inert gas में वाष्पीकरण के बाद ठंडी सतह पर संघनन gas-phase condensation है, जो nanoparticle synthesis की विधि है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q35 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Materials Science",
+  "topic": "Nanopowder synthesis processes",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following processes: sol-gel process, electrodeposition, plasma-enhanced vapour decomposition, gas-phase condensation, sputtering technique. The above processes are related to",
+  "options": [
+   "analysis of nano-powders",
+   "sintering of nano-powders",
+   "synthesis of nano-powders",
+   "microwave sintering of nano-powders"
+  ],
+  "answer": 2,
+  "solution": "All the listed routes are methods of synthesizing nano-powders.",
+  "question_hi": "निम्न प्रक्रियाओं पर विचार कीजिए: sol-gel process, electrodeposition, plasma-enhanced vapour decomposition, gas-phase condensation, sputtering technique। ये प्रक्रियाएँ किससे संबंधित हैं?",
+  "options_hi": [
+   "analysis of nano-powders",
+   "sintering of nano-powders",
+   "synthesis of nano-powders",
+   "microwave sintering of nano-powders"
+  ],
+  "solution_hi": "सूचीबद्ध सभी विधियाँ nano-powders के synthesis की हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q38 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Measurements",
+  "topic": "Wheatstone bridge sensitivity",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A Wheatstone bridge requires a change of 7 Ω in the unknown resistance arm to produce a change in deflection of 3 mm of the galvanometer. The sensitivity and the deflection factor will be nearly",
+  "options": [
+   "0.23 mm/Ω and 2.3 Ω/mm",
+   "0.43 mm/Ω and 2.3 Ω/mm",
+   "0.23 mm/Ω and 1.3 Ω/mm",
+   "0.43 mm/Ω and 1.3 Ω/mm"
+  ],
+  "answer": 1,
+  "solution": "Sensitivity = deflection/change = 3/7 ≈ 0.43 mm/Ω; deflection factor is its reciprocal, 7/3 ≈ 2.3 Ω/mm.",
+  "question_hi": "Wheatstone bridge में unknown resistance arm में 7 Ω परिवर्तन से galvanometer deflection में 3 mm परिवर्तन होता है। Sensitivity और deflection factor लगभग होंगे",
+  "options_hi": [
+   "0.23 mm/Ω and 2.3 Ω/mm",
+   "0.43 mm/Ω and 2.3 Ω/mm",
+   "0.23 mm/Ω and 1.3 Ω/mm",
+   "0.43 mm/Ω and 1.3 Ω/mm"
+  ],
+  "solution_hi": "Sensitivity = deflection/परिवर्तन = 3/7 ≈ 0.43 mm/Ω; deflection factor इसका व्युत्क्रम, 7/3 ≈ 2.3 Ω/mm है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q39 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Measurements",
+  "topic": "Bridge detection limit",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The galvanometer used in a Wheatstone bridge as a detector can detect a current as low as 0.1 nA and its resistance is negligible compared to the internal resistance of the bridge. Each arm of the bridge has a resistance of 1 kΩ. The input voltage applied to the bridge is 20 V. The smallest change in resistance that can be detected is",
+  "options": [
+   "10 µΩ",
+   "20 µΩ",
+   "30 µΩ",
+   "40 µΩ"
+  ],
+  "answer": 1,
+  "solution": "Bridge output for small ΔR is V·ΔR/(4R); with detector resistance negligible and bridge resistance 1 kΩ, I = V·ΔR/(4R·1000). Setting I = 0.1 nA gives ΔR = 4×1000×1000×10⁻¹⁰/20 = 20 µΩ.",
+  "question_hi": "Wheatstone bridge में detector galvanometer 0.1 nA तक की current पहचान सकता है और उसका resistance bridge के internal resistance की तुलना में नगण्य है। Bridge की प्रत्येक arm 1 kΩ है, input voltage 20 V है। पहचाना जा सकने वाला सबसे छोटा resistance परिवर्तन है",
+  "options_hi": [
+   "10 µΩ",
+   "20 µΩ",
+   "30 µΩ",
+   "40 µΩ"
+  ],
+  "solution_hi": "छोटे ΔR के लिए bridge output V·ΔR/(4R) होता है; detector resistance नगण्य और bridge resistance 1 kΩ होने पर I = V·ΔR/(4R·1000)। I = 0.1 nA रखने पर ΔR = 4×1000×1000×10⁻¹⁰/20 = 20 µΩ।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q41 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Measurements",
+  "topic": "Probable error in resistance",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A resistance is determined by the voltmeter-ammeter method. The voltmeter reads 100 V with a probable error of ±12 V and the ammeter reads 10 A with a probable error of ±2 A. The probable error in the computed value of resistance will be nearly",
+  "options": [
+   "0.5 Ω",
+   "1.3 Ω",
+   "2.3 Ω",
+   "3.6 Ω"
+  ],
+  "answer": 2,
+  "solution": "R = 100/10 = 10 Ω. Relative probable error = √[(12/100)² + (2/10)²] ≈ 0.233, so error ≈ 2.3 Ω.",
+  "question_hi": "Resistance voltmeter-ammeter विधि से ज्ञात किया जाता है। Voltmeter 100 V (±12 V probable error) और ammeter 10 A (±2 A probable error) पढ़ता है। Resistance के computed मान में probable error लगभग होगा",
+  "options_hi": [
+   "0.5 Ω",
+   "1.3 Ω",
+   "2.3 Ω",
+   "3.6 Ω"
+  ],
+  "solution_hi": "R = 100/10 = 10 Ω। Relative probable error = √[(12/100)² + (2/10)²] ≈ 0.233, अतः error ≈ 2.3 Ω।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q42 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Measurements",
+  "topic": "First-order temperature sensor",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A temperature-sensing device can be modeled as a first-order system with a time constant of 6 s. It is suddenly subjected to a step input of 25 °C to 150 °C. The indicated temperature 10 s after the process has started will be",
+  "options": [
+   "118.2 °C",
+   "126.4 °C",
+   "134.6 °C",
+   "142.8 °C"
+  ],
+  "answer": 1,
+  "solution": "T(t) = 150 − 125e^(−t/6); at t = 10 s, T = 150 − 125e^(−1.667) ≈ 150 − 23.6 = 126.4 °C.",
+  "question_hi": "Temperature-sensing device को 6 s time constant वाला first-order system माना जा सकता है। इस पर अचानक 25 °C से 150 °C का step input दिया जाता है। प्रक्रिया शुरू होने के 10 s बाद indicated temperature होगा",
+  "options_hi": [
+   "118.2 °C",
+   "126.4 °C",
+   "134.6 °C",
+   "142.8 °C"
+  ],
+  "solution_hi": "T(t) = 150 − 125e^(−t/6); t = 10 s पर T = 150 − 125e^(−1.667) ≈ 150 − 23.6 = 126.4 °C।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q43 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Measurements",
+  "topic": "Limiting errors in parallel currents",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a parallel circuit having two branches, the current in one branch is I₁ = 100 ± 2 A and in the other is I₂ = 200 ± 5 A. Considering errors in both I₁ and I₂ as limiting errors, the total current will be",
+  "options": [
+   "300 ± 5 A",
+   "300 ± 6 A",
+   "300 ± 7 A",
+   "300 ± 8 A"
+  ],
+  "answer": 2,
+  "solution": "Limiting errors add in the worst case: total = 300 ± (2+5) = 300 ± 7 A.",
+  "question_hi": "Parallel circuit की दो branches में current I₁ = 100 ± 2 A और I₂ = 200 ± 5 A है। दोनों errors को limiting errors मानने पर कुल current होगा",
+  "options_hi": [
+   "300 ± 5 A",
+   "300 ± 6 A",
+   "300 ± 7 A",
+   "300 ± 8 A"
+  ],
+  "solution_hi": "Limiting errors सबसे खराब स्थिति में जुड़ते हैं: कुल = 300 ± (2+5) = 300 ± 7 A।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q45 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Measurements",
+  "topic": "Piezoelectric crystal output",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A quartz piezoelectric crystal having a thickness of 2 mm and voltage sensitivity of 0.055 V·m/N is subjected to a pressure of 1.5 MN/m². The voltage output will be",
+  "options": [
+   "165 V",
+   "174 V",
+   "183 V",
+   "192 V"
+  ],
+  "answer": 0,
+  "solution": "V = g·t·p = 0.055 × 0.002 × 1.5×10⁶ = 165 V.",
+  "question_hi": "2 mm मोटाई और 0.055 V·m/N voltage sensitivity वाले quartz piezoelectric crystal पर 1.5 MN/m² pressure लगाया जाता है। Voltage output होगा",
+  "options_hi": [
+   "165 V",
+   "174 V",
+   "183 V",
+   "192 V"
+  ],
+  "solution_hi": "V = g·t·p = 0.055 × 0.002 × 1.5×10⁶ = 165 V।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q48 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Measurements",
+  "topic": "Self-capacitance of coil",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A capacitance of 250 pF produces resonance with a coil at a frequency of 10⁶ Hz, while at the second harmonic of this frequency resonance is produced by a capacitance of 50 pF. The self-capacitance of the coil will be nearly",
+  "options": [
+   "16.7 pF",
+   "20.5 pF",
+   "24.3 pF",
+   "28.1 pF"
+  ],
+  "answer": 0,
+  "solution": "With self-capacitance C_s, (250+C_s)f² = (50+C_s)(2f)², so 250 + C_s = 200 + 4C_s, giving C_s ≈ 16.7 pF.",
+  "question_hi": "250 pF capacitance एक coil के साथ 10⁶ Hz पर resonance करती है, जबकि इस frequency के second harmonic पर 50 pF से resonance होता है। Coil की self-capacitance लगभग होगी",
+  "options_hi": [
+   "16.7 pF",
+   "20.5 pF",
+   "24.3 pF",
+   "28.1 pF"
+  ],
+  "solution_hi": "Self-capacitance C_s के साथ (250+C_s)f² = (50+C_s)(2f)², अतः 250 + C_s = 200 + 4C_s, जिससे C_s ≈ 16.7 pF।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q50 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electric Circuits",
+  "topic": "ABCD parameters",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In ABCD parameters, A and C are called",
+  "options": [
+   "reverse current ratio and transfer admittance",
+   "reverse voltage ratio and transfer impedance",
+   "reverse current ratio and transfer impedance",
+   "reverse voltage ratio and transfer admittance"
+  ],
+  "answer": 3,
+  "solution": "A = V₁/V₂ with I₂ = 0 is the reverse voltage ratio and C = I₁/V₂ with I₂ = 0 is the transfer admittance.",
+  "question_hi": "ABCD parameters में A और C कहलाते हैं",
+  "options_hi": [
+   "reverse current ratio and transfer admittance",
+   "reverse voltage ratio and transfer impedance",
+   "reverse current ratio and transfer impedance",
+   "reverse voltage ratio and transfer admittance"
+  ],
+  "solution_hi": "A = V₁/V₂ (I₂ = 0 पर) reverse voltage ratio है और C = I₁/V₂ (I₂ = 0 पर) transfer admittance है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q52 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electric Circuits",
+  "topic": "Inductor voltage",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A coil has R = 10 Ω and L = 15 H. The voltage at the instant when the current is 10 A and increasing at the rate of 5 A/s will be",
+  "options": [
+   "125 V",
+   "150 V",
+   "175 V",
+   "200 V"
+  ],
+  "answer": 2,
+  "solution": "V = RI + L(dI/dt) = 10×10 + 15×5 = 175 V.",
+  "question_hi": "Coil के R = 10 Ω और L = 15 H हैं। जिस क्षण current 10 A है और 5 A/s की दर से बढ़ रहा है, voltage होगा",
+  "options_hi": [
+   "125 V",
+   "150 V",
+   "175 V",
+   "200 V"
+  ],
+  "solution_hi": "V = RI + L(dI/dt) = 10×10 + 15×5 = 175 V।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q55 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electric Circuits",
+  "topic": "Y-parameter reciprocity and symmetry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the condition for reciprocity and symmetry in Y-parameter representation?",
+  "options": [
+   "Y₂₁ = Y₁₁ and Y₂₂ = Y₂₁",
+   "Y₂₁ = Y₁₂ and Y₁₁ = Y₂₂",
+   "Y₂₁ = Y₂₂ and Y₁₁ = Y₂₂",
+   "Y₁₁ = Y₂₂ and Y₂₁ = −Y₁₂"
+  ],
+  "answer": 1,
+  "solution": "Reciprocity requires Y₁₂ = Y₂₁ and symmetry requires Y₁₁ = Y₂₂.",
+  "question_hi": "Y-parameter representation में reciprocity और symmetry की शर्त क्या है?",
+  "options_hi": [
+   "Y₂₁ = Y₁₁ and Y₂₂ = Y₂₁",
+   "Y₂₁ = Y₁₂ and Y₁₁ = Y₂₂",
+   "Y₂₁ = Y₂₂ and Y₁₁ = Y₂₂",
+   "Y₁₁ = Y₂₂ and Y₂₁ = −Y₁₂"
+  ],
+  "solution_hi": "Reciprocity के लिए Y₁₂ = Y₂₁ और symmetry के लिए Y₁₁ = Y₂₂ चाहिए।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q56 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electric Circuits",
+  "topic": "Hybrid parameters",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In hybrid parameters, h₁₁ and h₂₁ are called",
+  "options": [
+   "input impedance and forward current gain",
+   "reverse voltage gain and output admittance",
+   "input impedance and reverse voltage gain",
+   "output impedance and forward current gain"
+  ],
+  "answer": 0,
+  "solution": "h₁₁ is input impedance (output shorted) and h₂₁ is forward current gain.",
+  "question_hi": "Hybrid parameters में h₁₁ और h₂₁ कहलाते हैं",
+  "options_hi": [
+   "input impedance and forward current gain",
+   "reverse voltage gain and output admittance",
+   "input impedance and reverse voltage gain",
+   "output impedance and forward current gain"
+  ],
+  "solution_hi": "h₁₁ input impedance (output shorted) और h₂₁ forward current gain है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q57 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electric Circuits",
+  "topic": "ABCD parameters from equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the equations V₁ = 6V₂ − 4I₂ and I₁ = 7V₂ − 2I₂. The A, B, C and D parameters are",
+  "options": [
+   "6, −4 Ω, 7 mho and −2",
+   "6, 4 Ω, 7 mho and 2",
+   "−6, 4 Ω, −7 mho and 2",
+   "6, 4 Ω, −7 mho and −2"
+  ],
+  "answer": 1,
+  "solution": "Comparing with V₁ = AV₂ − BI₂ and I₁ = CV₂ − DI₂ gives A = 6, B = 4 Ω, C = 7 mho, D = 2.",
+  "question_hi": "समीकरण V₁ = 6V₂ − 4I₂ और I₁ = 7V₂ − 2I₂ पर विचार कीजिए। A, B, C और D parameters हैं",
+  "options_hi": [
+   "6, −4 Ω, 7 mho and −2",
+   "6, 4 Ω, 7 mho and 2",
+   "−6, 4 Ω, −7 mho and 2",
+   "6, 4 Ω, −7 mho and −2"
+  ],
+  "solution_hi": "V₁ = AV₂ − BI₂ और I₁ = CV₂ − DI₂ से तुलना करने पर A = 6, B = 4 Ω, C = 7 mho, D = 2 मिलता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q58 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electric Circuits",
+  "topic": "Series RC capacitor value",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A supply of 250 V, 50 Hz is applied to a series RC circuit. If the power absorbed by the resistor is 400 W at 160 V across it, the value of the capacitor C will be nearly",
+  "options": [
+   "30.5 µF",
+   "41.5 µF",
+   "64.0 µF",
+   "76.8 µF"
+  ],
+  "answer": 1,
+  "solution": "R = V_R²/P = 160²/400 = 64 Ω and I = 160/64 = 2.5 A. V_C = √(250²−160²) ≈ 192 V, X_C = 192/2.5 ≈ 76.8 Ω, so C = 1/(2π×50×76.8) ≈ 41.5 µF.",
+  "question_hi": "250 V, 50 Hz supply series RC circuit पर लगाई जाती है। Resistor पर 160 V पर power absorption 400 W हो तो capacitor C का मान लगभग होगा",
+  "options_hi": [
+   "30.5 µF",
+   "41.5 µF",
+   "64.0 µF",
+   "76.8 µF"
+  ],
+  "solution_hi": "R = V_R²/P = 160²/400 = 64 Ω और I = 160/64 = 2.5 A। V_C = √(250²−160²) ≈ 192 V, X_C = 192/2.5 ≈ 76.8 Ω, अतः C = 1/(2π×50×76.8) ≈ 41.5 µF।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q59 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electric Circuits",
+  "topic": "Series RL current and phase",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 50 Hz sinusoidal voltage V = 311 sin ωt is applied to an RL series circuit. If the resistance is 5 Ω and the inductance is 0.02 H, the r.m.s. value of the steady-state current and the relative phase angle are nearly",
+  "options": [
+   "19.6 A and 51.5°",
+   "27.4 A and −51.5°",
+   "19.6 A and −51.5°",
+   "27.4 A and 51.5°"
+  ],
+  "answer": 1,
+  "solution": "X_L = 2π×50×0.02 ≈ 6.28 Ω, |Z| = √(5²+6.28²) ≈ 8.03 Ω. I_rms = (311/√2)/8.03 ≈ 27.4 A, lagging by tan⁻¹(6.28/5) ≈ 51.5°, i.e. phase −51.5°.",
+  "question_hi": "50 Hz sinusoidal voltage V = 311 sin ωt RL series circuit पर लगाई जाती है। Resistance 5 Ω और inductance 0.02 H हो तो steady-state current का r.m.s. मान और relative phase angle लगभग हैं",
+  "options_hi": [
+   "19.6 A and 51.5°",
+   "27.4 A and −51.5°",
+   "19.6 A and −51.5°",
+   "27.4 A and 51.5°"
+  ],
+  "solution_hi": "X_L = 2π×50×0.02 ≈ 6.28 Ω, |Z| = √(5²+6.28²) ≈ 8.03 Ω। I_rms = (311/√2)/8.03 ≈ 27.4 A, जो tan⁻¹(6.28/5) ≈ 51.5° पीछे रहता है, अर्थात phase −51.5°।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q61 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Half-wave rectifier ripple",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The peak-to-peak ripple voltage for a half-wave rectifier and filter circuit operating at 60 Hz, which has a 680 µF reservoir capacitor, an average output of 28 V and 200 Ω load resistance, will be nearly",
+  "options": [
+   "2.5 V",
+   "3.4 V",
+   "4.3 V",
+   "5.2 V"
+  ],
+  "answer": 1,
+  "solution": "I_load = 28/200 = 0.14 A. Ripple (peak-to-peak) ≈ I/(fC) = 0.14/(60×680×10⁻⁶) ≈ 3.4 V.",
+  "question_hi": "60 Hz पर चलने वाले half-wave rectifier और filter circuit, जिसमें 680 µF reservoir capacitor, औसत output 28 V और 200 Ω load resistance है, का peak-to-peak ripple voltage लगभग होगा",
+  "options_hi": [
+   "2.5 V",
+   "3.4 V",
+   "4.3 V",
+   "5.2 V"
+  ],
+  "solution_hi": "I_load = 28/200 = 0.14 A। Ripple (peak-to-peak) ≈ I/(fC) = 0.14/(60×680×10⁻⁶) ≈ 3.4 V।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q63 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Amplifier power gain",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An amplifier has a signal input voltage V_i of 0.25 V and draws 1 mA from the source. If the amplifier delivers 8 V to a load of 10 mA, the power gain is",
+  "options": [
+   "340",
+   "320",
+   "250",
+   "150"
+  ],
+  "answer": 1,
+  "solution": "P_in = 0.25×1 mA = 0.25 mW; P_out = 8×10 mA = 80 mW. Power gain = 80/0.25 = 320.",
+  "question_hi": "Amplifier का signal input voltage V_i = 0.25 V है और वह source से 1 mA लेता है। यदि amplifier load को 8 V पर 10 mA देता है तो power gain है",
+  "options_hi": [
+   "340",
+   "320",
+   "250",
+   "150"
+  ],
+  "solution_hi": "P_in = 0.25×1 mA = 0.25 mW; P_out = 8×10 mA = 80 mW। Power gain = 80/0.25 = 320।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q64 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Control Systems",
+  "topic": "Oscillation condition with feedback",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Three amplifiers, each of gain A with −60° phase shift, are connected in tandem and the feedback loop is closed through a positive gain of 0.008. The magnitude of A for the system to be oscillatory will be",
+  "options": [
+   "0.2",
+   "0.1",
+   "5.0",
+   "10.0"
+  ],
+  "answer": 2,
+  "solution": "Total phase shift is −180°, so oscillation needs loop gain magnitude 1: A³×0.008 = 1, giving A³ = 125 and A = 5.",
+  "question_hi": "तीन amplifiers, प्रत्येक gain A और −60° phase shift के साथ, tandem में जुड़े हैं और feedback loop 0.008 के positive gain से बंद है। System के oscillatory होने के लिए A का परिमाण होगा",
+  "options_hi": [
+   "0.2",
+   "0.1",
+   "5.0",
+   "10.0"
+  ],
+  "solution_hi": "कुल phase shift −180° है, अतः oscillation के लिए loop gain का परिमाण 1 चाहिए: A³×0.008 = 1, जिससे A³ = 125 और A = 5।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q65 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Digital Circuits",
+  "topic": "Ladder DAC output",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The output voltage from a 5-bit ladder type DAC that has a digital input of 11010, assuming 0 = 0 V and 1 = +10 V, is nearly",
+  "options": [
+   "26.0 V",
+   "16.3 V",
+   "10.3 V",
+   "8.1 V"
+  ],
+  "answer": 3,
+  "solution": "11010₂ = 26. With 10 V reference the LSB is 10/32 V, so output ≈ 26×10/32 ≈ 8.1 V.",
+  "question_hi": "5-bit ladder type DAC का digital input 11010 है, 0 = 0 V और 1 = +10 V मानते हुए output voltage लगभग है",
+  "options_hi": [
+   "26.0 V",
+   "16.3 V",
+   "10.3 V",
+   "8.1 V"
+  ],
+  "solution_hi": "11010₂ = 26। 10 V reference के साथ LSB 10/32 V है, अतः output ≈ 26×10/32 ≈ 8.1 V।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q66 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Digital Circuits",
+  "topic": "DAC full-scale and resolution",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An 8-bit D/A converter has a step size of 20 mV. The full-scale output and the resolution will be nearly",
+  "options": [
+   "5.1 V and 0.3%",
+   "4.6 V and 0.4%",
+   "5.1 V and 0.4%",
+   "4.6 V and 0.3%"
+  ],
+  "answer": 2,
+  "solution": "Full scale = 255×20 mV = 5.1 V; resolution = 1/255 × 100 ≈ 0.4%.",
+  "question_hi": "8-bit D/A converter का step size 20 mV है। Full-scale output और resolution लगभग होंगे",
+  "options_hi": [
+   "5.1 V and 0.3%",
+   "4.6 V and 0.4%",
+   "5.1 V and 0.4%",
+   "4.6 V and 0.3%"
+  ],
+  "solution_hi": "Full scale = 255×20 mV = 5.1 V; resolution = 1/255 × 100 ≈ 0.4%।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q67 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "555 astable frequency and duty cycle",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For a 555 astable multivibrator, if C = 0.01 µF, R_A = 10 kΩ, R_B = 50 kΩ, the frequency and the duty cycle will be nearly",
+  "options": [
+   "1.6 kHz and 54.5%",
+   "1.3 kHz and 54.5%",
+   "1.6 kHz and 46.5%",
+   "1.3 kHz and 46.5%"
+  ],
+  "answer": 1,
+  "solution": "f = 1.44/[(R_A+2R_B)C] = 1.44/(110×10³×0.01×10⁻⁶) ≈ 1.3 kHz. Duty cycle = (R_A+R_B)/(R_A+2R_B) = 60/110 ≈ 54.5%.",
+  "question_hi": "555 astable multivibrator के लिए C = 0.01 µF, R_A = 10 kΩ, R_B = 50 kΩ हो तो frequency और duty cycle लगभग होंगे",
+  "options_hi": [
+   "1.6 kHz and 54.5%",
+   "1.3 kHz and 54.5%",
+   "1.6 kHz and 46.5%",
+   "1.3 kHz and 46.5%"
+  ],
+  "solution_hi": "f = 1.44/[(R_A+2R_B)C] = 1.44/(110×10³×0.01×10⁻⁶) ≈ 1.3 kHz। Duty cycle = (R_A+R_B)/(R_A+2R_B) = 60/110 ≈ 54.5%।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q73 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "Single-mode fiber specifications",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following specifications does not fit for a single-mode fiber?",
+  "options": [
+   "The bandwidth is 1 GHz/km.",
+   "The digital communication rate is in excess of 2000 Mbytes/s.",
+   "More than 100000 voice channels are available.",
+   "The mode field diameter (MFD; spot size) is larger than the core diameter."
+  ],
+  "answer": 0,
+  "solution": "1 GHz/km bandwidth is a multimode-fiber figure; single-mode fiber bandwidth is far higher, while the other statements fit single-mode fiber.",
+  "question_hi": "निम्न में से कौन-सी specification single-mode fiber के लिए उपयुक्त नहीं है?",
+  "options_hi": [
+   "The bandwidth is 1 GHz/km.",
+   "The digital communication rate is in excess of 2000 Mbytes/s.",
+   "More than 100000 voice channels are available.",
+   "The mode field diameter (MFD; spot size) is larger than the core diameter."
+  ],
+  "solution_hi": "1 GHz/km bandwidth multimode fiber का आँकड़ा है; single-mode fiber की bandwidth इससे कहीं अधिक होती है, जबकि बाकी कथन single-mode fiber पर लागू होते हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q74 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "FSK frequency deviation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For a binary FSK signal with a mark frequency of 49 kHz, a space frequency of 51 kHz and an input bit rate of 2 kbps, the peak frequency deviation will be",
+  "options": [
+   "0.5 kHz",
+   "1.0 kHz",
+   "2.0 kHz",
+   "4.0 kHz"
+  ],
+  "answer": 1,
+  "solution": "Peak deviation = (51 − 49)/2 = 1.0 kHz about the 50 kHz centre frequency.",
+  "question_hi": "Binary FSK signal की mark frequency 49 kHz, space frequency 51 kHz और input bit rate 2 kbps हो तो peak frequency deviation होगा",
+  "options_hi": [
+   "0.5 kHz",
+   "1.0 kHz",
+   "2.0 kHz",
+   "4.0 kHz"
+  ],
+  "solution_hi": "Peak deviation = (51 − 49)/2 = 1.0 kHz, 50 kHz centre frequency के दोनों ओर।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q77 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "AM sideband and carrier power",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An AM wave with modulation index 0.8 has total sideband power of 4.85 kW. The carrier power and the total power radiated will be nearly",
+  "options": [
+   "12.2 kW and 20 kW",
+   "15.2 kW and 20 kW",
+   "12.2 kW and 25 kW",
+   "15.2 kW and 25 kW"
+  ],
+  "answer": 1,
+  "solution": "Sideband power = P_c·m²/2 = 0.32P_c = 4.85 kW, so P_c ≈ 15.2 kW and total ≈ 15.2 + 4.85 ≈ 20 kW.",
+  "question_hi": "Modulation index 0.8 वाली AM wave की कुल sideband power 4.85 kW है। Carrier power और कुल radiated power लगभग होंगे",
+  "options_hi": [
+   "12.2 kW and 20 kW",
+   "15.2 kW and 20 kW",
+   "12.2 kW and 25 kW",
+   "15.2 kW and 25 kW"
+  ],
+  "solution_hi": "Sideband power = P_c·m²/2 = 0.32P_c = 4.85 kW, अतः P_c ≈ 15.2 kW और कुल ≈ 15.2 + 4.85 ≈ 20 kW।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q78 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "Simultaneous AM modulation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 360 W carrier is simultaneously modulated by two audio waves with modulation percentages of 55 and 65 respectively. The effective modulation index and the total power radiated are",
+  "options": [
+   "0.85 and 490.5 W",
+   "0.65 and 490.5 W",
+   "0.85 and 450.5 W",
+   "0.65 and 450.5 W"
+  ],
+  "answer": 0,
+  "solution": "m_eff = √(0.55² + 0.65²) ≈ 0.85. Total power = 360(1 + m_eff²/2) ≈ 360×1.3625 ≈ 490.5 W.",
+  "question_hi": "360 W carrier एक साथ दो audio waves से modulated है, जिनके modulation percentages क्रमशः 55 और 65 हैं। Effective modulation index और कुल radiated power हैं",
+  "options_hi": [
+   "0.85 and 490.5 W",
+   "0.65 and 490.5 W",
+   "0.85 and 450.5 W",
+   "0.65 and 450.5 W"
+  ],
+  "solution_hi": "m_eff = √(0.55² + 0.65²) ≈ 0.85। कुल power = 360(1 + m_eff²/2) ≈ 360×1.3625 ≈ 490.5 W।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q80 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "FM receiver SNR",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For an FM receiver with an input signal-to-noise ratio of 29 dB, a noise figure of 4 dB and an FM improvement factor of 16 dB, the pre-detection and post-detection signal-to-noise ratios are",
+  "options": [
+   "25 dB and 41 dB",
+   "30 dB and 49 dB",
+   "25 dB and 49 dB",
+   "30 dB and 41 dB"
+  ],
+  "answer": 0,
+  "solution": "Pre-detection SNR = 29 − 4 = 25 dB; post-detection SNR = 25 + 16 = 41 dB.",
+  "question_hi": "FM receiver का input signal-to-noise ratio 29 dB, noise figure 4 dB और FM improvement factor 16 dB हो तो pre-detection और post-detection signal-to-noise ratios हैं",
+  "options_hi": [
+   "25 dB and 41 dB",
+   "30 dB and 49 dB",
+   "25 dB and 49 dB",
+   "30 dB and 41 dB"
+  ],
+  "solution_hi": "Pre-detection SNR = 29 − 4 = 25 dB; post-detection SNR = 25 + 16 = 41 dB।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q81 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "Shannon channel capacity",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For Gaussian white channel noise, the capacity of a low-pass channel with a usable bandwidth of 3000 Hz and S/N = 10³ at the channel output will be",
+  "options": [
+   "15000 bits/s",
+   "20000 bits/s",
+   "25000 bits/s",
+   "30000 bits/s"
+  ],
+  "answer": 3,
+  "solution": "C = B log₂(1+S/N) = 3000×log₂(1001) ≈ 3000×9.97 ≈ 30000 bits/s.",
+  "question_hi": "Gaussian white channel noise के लिए, 3000 Hz usable bandwidth और channel output पर S/N = 10³ वाले low-pass channel की capacity होगी",
+  "options_hi": [
+   "15000 bits/s",
+   "20000 bits/s",
+   "25000 bits/s",
+   "30000 bits/s"
+  ],
+  "solution_hi": "C = B log₂(1+S/N) = 3000×log₂(1001) ≈ 3000×9.97 ≈ 30000 bits/s।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q82 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "Phase modulator deviation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For a PM modulator with a deviation sensitivity K = 2.5 rad/V and a modulating signal v_m(t) = 2 cos(2π·2000t), the peak phase deviation will be",
+  "options": [
+   "1.25 rad",
+   "2.5 rad",
+   "5.0 rad",
+   "7.5 rad"
+  ],
+  "answer": 2,
+  "solution": "Peak phase deviation = K×V_m = 2.5×2 = 5.0 rad.",
+  "question_hi": "PM modulator की deviation sensitivity K = 2.5 rad/V और modulating signal v_m(t) = 2 cos(2π·2000t) हो तो peak phase deviation होगा",
+  "options_hi": [
+   "1.25 rad",
+   "2.5 rad",
+   "5.0 rad",
+   "7.5 rad"
+  ],
+  "solution_hi": "Peak phase deviation = K×V_m = 2.5×2 = 5.0 rad।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q87 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Control Systems",
+  "topic": "Root locus asymptotes",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider a feedback system with characteristic equation 1 + K/[s(s+1)(s+2)] = 0. The asymptotes of the three branches of the root locus plot of this system will form the following angles with the real axis:",
+  "options": [
+   "60°, 120° and 300°",
+   "60°, 120° and 180°",
+   "60°, 180° and 300°",
+   "40°, 120° and 200°"
+  ],
+  "answer": 2,
+  "solution": "With 3 poles and 0 zeros, asymptote angles are (2q+1)×180°/3 = 60°, 180°, 300°.",
+  "question_hi": "Feedback system का characteristic equation 1 + K/[s(s+1)(s+2)] = 0 है। Root locus की तीन branches के asymptotes real axis से कौन-से कोण बनाएँगे?",
+  "options_hi": [
+   "60°, 120° and 300°",
+   "60°, 120° and 180°",
+   "60°, 180° and 300°",
+   "40°, 120° and 200°"
+  ],
+  "solution_hi": "3 poles और 0 zeros के साथ asymptote कोण (2q+1)×180°/3 = 60°, 180°, 300° होते हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q88 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Control Systems",
+  "topic": "Routh-Hurwitz stability range",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If the characteristic equation of a feedback control system is s⁴ + 20s³ + 15s² + 2s + K = 0, then the range of values of K for the system to be stable will be",
+  "options": [
+   "1 < K < 2.49",
+   "0 < K < 1.49",
+   "1 < K < 4.49",
+   "0 < K < 3.49"
+  ],
+  "answer": 1,
+  "solution": "Routh array: s² row gives (20×15−2)/20 = 14.9; s¹ row requires (14.9×2 − 20K)/14.9 > 0, i.e. K < 1.49, and K > 0 for the s⁰ row.",
+  "question_hi": "Feedback control system का characteristic equation s⁴ + 20s³ + 15s² + 2s + K = 0 हो तो system के stable होने के लिए K का range होगा",
+  "options_hi": [
+   "1 < K < 2.49",
+   "0 < K < 1.49",
+   "1 < K < 4.49",
+   "0 < K < 3.49"
+  ],
+  "solution_hi": "Routh array: s² row से (20×15−2)/20 = 14.9; s¹ row के लिए (14.9×2 − 20K)/14.9 > 0, अर्थात K < 1.49, और s⁰ row के लिए K > 0।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q89 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Control Systems",
+  "topic": "Type-2 system steady-state error",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For a Type-2 system, the steady-state errors for unit step and unit ramp input are",
+  "options": [
+   "0 and ∞",
+   "∞ and 0",
+   "0 and 0",
+   "∞ and ∞"
+  ],
+  "answer": 2,
+  "solution": "A type-2 system has infinite position and velocity error constants, so step and ramp steady-state errors are both zero (parabolic error is finite).",
+  "question_hi": "Type-2 system के लिए unit step और unit ramp input पर steady-state errors हैं",
+  "options_hi": [
+   "0 and ∞",
+   "∞ and 0",
+   "0 and 0",
+   "∞ and ∞"
+  ],
+  "solution_hi": "Type-2 system के position और velocity error constants infinite होते हैं, अतः step और ramp steady-state errors दोनों शून्य होते हैं (parabolic error finite होता है)।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q90 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Control Systems",
+  "topic": "Unit parabolic function",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements regarding a parabolic function: 1. A parabolic function is one degree faster than the ramp function. 2. A unit parabolic function is defined as t²/2 for t > 0, 0 otherwise. 3. Laplace transform of the unit parabolic function is 1/s³. Which of the above statements are correct?",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 3,
+  "solution": "All three are correct: the parabola t²/2 is one degree above the ramp and its Laplace transform is 1/s³.",
+  "question_hi": "Parabolic function के कथन: 1. Parabolic function ramp function से एक degree तेज़ होता है। 2. Unit parabolic function t > 0 के लिए t²/2, अन्यथा 0 परिभाषित है। 3. Unit parabolic function का Laplace transform 1/s³ है। कौन-से कथन सही हैं?",
+  "options_hi": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "solution_hi": "तीनों सही हैं: parabola t²/2 ramp से एक degree ऊपर है और उसका Laplace transform 1/s³ है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q91 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Control Systems",
+  "topic": "Characteristic equation from open-loop TF",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the open-loop transfer function G(s) = K(s+2)/[(s+1)(s+4)]. The characteristic equation of the unity negative feedback system will be",
+  "options": [
+   "(s+1)(s+4) + K(s+2) = 0",
+   "(s+2)(s+1) + K(s+4) = 0",
+   "(s+1)(s−2) + K(s+4) = 0",
+   "(s+2)(s+4) + K(s+1) = 0"
+  ],
+  "answer": 0,
+  "solution": "1 + G(s) = 0 gives (s+1)(s+4) + K(s+2) = 0.",
+  "question_hi": "Open-loop transfer function G(s) = K(s+2)/[(s+1)(s+4)] है। Unity negative feedback system का characteristic equation होगा",
+  "options_hi": [
+   "(s+1)(s+4) + K(s+2) = 0",
+   "(s+2)(s+1) + K(s+4) = 0",
+   "(s+1)(s−2) + K(s+4) = 0",
+   "(s+2)(s+4) + K(s+1) = 0"
+  ],
+  "solution_hi": "1 + G(s) = 0 से (s+1)(s+4) + K(s+2) = 0 मिलता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q97 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Computer Organization",
+  "topic": "Architecture versus organization",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements: 1. A computer will have a multiply instruction. 2. The multiply instruction will be implemented by a special multiply unit. Which of the following is correct?",
+  "options": [
+   "Both 1 and 2 are not architectural design issues.",
+   "Both 1 and 2 are not organizational issues.",
+   "1 is an architectural design issue while 2 is an organizational issue.",
+   "1 is an organizational issue while 2 is an architectural design issue."
+  ],
+  "answer": 2,
+  "solution": "Whether a multiply instruction exists is visible to the programmer (architecture); how it is implemented is organization.",
+  "question_hi": "कथन: 1. Computer में multiply instruction होगा। 2. Multiply instruction special multiply unit से implement होगा। निम्न में से कौन सही है?",
+  "options_hi": [
+   "Both 1 and 2 are not architectural design issues.",
+   "Both 1 and 2 are not organizational issues.",
+   "1 is an architectural design issue while 2 is an organizational issue.",
+   "1 is an organizational issue while 2 is an architectural design issue."
+  ],
+  "solution_hi": "Multiply instruction का होना programmer को दिखता है (architecture); उसे कैसे implement किया जाए, यह organization है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q99 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Digital Circuits",
+  "topic": "BCD addition",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Add 8 and 9 in BCD code.",
+  "options": [
+   "00010111",
+   "00010001",
+   "01110111",
+   "10001001"
+  ],
+  "answer": 0,
+  "solution": "8 + 9 = 17, whose BCD representation is 0001 0111.",
+  "question_hi": "BCD code में 8 और 9 जोड़िए।",
+  "options_hi": [
+   "00010111",
+   "00010001",
+   "01110111",
+   "10001001"
+  ],
+  "solution_hi": "8 + 9 = 17, जिसका BCD representation 0001 0111 है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q100 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Digital Circuits",
+  "topic": "Binary to Gray code",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Convert the binary number 11000110 to Gray code.",
+  "options": [
+   "00100101",
+   "10100100",
+   "11100110",
+   "10100101"
+  ],
+  "answer": 3,
+  "solution": "Gray = binary XOR (binary shifted right by 1) = 11000110 XOR 01100011 = 10100101.",
+  "question_hi": "Binary number 11000110 को Gray code में बदलिए।",
+  "options_hi": [
+   "00100101",
+   "10100100",
+   "11100110",
+   "10100101"
+  ],
+  "solution_hi": "Gray = binary XOR (binary को 1 bit दाएँ shift किया हुआ) = 11000110 XOR 01100011 = 10100101।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q101 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Computer Organization",
+  "topic": "Two's complement value",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The decimal value of the signed binary number 10101010 expressed in 2's complement will be",
+  "options": [
+   "−42",
+   "−86",
+   "−116",
+   "−170"
+  ],
+  "answer": 1,
+  "solution": "10101010₂ = 170 unsigned; in 8-bit two's complement the value is 170 − 256 = −86.",
+  "question_hi": "2's complement में व्यक्त signed binary number 10101010 का decimal मान होगा",
+  "options_hi": [
+   "−42",
+   "−86",
+   "−116",
+   "−170"
+  ],
+  "solution_hi": "10101010₂ = 170 unsigned; 8-bit two's complement में मान 170 − 256 = −86 है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q102 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Computer Organization",
+  "topic": "Virtual and physical addresses",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following statements is/are correct? 1. An address generated by the CPU is commonly referred to as a physical address. 2. An address seen by the memory unit is commonly referred to as a logical address. 3. The run-time mapping from virtual to physical address is done by the memory management unit (MMU).",
+  "options": [
+   "1 only",
+   "2 only",
+   "3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 2,
+  "solution": "CPU generates logical/virtual addresses and memory sees physical addresses, so 1 and 2 are interchanged; the MMU does run-time translation, so only 3 is correct.",
+  "question_hi": "कौन-से कथन सही हैं? 1. CPU द्वारा उत्पन्न address सामान्यतः physical address कहलाता है। 2. Memory unit द्वारा देखा गया address सामान्यतः logical address कहलाता है। 3. Virtual से physical address का run-time mapping MMU करता है।",
+  "options_hi": [
+   "1 only",
+   "2 only",
+   "3 only",
+   "1, 2 and 3"
+  ],
+  "solution_hi": "CPU logical/virtual addresses उत्पन्न करता है और memory physical addresses देखती है, अतः 1 और 2 उलटे हैं; MMU run-time translation करता है, अतः केवल 3 सही है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q104 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Computer Organization",
+  "topic": "VPN and PPN bits",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A system has 64-bit virtual addresses and 43-bit physical addresses. If the pages are 8 kB in size, the number of bits required for VPN and PPN will be respectively",
+  "options": [
+   "51 bits and 30 bits",
+   "30 bits and 51 bits",
+   "51 bits and 13 bits",
+   "30 bits and 13 bits"
+  ],
+  "answer": 0,
+  "solution": "Page offset = log₂(8 kB) = 13 bits. VPN = 64 − 13 = 51 bits and PPN = 43 − 13 = 30 bits.",
+  "question_hi": "System में 64-bit virtual addresses और 43-bit physical addresses हैं। Pages 8 kB के हों तो VPN और PPN के लिए आवश्यक bits क्रमशः होंगे",
+  "options_hi": [
+   "51 bits and 30 bits",
+   "30 bits and 51 bits",
+   "51 bits and 13 bits",
+   "30 bits and 13 bits"
+  ],
+  "solution_hi": "Page offset = log₂(8 kB) = 13 bits। VPN = 64 − 13 = 51 bits और PPN = 43 − 13 = 30 bits।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q106 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Computer Organization",
+  "topic": "FIFO page replacement hit ratio",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A main memory can hold 3 page frames and initially all of them are vacant. Consider the page request stream: 2, 3, 2, 4, 6, 2, 5, 6, 1, 4, 6. If FIFO replacement policy is used, the hit ratio will be",
+  "options": [
+   "1/11",
+   "3/11",
+   "2/11",
+   "4/11"
+  ],
+  "answer": 0,
+  "solution": "Simulating FIFO with 3 frames, only the second request for page 2 hits; all other 10 requests miss, so hit ratio = 1/11.",
+  "question_hi": "Main memory में 3 page frames हैं, शुरू में सभी खाली हैं। Page request stream: 2, 3, 2, 4, 6, 2, 5, 6, 1, 4, 6। FIFO replacement policy पर hit ratio होगा",
+  "options_hi": [
+   "1/11",
+   "3/11",
+   "2/11",
+   "4/11"
+  ],
+  "solution_hi": "3 frames के साथ FIFO simulate करने पर केवल page 2 की दूसरी request hit होती है; बाकी 10 requests miss होती हैं, अतः hit ratio = 1/11।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q108 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Computer Organization",
+  "topic": "Pseudo-instructions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following statements are correct? 1. A pseudo-instruction is a machine instruction. 2. A pseudo-instruction is an instruction to the assembler. 3. ORG (origin) is an example of a pseudo-instruction. 4. It is not possible to use ORG more than once in a program.",
+  "options": [
+   "1 and 3",
+   "2 and 3",
+   "1 and 4",
+   "2 and 4"
+  ],
+  "answer": 1,
+  "solution": "Pseudo-instructions direct the assembler (ORG is one) and generate no machine code; ORG can be used more than once. Statements 2 and 3 are correct.",
+  "question_hi": "कौन-से कथन सही हैं? 1. Pseudo-instruction एक machine instruction है। 2. Pseudo-instruction assembler के लिए instruction है। 3. ORG (origin) pseudo-instruction का उदाहरण है। 4. Program में ORG एक से अधिक बार उपयोग नहीं हो सकता।",
+  "options_hi": [
+   "1 and 3",
+   "2 and 3",
+   "1 and 4",
+   "2 and 4"
+  ],
+  "solution_hi": "Pseudo-instructions assembler को निर्देश देते हैं (ORG एक है) और machine code नहीं बनाते; ORG एक से अधिक बार उपयोग हो सकता है। कथन 2 और 3 सही हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q110 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electromagnetics",
+  "topic": "Charge enclosed from D field",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "What is the total charge enclosed in an incremental volume of 10⁻⁹ m³ located at the origin if D = e^(−x) sin y a_x − e^(−x) cos y a_y + 2z a_z C/m²?",
+  "options": [
+   "8 nC",
+   "4 nC",
+   "2 nC",
+   "1 nC"
+  ],
+  "answer": 2,
+  "solution": "ρ_v = ∇·D = −e^(−x) sin y + e^(−x) sin y + 2 = 2 C/m³. Charge = ρ_v × volume = 2×10⁻⁹ C = 2 nC.",
+  "question_hi": "Origin पर स्थित 10⁻⁹ m³ के incremental volume में कुल enclosed charge कितना है, यदि D = e^(−x) sin y a_x − e^(−x) cos y a_y + 2z a_z C/m² हो?",
+  "options_hi": [
+   "8 nC",
+   "4 nC",
+   "2 nC",
+   "1 nC"
+  ],
+  "solution_hi": "ρ_v = ∇·D = −e^(−x) sin y + e^(−x) sin y + 2 = 2 C/m³। Charge = ρ_v × आयतन = 2×10⁻⁹ C = 2 nC।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q114 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electromagnetics",
+  "topic": "Characteristic impedance from L and C",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The characteristic impedance of an 80 cm long lossless transmission line having L = 0.25 µH/m and C = 100 pF/m will be",
+  "options": [
+   "25 Ω",
+   "40 Ω",
+   "50 Ω",
+   "80 Ω"
+  ],
+  "answer": 2,
+  "solution": "Z₀ = √(L/C) = √(0.25×10⁻⁶/100×10⁻¹²) = √2500 = 50 Ω (line length does not matter).",
+  "question_hi": "80 cm लंबी lossless transmission line, जिसके L = 0.25 µH/m और C = 100 pF/m हैं, का characteristic impedance होगा",
+  "options_hi": [
+   "25 Ω",
+   "40 Ω",
+   "50 Ω",
+   "80 Ω"
+  ],
+  "solution_hi": "Z₀ = √(L/C) = √(0.25×10⁻⁶/100×10⁻¹²) = √2500 = 50 Ω (line की लंबाई मायने नहीं रखती)।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q115 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electromagnetics",
+  "topic": "Quarter-wave transformer",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "It is required to match a 200 Ω load to a 300 Ω transmission line to reduce the SWR along the line to 1. If it is connected directly to the load, the characteristic impedance of the quarter-wave transformer used for this purpose will be",
+  "options": [
+   "275 Ω",
+   "260 Ω",
+   "245 Ω",
+   "230 Ω"
+  ],
+  "answer": 2,
+  "solution": "Z_transformer = √(Z_load × Z_line) = √(200×300) ≈ 245 Ω.",
+  "question_hi": "200 Ω load को 300 Ω transmission line से match करके SWR को 1 करना है। Quarter-wave transformer सीधे load से जुड़ा हो तो उसका characteristic impedance होगा",
+  "options_hi": [
+   "275 Ω",
+   "260 Ω",
+   "245 Ω",
+   "230 Ω"
+  ],
+  "solution_hi": "Z_transformer = √(Z_load × Z_line) = √(200×300) ≈ 245 Ω।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q116 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electromagnetics",
+  "topic": "Waveguide TM11 cutoff wavelength",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "For a standard rectangular waveguide having an aspect ratio of 2:1, the cutoff wavelength for the TM₁₁ mode will be nearly",
+  "options": [
+   "0.9a",
+   "0.7a",
+   "0.5a",
+   "0.3a"
+  ],
+  "answer": 0,
+  "solution": "With b = a/2, λ_c = 2/√[(1/a)² + (1/b)²] = 2a/√5 ≈ 0.89a ≈ 0.9a.",
+  "question_hi": "Aspect ratio 2:1 वाले standard rectangular waveguide के लिए TM₁₁ mode की cutoff wavelength लगभग होगी",
+  "options_hi": [
+   "0.9a",
+   "0.7a",
+   "0.5a",
+   "0.3a"
+  ],
+  "solution_hi": "b = a/2 के साथ λ_c = 2/√[(1/a)² + (1/b)²] = 2a/√5 ≈ 0.89a ≈ 0.9a।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q117 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electromagnetics",
+  "topic": "Waveguide irises",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The irises in a rectangular metallic waveguide may be: 1. inductive 2. resistive 3. capacitive",
+  "options": [
+   "1, 2 and 3",
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only"
+  ],
+  "answer": 2,
+  "solution": "Metallic irises in a waveguide act as inductive or capacitive susceptances, not resistive elements.",
+  "question_hi": "Rectangular metallic waveguide में irises हो सकते हैं: 1. inductive 2. resistive 3. capacitive",
+  "options_hi": [
+   "1, 2 and 3",
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only"
+  ],
+  "solution_hi": "Waveguide में metallic irises inductive या capacitive susceptances की तरह कार्य करते हैं, resistive elements की तरह नहीं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q118 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electromagnetics",
+  "topic": "Guide wavelength",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A 10 GHz signal is propagated in a waveguide whose wall separation is 6 cm. The greatest number of half-waves of electric intensity will be possible to establish between the two walls. The guide wavelength for this mode of propagation will be",
+  "options": [
+   "6.48 cm",
+   "4.54 cm",
+   "2.48 cm",
+   "1.54 cm"
+  ],
+  "answer": 1,
+  "solution": "λ₀ = 3 cm; the largest mode order is m = 3 (mλ₀/2 < 6 cm). λ_g = λ₀/√[1 − (mλ₀/2d)²] = 3/√[1 − (9/12)²] ≈ 4.54 cm.",
+  "question_hi": "10 GHz signal 6 cm wall separation वाले waveguide में propagate होता है। दोनों walls के बीच electric intensity की अधिकतम half-waves स्थापित होंगी। इस mode की guide wavelength होगी",
+  "options_hi": [
+   "6.48 cm",
+   "4.54 cm",
+   "2.48 cm",
+   "1.54 cm"
+  ],
+  "solution_hi": "λ₀ = 3 cm; सबसे बड़ा mode order m = 3 है (mλ₀/2 < 6 cm)। λ_g = λ₀/√[1 − (mλ₀/2d)²] = 3/√[1 − (9/12)²] ≈ 4.54 cm।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q120 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electromagnetics",
+  "topic": "Broadside and end-fire arrays",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements with reference to dipole arrays: 1. In a broadside array, all the dipoles are fed in the same phase from the same source. 2. In an end-fire array, the magnitude of the current in each element is the same and there is no phase difference between these currents. Which of the above statements is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "solution": "Broadside elements are fed in phase; end-fire elements need a progressive phase shift, so statement 2 is false.",
+  "question_hi": "Dipole arrays के कथन: 1. Broadside array में सभी dipoles एक ही source से समान phase में fed होते हैं। 2. End-fire array में प्रत्येक element की current का परिमाण समान होता है और currents के बीच कोई phase difference नहीं होता। कौन-से कथन सही हैं?",
+  "options_hi": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "solution_hi": "Broadside elements समान phase में fed होते हैं; end-fire elements को progressive phase shift चाहिए, अतः कथन 2 असत्य है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q121 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Silicon on insulator advantages",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following are the advantages of Silicon on Insulator (SOI)? 1. Lower diffusion capacitance 2. Smaller parasitic delay and lower dynamic power consumption 3. Lower threshold voltages",
+  "options": [
+   "1, 2 and 3",
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only"
+  ],
+  "answer": 0,
+  "solution": "SOI reduces junction/diffusion capacitance and parasitics, lowering delay and dynamic power, and permits lower threshold voltages — all three.",
+  "question_hi": "Silicon on Insulator (SOI) के लाभ कौन-से हैं? 1. कम diffusion capacitance 2. छोटा parasitic delay और कम dynamic power consumption 3. कम threshold voltages",
+  "options_hi": [
+   "1, 2 and 3",
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only"
+  ],
+  "solution_hi": "SOI junction/diffusion capacitance और parasitics घटाता है, जिससे delay और dynamic power कम होते हैं, और कम threshold voltages संभव होते हैं — तीनों।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q122 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Digital Circuits",
+  "topic": "Mealy and Moore machines",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A finite state machine in which (i) the output is a function of the current state and inputs, and (ii) the output is a function of only the current state — these styles are respectively",
+  "options": [
+   "Mealy machine and Moore machine",
+   "Moore machine and Mealy machine",
+   "State machine and Mealy machine",
+   "State machine and State machine"
+  ],
+  "answer": 0,
+  "solution": "Output depending on state and input is Mealy; output depending only on state is Moore.",
+  "question_hi": "Finite state machine जिसमें (i) output current state और inputs का function है, और (ii) output केवल current state का function है — ये शैलियाँ क्रमशः हैं",
+  "options_hi": [
+   "Mealy machine and Moore machine",
+   "Moore machine and Mealy machine",
+   "State machine and Mealy machine",
+   "State machine and State machine"
+  ],
+  "solution_hi": "State और input पर निर्भर output Mealy है; केवल state पर निर्भर output Moore है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q123 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Computer Organization",
+  "topic": "EPROM programming mechanism",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In EPROMs, applying a high voltage to the upper gate causes electrons to jump through the thin oxide onto the floating gate through the process known as",
+  "options": [
+   "mask programming",
+   "one-time programming",
+   "avalanche injection or Fowler-Nordheim tunneling",
+   "erasing"
+  ],
+  "answer": 2,
+  "solution": "Electrons reach the floating gate by avalanche (hot-electron) injection / Fowler-Nordheim tunneling through the thin oxide.",
+  "question_hi": "EPROMs में upper gate पर high voltage लगाने से electrons पतली oxide से होकर floating gate पर पहुँचते हैं। यह प्रक्रिया कहलाती है",
+  "options_hi": [
+   "mask programming",
+   "one-time programming",
+   "avalanche injection or Fowler-Nordheim tunneling",
+   "erasing"
+  ],
+  "solution_hi": "Electrons पतली oxide से avalanche (hot-electron) injection / Fowler-Nordheim tunneling द्वारा floating gate पर पहुँचते हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q125 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Impulse sequence decomposition",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A finite-duration sequence is given as x(n) = {2, 4, 0, 3}. The sequence x(n) as a sum of weighted impulse sequences will be",
+  "options": [
+   "2δ(n+1) + 4δ(n) + 3δ(n−2)",
+   "2δ(n) + 4δ(n−1) + 3δ(n−3)",
+   "2δ(n) + 4δ(n−1) + 3δ(n−2)",
+   "2δ(n+1) + 4δ(n) + 3δ(n−1)"
+  ],
+  "answer": 1,
+  "solution": "x(n) = 2δ(n) + 4δ(n−1) + 0·δ(n−2) + 3δ(n−3).",
+  "question_hi": "Finite-duration sequence x(n) = {2, 4, 0, 3} दी गई है। x(n) को weighted impulse sequences के योग के रूप में लिखने पर मिलेगा",
+  "options_hi": [
+   "2δ(n+1) + 4δ(n) + 3δ(n−2)",
+   "2δ(n) + 4δ(n−1) + 3δ(n−3)",
+   "2δ(n) + 4δ(n−1) + 3δ(n−2)",
+   "2δ(n+1) + 4δ(n) + 3δ(n−1)"
+  ],
+  "solution_hi": "x(n) = 2δ(n) + 4δ(n−1) + 0·δ(n−2) + 3δ(n−3)।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q126 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "FIR versus IIR filters",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The two advantages of FIR filters over IIR filters are",
+  "options": [
+   "they are guaranteed to be stable and non-linear",
+   "they are marginally stable and linear",
+   "they are guaranteed to be stable and may be constrained to have linear phase",
+   "they are marginally stable and non-linear"
+  ],
+  "answer": 2,
+  "solution": "FIR filters are always stable (no feedback poles) and can be designed for exact linear phase.",
+  "question_hi": "IIR filters की तुलना में FIR filters के दो लाभ हैं",
+  "options_hi": [
+   "they are guaranteed to be stable and non-linear",
+   "they are marginally stable and linear",
+   "they are guaranteed to be stable and may be constrained to have linear phase",
+   "they are marginally stable and non-linear"
+  ],
+  "solution_hi": "FIR filters हमेशा stable होते हैं (feedback poles नहीं) और exact linear phase के लिए design किए जा सकते हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q132 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Computer Organization",
+  "topic": "Embedded system design constraints",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following constraints are to be considered by the designer while designing an embedded system? 1. Selecting the microcontroller as a controlling device 2. Selecting the language to write the software 3. Partitioning the tasks between hardware and software to optimize the cost",
+  "options": [
+   "1, 2 and 3",
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only"
+  ],
+  "answer": 0,
+  "solution": "Controller choice, software language and hardware/software partitioning are all embedded-design considerations.",
+  "question_hi": "Embedded system design करते समय designer को किन constraints पर विचार करना चाहिए? 1. Controlling device के रूप में microcontroller चुनना 2. Software लिखने की language चुनना 3. Cost optimize करने के लिए tasks का hardware और software में विभाजन",
+  "options_hi": [
+   "1, 2 and 3",
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only"
+  ],
+  "solution_hi": "Controller का चुनाव, software language और hardware/software विभाजन सभी embedded-design विचार हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q138 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "CDMA characteristics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following statements are correct regarding CDMA? 1. It is similar to GSM. 2. It allows each station to transmit over the entire frequency spectrum all the time. 3. It assumes that multiple signals add linearly.",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 2,
+  "solution": "CDMA is a spread-spectrum scheme distinct from GSM/TDMA; all stations share the whole band all the time and signals add linearly. Statements 2 and 3 are correct.",
+  "question_hi": "CDMA के बारे में कौन-से कथन सही हैं? 1. यह GSM जैसा है। 2. यह प्रत्येक station को हर समय पूरे frequency spectrum पर transmit करने देता है। 3. यह मानता है कि multiple signals linearly जुड़ते हैं।",
+  "options_hi": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "solution_hi": "CDMA GSM/TDMA से भिन्न spread-spectrum scheme है; सभी stations हर समय पूरा band साझा करते हैं और signals linearly जुड़ते हैं। कथन 2 और 3 सही हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q139 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "Small-cell cellular systems",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following regarding cellular systems with small cells are correct? 1. Higher capacity and robustness 2. Less transmission power needed and only local interference to deal with 3. Frequency planning and infrastructure needed 4. These require both circuit switching and packet switching",
+  "options": [
+   "1, 2 and 4",
+   "1, 3 and 4",
+   "1, 2 and 3",
+   "2, 3 and 4"
+  ],
+  "answer": 2,
+  "solution": "Small cells raise capacity/robustness, need less power with only local interference, and need frequency planning/infrastructure; statement 4 is not a defining requirement.",
+  "question_hi": "Small cells वाले cellular systems के बारे में कौन-से सही हैं? 1. अधिक capacity और robustness 2. कम transmission power चाहिए और केवल local interference संभालना होता है 3. Frequency planning और infrastructure चाहिए 4. इनमें circuit switching और packet switching दोनों चाहिए",
+  "options_hi": [
+   "1, 2 and 4",
+   "1, 3 and 4",
+   "1, 2 and 3",
+   "2, 3 and 4"
+  ],
+  "solution_hi": "Small cells capacity/robustness बढ़ाते हैं, कम power चाहिए और केवल local interference होता है, तथा frequency planning/infrastructure चाहिए; कथन 4 परिभाषित आवश्यकता नहीं है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q140 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "Satellite semi-major axis",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A satellite is orbiting in the equatorial plane with a period from perigee to perigee of 12 h. Given μ = 3.99×10¹⁴ m³/s², the semi-major axis will be",
+  "options": [
+   "34232 km",
+   "30424 km",
+   "26612 km",
+   "22804 km"
+  ],
+  "answer": 2,
+  "solution": "Kepler: a = [μ(T/2π)²]^(1/3) with T = 43200 s gives a ≈ 2.66×10⁷ m = 26612 km.",
+  "question_hi": "Satellite equatorial plane में perigee से perigee तक 12 h period के साथ परिक्रमा कर रहा है। μ = 3.99×10¹⁴ m³/s² हो तो semi-major axis होगा",
+  "options_hi": [
+   "34232 km",
+   "30424 km",
+   "26612 km",
+   "22804 km"
+  ],
+  "solution_hi": "Kepler: a = [μ(T/2π)²]^(1/3), T = 43200 s के साथ a ≈ 2.66×10⁷ m = 26612 km।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q141 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "Fiber birefringence",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A single-mode optical fiber has a beat length of 8 cm at 1300 nm. The value of birefringence B_f will be nearly",
+  "options": [
+   "1.6×10⁻⁵",
+   "2.7×10⁻⁵",
+   "3.2×10⁻⁵",
+   "4.9×10⁻⁵"
+  ],
+  "answer": 0,
+  "solution": "B_f = λ/L_b = 1300×10⁻⁹/0.08 ≈ 1.6×10⁻⁵.",
+  "question_hi": "Single-mode optical fiber की beat length 1300 nm पर 8 cm है। Birefringence B_f का मान लगभग होगा",
+  "options_hi": [
+   "1.6×10⁻⁵",
+   "2.7×10⁻⁵",
+   "3.2×10⁻⁵",
+   "4.9×10⁻⁵"
+  ],
+  "solution_hi": "B_f = λ/L_b = 1300×10⁻⁹/0.08 ≈ 1.6×10⁻⁵।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "UPSC ESE (Preliminary) 2019 Electronics & Telecommunication Paper-II Q144 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115049/ELECTRONICS-TELECOMMUNICATION-ENGINEERING-2019_compressed.pdf ; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "Rain path length for earth station",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An earth station at sea level communicates at an elevation angle of 35° with a GEO satellite. The vertical height of the stratiform rain is 3 km. The physical path length L through the rain will be nearly",
+  "options": [
+   "6.3 km",
+   "5.2 km",
+   "4.1 km",
+   "3.0 km"
+  ],
+  "answer": 1,
+  "solution": "L = rain height/sin(elevation) = 3/sin35° ≈ 5.2 km.",
+  "question_hi": "Sea level पर earth station GEO satellite से 35° elevation angle पर संचार करता है। Stratiform rain की vertical height 3 km है। Rain से होकर physical path length L लगभग होगी",
+  "options_hi": [
+   "6.3 km",
+   "5.2 km",
+   "4.1 km",
+   "3.0 km"
+  ],
+  "solution_hi": "L = rain height/sin(elevation) = 3/sin35° ≈ 5.2 km।"
+ }
+]

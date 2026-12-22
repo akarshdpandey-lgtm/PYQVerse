@@ -1,0 +1,1354 @@
+[
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q7 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "PCM word length for accuracy",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Discrete samples of an analog signal are uniformly quantized to PCM. If the maximum value of an analog sample is to be represented within 0.1% accuracy, then the minimum number of binary digits required per sample is",
+  "options": [
+   "4",
+   "8",
+   "10",
+   "12"
+  ],
+  "answer": 2,
+  "solution": "0.1% accuracy needs about 1000 levels; 2¹⁰ = 1024, so 10 bits per sample.",
+  "question_hi": "Analog signal के discrete samples uniformly PCM में quantized हैं। Analog sample का maximum मान 0.1% accuracy के भीतर दर्शाना हो तो प्रति sample न्यूनतम binary digits कितने चाहिए?",
+  "options_hi": [
+   "4",
+   "8",
+   "10",
+   "12"
+  ],
+  "solution_hi": "0.1% accuracy के लिए लगभग 1000 levels चाहिए; 2¹⁰ = 1024, अतः प्रति sample 10 bits।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q8 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "TDM bandwidth and signalling rate",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Six analog information signals, each band-limited to 4 kHz, are required to be time-division multiplexed and transmitted by a TDM system. The minimum transmission bandwidth and the signalling rate of the PAM/TDM channel are respectively",
+  "options": [
+   "24 kHz and 48 kbps",
+   "24 kHz and 8 kbps",
+   "48 kHz and 48 kbps",
+   "48 kHz and 16 kbps"
+  ],
+  "answer": 0,
+  "solution": "Each signal needs 8 k samples/s; six signals give 48 k samples/s signalling rate and minimum bandwidth half of that, 24 kHz.",
+  "question_hi": "छह analog information signals, प्रत्येक 4 kHz तक band-limited, TDM system से multiplex करके भेजने हैं। PAM/TDM channel की न्यूनतम transmission bandwidth और signalling rate क्रमशः हैं",
+  "options_hi": [
+   "24 kHz and 48 kbps",
+   "24 kHz and 8 kbps",
+   "48 kHz and 48 kbps",
+   "48 kHz and 16 kbps"
+  ],
+  "solution_hi": "प्रत्येक signal को 8 k samples/s चाहिए; छह signals से signalling rate 48 k samples/s और न्यूनतम bandwidth उसका आधा, 24 kHz।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q9 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "BFSK bandwidth",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 2000 bps binary information data signal is required to be transmitted in half-duplex mode using BFSK digital modulation. If the separation between the two carrier frequencies is 4000 Hz, then the minimum bandwidth of the BFSK signal is",
+  "options": [
+   "4 kHz",
+   "6 kHz",
+   "8 kHz",
+   "12 kHz"
+  ],
+  "answer": 2,
+  "solution": "Frequency deviation is 2000 Hz; Carson-type estimate gives BW ≈ 2(deviation + bit rate) = 2(2000+2000) = 8 kHz.",
+  "question_hi": "2000 bps binary data signal BFSK modulation से half-duplex mode में भेजना है। दो carrier frequencies का अंतर 4000 Hz हो तो BFSK signal की न्यूनतम bandwidth है",
+  "options_hi": [
+   "4 kHz",
+   "6 kHz",
+   "8 kHz",
+   "12 kHz"
+  ],
+  "solution_hi": "Frequency deviation 2000 Hz है; Carson-प्रकार अनुमान से BW ≈ 2(deviation + bit rate) = 2(2000+2000) = 8 kHz।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q10 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "CDMA performance improvement factor",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If voice activity interference reduction factor is 2.5, antenna sectorization gain factor is 2.5 and interference increase factor is 1.6, then the performance improvement factor in a CDMA digital cellular system is",
+  "options": [
+   "1.2",
+   "2.5",
+   "3.1",
+   "3.9"
+  ],
+  "answer": 3,
+  "solution": "Improvement = (2.5×2.5)/1.6 ≈ 3.9.",
+  "question_hi": "Voice activity interference reduction factor 2.5, antenna sectorization gain factor 2.5 और interference increase factor 1.6 हो तो CDMA digital cellular system में performance improvement factor है",
+  "options_hi": [
+   "1.2",
+   "2.5",
+   "3.1",
+   "3.9"
+  ],
+  "solution_hi": "Improvement = (2.5×2.5)/1.6 ≈ 3.9।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q11 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "Quantization levels for PCM temperature record",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The temperature at a place varies between 14 °C and 34 °C. For transmitting the temperature record using PCM, samples are quantized. If the error in representation of the samples due to quantization is not to exceed ±1% of the dynamic range, what is the minimum number of quantization levels that can be used?",
+  "options": [
+   "100",
+   "50",
+   "30",
+   "15"
+  ],
+  "answer": 1,
+  "solution": "Maximum quantization error is half a step; step/2 ≤ 1% of range means step ≤ 2% of range, so at least 50 levels.",
+  "question_hi": "किसी स्थान का तापमान 14 °C से 34 °C के बीच बदलता है। PCM से temperature record भेजने के लिए samples quantized हैं। Quantization error dynamic range के ±1% से अधिक न हो तो quantization levels की न्यूनतम संख्या कितनी होगी?",
+  "options_hi": [
+   "100",
+   "50",
+   "30",
+   "15"
+  ],
+  "solution_hi": "अधिकतम quantization error आधा step होता है; step/2 ≤ range का 1% अर्थात step ≤ range का 2%, अतः कम-से-कम 50 levels।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q12 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "Normalized frequency of multimode fiber",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A multimode step-index fiber with a core diameter of 80 µm and a relative index difference of 1.5% is operating at a wavelength of 0.85 µm. If the core refractive index is 1.48, then the normalized frequency for the fiber is",
+  "options": [
+   "37.9",
+   "75.8",
+   "151.6",
+   "303.2"
+  ],
+  "answer": 1,
+  "solution": "NA = n₁√(2Δ) = 1.48×√0.03 ≈ 0.256. V = 2πa·NA/λ = 2π×40×0.256/0.85 ≈ 75.8.",
+  "question_hi": "80 µm core diameter और 1.5% relative index difference वाला multimode step-index fiber 0.85 µm wavelength पर कार्य कर रहा है। Core refractive index 1.48 हो तो fiber की normalized frequency है",
+  "options_hi": [
+   "37.9",
+   "75.8",
+   "151.6",
+   "303.2"
+  ],
+  "solution_hi": "NA = n₁√(2Δ) = 1.48×√0.03 ≈ 0.256। V = 2πa·NA/λ = 2π×40×0.256/0.85 ≈ 75.8।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q13 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Even and odd components of signal",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The even and odd components of the signal x(t) = e^(−2t) cos t are respectively",
+  "options": [
+   "cos2t cos t and −sin2t cos t",
+   "sinh2t sin t and −cosh2t cos t",
+   "cos2t sin t and −sin2t cos t",
+   "cosh2t cos t and −sinh2t cos t"
+  ],
+  "answer": 3,
+  "solution": "Even part = [x(t)+x(−t)]/2 = cosh2t·cos t; odd part = [x(t)−x(−t)]/2 = −sinh2t·cos t.",
+  "question_hi": "Signal x(t) = e^(−2t) cos t के even और odd components क्रमशः हैं",
+  "options_hi": [
+   "cos2t cos t and −sin2t cos t",
+   "sinh2t sin t and −cosh2t cos t",
+   "cos2t sin t and −sin2t cos t",
+   "cosh2t cos t and −sinh2t cos t"
+  ],
+  "solution_hi": "Even भाग = [x(t)+x(−t)]/2 = cosh2t·cos t; odd भाग = [x(t)−x(−t)]/2 = −sinh2t·cos t।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q14 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Convolution of rectangular pulses",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the convolution integral c(t) for a system with input x(t) = u(t−1) − u(t−3) and impulse response h(t) = u(t) − u(t−2)?",
+  "options": [
+   "c(t) = 0 for t<1; t−1 for 1≤t<3; 5−t for 3≤t<5; 0 for t≥5",
+   "c(t) = 0 for t<1; t/2 for 1<t<2; 3−t/2 for 2<t<5; 0 for t≥5",
+   "c(t) = 0 for t<1; 5−t for 1≤t<4; 0 for t≥4",
+   "c(t) = 2 for 1<t<2; 1 for 3<t<5; 0 otherwise"
+  ],
+  "answer": 0,
+  "solution": "Two width-2 rectangles convolve to a triangle supported on 1≤t≤5, rising as t−1 to peak 2 at t=3 and falling as 5−t.",
+  "question_hi": "Input x(t) = u(t−1) − u(t−3) और impulse response h(t) = u(t) − u(t−2) वाले system का convolution integral c(t) क्या है?",
+  "options_hi": [
+   "c(t) = 0 for t<1; t−1 for 1≤t<3; 5−t for 3≤t<5; 0 for t≥5",
+   "c(t) = 0 for t<1; t/2 for 1<t<2; 3−t/2 for 2<t<5; 0 for t≥5",
+   "c(t) = 0 for t<1; 5−t for 1≤t<4; 0 for t≥4",
+   "c(t) = 2 for 1<t<2; 1 for 3<t<5; 0 otherwise"
+  ],
+  "solution_hi": "चौड़ाई-2 के दो rectangles का convolution 1≤t≤5 पर triangular होता है, t−1 के रूप में बढ़कर t=3 पर peak 2 और फिर 5−t के रूप में घटता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q15 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Power and energy of unit step sequence",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The power and energy of the unit step sequence are respectively",
+  "options": [
+   "1/2 and 0",
+   "1/2 and infinity",
+   "2 and 0",
+   "2 and infinity"
+  ],
+  "answer": 1,
+  "solution": "u[n] has infinite total energy; its average power over −N..N tends to 1/2.",
+  "question_hi": "Unit step sequence की power और energy क्रमशः हैं",
+  "options_hi": [
+   "1/2 and 0",
+   "1/2 and infinity",
+   "2 and 0",
+   "2 and infinity"
+  ],
+  "solution_hi": "u[n] की कुल energy infinite है; −N..N पर औसत power 1/2 की ओर जाती है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q16 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Difference system properties",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following is correct for the system y[n] = x[n] − x[n−1]?",
+  "options": [
+   "Time invariant and causal",
+   "Time variant and non-causal",
+   "Time variant and causal",
+   "Time invariant and non-causal"
+  ],
+  "answer": 0,
+  "solution": "The difference operation does not depend on absolute n and uses only present/past inputs, so it is time-invariant and causal.",
+  "question_hi": "System y[n] = x[n] − x[n−1] के लिए कौन-सा सही है?",
+  "options_hi": [
+   "Time invariant and causal",
+   "Time variant and non-causal",
+   "Time variant and causal",
+   "Time invariant and non-causal"
+  ],
+  "solution_hi": "Difference operation निरपेक्ष n पर निर्भर नहीं करता और केवल वर्तमान/पिछले inputs उपयोग करता है, अतः यह time-invariant और causal है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q18 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Causality and ROC of H(z)",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A discrete-time LTI system with rational system function H(z) is causal if and only if",
+  "options": [
+   "the ROC is the exterior of a circle outside the outermost pole",
+   "the ROC is the interior of a circle outside the outermost pole",
+   "the ROC is the exterior of a circle outside the innermost pole",
+   "the ROC is the interior of a circle outside the innermost pole"
+  ],
+  "answer": 0,
+  "solution": "For a causal rational H(z) the ROC is outside the outermost pole (and includes infinity).",
+  "question_hi": "Rational system function H(z) वाला discrete-time LTI system causal तभी होता है जब",
+  "options_hi": [
+   "the ROC is the exterior of a circle outside the outermost pole",
+   "the ROC is the interior of a circle outside the outermost pole",
+   "the ROC is the exterior of a circle outside the innermost pole",
+   "the ROC is the interior of a circle outside the innermost pole"
+  ],
+  "solution_hi": "Causal rational H(z) के लिए ROC सबसे बाहरी pole के बाहर होता है (और infinity शामिल करता है)।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q19 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Control Systems",
+  "topic": "Routh criterion maximum gain",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A feedback system has open-loop transfer function G(s)H(s) = K(1−s)/[s(s²+5s+9)]. By using the Routh criterion, the maximum value of K for the closed-loop system to be stable is",
+  "options": [
+   "2.5",
+   "5",
+   "7.5",
+   "6"
+  ],
+  "answer": 2,
+  "solution": "Characteristic equation: s³+5s²+(9−K)s+K = 0. Routh requires 5(9−K) > K, i.e. K < 7.5 (with K > 0).",
+  "question_hi": "Feedback system का open-loop transfer function G(s)H(s) = K(1−s)/[s(s²+5s+9)] है। Routh criterion से closed-loop system के stable होने के लिए K का अधिकतम मान है",
+  "options_hi": [
+   "2.5",
+   "5",
+   "7.5",
+   "6"
+  ],
+  "solution_hi": "Characteristic equation: s³+5s²+(9−K)s+K = 0। Routh के लिए 5(9−K) > K चाहिए, अर्थात K < 7.5 (K > 0 के साथ)।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q21 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Control Systems",
+  "topic": "Constant N circles",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following statements is correct regarding constant N circles?",
+  "options": [
+   "The locus of constant closed-loop magnitude frequency response for unity feedback systems.",
+   "The locus of constant closed-loop phase frequency response for unity feedback systems.",
+   "A subsystem inserted into the forward or feedback path for improving transient response or steady-state error.",
+   "A system that monitors its output and corrects for disturbances, characterized by feedback paths from the output."
+  ],
+  "answer": 0,
+  "solution": "N-circles (M-circles) are loci of constant closed-loop magnitude |T(jω)| on the polar plot of G(jω).",
+  "question_hi": "Constant N circles के बारे में कौन-सा कथन सही है?",
+  "options_hi": [
+   "The locus of constant closed-loop magnitude frequency response for unity feedback systems.",
+   "The locus of constant closed-loop phase frequency response for unity feedback systems.",
+   "A subsystem inserted into the forward or feedback path for improving transient response or steady-state error.",
+   "A system that monitors its output and corrects for disturbances, characterized by feedback paths from the output."
+  ],
+  "solution_hi": "N-circles (M-circles) G(jω) के polar plot पर स्थिर closed-loop magnitude |T(jω)| के loci होते हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q22 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "BER of coherent binary PSK",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following digital modulation schemes has bit error rate (1/2)erfc(√(E_b/N₀))?",
+  "options": [
+   "Coherent binary PSK",
+   "Coherent binary FSK",
+   "DPSK",
+   "Noncoherent binary FSK"
+  ],
+  "answer": 0,
+  "solution": "Coherent BPSK has P_b = Q(√(2E_b/N₀)) = (1/2)erfc(√(E_b/N₀)), the best of these schemes.",
+  "question_hi": "किस digital modulation scheme की bit error rate (1/2)erfc(√(E_b/N₀)) होती है?",
+  "options_hi": [
+   "Coherent binary PSK",
+   "Coherent binary FSK",
+   "DPSK",
+   "Noncoherent binary FSK"
+  ],
+  "solution_hi": "Coherent BPSK की P_b = Q(√(2E_b/N₀)) = (1/2)erfc(√(E_b/N₀)) होती है, जो इन schemes में सबसे अच्छी है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q26 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Computer Organization",
+  "topic": "Zero-address instruction in stack computer",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following instructions in a stack computer consists of an operation code only, with no address field?",
+  "options": [
+   "PUSH X",
+   "POP X",
+   "ADD",
+   "LOAD A"
+  ],
+  "answer": 2,
+  "solution": "Stack operations like ADD act on the top two stack elements and need no address field (zero-address instruction).",
+  "question_hi": "Stack computer में कौन-सा instruction केवल operation code का होता है, बिना address field के?",
+  "options_hi": [
+   "PUSH X",
+   "POP X",
+   "ADD",
+   "LOAD A"
+  ],
+  "solution_hi": "ADD जैसे stack operations stack के शीर्ष दो elements पर कार्य करते हैं और उन्हें address field नहीं चाहिए (zero-address instruction)।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q27 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Computer Organization",
+  "topic": "Unsigned multiplication product size",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following statements is correct regarding arithmetic and logical operations?",
+  "options": [
+   "When two 3-bit unsigned numbers are multiplied, the result is an 8-bit product that must be stored in three memory words.",
+   "When two 16-bit unsigned numbers are multiplied, the result is a 32-bit product that must be stored in two memory words.",
+   "Operations implemented in a computer with one machine instruction are said to be implemented by software.",
+   "Operations implemented by a set of instructions that constitute a program are said to be implemented by hardware."
+  ],
+  "answer": 1,
+  "solution": "Multiplying two 16-bit numbers gives up to a 32-bit product, stored across two 16-bit words.",
+  "question_hi": "Arithmetic और logical operations के बारे में कौन-सा कथन सही है?",
+  "options_hi": [
+   "When two 3-bit unsigned numbers are multiplied, the result is an 8-bit product that must be stored in three memory words.",
+   "When two 16-bit unsigned numbers are multiplied, the result is a 32-bit product that must be stored in two memory words.",
+   "Operations implemented in a computer with one machine instruction are said to be implemented by software.",
+   "Operations implemented by a set of instructions that constitute a program are said to be implemented by hardware."
+  ],
+  "solution_hi": "दो 16-bit numbers के गुणन से अधिकतम 32-bit product मिलता है, जो दो 16-bit words में रखा जाता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q28 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Computer Organization",
+  "topic": "Set-associative cache mapping",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following techniques inherits the simplicity of the direct mapping technique in terms of determining the target set?",
+  "options": [
+   "Set-associative mapping technique",
+   "Set-associative-direct mapping technique",
+   "Direct mapping set technique",
+   "Indirect mapping set technique"
+  ],
+  "answer": 0,
+  "solution": "Set-associative mapping first selects the set directly (as in direct mapping), then searches ways within the set.",
+  "question_hi": "कौन-सी technique target set तय करने में direct mapping की सरलता बनाए रखती है?",
+  "options_hi": [
+   "Set-associative mapping technique",
+   "Set-associative-direct mapping technique",
+   "Direct mapping set technique",
+   "Indirect mapping set technique"
+  ],
+  "solution_hi": "Set-associative mapping पहले set सीधे चुनती है (direct mapping की तरह), फिर set के भीतर ways खोजती है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q31 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Computer Organization",
+  "topic": "Virtual memory address translation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following systems provides a mechanism for translating program-generated addresses into correct main memory locations?",
+  "options": [
+   "Virtual memory system",
+   "Main memory system",
+   "Physical addresses system",
+   "Memory space system"
+  ],
+  "answer": 0,
+  "solution": "Virtual memory translates program (virtual) addresses to physical main-memory locations.",
+  "question_hi": "कौन-सा system program द्वारा उत्पन्न addresses को सही main memory locations में बदलने की व्यवस्था देता है?",
+  "options_hi": [
+   "Virtual memory system",
+   "Main memory system",
+   "Physical addresses system",
+   "Memory space system"
+  ],
+  "solution_hi": "Virtual memory program (virtual) addresses को physical main-memory locations में बदलती है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q32 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Computer Organization",
+  "topic": "RAM and ROM statements",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the following statements regarding memory: 1. Integrated circuit RAM chips are available in both static and dynamic modes. 2. Dynamic RAM stores binary information in the form of electric charges applied to capacitors. 3. Static RAM is easier to use and has shorter read and write cycles. 4. RAM and ROM chips are available in a variety of sizes. Which of the above statements are correct?",
+  "options": [
+   "1 and 2 only",
+   "1, 3 and 4 only",
+   "2, 3 and 4 only",
+   "1, 2, 3 and 4"
+  ],
+  "answer": 3,
+  "solution": "All four are standard facts about SRAM/DRAM and memory chips.",
+  "question_hi": "Memory के कथन: 1. Integrated circuit RAM chips static और dynamic दोनों modes में मिलते हैं। 2. Dynamic RAM binary information capacitors पर electric charges के रूप में रखती है। 3. Static RAM उपयोग में सरल है और read/write cycles छोटे होते हैं। 4. RAM और ROM chips विभिन्न sizes में मिलते हैं। कौन-से कथन सही हैं?",
+  "options_hi": [
+   "1 and 2 only",
+   "1, 3 and 4 only",
+   "2, 3 and 4 only",
+   "1, 2, 3 and 4"
+  ],
+  "solution_hi": "चारों SRAM/DRAM और memory chips के मानक तथ्य हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q36 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Computer Organization",
+  "topic": "Assembly directives",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following is also called pseudo-instructions that are not directly translated into machine instructions?",
+  "options": [
+   "Macro expansions",
+   "Assembly directives",
+   "Micro expansions",
+   "Labels"
+  ],
+  "answer": 1,
+  "solution": "Assembler directives (pseudo-instructions) guide the assembler and produce no machine code.",
+  "question_hi": "कौन-से pseudo-instructions कहलाते हैं, जो सीधे machine instructions में नहीं बदलते?",
+  "options_hi": [
+   "Macro expansions",
+   "Assembly directives",
+   "Micro expansions",
+   "Labels"
+  ],
+  "solution_hi": "Assembler directives (pseudo-instructions) assembler को निर्देश देते हैं और machine code नहीं बनाते।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q38 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Electromagnetics",
+  "topic": "Time-harmonic Maxwell equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following equations with time factor e^(jωt): 1. ∮D·dS = Q_v 2. ∮E·dl = −jω∫B·dS 3. ∮B·dS = 0 4. ∮H·dS = ∫(J+jωD)·dl. Which of the above time-harmonic Maxwell's equations are correct?",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "1, 2 and 3 only",
+   "3 and 4 only"
+  ],
+  "answer": 2,
+  "solution": "Equations 1–3 are correct; equation 4 is written with surface/line integrals interchanged — correctly ∮H·dl = ∫(J+jωD)·dS.",
+  "question_hi": "Time factor e^(jωt) वाले समीकरण: 1. ∮D·dS = Q_v 2. ∮E·dl = −jω∫B·dS 3. ∮B·dS = 0 4. ∮H·dS = ∫(J+jωD)·dl। कौन-से time-harmonic Maxwell समीकरण सही हैं?",
+  "options_hi": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "1, 2 and 3 only",
+   "3 and 4 only"
+  ],
+  "solution_hi": "समीकरण 1–3 सही हैं; समीकरण 4 में surface/line integrals उलटे लिखे हैं — सही रूप ∮H·dl = ∫(J+jωD)·dS है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q40 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Electromagnetics",
+  "topic": "Boundary conditions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following is not the basic rule for boundary conditions at the surface between two different materials?",
+  "options": [
+   "The tangential components of electric field intensity are continuous across the boundary.",
+   "The normal components of electric flux density are discontinuous at the boundary by an amount equal to the surface-charge density on the boundary.",
+   "The tangential components of magnetic field intensity are discontinuous at the boundary by an amount equal to the surface-current density on the boundary.",
+   "The normal components of electric field intensity are continuous across the boundary."
+  ],
+  "answer": 3,
+  "solution": "Normal D is discontinuous by surface charge, so normal E is generally discontinuous too; tangential E is continuous.",
+  "question_hi": "दो भिन्न पदार्थों की सतह पर boundary conditions का कौन-सा मूल नियम नहीं है?",
+  "options_hi": [
+   "The tangential components of electric field intensity are continuous across the boundary.",
+   "The normal components of electric flux density are discontinuous at the boundary by an amount equal to the surface-charge density on the boundary.",
+   "The tangential components of magnetic field intensity are discontinuous at the boundary by an amount equal to the surface-current density on the boundary.",
+   "The normal components of electric field intensity are continuous across the boundary."
+  ],
+  "solution_hi": "Normal D surface charge के बराबर असतत होता है, अतः normal E भी सामान्यतः असतत होता है; tangential E सतत होता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q41 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Electromagnetics",
+  "topic": "Attenuation in conducting medium",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A uniform plane wave propagating in a medium has E = 2e^(−αz) sin(10⁸t − βz) a_x V/m, if the medium is characterized by ε_r = 1, μ_r = 20 and σ = 3 S/m. The values of α and β are respectively",
+  "options": [
+   "30.70 Np/m, 30.70 rad/m",
+   "61.40 Np/m, 61.40 rad/m",
+   "122.80 Np/m, 122.80 rad/m",
+   "15.35 Np/m, 15.35 rad/m"
+  ],
+  "answer": 1,
+  "solution": "σ/(ωε) is very large, so it is a good conductor: α = β = √(ωμσ/2) = √(10⁸×20×4π×10⁻⁷×3/2) ≈ 61.4.",
+  "question_hi": "Medium में uniform plane wave E = 2e^(−αz) sin(10⁸t − βz) a_x V/m है, medium के ε_r = 1, μ_r = 20 और σ = 3 S/m हैं। α और β के मान क्रमशः हैं",
+  "options_hi": [
+   "30.70 Np/m, 30.70 rad/m",
+   "61.40 Np/m, 61.40 rad/m",
+   "122.80 Np/m, 122.80 rad/m",
+   "15.35 Np/m, 15.35 rad/m"
+  ],
+  "solution_hi": "σ/(ωε) बहुत बड़ा है, अतः यह good conductor है: α = β = √(ωμσ/2) = √(10⁸×20×4π×10⁻⁷×3/2) ≈ 61.4।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q42 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Electromagnetics",
+  "topic": "Distortionless line parameters",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A distortionless transmission line has characteristic impedance 60 Ω, wave velocity 0.6c (c = speed of light in vacuum) and α = 20 mNp/m. The values of transmission line parameters R, L, G and C at 100 MHz are respectively",
+  "options": [
+   "1.2 Ω/m, 333 nH/m, 333 µS/m, 92.59 pF/m",
+   "1.2 Ω/m, 111 µH/m, 333 µS/m, 92.59 F/m",
+   "2.4 Ω/m, 333 nH/m, 333 µS/m, 92.59 F/m",
+   "2.4 Ω/m, 111 µH/m, 333 S/m, 92.59 pF/m"
+  ],
+  "answer": 0,
+  "solution": "L = Z₀/v = 60/(0.6×3×10⁸) = 333 nH/m; C = 1/(Z₀v) ≈ 92.6 pF/m; R = αZ₀ = 0.02×60 = 1.2 Ω/m; G = α/Z₀ ≈ 333 µS/m.",
+  "question_hi": "Distortionless transmission line का characteristic impedance 60 Ω, wave velocity 0.6c और α = 20 mNp/m है। 100 MHz पर R, L, G और C के मान क्रमशः हैं",
+  "options_hi": [
+   "1.2 Ω/m, 333 nH/m, 333 µS/m, 92.59 pF/m",
+   "1.2 Ω/m, 111 µH/m, 333 µS/m, 92.59 F/m",
+   "2.4 Ω/m, 333 nH/m, 333 µS/m, 92.59 F/m",
+   "2.4 Ω/m, 111 µH/m, 333 S/m, 92.59 pF/m"
+  ],
+  "solution_hi": "L = Z₀/v = 60/(0.6×3×10⁸) = 333 nH/m; C = 1/(Z₀v) ≈ 92.6 pF/m; R = αZ₀ = 0.02×60 = 1.2 Ω/m; G = α/Z₀ ≈ 333 µS/m।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q43 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Electromagnetics",
+  "topic": "Smith chart statements",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements regarding the Smith chart: 1. Smith chart is a graphical indication of the impedance of a transmission line and of the corresponding reflection coefficient as one moves along the line. 2. λ distance on the line corresponds to a 720° movement on the Smith chart. 3. The admittance chart can be obtained directly by shifting each and every point on the impedance chart by 90°. 4. Counter-clockwise movement on the chart corresponds to moving towards the generator. Which of the above statements are correct?",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "1, 2 and 4 only",
+   "2, 3 and 4 only"
+  ],
+  "answer": 0,
+  "solution": "Statements 1 and 2 are correct (λ/2 is one full 360° revolution). Admittance points are shifted by 180°, and moving towards the generator is clockwise.",
+  "question_hi": "Smith chart के कथन: 1. Smith chart line पर चलते हुए transmission line impedance और संबंधित reflection coefficient का graphical indication है। 2. Line पर λ दूरी Smith chart पर 720° movement के बराबर है। 3. Admittance chart impedance chart के प्रत्येक point को 90° shift करके मिलता है। 4. Chart पर counter-clockwise movement generator की ओर जाने के बराबर है। कौन-से कथन सही हैं?",
+  "options_hi": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "1, 2 and 4 only",
+   "2, 3 and 4 only"
+  ],
+  "solution_hi": "कथन 1 और 2 सही हैं (λ/2 एक पूर्ण 360° चक्कर है)। Admittance points 180° shift होते हैं, और generator की ओर जाना clockwise होता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q44 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Electromagnetics",
+  "topic": "Load matching statements",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements regarding load matching and impedance measurements: 1. A mismatched load can be properly matched to a line by inserting prior to the load a transmission line λ/4 long. 2. For matching a 120 Ω load to a 75 Ω line, the quarter-wave transformer must have a characteristic impedance of 190 Ω. 3. The main disadvantage of single-stub matching is that it is a narrow-band or frequency-sensitive device. Which of the above statements are not correct?",
+  "options": [
+   "1 and 2 only",
+   "2 and 3 only",
+   "1 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 0,
+  "solution": "A λ/4 section alone matches only a resistive load (position/rotation is needed in general), and the transformer impedance should be √(120×75) ≈ 95 Ω, not 190 Ω. Single-stub matching is indeed narrow-band.",
+  "question_hi": "Load matching और impedance measurements के कथन: 1. Mismatched load को load से पहले λ/4 लंबी transmission line लगाकर ठीक से match किया जा सकता है। 2. 120 Ω load को 75 Ω line से match करने के लिए quarter-wave transformer का characteristic impedance 190 Ω होना चाहिए। 3. Single-stub matching की मुख्य कमी है कि यह narrow-band/frequency-sensitive device है। कौन-से कथन सही नहीं हैं?",
+  "options_hi": [
+   "1 and 2 only",
+   "2 and 3 only",
+   "1 and 3 only",
+   "1, 2 and 3"
+  ],
+  "solution_hi": "λ/4 section अकेले केवल resistive load match करता है (सामान्यतः position/rotation चाहिए), और transformer impedance √(120×75) ≈ 95 Ω होना चाहिए, 190 Ω नहीं। Single-stub matching वास्तव में narrow-band होता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q47 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Electromagnetics",
+  "topic": "Power radiated by half-wave dipole",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A magnetic field strength of 5 µA/m is required at a point on θ = π/2, which is 2 km from a half-wave dipole antenna in air. If the radiation resistance of the half-wave dipole antenna is 73 Ω, then the power radiated by this antenna (neglecting ohmic loss) is",
+  "options": [
+   "72 mW",
+   "144 mW",
+   "158 mW",
+   "316 mW"
+  ],
+  "answer": 1,
+  "solution": "Time-average Poynting magnitude at broadside S = ηH²/2 ≈ 377×(5×10⁻⁶)²/2 ≈ 4.71×10⁻⁹ W/m². With directivity 1.64, P = S·4πr²/1.64 ≈ 0.144 W = 144 mW.",
+  "question_hi": "Half-wave dipole antenna से 2 km दूर θ = π/2 बिंदु पर magnetic field strength 5 µA/m चाहिए। Radiation resistance 73 Ω हो तो antenna द्वारा radiated power (ohmic loss नगण्य) है",
+  "options_hi": [
+   "72 mW",
+   "144 mW",
+   "158 mW",
+   "316 mW"
+  ],
+  "solution_hi": "Broadside पर time-average Poynting परिमाण S = ηH²/2 ≈ 377×(5×10⁻⁶)²/2 ≈ 4.71×10⁻⁹ W/m²। Directivity 1.64 के साथ P = S·4πr²/1.64 ≈ 0.144 W = 144 mW।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q48 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Electromagnetics",
+  "topic": "Waveguide dominant mode statements",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements regarding waveguides: 1. Cut-off frequency is the operating frequency below which attenuation occurs and above which propagation takes place. 2. The dominant mode is the mode with the lowest cut-off wavelength. 3. The dominant mode in a rectangular waveguide (for a > b) will be TE₀₁. Which of the above statements is/are not correct?",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "3 only"
+  ],
+  "answer": 2,
+  "solution": "The dominant mode has the lowest cut-off frequency (longest cut-off wavelength), and for a > b it is TE₁₀, not TE₀₁; statements 2 and 3 are not correct.",
+  "question_hi": "Waveguides के कथन: 1. Cut-off frequency वह operating frequency है जिसके नीचे attenuation और ऊपर propagation होता है। 2. Dominant mode सबसे कम cut-off wavelength वाला mode है। 3. Rectangular waveguide (a > b) में dominant mode TE₀₁ होगा। कौन-से कथन सही नहीं हैं?",
+  "options_hi": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "3 only"
+  ],
+  "solution_hi": "Dominant mode की cut-off frequency सबसे कम (cut-off wavelength सबसे लंबी) होती है, और a > b के लिए यह TE₁₀ है, TE₀₁ नहीं; कथन 2 और 3 सही नहीं हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q50 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Computer Organization",
+  "topic": "ROM statements",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements regarding Read Only Memory (ROM): 1. The stored data is lost if the power is removed. 2. It consists of an address decoder with n input lines and a programmable OR array with n output lines. 3. The minterms are ORed through programmable switches which can be made ON or OFF to select a particular minterm; the switches can be implemented by bipolar, CMOS, nMOS or pMOS technologies. 4. Mask-programmed ROMs are used where the system requires data to be stored and changed during operation. Which of the above statements are not correct?",
+  "options": [
+   "1 and 2 only",
+   "1, 3 and 4 only",
+   "1, 2 and 4 only",
+   "2, 3 and 4 only"
+  ],
+  "answer": 2,
+  "solution": "ROM is non-volatile (1 false), an n-input decoder gives 2ⁿ minterm lines, not n outputs (2 false), and mask ROM cannot be changed during operation (4 false).",
+  "question_hi": "Read Only Memory (ROM) के कथन: 1. Power हटाने पर stored data खो जाता है। 2. इसमें n input lines वाला address decoder और n output lines वाला programmable OR array होता है। 3. Minterms programmable switches से OR होते हैं, जो bipolar, CMOS, nMOS या pMOS से बन सकते हैं। 4. Mask-programmed ROMs वहाँ उपयोग होते हैं जहाँ data operation के दौरान बदलना हो। कौन-से कथन सही नहीं हैं?",
+  "options_hi": [
+   "1 and 2 only",
+   "1, 3 and 4 only",
+   "1, 2 and 4 only",
+   "2, 3 and 4 only"
+  ],
+  "solution_hi": "ROM non-volatile है (1 असत्य), n-input decoder 2ⁿ minterm lines देता है, n outputs नहीं (2 असत्य), और mask ROM operation के दौरान नहीं बदला जा सकता (4 असत्य)।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q51 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Multicore chip yield",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If each core in a 16-core processor has a yield of 90% and nothing else on the chip fails, what is the yield of the chip?",
+  "options": [
+   "(0.9)⁸",
+   "(0.9)¹⁶",
+   "(0.1)⁸",
+   "(0.1)¹⁶"
+  ],
+  "answer": 1,
+  "solution": "All 16 cores must work, so chip yield = 0.9¹⁶.",
+  "question_hi": "16-core processor के प्रत्येक core की yield 90% हो और chip पर कुछ और fail न हो तो chip की yield कितनी है?",
+  "options_hi": [
+   "(0.9)⁸",
+   "(0.9)¹⁶",
+   "(0.1)⁸",
+   "(0.1)¹⁶"
+  ],
+  "solution_hi": "सभी 16 cores का कार्य करना आवश्यक है, अतः chip yield = 0.9¹⁶।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q55 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Zero-input response of difference equation",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "What is the zero-input response of the system described by y[n] − 3y[n−1] − 4y[n−2] = 0 if y[−2] = 0 and y[−1] = 5?",
+  "options": [
+   "y_zi(n) = (−1)^(n+1) + (−4)^(n+2), n ≥ 0",
+   "y_zi(n) = (1)^(n+1) + (4)^(n+2), n ≥ 0",
+   "y_zi(n) = (−1)^(n+1) + (4)^(n+2), n ≥ 0",
+   "y_zi(n) = (1)^(n+1) + (−4)^(n+2), n ≥ 0"
+  ],
+  "answer": 2,
+  "solution": "Characteristic roots are 4 and −1, so y = A·4ⁿ + B(−1)ⁿ. Initial conditions give A = 16, B = −1, i.e. y = 4^(n+2) + (−1)^(n+1).",
+  "question_hi": "System y[n] − 3y[n−1] − 4y[n−2] = 0 का zero-input response क्या है, यदि y[−2] = 0 और y[−1] = 5 हो?",
+  "options_hi": [
+   "y_zi(n) = (−1)^(n+1) + (−4)^(n+2), n ≥ 0",
+   "y_zi(n) = (1)^(n+1) + (4)^(n+2), n ≥ 0",
+   "y_zi(n) = (−1)^(n+1) + (4)^(n+2), n ≥ 0",
+   "y_zi(n) = (1)^(n+1) + (−4)^(n+2), n ≥ 0"
+  ],
+  "solution_hi": "Characteristic roots 4 और −1 हैं, अतः y = A·4ⁿ + B(−1)ⁿ। Initial conditions से A = 16, B = −1, अर्थात y = 4^(n+2) + (−1)^(n+1)।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q57 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Antisymmetric FIR filter applications",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "An FIR filter having anti-symmetrical impulse response with even filter order can be used to design",
+  "options": [
+   "low-pass, high-pass, band-pass and band-stop filters",
+   "low-pass and band-pass filters only",
+   "high-pass and band-stop filters only",
+   "differentiator and Hilbert transformer"
+  ],
+  "answer": 3,
+  "solution": "Even order with antisymmetric impulse response is Type-III linear phase, with zeros at ω = 0 and π, suited to differentiators and Hilbert transformers.",
+  "question_hi": "Even filter order और anti-symmetrical impulse response वाला FIR filter किनके design में उपयोग हो सकता है?",
+  "options_hi": [
+   "low-pass, high-pass, band-pass and band-stop filters",
+   "low-pass and band-pass filters only",
+   "high-pass and band-stop filters only",
+   "differentiator and Hilbert transformer"
+  ],
+  "solution_hi": "Even order और antisymmetric impulse response Type-III linear phase होता है, ω = 0 और π पर zeros के साथ, जो differentiators और Hilbert transformers के लिए उपयुक्त है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q58 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Direct form II IIR realization",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An IIR filter having numerator order M and denominator order N is to be realized using direct form II structure. How many multiplications, additions and memory locations are required respectively?",
+  "options": [
+   "M+N, M+N and M+N",
+   "M+N, M+N and maximum of (M, N)",
+   "M+N+1, M+N+1 and M+N",
+   "M+N+1, M+N and maximum of (M, N)"
+  ],
+  "answer": 3,
+  "solution": "Direct form II needs M+N+1 multiplications, M+N additions and max(M,N) delay (memory) locations.",
+  "question_hi": "Numerator order M और denominator order N वाला IIR filter direct form II structure से realize करना है। Multiplications, additions और memory locations क्रमशः कितने चाहिए?",
+  "options_hi": [
+   "M+N, M+N and M+N",
+   "M+N, M+N and maximum of (M, N)",
+   "M+N+1, M+N+1 and M+N",
+   "M+N+1, M+N and maximum of (M, N)"
+  ],
+  "solution_hi": "Direct form II में M+N+1 multiplications, M+N additions और max(M,N) delay (memory) locations चाहिए।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q59 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Computer Organization",
+  "topic": "8051 accumulator addition",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In 8051, the accumulator register contains 80H and B register contains 8FH. The content of the accumulator and status of the carry flag after the addition operation are respectively",
+  "options": [
+   "0FH, 1",
+   "10FH, 0",
+   "FFH, 1",
+   "10FH, 1"
+  ],
+  "answer": 0,
+  "solution": "80H + 8FH = 10FH; the accumulator keeps the low byte 0FH and carry is set to 1.",
+  "question_hi": "8051 में accumulator में 80H और B register में 8FH है। Addition के बाद accumulator की content और carry flag की स्थिति क्रमशः हैं",
+  "options_hi": [
+   "0FH, 1",
+   "10FH, 0",
+   "FFH, 1",
+   "10FH, 1"
+  ],
+  "solution_hi": "80H + 8FH = 10FH; accumulator में निम्न byte 0FH रहता है और carry 1 set होता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q60 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Non-commutative signal operations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following operations is not commutative?",
+  "options": [
+   "Scaling and reversal of a signal x[n]",
+   "Scaling and folding of a signal x[n]",
+   "Folding and time reversal of a signal x[n]",
+   "Folding and time delaying of a signal x[n]"
+  ],
+  "answer": 3,
+  "solution": "Folding and delay do not commute: delaying then folding gives x[−n−n₀], folding then delaying gives x[−(n−n₀)] = x[−n+n₀].",
+  "question_hi": "निम्न में से कौन-सा operation commutative नहीं है?",
+  "options_hi": [
+   "Scaling and reversal of a signal x[n]",
+   "Scaling and folding of a signal x[n]",
+   "Folding and time reversal of a signal x[n]",
+   "Folding and time delaying of a signal x[n]"
+  ],
+  "solution_hi": "Folding और delay commute नहीं करते: पहले delay फिर fold करने पर x[−n−n₀], पहले fold फिर delay करने पर x[−(n−n₀)] = x[−n+n₀] मिलता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q61 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Computer Organization",
+  "topic": "TCP/IP protocol statements",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the following statements regarding the TCP/IP protocol: 1. TELNET is an application of TCP protocol. 2. SMTP provides a basic electronic mail facility and makes use of TCP to send messages to an SMTP module on another host. 3. The Internet Protocol is used at the internet layer to provide the routing function across multiple networks. Which of the above statements are correct?",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "1, 2 and 3",
+   "2 and 3 only"
+  ],
+  "answer": 2,
+  "solution": "TELNET and SMTP run over TCP, and IP provides internet-layer routing — all three.",
+  "question_hi": "TCP/IP protocol के कथन: 1. TELNET TCP protocol का application है। 2. SMTP basic electronic mail सुविधा देता है और दूसरे host के SMTP module को message भेजने में TCP उपयोग करता है। 3. Internet Protocol internet layer पर multiple networks में routing देता है। कौन-से कथन सही हैं?",
+  "options_hi": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "1, 2 and 3",
+   "2 and 3 only"
+  ],
+  "solution_hi": "TELNET और SMTP TCP पर चलते हैं, और IP internet-layer routing देता है — तीनों।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q63 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Computer Organization",
+  "topic": "OSI model statements",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements regarding the OSI model: 1. Application layer provides the control structure for communication between applications; establishes, manages and terminates connections between cooperating applications. 2. Data link layer provides for the reliable transfer of information across the physical link. 3. Transport layer provides end-to-end error recovery and flow control of data. Which of the above statements are correct?",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "1, 2 and 3",
+   "2 and 3 only"
+  ],
+  "answer": 3,
+  "solution": "Statement 1 describes the session layer, not the application layer; statements 2 and 3 correctly describe data-link and transport layers.",
+  "question_hi": "OSI model के कथन: 1. Application layer applications के बीच communication की control structure देता है; cooperating applications के बीच connections स्थापित, प्रबंधित और समाप्त करता है। 2. Data link layer physical link पर information का reliable transfer देता है। 3. Transport layer end-to-end error recovery और flow control देता है। कौन-से कथन सही हैं?",
+  "options_hi": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "1, 2 and 3",
+   "2 and 3 only"
+  ],
+  "solution_hi": "कथन 1 session layer का वर्णन है, application layer का नहीं; कथन 2 और 3 data-link और transport layers का सही वर्णन हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q65 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "Cellular signal-to-interference ratio",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If a cellular system has p co-channel interfering cells, S is the desired signal power from the serving base station and I_p is the interference power from the p-th interfering co-channel cell base station, then the signal-to-interference ratio for a mobile receiver in the functioning cell is",
+  "options": [
+   "S/(2·ΣI_p)",
+   "2S/(ΣI_p)",
+   "S/(ΣI_p)",
+   "pS/(ΣI_p)"
+  ],
+  "answer": 2,
+  "solution": "SIR is desired power divided by total co-channel interference power, S/ΣI_p.",
+  "question_hi": "Cellular system में p co-channel interfering cells हों, S serving base station से desired signal power और I_p p-th interfering cell से interference power हो तो mobile receiver का signal-to-interference ratio है",
+  "options_hi": [
+   "S/(2·ΣI_p)",
+   "2S/(ΣI_p)",
+   "S/(ΣI_p)",
+   "pS/(ΣI_p)"
+  ],
+  "solution_hi": "SIR desired power को कुल co-channel interference power से भाग देने पर मिलता है, S/ΣI_p।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q67 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "GEO free-space loss",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "For a GEO satellite, what is the free-space loss (in dB) at the equator in terms of carrier wavelength λ (in metres)?",
+  "options": [
+   "20 log λ + 21.98",
+   "−20 log λ + 173.07",
+   "20 log λ − 173.07",
+   "−20 log λ + 21.98"
+  ],
+  "answer": 1,
+  "solution": "L = 20 log(4πd/λ) with d ≈ 35786 km gives 20 log(4π×3.5786×10⁷) − 20 log λ ≈ 173.07 − 20 log λ dB.",
+  "question_hi": "GEO satellite के लिए equator पर free-space loss (dB में) carrier wavelength λ (metres में) के पदों में क्या है?",
+  "options_hi": [
+   "20 log λ + 21.98",
+   "−20 log λ + 173.07",
+   "20 log λ − 173.07",
+   "−20 log λ + 21.98"
+  ],
+  "solution_hi": "L = 20 log(4πd/λ), d ≈ 35786 km के साथ 20 log(4π×3.5786×10⁷) − 20 log λ ≈ 173.07 − 20 log λ dB।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q68 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "Satellite coverage geometry",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If R = Earth's radius, h = orbit height, β = coverage angle, and θ = minimum elevation angle, then which one of the following relations is correct?",
+  "options": [
+   "R/(R+h) = cos(β+θ)/cos θ",
+   "R/h = cos β/cos θ",
+   "h/R = cos(β+θ)/cos β",
+   "(R+h)/h = cos(β+θ) − cos θ"
+  ],
+  "answer": 0,
+  "solution": "From the earth-station/satellite geometry, R/(R+h) = cos(β+θ)/cos θ.",
+  "question_hi": "R = पृथ्वी की त्रिज्या, h = orbit height, β = coverage angle और θ = न्यूनतम elevation angle हो तो कौन-सा संबंध सही है?",
+  "options_hi": [
+   "R/(R+h) = cos(β+θ)/cos θ",
+   "R/h = cos β/cos θ",
+   "h/R = cos(β+θ)/cos β",
+   "(R+h)/h = cos(β+θ) − cos θ"
+  ],
+  "solution_hi": "Earth-station/satellite geometry से R/(R+h) = cos(β+θ)/cos θ मिलता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q69 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "Circuit-switching network statements",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements for a public circuit-switching network: 1. Private branch exchange (PBX) is an application of circuit switching. 2. A switching centre that directly supports subscribers is known as a digital PBX. 3. The link between the subscriber and the network is also referred to as the local loop. Which of the above statements are correct?",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "1, 2 and 3",
+   "2 and 3 only"
+  ],
+  "answer": 1,
+  "solution": "PBX is a circuit-switching application and the subscriber link is the local loop; a centre directly supporting subscribers is a local exchange, not a digital PBX.",
+  "question_hi": "Public circuit-switching network के कथन: 1. Private branch exchange (PBX) circuit switching का application है। 2. Subscribers को सीधे support करने वाला switching centre digital PBX कहलाता है। 3. Subscriber और network के बीच link local loop कहलाता है। कौन-से कथन सही हैं?",
+  "options_hi": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "1, 2 and 3",
+   "2 and 3 only"
+  ],
+  "solution_hi": "PBX circuit-switching application है और subscriber link local loop है; subscribers को सीधे support करने वाला centre local exchange है, digital PBX नहीं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q70 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "Cellular system statements",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements regarding the cellular system/network: 1. Cellular systems use open-loop power control and closed-loop power control. 2. For an FDMA system, the capacity of a cell is more as compared to the number of frequency channels allocated to it. 3. A cell has L potential subscribers and is able to handle N simultaneous users; if L > N, the system is referred to as nonblocking. Which of the above statements are not correct?",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "1, 2 and 3",
+   "2 and 3 only"
+  ],
+  "answer": 3,
+  "solution": "FDMA cell capacity equals its allocated channels, and L > N means the system can block; statements 2 and 3 are not correct.",
+  "question_hi": "Cellular system/network के कथन: 1. Cellular systems open-loop और closed-loop power control उपयोग करते हैं। 2. FDMA system में cell की capacity उसे आवंटित frequency channels से अधिक होती है। 3. Cell में L potential subscribers और N simultaneous users की क्षमता हो; L > N हो तो system nonblocking कहलाता है। कौन-से कथन सही नहीं हैं?",
+  "options_hi": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "1, 2 and 3",
+   "2 and 3 only"
+  ],
+  "solution_hi": "FDMA cell capacity आवंटित channels के बराबर होती है, और L > N का अर्थ है system block कर सकता है; कथन 2 और 3 सही नहीं हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q72 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Communications",
+  "topic": "Optical fiber advantages",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the following statements regarding the advantages of optical fiber communication: 1. Enormous potential bandwidth. 2. Electrical isolation. 3. Immunity to interference and crosstalk. 4. System reliability and ease of maintenance. Which of the above statements are correct?",
+  "options": [
+   "1 and 4 only",
+   "2, 3 and 4 only",
+   "1, 2 and 3 only",
+   "1, 2, 3 and 4"
+  ],
+  "answer": 3,
+  "solution": "All four are recognized advantages of optical fiber communication.",
+  "question_hi": "Optical fiber communication के लाभों के कथन: 1. विशाल potential bandwidth। 2. Electrical isolation। 3. Interference और crosstalk से immunity। 4. System reliability और maintenance की सरलता। कौन-से कथन सही हैं?",
+  "options_hi": [
+   "1 and 4 only",
+   "2, 3 and 4 only",
+   "1, 2 and 3 only",
+   "1, 2, 3 and 4"
+  ],
+  "solution_hi": "चारों optical fiber communication के मान्य लाभ हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q74 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "JFET drain current statements",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements regarding n-channel JFET: 1. The maximum drain current I_DSS occurs when gate-to-source voltage V_GS = 0 V and drain-to-source voltage V_DS > |V_p| (V_p is pinch-off voltage). 2. For gate-to-source voltage V_GS less than the pinch-off level, the drain current is 0 A. 3. For all levels of V_GS between 0 V and the pinch-off level, the current I_D will range between I_DSS and 0 A respectively. Which of the above statements are correct?",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "1, 2 and 3",
+   "2 and 3 only"
+  ],
+  "answer": 2,
+  "solution": "All three describe normal JFET saturation behaviour between V_GS = 0 and pinch-off.",
+  "question_hi": "N-channel JFET के कथन: 1. अधिकतम drain current I_DSS तब होता है जब V_GS = 0 V और V_DS > |V_p| हो। 2. Pinch-off level से कम V_GS पर drain current 0 A होता है। 3. 0 V और pinch-off level के बीच सभी V_GS पर I_D, I_DSS और 0 A के बीच रहता है। कौन-से कथन सही हैं?",
+  "options_hi": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "1, 2 and 3",
+   "2 and 3 only"
+  ],
+  "solution_hi": "तीनों V_GS = 0 और pinch-off के बीच सामान्य JFET saturation व्यवहार बताते हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q75 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Half-wave rectifier diode voltage",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "In a half-wave rectifier, the internal resistance of a diode R_f is 20 Ω and load resistance R_L is 1 kΩ. The input a.c. source has r.m.s. voltage 110 V. What is the d.c. voltage across the diode?",
+  "options": [
+   "−28.54 V",
+   "−38.54 V",
+   "−48.54 V",
+   "−58.54 V"
+  ],
+  "answer": 2,
+  "solution": "V_m = 110√2 ≈ 155.6 V. Average load voltage = (V_m/π)·R_L/(R_L+R_f) ≈ 48.5 V, and the average diode voltage is the negative of this, ≈ −48.54 V.",
+  "question_hi": "Half-wave rectifier में diode का internal resistance R_f = 20 Ω और load resistance R_L = 1 kΩ है। Input a.c. source का r.m.s. voltage 110 V है। Diode पर d.c. voltage कितना है?",
+  "options_hi": [
+   "−28.54 V",
+   "−38.54 V",
+   "−48.54 V",
+   "−58.54 V"
+  ],
+  "solution_hi": "V_m = 110√2 ≈ 155.6 V। औसत load voltage = (V_m/π)·R_L/(R_L+R_f) ≈ 48.5 V, और औसत diode voltage इसका ऋणात्मक, ≈ −48.54 V है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q78 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Op-amp slew rate and gain",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the maximum closed-loop voltage gain that can be used when the input signal varies by 0.2 V in 10 µs with an op-amp slew rate SR = 2 V/µs?",
+  "options": [
+   "40",
+   "50",
+   "80",
+   "100"
+  ],
+  "answer": 3,
+  "solution": "Input rate = 0.2 V/10 µs = 0.02 V/µs. Maximum gain = SR/input rate = 2/0.02 = 100.",
+  "question_hi": "Input signal 10 µs में 0.2 V बदलता हो और op-amp slew rate SR = 2 V/µs हो तो उपयोग किया जा सकने वाला अधिकतम closed-loop voltage gain कितना है?",
+  "options_hi": [
+   "40",
+   "50",
+   "80",
+   "100"
+  ],
+  "solution_hi": "Input दर = 0.2 V/10 µs = 0.02 V/µs। अधिकतम gain = SR/input दर = 2/0.02 = 100।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q80 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Electronics",
+  "topic": "Negative feedback advantages",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements for negative feedback: 1. It has more linear operation. 2. It has improved frequency response. 3. It has better stabilized voltage gain. 4. It has higher output impedance. Which of the above statements are correct?",
+  "options": [
+   "1 and 2 only",
+   "2 and 3 only",
+   "1, 2 and 3 only",
+   "2, 3 and 4 only"
+  ],
+  "answer": 2,
+  "solution": "Negative feedback improves linearity, bandwidth/frequency response and gain stability; output impedance change depends on topology and generally falls for voltage sampling, so statement 4 is not generally correct.",
+  "question_hi": "Negative feedback के कथन: 1. Operation अधिक linear होता है। 2. Frequency response सुधरता है। 3. Voltage gain अधिक stabilized होता है। 4. Output impedance अधिक होता है। कौन-से कथन सही हैं?",
+  "options_hi": [
+   "1 and 2 only",
+   "2 and 3 only",
+   "1, 2 and 3 only",
+   "2, 3 and 4 only"
+  ],
+  "solution_hi": "Negative feedback linearity, bandwidth/frequency response और gain stability सुधारता है; output impedance में परिवर्तन topology पर निर्भर है और voltage sampling में सामान्यतः घटता है, अतः कथन 4 सामान्यतः सही नहीं है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q82 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Digital Circuits",
+  "topic": "Moore and Mealy model statements",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements regarding the Moore and Mealy models: 1. In the Mealy circuit, the final output depends only on the present state of memory elements. 2. In the Moore circuit, output can change in between the clock edges if the external inputs change. 3. The implementation of a logic function equivalently in a Mealy circuit needs more number of states than a Moore circuit. Which of the above statements are not correct?",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "1, 2 and 3",
+   "2 and 3 only"
+  ],
+  "answer": 2,
+  "solution": "Mealy output depends on state and input; Moore output changes only with state (at clock edges); Mealy usually needs fewer states. All three statements are not correct.",
+  "question_hi": "Moore और Mealy models के कथन: 1. Mealy circuit में final output केवल memory elements की present state पर निर्भर करता है। 2. Moore circuit में external inputs बदलने पर output clock edges के बीच बदल सकता है। 3. Mealy circuit में logic function के implementation को Moore circuit से अधिक states चाहिए। कौन-से कथन सही नहीं हैं?",
+  "options_hi": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "1, 2 and 3",
+   "2 and 3 only"
+  ],
+  "solution_hi": "Mealy output state और input पर निर्भर करता है; Moore output केवल state के साथ (clock edges पर) बदलता है; Mealy को सामान्यतः कम states चाहिए। तीनों कथन सही नहीं हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q84 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Computer Organization",
+  "topic": "PROM and EPROM statements",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements regarding PROM/EPROM: 1. The erasable programmable ROM using ultraviolet erasing is known as EPROM. 2. The ROM that makes use of electrical voltage for erasing is known as electrically alterable ROM. 3. A PROM can be programmed many times after fabrication. Which of the above statements are correct?",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "1, 2 and 3",
+   "2 and 3 only"
+  ],
+  "answer": 0,
+  "solution": "UV-erasable ROM is EPROM and electrically erasable ROM is EAROM/EEPROM; a PROM is programmable only once.",
+  "question_hi": "PROM/EPROM के कथन: 1. Ultraviolet erasing वाली erasable programmable ROM EPROM कहलाती है। 2. Electrical voltage से erasing वाली ROM electrically alterable ROM कहलाती है। 3. PROM fabrication के बाद कई बार program हो सकती है। कौन-से कथन सही हैं?",
+  "options_hi": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "1, 2 and 3",
+   "2 and 3 only"
+  ],
+  "solution_hi": "UV-erasable ROM EPROM है और electrically erasable ROM EAROM/EEPROM है; PROM केवल एक बार program होती है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q88 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Electric Circuits",
+  "topic": "Dual networks statements",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements regarding duality: 1. Dual networks are obtained for both a.c. and d.c. circuits and they are based on Kirchhoff's laws. 2. Dual circuits are not obtained in planar networks. 3. Two networks are said to be dual networks if mesh equations of one network have the same form as the nodal equations of the other. Which of the above statements are correct?",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 1,
+  "solution": "Duality rests on Kirchhoff's laws and mesh/nodal equation correspondence; duals exist only for planar networks, so statement 2 is false.",
+  "question_hi": "Duality के कथन: 1. Dual networks a.c. और d.c. दोनों circuits के लिए मिलते हैं और Kirchhoff's laws पर आधारित हैं। 2. Planar networks में dual circuits नहीं मिलते। 3. दो networks dual कहलाते हैं यदि एक के mesh equations दूसरे के nodal equations के समान रूप के हों। कौन-से कथन सही हैं?",
+  "options_hi": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "solution_hi": "Duality Kirchhoff's laws और mesh/nodal equation संगति पर आधारित है; duals केवल planar networks के लिए होते हैं, अतः कथन 2 असत्य है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q92 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Electric Circuits",
+  "topic": "LC immittance function",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Which one of the following is an LC immittance function?",
+  "options": [
+   "Z(s) = Ks(s²+4)/[(s²+1)(s²+3)]",
+   "Z(s) = (s⁴+4s²+5)/s",
+   "Z(s) = K(s²+1)(s²+9)/[(s²+2)(s²+10)]",
+   "Z(s) = s(s²+4)/(3s⁴+6s²)"
+  ],
+  "answer": 0,
+  "solution": "Option (a) has interlaced poles and zeros on the jω axis with a zero at the origin, the LC immittance pattern; the others fail the pole/zero-at-origin-or-infinity and interlacing conditions.",
+  "question_hi": "निम्न में से कौन LC immittance function है?",
+  "options_hi": [
+   "Z(s) = Ks(s²+4)/[(s²+1)(s²+3)]",
+   "Z(s) = (s⁴+4s²+5)/s",
+   "Z(s) = K(s²+1)(s²+9)/[(s²+2)(s²+10)]",
+   "Z(s) = s(s²+4)/(3s⁴+6s²)"
+  ],
+  "solution_hi": "विकल्प (a) में jω axis पर interlaced poles और zeros हैं, origin पर zero के साथ, जो LC immittance pattern है; बाकी origin/infinity पर pole/zero और interlacing शर्तों पर विफल हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2021,
+  "source": "UPSC ESE (Preliminary) 2021 Electronics & Telecommunication Paper-II Q93 — https://www.adda247.com/jobs/wp-content/uploads/sites/12/2023/01/28115328/E-N-T-2021.pdf ; answer independently verified, official key not available online",
+  "subject": "Electric Circuits",
+  "topic": "Positive real function properties",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following is not a property of a positive real function?",
+  "options": [
+   "If F(s) is positive real, then 1/F(s) is not positive real.",
+   "The sum of positive real functions is positive real.",
+   "The poles and zeros of a positive real function cannot be in the right half of the s-plane.",
+   "Only simple poles with real positive residues can exist on the jω axis."
+  ],
+  "answer": 0,
+  "solution": "The reciprocal of a positive real function is also positive real, so statement (a) is not a property; the others are.",
+  "question_hi": "निम्न में से कौन positive real function का गुण नहीं है?",
+  "options_hi": [
+   "If F(s) is positive real, then 1/F(s) is not positive real.",
+   "The sum of positive real functions is positive real.",
+   "The poles and zeros of a positive real function cannot be in the right half of the s-plane.",
+   "Only simple poles with real positive residues can exist on the jω axis."
+  ],
+  "solution_hi": "Positive real function का reciprocal भी positive real होता है, अतः कथन (a) गुण नहीं है; बाकी हैं।"
+ }
+]
