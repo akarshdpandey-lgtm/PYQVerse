@@ -1,0 +1,28 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2012,
+  "source": "GATE CS 2012 Q32; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2012/#q-gate-cse-operating-system-process-synchronization-29 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2012/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Operating Systems",
+  "topic": "Process Synchronization",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Fetch_And_Add(X,i) is an atomic Read-Modify-Write instruction that reads the value of memory location X, increments it by the value i, and returns the old value of X. It is used in the pseudocode shown below to implement a busy-wait lock. L is an unsigned integer shared variable initialized to 0. The value of 0 corresponds to lock being available, while any non-zero value corresponds to the lock being not available. AcquireLock(L){\n while (Fetch_And_Add(L,1))\n L = 1;\n}\nReleaseLock(L){\n L = 0;\n} This implementation",
+  "options": [
+   "fails as L can overflow",
+   "fails as L can take on a non-zero value when the lock is actually available",
+   "works correctly but may starve some processes",
+   "works correctly without starvation"
+  ],
+  "answer": 1,
+  "solution": "A waiting process can be delayed between Fetch_And_Add and the assignment L = 1; after the holder releases (L = 0) and another process acquires, the delayed assignment / increments can leave L non-zero even though the lock is actually available, so later acquirers spin forever. It fails for that reason.",
+  "question_hi": "Fetch_And_Add(X,i) परमाण्विक पठन-परिवर्तन-लेखन निर्देश है जो मेमोरी स्थान X का मान पढ़ता है, उसमें i जोड़ता है और X का पुराना मान लौटाता है। इसका उपयोग व्यस्त-प्रतीक्षा लॉक लागू करने के छद्मकोड में होता है। L अहस्ताक्षरित पूर्णांक साझा चर है, प्रारंभ में 0। 0 का अर्थ लॉक उपलब्ध है, शून्येतर का अर्थ लॉक उपलब्ध नहीं है। AcquireLock(L){ while (Fetch_And_Add(L,1)) L = 1; } ReleaseLock(L){ L = 0; } यह कार्यान्वयन",
+  "options_hi": [
+   "असफल है क्योंकि L अतिप्रवाह कर सकता है",
+   "असफल है क्योंकि लॉक वास्तव में उपलब्ध होने पर भी L शून्येतर मान ले सकता है",
+   "सही काम करता है परंतु कुछ प्रोसेसों को भूखा रख सकता है",
+   "बिना भुखमरी के सही काम करता है"
+  ],
+  "solution_hi": "प्रतीक्षारत प्रोसेस Fetch_And_Add और L = 1 असाइनमेंट के बीच विलंबित हो सकता है, जिससे लॉक उपलब्ध होने पर भी L शून्येतर रह सकता है; अतः यह असफल है।"
+ }
+]

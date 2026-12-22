@@ -1,0 +1,184 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2009,
+  "source": "GATE CS 2009 Q23; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2009/#q-gate-cse-discrete-mathematics-propositional-logic-35 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2009/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Discrete Mathematics",
+  "topic": "Propositional Logic",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following is the most appropriate logical formula to represent\n the statement? \n\"Gold and silver ornaments are precious\".\n The following notations are used: \n G(x): x is a gold ornament\nS(x): x is a silver ornament\nP(x): x is precious",
+  "options": [
+   "$\\forall x(P(x)\\rightarrow (G(x)\\wedge S(x)))$",
+   "$\\forall x((G(x) \\wedge S(x)) \\rightarrow P(x))$",
+   "$\\exists x((G(x) \\wedge S(x)) \\rightarrow P(x))$",
+   "$\\forall x((G(x) \\vee S(x)) \\rightarrow P(x))$"
+  ],
+  "answer": 3,
+  "solution": "Each ornament that is gold or silver is precious: ∀x((G(x) ∨ S(x)) → P(x)).",
+  "question_hi": "निम्न कथन को व्यक्त करने हेतु सबसे उपयुक्त तार्किक सूत्र कौन-सा है? \"सोने और चाँदी के आभूषण बहुमूल्य हैं।\" संकेत: G(x): x सोने का आभूषण है; S(x): x चाँदी का आभूषण है; P(x): x बहुमूल्य है।",
+  "options_hi": [
+   "$\\forall x(P(x)\\rightarrow (G(x)\\wedge S(x)))$",
+   "$\\forall x((G(x) \\wedge S(x)) \\rightarrow P(x))$",
+   "$\\exists x((G(x) \\wedge S(x)) \\rightarrow P(x))$",
+   "$\\forall x((G(x) \\vee S(x)) \\rightarrow P(x))$"
+  ],
+  "solution_hi": "प्रत्येक आभूषण जो सोने का या चाँदी का है, बहुमूल्य है: ∀x((G(x) ∨ S(x)) → P(x))।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2009,
+  "source": "GATE CS 2009 Q29; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2009/#q-gate-cse-computer-organization-cache-memory-51 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2009/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Computer Organization",
+  "topic": "Cache Memory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider a 4-way set associative cache (initially empty) with total 16 cache\n blocks. The main memory consists of 256 blocks and the request for memory\n blocks is in the following order: \n 0, 255, 1, 4, 3, 8, 133, 159, 216, 129, 63, 8, 48, 32, 73, 92, 155. \n Which one of the following memory block will NOT be in cache if LRU replacement\n policy is used?",
+  "options": [
+   "3",
+   "8",
+   "129",
+   "216"
+  ],
+  "answer": 3,
+  "solution": "4 sets, block maps to set (block mod 4). Set 0 receives 0,4,8,216, then 8 (hit), 48, 32, 92; LRU evictions remove 0, 4 and finally 216. So 216 is not in cache.",
+  "question_hi": "4-वे सेट-सहयोगी कैश (प्रारंभ में रिक्त) पर विचार करें जिसमें कुल 16 कैश ब्लॉक हैं। मुख्य मेमोरी में 256 ब्लॉक हैं और मेमोरी ब्लॉकों का अनुरोध क्रम है: 0, 255, 1, 4, 3, 8, 133, 159, 216, 129, 63, 8, 48, 32, 73, 92, 155। LRU प्रतिस्थापन नीति उपयोग होने पर कौन-सा मेमोरी ब्लॉक कैश में नहीं होगा?",
+  "options_hi": [
+   "3",
+   "8",
+   "129",
+   "216"
+  ],
+  "solution_hi": "4 सेट हैं, ब्लॉक सेट (ब्लॉक mod 4) में जाता है। सेट 0 में 0,4,8,216, फिर 8 (हिट), 48, 32, 92 आते हैं; LRU निष्कासन से अंततः 216 हटता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2009,
+  "source": "GATE CS 2009 Q44; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2009/#q-gate-cse-data-structure-b-plus-tree-7 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2009/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Data Structures and Algorithms",
+  "topic": "B+ Tree",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The following key values are inserted into a B+ tree in which order of the internal nodes is 3, and that of the leaf nodes is 2, in the sequence given below. The order of internal nodes is the maximum number of tree pointers in each node, and the order of leaf nodes is the maximum number of data items that can be stored in it. The B+ - tree is initially empty. \n 10, 3, 6, 8, 4, 2, 1 \n The maximum number of times leaf nodes would get split up as a result of these insertions is",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 2,
+  "solution": "Inserting 10,3,6,8,4,2,1 into a B+ tree with leaf capacity 2 splits leaves on inserting 6, 8, 4 and 1 (depending on split distribution, at most 4 leaf splits).",
+  "question_hi": "B+ वृक्ष में कुंजी मान डाले जाते हैं जिसमें आंतरिक नोडों का क्रम 3 और पत्ती नोडों का क्रम 2 है, क्रम: 10, 3, 6, 8, 4, 2, 1। आंतरिक नोडों का क्रम प्रत्येक नोड में वृक्ष पॉइंटरों की अधिकतम संख्या है, पत्ती नोडों का क्रम उनमें रखे जा सकने वाले डेटा आइटमों की अधिकतम संख्या है। B+ वृक्ष प्रारंभ में रिक्त है। इन निवेशों के परिणामस्वरूप पत्ती नोड अधिकतम कितनी बार विभाजित होंगे?",
+  "options_hi": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "solution_hi": "पत्ती क्षमता 2 वाले B+ वृक्ष में 10,3,6,8,4,2,1 डालने पर अधिकतम 4 बार पत्ती विभाजन होता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2009,
+  "source": "GATE CS 2009 Q35; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2009/#q-gate-cse-algorithm-recurrence-relation-18 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2009/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Recurrence Relation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The running time of an algorithm is represented by the following recurrence relation:\n $T(n)=\\left\\{\\begin{matrix} n & n\\leq 3\\\\ T(\\frac{n}{3})+cn& otherwise \\end{matrix}\\right.$ \n Which one of the following represents the time complexity of the algorithm?",
+  "options": [
+   "$\\theta$ (n)",
+   "$\\theta$ (n log n)",
+   "$\\theta (n^{2})$",
+   "$\\theta (n^{2} logn)$"
+  ],
+  "answer": 0,
+  "solution": "T(n) = T(n/3) + cn unrolls to cn(1 + 1/3 + 1/9 + ...) = Θ(n).",
+  "question_hi": "एल्गोरिथ्म का चलन समय पुनरावृत्ति संबंध T(n) = n यदि n ≤ 3, अन्यथा T(n/3) + cn से निरूपित है। निम्न में से कौन-सा एल्गोरिथ्म की समय जटिलता निरूपित करता है?",
+  "options_hi": [
+   "$\\theta$ (n)",
+   "$\\theta$ (n log n)",
+   "$\\theta (n^{2})$",
+   "$\\theta (n^{2} logn)$"
+  ],
+  "solution_hi": "T(n) = T(n/3) + cn का विस्तार cn(1 + 1/3 + 1/9 + ...) = Θ(n) देता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2009,
+  "source": "GATE CS 2009 Q53; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2009/#q-gate-cse-algorithm-dynamic-programming-12 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2009/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Dynamic Programming",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A sub-sequence of a given sequence is just the given sequence with some elements (possibly none or all) left out. We are given two sequences X[m] and Y[n] of lengths m and n, respectively, with indexes of X and Y starting from 0. \nWe wish to find the length of the longest common sub-sequence (LCS) of x[m] and Y[n] as l(m,n), where an incomplete recursive definition for the function l(i,j) to compute the length of the LCS of x[m] and Y[n] is given below:\n l(i, j) = 0, if either i=0 or j=0\n= expr1, if i,j>0 and x [i-1] = Y [j -1]\n= expr2, if i,j>0 and x [i-1] != Y [j -1] Which one of the following options is correct?",
+  "options": [
+   "expr1 = l(i-1, j) + 1",
+   "expr1 = l(i, j-1)",
+   "expr2 = max (l(i-1, j), l(i,j-1))",
+   "expr2 = max(l(i-1, j-1), l(i,j))"
+  ],
+  "answer": 2,
+  "solution": "If last characters differ, LCS is the better of dropping one character from either sequence: expr2 = max(l(i-1,j), l(i,j-1)).",
+  "question_hi": "उप-अनुक्रम दिया गया अनुक्रम है जिसमें कुछ अवयव छोड़े गए हों। दो अनुक्रम X[m] और Y[n] लंबाई m और n के हैं, सूचकांक 0 से प्रारंभ होते हैं। X[m] और Y[n] के सबसे लंबे सामान्य उप-अनुक्रम (LCS) की लंबाई l(m,n) है, जहाँ l(i,j) की अपूर्ण पुनरावर्ती परिभाषा: l(i,j) = 0 यदि i=0 या j=0; = expr1 यदि i,j>0 और X[i-1] = Y[j-1]; = expr2 यदि i,j>0 और X[i-1] ≠ Y[j-1]। निम्न में से कौन-सा विकल्प सही है?",
+  "options_hi": [
+   "expr1 = l(i-1, j) + 1",
+   "expr1 = l(i, j-1)",
+   "expr2 = max (l(i-1, j), l(i,j-1))",
+   "expr2 = max(l(i-1, j-1), l(i,j))"
+  ],
+  "solution_hi": "अंतिम वर्ण भिन्न हों तो किसी एक अनुक्रम से एक वर्ण छोड़ने का बेहतर विकल्प लिया जाता है: expr2 = max(l(i-1,j), l(i,j-1))।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2009,
+  "source": "GATE CS 2009 Q42; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2009/#q-gate-cse-compiler-design-parsing-48 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2009/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Compiler Design",
+  "topic": "Parsing",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following statements are TRUE? \n I There exist parsing algorithms for some programming languages whose\n complexities are less than $\\theta (n^{3})$ . \n II A programming language which allows recursion can be implemented with static storage allocation. \n III No L-attributed definition can be evaluated in the framework of bottom-up parsing.\n IV Code improving transformations can be performed at both source language and intermediate code level.",
+  "options": [
+   "I and II",
+   "I and IV",
+   "III and IV",
+   "I, III and IV"
+  ],
+  "answer": 1,
+  "solution": "I is true (e.g. LR parsing is linear). II is false (recursion needs a stack). III is false (L-attributed definitions can be evaluated in bottom-up parsing with suitable transformations). IV is true. So I and IV.",
+  "question_hi": "निम्न में से कौन-से कथन सत्य हैं? I कुछ प्रोग्रामिंग भाषाओं के लिए पार्सिंग एल्गोरिथ्म हैं जिनकी जटिलता θ(n^3) से कम है। II पुनरावर्तन अनुमत करने वाली प्रोग्रामिंग भाषा स्थिर भंडारण आवंटन से लागू की जा सकती है। III कोई L-गुण परिभाषा नीचे-से-ऊपर पार्सिंग के ढाँचे में मूल्यांकित नहीं की जा सकती। IV कोड सुधार रूपांतरण स्रोत भाषा और मध्यवर्ती कोड दोनों स्तरों पर किए जा सकते हैं।",
+  "options_hi": [
+   "I और II",
+   "I और IV",
+   "III और IV",
+   "I, III और IV"
+  ],
+  "solution_hi": "I सत्य है (LR पार्सिंग रैखिक है), II असत्य है (पुनरावर्तन हेतु स्टैक चाहिए), III असत्य है, IV सत्य है; अतः I और IV।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2009,
+  "source": "GATE CS 2009 Q33; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2009/#q-gate-cse-operating-system-process-synchronization-32 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2009/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Operating Systems",
+  "topic": "Process Synchronization",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The enter_CS() and leave_CS() functions to implement critical section of a\n process are realized using test-and-set instruction as follows:\n void enter_CS(x)\n{\n while test-and-set(x) ;\n}\nvoid leave_CS(x)\n{\n x=0;\n} \n In the above solution, x is a memory location associated with the CS and is nitialized to 0.\n Now consider the following statements: \n I. The above solution to CS problem is deadlock-free \n II. The solution is starvation free. \n III. The processes enter CS in FIFO order.\n IV More than one process can enter CS at the same time.\n Which of the above statements is TRUE?",
+  "options": [
+   "I only",
+   "I and II",
+   "II and III",
+   "IV only"
+  ],
+  "answer": 0,
+  "solution": "Test-and-set spin lock guarantees mutual exclusion and deadlock-freedom (I), but a process can be overtaken repeatedly, so it is not starvation-free or FIFO. Only I is true.",
+  "question_hi": "प्रोसेस के क्रांतिक खंड को लागू करने हेतु enter_CS() और leave_CS() फलन test-and-set निर्देश से बनाए गए हैं: void enter_CS(x){ while test-and-set(x); } void leave_CS(x){ x = 0; } x क्रांतिक खंड से जुड़ा मेमोरी स्थान है, प्रारंभ में 0। कथन: I उपरोक्त हल गतिरोध-मुक्त है। II हल भुखमरी-मुक्त है। III प्रोसेस FIFO क्रम में क्रांतिक खंड में प्रवेश करते हैं। IV एक से अधिक प्रोसेस एक ही समय क्रांतिक खंड में प्रवेश कर सकते हैं। कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "केवल I",
+   "I और II",
+   "II और III",
+   "केवल IV"
+  ],
+  "solution_hi": "test-and-set स्पिन लॉक पारस्परिक अपवर्जन और गतिरोध-मुक्ति देता है, परंतु भुखमरी-मुक्त या FIFO नहीं है; केवल I सत्य है।"
+ }
+]

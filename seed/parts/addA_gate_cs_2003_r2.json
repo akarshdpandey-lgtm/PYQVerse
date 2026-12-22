@@ -1,0 +1,860 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q72; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-discrete-mathematics-propositional-logic-53 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Discrete Mathematics",
+  "topic": "Propositional Logic",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The following resolution rule is used in logic programming: \n Derive clause(P $\\vee$ Q) from clauses (P $\\vee$ R),(Q $\\vee \\neg$ R) \n Which of the following statements related to this rule is FALSE?",
+  "options": [
+   "$((P \\vee R) \\wedge (Q \\vee \\neg R)) \\Rightarrow (P \\vee Q)$ is logically valid",
+   "$(P \\vee Q) \\Rightarrow ((P \\vee R)\\wedge (Q \\vee \\neg R))$ is logically valid",
+   "$(P \\vee Q)$ is satisfiable if and only if $(P \\vee R)\\wedge (Q \\vee \\neg R)$ \n is satisfiable",
+   "$(P \\vee Q)\\Rightarrow$ FALSE if and only if both P and Q are unsatisfiable"
+  ],
+  "answer": 1,
+  "solution": "Resolution is sound but not reversible: (P ∨ Q) does not imply (P ∨ R) ∧ (Q ∨ ¬R) (take P true, Q and R false). Hence statement B is false.",
+  "question_hi": "तर्क प्रोग्रामिंग में निम्न रिज़ॉल्यूशन नियम उपयोग होता है: खंडों (P ∨ R), (Q ∨ ¬R) से खंड (P ∨ Q) निकालो। इस नियम से संबंधित कौन-सा कथन असत्य है?",
+  "options_hi": [
+   "$((P \\vee R) \\wedge (Q \\vee \\neg R)) \\Rightarrow (P \\vee Q)$ is logically valid",
+   "$(P \\vee Q) \\Rightarrow ((P \\vee R)\\wedge (Q \\vee \\neg R))$ is logically valid",
+   "$(P \\vee Q)$ is satisfiable if and only if $(P \\vee R)\\wedge (Q \\vee \\neg R)$ \n is satisfiable",
+   "$(P \\vee Q)\\Rightarrow$ FALSE if and only if both P and Q are unsatisfiable"
+  ],
+  "solution_hi": "रिज़ॉल्यूशन सही है परंतु उत्क्रमणीय नहीं: (P ∨ Q) से (P ∨ R) ∧ (Q ∨ ¬R) नहीं निकलता, अतः कथन B असत्य है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q70; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-discrete-mathematics-graph-theory-100 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Discrete Mathematics",
+  "topic": "Graph Theory",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Let G = (V,E) be a directed graph with n vertices. A path from $v_{i}$ to $v_{j}$ in G is a sequence of vertices ( $v_{i}$ , $v_{i+1}$ ,....., $v_{j}$ ) such that ( $v_{k}$ , $v_{k+1}$ ) $\\in$ E for all k in i through j - 1. A simple path is a path in which no vertex appears more than once. \n Let A be an n x n array initialized as follows. \n $A[j,k]=\\left\\{\\begin{matrix} 1 & if (j,k) \\in E \\\\ 0& otherwise \\end{matrix}\\right.$ \n Consider the following algorithm for i = 1 to n\n for j = 1 to n\n for k = 1 to n\n A [j , k] = max (A[j, k], A[j, i] + A [i, k]); Which of the following statements is necessarily true for all j and k after termination of the above algorithm?",
+  "options": [
+   "$A[j,k]\\leq n$",
+   "If $A[j,j]\\geq n- 1$ , then G has a Hamiltonian cycle",
+   "If there exists a path from j to k,A[j,k] contains the longest path length from j to k",
+   "If there exists a path from j to k , every simple path from j to k contains at most A[j,k] edges"
+  ],
+  "answer": 3,
+  "solution": "The Floyd-Warshall-like relaxation with max computes, for each pair, an upper bound realised by walks; in particular every simple path from j to k has at most A[j,k] edges. It need not equal the longest simple path length, and A[j,k] can exceed n via repeated vertices.",
+  "question_hi": "मान लीजिए G = (V,E) n शीर्षों वाला दिष्ट ग्राफ़ है। $v_i$ से $v_j$ तक पथ शीर्षों का अनुक्रम है जिसमें क्रमागत युग्म E में हों; सरल पथ में कोई शीर्ष दोहराया नहीं जाता। A एक n x n ऐरे है: A[j,k] = 1 यदि (j,k) ∈ E, अन्यथा 0। एल्गोरिथ्म: i = 1 से n, j = 1 से n, k = 1 से n के लिए A[j,k] = max(A[j,k], A[j,i] + A[i,k])। एल्गोरिथ्म समाप्त होने के बाद सभी j और k के लिए कौन-सा कथन आवश्यक रूप से सत्य है?",
+  "options_hi": [
+   "$A[j,k]\\leq n$",
+   "यदि $A[j,j]\\geq n-1$ तो G में हैमिल्टोनियन चक्र है",
+   "यदि j से k तक पथ है, तो A[j,k] में j से k तक सबसे लंबे पथ की लंबाई है",
+   "यदि j से k तक पथ है, तो j से k तक प्रत्येक सरल पथ में अधिकतम A[j,k] किनारे हैं"
+  ],
+  "solution_hi": "max के साथ यह शिथिलन प्रत्येक युग्म के लिए ऊपरी सीमा देता है; j से k तक हर सरल पथ में अधिकतम A[j,k] किनारे होते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q40; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-discrete-mathematics-graph-theory-101 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Discrete Mathematics",
+  "topic": "Graph Theory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A graph G = (V, E) satisfies |E| $\\leq$ 3|V|-6. The min-degree of G is defined as $\\underset{v \\in V}{min}\\{degree(v)\\}$ .\n Therefore, min-degree of G cannot be",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 3,
+  "solution": "Average degree = 2|E|/|V| ≤ 6 - 12/|V| < 6, so the minimum degree is at most 5; it cannot be 6.",
+  "question_hi": "ग्राफ़ G = (V,E) के लिए |E| ≤ 3|V| - 6 है। G की न्यूनतम डिग्री min{degree(v)} है। अतः न्यूनतम डिग्री नहीं हो सकती",
+  "options_hi": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "solution_hi": "औसत डिग्री = 2|E|/|V| < 6 है, इसलिए न्यूनतम डिग्री अधिकतम 5 हो सकती है, 6 नहीं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q8; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-discrete-mathematics-graph-theory-104 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Discrete Mathematics",
+  "topic": "Graph Theory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let G be an arbitrary graph with n nodes and k components. If a vertex is removed from G, the number of components in the resultant graph must necessarily lie between.",
+  "options": [
+   "k and n",
+   "k-1 and k+1",
+   "k-1 and n-1",
+   "k+1 and n-k"
+  ],
+  "answer": 2,
+  "solution": "Removing a vertex can reduce components by at most 1 (if it was isolated) and can leave at most n-1 components (each remaining vertex isolated). So the count lies between k-1 and n-1.",
+  "question_hi": "मान लीजिए G n नोडों और k घटकों वाला मनमाना ग्राफ़ है। यदि G से एक शीर्ष हटा दिया जाए, तो परिणामी ग्राफ़ के घटकों की संख्या आवश्यक रूप से किसके बीच होगी?",
+  "options_hi": [
+   "k and n",
+   "k-1 and k+1",
+   "k-1 and n-1",
+   "k+1 and n-k"
+  ],
+  "solution_hi": "शीर्ष हटाने से घटक अधिकतम 1 घट सकते हैं और अधिकतम n-1 घटक रह सकते हैं; अतः संख्या k-1 और n-1 के बीच होती है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q61; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-discrete-mathematics-combination-19 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Discrete Mathematics",
+  "topic": "Combination",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a permutation $a_1.....a_n$ of n distinct integers, an inversion is a pair $(a_i, a_j)$ such that $i \\lt j$ and $a_i \\gt a_j$ . \nIf all permutation are equally likely, what is the expected number of inversions in a randomly chosen permutation of 1.....n?",
+  "options": [
+   "n(n - 1)/2",
+   "n(n - 1)/4",
+   "n(n + 1)/4",
+   "$2n[log_{2}n]$"
+  ],
+  "answer": 1,
+  "solution": "Each of the n(n-1)/2 pairs is inverted with probability 1/2, so the expected number is n(n-1)/4.",
+  "question_hi": "n भिन्न पूर्णांकों के क्रमचय $a_1.....a_n$ में व्युत्क्रम (inversion) वह युग्म $(a_i, a_j)$ है जिसमें i < j और $a_i > a_j$। यदि सभी क्रमचय समान रूप से संभावित हैं, तो 1.....n के यादृच्छिक क्रमचय में व्युत्क्रमों की अपेक्षित संख्या क्या है?",
+  "options_hi": [
+   "n(n - 1)/2",
+   "n(n - 1)/4",
+   "n(n + 1)/4",
+   "$2n[log_{2}n]$"
+  ],
+  "solution_hi": "n(n-1)/2 युग्मों में से प्रत्येक प्रायिकता 1/2 से व्युत्क्रमित होता है, अतः अपेक्षित संख्या n(n-1)/4 है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q4; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-discrete-mathematics-combination-23 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Discrete Mathematics",
+  "topic": "Combination",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let A be a sequence of 8 distinct integers sorted in ascending order. How many distinct pairs of sequences, B and C are there such that \n(i) each is sorted in ascending order, \n(ii) B has 5 and C has 3 elements, and \n(iii) the result of merging B and C gives A?",
+  "options": [
+   "2",
+   "30",
+   "56",
+   "256"
+  ],
+  "answer": 2,
+  "solution": "Choose which 5 of the 8 elements go to B (the rest form C); sorted order is then forced. Number = C(8,5) = 56.",
+  "question_hi": "मान लीजिए A आरोही क्रम में छाँटे गए 8 भिन्न पूर्णांकों का अनुक्रम है। अनुक्रमों B और C के कितने भिन्न युग्म हैं जिनमें (i) प्रत्येक आरोही क्रम में है, (ii) B में 5 और C में 3 अवयव हैं, और (iii) B और C को मर्ज करने से A मिलता है?",
+  "options_hi": [
+   "2",
+   "30",
+   "56",
+   "256"
+  ],
+  "solution_hi": "B के 5 अवयव 8 में से चुनने हैं; क्रम निश्चित है। संख्या = C(8,5) = 56।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q60; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-discrete-mathematics-probability-theory-79 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability Theory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A program consists of two modules executed sequentially. Let f1(t) and f2(t) respectively denote the probability density functions of time taken to execute the two modules. The probability density function of the overall time taken to execute the program is given by",
+  "options": [
+   "$f_{1}(t)+f_{2}(t)$",
+   "$\\int_{0}^{t}f_{1}(x)f_{2}(x)dx$",
+   "$\\int_{0}^{t}f_{1}(x)f_{2}(t-x)dx$",
+   "max{ $f_{1}(t),f_{2}(t)$ }"
+  ],
+  "answer": 2,
+  "solution": "Total time is the sum of the two module times; the pdf of a sum of independent variables is the convolution ∫ f1(x) f2(t-x) dx.",
+  "question_hi": "एक प्रोग्राम दो मॉड्यूलों से क्रमशः निष्पादित होता है। f1(t) और f2(t) क्रमशः दोनों मॉड्यूलों के निष्पादन समय के प्रायिकता घनत्व फलन हैं। प्रोग्राम के कुल निष्पादन समय का प्रायिकता घनत्व फलन है",
+  "options_hi": [
+   "$f_{1}(t)+f_{2}(t)$",
+   "$\\int_{0}^{t}f_{1}(x)f_{2}(x)dx$",
+   "$\\int_{0}^{t}f_{1}(x)f_{2}(t-x)dx$",
+   "max{ $f_{1}(t),f_{2}(t)$ }"
+  ],
+  "solution_hi": "कुल समय दोनों समयों का योग है; स्वतंत्र चरों के योग का घनत्व संवलन (convolution) ∫ f1(x) f2(t-x) dx होता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q32; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-discrete-mathematics-discrete-mathematics-375 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Discrete Mathematics",
+  "topic": "Discrete Mathematics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following is a valid first order formula? (Here $\\alpha$ and $\\beta$ are first order formulae with x as their only free variable)",
+  "options": [
+   "$((\\forall x)[\\alpha] \\Rightarrow (\\forall x)[\\beta]) \\Rightarrow (\\forall x)[\\alpha \\Rightarrow \\beta]$",
+   "$(\\forall x)[\\alpha] \\Rightarrow (\\exists x)[\\alpha \\wedge \\beta]$",
+   "$((\\forall x)[\\alpha \\vee \\beta] \\Rightarrow (\\exists x)[\\alpha]) \\Rightarrow (\\forall x)[\\alpha]$",
+   "$(\\forall x)[\\alpha \\Rightarrow \\beta] \\Rightarrow (((\\forall x)[\\alpha]) \\Rightarrow (\\forall x)[\\beta])$"
+  ],
+  "answer": 3,
+  "solution": "Universal instantiation/distribution: (∀x)(α ⇒ β) implies ((∀x)α ⇒ (∀x)β) is valid. The other implications fail in general (quantifier distribution over implication/negation does not reverse).",
+  "question_hi": "निम्न में से कौन-सा वैध प्रथम-कोटि सूत्र है? (यहाँ α और β प्रथम-कोटि सूत्र हैं जिनमें x एकमात्र मुक्त चर है)",
+  "options_hi": [
+   "$((\\forall x)[\\alpha] \\Rightarrow (\\forall x)[\\beta]) \\Rightarrow (\\forall x)[\\alpha \\Rightarrow \\beta]$",
+   "$(\\forall x)[\\alpha] \\Rightarrow (\\exists x)[\\alpha \\wedge \\beta]$",
+   "$((\\forall x)[\\alpha \\vee \\beta] \\Rightarrow (\\exists x)[\\alpha]) \\Rightarrow (\\forall x)[\\alpha]$",
+   "$(\\forall x)[\\alpha \\Rightarrow \\beta] \\Rightarrow (((\\forall x)[\\alpha]) \\Rightarrow (\\forall x)[\\beta])$"
+  ],
+  "solution_hi": "(∀x)(α ⇒ β) से ((∀x)α ⇒ (∀x)β) वैध रूप से निकलता है; अन्य निहितार्थ सामान्यतः असफल होते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q44; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-digital-logic-sequential-circuit-41 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Digital Circuits",
+  "topic": "Sequential Circuit",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A 1-input, 2-output synchronous sequential circuit behaves as follows. \n Let $z_{k},n_{k}$ denote the number of 0's and 1's respectively in initial k bits of the\n input ( $z_{k}+n_{k}=k$ ). The circuit outputs 00 until one of the following conditions holds.\n1. $z_{k}-n_{k}=2$ . In this case, the output at the k -th and all subsequent clock ticks is 10.\n2. $n_{k}-z_{k}=2$ . In this case, the output at the k -th and all subsequent clock ticks is 01.\n What is the minimum number of states required in the state transition graph of the above circuit?",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "answer": 0,
+  "solution": "Track the difference d = z - n while |d| < 2: states d = -1, 0, 1 plus two absorbing states for d = 2 and d = -2, total 5 states.",
+  "question_hi": "एक 1-इनपुट, 2-आउटपुट तुल्यकालिक अनुक्रमिक परिपथ इस प्रकार व्यवहार करता है। $z_k, n_k$ इनपुट के प्रारंभिक k बिटों में क्रमशः 0 और 1 की संख्या हैं। परिपथ 00 आउटपुट देता है जब तक: 1. $z_k - n_k = 2$, तब k-वें और आगे के सभी क्लॉक पर आउटपुट 10; 2. $n_k - z_k = 2$, तब आउटपुट 01। इस परिपथ के अवस्था संक्रमण ग्राफ़ में न्यूनतम कितनी अवस्थाएँ चाहिए?",
+  "options_hi": [
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "solution_hi": "अंतर d = z - n के मान -1, 0, 1 तथा d = 2 और d = -2 की दो अवशोषी अवस्थाएँ, कुल 5 अवस्थाएँ चाहिए।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q49; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-computer-organization-machine-instruction-55 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Computer Organization",
+  "topic": "Machine Instruction",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following assembly language program for a hypothetical processor. A, B, and C are 8 bit registers. The meanings of various instructions are shown as comments. \n MOV B, # 0 ; B ← 0\n MOV C, # 8 ; C ← 8\nZ : CMP C, # 0 ; compare C with 0\n JZX ; jump to X if zero flag is set\n SUB C, # 1 ; C ← C - 1\n RRC A, # 1 ; right rotate A through carry by one bit. Thus:\n ; if the initial values of A and the carry flag are a7...a0 and\n ; c0 respectively, their values after the execution of this\n ; instruction will be c0a7...a1 and a0 respectively.\n JC Y ; jump to Y if carry flag is set\n JMP Z ; jump to Z\nY : ADD B, # 1 ; B ← B + 1\n JMP Z ; jump to Z\nX : \n Which of the following instructions when inserted at location X will ensure that the value of register A after program execution is the same as its initial value?",
+  "options": [
+   "RRC A,# 1",
+   "NOP ; no operation",
+   "LRC A, # 1 ; left rotate A through carry flag by one bit",
+   "ADD A, # 1"
+  ],
+  "answer": 0,
+  "solution": "The loop rotates A right through carry 8 times; A and carry together form a 9-bit ring, so after 8 rotations one more RRC at X completes 9 rotations and restores the original A.",
+  "question_hi": "काल्पनिक प्रोसेसर के असेंबली प्रोग्राम पर विचार करें। A, B, C 8-बिट रजिस्टर हैं। MOV B, #0; MOV C, #8; Z: CMP C, #0; JZ X; SUB C, #1; RRC A, #1 (कैरी सहित A को एक बिट दाएँ घुमाओ); JC Y; JMP Z; Y: ADD B, #1; JMP Z; X: । स्थान X पर कौन-सा निर्देश डालने से प्रोग्राम निष्पादन के बाद रजिस्टर A का मान उसके प्रारंभिक मान के समान रहेगा?",
+  "options_hi": [
+   "RRC A,# 1",
+   "NOP ; no operation",
+   "LRC A, # 1 ; left rotate A through carry flag by one bit",
+   "ADD A, # 1"
+  ],
+  "solution_hi": "लूप A को कैरी सहित 8 बार घुमाता है; A और कैरी मिलकर 9-बिट वलय हैं, इसलिए X पर एक और RRC कुल 9 घूर्णन पूरे करके मूल A लौटा देता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q25; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-computer-organization-secondary-storage-30 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Computer Organization",
+  "topic": "Secondary Storage",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Using a larger block size in a fixed block size file system leads to",
+  "options": [
+   "better disk throughput but poorer disk space utilization",
+   "better disk throughput and better disk space utilization",
+   "poorer disk throughput but better disk space utilization",
+   "poorer disk throughput and poorer disk space utilization"
+  ],
+  "answer": 0,
+  "solution": "Larger blocks transfer more data per disk access, improving throughput, but waste more space through internal fragmentation, worsening space utilisation.",
+  "question_hi": "निश्चित ब्लॉक आकार वाली फ़ाइल प्रणाली में बड़ा ब्लॉक आकार उपयोग करने से होता है",
+  "options_hi": [
+   "बेहतर डिस्क थ्रूपुट परंतु खराब डिस्क स्थान उपयोग",
+   "बेहतर डिस्क थ्रूपुट और बेहतर डिस्क स्थान उपयोग",
+   "खराब डिस्क थ्रूपुट परंतु बेहतर डिस्क स्थान उपयोग",
+   "खराब डिस्क थ्रूपुट और खराब डिस्क स्थान उपयोग"
+  ],
+  "solution_hi": "बड़े ब्लॉक से प्रति डिस्क पहुँच अधिक डेटा मिलता है (थ्रूपुट बेहतर), परंतु आंतरिक विखंडन से स्थान उपयोग खराब होता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q74; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-c-programming-function-91 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf",
+  "subject": "Programming",
+  "topic": "Function",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The following program fragment is written in a programming language that allows variables and does not allow nested declarations of functions. global int i = 100, j = 5;\nvoid P(x)\n{\n int i = 10;\n print(x + 10);\n i = 200;\n j = 20;\n print(x);\n}\nmain()\n{\n P(i + j);\n} If the programming language uses dynamic scoping and call by name parameter passing mechanism, the values printed by the above program are",
+  "options": [
+   "115,220",
+   "25,220",
+   "25,15",
+   "115,105"
+  ],
+  "answer": 1,
+  "solution": "Dynamic scoping with call-by-name: x is i+j evaluated in P's environment, where local i=10, j=5 initially, so x+10 = 25. Then i=200, j=20, so x = 220. Printed: 25, 220.",
+  "question_hi": "निम्न प्रोग्राम खंड ऐसी भाषा में है जो चर अनुमत करती है परंतु फलनों की नेस्टेड घोषणा नहीं: global int i = 100, j = 5; void P(x) { int i = 10; print(x + 10); i = 200; j = 20; print(x); } main() { P(i + j); } यदि भाषा गतिशील स्कोपिंग और कॉल-बाय-नेम पैरामीटर विधि उपयोग करती है, तो छपे मान हैं",
+  "options_hi": [
+   "115,220",
+   "25,220",
+   "25,15",
+   "115,105"
+  ],
+  "solution_hi": "गतिशील स्कोपिंग में x = i+j, P के वातावरण में मूल्यांकित होता है: पहले i=10, j=5 से x+10 = 25; फिर i=200, j=20 से x = 220।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q73; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-c-programming-function-92 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Programming",
+  "topic": "Function",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The following program fragment is written in a programming language that allows variables and does not allow nested declarations of functions. global int i = 100, j = 5;\nvoid P(x)\n{\n int i = 10;\n print(x + 10);\n i = 200;\n j = 20;\n print(x);\n}\nmain()\n{\n P(i + j);\n} If the programming language uses static scoping and call by need parameter passing mechanism, the values printed by the above program are",
+  "options": [
+   "115,220",
+   "25,220",
+   "25,15",
+   "115,105"
+  ],
+  "answer": 3,
+  "solution": "Static scoping with call-by-need: x = i+j uses global i=100, j=5 and is evaluated once, giving x=105. Prints x+10=115, then x=105.",
+  "question_hi": "निम्न प्रोग्राम खंड ऐसी भाषा में है जो चर अनुमत करती है परंतु फलनों की नेस्टेड घोषणा नहीं: global int i = 100, j = 5; void P(x) { int i = 10; print(x + 10); i = 200; j = 20; print(x); } main() { P(i + j); } यदि भाषा स्थिर स्कोपिंग और कॉल-बाय-नीड पैरामीटर विधि उपयोग करती है, तो छपे मान हैं",
+  "options_hi": [
+   "115,220",
+   "25,220",
+   "25,15",
+   "115,105"
+  ],
+  "solution_hi": "स्थिर स्कोपिंग में x = i+j वैश्विक i=100, j=5 से एक बार मूल्यांकित होकर 105 होता है; छपता है 115, फिर 105।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q88; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-c-programming-array-and-pointer-51 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Programming",
+  "topic": "Array And Pointer",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "In the following C program fragment, j, k, n and TwoLog_n are integer variables, and A is an array of integers. The variable n is initialized to an integer $\\geq$ 3, and TwoLog_n is initialized to the value of $2*\\left \\lceil log_{2}n \\right \\rceil$ for (k = 3; k <= n; k++)\n A[k] = 0;\nfor (k = 2; k <= TwoLog_n; k++)\n for (j = k + 1; j <= n; j++)\n A[j] = A[j] || (j % k);\nfor (j = 3; j <= n; j++)\n if (!A[j]) printf(\"%d\", j); The set of number printed by this program fragment is",
+  "options": [
+   "{m | m $\\leq$ n, ( $\\exists$ i) [m = i!]} Here i! mean factorial of i",
+   "{m | m $\\leq$ n, $(\\exists i) [m = i^{2}]$ }",
+   "{m | m $\\leq$ n, m is prime}",
+   "{}"
+  ],
+  "answer": 3,
+  "solution": "For every j ≥ 3, taking k=2 (if j odd, j%2=1) or another k ≤ 2log n not dividing j... in fact for each j there is some k in 2..2⌈log2 n⌉ with j%k ≠ 0 (e.g. k = j-1 when in range, and in general a k that does not divide j), so A[j] becomes 1 for all j and nothing is printed: the empty set.",
+  "question_hi": "C प्रोग्राम खंड में j, k, n और TwoLog_n पूर्णांक चर हैं, A पूर्णांकों का ऐरे है। n ≥ 3 है और TwoLog_n = 2⌈log2 n⌉ है। for (k = 3; k <= n; k++) A[k] = 0; for (k = 2; k <= TwoLog_n; k++) for (j = k + 1; j <= n; j++) A[j] = A[j] || (j % k); for (j = 3; j <= n; j++) if (!A[j]) printf(\"%d\", j); इस प्रोग्राम खंड द्वारा छापी गई संख्याओं का समुच्चय है",
+  "options_hi": [
+   "{m | m $\\leq$ n, ( $\\exists$ i) [m = i!]} Here i! mean factorial of i",
+   "{m | m $\\leq$ n, $(\\exists i) [m = i^{2}]$ }",
+   "{m | m $\\leq$ n, m is prime}",
+   "{}"
+  ],
+  "solution_hi": "प्रत्येक j ≥ 3 के लिए कोई k (2 से 2⌈log2 n⌉ तक) ऐसा है कि j % k ≠ 0, इसलिए A[j] = 1 हो जाता है और कुछ नहीं छपता: रिक्त समुच्चय।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q2; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-c-programming-array-and-pointer-52 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Programming",
+  "topic": "Array And Pointer",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Assume the following C variable declaration \n int *A [10], B[10][10]; \n Of the following expressions \n I A[2] \n II A[2][3] \n III B[1] \n IV B[2][3] \n which will not give compile-time errors if used as left hand sides of assignment statements in a C program?",
+  "options": [
+   "I, II, and IV only",
+   "II, III, and IV only",
+   "II and IV only",
+   "IV only"
+  ],
+  "answer": 0,
+  "solution": "A[2] is a pointer (assignable), A[2][3] and B[2][3] are ints (assignable), but B[1] is an array, not an lvalue. So I, II and IV only.",
+  "question_hi": "C चर घोषणा int *A[10], B[10][10]; मान लें। व्यंजकों I A[2], II A[2][3], III B[1], IV B[2][3] में से किन्हें C प्रोग्राम में असाइनमेंट के बाएँ पक्ष के रूप में उपयोग करने पर संकलन-समय त्रुटि नहीं होगी?",
+  "options_hi": [
+   "I, II, and IV only",
+   "II, III, and IV only",
+   "II and IV only",
+   "IV only"
+  ],
+  "solution_hi": "A[2] पॉइंटर है, A[2][3] और B[2][3] int हैं, परंतु B[1] ऐरे है जो lvalue नहीं है; अतः केवल I, II और IV।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q64; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-data-structure-stack-29 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Stack",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let S be a stack of size n $\\geq$ 1. Starting with the empty stack, suppose we push the first n natural numbers in sequence, and then perform n pop operations. Assume that Push and Pop operation take X seconds each , and Y seconds elapse between the end of the one such stack operation and the start of the next operation. For m $\\geq$ 1, define the stack-life of m as the time elapsed from the end of Push (m) to the start of the pop operation that removes m from S . The average stack-life of an element of this stack is",
+  "options": [
+   "n(X+Y)",
+   "3Y+2X",
+   "n(X+Y)-X",
+   "Y+2X"
+  ],
+  "answer": 2,
+  "solution": "Element m waits through the remaining pushes and pops: its stack-life is (n-m+1 + n-m)(X+Y) - X type terms; averaging over m=1..n gives n(X+Y) - X.",
+  "question_hi": "मान लीजिए S आकार n ≥ 1 का स्टैक है। रिक्त स्टैक से प्रारंभ करके पहले n प्राकृतिक संख्याएँ क्रम से push करें, फिर n pop क्रियाएँ करें। Push और Pop प्रत्येक में X सेकंड लगते हैं, और एक क्रिया के अंत व अगली के प्रारंभ के बीच Y सेकंड बीतते हैं। m ≥ 1 के लिए m का स्टैक-जीवन Push(m) के अंत से m को हटाने वाले pop के प्रारंभ तक का समय है। इस स्टैक के किसी अवयव का औसत स्टैक-जीवन है",
+  "options_hi": [
+   "n(X+Y)",
+   "3Y+2X",
+   "n(X+Y)-X",
+   "Y+2X"
+  ],
+  "solution_hi": "सभी m पर स्टैक-जीवन का औसत लेने से n(X+Y) - X प्राप्त होता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q23; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-data-structure-heap-tree-33 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Heap Tree",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In a heap with n elements with the smallest element at the root, the $7^{th}$ smallest element can be found in time",
+  "options": [
+   "$\\Theta (nlogn)$",
+   "$\\Theta (n)$",
+   "$\\Theta (logn)$",
+   "$\\Theta (1)$"
+  ],
+  "answer": 3,
+  "solution": "The 7th smallest must lie within the first few levels of the min-heap (a constant number of candidates), so it can be found in Θ(1) time independent of n.",
+  "question_hi": "n अवयवों वाले हीप में, जहाँ सबसे छोटा अवयव मूल पर है, 7वाँ सबसे छोटा अवयव कितने समय में पाया जा सकता है?",
+  "options_hi": [
+   "$\\Theta (nlogn)$",
+   "$\\Theta (n)$",
+   "$\\Theta (logn)$",
+   "$\\Theta (1)$"
+  ],
+  "solution_hi": "7वाँ सबसे छोटा अवयव हीप के प्रारंभिक कुछ स्तरों में ही होता है (स्थिर संख्या में उम्मीदवार), अतः समय Θ(1) है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q22; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-algorithm-sorting-38 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Sorting",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The usual $\\Theta (n^{2})$ implementation of Insertion Sort to sort an array uses linear search to identify the position where an element is to be inserted into the already sorted part of the array. If, instead, we use binary search to identify the position, the worst case running time will",
+  "options": [
+   "remain $\\Theta (n^{2})$",
+   "become $\\Theta (n(logn)^{2})$",
+   "become $\\Theta (n log n)$",
+   "become $\\Theta (n)$"
+  ],
+  "answer": 0,
+  "solution": "Binary search reduces comparisons to O(log n) per insertion, but shifting elements still costs Θ(n) per insertion in the worst case, so total remains Θ(n^2).",
+  "question_hi": "ऐरे को छाँटने के लिए Insertion Sort का सामान्य Θ(n^2) कार्यान्वयन पहले से छाँटे भाग में अवयव डालने का स्थान खोजने हेतु रैखिक खोज उपयोग करता है। यदि इसके बजाय द्विआधारी खोज उपयोग करें, तो सबसे खराब स्थिति का समय होगा",
+  "options_hi": [
+   "Θ(n^2) ही रहेगा",
+   "Θ(n(log n)^2) हो जाएगा",
+   "Θ(n log n) हो जाएगा",
+   "Θ(n) हो जाएगा"
+  ],
+  "solution_hi": "द्विआधारी खोज तुलना घटाती है, परंतु अवयव खिसकाने की लागत सबसे खराब स्थिति में Θ(n) प्रति निवेश रहती है; कुल Θ(n^2) ही रहता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q66; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-algorithm-asymptotic-notation-39 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Asymptotic Notation",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The cube root of a natural number n is defined as the largest natural number m such that $m^{3}\\leq n$ . The complexity of computing the cube root of n(n is represented in binary notation) is",
+  "options": [
+   "O(n) but not O( $n^{0.5}$ )",
+   "O( $n^{0.5}$ ) but not O( $(log \\;n)^{k}$ ) for any constant k $>$ 0",
+   "O( $(log \\;n)^{k}$ ) for some constant k $>$ 0, but not O( $(log \\;log \\; n)^{m}$ ) for any constant m $>$ 0",
+   "O( $(log \\;log \\; n)^{k}$ ) for some constant k $>$ 0.5, but not O( $(log \\;log \\; n)^{0.5}$ )"
+  ],
+  "answer": 2,
+  "solution": "n in binary has Θ(log n) bits; binary search / Newton iteration with polynomial-time arithmetic on O(log n)-bit numbers gives O((log n)^k) for some k, but the output itself has Θ(log n) bits, so O((log log n)^m) is impossible.",
+  "question_hi": "प्राकृतिक संख्या n का घनमूल सबसे बड़ी प्राकृतिक संख्या m है जिसमें m^3 ≤ n। n (द्विआधारी निरूपण में) का घनमूल निकालने की जटिलता है",
+  "options_hi": [
+   "O(n) but not O( $n^{0.5}$ )",
+   "O( $n^{0.5}$ ) but not O( $(log \\;n)^{k}$ ) for any constant k $>$ 0",
+   "O( $(log \\;n)^{k}$ ) for some constant k $>$ 0, but not O( $(log \\;log \\; n)^{m}$ ) for any constant m $>$ 0",
+   "O( $(log \\;log \\; n)^{k}$ ) for some constant k $>$ 0.5, but not O( $(log \\;log \\; n)^{0.5}$ )"
+  ],
+  "solution_hi": "n में Θ(log n) बिट हैं; बहुपदीय अंकगणित से O((log n)^k) संभव है, परंतु आउटपुट ही Θ(log n) बिट का है, इसलिए O((log log n)^m) असंभव है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q54; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-theory-of-computation-turing-machine-13 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Theory of Computation",
+  "topic": "Turing Machine",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Define languages L0 and L1 as follows : L0 = {< M, w, 0 > | M halts on w}\nL1 = {< M, w, 1 > | M does not halts on w} Here $< M, w, i >$ is a triplet, whose first component. M is an encoding of a Turing Machine, second component, w, is a string, and third component, i, is a bit. Let $L=L0 \\cup L1$ . Which of the following is true ?",
+  "options": [
+   "L is recursively enumerable, but L' is not",
+   "L' is recursively enumerable, but L is not",
+   "Both L and L' are recursive",
+   "Neither L nor L' is recursively enumerable"
+  ],
+  "answer": 3,
+  "solution": "L contains exactly the correct halting answers tagged 0/1; neither L nor its complement is recursively enumerable, since an RE recogniser for either would decide halting.",
+  "question_hi": "भाषाएँ L0 और L1 परिभाषित करें: L0 = {<M, w, 0> | M, w पर रुकता है}, L1 = {<M, w, 1> | M, w पर नहीं रुकता}। यहाँ <M, w, i> त्रिक है: M ट्यूरिंग मशीन का कूटलेखन, w स्ट्रिंग, i बिट। L = L0 ∪ L1 हो, तो निम्न में से कौन-सा सत्य है?",
+  "options_hi": [
+   "L पुनरावर्ती गणनीय है, परंतु L' नहीं",
+   "L' पुनरावर्ती गणनीय है, परंतु L नहीं",
+   "L और L' दोनों पुनरावर्ती हैं",
+   "न L और न L' पुनरावर्ती गणनीय है"
+  ],
+  "solution_hi": "L में रुकने के सही उत्तर 0/1 टैग सहित हैं; L या L' का गणनीय होना रुकने की समस्या को निर्णेय बना देगा, अतः दोनों में से कोई पुनरावर्ती गणनीय नहीं है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q56; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-compiler-design-parsing-76 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Compiler Design",
+  "topic": "Parsing",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the grammar shown below \n $S\\rightarrow iEtSS'|a$ \n $S'\\rightarrow eS|\\epsilon$ \n $E\\rightarrow b$ \n In the predictive parse table. M, of this grammar, the entries M[S',e] and M[S',$] respectively are",
+  "options": [
+   "{ $S'\\rightarrow eS$ } and { $S'\\rightarrow \\varepsilon$ }",
+   "{ $S'\\rightarrow eS$ } and {}",
+   "{ $S' \\rightarrow \\varepsilon$ } and { $S'\\rightarrow \\varepsilon$ }",
+   "{ $S'\\rightarrow eS,S'\\rightarrow \\varepsilon$ } and { $S'\\rightarrow \\varepsilon$ }"
+  ],
+  "answer": 3,
+  "solution": "S' → eS is in M[S', e] from FIRST, and since S' is nullable and e ∈ FOLLOW(S'), S' → ε also goes in M[S', e] (the dangling-else conflict); M[S', $] = {S' → ε}.",
+  "question_hi": "व्याकरण S → iEtSS' | a, S' → eS | ε, E → b पर विचार करें। इस व्याकरण की भविष्यवाणी पार्स तालिका M में प्रविष्टियाँ M[S', e] और M[S', $] क्रमशः हैं",
+  "options_hi": [
+   "{ $S'\\rightarrow eS$ } and { $S'\\rightarrow \\varepsilon$ }",
+   "{ $S'\\rightarrow eS$ } and {}",
+   "{ $S' \\rightarrow \\varepsilon$ } and { $S'\\rightarrow \\varepsilon$ }",
+   "{ $S'\\rightarrow eS,S'\\rightarrow \\varepsilon$ } and { $S'\\rightarrow \\varepsilon$ }"
+  ],
+  "solution_hi": "S' → eS, M[S', e] में आता है और S' शून्य-योग्य होने तथा e ∈ FOLLOW(S') से S' → ε भी वहीं आता है; M[S', $] = {S' → ε}।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q59; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-compiler-design-syntax-directed-translation-74 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Compiler Design",
+  "topic": "Syntax Directed Translation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the syntax directed definition shown below \n $\\begin{array}{ll}\nS \\rightarrow \\mathbf{ id :=} E&\\qquad \\{gen(\\mathbf{ id}.place = E.place;);\\}\\\\\nE \\rightarrow E_1 + E_2 &\\qquad \\{t = newtemp();\\\\\n&\\qquad gen(t = E_1.place + E_2.place;);\\\\\n&\\qquad E.place = t;\\}\\\\\nE \\rightarrow id&\\qquad \\{E.place = \\mathbf{id}.place;\\}\n\\end{array}$ \n Here, gen is a function that generates the output code, and newtemp is a function that returns the name of a new temporary variable on every call. Assume that ti's are the temporary variable names generated by newtemp. For the statement 'X:= Y + Z', the 3-address code sequence generated by this definition is",
+  "options": [
+   "X = Y + Z",
+   "t1 = Y + Z; X=t1",
+   "t1 = Y; t2 = t1+ Z; X = t2",
+   "t1 = Y; t2 = Z; t3=t1+t2; X = t3"
+  ],
+  "answer": 1,
+  "solution": "E → E1 + E2 generates t1 = Y + Z with E.place = t1; then S generates X = t1. Sequence: t1 = Y + Z; X = t1.",
+  "question_hi": "वाक्य-निर्देशित परिभाषा पर विचार करें: S → id := E {gen(id.place = E.place;)}; E → E1 + E2 {t = newtemp(); gen(t = E1.place + E2.place;); E.place = t;}; E → id {E.place = id.place;}। यहाँ gen आउटपुट कोड उत्पन्न करता है और newtemp हर कॉल पर नया अस्थायी चर नाम देता है। कथन 'X := Y + Z' के लिए इस परिभाषा द्वारा उत्पन्न 3-एड्रेस कोड अनुक्रम है",
+  "options_hi": [
+   "X = Y + Z",
+   "t1 = Y + Z; X=t1",
+   "t1 = Y; t2 = t1+ Z; X = t2",
+   "t1 = Y; t2 = Z; t3=t1+t2; X = t3"
+  ],
+  "solution_hi": "E → E1 + E2 से t1 = Y + Z बनता है, फिर S से X = t1 बनता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q58; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-compiler-design-syntax-directed-translation-75 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Compiler Design",
+  "topic": "Syntax Directed Translation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the translation scheme shown below \nS $\\rightarrow$ TR \nR $\\rightarrow$ + T {print ('+');}R | $\\epsilon$ \n T $\\rightarrow$ num {print (num.val);}\n Here num is a token that represents an integer and num. val represents the corresponding integer value. For an input string '9 + 5+ 2', this translation scheme will print",
+  "options": [
+   "9+5+2",
+   "95+2+",
+   "952++",
+   "++ 9 5 2"
+  ],
+  "answer": 1,
+  "solution": "Parsing 9 + 5 + 2: print 9, then R prints '+' after parsing T=5 and printing 5, giving 95+, then similarly 2+ : total 95+2+.",
+  "question_hi": "अनुवाद योजना S → TR; R → + T {print('+');} R | ε; T → num {print(num.val);} पर विचार करें। यहाँ num पूर्णांक टोकन है। इनपुट स्ट्रिंग '9 + 5 + 2' के लिए यह योजना छापेगी",
+  "options_hi": [
+   "9+5+2",
+   "95+2+",
+   "952++",
+   "++ 9 5 2"
+  ],
+  "solution_hi": "9 छपता है, फिर 5 छपकर '+' छपता है (95+), फिर 2 छपकर '+' छपता है; कुल 95+2+।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q81; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-operating-system-process-synchronization-49 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Operating Systems",
+  "topic": "Process Synchronization",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Suppose we want to synchronize two concurrent processes P and Q using binary semaphores S and T. The code for the processes P and Q is shown below. Process P:\nwhile (1) {\nW:\n print '0';\n print '0';\nX:\n}\nProcess Q:\nwhile (1) {\nY:\n print '1';\n print '1';\nZ:\n} Synchronization statements can be inserted only at points W, X, Y and Z.\n Which of the following will ensure that the output string never contains a substring of the form $01^{n}0$ or $10^{n}1$ , where n is odd?",
+  "options": [
+   "P(S) at W, V(S) at X, P(T) at Y, V(T) at Z, S and T initially 1",
+   "P(S) at W, V(T) at X, P(T) at Y, V(S) at Z, S and T initially 1",
+   "P(S) at W, V(S) at X, P(S) at Y, V(S) at Z, S initially 1",
+   "V(S) at W, V(T) at X, P(S) at Y, P(T) at Z, S and T initially 1"
+  ],
+  "answer": 2,
+  "solution": "Using one binary semaphore S as a mutex around each pair of prints ensures 0s and 1s always appear in complete pairs, so no substring 01^n0 or 10^n1 with odd n can occur.",
+  "question_hi": "दो समवर्ती प्रोसेस P और Q को द्विआधारी सेमाफोर S और T से तुल्यकालित करना है। P: while(1){ W: print '0'; print '0'; X: } Q: while(1){ Y: print '1'; print '1'; Z: } तुल्यकालन कथन केवल W, X, Y, Z बिंदुओं पर डाले जा सकते हैं। निम्न में से कौन-सा सुनिश्चित करेगा कि आउटपुट स्ट्रिंग में कभी 01^n0 या 10^n1 रूप की उपस्ट्रिंग न हो, जहाँ n विषम है?",
+  "options_hi": [
+   "W पर P(S), X पर V(S), Y पर P(T), Z पर V(T), S और T प्रारंभ में 1",
+   "W पर P(S), X पर V(T), Y पर P(T), Z पर V(S), S और T प्रारंभ में 1",
+   "W पर P(S), X पर V(S), Y पर P(S), Z पर V(S), S प्रारंभ में 1",
+   "W पर V(S), X पर V(T), Y पर P(S), Z पर P(T), S और T प्रारंभ में 1"
+  ],
+  "solution_hi": "एक ही सेमाफोर S को प्रत्येक छपाई-युग्म के चारों ओर म्यूटेक्स बनाने से 0 और 1 सदैव पूरे युग्मों में आते हैं, अतः विषम n वाली उपस्ट्रिंग नहीं बनती।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q80; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-operating-system-process-synchronization-50 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Operating Systems",
+  "topic": "Process Synchronization",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Suppose we want to synchronize two concurrent processes P and Q using binary semaphores S and T. The code for the processes P and Q is shown below. Process P:\nwhile (1) {\nW:\n print '0';\n print '0';\nX:\n}\nProcess Q:\nwhile (1) {\nY:\n print '1';\n print '1';\nZ:\n} Synchronization statements can be inserted only at points W, X, Y and Z. \nWhich of the following will always lead to an output starting with '001100110011' ?",
+  "options": [
+   "P(S) at W, V(S) at X, P(T) at Y, V(T) at Z, S and T initially 1",
+   "P(S) at W, V(T) at X, P(T) at Y, V(S) at Z, S initially 1, and T initially 0",
+   "P(S) at W, V(T) at X, P(T) at Y, V(S) at Z, S and T initially 1",
+   "P(S) at W, V(S) at X, P(T) at Y, V(T) at Z, S initially 1, and T initially 0"
+  ],
+  "answer": 1,
+  "solution": "With S=1, T=0 and cross signalling P(S)/V(T) in P and P(T)/V(S) in Q, P runs first printing 00, then Q prints 11, alternating strictly: 00110011...",
+  "question_hi": "दो समवर्ती प्रोसेस P और Q को द्विआधारी सेमाफोर S और T से तुल्यकालित करना है। P: while(1){ W: print '0'; print '0'; X: } Q: while(1){ Y: print '1'; print '1'; Z: } तुल्यकालन कथन केवल W, X, Y, Z बिंदुओं पर डाले जा सकते हैं। निम्न में से कौन-सा सदैव '001100110011' से प्रारंभ होने वाला आउटपुट देगा?",
+  "options_hi": [
+   "W पर P(S), X पर V(S), Y पर P(T), Z पर V(T), S और T प्रारंभ में 1",
+   "W पर P(S), X पर V(T), Y पर P(T), Z पर V(S), S प्रारंभ में 1 और T प्रारंभ में 0",
+   "W पर P(S), X पर V(T), Y पर P(T), Z पर V(S), S और T प्रारंभ में 1",
+   "W पर P(S), X पर V(S), Y पर P(T), Z पर V(T), S प्रारंभ में 1 और T प्रारंभ में 0"
+  ],
+  "solution_hi": "S=1, T=0 और क्रॉस सिग्नलिंग से पहले P 00 छापता है, फिर Q 11, इस प्रकार कठोर प्रत्यावर्तन 00110011... मिलता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q69; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-operating-system-deadlock-37 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Operating Systems",
+  "topic": "Deadlock",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The following are the starting and ending times of activities A,B,C,D,E,F,G and\n H respectively in chronological order: $a_{s}\\; b_{s} \\; c_{s}\\;a_{e}\\;d_{s}\\;c_{e}\\;e_{s}\\;f_{s}\\;b_{e}\\;d_{e}\\;g_{s}\\;e_{e}\\;f_{e}\\;h_{s}\\;g_{e}\\;h_{e}$ . Here, $x_{s}$ denotes the starting time and $x_{e}$ \n denotes the ending time of activity X. We need to schedule the activities in a set of rooms available to us. An activity can be\n scheduled in a room only if the room is reserved for the activity for its entire\n duration. What is the minimum number of rooms required?",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 1,
+  "solution": "At the point just after f starts, activities B, D, E, F are simultaneously active, so at least 4 rooms are needed, and 4 suffice by interval colouring.",
+  "question_hi": "गतिविधियों A,B,C,D,E,F,G,H के प्रारंभ और समाप्ति समय कालक्रम में हैं: a_s b_s c_s a_e d_s c_e e_s f_s b_e d_e g_s e_e f_e h_s g_e h_e। यहाँ x_s गतिविधि X का प्रारंभ समय और x_e समाप्ति समय है। गतिविधियों को कमरों में अनुसूचित करना है; गतिविधि केवल तभी कमरे में हो सकती है जब कमरा उसकी पूरी अवधि के लिए आरक्षित हो। न्यूनतम कितने कमरे चाहिए?",
+  "options_hi": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "solution_hi": "f प्रारंभ होने के ठीक बाद B, D, E, F एक साथ सक्रिय हैं, अतः कम से कम 4 कमरे चाहिए और 4 पर्याप्त हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q77; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-operating-system-cpu-scheduling-63 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Operating Systems",
+  "topic": "CPU Scheduling",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A uni-processor computer system only has two processes, both of which alternate 10 ms CPU bursts with 90 ms I/O bursts. Both the processes were created at nearly the same time. The I/O of both processes can proceed in parallel. Which of the following scheduling strategies will result in the least CPU utilizations (over a long period of time) for this system ?",
+  "options": [
+   "First come first served scheduling",
+   "Shortest remaining time first scheduling",
+   "Static priority scheduling with different priorities for the two processes",
+   "Round robin scheduling with a time quantum of 5 ms."
+  ],
+  "answer": 3,
+  "solution": "With round-robin quantum 5 ms, a process is preempted mid-burst and the other may still be in I/O, wasting CPU; FCFS/SRTF/priority let a process finish its 10 ms burst while the other does I/O, giving higher utilisation. RR gives the least utilisation.",
+  "question_hi": "एकल-प्रोसेसर प्रणाली में केवल दो प्रोसेस हैं, दोनों 10 ms CPU बर्स्ट और 90 ms I/O बर्स्ट बारी-बारी से करते हैं। दोनों लगभग एक ही समय बनाए गए। दोनों के I/O समानांतर चल सकते हैं। कौन-सी अनुसूचन रणनीति इस प्रणाली के लिए सबसे कम CPU उपयोग देगी (लंबी अवधि में)?",
+  "options_hi": [
+   "पहले आओ पहले पाओ अनुसूचन",
+   "सबसे कम शेष समय पहले अनुसूचन",
+   "दोनों प्रोसेसों की भिन्न प्राथमिकताओं वाला स्थिर प्राथमिकता अनुसूचन",
+   "5 ms समय क्वांटम वाला राउंड रॉबिन अनुसूचन"
+  ],
+  "solution_hi": "5 ms क्वांटम वाले राउंड रॉबिन में प्रोसेस बर्स्ट के बीच में रुकता है जबकि दूसरा I/O में हो सकता है, जिससे CPU बर्बाद होता है; अतः उपयोग सबसे कम रहता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q79; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-operating-system-memory-management-93 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Operating Systems",
+  "topic": "Memory Management",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A processor uses 2-level page tables for virtual to physical address translation. Page tables for both levels are stored in the main memory. Virtual and physical addresses are both 32 bits wide. The memory is byte addressable. For virtual to physical address translation, the 10 most significant bits of the virtual address are used as index into the first level page table while the next 10 bits are used as index into the second level page table. The 12 least significant bits of the virtual address are used as offset within the page. Assume that the page table entries in both levels of page tables are 4 bytes wide. Further, the processor has a translation look-aside buffer (TLB), with a hit rate of 96%. The TLB caches recently used virtual page numbers and the corresponding physical page numbers. The processor also has a physically addressed cache with a hit rate of 90%. Main memory access time is 10 ns, cache access time is 1 ns, and TLB access time is also 1 ns. \nSuppose a process has only the following pages in its virtual address space: two contiguous code pages starting at virtual address 0x00000000, two contiguous data pages starting at virtual address 0x00400000, and a stack page starting at virtual address 0xFFFFF000. The amount of memory required for storing the page tables of this process is:",
+  "options": [
+   "8 KB",
+   "12 KB",
+   "16 KB",
+   "20 KB"
+  ],
+  "answer": 2,
+  "solution": "Page size 4 KB, so each table is 1024 entries × 4 B = 4 KB. Code pages (first-level index 0), data pages at 0x00400000 (first-level index 1) and the stack page (first-level index 1023) need three separate second-level tables. Total = first-level 4 KB + 3 × 4 KB = 16 KB.",
+  "question_hi": "प्रोसेसर आभासी से भौतिक एड्रेस अनुवाद हेतु 2-स्तरीय पेज तालिकाएँ उपयोग करता है। दोनों स्तरों की तालिकाएँ मुख्य मेमोरी में हैं। आभासी और भौतिक एड्रेस दोनों 32 बिट चौड़े हैं, मेमोरी बाइट-एड्रेस योग्य है। आभासी एड्रेस के 10 सबसे महत्वपूर्ण बिट प्रथम-स्तर तालिका का सूचकांक, अगले 10 बिट द्वितीय-स्तर तालिका का सूचकांक और 12 सबसे कम महत्वपूर्ण बिट पेज के भीतर ऑफसेट हैं। दोनों स्तरों की प्रविष्टियाँ 4 बाइट चौड़ी हैं। TLB हिट दर 96%, कैश हिट दर 90%, मुख्य मेमोरी पहुँच समय 10 ns, कैश और TLB पहुँच समय 1 ns है। प्रोसेस के आभासी एड्रेस स्थान में केवल ये पेज हैं: 0x00000000 से दो सन्निहित कोड पेज, 0x00400000 से दो सन्निहित डेटा पेज, और 0xFFFFF000 से एक स्टैक पेज। इस प्रोसेस की पेज तालिकाएँ रखने हेतु आवश्यक मेमोरी है",
+  "options_hi": [
+   "8 KB",
+   "12 KB",
+   "16 KB",
+   "20 KB"
+  ],
+  "solution_hi": "पेज आकार 4 KB है, अतः प्रत्येक तालिका 1024 प्रविष्टियाँ × 4 B = 4 KB है। कोड पेज, 0x00400000 पर डेटा पेज और स्टैक पेज तीन भिन्न प्रथम-स्तर सूचकांकों पर हैं, इसलिए तीन अलग द्वितीय-स्तर तालिकाएँ चाहिए। कुल = 4 KB + 3 × 4 KB = 16 KB।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q78; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-operating-system-memory-management-94 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Operating Systems",
+  "topic": "Memory Management",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A processor uses 2-level page tables for virtual to physical address translation. Page tables for both levels are stored in the main memory. Virtual and physical addresses are both 32 bits wide. The memory is byte addressable. For virtual to physical address translation, the 10 most significant bits of the virtual address are used as index into the first level page table while the next 10 bits are used as index into the second level page table. The 12 least significant bits of the virtual address are used as offset within the page. Assume that the page table entries in both levels of page tables are 4 bytes wide. Further, the processor has a translation look-aside buffer (TLB), with a hit rate of 96%. The TLB caches recently used virtual page numbers and the corresponding physical page numbers. The processor also has a physically addressed cache with a hit rate of 90%. Main memory access time is 10 ns, cache access time is 1 ns, and TLB access time is also 1 ns. \nAssuming that no page faults occur, the average time taken to access a virtual address is approximately (to the nearest 0.5 ns)",
+  "options": [
+   "1.5 ns",
+   "2 ns",
+   "3 ns",
+   "4 ns"
+  ],
+  "answer": 3,
+  "solution": "TLB hit (96%): 1 ns TLB + cache access (90% hit 1 ns, else +10 ns memory) ≈ 1 + 1 + 0.1×10 = 3 ns. TLB miss (4%) adds two page-table memory accesses ≈ 20 ns extra, contributing ≈0.8 ns. Total ≈ 3.8 ns ≈ 4 ns.",
+  "question_hi": "प्रोसेसर आभासी से भौतिक एड्रेस अनुवाद हेतु 2-स्तरीय पेज तालिकाएँ उपयोग करता है। दोनों स्तरों की तालिकाएँ मुख्य मेमोरी में हैं। आभासी और भौतिक एड्रेस दोनों 32 बिट चौड़े हैं, मेमोरी बाइट-एड्रेस योग्य है। आभासी एड्रेस के 10 सबसे महत्वपूर्ण बिट प्रथम-स्तर तालिका का सूचकांक, अगले 10 बिट द्वितीय-स्तर तालिका का सूचकांक और 12 सबसे कम महत्वपूर्ण बिट पेज के भीतर ऑफसेट हैं। दोनों स्तरों की प्रविष्टियाँ 4 बाइट चौड़ी हैं। TLB हिट दर 96%, भौतिक रूप से एड्रेस किया कैश हिट दर 90%, मुख्य मेमोरी पहुँच समय 10 ns, कैश और TLB पहुँच समय 1 ns है। मान लें कोई पेज फ़ॉल्ट नहीं होता, तो आभासी एड्रेस तक पहुँचने का औसत समय लगभग (निकटतम 0.5 ns तक) है",
+  "options_hi": [
+   "1.5 ns",
+   "2 ns",
+   "3 ns",
+   "4 ns"
+  ],
+  "solution_hi": "TLB हिट पर लगभग 1 + 1 + 0.1×10 = 3 ns; TLB मिस (4%) पर दो पेज-तालिका मेमोरी पहुँच अतिरिक्त लगती हैं, जिससे औसत लगभग 4 ns होता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q86; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-database-management-system-sql-51 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "DBMS",
+  "topic": "SQL",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the set of relations shown below and the SQL query that follow:\nStudents:(Roll_number,Name,Date_of_birth)\nCourses:(Course_number,Course_name,Instructor)\nGrades:(Roll_number,Course_number,Grade) select distinct Name\nfrom Students, Courses, Grades\nWhere Students.Roll_number=Grades.Roll_number\nand Courses.Instructor= 'Korth'\nand Courses.Course_number=Grades.Course_number\nand Grades.grade= 'A' Which of the following sets is computed by the above query?",
+  "options": [
+   "Names of students who have got an A grade in all courses taught by Korth",
+   "Names of students who have got an A grade in all courses",
+   "Name of students who have got an A grade in at least one of the courses taught by Korth",
+   "None of the above"
+  ],
+  "answer": 2,
+  "solution": "The join selects students joined with a Korth course where grade = 'A'; distinct names of students with an A in at least one Korth-taught course.",
+  "question_hi": "संबंधों Students:(Roll_number, Name, Date_of_birth), Courses:(Course_number, Course_name, Instructor), Grades:(Roll_number, Course_number, Grade) और SQL क्वेरी: select distinct Name from Students, Courses, Grades where Students.Roll_number = Grades.Roll_number and Courses.Instructor = 'Korth' and Courses.Course_number = Grades.Course_number and Grades.Grade = 'A' पर विचार करें। यह क्वेरी कौन-सा समुच्चय निकालती है?",
+  "options_hi": [
+   "उन छात्रों के नाम जिन्हें Korth द्वारा पढ़ाए गए सभी पाठ्यक्रमों में A ग्रेड मिला",
+   "उन छात्रों के नाम जिन्हें सभी पाठ्यक्रमों में A ग्रेड मिला",
+   "उन छात्रों के नाम जिन्हें Korth द्वारा पढ़ाए गए कम से कम एक पाठ्यक्रम में A ग्रेड मिला",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "संयोजन उन छात्रों को चुनता है जिन्हें Korth के कम से कम एक पाठ्यक्रम में A ग्रेड मिला है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q30; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-database-management-system-sql-52 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "DBMS",
+  "topic": "SQL",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following SQL query\nselect distinct $a_1, a_2, \\ldots, a_n$\nfrom $r_1, r_2, \\ldots, r_m$\nwhere P\nFor an arbitrary predicate P, this query is equivalent to which of the following relational algebra expressions?",
+  "options": [
+   "$\\Pi_{a_1,a_2,\\ldots a_n}\\,\\sigma_P\\,(r_1 \\times r_2 \\times \\cdots \\times r_m)$",
+   "$\\Pi_{a_1,a_2,\\ldots a_n}\\,\\sigma_P\\,(r_1 \\bowtie r_2 \\bowtie \\cdots \\bowtie r_m)$",
+   "$\\Pi_{a_1,a_2,\\ldots a_n}\\,\\sigma_P\\,(r_1 \\cup r_2 \\cup \\cdots \\cup r_m)$",
+   "$\\Pi_{a_1,a_2,\\ldots a_n}\\,\\sigma_P\\,(r_1 \\cap r_2 \\cap \\cdots \\cap r_m)$"
+  ],
+  "answer": 0,
+  "solution": "FROM r1,...,rm is the Cartesian product, WHERE P is selection σ_P, and SELECT distinct a1..an is projection Π. So Π σ_P (r1 × ... × rm).",
+  "question_hi": "SQL क्वेरी select distinct a1, a2, ..., an from r1, r2, ..., rm where P पर विचार करें। मनमाने विधेय P के लिए यह क्वेरी किस संबंध बीजगणित व्यंजक के तुल्य है?",
+  "options_hi": [
+   "Π_{a1,...,an} σ_P (r1 × r2 × ... × rm)",
+   "Π_{a1,...,an} σ_P (r1 ⋈ r2 ⋈ ... ⋈ rm)",
+   "Π_{a1,...,an} σ_P (r1 ∪ r2 ∪ ... ∪ rm)",
+   "Π_{a1,...,an} σ_P (r1 ∩ r2 ∩ ... ∩ rm)"
+  ],
+  "solution_hi": "FROM कार्तीय गुणन, WHERE चयन और SELECT distinct प्रक्षेपण है; अतः Π σ_P (r1 × ... × rm)।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q85; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-database-management-system-normal-form-43 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "DBMS",
+  "topic": "Normal Form",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following functional dependencies in a database: \n $\\begin{array}{|l|l|}\\hline \\text{Date\\_of\\_Birth } \\to \\text{Age} & \\text{Age } \\to \\text{Eligibility} \\\\ \\hline \\text{Name } \\to \\text{Roll\\_number} & \\text{Roll\\_number }\\to \\text{Name} \\\\ \\hline \\text{Course\\_number }\\to \\text{Course\\_name} & \\text{Course\\_number } \\to\\text{Instructor} \\\\ \\hline \\text{(Roll\\_number, Course\\_number) }\\to\\text{Grade} & \\text{} \\\\ \\hline \\end{array}$ \n The relation (Roll_number,Name,Date_of_Birth,Age) is",
+  "options": [
+   "in second normal form but not in third normal form",
+   "in third normal form but not in BCNF",
+   "in BCNF",
+   "in none of the above"
+  ],
+  "answer": 3,
+  "solution": "Candidate keys are (Roll_number, Date_of_Birth) and (Name, Date_of_Birth), since Date_of_Birth is determined by nothing else. Age depends on Date_of_Birth alone, a part of the composite key: a partial dependency, violating 2NF. Hence it is in none of 2NF, 3NF or BCNF.",
+  "question_hi": "डेटाबेस में फलनात्मक निर्भरताओं पर विचार करें: Date_of_Birth → Age, Age → Eligibility, Name → Roll_number, Roll_number → Name, Course_number → Course_name, Course_number → Instructor, (Roll_number, Course_number) → Grade। संबंध (Roll_number, Name, Date_of_Birth, Age) है",
+  "options_hi": [
+   "द्वितीय सामान्य रूप में परंतु तृतीय में नहीं",
+   "तृतीय सामान्य रूप में परंतु BCNF में नहीं",
+   "BCNF में",
+   "उपरोक्त में से किसी में नहीं"
+  ],
+  "solution_hi": "उम्मीदवार कुंजियाँ (Roll_number, Date_of_Birth) और (Name, Date_of_Birth) हैं। Age केवल Date_of_Birth पर निर्भर है, जो संयुक्त कुंजी का भाग है: यह आंशिक निर्भरता 2NF का उल्लंघन करती है। अतः संबंध 2NF, 3NF या BCNF किसी में नहीं है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2003,
+  "source": "GATE CS 2003 Q28; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2003/#q-gate-cse-computer-networks-transport-layer-protocol-56 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2003/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Computer Networks",
+  "topic": "Transport Layer Protocol",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following functionalities must be implemented by a transport protocol over and above the network protocol ?",
+  "options": [
+   "Recovery from packet losses",
+   "Detection of duplicate packets",
+   "Packet delivery in the correct order",
+   "End to end connectivity"
+  ],
+  "answer": 3,
+  "solution": "End-to-end connectivity (process-to-process delivery) is the transport layer's defining function over the network layer; loss recovery, duplicate detection and ordering are optional depending on the protocol (e.g. UDP does not provide them).",
+  "question_hi": "नेटवर्क प्रोटोकॉल के ऊपर और अतिरिक्त, परिवहन प्रोटोकॉल द्वारा कौन-सी कार्यक्षमता अवश्य लागू की जानी चाहिए?",
+  "options_hi": [
+   "पैकेट हानि से पुनर्प्राप्ति",
+   "डुप्लिकेट पैकेटों का पता लगाना",
+   "सही क्रम में पैकेट वितरण",
+   "सिरे-से-सिरे तक संयोजकता (end-to-end connectivity)"
+  ],
+  "solution_hi": "सिरे-से-सिरे तक संयोजकता परिवहन परत का मूल कार्य है; हानि-पुनर्प्राप्ति, डुप्लिकेट पहचान और क्रम वैकल्पिक हैं।"
+ }
+]

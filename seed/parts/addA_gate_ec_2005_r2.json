@@ -1,0 +1,236 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2005,
+  "source": "GATE EC 2005 Q91 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2005/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Signals and Systems",
+  "topic": "Fourier Representation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Match the following and choose the correct combination. Group 1: E - continuous and aperiodic signal, F - continuous and periodic signal, G - discrete and aperiodic signal, H - discrete and periodic signal. Group 2: 1 - Fourier representation is continuous and aperiodic, 2 - Fourier representation is discrete and aperiodic, 3 - Fourier representation is continuous and periodic, 4 - Fourier representation is discrete and periodic",
+  "options": [
+   "E-3, F-2, G-4, H-1",
+   "E-1, F-3, G-2, H-4",
+   "E-1, F-2, G-3, H-4",
+   "E-2, F-1, G-4, H-3"
+  ],
+  "answer": 2,
+  "solution": "Continuity in one domain gives periodicity in the other: continuous-aperiodic -> continuous-aperiodic (E-1), continuous-periodic -> discrete-aperiodic (F-2), discrete-aperiodic -> continuous-periodic (G-3), discrete-periodic -> discrete-periodic (H-4).",
+  "question_hi": "निम्नलिखित का मिलान कीजिए। समूह 1: E - सतत और अनावर्ती संकेत, F - सतत और आवर्ती संकेत, G - विविक्त और अनावर्ती संकेत, H - विविक्त और आवर्ती संकेत। समूह 2: 1 - Fourier निरूपण सतत और अनावर्ती, 2 - विविक्त और अनावर्ती, 3 - सतत और आवर्ती, 4 - विविक्त और आवर्ती",
+  "options_hi": [
+   "E-3, F-2, G-4, H-1",
+   "E-1, F-3, G-2, H-4",
+   "E-1, F-2, G-3, H-4",
+   "E-2, F-1, G-4, H-3"
+  ],
+  "solution_hi": "एक क्षेत्र में सततता दूसरे में आवर्तिता देती है: E-1, F-2, G-3, H-4 सही मिलान है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2005,
+  "source": "GATE EC 2005 Q1 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2005/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Analog Circuits",
+  "topic": "Cascode Amplifier",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The cascode amplifier is a multistage configuration of",
+  "options": [
+   "CC-CB",
+   "CE-CB",
+   "CB-CC",
+   "CE-CC"
+  ],
+  "answer": 1,
+  "solution": "A cascode stage is a common-emitter transistor feeding a common-base transistor: CE-CB.",
+  "question_hi": "कैस्कोड प्रवर्धक किसका बहुचरण विन्यास है",
+  "options_hi": [
+   "CC-CB",
+   "CE-CB",
+   "CB-CC",
+   "CE-CC"
+  ],
+  "solution_hi": "कैस्कोड चरण में उभयनिष्ठ-उत्सर्जक ट्रांजिस्टर उभयनिष्ठ-आधार ट्रांजिस्टर को देता है: CE-CB।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2005,
+  "source": "GATE EC 2005 Q17 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2005/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Communications",
+  "topic": "Noise",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Noise with uniform power spectral density of N0 W/Hz is passed through a filter H(omega) = 2exp(-j omega td) followed by an ideal low pass filter of bandwidth B Hz. The output noise power in Watts is",
+  "options": [
+   "2N0B",
+   "4N0B",
+   "8N0B",
+   "16N0B"
+  ],
+  "answer": 1,
+  "solution": "The first filter has magnitude 2, multiplying the (one-sided) noise PSD by 4; the low-pass filter of bandwidth B then passes noise power 4N0B.",
+  "question_hi": "N0 W/Hz एकसमान शक्ति स्पेक्ट्रमी घनत्व वाला शोर H(omega) = 2exp(-j omega td) फिल्टर और फिर B Hz बैंडविड्थ वाले आदर्श निम्न-पास फिल्टर से गुजरता है। निर्गम शोर शक्ति Watts में है",
+  "options_hi": [
+   "2N0B",
+   "4N0B",
+   "8N0B",
+   "16N0B"
+  ],
+  "solution_hi": "पहले फिल्टर का परिमाण 2 है, जो शोर PSD को 4 गुना करता है; B बैंडविड्थ का निम्न-पास फिल्टर 4N0B शोर शक्ति देता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2005,
+  "source": "GATE EC 2005 Q49 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2005/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Electronic Devices",
+  "topic": "Semiconductors",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The band gap of silicon at room temperature is",
+  "options": [
+   "1.3 eV",
+   "0.7 eV",
+   "1.1 eV",
+   "1.4 eV"
+  ],
+  "answer": 2,
+  "solution": "Silicon's band gap at room temperature is about 1.1 eV (germanium's is about 0.7 eV).",
+  "question_hi": "कमरे के तापमान पर सिलिकॉन का बैंड अंतराल है",
+  "options_hi": [
+   "1.3 eV",
+   "0.7 eV",
+   "1.1 eV",
+   "1.4 eV"
+  ],
+  "solution_hi": "कमरे के तापमान पर सिलिकॉन का बैंड अंतराल लगभग 1.1 eV होता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2005,
+  "source": "GATE EC 2005 Q52 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2005/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Electronic Devices",
+  "topic": "PN Junction",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A silicon PN junction diode under reverse bias has a depletion region of width 10 micrometres. The relative permittivity of silicon is 11.7 and the permittivity of free space is 8.854 x 10^-12 F/m. The depletion capacitance of the diode per square metre is",
+  "options": [
+   "100 microF",
+   "10 microF",
+   "1 microF",
+   "20 microF"
+  ],
+  "answer": 1,
+  "solution": "C/A = epsilon/W = 11.7 x 8.854e-12 / 10e-6, about 1.04e-5 F/m^2, i.e. about 10 microF per square metre.",
+  "question_hi": "उत्क्रम अभिनत सिलिकॉन PN संधि डायोड के अवक्षय क्षेत्र की चौड़ाई 10 माइक्रोमीटर है। सिलिकॉन की आपेक्षिक परावैद्युतता 11.7 है। प्रति वर्ग मीटर अवक्षय धारिता है",
+  "options_hi": [
+   "100 microF",
+   "10 microF",
+   "1 microF",
+   "20 microF"
+  ],
+  "solution_hi": "C/A = epsilon/W = 11.7 x 8.854e-12 / 10e-6, लगभग 10 microF प्रति वर्ग मीटर।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2005,
+  "source": "GATE EC 2005 Q53 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2005/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Electronic Devices",
+  "topic": "MOS Capacitor",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A MOS capacitor made using a p-type substrate is in the accumulation mode. The dominant charge in the channel is due to the presence of",
+  "options": [
+   "holes",
+   "electrons",
+   "positively charged ions",
+   "negatively charged ions"
+  ],
+  "answer": 0,
+  "solution": "In accumulation on a p-type substrate, majority-carrier holes accumulate at the surface.",
+  "question_hi": "p-प्रकार सब्सट्रेट से बना MOS संधारित्र संचय विधा में है। चैनल में प्रमुख आवेश किसकी उपस्थिति के कारण है",
+  "options_hi": [
+   "holes",
+   "electrons",
+   "positively charged ions",
+   "negatively charged ions"
+  ],
+  "solution_hi": "p-प्रकार सब्सट्रेट पर संचय में बहुसंख्यक वाहक छिद्र सतह पर जमा होते हैं।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2005,
+  "source": "GATE EC 2005 Q79 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2005/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Signals and Systems",
+  "topic": "Laplace Transform",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In what range should Re(s) remain so that the Laplace transform of the function exp((a+2)t) + 5 exists?",
+  "options": [
+   "Re(s) > a+2",
+   "Re(s) > a+7",
+   "Re(s) < 2",
+   "Re(s) > a+5"
+  ],
+  "answer": 0,
+  "solution": "The ROC of exp((a+2)t)u(t) is Re(s) > a+2, which also covers the constant term's ROC Re(s) > 0 when a+2 is the larger bound in the given options.",
+  "question_hi": "Re(s) किस परास में रहे ताकि फलन exp((a+2)t) + 5 का Laplace रूपांतरण विद्यमान हो?",
+  "options_hi": [
+   "Re(s) > a+2",
+   "Re(s) > a+7",
+   "Re(s) < 2",
+   "Re(s) > a+5"
+  ],
+  "solution_hi": "exp((a+2)t)u(t) का ROC Re(s) > a+2 है, जो दिए गए विकल्पों में सही परास है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2005,
+  "source": "GATE EC 2005 Q10 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2005/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Analog Circuits",
+  "topic": "Differential Amplifier",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In an ideal differential amplifier, a large value of the emitter resistance RE",
+  "options": [
+   "increases both the differential and common-mode gains",
+   "increases the common-mode gain only",
+   "decreases the differential-mode gain only",
+   "decreases the common-mode gain only"
+  ],
+  "answer": 3,
+  "solution": "A large tail resistance RE suppresses common-mode gain while leaving differential gain essentially unchanged, improving CMRR.",
+  "question_hi": "आदर्श अवकल प्रवर्धक में उत्सर्जक प्रतिरोध RE का बड़ा मान",
+  "options_hi": [
+   "increases both the differential and common-mode gains",
+   "increases the common-mode gain only",
+   "decreases the differential-mode gain only",
+   "decreases the common-mode gain only"
+  ],
+  "solution_hi": "बड़ा RE उभयनिष्ठ-विधा लाभ घटाता है जबकि अवकल लाभ लगभग अपरिवर्तित रहता है, जिससे CMRR सुधरता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2005,
+  "source": "GATE EC 2005 Q44 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2005/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Electromagnetics",
+  "topic": "Refractive Index",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Refractive index of glass is 1.5. Find the wavelength of a beam of light with a frequency of 10^14 Hz in glass. Assume velocity of light is 3 x 10^8 m/s in vacuum.",
+  "options": [
+   "3 micrometres",
+   "3 mm",
+   "2 micrometres",
+   "1 micrometre"
+  ],
+  "answer": 2,
+  "solution": "Wavelength in glass = c/(n f) = 3x10^8/(1.5 x 10^14) = 2 x 10^-6 m = 2 micrometres.",
+  "question_hi": "काँच का अपवर्तनांक 1.5 है। 10^14 Hz आवृत्ति वाले प्रकाश पुंज की काँच में तरंगदैर्घ्य ज्ञात कीजिए। निर्वात में प्रकाश का वेग 3 x 10^8 m/s मानिए।",
+  "options_hi": [
+   "3 micrometres",
+   "3 mm",
+   "2 micrometres",
+   "1 micrometre"
+  ],
+  "solution_hi": "काँच में तरंगदैर्घ्य = c/(n f) = 2 x 10^-6 m = 2 माइक्रोमीटर।"
+ }
+]

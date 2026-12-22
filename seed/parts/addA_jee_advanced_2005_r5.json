@@ -1,0 +1,340 @@
+[
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2005,
+    "source": "IIT-JEE 2005 Screening Mathematics (date/shift not stated in source) https://files.askiitians.com/cdn/iit-jee/papers-mathematics-screening-2005.pdf",
+    "subject": "Mathematics",
+    "topic": "Application of Integrals",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "The area bounded by the curves y = (x − 1)², y = (x + 1)² and y = 1/4 is",
+    "options": [
+      "1/3",
+      "2/3",
+      "1/4",
+      "1/5"
+    ],
+    "answer": 0,
+    "solution": "The parabolas meet at (0,1). For 1/4 ≤ y ≤ 1 the width between them is (1−√y) − (−1+√y) = 2−2√y. Area = ∫ from 1/4 to 1 of (2−2√y) dy = 1/3.",
+    "question_hi": "वक्रों y = (x − 1)², y = (x + 1)² और y = 1/4 से परिबद्ध क्षेत्रफल है",
+    "options_hi": [
+      "1/3",
+      "2/3",
+      "1/4",
+      "1/5"
+    ],
+    "solution_hi": "परवलय (0,1) पर मिलते हैं। 1/4 ≤ y ≤ 1 के लिए उनके बीच चौड़ाई (1−√y) − (−1+√y) = 2−2√y है। क्षेत्रफल = ∫ (1/4 से 1 तक) (2−2√y) dy = 1/3।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2005,
+    "source": "IIT-JEE 2005 Screening Mathematics (date/shift not stated in source) https://files.askiitians.com/cdn/iit-jee/papers-mathematics-screening-2005.pdf",
+    "subject": "Mathematics",
+    "topic": "Definite Integrals",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "The value of ∫ from −2 to 0 of [x³ + 3x² + 3x + 3 + (x + 1)cos(x + 1)] dx is",
+    "options": [
+      "0",
+      "3",
+      "4",
+      "1"
+    ],
+    "answer": 2,
+    "solution": "Put u = x+1; limits become −1 to 1 and integrand becomes u³ + 2 + u cos u. Odd parts u³ and u cos u integrate to zero over symmetric limits, leaving ∫ from −1 to 1 of 2 du = 4.",
+    "question_hi": "∫ (−2 से 0 तक) [x³ + 3x² + 3x + 3 + (x + 1)cos(x + 1)] dx का मान है",
+    "options_hi": [
+      "0",
+      "3",
+      "4",
+      "1"
+    ],
+    "solution_hi": "u = x+1 रखें; सीमाएँ −1 से 1 हो जाती हैं और समाकल्य u³ + 2 + u cos u बन जाता है। विषम भाग u³ और u cos u सममित सीमाओं पर शून्य देते हैं, शेष ∫ (−1 से 1 तक) 2 du = 4।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2005,
+    "source": "IIT-JEE 2005 Screening Mathematics (date/shift not stated in source) https://files.askiitians.com/cdn/iit-jee/papers-mathematics-screening-2005.pdf",
+    "subject": "Mathematics",
+    "topic": "Conic Sections",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "The tangent at the point (1, 7) to the curve x² = y − 6 touches the circle x² + y² + 16x + 12y + c = 0 at the point",
+    "options": [
+      "(6, 7)",
+      "(−6, 7)",
+      "(6, −7)",
+      "(−6, −7)"
+    ],
+    "answer": 1,
+    "solution": "Curve y = x²+6; dy/dx = 2x = 2 at x = 1, tangent y − 7 = 2(x − 1), i.e. y = 2x + 5. Centre of circle is (−8, −6); foot of perpendicular from centre to tangent is (−6, −7), the point of contact.",
+    "question_hi": "वक्र x² = y − 6 के बिंदु (1, 7) पर स्पर्श रेखा वृत्त x² + y² + 16x + 12y + c = 0 को किस बिंदु पर स्पर्श करती है?",
+    "options_hi": [
+      "(6, 7)",
+      "(−6, 7)",
+      "(6, −7)",
+      "(−6, −7)"
+    ],
+    "solution_hi": "वक्र y = x²+6; x = 1 पर dy/dx = 2x = 2, स्पर्श रेखा y − 7 = 2(x − 1), अर्थात y = 2x + 5। वृत्त का केंद्र (−8, −6) है; केंद्र से स्पर्श रेखा पर लंब का पाद (−6, −7) है, यही स्पर्श बिंदु है।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2005,
+    "source": "IIT-JEE 2005 Screening Mathematics (date/shift not stated in source) https://files.askiitians.com/cdn/iit-jee/papers-mathematics-screening-2005.pdf",
+    "subject": "Mathematics",
+    "topic": "Differential Equations",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "If dy/dx = xy/(x² + y²) and y(1) = 1, then the value of x₀ such that y(x₀) = e is",
+    "options": [
+      "e√2",
+      "e√3",
+      "e√5",
+      "e/√2"
+    ],
+    "answer": 1,
+    "solution": "Put y = vx: x dv/dx = −v³/(1+v²), so ln x = 1/(2v²) − ln v + C. y(1)=1 gives C = −1/2. With y = e, v = e/x; solving gives x₀ = e√3.",
+    "question_hi": "यदि dy/dx = xy/(x² + y²) और y(1) = 1, तो x₀ का वह मान जिसके लिए y(x₀) = e है",
+    "options_hi": [
+      "e√2",
+      "e√3",
+      "e√5",
+      "e/√2"
+    ],
+    "solution_hi": "y = vx रखें: x dv/dx = −v³/(1+v²), अतः ln x = 1/(2v²) − ln v + C। y(1)=1 से C = −1/2। y = e पर v = e/x; हल करने पर x₀ = e√3।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2005,
+    "source": "IIT-JEE 2005 Screening Mathematics (date/shift not stated in source) https://files.askiitians.com/cdn/iit-jee/papers-mathematics-screening-2005.pdf",
+    "subject": "Mathematics",
+    "topic": "Three Dimensional Geometry",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "A variable plane x/a + y/b + z/c = 1 is at a unit distance from the origin and cuts the coordinate axes at A, B and C. If the centroid of triangle ABC is (x, y, z), then 1/x² + 1/y² + 1/z² equals",
+    "options": [
+      "9",
+      "3",
+      "1/9",
+      "1/3"
+    ],
+    "answer": 0,
+    "solution": "Unit distance: 1/a² + 1/b² + 1/c² = 1. Centroid (a/3, b/3, c/3) = (x,y,z), so 1/x²+1/y²+1/z² = 9(1/a²+1/b²+1/c²) = 9.",
+    "question_hi": "एक चर तल x/a + y/b + z/c = 1 मूलबिंदु से इकाई दूरी पर है और निर्देशांक अक्षों को A, B और C पर काटता है। यदि त्रिभुज ABC का केंद्रक (x, y, z) है, तो 1/x² + 1/y² + 1/z² बराबर है",
+    "options_hi": [
+      "9",
+      "3",
+      "1/9",
+      "1/3"
+    ],
+    "solution_hi": "इकाई दूरी: 1/a² + 1/b² + 1/c² = 1। केंद्रक (a/3, b/3, c/3) = (x,y,z), अतः 1/x²+1/y²+1/z² = 9(1/a²+1/b²+1/c²) = 9।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2005,
+    "source": "IIT-JEE 2005 Screening Mathematics (date/shift not stated in source) https://files.askiitians.com/cdn/iit-jee/papers-mathematics-screening-2005.pdf",
+    "subject": "Mathematics",
+    "topic": "Permutations and Combinations",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "A rectangle with sides (2n − 1) and (2m − 1) is divided into unit squares. The number of rectangles with odd side lengths is",
+    "options": [
+      "m²n²",
+      "mn(m + 1)(n + 1)",
+      "4m + n − 1",
+      "none of these"
+    ],
+    "answer": 0,
+    "solution": "Along a side of length 2n−1, segments of odd length can be chosen in n² ways (1+2+…+n choices of start for each odd length, totalling n²); similarly m² along the other side. Total m²n².",
+    "question_hi": "(2n − 1) और (2m − 1) भुजाओं वाला आयत इकाई वर्गों में विभाजित है। विषम भुजा-लंबाइयों वाले आयतों की संख्या है",
+    "options_hi": [
+      "m²n²",
+      "mn(m + 1)(n + 1)",
+      "4m + n − 1",
+      "इनमें से कोई नहीं"
+    ],
+    "solution_hi": "2n−1 लंबाई की भुजा के अनुदिश विषम लंबाई के खंड n² प्रकार से चुने जा सकते हैं; इसी प्रकार दूसरी भुजा के अनुदिश m²। कुल m²n²।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2005,
+    "source": "IIT-JEE 2005 Screening Mathematics (date/shift not stated in source) https://files.askiitians.com/cdn/iit-jee/papers-mathematics-screening-2005.pdf",
+    "subject": "Mathematics",
+    "topic": "Sets and Functions",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "Let f : X → Y be a function, A ⊆ X and B ⊆ Y. Then",
+    "options": [
+      "f⁻¹(f(A)) = A always",
+      "f(f⁻¹(B)) = B always",
+      "f(f⁻¹(B)) = B only if B ⊆ f(X)",
+      "f⁻¹(f(A)) = A only if f is onto"
+    ],
+    "answer": 2,
+    "solution": "f(f⁻¹(B)) = B ∩ f(X), which equals B exactly when B ⊆ f(X). Also f⁻¹(f(A)) ⊇ A with equality only if f is one-one.",
+    "question_hi": "मान लीजिए f : X → Y एक फलन है, A ⊆ X और B ⊆ Y। तब",
+    "options_hi": [
+      "f⁻¹(f(A)) = A सदैव",
+      "f(f⁻¹(B)) = B सदैव",
+      "f(f⁻¹(B)) = B केवल यदि B ⊆ f(X)",
+      "f⁻¹(f(A)) = A केवल यदि f आच्छादक है"
+    ],
+    "solution_hi": "f(f⁻¹(B)) = B ∩ f(X), जो ठीक तब B के बराबर है जब B ⊆ f(X)। साथ ही f⁻¹(f(A)) ⊇ A, समानता केवल यदि f एकैकी है।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2005,
+    "source": "IIT-JEE 2005 Screening Physics (FIITJEE solutions; date/shift not stated in source) https://srinumadhu007.weebly.com/uploads/6/6/8/5/6685751/iit-jee-scrphysics-2005.pdf",
+    "subject": "Physics",
+    "topic": "Wave Optics",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "In a Young's double slit experiment with slit separation d, the angular position of a point on the screen where the intensity is one-fourth of the maximum intensity is",
+    "options": [
+      "sin⁻¹(λ/d)",
+      "sin⁻¹(λ/2d)",
+      "sin⁻¹(λ/3d)",
+      "sin⁻¹(λ/4d)"
+    ],
+    "answer": 2,
+    "solution": "I = I₀cos²(δ/2) = I₀/4 gives cos(δ/2) = 1/2, δ = 2π/3. Path difference d sinθ = δλ/2π = λ/3, so θ = sin⁻¹(λ/3d).",
+    "question_hi": "स्लिट पृथक्करण d वाले यंग द्वि-स्लिट प्रयोग में, पर्दे पर उस बिंदु की कोणीय स्थिति जहाँ तीव्रता अधिकतम तीव्रता की एक-चौथाई है",
+    "options_hi": [
+      "sin⁻¹(λ/d)",
+      "sin⁻¹(λ/2d)",
+      "sin⁻¹(λ/3d)",
+      "sin⁻¹(λ/4d)"
+    ],
+    "solution_hi": "I = I₀cos²(δ/2) = I₀/4 से cos(δ/2) = 1/2, δ = 2π/3। पथांतर d sinθ = δλ/2π = λ/3, अतः θ = sin⁻¹(λ/3d)।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2005,
+    "source": "IIT-JEE 2005 Screening Physics (FIITJEE solutions; date/shift not stated in source) https://srinumadhu007.weebly.com/uploads/6/6/8/5/6685751/iit-jee-scrphysics-2005.pdf",
+    "subject": "Physics",
+    "topic": "Friction",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "A cubical block of mass M and edge a is held against a rough vertical wall by a horizontal force F applied at the centre of the block, so the block remains at rest. Let f be the frictional force and N the normal reaction from the wall. Which of the following statements is incorrect?",
+    "options": [
+      "f = Mg",
+      "F = N",
+      "F does not apply any torque on the block",
+      "N does not apply any torque on the block"
+    ],
+    "answer": 3,
+    "solution": "Equilibrium gives f = Mg and F = N. F acts at the centre, so its torque about the centre is zero. Friction f acts at the wall face, offset a/2 from the centre, producing a torque; N must shift from the centre line to provide a balancing torque, so N does apply a torque. Hence the last statement is incorrect.",
+    "question_hi": "M द्रव्यमान और a किनारे वाला घनाकार ब्लॉक खुरदरी ऊर्ध्वाधर दीवार के विरुद्ध ब्लॉक के केंद्र पर लगे क्षैतिज बल F द्वारा रखा गया है, जिससे ब्लॉक विराम में रहता है। f घर्षण बल और N दीवार से अभिलंब प्रतिक्रिया है। निम्नलिखित में से कौन-सा कथन गलत है?",
+    "options_hi": [
+      "f = Mg",
+      "F = N",
+      "F ब्लॉक पर कोई बलाघूर्ण नहीं लगाता",
+      "N ब्लॉक पर कोई बलाघूर्ण नहीं लगाता"
+    ],
+    "solution_hi": "संतुलन से f = Mg और F = N। F केंद्र पर लगता है, अतः केंद्र के परितः उसका बलाघूर्ण शून्य है। घर्षण f दीवार वाले फलक पर, केंद्र से a/2 विस्थापित, लगता है और बलाघूर्ण उत्पन्न करता है; N को संतुलन बलाघूर्ण देने के लिए केंद्र रेखा से विस्थापित होना पड़ता है, अतः N बलाघूर्ण लगाता है। इसलिए अंतिम कथन गलत है।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2005,
+    "source": "IIT-JEE 2005 Screening Physics (FIITJEE solutions; date/shift not stated in source) https://srinumadhu007.weebly.com/uploads/6/6/8/5/6685751/iit-jee-scrphysics-2005.pdf",
+    "subject": "Physics",
+    "topic": "X-rays",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "The wavelength of the K_α line for an element of atomic number Z = 11 is λ. The wavelength of the K_α line for an element of atomic number Z, for which the wavelength is 4λ, corresponds to Z equal to",
+    "options": [
+      "6",
+      "11",
+      "44",
+      "4"
+    ],
+    "answer": 0,
+    "solution": "By Moseley's law 1/λ ∝ (Z−1)². Wavelength 4λ means (Z−1)² = (11−1)²/4 = 25, so Z−1 = 5 and Z = 6.",
+    "question_hi": "परमाणु क्रमांक Z = 11 वाले तत्व के लिए K_α रेखा की तरंगदैर्घ्य λ है। उस तत्व का परमाणु क्रमांक Z, जिसके लिए K_α रेखा की तरंगदैर्घ्य 4λ है, बराबर है",
+    "options_hi": [
+      "6",
+      "11",
+      "44",
+      "4"
+    ],
+    "solution_hi": "मोज़ले नियम से 1/λ ∝ (Z−1)²। तरंगदैर्घ्य 4λ का अर्थ है (Z−1)² = (11−1)²/4 = 25, अतः Z−1 = 5 और Z = 6।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2005,
+    "source": "IIT-JEE 2005 Screening Physics (FIITJEE solutions; date/shift not stated in source) https://srinumadhu007.weebly.com/uploads/6/6/8/5/6685751/iit-jee-scrphysics-2005.pdf",
+    "subject": "Physics",
+    "topic": "Sound",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "An open organ pipe resonates at frequency f₁ in its second harmonic. If one end of the pipe is closed and the frequency is increased to f₂, it resonates in its nth harmonic. Then",
+    "options": [
+      "n = 3, f₂ = 3f₁/4",
+      "n = 5, f₂ = 3f₁/4",
+      "n = 3, f₂ = 5f₁/4",
+      "n = 5, f₂ = 5f₁/4"
+    ],
+    "answer": 3,
+    "solution": "Open pipe second harmonic: f₁ = 2(v/2L) = v/L. Closed pipe allows odd harmonics (2k−1)v/4L. The next resonance above f₁ is 5v/4L = 5f₁/4, the 5th harmonic, so n = 5.",
+    "question_hi": "एक खुला ऑर्गन पाइप अपने द्वितीय संनादी में आवृत्ति f₁ पर अनुनाद करता है। यदि पाइप का एक सिरा बंद कर दिया जाए और आवृत्ति f₂ तक बढ़ाई जाए, तो यह अपने n-वें संनादी में अनुनाद करता है। तब",
+    "options_hi": [
+      "n = 3, f₂ = 3f₁/4",
+      "n = 5, f₂ = 3f₁/4",
+      "n = 3, f₂ = 5f₁/4",
+      "n = 5, f₂ = 5f₁/4"
+    ],
+    "solution_hi": "खुले पाइप का द्वितीय संनादी: f₁ = 2(v/2L) = v/L। बंद पाइप में विषम संनादी (2k−1)v/4L होते हैं। f₁ से ऊपर अगला अनुनाद 5v/4L = 5f₁/4 है, पंचम संनादी, अतः n = 5।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2005,
+    "source": "IIT-JEE 2005 Screening Physics (FIITJEE solutions; date/shift not stated in source) https://srinumadhu007.weebly.com/uploads/6/6/8/5/6685751/iit-jee-scrphysics-2005.pdf",
+    "subject": "Physics",
+    "topic": "Elasticity",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "The pressure of a medium is changed from 1.01 × 10⁵ Pa to 1.165 × 10⁵ Pa and change in volume is 10% keeping temperature constant. The bulk modulus of the medium is",
+    "options": [
+      "1.55 × 10⁵ Pa",
+      "0.155 × 10⁵ Pa",
+      "1.4 × 10⁵ Pa",
+      "1.01 × 10⁵ Pa"
+    ],
+    "answer": 0,
+    "solution": "B = −ΔP/(ΔV/V) = (1.165 − 1.01)×10⁵/0.10 = 0.155×10⁵/0.1 = 1.55×10⁵ Pa.",
+    "question_hi": "किसी माध्यम का दाब 1.01 × 10⁵ Pa से 1.165 × 10⁵ Pa तक बदला जाता है और ताप नियत रखते हुए आयतन में परिवर्तन 10% है। माध्यम का आयतन प्रत्यास्थता गुणांक है",
+    "options_hi": [
+      "1.55 × 10⁵ Pa",
+      "0.155 × 10⁵ Pa",
+      "1.4 × 10⁵ Pa",
+      "1.01 × 10⁵ Pa"
+    ],
+    "solution_hi": "B = −ΔP/(ΔV/V) = (1.165 − 1.01)×10⁵/0.10 = 0.155×10⁵/0.1 = 1.55×10⁵ Pa।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2005,
+    "source": "IIT-JEE 2005 Screening Chemistry (FIITJEE solutions; date/shift not stated in source) https://srinumadhu007.weebly.com/uploads/6/6/8/5/6685751/iit-jee-scrchemistry-2005.pdf",
+    "subject": "Chemistry",
+    "topic": "Aldehydes and Ketones",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "p-Methoxybenzaldehyde reacts with sodium acetate in the presence of X to give p-methoxycinnamic acid. X is",
+    "options": [
+      "CH₃COOH",
+      "BrCH₂COOH",
+      "(CH₃CO)₂O",
+      "CHO–COOH"
+    ],
+    "answer": 2,
+    "solution": "This is the Perkin reaction: an aromatic aldehyde with sodium acetate and acetic anhydride, (CH₃CO)₂O, gives the cinnamic acid derivative.",
+    "question_hi": "p-मेथॉक्सीबेंज़ैल्डिहाइड सोडियम ऐसीटेट के साथ X की उपस्थिति में अभिक्रिया करके p-मेथॉक्सीसिनैमिक अम्ल देता है। X है",
+    "options_hi": [
+      "CH₃COOH",
+      "BrCH₂COOH",
+      "(CH₃CO)₂O",
+      "CHO–COOH"
+    ],
+    "solution_hi": "यह पर्किन अभिक्रिया है: ऐरोमैटिक ऐल्डिहाइड सोडियम ऐसीटेट और ऐसीटिक ऐनहाइड्राइड, (CH₃CO)₂O, के साथ सिनैमिक अम्ल व्युत्पन्न देता है।"
+  }
+]

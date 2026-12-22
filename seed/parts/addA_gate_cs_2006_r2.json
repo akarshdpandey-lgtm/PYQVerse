@@ -1,0 +1,964 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q26; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-discrete-mathematics-propositional-logic-45 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Discrete Mathematics",
+  "topic": "Propositional Logic",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the first order predicate calculus statements given below correctly expresses the following English statement? \nTigers and lions attack if they are hungry or threatened.",
+  "options": [
+   "$\\forall x$ $[(tiger(x)\\wedge lion(x))\\rightarrow$ $\\{(hungry(x)\\vee threatened(x))\\rightarrow attacks(x)\\}]$",
+   "$\\forall x$ $[(tiger(x)\\vee lion(x))\\rightarrow$ $\\{(hungry(x)\\vee threatened(x))\\wedge attacks(x)\\}]$",
+   "$\\forall x$ $[(tiger(x)\\vee lion(x))\\rightarrow$ $\\{attacks (x)\\rightarrow (hungry(x)\\wedge threatened(x))\\}]$",
+   "$\\forall x$ $[(tiger(x)\\vee lion(x))\\rightarrow$ $\\{(hungry(x)\\vee threatened(x))\\rightarrow attacks(x)\\}]$"
+  ],
+  "answer": 3,
+  "solution": "'Tigers and lions' means tiger(x) ∨ lion(x); 'attack if hungry or threatened' is (hungry ∨ threatened) → attacks. Hence ∀x[(tiger(x) ∨ lion(x)) → {(hungry(x) ∨ threatened(x)) → attacks(x)}].",
+  "question_hi": "निम्न अंग्रेज़ी कथन को सही व्यक्त करने वाला प्रथम-कोटि विधेय कलन कथन कौन-सा है? \"बाघ और शेर आक्रमण करते हैं यदि वे भूखे या भयभीत हों।\"",
+  "options_hi": [
+   "$\\forall x$ $[(tiger(x)\\wedge lion(x))\\rightarrow$ $\\{(hungry(x)\\vee threatened(x))\\rightarrow attacks(x)\\}]$",
+   "$\\forall x$ $[(tiger(x)\\vee lion(x))\\rightarrow$ $\\{(hungry(x)\\vee threatened(x))\\wedge attacks(x)\\}]$",
+   "$\\forall x$ $[(tiger(x)\\vee lion(x))\\rightarrow$ $\\{attacks (x)\\rightarrow (hungry(x)\\wedge threatened(x))\\}]$",
+   "$\\forall x$ $[(tiger(x)\\vee lion(x))\\rightarrow$ $\\{(hungry(x)\\vee threatened(x))\\rightarrow attacks(x)\\}]$"
+  ],
+  "solution_hi": "'बाघ और शेर' का अर्थ tiger(x) ∨ lion(x) है और 'आक्रमण यदि भूखे या भयभीत' का अर्थ (hungry ∨ threatened) → attacks है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q50; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-discrete-mathematics-set-theory-32 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Discrete Mathematics",
+  "topic": "Set Theory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A set X can be represented by an array x[n] as follows \n $x[i]=\\left\\{\\begin{matrix} 1 &if i\\in X \\\\ 0& otherwise \\end{matrix}\\right.$ \n Consider the following algorithm in which x,y and z are boolean arrays of size n;\n algorithm zzz(x[] , y[], z [])\n{\n int i;\n for (i=0; i < n; ++i)\n z[i] = (x[i] ^ ~y[i]) V (~x[i] ^ y[i])\n}\n The set Z computed by the algorithm is",
+  "options": [
+   "$(X\\cap Y)$",
+   "$(X\\cup Y)$",
+   "$(X-Y)\\cap(Y-X)$",
+   "$(X-Y)\\cup(Y-X)$"
+  ],
+  "answer": 3,
+  "solution": "z[i] = (x[i] ∧ ¬y[i]) ∨ (¬x[i] ∧ y[i]) is XOR, i.e. elements in exactly one of X, Y: (X - Y) ∪ (Y - X).",
+  "question_hi": "समुच्चय X को ऐरे x[n] द्वारा निरूपित किया जा सकता है: x[i] = 1 यदि i ∈ X, अन्यथा 0। एल्गोरिथ्म में x, y, z आकार n के बूलियन ऐरे हैं: for (i = 0; i < n; ++i) z[i] = (x[i] ∧ ~y[i]) ∨ (~x[i] ∧ y[i])। एल्गोरिथ्म द्वारा परिकलित समुच्चय Z है",
+  "options_hi": [
+   "$(X\\cap Y)$",
+   "$(X\\cup Y)$",
+   "$(X-Y)\\cap(Y-X)$",
+   "$(X-Y)\\cup(Y-X)$"
+  ],
+  "solution_hi": "z[i] XOR है, अर्थात ठीक एक समुच्चय में उपस्थित अवयव: (X - Y) ∪ (Y - X)।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q22; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-discrete-mathematics-set-theory-35 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Discrete Mathematics",
+  "topic": "Set Theory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let E,F and G be finite sets.\n Let X=(E $\\cap$ F) - (F $\\cap$ G) and Y = (E - (E $\\cap$ G)) - (E - F). \n Which one of the following is true?",
+  "options": [
+   "$X\\subset Y$",
+   "$X\\supset Y$",
+   "X=Y",
+   "$X-Y\\neq \\phi$ and $Y-X\\neq \\phi$"
+  ],
+  "answer": 2,
+  "solution": "X = (E ∩ F) - (F ∩ G) = E ∩ F ∩ G'. Y = (E - (E ∩ G)) - (E - F) = (E ∩ G') ∩ F = E ∩ F ∩ G'. Hence X = Y.",
+  "question_hi": "मान लीजिए E, F, G परिमित समुच्चय हैं। X = (E ∩ F) - (F ∩ G) और Y = (E - (E ∩ G)) - (E - F)। निम्न में से कौन-सा सत्य है?",
+  "options_hi": [
+   "$X\\subset Y$",
+   "$X\\supset Y$",
+   "X=Y",
+   "$X-Y\\neq \\phi$ and $Y-X\\neq \\phi$"
+  ],
+  "solution_hi": "X = E ∩ F ∩ G' और Y भी E ∩ F ∩ G' के बराबर है; अतः X = Y।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q2; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-discrete-mathematics-set-theory-37 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Discrete Mathematics",
+  "topic": "Set Theory",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Let X, Y, Z be sets of sizes x, y and z respectively. Let W=X $\\times$ Y and E be the\n set of all subsets of W. The number of functions from Z to E is",
+  "options": [
+   "$Z^{2xy}$",
+   "$Z*2^{xy}$",
+   "$Z^{2x+y}$",
+   "$2^{xyz}$"
+  ],
+  "answer": 3,
+  "solution": "|W| = xy, so |E| = 2^(xy). Functions from Z (size z) to E: |E|^z = (2^(xy))^z = 2^(xyz).",
+  "question_hi": "मान लीजिए X, Y, Z क्रमशः आकार x, y, z के समुच्चय हैं। W = X × Y और E, W के सभी उपसमुच्चयों का समुच्चय है। Z से E तक फलनों की संख्या है",
+  "options_hi": [
+   "$Z^{2xy}$",
+   "$Z*2^{xy}$",
+   "$Z^{2x+y}$",
+   "$2^{xyz}$"
+  ],
+  "solution_hi": "|W| = xy, अतः |E| = 2^(xy); Z से E तक फलन |E|^z = 2^(xyz) हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q4; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-discrete-mathematics-relation-11 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Discrete Mathematics",
+  "topic": "Relation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A relation R is defined on ordered pairs of integers as follows:\n (x,y)R(u,v) if x $\\lt$ u and y $\\gt$ v. Then R is",
+  "options": [
+   "Neither a Partial Order nor an Equivalence Relation",
+   "A Partial Order but not a Total Order",
+   "A Total Order",
+   "An Equivalence Relation"
+  ],
+  "answer": 0,
+  "solution": "R is not reflexive ((x,y) is not related to itself since x < x is false), so it is neither a partial order nor an equivalence relation.",
+  "question_hi": "पूर्णांकों के क्रमित युग्मों पर संबंध R परिभाषित है: (x,y)R(u,v) यदि x < u और y > v। तब R है",
+  "options_hi": [
+   "न आंशिक क्रम और न तुल्यता संबंध",
+   "आंशिक क्रम परंतु पूर्ण क्रम नहीं",
+   "पूर्ण क्रम",
+   "तुल्यता संबंध"
+  ],
+  "solution_hi": "R स्वतुल्य नहीं है क्योंकि x < x असत्य है; अतः यह न आंशिक क्रम है न तुल्यता संबंध।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q3; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-discrete-mathematics-group-theory-18 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Discrete Mathematics",
+  "topic": "Group Theory",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The set {1, 2, 3, 5, 7, 8, 9} under multiplication modulo 10 is not a group. Given\n below are four plausible reasons. Which one of them is false?",
+  "options": [
+   "It is not closed",
+   "2 does not have an inverse",
+   "3 does not have an inverse",
+   "8 does not have an inverse"
+  ],
+  "answer": 2,
+  "solution": "3 has inverse 7 modulo 10 (3×7=21≡1), so '3 does not have an inverse' is false. The set is not closed (2×5=0 mod 10 not in set), and 2, 8 have no inverse.",
+  "question_hi": "समुच्चय {1, 2, 3, 5, 7, 8, 9} मॉड्यूलो 10 गुणन के अंतर्गत समूह नहीं है। चार संभावित कारण दिए गए हैं। इनमें से कौन-सा असत्य है?",
+  "options_hi": [
+   "यह बंद (closed) नहीं है",
+   "2 का प्रतिलोम नहीं है",
+   "3 का प्रतिलोम नहीं है",
+   "8 का प्रतिलोम नहीं है"
+  ],
+  "solution_hi": "3 का प्रतिलोम 7 है क्योंकि 3×7 = 21 ≡ 1 (mod 10); अतः '3 का प्रतिलोम नहीं है' असत्य है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q73; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-discrete-mathematics-graph-theory-86 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Discrete Mathematics",
+  "topic": "Graph Theory",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The $2^{n}$ vertices of graph G correspond to all subsets of a set of size n, for $n\\geq 6$ . Two vertices of G are adjacent if and only if the corresponding sets intersect in exactly two elements. \n The number of connected components in G is",
+  "options": [
+   "n",
+   "n+2",
+   "$2^{n/2}$",
+   "$\\frac{2^{n}}{n}$"
+  ],
+  "answer": 1,
+  "solution": "Sets of size 0 or 1 cannot share exactly two elements with any set, so they are isolated: n+1 components. All sets of size at least 2 form a single connected component for n ≥ 6. Total = n+2 components.",
+  "question_hi": "ग्राफ़ G के 2^n शीर्ष आकार n के समुच्चय के सभी उपसमुच्चयों के संगत हैं, n ≥ 6। G के दो शीर्ष तभी आसन्न हैं जब संगत समुच्चय ठीक दो अवयवों में प्रतिच्छेद करें। G के संबद्ध घटकों की संख्या है",
+  "options_hi": [
+   "n",
+   "n+2",
+   "$2^{n/2}$",
+   "$\\frac{2^{n}}{n}$"
+  ],
+  "solution_hi": "आकार 0 या 1 के समुच्चय किसी से ठीक दो अवयव साझा नहीं कर सकते, अतः वे पृथक हैं: n+1 घटक। आकार कम से कम 2 के सभी समुच्चय n ≥ 6 पर एक ही संबद्ध घटक बनाते हैं। कुल n+2 घटक।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q72; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-discrete-mathematics-graph-theory-87 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Discrete Mathematics",
+  "topic": "Graph Theory",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The $2^{n}$ vertices of graph G correspond to all subsets of a set of size n, for $n\\geq 6$ . Two vertices of G are adjacent if and only if the corresponding sets intersect in exactly two elements. \n The maximum degree of a vertex in G is",
+  "options": [
+   "$\\binom{n/2}{2}2^{n/2}$",
+   "$2^{n-2}$",
+   "$2^{n-3}$ x3",
+   "$2^{n-1}$"
+  ],
+  "answer": 2,
+  "solution": "For a vertex set S of size s, neighbours must share exactly 2 elements with S: choose 2 from S and any subset of the remaining n-s elements, maximised... the maximum degree given by the key is 3·2^(n-3), attained at s = n-1 or s = 3 type vertices.",
+  "question_hi": "ग्राफ़ G के 2^n शीर्ष आकार n के समुच्चय के सभी उपसमुच्चयों के संगत हैं, n ≥ 6। G के दो शीर्ष तभी आसन्न हैं जब संगत समुच्चय ठीक दो अवयवों में प्रतिच्छेद करें। G के किसी शीर्ष की अधिकतम डिग्री है",
+  "options_hi": [
+   "$\\binom{n/2}{2}2^{n/2}$",
+   "$2^{n-2}$",
+   "$2^{n-3}$ x3",
+   "$2^{n-1}$"
+  ],
+  "solution_hi": "पड़ोसी समुच्चयों को ठीक दो अवयव साझा करने होते हैं; अधिकतम डिग्री 3·2^(n-3) प्राप्त होती है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q71; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-discrete-mathematics-graph-theory-88 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Discrete Mathematics",
+  "topic": "Graph Theory",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The $2^{n}$ vertices of graph G correspond to all subsets of a set of size n, for $n\\geq 6$ . Two vertices of G are adjacent if and only if the corresponding sets intersect in exactly two elements. \n The number of vertices of degree zero in G is",
+  "options": [
+   "1",
+   "n",
+   "n+1",
+   "$2^{n}$"
+  ],
+  "answer": 2,
+  "solution": "A set has degree zero iff it has size 0 or 1 (cannot share exactly 2 elements with any set): 1 + n = n+1 vertices.",
+  "question_hi": "ग्राफ़ G के 2^n शीर्ष आकार n के समुच्चय के सभी उपसमुच्चयों के संगत हैं, n ≥ 6। G के दो शीर्ष तभी आसन्न हैं जब संगत समुच्चय ठीक दो अवयवों में प्रतिच्छेद करें। G में डिग्री शून्य वाले शीर्षों की संख्या है",
+  "options_hi": [
+   "1",
+   "n",
+   "n+1",
+   "$2^{n}$"
+  ],
+  "solution_hi": "आकार 0 या 1 के समुच्चय किसी से ठीक दो अवयव साझा नहीं कर सकते; ऐसे शीर्ष 1 + n = n+1 हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q25; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-discrete-mathematics-combination-33 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Discrete Mathematics",
+  "topic": "Combination",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Let S={1,2,3....,m},m $\\gt$ 3. Let $X_{1},...,X_{n}$ be subsets of S each of size 3.\n Define a function f from S to the set of natural numbers as, f(i) is the number of sets $X_{j}$ that contain the element i. That is $f(i)=|\\{j|i\\in X_{j}\\}|$ . Then $\\sum_{i=1}^{m}f(i)$",
+  "options": [
+   "3m",
+   "3n",
+   "2m+1",
+   "2n+1"
+  ],
+  "answer": 1,
+  "solution": "Double counting: Σ_i f(i) counts pairs (i, X_j) with i ∈ X_j; each of the n sets has 3 elements, so the sum is 3n.",
+  "question_hi": "मान लीजिए S = {1,2,3....,m}, m > 3। X1,...,Xn, S के उपसमुच्चय हैं, प्रत्येक का आकार 3 है। फलन f, S से प्राकृतिक संख्याओं तक परिभाषित है: f(i) उन समुच्चयों Xj की संख्या है जिनमें अवयव i है। तब Σ_{i=1}^{m} f(i) है",
+  "options_hi": [
+   "3m",
+   "3n",
+   "2m+1",
+   "2n+1"
+  ],
+  "solution_hi": "दोहरी गणना से Σ f(i) उन युग्मों की संख्या है जिनमें i ∈ Xj; n समुच्चयों में प्रत्येक में 3 अवयव हैं, अतः योग 3n है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q21; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-discrete-mathematics-probability-theory-67 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability Theory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For each element in set of size 2n, an unbiased coin is tossed. The 2n coin tossed are independent. An element is chosen if the corresponding coin toss were head. The probability that exactly n elements are chosen is",
+  "options": [
+   "$\\frac{\\binom{2n}{n}}{4^{n}}$",
+   "$\\frac{\\binom{2n}{n}}{2^{n}}$",
+   "$\\frac{1}{\\binom{2n}{n}}$",
+   "$\\frac{1}{2}$"
+  ],
+  "answer": 0,
+  "solution": "Exactly n heads in 2n fair tosses: C(2n,n) × (1/2)^(2n) = C(2n,n)/4^n.",
+  "question_hi": "आकार 2n के समुच्चय के प्रत्येक अवयव के लिए निष्पक्ष सिक्का उछाला जाता है। 2n उछाल स्वतंत्र हैं। अवयव तभी चुना जाता है जब संगत उछाल चित (head) हो। ठीक n अवयव चुने जाने की प्रायिकता है",
+  "options_hi": [
+   "$\\frac{\\binom{2n}{n}}{4^{n}}$",
+   "$\\frac{\\binom{2n}{n}}{2^{n}}$",
+   "$\\frac{1}{\\binom{2n}{n}}$",
+   "$\\frac{1}{2}$"
+  ],
+  "solution_hi": "2n निष्पक्ष उछालों में ठीक n चित की प्रायिकता C(2n,n) × (1/2)^(2n) = C(2n,n)/4^n है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q24; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-discrete-mathematics-probability-theory-93 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability Theory",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Given a set of elements N = {1,2,...,n} and two arbitrary subsets A $\\subseteq$ N and B $\\subseteq$ N , how many of the n! permutations p from N to N satisfy min[p(A)]=min[p(B)], where min(S) is the smallest integer in the set of integers S and p(S) is the set of integers obtained by applying permutation p to each element of S ?",
+  "options": [
+   "$(n-|A\\cup B|)|A||B|$",
+   "$(|A|^{2}+|B|^{2})n^{2}$",
+   "$n!(|A\\cap B|/|A\\cup B|)$",
+   "$|A\\cap B|^{2}/\\binom{n}{|A\\cup B|^{2}}$"
+  ],
+  "answer": 2,
+  "solution": "min[p(A)] = min[p(B)] iff the element of A ∪ B receiving the smallest p-value lies in A ∩ B. By symmetry this happens with probability |A∩B|/|A∪B|, giving n! × |A∩B|/|A∪B| permutations.",
+  "question_hi": "अवयवों का समुच्चय N = {1,2,...,n} और दो मनमाने उपसमुच्चय A ⊆ N, B ⊆ N दिए गए हैं। N से N तक n! क्रमचयों p में से कितने min[p(A)] = min[p(B)] संतुष्ट करते हैं, जहाँ min(S) पूर्णांकों के समुच्चय S का सबसे छोटा पूर्णांक है और p(S), S के प्रत्येक अवयव पर p लगाने से प्राप्त समुच्चय है?",
+  "options_hi": [
+   "$(n-|A\\cup B|)|A||B|$",
+   "$(|A|^{2}+|B|^{2})n^{2}$",
+   "$n!(|A\\cap B|/|A\\cup B|)$",
+   "$|A\\cap B|^{2}/\\binom{n}{|A\\cup B|^{2}}$"
+  ],
+  "solution_hi": "समानता तभी होती है जब A ∪ B में सबसे छोटा p-मान पाने वाला अवयव A ∩ B में हो; सममिति से प्रायिकता |A∩B|/|A∪B| है, अतः संख्या n! × |A∩B|/|A∪B| है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q38; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-digital-logic-combinational-circuit-90 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Digital Circuits",
+  "topic": "Combinational Circuit",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider a boolean function f (w,x,y,z). Suppose that exactly one of its inputs is allowed to change at a time. If the function happens to be true for two input vectors i1=(w1,x1,y1,z1) and i2=(w2,x2,y2,z2), we would like the function to remain true as the input changes from i1 to i2(i1 and i2 differ in exactly one bit position), without becoming false momentarily. Let f(w,x,y,z)= $\\Sigma$ (5,7,11,12,13,15). Which of the following cube covers of f will ensure that the required property\n is satisfied?",
+  "options": [
+   "$\\bar{w}xz,wx\\bar{y},x\\bar{y}z,xyz,wyz$",
+   "$wxy,\\bar{w}xz,wyz$",
+   "$wx\\bar{y}\\bar{z},xz,w\\bar{x}yz$",
+   "$wx\\bar{y},wyz,wxz,\\bar{w}xz,x\\bar{y}z,xyz$"
+  ],
+  "answer": 3,
+  "solution": "Hazard-free cover must include a cube covering each pair of adjacent 1-minterms of f = Σ(5,7,11,12,13,15). The cover wxȳ, wyz, wxz, w̄xz, xȳz, xyz covers all adjacent pairs (static-1 hazard free); the smaller covers miss some adjacent pair.",
+  "question_hi": "बूलियन फलन f(w,x,y,z) पर विचार करें। मान लें एक समय में ठीक एक इनपुट बदल सकता है। यदि फलन दो इनपुट सदिशों i1 और i2 (जो ठीक एक बिट में भिन्न हैं) के लिए सत्य है, तो हम चाहते हैं कि इनपुट i1 से i2 में बदलते समय फलन सत्य बना रहे, क्षण भर के लिए भी असत्य न हो। f(w,x,y,z) = Σ(5,7,11,12,13,15) हो, तो f का कौन-सा क्यूब आवरण आवश्यक गुण सुनिश्चित करेगा?",
+  "options_hi": [
+   "$\\bar{w}xz,wx\\bar{y},x\\bar{y}z,xyz,wyz$",
+   "$wxy,\\bar{w}xz,wyz$",
+   "$wx\\bar{y}\\bar{z},xz,w\\bar{x}yz$",
+   "$wx\\bar{y},wyz,wxz,\\bar{w}xz,x\\bar{y}z,xyz$"
+  ],
+  "solution_hi": "हैज़र्ड-मुक्त आवरण में f के प्रत्येक आसन्न 1-मिनटर्म युग्म को ढकने वाला क्यूब होना चाहिए; दिया गया छह-क्यूब आवरण सभी आसन्न युग्मों को ढकता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q40; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-digital-logic-number-system-79 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Digital Circuits",
+  "topic": "Number System",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider number represented in 4-bit gray code. Let $h_3h_2h_1h_0$ be the gray code\n representation of a number n and let $g_3g_2g_1g_0$ be the gray code of (n+1) (modulo 16) value of the number. Which one of the following functions is correct?",
+  "options": [
+   "$g_0(h_3h_2h_1h_0)$ = $\\sum$ (1,2,3,6,10,13,14,15)",
+   "$g_1(h_3h_2h_1h_0)$ = $\\sum$ (4,9,10,11,12,13,14,15)",
+   "$g_2(h_3h_2h_1h_0)$ = $\\sum$ (2,4, 5,6,7,12,13,15)",
+   "$g_3(h_3h_2h_1h_0)$ = $\\sum$ (0,1,6,7, 10,11,12,13)"
+  ],
+  "answer": 2,
+  "solution": "Writing the 4-bit Gray code table for n and n+1 (mod 16) and reading off where g2 = 1 as a function of h3h2h1h0 gives minterms Σ(2,4,5,6,7,12,13,15); the other listed functions do not match the table.",
+  "question_hi": "4-बिट ग्रे कोड में निरूपित संख्या पर विचार करें। $h_3h_2h_1h_0$ संख्या n का ग्रे कोड निरूपण है और $g_3g_2g_1g_0$, (n+1) (मॉड्यूलो 16) का ग्रे कोड है। निम्न में से कौन-सा फलन सही है?",
+  "options_hi": [
+   "$g_0(h_3h_2h_1h_0)$ = $\\sum$ (1,2,3,6,10,13,14,15)",
+   "$g_1(h_3h_2h_1h_0)$ = $\\sum$ (4,9,10,11,12,13,14,15)",
+   "$g_2(h_3h_2h_1h_0)$ = $\\sum$ (2,4, 5,6,7,12,13,15)",
+   "$g_3(h_3h_2h_1h_0)$ = $\\sum$ (0,1,6,7, 10,11,12,13)"
+  ],
+  "solution_hi": "n और n+1 (मॉड्यूलो 16) की ग्रे कोड तालिका से g2 = 1 वाले मिनटर्म Σ(2,4,5,6,7,12,13,15) मिलते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q43; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-computer-organization-machine-instruction-50 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Computer Organization",
+  "topic": "Machine Instruction",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider a new instruction named branch-on-bit-set (mnemonic bbs). The instruction \"bbs reg, pos, label\" jumps to label if bit in position pos of register operand reg is one. A register is 32 bits wide and the bits are numbered 0 to 31, bit in position 0 being the least significant. Consider the following emulation of this instruction on a processor that does not have bbs implemented. \n temp $\\leftarrow$ reg & mask \n Branch to label if temp is non-zero\n The variable temp is a temporary register. For correct emulation the variable mask must be generated by",
+  "options": [
+   "mask $\\leftarrow$ 0x1 $\\lt\\lt$ pos",
+   "mask $\\leftarrow$ 0xffffffff $\\gt\\gt$ pos",
+   "mask $\\leftarrow$ pos",
+   "mask $\\leftarrow$ 0xf"
+  ],
+  "answer": 0,
+  "solution": "The mask must have a single 1 at position pos, i.e. mask ← 0x1 << pos, so reg & mask is non-zero exactly when that bit is set.",
+  "question_hi": "नए निर्देश branch-on-bit-set (bbs) पर विचार करें। निर्देश \"bbs reg, pos, label\" label पर कूदता है यदि रजिस्टर reg के pos स्थान का बिट एक है। रजिस्टर 32 बिट चौड़ा है, बिट 0 से 31 तक क्रमांकित हैं, स्थान 0 सबसे कम महत्वपूर्ण है। ऐसे प्रोसेसर पर अनुकरण: temp ← reg & mask; यदि temp शून्येतर हो तो label पर शाखा करो। सही अनुकरण के लिए mask उत्पन्न होना चाहिए",
+  "options_hi": [
+   "mask $\\leftarrow$ 0x1 $\\lt\\lt$ pos",
+   "mask $\\leftarrow$ 0xffffffff $\\gt\\gt$ pos",
+   "mask $\\leftarrow$ pos",
+   "mask $\\leftarrow$ 0xf"
+  ],
+  "solution_hi": "मास्क में केवल pos स्थान पर 1 होना चाहिए, अर्थात mask ← 0x1 << pos।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q09; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-computer-organization-machine-instruction-51 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Computer Organization",
+  "topic": "Machine Instruction",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A CPU has 24-bit instructions. A program starts at address 300 (in decimal). Which one of the following is a legal program counter (all values in decimal)?",
+  "options": [
+   "400",
+   "500",
+   "600",
+   "700"
+  ],
+  "answer": 2,
+  "solution": "Instructions are 24 bits = 3 bytes, so PC values are 300, 303, 306, ... i.e. multiples of 3 offset from 300. Among the options only 600 = 300 + 100×3 is reachable.",
+  "question_hi": "CPU में 24-बिट निर्देश हैं। प्रोग्राम एड्रेस 300 (दशमलव) से प्रारंभ होता है। निम्न में से कौन-सा वैध प्रोग्राम काउंटर है (सभी मान दशमलव में)?",
+  "options_hi": [
+   "400",
+   "500",
+   "600",
+   "700"
+  ],
+  "solution_hi": "निर्देश 3 बाइट के हैं, अतः PC मान 300, 303, 306, ... होंगे; विकल्पों में केवल 600 = 300 + 100×3 संभव है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q80; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-computer-organization-cache-memory-68 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Computer Organization",
+  "topic": "Cache Memory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A CPU has a 32 KB direct mapped cache with 128-byte block size. Suppose A is a two-dimensional array of size 512x512 with elements that occupy 8-bytes each. Consider the following two C code segments, P1 and P2. P1:\nfor (i=0; i<512; i++) {\n for (j=0; j<512; j++) {\n x += A[i][j];\n }\n}\nP2:\nfor (i=0; i<512; i++) {\n for (j=0; j<512; j++) {\n x += A[j][i];\n }\n} P1 and P2 are executed independently with the same initial state, namely, the array A is not in the cache and i, j, x are in registers. Let the number of cache misses experienced by P1 be M1 and that for P2 be M2 . \nThe value of M1 is:",
+  "options": [
+   "0",
+   "2048",
+   "16384",
+   "262144"
+  ],
+  "answer": 2,
+  "solution": "P1 accesses A row-wise sequentially. Each 128-byte block holds 16 elements (8 bytes each), so one miss per 16 accesses: misses = 512×512/16 = 16384.",
+  "question_hi": "CPU में 128-बाइट ब्लॉक आकार वाला 32 KB डायरेक्ट-मैप्ड कैश है। A 512x512 आकार का द्विविमीय ऐरे है, प्रत्येक अवयव 8 बाइट का है। दो C कोड खंड P1: for (i=0; i<512; i++) for (j=0; j<512; j++) x += A[i][j]; और P2: for (i=0; i<512; i++) for (j=0; j<512; j++) x += A[j][i]; स्वतंत्र रूप से समान प्रारंभिक अवस्था में चलते हैं: A कैश में नहीं है, i, j, x रजिस्टरों में हैं। P1 की कैश मिस संख्या M1 और P2 की M2 हो, तो M1 का मान है",
+  "options_hi": [
+   "0",
+   "2048",
+   "16384",
+   "262144"
+  ],
+  "solution_hi": "P1 पंक्ति-क्रम में क्रमिक पहुँच करता है; 128-बाइट ब्लॉक में 16 अवयव आते हैं, अतः मिस = 512×512/16 = 16384।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q41; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-computer-organization-cache-memory-72 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Computer Organization",
+  "topic": "Cache Memory",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A CPU has a cache with block size 64 bytes. The main memory has k banks, each bank being c bytes wide. Consecutive c-byte chunks are mapped on consecutive banks with wrap-around. All the k banks can be accessed in parallel, but two accesses to the same bank must be serialized. A cache block access may involve multiple iterations of parallel bank accesses depending on the amount of data obtained by accessing all the k banks in parallel. Each iteration requires decoding the bank numbers to be accessed in parallel and this takes k/2 ns . The latency of one bank access is 80 ns . If c = 2 and k=24, then latency of retrieving a cache block starting at address zero from main memory is",
+  "options": [
+   "92ns",
+   "104ns",
+   "172ns",
+   "184ns"
+  ],
+  "answer": 3,
+  "solution": "One parallel iteration fetches k×c = 24×2 = 48 bytes; a 64-byte block needs 2 iterations. Each iteration costs decoding k/2 = 12 ns + bank latency 80 ns = 92 ns. Total = 2 × 92 = 184 ns.",
+  "question_hi": "CPU के कैश का ब्लॉक आकार 64 बाइट है। मुख्य मेमोरी में k बैंक हैं, प्रत्येक बैंक c बाइट चौड़ा है। क्रमागत c-बाइट खंड क्रमागत बैंकों पर आवर्तित रूप से मैप होते हैं। सभी k बैंक समानांतर पहुँचे जा सकते हैं, परंतु एक ही बैंक की दो पहुँच क्रमिक होंगी। प्रत्येक पुनरावृत्ति में बैंक संख्या डिकोड करने में k/2 ns लगते हैं। एक बैंक पहुँच की विलंबता 80 ns है। यदि c = 2 और k = 24 हो, तो एड्रेस शून्य से प्रारंभ कैश ब्लॉक मुख्य मेमोरी से लाने की विलंबता है",
+  "options_hi": [
+   "92ns",
+   "104ns",
+   "172ns",
+   "184ns"
+  ],
+  "solution_hi": "एक पुनरावृत्ति में k×c = 48 बाइट मिलते हैं; 64-बाइट ब्लॉक हेतु 2 पुनरावृत्तियाँ चाहिए। प्रत्येक में 12 + 80 = 92 ns, कुल 184 ns।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q42; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-computer-organization-pipeline-processor-52 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Computer Organization",
+  "topic": "Pipeline Processor",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A CPU has five-stages pipeline and runs at 1GHz frequency. Instruction fetch happens in the first stage of the pipeline. A conditional branch instruction computes the target address and evaluates the condition in the third stage of the pipeline. The processor stops fetching new instructions following a conditional branch until the branch outcome is known. A program executes $10^{9}$ instructions out of which 20% are conditional branches. If each instruction takes one cycle to complete on average, then total execution time of the program is",
+  "options": [
+   "1.0 second",
+   "1.2 seconds",
+   "1.4 seconds",
+   "1.6 seconds"
+  ],
+  "answer": 2,
+  "solution": "Branch outcome known after stage 3, so 2 fetch slots are lost per branch. Extra cycles = 0.2 × 10^9 × 2 = 0.4×10^9. Total cycles = 1.4×10^9 at 1 GHz = 1.4 seconds.",
+  "question_hi": "CPU में पाँच-चरण पाइपलाइन है और यह 1 GHz आवृत्ति पर चलता है। निर्देश फेच पहले चरण में होता है। सशर्त शाखा निर्देश तीसरे चरण में लक्ष्य एड्रेस और शर्त का मूल्यांकन करता है। प्रोसेसर सशर्त शाखा के बाद नए निर्देश फेच करना तब तक रोकता है जब तक शाखा परिणाम ज्ञात न हो। प्रोग्राम 10^9 निर्देश निष्पादित करता है, जिनमें 20% सशर्त शाखाएँ हैं। यदि प्रत्येक निर्देश औसतन एक चक्र लेता है, तो प्रोग्राम का कुल निष्पादन समय है",
+  "options_hi": [
+   "1.0 second",
+   "1.2 seconds",
+   "1.4 seconds",
+   "1.6 seconds"
+  ],
+  "solution_hi": "प्रत्येक शाखा पर 2 फेच स्लॉट बर्बाद होते हैं: अतिरिक्त चक्र = 0.2 × 10^9 × 2 = 0.4×10^9; कुल 1.4×10^9 चक्र अर्थात 1 GHz पर 1.4 सेकंड।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q53; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-c-programming-loop-12 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Programming",
+  "topic": "Loop",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following C-function in which a[n] and b[m] are two sorted integer arrays and c[n+m] be another integer array. \nvoid xyz (int a[],int b[],int c[]){\n int i, j, k;\n i=j=k=0;\n while((i < n) && (j < m))\n if (a[i] < b[j]) c[k++]=a[i++];\n else c[k++]=b[j++];\n} Which of the following condition(s) hold(s) after the termination of the while loop ?\n I. j $\\lt$ m, k=n+j-1, and a [n-1] $\\lt$ b[j] if i=n \n II. i $\\lt$ n, k=m+i-1, and b[m-1] $\\leq$ a[i] if j=m",
+  "options": [
+   "only (I)",
+   "only (II)",
+   "either (I) or (II) but not both",
+   "neither (I) nor (II)"
+  ],
+  "answer": 3,
+  "solution": "On termination k = i + j exactly (not n+j-1 or m+i-1), and the inequalities as stated need not hold (e.g. equal elements go to the else branch). So neither (I) nor (II) holds.",
+  "question_hi": "C फलन पर विचार करें जिसमें a[n] और b[m] दो छाँटे पूर्णांक ऐरे हैं और c[n+m] दूसरा पूर्णांक ऐरे है: void xyz(int a[], int b[], int c[]){ int i,j,k; i=j=k=0; while((i < n) && (j < m)) if (a[i] < b[j]) c[k++]=a[i++]; else c[k++]=b[j++]; } while लूप समाप्त होने के बाद कौन-सी शर्त(शर्तें) सत्य हैं? I. j < m, k = n+j-1, और a[n-1] < b[j] यदि i = n। II. i < n, k = m+i-1, और b[m-1] ≤ a[i] यदि j = m।",
+  "options_hi": [
+   "केवल (I)",
+   "केवल (II)",
+   "या (I) या (II), परंतु दोनों नहीं",
+   "न (I) और न (II)"
+  ],
+  "solution_hi": "समाप्ति पर k = i + j होता है, n+j-1 या m+i-1 नहीं, और दी गई असमानताएँ आवश्यक नहीं हैं; अतः न (I) न (II)।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q57; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-c-programming-array-and-pointer-79 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Programming",
+  "topic": "Array And Pointer",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the C code to swap two integers and these five statements: the code void swap(int *px,int *py){\n*px=*px-*py;\n*py=*px+*py;\n*px=*py-*px;\n} S1 : will generate a compilation error \n S2 : may generate a segmentation fault at runtime depending on the arguments passed \n S3 : correctly implements the swap procedure for all input pointers referring to integers stored in memory locations accessible to the process \n S4 : implements the swap procedure correctly for some but not all valid input pointers \n S5 : may add or subtract integers and pointers",
+  "options": [
+   "S1",
+   "S2 and S3",
+   "S2 and S4",
+   "S2 and S5"
+  ],
+  "answer": 2,
+  "solution": "Invalid pointers can cause a segmentation fault (S2). If px and py point to the same location, the code zeroes it instead of swapping, so it is correct only for some valid inputs (S4).",
+  "question_hi": "दो पूर्णांक स्वैप करने के C कोड और पाँच कथनों पर विचार करें: void swap(int *px, int *py){ *px = *px - *py; *py = *px + *py; *px = *py - *px; } S1: संकलन त्रुटि देगा। S2: दिए गए तर्कों के आधार पर रनटाइम पर सेगमेंटेशन फ़ॉल्ट दे सकता है। S3: प्रक्रिया की पहुँच योग्य मेमोरी स्थानों में पूर्णांकों की ओर इशारा करने वाले सभी इनपुट पॉइंटरों के लिए स्वैप सही करता है। S4: कुछ परंतु सभी वैध इनपुट पॉइंटरों के लिए स्वैप सही करता है। S5: पूर्णांक और पॉइंटर जोड़ या घटा सकता है।",
+  "options_hi": [
+   "S1",
+   "S2 and S3",
+   "S2 and S4",
+   "S2 and S5"
+  ],
+  "solution_hi": "अवैध पॉइंटर से सेगमेंटेशन फ़ॉल्ट हो सकता है (S2); यदि px और py एक ही स्थान की ओर हों तो मान शून्य हो जाता है, अतः केवल कुछ वैध इनपुटों पर सही है (S4)।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q13; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-data-structure-binary-tree-37 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Binary Tree",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A scheme for storing binary trees in an array X is as follows. Indexing of X starts at 1 instead of 0. The root is stored at X[1]. For a node stored at X[i], the left child, if any, is stored in X[2i] and the right child, if any, in X[2i + 1]. To be able to store any binary tree on n vertices, the minimum size of X should be",
+  "options": [
+   "log n",
+   "n",
+   "2n+1",
+   "$2^{n}-1$"
+  ],
+  "answer": 3,
+  "solution": "A skewed tree of n nodes has depth n-1, and the deepest node sits at index about 2^(n-1); the array must accommodate indices up to 2^n - 1 in the worst case.",
+  "question_hi": "द्विआधारी वृक्षों को ऐरे X में रखने की योजना: X का सूचकांक 0 के बजाय 1 से प्रारंभ होता है। मूल X[1] पर है। X[i] पर रखे नोड का बायाँ बच्चा X[2i] और दायाँ बच्चा X[2i+1] पर है। n शीर्षों वाले किसी भी द्विआधारी वृक्ष को रखने हेतु X का न्यूनतम आकार होना चाहिए",
+  "options_hi": [
+   "log n",
+   "n",
+   "2n+1",
+   "$2^{n}-1$"
+  ],
+  "solution_hi": "n नोडों वाले तिरछे वृक्ष की गहराई n-1 होती है और सबसे गहरा नोड लगभग 2^(n-1) सूचकांक पर होता है; सबसे खराब स्थिति में आकार 2^n - 1 चाहिए।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q52; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-algorithm-sorting-34 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Sorting",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The median of n elements can be found in O(n) time. Which one of the following\n is correct about the complexity of quick sort, in which median is selected as pivot?",
+  "options": [
+   "$\\theta$ (n)",
+   "$\\theta$ (nlogn)",
+   "$\\theta (n^{2})$",
+   "$\\theta (n^{3})$"
+  ],
+  "answer": 1,
+  "solution": "Median pivot splits evenly: T(n) = 2T(n/2) + O(n) for partition and median finding, giving Θ(n log n).",
+  "question_hi": "n अवयवों का माध्यिका (median) O(n) समय में पाया जा सकता है। क्विक सॉर्ट की जटिलता के बारे में, जिसमें माध्यिका पिवट चुना जाता है, कौन-सा सही है?",
+  "options_hi": [
+   "$\\theta$ (n)",
+   "$\\theta$ (nlogn)",
+   "$\\theta (n^{2})$",
+   "$\\theta (n^{3})$"
+  ],
+  "solution_hi": "माध्यिका पिवट समान विभाजन देता है: T(n) = 2T(n/2) + O(n), अतः Θ(n log n)।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q15; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-algorithm-asymptotic-notation-32 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Asymptotic Notation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the following C-program fragment in which i, j,and n are integer variables.\n for (i = n, j = 0; i > 0; i/=2, j += i);\n Let Val(j) denote the value stored in the variable j after termination of the for\n loop. Which one of the following is true?",
+  "options": [
+   "val(j)= $\\Theta$ (logn)",
+   "val(j)= $\\Theta$ (sqrt(n))",
+   "val(j)= $\\Theta$ (n)",
+   "val(j)= $\\Theta$ (nlogn)"
+  ],
+  "answer": 2,
+  "solution": "j accumulates n/2 + n/4 + n/8 + ... ≈ n, so val(j) = Θ(n).",
+  "question_hi": "C प्रोग्राम खंड पर विचार करें जिसमें i, j, n पूर्णांक चर हैं: for (i = n, j = 0; i > 0; i/=2, j += i); Val(j) for लूप समाप्ति के बाद j में संग्रहीत मान हो। निम्न में से कौन-सा सत्य है?",
+  "options_hi": [
+   "val(j)= $\\Theta$ (logn)",
+   "val(j)= $\\Theta$ (sqrt(n))",
+   "val(j)= $\\Theta$ (n)",
+   "val(j)= $\\Theta$ (nlogn)"
+  ],
+  "solution_hi": "j में n/2 + n/4 + n/8 + ... ≈ n जुड़ता है, अतः val(j) = Θ(n)।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q34; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-theory-of-computation-finite-automata-57 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Theory of Computation",
+  "topic": "Finite Automata",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the regular language L = (111 + 11111)* . The minimum number of\n states in any DFA accepting this language is",
+  "options": [
+   "3",
+   "5",
+   "8",
+   "9"
+  ],
+  "answer": 3,
+  "solution": "Lengths generated are sums of 3s and 5s; the Frobenius coin problem gives non-generatable lengths 1,2,4,7 and all lengths ≥ 8 except... counting Myhill-Nerode classes for (111+11111)* gives 9 states in the minimal DFA.",
+  "question_hi": "नियमित भाषा L = (111 + 11111)* पर विचार करें। इस भाषा को स्वीकार करने वाले किसी DFA में न्यूनतम अवस्थाओं की संख्या है",
+  "options_hi": [
+   "3",
+   "5",
+   "8",
+   "9"
+  ],
+  "solution_hi": "उत्पन्न लंबाइयाँ 3 और 5 के योग हैं; न्यूनतम DFA की Myhill-Nerode गणना से 9 अवस्थाएँ मिलती हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q19; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-theory-of-computation-context-free-language-33 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Theory of Computation",
+  "topic": "Context Free Language",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Let $L_{1}=\\{0^{n+m}1^{n}0^{m}|n,m\\geq 0\\}$ \n $L_{2}=\\{0^{n+m}1^{n+m}0^{m}|n,m\\geq 0\\}$ \n $L_{3}=\\{0^{n+m}1^{n+m}0^{n+m}|n,m\\geq 0\\}$ \nWhich of these languages are NOT context free?",
+  "options": [
+   "L1 only",
+   "L3 only",
+   "L1 and L2",
+   "L2 and L3"
+  ],
+  "answer": 3,
+  "solution": "L1 is context free (match n ones against part of the leading zeros, m zeros at end against the rest). L2 and L3 require comparing three blocks (two equalities), which a single stack cannot do; they are not context free.",
+  "question_hi": "मान लीजिए L1 = {0^(n+m) 1^n 0^m | n,m ≥ 0}, L2 = {0^(n+m) 1^(n+m) 0^m | n,m ≥ 0}, L3 = {0^(n+m) 1^(n+m) 0^(n+m) | n,m ≥ 0}। इनमें से कौन-सी भाषाएँ संदर्भ-मुक्त नहीं हैं?",
+  "options_hi": [
+   "L1 only",
+   "L3 only",
+   "L1 and L2",
+   "L2 and L3"
+  ],
+  "solution_hi": "L1 संदर्भ-मुक्त है; L2 और L3 में तीन खंडों की तुलना चाहिए जो एक स्टैक से संभव नहीं, अतः वे संदर्भ-मुक्त नहीं हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q58; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-compiler-design-parsing-63 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Compiler Design",
+  "topic": "Parsing",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following grammar \nS $\\rightarrow$ FR \nR $\\rightarrow$ * S | $\\varepsilon$ \n F $\\rightarrow$ id \n In the predictive parser table, M, of the grammar the entries M[S, id] and M[R,$] respectively",
+  "options": [
+   "{S $\\rightarrow$ FR} and {R $\\rightarrow \\varepsilon$ }",
+   "{S $\\rightarrow$ FR} and {}",
+   "{S $\\rightarrow$ FR} and {R $\\rightarrow$ * S}",
+   "{F $\\rightarrow$ id} and {R $\\rightarrow \\varepsilon$ }"
+  ],
+  "answer": 0,
+  "solution": "FIRST(S) = {id}, so M[S, id] = {S → FR}. R → ε and $ ∈ FOLLOW(R), so M[R, $] = {R → ε}.",
+  "question_hi": "व्याकरण S → FR; R → *S | ε; F → id पर विचार करें। भविष्यवाणी पार्सर तालिका M में प्रविष्टियाँ M[S, id] और M[R, $] क्रमशः हैं",
+  "options_hi": [
+   "{S $\\rightarrow$ FR} and {R $\\rightarrow \\varepsilon$ }",
+   "{S $\\rightarrow$ FR} and {}",
+   "{S $\\rightarrow$ FR} and {R $\\rightarrow$ * S}",
+   "{F $\\rightarrow$ id} and {R $\\rightarrow \\varepsilon$ }"
+  ],
+  "solution_hi": "FIRST(S) = {id} से M[S, id] = {S → FR}; R → ε और $ ∈ FOLLOW(R) से M[R, $] = {R → ε}।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q7; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-compiler-design-parsing-64 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Compiler Design",
+  "topic": "Parsing",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the following grammar. \nS $\\rightarrow$ S * E \nS $\\rightarrow$ E \n E $\\rightarrow$ F + E \n E $\\rightarrow$ F \n F $\\rightarrow$ id \n Consider the following LR(0) items corresponding to the grammar above. \n(i) S $\\rightarrow$ S * .E\n(ii) E $\\rightarrow$ F. + E\n(iii) E $\\rightarrow$ F + .E\n Given the items above, which two of them will appear in the same set in the canonical sets-of-items for the grammar?",
+  "options": [
+   "(i) and (ii)",
+   "(ii) and (iii)",
+   "(i) and (iii)",
+   "None of these"
+  ],
+  "answer": 3,
+  "solution": "No two of the listed LR(0) items occur together in any canonical set of items: (i) needs closure through E, (ii) is a completed F item with lookahead-free dot before +, (iii) arises after shifting +; they belong to different sets.",
+  "question_hi": "व्याकरण S → S * E; S → E; E → F + E; E → F; F → id पर विचार करें। LR(0) आइटम: (i) S → S * .E, (ii) E → F. + E, (iii) E → F + .E। इनमें से कौन-से दो व्याकरण के विहित आइटम-समुच्चयों में एक ही समुच्चय में आएँगे?",
+  "options_hi": [
+   "(i) और (ii)",
+   "(ii) और (iii)",
+   "(i) और (iii)",
+   "इनमें से कोई नहीं"
+  ],
+  "solution_hi": "तीनों आइटम भिन्न-भिन्न विहित समुच्चयों में आते हैं; कोई दो एक साथ नहीं आते।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q59; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-compiler-design-syntax-directed-translation-62 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Compiler Design",
+  "topic": "Syntax Directed Translation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following translation scheme. \nS $\\rightarrow$ ER \nR $\\rightarrow$ * E{print('*');}R| $\\varepsilon$ \n E $\\rightarrow$ F+E{print('+');}|F \n F $\\rightarrow$ (S)|id{print(id.value);} \n Here id is a token that represents an integer and id.value represents the corresponding integer value. For an input '2*3+4', this translation scheme prints",
+  "options": [
+   "2*3+4",
+   "2*+34",
+   "23*4+",
+   "234+*"
+  ],
+  "answer": 3,
+  "solution": "2 is printed, then parsing *E with E = 3+4 prints 3, 4, + (postfix for the sum), and finally * is printed: 234+*.",
+  "question_hi": "अनुवाद योजना S → ER; R → *E{print('*');}R | ε; E → F+E{print('+');} | F; F → (S) | id{print(id.value);} पर विचार करें। यहाँ id पूर्णांक टोकन है। इनपुट '2*3+4' के लिए यह योजना छापती है",
+  "options_hi": [
+   "2*3+4",
+   "2*+34",
+   "23*4+",
+   "234+*"
+  ],
+  "solution_hi": "पहले 2 छपता है, फिर E = 3+4 से 3, 4, + छपते हैं और अंत में * छपता है: 234+*।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q61; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-operating-system-process-synchronization-44 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Operating Systems",
+  "topic": "Process Synchronization",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The atomic fetch-and-set x,y instruction unconditionally sets the memory location x to 1 and fetches the old value of x in y without allowing any intervening access to the memory location x . Consider the following implementation of P and V functions on a binary semaphore S. void P(binary_semaphore*S){\n unsigned y;\n unsigned*x =& (S->value);\n do {\n fetch-and-set x,y;\n } while(y);\n }\nvoid V (binary_semaphore*S){\n S->value = 0;\n} Which one of the following is true?",
+  "options": [
+   "The implementation may not work if context switching is disabled in P",
+   "Instead of using fetch-and-set, a pair of normal load/store can be used",
+   "The implementation of V is wrong",
+   "The code does not implement a binary semaphore"
+  ],
+  "answer": 0,
+  "solution": "P busy-waits with fetch-and-set; if context switching is disabled inside P while another process holds the semaphore, V can never run and P spins forever. So the implementation may not work if context switching is disabled in P.",
+  "question_hi": "परमाण्विक fetch-and-set x,y निर्देश मेमोरी स्थान x को बिना शर्त 1 करता है और x का पुराना मान y में लाता है, बिना बीच में x तक पहुँच दिए। द्विआधारी सेमाफोर S पर P और V फलनों के कार्यान्वयन पर विचार करें: void P(binary_semaphore *S){ unsigned y; unsigned *x = &(S->value); do { fetch-and-set x,y; } while(y); } void V(binary_semaphore *S){ S->value = 0; } निम्न में से कौन-सा सत्य है?",
+  "options_hi": [
+   "यदि P में संदर्भ परिवर्तन अक्षम हो तो कार्यान्वयन काम नहीं कर सकता",
+   "fetch-and-set के बजाय सामान्य load/store का युग्म उपयोग हो सकता है",
+   "V का कार्यान्वयन गलत है",
+   "कोड द्विआधारी सेमाफोर लागू नहीं करता"
+  ],
+  "solution_hi": "P व्यस्त-प्रतीक्षा करता है; यदि P में संदर्भ परिवर्तन अक्षम हो और सेमाफोर दूसरे प्रोसेस के पास हो, तो V कभी नहीं चलेगा और P अनंत घूमेगा।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q66; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-operating-system-deadlock-33 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Operating Systems",
+  "topic": "Deadlock",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the following snapshot of a system running n processes. Process i is holding $x_{i}$ instances of a resource R, for $1\\leq i\\leq n$ . Currently, all instances of R are occupied. Further, for all i , process i has placed a request for an additional $y_{i}$ , instances while holding the $x_{i}$ instances it already has, There are exactly two processes p and q such that $y_{p}$ = $y_{q}$ =0. Which one of the following can serve as a necessary condition to guarantee that the system is not approaching a deadlock?",
+  "options": [
+   "$min(x_{p},x_{q}) \\lt max_{k\\neq p,q}(y_{k})$",
+   "$x_{p}+x_{q}\\geq min_{k\\neq p,q}(y_{k})$",
+   "$max(x_{p},x_{q})\\gt 1$",
+   "$min(x_{p},x_{q})\\gt 1$"
+  ],
+  "answer": 1,
+  "solution": "p and q need nothing more, so they will finish and release x_p + x_q instances. Deadlock is avoided necessarily only if that released amount can satisfy the smallest outstanding request: x_p + x_q ≥ min_{k≠p,q}(y_k).",
+  "question_hi": "n प्रोसेस चलाने वाली प्रणाली के स्नैपशॉट पर विचार करें। प्रोसेस i संसाधन R के x_i उदाहरण धारण करता है, 1 ≤ i ≤ n। वर्तमान में R के सभी उदाहरण उपयोग में हैं। प्रत्येक i के लिए प्रोसेस i, धारण किए x_i उदाहरणों के साथ अतिरिक्त y_i उदाहरणों का अनुरोध कर चुका है। ठीक दो प्रोसेस p और q ऐसे हैं कि y_p = y_q = 0। निम्न में से कौन-सा यह गारंटी देने हेतु आवश्यक शर्त बन सकता है कि प्रणाली गतिरोध (deadlock) की ओर नहीं बढ़ रही?",
+  "options_hi": [
+   "$min(x_{p},x_{q}) \\lt max_{k\\neq p,q}(y_{k})$",
+   "$x_{p}+x_{q}\\geq min_{k\\neq p,q}(y_{k})$",
+   "$max(x_{p},x_{q})\\gt 1$",
+   "$min(x_{p},x_{q})\\gt 1$"
+  ],
+  "solution_hi": "p और q समाप्त होकर x_p + x_q उदाहरण छोड़ेंगे; गतिरोध से बचाव हेतु आवश्यक है कि यह मात्रा सबसे छोटे बकाया अनुरोध को पूरा कर सके: x_p + x_q ≥ min(y_k)।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q65; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-operating-system-cpu-scheduling-58 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Operating Systems",
+  "topic": "CPU Scheduling",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider three processes, all arriving at time zero, with total execution time of 10, 20 and 30 units, respectively. Each process spends the first 20% of execution time doing I/O, the next 70% of time doing computation, and the last 10% of time doing I/O again. The operating system uses a shortest remaining compute time first scheduling algorithm and schedules a new process either when the running process get blocked on I/O or when the running process finishes its compute burst. Assume that all I/O operations can be overlapped as much as possible. For what percentage of time does the CPU remain idle?",
+  "options": [
+   "0%",
+   "10.60%",
+   "30%",
+   "89.40%"
+  ],
+  "answer": 1,
+  "solution": "Compute bursts are 7, 14, 21 units after initial I/O of 2, 4, 6. Simulating shortest-remaining-compute-first, the CPU idles at the start until t=2 and in gaps totalling about 6.36 units over the makespan, i.e. about 10.6% idle.",
+  "question_hi": "तीन प्रोसेसों पर विचार करें, सभी समय शून्य पर आते हैं, कुल निष्पादन समय क्रमशः 10, 20 और 30 इकाइयाँ हैं। प्रत्येक प्रोसेस निष्पादन समय का पहला 20% I/O में, अगले 70% गणना में और अंतिम 10% पुनः I/O में बिताता है। OS सबसे कम शेष गणना समय पहले अनुसूचन उपयोग करता है और नया प्रोसेस तब अनुसूचित करता है जब चलता प्रोसेस I/O पर रुकता है या अपना गणना बर्स्ट समाप्त करता है। सभी I/O यथासंभव अतिव्यापित हो सकते हैं। CPU कितने प्रतिशत समय निष्क्रिय रहता है?",
+  "options_hi": [
+   "0%",
+   "10.60%",
+   "30%",
+   "89.40%"
+  ],
+  "solution_hi": "प्रारंभिक I/O के बाद गणना बर्स्ट 7, 14, 21 इकाइयाँ हैं; अनुसूचन अनुकरण से CPU लगभग 10.6% समय निष्क्रिय रहता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q64; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-operating-system-cpu-scheduling-59 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Operating Systems",
+  "topic": "CPU Scheduling",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider three processes (process id 0,1,2, respectively) with compute time bursts 2,4, and 8 time units. All processes arrive at time zero. Consider the longest remaining time first (LRTF) scheduling algorithm. In LRTF ties are broken by giving priority to the process with the lowest process id . The average turn around time is",
+  "options": [
+   "13units",
+   "14units",
+   "15units",
+   "16units"
+  ],
+  "answer": 0,
+  "solution": "LRTF schedule: bursts 2,4,8 evolve with ties to lowest id; completion times work out to an average turnaround of 13 units.",
+  "question_hi": "तीन प्रोसेसों (id 0, 1, 2) पर विचार करें जिनके गणना बर्स्ट 2, 4 और 8 समय इकाइयाँ हैं। सभी प्रोसेस समय शून्य पर आते हैं। सबसे लंबा शेष समय पहले (LRTF) अनुसूचन मानें; बराबरी पर सबसे छोटे id वाले प्रोसेस को प्राथमिकता मिलती है। औसत टर्नअराउंड समय है",
+  "options_hi": [
+   "13units",
+   "14units",
+   "15units",
+   "16units"
+  ],
+  "solution_hi": "LRTF अनुसूचन से पूर्णता समयों का औसत टर्नअराउंड 13 इकाइयाँ आता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q06; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-operating-system-cpu-scheduling-60 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Operating Systems",
+  "topic": "CPU Scheduling",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider three CPU-intensive processes, which require 10,20 and 30 time units and arrive at times 0,2, and 6, respectively. How many context switches are needed if the operating system implements a shortest remaining time first scheduling algorithm? Do not count the context switches at time zero and at the end",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 1,
+  "solution": "At t=2 the 20-unit job does not preempt the first (remaining 8 < 20). At t=6 the 30-unit job also does not preempt (remaining 4). First finishes at 10, then second runs to 30, then third: only 2 context switches (excluding start and end).",
+  "question_hi": "तीन CPU-गहन प्रोसेसों पर विचार करें जिन्हें 10, 20 और 30 समय इकाइयाँ चाहिए और जो क्रमशः समय 0, 2 और 6 पर आते हैं। यदि OS सबसे कम शेष समय पहले अनुसूचन लागू करता है तो कितने संदर्भ परिवर्तन चाहिए? समय शून्य और अंत के संदर्भ परिवर्तन न गिनें।",
+  "options_hi": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "solution_hi": "t=2 और t=6 पर नए प्रोसेस पहले को नहीं हटाते (शेष समय कम है); पहला t=10 पर समाप्त होता है, फिर दूसरा, फिर तीसरा: केवल 2 संदर्भ परिवर्तन।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q70; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-database-management-system-relational-schema-24 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "DBMS",
+  "topic": "Relational Schema",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The following functional dependencies are given:\n $AB\\rightarrow CD,AF\\rightarrow D,DE\\rightarrow F,C\\rightarrow G,F\\rightarrow E,G\\rightarrow A$ \n Which one of the following options is false?",
+  "options": [
+   "$\\left \\{ CF \\right \\}^{*}=\\left \\{ ACDEFG \\right \\}$",
+   "$\\left \\{ BG \\right \\}^{*}=\\left \\{ ABCDG \\right \\}$",
+   "$\\left \\{ AF \\right \\}^{*}=\\left \\{ ACDEFG \\right \\}$",
+   "$\\left \\{ AB \\right \\}^{*}=\\left \\{ ABCDG \\right \\}$"
+  ],
+  "answer": 2,
+  "solution": "{AF}+ : A,F give D (AF→D), E (F→E), then F again; C,G are not reached since C needs AB and G needs C. So {AF}* ≠ {ACDEFG}; option C is false. The other closures check out.",
+  "question_hi": "फलनात्मक निर्भरताएँ दी गई हैं: AB → CD, AF → D, DE → F, C → G, F → E, G → A। निम्न में से कौन-सा विकल्प असत्य है?",
+  "options_hi": [
+   "$\\left \\{ CF \\right \\}^{*}=\\left \\{ ACDEFG \\right \\}$",
+   "$\\left \\{ BG \\right \\}^{*}=\\left \\{ ABCDG \\right \\}$",
+   "$\\left \\{ AF \\right \\}^{*}=\\left \\{ ACDEFG \\right \\}$",
+   "$\\left \\{ AB \\right \\}^{*}=\\left \\{ ABCDG \\right \\}$"
+  ],
+  "solution_hi": "{AF}+ से D और E मिलते हैं परंतु C, G नहीं मिलते; अतः {AF}* = {ACDEFG} असत्य है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q68; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-database-management-system-sql-41 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "DBMS",
+  "topic": "SQL",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the relation enrolled (student, course) in which (student, course) is the\n primary key, and the relation paid (student, amount) where student is the primary\n key. Assume no null values and no foreign keys or integrity constraints. Given\n the following four queries: \n Query 1: Select student from enrolled where student in (select student from paid) \n Query 2: Select student from paid where student in (select student from\n enrolled) \n Query 3: Select E.student from enrolled E, paid P where E.student = P.student \n Query 4: Select student from paid where exists \n(select * from enrolled where\n enrolled.student = paid.student) \n Which one of the following statements is correct?",
+  "options": [
+   "All queries return identical row sets for any database",
+   "Query 2 and Query 4 return identical row sets for all databases but there exist databases for which Query 1 and Query 2 return different row sets",
+   "There exist databases for which Query 3 returns strictly fewer rows than Query 2",
+   "There exist databases for which Query 4 will encounter an integrity violation at runtime"
+  ],
+  "answer": 1,
+  "solution": "Query 2 and Query 4 both return paid students who are enrolled, each once (student is key of paid). Query 1 can return a student multiple times (once per course), so it can differ from Query 2.",
+  "question_hi": "संबंध enrolled(student, course) पर विचार करें जिसमें (student, course) प्राथमिक कुंजी है, और संबंध paid(student, amount) जिसमें student प्राथमिक कुंजी है। कोई null मान और कोई विदेशी कुंजी या अखंडता बाध्यता नहीं है। चार क्वेरी: Query 1: Select student from enrolled where student in (select student from paid); Query 2: Select student from paid where student in (select student from enrolled); Query 3: Select E.student from enrolled E, paid P where E.student = P.student; Query 4: Select student from paid where exists (select * from enrolled where enrolled.student = paid.student)। निम्न में से कौन-सा कथन सही है?",
+  "options_hi": [
+   "सभी क्वेरी हर डेटाबेस के लिए समान पंक्ति समुच्चय देती हैं",
+   "Query 2 और Query 4 सभी डेटाबेसों के लिए समान पंक्ति समुच्चय देती हैं परंतु ऐसे डेटाबेस हैं जिनमें Query 1 और Query 2 भिन्न पंक्ति समुच्चय देती हैं",
+   "ऐसे डेटाबेस हैं जिनमें Query 3, Query 2 से строго कम पंक्तियाँ देती है",
+   "ऐसे डेटाबेस हैं जिनमें Query 4 रनटाइम पर अखंडता उल्लंघन करेगी"
+  ],
+  "solution_hi": "Query 2 और Query 4 दोनों नामांकित भुगतानकर्ता छात्रों को एक-एक बार देती हैं; Query 1 छात्र को प्रति पाठ्यक्रम दोहरा सकती है, अतः भिन्न हो सकती है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2006,
+  "source": "GATE CS 2006 Q5; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2006/#q-gate-cse-computer-networks-network-layer-protocol-89 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2006/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Computer Networks",
+  "topic": "Network Layer Protocol",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "For which one of the following reason does Internet Protocol (IP) use the time-to-live (TTL) field in the IP datagram header?",
+  "options": [
+   "Ensure packets reach destination within that time",
+   "Discard packets that reach later than that time",
+   "Prevent packets from looping indefinitely",
+   "Limit the time for which a packet gets queued in intermediate routers"
+  ],
+  "answer": 2,
+  "solution": "TTL is a hop limit decremented at each router; packets caught in routing loops are discarded when it reaches zero, preventing indefinite looping.",
+  "question_hi": "इंटरनेट प्रोटोकॉल (IP) IP डेटाग्राम हेडर में time-to-live (TTL) फ़ील्ड किस कारण से उपयोग करता है?",
+  "options_hi": [
+   "सुनिश्चित करना कि पैकेट उस समय के भीतर गंतव्य पहुँचें",
+   "उस समय के बाद पहुँचने वाले पैकेट त्यागना",
+   "पैकेटों को अनिश्चित काल तक लूप में घूमने से रोकना",
+   "मध्यवर्ती राउटरों में पैकेट के कतार में रहने का समय सीमित करना"
+  ],
+  "solution_hi": "TTL प्रत्येक राउटर पर घटता है; लूप में फँसे पैकेट शून्य होने पर त्याग दिए जाते हैं, जिससे अनिश्चित लूपिंग रुकती है।"
+ }
+]

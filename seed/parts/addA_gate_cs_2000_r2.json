@@ -1,0 +1,106 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2000,
+  "source": "GATE CS 2000 Q1.1; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2000/#q-gate-cse-discrete-mathematics-combination-24 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2000/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Discrete Mathematics",
+  "topic": "Combination",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The minimum number of cards to be dealt from an arbitrarily shuffled deck of 52 cards to guarantee that three cards are from same suit is",
+  "options": [
+   "3",
+   "8",
+   "9",
+   "12"
+  ],
+  "answer": 2,
+  "solution": "By pigeonhole, with 4 suits, 8 cards can have at most 2 of each suit; the 9th card forces three of some suit.",
+  "question_hi": "52 ताश के पत्तों की मनमाने ढंग से फेंटे गए डेक से कम से कम कितने पत्ते बाँटने पर यह गारंटी होगी कि तीन पत्ते एक ही सूट (रंग) के हैं?",
+  "options_hi": [
+   "3",
+   "8",
+   "9",
+   "12"
+  ],
+  "solution_hi": "4 सूट हैं; 8 पत्तों में प्रत्येक सूट के अधिकतम 2 हो सकते हैं, 9वाँ पत्ता किसी सूट के तीन पत्ते निश्चित कर देता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2000,
+  "source": "GATE CS 2000 Q1.2; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2000/#q-gate-cse-data-structure-array-26 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2000/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Array",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An $n \\times n$ array $v$ is defined as follows:\n $v\\left[i,j\\right] = i - j$ for all $i, j, 1 \\leq i \\leq n, 1 \\leq j \\leq n$ \n The sum of the elements of the array $v$ is",
+  "options": [
+   "0",
+   "n-1",
+   "$n^2 - 3n +2$",
+   "$n^2 \\frac{\\left(n+1\\right)}{2}$"
+  ],
+  "answer": 0,
+  "solution": "v[i,j] = i-j and v[j,i] = j-i = -(i-j), so entries cancel in pairs and diagonal entries are 0. The total sum is 0.",
+  "question_hi": "एक $n \\times n$ ऐरे $v$ इस प्रकार परिभाषित है: $v[i,j] = i - j$ सभी $i, j$ के लिए, $1 \\leq i \\leq n, 1 \\leq j \\leq n$। ऐरे $v$ के अवयवों का योग है",
+  "options_hi": [
+   "0",
+   "n-1",
+   "$n^2 - 3n +2$",
+   "$n^2 \\frac{\\left(n+1\\right)}{2}$"
+  ],
+  "solution_hi": "v[i,j] = i-j और v[j,i] = -(i-j) एक-दूसरे को काट देते हैं तथा विकर्ण अवयव शून्य हैं, अतः कुल योग 0 है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2000,
+  "source": "GATE CS 2000 Q1.4; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2000/#q-gate-cse-theory-of-computation-regular-expression-22 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2000/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Theory of Computation",
+  "topic": "Regular Expression",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Let S and T be languages over $\\Sigma=\\{a,b\\}$ represented by the regular expressions $(a+b^*)^* \\text{ and } (a+b)^*$ , respectively. Which of the following is true?",
+  "options": [
+   "$S \\subset T$",
+   "$T \\subset S$",
+   "S = T",
+   "$S \\cap T = \\phi$"
+  ],
+  "answer": 2,
+  "solution": "(a+b*)* can generate any string over {a,b} (each symbol separately), and (a+b)* is also all strings over {a,b}. Hence S = T = {a,b}*.",
+  "question_hi": "मान लीजिए S और T क्रमशः नियमित व्यंजकों $(a+b^*)^*$ और $(a+b)^*$ द्वारा निरूपित $\\Sigma=\\{a,b\\}$ पर भाषाएँ हैं। निम्न में से कौन-सा सत्य है?",
+  "options_hi": [
+   "$S \\subset T$",
+   "$T \\subset S$",
+   "S = T",
+   "$S \\cap T = \\phi$"
+  ],
+  "solution_hi": "दोनों व्यंजक {a,b} पर सभी स्ट्रिंग उत्पन्न करते हैं, अतः S = T = {a,b}* है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2000,
+  "source": "GATE CS 2000 Q2.9; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2000/#q-gate-cse-theory-of-computation-context-free-grammar-38 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2000/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Theory of Computation",
+  "topic": "Context Free Grammar",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following decision problems:\n(P1): Does a given finite state machine accept a given string?\n(P2): Does a given context free grammar generate an infinite number of strings?\n Which of the following statements is true?",
+  "options": [
+   "Both(P1) and (P2) are decidable",
+   "Neither (P1) nor (P2) is decidable",
+   "Only (P1) is decidable",
+   "Only (P2) is decidable"
+  ],
+  "answer": 0,
+  "solution": "Simulating a finite state machine on a given string always halts, so P1 is decidable. For a CFG, infiniteness is decidable (e.g. check for a reachable, productive cycle that pumps strings), so P2 is also decidable.",
+  "question_hi": "निम्न निर्णय समस्याओं पर विचार करें: (P1) क्या दी गई परिमित अवस्था मशीन दी गई स्ट्रिंग स्वीकार करती है? (P2) क्या दिया गया संदर्भ-मुक्त व्याकरण अनंत संख्या में स्ट्रिंग उत्पन्न करता है? निम्न में से कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "(P1) और (P2) दोनों निर्णेय हैं",
+   "न (P1) और न (P2) निर्णेय है",
+   "केवल (P1) निर्णेय है",
+   "केवल (P2) निर्णेय है"
+  ],
+  "solution_hi": "परिमित अवस्था मशीन का अनुकरण सदैव रुकता है, और CFG की अनंतता भी निर्णेय है; अतः दोनों निर्णेय हैं।"
+ }
+]

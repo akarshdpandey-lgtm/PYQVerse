@@ -1,0 +1,678 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q5 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "Compiler Design",
+  "topic": "Parsing",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The grammar S -> aSa | bS | c is",
+  "options": [
+   "LL(1) but not LR(1)",
+   "LR(1) but not LL(1)",
+   "Both LL(1) and LR(1)",
+   "Neither LL(1) nor LR(1)"
+  ],
+  "answer": 1,
+  "solution": "First sets overlap on a...a lookahead needs more than one symbol, so not LL(1); it is LR(1).",
+  "question_hi": "Grammar S -> aSa | bS | c के बारे में क्या सत्य है?",
+  "options_hi": [
+   "LL(1) but not LR(1)",
+   "LR(1) but not LL(1)",
+   "Both LL(1) and LR(1)",
+   "Neither LL(1) nor LR(1)"
+  ],
+  "solution_hi": "एक symbol lookahead पर्याप्त नहीं, इसलिए LL(1) नहीं; यह LR(1) है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q17 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Linked lists",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "move_to_front moves the last node p (previous node q) of a singly linked list to the front. Correct blank replacing the missing lines before return head?",
+  "options": [
+   "q=NULL; p->next=head; head=p;",
+   "q->next=NULL; head=p; p->next=head;",
+   "head=p; p->next=q; q->next=NULL;",
+   "q->next=NULL; p->next=head; head=p;"
+  ],
+  "answer": 3,
+  "solution": "Detach p by q->next=NULL, link p to old head, then make p the head.",
+  "question_hi": "Singly linked list के अंतिम node p (पिछला q) को आगे लाने के लिए सही code कौन-सा है?",
+  "options_hi": [
+   "q=NULL; p->next=head; head=p;",
+   "q->next=NULL; head=p; p->next=head;",
+   "head=p; p->next=q; q->next=NULL;",
+   "q->next=NULL; p->next=head; head=p;"
+  ],
+  "solution_hi": "q->next=NULL से p अलग करें, p को पुराने head से जोड़ें, फिर p को head बनाएँ।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q19 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Hashing",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Hash table length 10, h(k)=k mod 10, linear probing. Final table: slot2=42, 3=23, 4=34, 5=52, 6=46, 7=33. Possible insertion order?",
+  "options": [
+   "46, 42, 34, 52, 23, 33",
+   "34, 42, 23, 52, 33, 46",
+   "46, 34, 42, 23, 52, 33",
+   "42, 46, 33, 23, 34, 52"
+  ],
+  "answer": 2,
+  "solution": "Simulating this order with linear probing reproduces the final table.",
+  "question_hi": "Hash table में अंतिम slots 2=42, 3=23, 4=34, 5=52, 6=46, 7=33 हैं। संभव insertion क्रम कौन-सा है?",
+  "options_hi": [
+   "46, 42, 34, 52, 23, 33",
+   "34, 42, 23, 52, 33, 46",
+   "46, 34, 42, 23, 52, 33",
+   "42, 46, 33, 23, 34, 52"
+  ],
+  "solution_hi": "इस क्रम को linear probing से चलाने पर वही अंतिम table मिलती है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q20 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Hashing",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Hash table length 10, h(k)=k mod 10, linear probing, final slots 2=42, 3=23, 4=34, 5=52, 6=46, 7=33. How many insertion sequences give this table?",
+  "options": [
+   "10",
+   "20",
+   "30",
+   "40"
+  ],
+  "answer": 2,
+  "solution": "Counting linear extensions forced by probing collisions gives 30 sequences.",
+  "question_hi": "उसी hash table को देने वाले insertion क्रम कितने हैं?",
+  "options_hi": [
+   "10",
+   "20",
+   "30",
+   "40"
+  ],
+  "solution_hi": "Probing टकरावों से बाध्य क्रमों की गिनती 30 है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q43 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "Operating Systems",
+  "topic": "Critical section",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "P1: while(S1==S2); CS; S1=S2. P2: while(S1!=S2); CS; S2=not(S1). S1, S2 initially random booleans. Properties achieved?",
+  "options": [
+   "Mutual exclusion but not progress",
+   "Progress but not mutual exclusion",
+   "Neither mutual exclusion nor progress",
+   "Both mutual exclusion and progress"
+  ],
+  "answer": 0,
+  "solution": "Only one can pass its test, but a process may wait forever if the other never enters.",
+  "question_hi": "P1 और P2 के critical section protocols से कौन-से गुण मिलते हैं?",
+  "options_hi": [
+   "Mutual exclusion but not progress",
+   "Progress but not mutual exclusion",
+   "Neither mutual exclusion nor progress",
+   "Both mutual exclusion and progress"
+  ],
+  "solution_hi": "केवल एक ही test पार कर सकता है, पर दूसरा कभी न आए तो प्रतीक्षा अनंत हो सकती है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q45 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "Operating Systems",
+  "topic": "Page replacement",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "FIFO page replacement, 4 frames, initially empty. Access 100 distinct pages, then the same 100 in reverse order. How many page faults?",
+  "options": [
+   "196",
+   "192",
+   "197",
+   "195"
+  ],
+  "answer": 0,
+  "solution": "First pass 100 faults. Reverse pass: last 4 pages hit, remaining 96 fault. Total 196.",
+  "question_hi": "FIFO, 4 frames: 100 अलग pages, फिर उल्टे क्रम में वही 100। Page faults कितने होंगे?",
+  "options_hi": [
+   "196",
+   "192",
+   "197",
+   "195"
+  ],
+  "solution_hi": "पहले 100 faults; उल्टे क्रम में अंतिम 4 hit, शेष 96 faults; कुल 196।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q48 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "C programming",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "int f(int *a, int n){ if(n<=0) return 0; else if(*a%2==0) return *a+f(a+1,n-1); else return *a-f(a+1,n-1);} with a={12,7,13,4,11,6}. f(a,6) prints?",
+  "options": [
+   "-9",
+   "5",
+   "15",
+   "19"
+  ],
+  "answer": 2,
+  "solution": "Evaluating from the end: f=6, 11-6=5, 4+5=9, 13-9=4, 7-4=3, 12+3=15.",
+  "question_hi": "दिए गए recursive C function से f(a,6), a={12,7,13,4,11,6}, क्या print करेगा?",
+  "options_hi": [
+   "-9",
+   "5",
+   "15",
+   "19"
+  ],
+  "solution_hi": "अंत से मूल्यांकन: 6, 5, 9, 4, 3, फिर 15।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q53 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "Theory of Computation",
+  "topic": "Regular expressions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "L = {w in (0+1)* : w has even number of 1s}. Regular expression for L?",
+  "options": [
+   "(0*10*1)*",
+   "0*(10*10*)*",
+   "0*(10*1*)*0*",
+   "0*1(10*1)*10*"
+  ],
+  "answer": 1,
+  "solution": "Pairs of 1s separated by zeros, with leading zeros allowed, give even parity.",
+  "question_hi": "सम संख्या में 1 वाली strings की भाषा के लिए regular expression कौन-सा है?",
+  "options_hi": [
+   "(0*10*1)*",
+   "0*(10*10*)*",
+   "0*(10*1*)*0*",
+   "0*1(10*1)*10*"
+  ],
+  "solution_hi": "शून्यों से अलग 1 के युग्म सम parity देते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q55 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "Theory of Computation",
+  "topic": "Context-free languages",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "L1={0^i 1^j: i!=j}, L2={0^i 1^j: i=j}, L3={0^i 1^j: i=2j+1}, L4={0^i 1^j: i!=2j}. Which is true?",
+  "options": [
+   "Only L2 is context free",
+   "Only L2 and L3 are context free",
+   "Only L1 and L2 are context free",
+   "All are context free"
+  ],
+  "answer": 3,
+  "solution": "A PDA can compare i with j or 2j in each case, so all four are context free.",
+  "question_hi": "L1..L4 (0^i 1^j पर शर्तें) में कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "Only L2 is context free",
+   "Only L2 and L3 are context free",
+   "Only L1 and L2 are context free",
+   "All are context free"
+  ],
+  "solution_hi": "PDA हर स्थिति में i की तुलना j या 2j से कर सकता है; चारों context free हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q56 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Vocabulary",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "His rather casual remarks on politics ________ his lack of seriousness about the subject.",
+  "options": [
+   "masked",
+   "belied",
+   "betrayed",
+   "suppressed"
+  ],
+  "answer": 2,
+  "solution": "Casual remarks betrayed (revealed) his lack of seriousness.",
+  "question_hi": "His casual remarks ________ his lack of seriousness. सही शब्द कौन-सा है?",
+  "options_hi": [
+   "masked",
+   "belied",
+   "betrayed",
+   "suppressed"
+  ],
+  "solution_hi": "Casual remarks ने उसकी गंभीरता की कमी को betrayed (प्रकट) किया।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q58 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Vocabulary",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If we manage to ________ our natural resources, we would leave a better planet for our children.",
+  "options": [
+   "uphold",
+   "restrain",
+   "cherish",
+   "conserve"
+  ],
+  "answer": 3,
+  "solution": "Conserve natural resources is the correct collocation.",
+  "question_hi": "If we manage to ________ our natural resources... सही शब्द कौन-सा है?",
+  "options_hi": [
+   "uphold",
+   "restrain",
+   "cherish",
+   "conserve"
+  ],
+  "solution_hi": "Natural resources के साथ conserve सही प्रयोग है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q59 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Sets",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "25 persons are in a room. 15 play hockey, 17 play football and 10 play both. How many play neither?",
+  "options": [
+   "2",
+   "17",
+   "13",
+   "3"
+  ],
+  "answer": 3,
+  "solution": "Playing at least one: 15+17-10=22. Neither: 25-22=3.",
+  "question_hi": "25 लोगों में 15 hockey, 17 football और 10 दोनों खेलते हैं। कोई भी न खेलने वाले कितने हैं?",
+  "options_hi": [
+   "2",
+   "17",
+   "13",
+   "3"
+  ],
+  "solution_hi": "कम से कम एक खेलने वाले 22 हैं; कोई भी नहीं खेलने वाले 3 हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q60 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Analogy",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Unemployed : Worker ::",
+  "options": [
+   "fallow : land",
+   "unaware : sleeper",
+   "wit : jester",
+   "renovated : house"
+  ],
+  "answer": 0,
+  "solution": "A worker who is unemployed is not working; land that is fallow is not being cultivated.",
+  "question_hi": "Unemployed : Worker का संबंध किस युग्म जैसा है?",
+  "options_hi": [
+   "fallow : land",
+   "unaware : sleeper",
+   "wit : jester",
+   "renovated : house"
+  ],
+  "solution_hi": "बेरोज़गार worker काम नहीं करता; fallow land में खेती नहीं होती।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q40 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Eigenvalues",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Matrix A=[[2,3],[x,y]] has eigenvalues 4 and 8. Then",
+  "options": [
+   "x=4, y=10",
+   "x=5, y=8",
+   "x=-3, y=9",
+   "x=-4, y=10"
+  ],
+  "answer": 3,
+  "solution": "Trace 2+y=12 gives y=10; determinant 2y-3x=32 gives x=-4.",
+  "question_hi": "A=[[2,3],[x,y]] के eigenvalues 4 और 8 हैं। x, y क्या हैं?",
+  "options_hi": [
+   "x=4, y=10",
+   "x=5, y=8",
+   "x=-3, y=9",
+   "x=-4, y=10"
+  ],
+  "solution_hi": "Trace से y=10; determinant से x=-4।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q39 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "Discrete Mathematics",
+  "topic": "Graph theory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which degree sequences cannot be that of any simple graph? I. 7,6,5,4,4,3,2,1  II. 6,6,6,6,3,3,2,2  III. 7,6,6,4,4,3,2,2  IV. 8,7,7,6,4,2,1,1",
+  "options": [
+   "I and II",
+   "III and IV",
+   "IV only",
+   "II and IV"
+  ],
+  "answer": 3,
+  "solution": "IV has degree 8 on 8 vertices, impossible; II fails the Erdos-Gallai conditions.",
+  "question_hi": "कौन-से degree sequences किसी simple graph के नहीं हो सकते? I..IV दिए गए हैं।",
+  "options_hi": [
+   "I and II",
+   "III and IV",
+   "IV only",
+   "II and IV"
+  ],
+  "solution_hi": "IV में 8 vertices पर degree 8 असंभव है; II Erdos-Gallai शर्तों पर विफल है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q34 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Faulty assembly probability is p. Testing gives correct result with probability q. Probability a computer is declared faulty?",
+  "options": [
+   "pq+(1-p)(1-q)",
+   "(1-q)p",
+   "(1-p)q",
+   "pq"
+  ],
+  "answer": 0,
+  "solution": "Declared faulty if truly faulty and test correct, or truly good and test wrong.",
+  "question_hi": "खराब assembly की प्रायिकता p है, test सही होने की q। Computer के faulty घोषित होने की प्रायिकता क्या है?",
+  "options_hi": [
+   "pq+(1-p)(1-q)",
+   "(1-q)p",
+   "(1-p)q",
+   "pq"
+  ],
+  "solution_hi": "सच में खराब और test सही, या सच में अच्छा और test गलत।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q28 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "Digital Circuits",
+  "topic": "Boolean algebra",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Minterm expansion of f(P,Q,R)=PQ+QR'+PR' is",
+  "options": [
+   "m2+m4+m6+m7",
+   "m0+m1+m3+m5",
+   "m0+m1+m6+m7",
+   "m2+m3+m4+m5"
+  ],
+  "answer": 0,
+  "solution": "True rows are 010, 100, 110, 111: minterms m2, m4, m6, m7.",
+  "question_hi": "f(P,Q,R)=PQ+QR'+PR' का minterm expansion क्या है?",
+  "options_hi": [
+   "m2+m4+m6+m7",
+   "m0+m1+m3+m5",
+   "m0+m1+m6+m7",
+   "m2+m3+m4+m5"
+  ],
+  "solution_hi": "सत्य पंक्तियाँ 010, 100, 110, 111 हैं: m2, m4, m6, m7।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q14 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "Computer Organization",
+  "topic": "Cache memory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "L1 block 4 words, L2 block 16 words; access times L1=2 ns, L2=20 ns, main=200 ns. On L1 miss and L2 hit, a block is transferred L2 to L1. Time taken?",
+  "options": [
+   "2 ns",
+   "20 ns",
+   "22 ns",
+   "88 ns"
+  ],
+  "answer": 3,
+  "solution": "4 words each read from L2 (20 ns) and written to L1 (2 ns): 4x22=88 ns.",
+  "question_hi": "L1 block 4 words, access times L1=2, L2=20 ns। L1 miss, L2 hit पर block transfer का समय क्या है?",
+  "options_hi": [
+   "2 ns",
+   "20 ns",
+   "22 ns",
+   "88 ns"
+  ],
+  "solution_hi": "4 words, प्रति word 20+2=22 ns, कुल 88 ns।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q3 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Dynamic programming",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Weight of a0..a(n-1) is a0+a1/2+...+a(n-1)/2^(n-1). X is max subsequence weight of a0..a(n-1), Y of a1..a(n-1). X equals",
+  "options": [
+   "max(Y, a0+Y)",
+   "max(Y, a0+Y/2)",
+   "max(Y, a0+2Y)",
+   "a0+Y/2"
+  ],
+  "answer": 1,
+  "solution": "Either skip a0 giving Y, or take a0 and then the best tail scaled by 1/2.",
+  "question_hi": "Subsequence weight की परिभाषा दी गई है; X और Y क्रमशः पूरी और a1 से शुरू सूची के अधिकतम भार हैं। X क्या है?",
+  "options_hi": [
+   "max(Y, a0+Y)",
+   "max(Y, a0+Y/2)",
+   "max(Y, a0+2Y)",
+   "a0+Y/2"
+  ],
+  "solution_hi": "a0 छोड़ने पर Y, लेने पर a0+Y/2; अधिकतम लें।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q2 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Minimum spanning tree",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Complete graph on {0,1,2,3,4} with weight matrix rows: [0,1,8,1,4], [1,0,12,4,9], [8,12,0,7,3], [1,4,7,0,2], [4,9,3,2,0]. Minimum spanning tree weight with vertex 0 as a leaf?",
+  "options": [
+   "7",
+   "8",
+   "9",
+   "10"
+  ],
+  "answer": 3,
+  "solution": "Leaf edge from 0 costs at least 1 and MST of {1,2,3,4} costs 9 (edges 3-4, 2-4, 1-3), total 10.",
+  "question_hi": "दिए गए weight matrix में vertex 0 को leaf रखते हुए MST का न्यूनतम भार क्या है?",
+  "options_hi": [
+   "7",
+   "8",
+   "9",
+   "10"
+  ],
+  "solution_hi": "0 से leaf किनारा कम से कम 1 और शेष MST 9 है, कुल 10।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q18 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Shortest path",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Same weight matrix as the MST question on {0,1,2,3,4}: rows [0,1,8,1,4],[1,0,12,4,9],[8,12,0,7,3],[1,4,7,0,2],[4,9,3,2,0]. Minimum path weight from vertex 1 to vertex 2 using at most 3 edges?",
+  "options": [
+   "7",
+   "8",
+   "9",
+   "10"
+  ],
+  "answer": 1,
+  "solution": "Path 1-0-4-2 costs 1+4+3=8, and no path with at most 3 edges is cheaper.",
+  "question_hi": "Vertex 1 से 2 तक अधिकतम 3 किनारों वाले पथ का न्यूनतम भार क्या है?",
+  "options_hi": [
+   "7",
+   "8",
+   "9",
+   "10"
+  ],
+  "solution_hi": "पथ 1-0-4-2 की लागत 8 है और इससे सस्ता कोई पथ नहीं है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q11 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "Computer Networks",
+  "topic": "Routing",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Routers R1..R6 with links R1-R2:6, R1-R3:3, R2-R3:2, R2-R4:7, R3-R5:9, R4-R5:1, R4-R6:8, R5-R6:4. Distance-vector routing stabilizes. How many links are never used for carrying data?",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "1"
+  ],
+  "answer": 2,
+  "solution": "Links not on any shortest path: R1-R2 and R4-R6, so 2 links are unused.",
+  "question_hi": "R1..R6 के links और भार दिए गए हैं। Distance-vector स्थिर होने पर कितने links कभी उपयोग नहीं होंगे?",
+  "options_hi": [
+   "4",
+   "3",
+   "2",
+   "1"
+  ],
+  "solution_hi": "R1-R2 और R4-R6 किसी shortest path पर नहीं हैं; 2 links अप्रयुक्त हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q12 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "Computer Networks",
+  "topic": "Routing",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In the same R1..R6 network, weights of unused links R1-R2 and R4-R6 are changed to 2 and distance-vector runs again. How many links now remain unused?",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": 1,
+  "solution": "After the change only one link lies on no shortest path.",
+  "question_hi": "अप्रयुक्त links R1-R2 और R4-R6 का भार 2 करने के बाद कितने links अप्रयुक्त रहेंगे?",
+  "options_hi": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "solution_hi": "बदलाव के बाद केवल एक link किसी shortest path पर नहीं है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q46 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "Operating Systems",
+  "topic": "Deadlock",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "n resources R0..R(n-1), k processes Pi. Even i requests Ri then R(i+2); odd i requests R(n-i) then R(n-i-2), when indices are valid. Deadlock is possible when",
+  "options": [
+   "n=40, k=26",
+   "n=21, k=12",
+   "n=20, k=10",
+   "n=41, k=19"
+  ],
+  "answer": 1,
+  "solution": "Only for n=21, k=12 can requests form a circular wait.",
+  "question_hi": "n resources और k processes की request logic दी गई है। Deadlock कब संभव है?",
+  "options_hi": [
+   "n=40, k=26",
+   "n=21, k=12",
+   "n=20, k=10",
+   "n=41, k=19"
+  ],
+  "solution_hi": "केवल n=21, k=12 पर circular wait बन सकता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q25 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2010/en.pdf",
+  "subject": "DBMS",
+  "topic": "Transactions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Schedule in time order: T1 Read(X); T2 Read(Y); T3 Read(Y); T2 Write(Y); T1 Write(X); T3 Write(X); T2 Read(X); T2 Write(X). Correct serialization?",
+  "options": [
+   "T1 -> T3 -> T2",
+   "T2 -> T1 -> T3",
+   "T2 -> T3 -> T1",
+   "T3 -> T1 -> T2"
+  ],
+  "answer": 0,
+  "solution": "Conflicts give T1 before T3 (Write X) and both before T2 (Read/Write X).",
+  "question_hi": "दिए गए schedule का सही serialization कौन-सा है?",
+  "options_hi": [
+   "T1 -> T3 -> T2",
+   "T2 -> T1 -> T3",
+   "T2 -> T3 -> T1",
+   "T3 -> T1 -> T2"
+  ],
+  "solution_hi": "Conflicts से T1, T3 से पहले और दोनों T2 से पहले आते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2010,
+  "source": "GATE CSE 2010 Q33 https://gateoverflow.in/2207/gate-cse-2010-question-33",
+  "subject": "Computer Organization",
+  "topic": "Pipelining",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "5-stage pipeline IF, ID, OF, PO, WO; all stages 1 cycle except PO: ADD/SUB 1, MUL 3, DIV 6 cycles. Operand forwarding used. Cycles for: I0 MUL R2,R0,R1; I1 DIV R5,R3,R4; I2 ADD R2,R5,R2; I3 SUB R5,R2,R6?",
+  "options": [
+   "13",
+   "15",
+   "17",
+   "19"
+  ],
+  "answer": 1,
+  "solution": "MUL PO cycles 4-6, DIV PO 7-12, ADD PO 13, SUB PO 14, final WO cycle 15.",
+  "question_hi": "5-stage pipeline में दिए गए चार instructions को कितने clock cycles लगेंगे?",
+  "options_hi": [
+   "13",
+   "15",
+   "17",
+   "19"
+  ],
+  "solution_hi": "MUL PO 4-6, DIV PO 7-12, ADD PO 13, SUB PO 14, अंतिम WO cycle 15 में है।"
+ }
+]

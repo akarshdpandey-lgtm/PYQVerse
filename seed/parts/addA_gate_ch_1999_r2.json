@@ -1,0 +1,262 @@
+[
+ {
+  "exam": "GATE-CH",
+  "year": 1999,
+  "source": "GATE CH 1999 — https://msubbu.in/gate-ch/cre/IdealReactors.htm",
+  "subject": "Chemical Reaction Engineering",
+  "topic": "Ideal Reactors",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For the liquid phase zero-order reaction A -> B, the conversion of A in a CSTR is found to be 0.3 at a space velocity of 0.1 min^-1. What will be the conversion for a PFR with a space velocity of 0.2 min^-1? Assume all other operating conditions are the same for CSTR and PFR.",
+  "options": [
+   "0.15",
+   "0.3",
+   "0.6",
+   "0.9"
+  ],
+  "answer": 0,
+  "solution": "Zero order: X proportional to tau in both CSTR and PFR. PFR tau is half (space velocity double), so X = 0.15.",
+  "question_hi": "शून्य कोटि द्रव अभिक्रिया A -> B का CSTR में space velocity 0.1 min^-1 पर रूपांतरण 0.3 है। space velocity 0.2 min^-1 वाले PFR में रूपांतरण होगा",
+  "options_hi": [
+   "0.15",
+   "0.3",
+   "0.6",
+   "0.9"
+  ],
+  "solution_hi": "शून्य कोटि में X, tau के समानुपाती है; tau आधा होने से X = 0.15।"
+ },
+ {
+  "exam": "GATE-CH",
+  "year": 1999,
+  "source": "GATE CH 1999 — https://msubbu.in/gate-ch/td/PhaseEquilibrium.htm",
+  "subject": "Thermodynamics",
+  "topic": "Maxwell Relations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Maxwell's relation corresponding to the identity dH = T dS + V dP + sum mu_i dn_i is",
+  "options": [
+   "(partial T/partial V)_{S,ni} = -(partial P/partial S)_{V,ni}",
+   "(partial S/partial P)_{T,ni} = (partial V/partial T)_{P,ni}",
+   "(partial S/partial V)_{T,ni} = (partial P/partial T)_{V,ni}",
+   "(partial T/partial P)_{S,ni} = (partial V/partial S)_{P,ni}"
+  ],
+  "answer": 3,
+  "solution": "From dH(S,P,ni), cross derivatives give (partial T/partial P)_{S,ni} = (partial V/partial S)_{P,ni}.",
+  "question_hi": "पहचान dH = T dS + V dP + sum mu_i dn_i के संगत Maxwell संबंध है",
+  "options_hi": [
+   "(partial T/partial V)_{S,ni} = -(partial P/partial S)_{V,ni}",
+   "(partial S/partial P)_{T,ni} = (partial V/partial T)_{P,ni}",
+   "(partial S/partial V)_{T,ni} = (partial P/partial T)_{V,ni}",
+   "(partial T/partial P)_{S,ni} = (partial V/partial S)_{P,ni}"
+  ],
+  "solution_hi": "dH से (partial T/partial P)_{S,ni} = (partial V/partial S)_{P,ni} मिलता है।"
+ },
+ {
+  "exam": "GATE-CH",
+  "year": 1999,
+  "source": "GATE CH 1999 — https://msubbu.in/gate-ch/mt/Distillation.htm",
+  "subject": "Mass Transfer",
+  "topic": "Extractive Distillation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Solvent used in extractive distillation",
+  "options": [
+   "is of low volatility",
+   "forms a low-boiling azeotrope",
+   "forms a high-boiling azeotrope",
+   "does not alter the relative volatility of the original components"
+  ],
+  "answer": 0,
+  "solution": "Extractive distillation solvent is high-boiling (low volatility) and alters relative volatility.",
+  "question_hi": "extractive distillation में उपयोग किया जाने वाला solvent",
+  "options_hi": [
+   "is of low volatility",
+   "forms a low-boiling azeotrope",
+   "forms a high-boiling azeotrope",
+   "does not alter the relative volatility of the original components"
+  ],
+  "solution_hi": "यह उच्च क्वथनांक (कम वाष्पशीलता) वाला होता है और relative volatility बदलता है।"
+ },
+ {
+  "exam": "GATE-CH",
+  "year": 1999,
+  "source": "GATE CH 1999 — https://msubbu.in/gate-ch/mt/Absorption.htm",
+  "subject": "Mass Transfer",
+  "topic": "Absorption with Reaction",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An alkaline solution is used to reduce the concentration of carbon dioxide in a stream from 10% to 0.1% by absorption with irreversible chemical reaction. The overall number of transfer units based on gas phase is",
+  "options": [
+   "9.21",
+   "4.605",
+   "100",
+   "0.001"
+  ],
+  "answer": 1,
+  "solution": "With irreversible reaction y* approx 0, N_OG = ln(y_in/y_out) = ln(100) = 4.605.",
+  "question_hi": "क्षारीय विलयन से CO2 की सांद्रता 10% से 0.1% की जाती है (अपरिवर्तनीय अभिक्रिया सहित absorption)। gas phase आधारित overall transfer units हैं",
+  "options_hi": [
+   "9.21",
+   "4.605",
+   "100",
+   "0.001"
+  ],
+  "solution_hi": "y* लगभग 0 है, अतः N_OG = ln(100) = 4.605।"
+ },
+ {
+  "exam": "GATE-CH",
+  "year": 1999,
+  "source": "GATE CH 1999 — https://msubbu.in/gate-ch/mt/ConvectiveMassTransfer.htm",
+  "subject": "Mass Transfer",
+  "topic": "Penetration Theory",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Penetration theory states that the mass transfer coefficient is equal to (where D_e is diffusivity and t is time)",
+  "options": [
+   "(D_e t)^1/2",
+   "(D_e/t)^1/2",
+   "(4 D_e/(pi t))^1/2",
+   "(4 D_e t)^1/2"
+  ],
+  "answer": 2,
+  "solution": "Higbie penetration theory average k = 2 sqrt(D_e/(pi t)) = sqrt(4 D_e/(pi t)).",
+  "question_hi": "penetration theory के अनुसार mass transfer coefficient बराबर है (D_e = diffusivity, t = समय)",
+  "options_hi": [
+   "(D_e t)^1/2",
+   "(D_e/t)^1/2",
+   "(4 D_e/(pi t))^1/2",
+   "(4 D_e t)^1/2"
+  ],
+  "solution_hi": "k = 2 sqrt(D_e/(pi t))।"
+ },
+ {
+  "exam": "GATE-CH",
+  "year": 1999,
+  "source": "GATE CH 1999 — https://msubbu.in/gate-ch/ht/Convection.htm",
+  "subject": "Heat Transfer",
+  "topic": "Natural Convection",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Heat transfer occurs by natural convection because change in temperature causes differences in",
+  "options": [
+   "viscosity",
+   "density",
+   "thermal conductivity",
+   "heat capacity"
+  ],
+  "answer": 1,
+  "solution": "Temperature-induced density differences create buoyancy driving natural convection.",
+  "question_hi": "natural convection द्वारा heat transfer इसलिए होता है क्योंकि तापमान परिवर्तन से अंतर आता है",
+  "options_hi": [
+   "viscosity",
+   "density",
+   "thermal conductivity",
+   "heat capacity"
+  ],
+  "solution_hi": "घनत्व अंतर से buoyancy उत्पन्न होती है।"
+ },
+ {
+  "exam": "GATE-CH",
+  "year": 1999,
+  "source": "GATE CH 1999 — https://msubbu.in/gate-ch/ctrl/OpenLoopResponse.htm",
+  "subject": "Instrumentation Engineering",
+  "topic": "Stability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A system with a double pole at the origin is unstable since the corresponding form in the time domain",
+  "options": [
+   "is a constant",
+   "grows exponentially with time",
+   "grows linearly with time",
+   "decays linearly with time"
+  ],
+  "answer": 2,
+  "solution": "Double pole at origin gives ramp term t, growing linearly without bound.",
+  "question_hi": "मूल बिंदु पर double pole वाला system unstable है क्योंकि time domain में संगत रूप",
+  "options_hi": [
+   "is a constant",
+   "grows exponentially with time",
+   "grows linearly with time",
+   "decays linearly with time"
+  ],
+  "solution_hi": "यह ramp पद t देता है, जो रैखिक रूप से बढ़ता है।"
+ },
+ {
+  "exam": "GATE-CH",
+  "year": 1999,
+  "source": "GATE CH 1999 — https://msubbu.in/gate-ch/mo/SizeSeparation.htm",
+  "subject": "Fluid Mechanics and Mechanical Operations",
+  "topic": "Cyclone Separator",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Velocity of a small particle of diameter D_p at a distance r from the rotational axis of a cyclone rotating at an angular speed omega is given by (other symbols are as per standard notation)",
+  "options": [
+   "(D_p/18)((rho_s-rho)/mu) omega^2 r",
+   "(D_p^2/18)((rho_s-rho)/mu) omega r^2",
+   "(D_p/18)((rho_s-rho)/mu) omega^2 r^2",
+   "(D_p^2/18)((rho_s-rho)/mu) omega^2 r"
+  ],
+  "answer": 3,
+  "solution": "Centrifugal Stokes velocity v = D_p^2 (rho_s-rho) omega^2 r/(18 mu).",
+  "question_hi": "cyclone में घूर्णन अक्ष से r दूरी पर छोटे कण (व्यास D_p, angular speed omega) का वेग दिया जाता है",
+  "options_hi": [
+   "(D_p/18)((rho_s-rho)/mu) omega^2 r",
+   "(D_p^2/18)((rho_s-rho)/mu) omega r^2",
+   "(D_p/18)((rho_s-rho)/mu) omega^2 r^2",
+   "(D_p^2/18)((rho_s-rho)/mu) omega^2 r"
+  ],
+  "solution_hi": "v = D_p^2 (rho_s-rho) omega^2 r/(18 mu)।"
+ },
+ {
+  "exam": "GATE-CH",
+  "year": 1999,
+  "source": "GATE CH 1999 — https://msubbu.in/gate-ch/ctrl/FrequencyResponse.htm",
+  "subject": "Instrumentation Engineering",
+  "topic": "Frequency Response",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A sinusoidal variation in the input passing through a linear first-order system",
+  "options": [
+   "becomes more oscillatory (frequency increases)",
+   "becomes less oscillatory (frequency decreases)",
+   "gets amplified (magnitude increases)",
+   "gets attenuated (magnitude decrease)"
+  ],
+  "answer": 3,
+  "solution": "First-order lag attenuates sinusoidal input (AR < 1), frequency unchanged.",
+  "question_hi": "linear first-order system से गुजरने पर sinusoidal input",
+  "options_hi": [
+   "becomes more oscillatory (frequency increases)",
+   "becomes less oscillatory (frequency decreases)",
+   "gets amplified (magnitude increases)",
+   "gets attenuated (magnitude decrease)"
+  ],
+  "solution_hi": "यह attenuated होता है, frequency नहीं बदलती।"
+ },
+ {
+  "exam": "GATE-CH",
+  "year": 1999,
+  "source": "GATE CH 1999 — https://msubbu.in/gate-ch/cre/ReactionKinetics.htm",
+  "subject": "Chemical Reaction Engineering",
+  "topic": "Half-Life Method",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the nth order irreversible liquid phase reaction A -> B. Which one of the following plots involving half-life of the reaction (t_1/2) and the initial reactant concentration (C_A0) gives a straight line plot?",
+  "options": [
+   "C_A0 vs. t_1/2",
+   "ln C_A0 vs. t_1/2",
+   "C_A0 vs. ln t_1/2",
+   "ln C_A0 vs. ln t_1/2"
+  ],
+  "answer": 3,
+  "solution": "t_1/2 proportional to C_A0^(1-n), so ln t_1/2 vs ln C_A0 is linear.",
+  "question_hi": "nth order irreversible liquid phase अभिक्रिया A -> B के लिए half-life (t_1/2) और प्रारंभिक सांद्रता (C_A0) का कौन-सा plot straight line देता है?",
+  "options_hi": [
+   "C_A0 vs. t_1/2",
+   "ln C_A0 vs. t_1/2",
+   "C_A0 vs. ln t_1/2",
+   "ln C_A0 vs. ln t_1/2"
+  ],
+  "solution_hi": "t_1/2, C_A0^(1-n) के समानुपाती है; ln-ln plot रैखिक है।"
+ }
+]

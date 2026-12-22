@@ -1,0 +1,28 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 1988,
+  "source": "GATE EC 1988 Q39 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-1988/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Signals and Systems",
+  "topic": "Laplace Transform",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The Laplace transform of a function f(t)u(t), where f(t) is periodic with period T, is A(s) times the Laplace transform of its first period. Then",
+  "options": [
+   "A(s) = s",
+   "A(s) = 1/(1-exp(-Ts))",
+   "A(s) = 1/(1+exp(-Ts))",
+   "A(s) = exp(Ts)"
+  ],
+  "answer": 1,
+  "solution": "Each later period is the first period delayed by kT, giving factors exp(-kTs); summing the geometric series gives 1/(1-exp(-Ts)).",
+  "question_hi": "फलन f(t)u(t) का Laplace रूपांतरण, जहाँ f(t) आवर्त T के साथ आवर्ती है, उसके पहले आवर्त के Laplace रूपांतरण का A(s) गुना है। तब",
+  "options_hi": [
+   "A(s) = s",
+   "A(s) = 1/(1-exp(-Ts))",
+   "A(s) = 1/(1+exp(-Ts))",
+   "A(s) = exp(Ts)"
+  ],
+  "solution_hi": "प्रत्येक बाद वाला आवर्त पहले आवर्त का kT विलंबित रूप है, इसलिए गुणोत्तर श्रेणी का योग 1/(1-exp(-Ts)) मिलता है।"
+ }
+]

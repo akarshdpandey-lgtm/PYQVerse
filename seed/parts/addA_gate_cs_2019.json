@@ -1,0 +1,210 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2019,
+  "source": "GATE CSE 2019 Q4 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2019/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Median of medians",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "There are n unsorted arrays A1..An, n odd, each with n distinct elements, no common elements between arrays. Worst-case time to compute the median of the medians of A1..An?",
+  "options": [
+   "Theta(n)",
+   "Theta(n log n)",
+   "Theta(n^2)",
+   "Theta(n^2 log n)"
+  ],
+  "answer": 2,
+  "solution": "Each array median takes Theta(n) by selection; n arrays give Theta(n^2), plus Theta(n) for median of medians.",
+  "question_hi": "n unsorted arrays, प्रत्येक में n तत्व हैं। Median of medians निकालने का worst-case समय क्या है?",
+  "options_hi": [
+   "Theta(n)",
+   "Theta(n log n)",
+   "Theta(n^2)",
+   "Theta(n^2 log n)"
+  ],
+  "solution_hi": "प्रत्येक array का median Theta(n) में, n arrays के लिए Theta(n^2)।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2019,
+  "source": "GATE CSE 2019 Q33 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2019/en.pdf",
+  "subject": "Discrete Mathematics",
+  "topic": "Graph theory",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "G is an undirected complete graph on n vertices, n>2. Number of different Hamiltonian cycles in G?",
+  "options": [
+   "n!",
+   "1",
+   "(n-1)!",
+   "(n-1)!/2"
+  ],
+  "answer": 3,
+  "solution": "Fix start (n-1)! orders; reverse cycle is same, divide by 2.",
+  "question_hi": "n vertices के complete graph में भिन्न Hamiltonian cycles कितने हैं?",
+  "options_hi": [
+   "n!",
+   "1",
+   "(n-1)!",
+   "(n-1)!/2"
+  ],
+  "solution_hi": "प्रारंभ स्थिर करने पर (n-1)! क्रम; उल्टा cycle वही है, इसलिए 2 से भाग दें।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2019,
+  "source": "GATE CSE 2019 Q57 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2019/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Arithmetic",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Ten friends planned to share equally the cost of a gift. When two decided not to contribute, each of the others had to pay Rs 150 more. Cost of the gift?",
+  "options": [
+   "Rs 666",
+   "Rs 12000",
+   "Rs 6000",
+   "Rs 3000"
+  ],
+  "answer": 2,
+  "solution": "C/8 - C/10 = 150 gives C/40=150, so C=6000.",
+  "question_hi": "दस मित्र उपहार की लागत बराबर बाँटने वाले थे। दो के हटने पर प्रत्येक को Rs 150 अधिक देने पड़े। उपहार की लागत क्या है?",
+  "options_hi": [
+   "Rs 666",
+   "Rs 12000",
+   "Rs 6000",
+   "Rs 3000"
+  ],
+  "solution_hi": "C/8 - C/10 = 150 से C=6000।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2019,
+  "source": "GATE CSE 2019 Q59 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2019/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Relative speed",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Two cars start at the same time from the same location in the same direction, speeds 50 km/h and 60 km/h. Hours for distance between them to be 20 km?",
+  "options": [
+   "3",
+   "2",
+   "1",
+   "6"
+  ],
+  "answer": 1,
+  "solution": "Relative speed 10 km/h; 20/10=2 hours.",
+  "question_hi": "दो कारें एक ही दिशा में 50 और 60 km/h से चलती हैं। उनके बीच 20 km दूरी होने में कितने घंटे लगेंगे?",
+  "options_hi": [
+   "3",
+   "2",
+   "1",
+   "6"
+  ],
+  "solution_hi": "सापेक्ष गति 10 km/h है; 20/10=2 घंटे।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2019,
+  "source": "GATE CSE 2019 Q61 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2019/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Sets",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "College clubs: 60 only Drama, 80 only Dance, 30 only Maths, 40 in Drama and Dance, 12 in Dance and Maths, 7 in Drama and Maths, 2 in all clubs. 75% of students are in no club. Total students?",
+  "options": [
+   "900",
+   "975",
+   "1000",
+   "225"
+  ],
+  "answer": 0,
+  "solution": "In clubs: 60+80+30+(40-2)+(12-2)+(7-2)+2=225, which is 25% of total, so total 900.",
+  "question_hi": "Clubs में छात्रों की संख्या दी गई है; 75% किसी club में नहीं हैं। कुल छात्र कितने हैं?",
+  "options_hi": [
+   "900",
+   "975",
+   "1000",
+   "225"
+  ],
+  "solution_hi": "Clubs में 225 छात्र हैं, जो कुल का 25% है; कुल 900।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2019,
+  "source": "GATE CSE 2019 Q15 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2019/en.pdf",
+  "subject": "Computer Organization",
+  "topic": "Memory interfacing",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A DRAM chip select is CS = A15 AND A14 AND (NOT A13) AND (NOT A12) AND A11, with 16 address lines A15..A0. Range of addresses (hex) enabled by CS?",
+  "options": [
+   "C800 to CFFF",
+   "CA00 to CAFF",
+   "C800 to C8FF",
+   "DA00 to DFFF"
+  ],
+  "answer": 0,
+  "solution": "Fixed bits 11001 followed by 11 free bits: lowest 1100100000000000=C800, highest 1100111111111111=CFFF.",
+  "question_hi": "Chip select CS = A15 AND A14 AND (NOT A13) AND (NOT A12) AND A11 है। CS से सक्षम addresses की range (hex) क्या है?",
+  "options_hi": [
+   "C800 to CFFF",
+   "CA00 to CAFF",
+   "C800 to C8FF",
+   "DA00 to DFFF"
+  ],
+  "solution_hi": "स्थिर bits 11001 के बाद 11 free bits हैं: न्यूनतम C800, अधिकतम CFFF।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2019,
+  "source": "GATE CSE 2019 Q8 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2019/en.pdf",
+  "subject": "Compiler Design",
+  "topic": "Syntax-directed translation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Grammar with inherited type attributes: D -> T L {X1.type = X2.type}; T -> int; T -> float; L -> L1, id {X3.type = X4.type; addType(id.entry, X5.type)}; L -> id {addType(id.entry, X6.type)}. Appropriate X1, X2, X3, X4?",
+  "options": [
+   "X1=T, X2=L, X3=T, X4=L1",
+   "X1=L, X2=L, X3=L1, X4=T",
+   "X1=T, X2=L1, X3=L1, X4=L1",
+   "X1=L, X2=T, X3=L1, X4=L"
+  ],
+  "answer": 3,
+  "solution": "Type flows T to L in D->TL, then L to L1 in L->L1,id.",
+  "question_hi": "Inherited type attributes वाले grammar में X1, X2, X3, X4 के उपयुक्त मान क्या हैं?",
+  "options_hi": [
+   "X1=T, X2=L, X3=T, X4=L1",
+   "X1=L, X2=L, X3=L1, X4=T",
+   "X1=T, X2=L1, X3=L1, X4=L1",
+   "X1=L, X2=T, X3=L1, X4=L"
+  ],
+  "solution_hi": "Type D->TL में T से L और फिर L से L1 की ओर जाता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2019,
+  "source": "GATE CSE 2019 Q62 (ExamGOAL PYQ PDF ordering) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2019/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Logic puzzle",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "P says Q did it. Q says S did it. R says I did not do it. S says what Q said about me is false. Only one committed the crime and only one statement is true. Who did it?",
+  "options": [
+   "P",
+   "R",
+   "S",
+   "Q"
+  ],
+  "answer": 1,
+  "solution": "If R did it: P false, Q false, R false, S true (Q's claim false) - exactly one true statement.",
+  "question_hi": "P, Q, R, S के कथन दिए गए हैं; केवल एक ने अपराध किया और केवल एक कथन सत्य है। अपराधी कौन है?",
+  "options_hi": [
+   "P",
+   "R",
+   "S",
+   "Q"
+  ],
+  "solution_hi": "R अपराधी हो तो केवल S का कथन सत्य रहता है।"
+ }
+]

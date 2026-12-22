@@ -1,0 +1,236 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2003,
+  "source": "GATE EC 2003 Q7 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2003/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Analog Circuits",
+  "topic": "Differential Amplifier",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If the differential voltage gain and the common mode voltage gain of a differential amplifier are 48 dB and 2 dB respectively, then its common mode rejection ratio is",
+  "options": [
+   "23 dB",
+   "25 dB",
+   "46 dB",
+   "50 dB"
+  ],
+  "answer": 2,
+  "solution": "CMRR in dB = differential gain (dB) - common-mode gain (dB) = 48 - 2 = 46 dB.",
+  "question_hi": "यदि अवकल प्रवर्धक का अवकल वोल्टता लाभ और उभयनिष्ठ विधा वोल्टता लाभ क्रमशः 48 dB और 2 dB हैं, तो उसका उभयनिष्ठ विधा निरसन अनुपात है",
+  "options_hi": [
+   "23 dB",
+   "25 dB",
+   "46 dB",
+   "50 dB"
+  ],
+  "solution_hi": "dB में CMRR = अवकल लाभ - उभयनिष्ठ विधा लाभ = 48 - 2 = 46 dB।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2003,
+  "source": "GATE EC 2003 Q15 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2003/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Communications",
+  "topic": "Delta Modulation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The input to a linear delta modulator having a step size of 0.628 V is a sine wave with frequency fm and peak amplitude Em. If the sampling frequency fs = 40 kHz, the combination of sine-wave frequency and amplitude where slope overload will take place is",
+  "options": [
+   "Em = 0.3 V, fm = 8 kHz",
+   "Em = 1.5 V, fm = 4 kHz",
+   "Em = 1.5 V, fm = 2 kHz",
+   "Em = 3.0 V, fm = 1 kHz"
+  ],
+  "answer": 1,
+  "solution": "Slope overload occurs when 2 pi fm Em exceeds step size x fs = 0.628 x 40000 = 25120 V/s; only Em = 1.5 V, fm = 4 kHz gives 2 pi x 4000 x 1.5 = 37700 V/s above this.",
+  "question_hi": "0.628 V चरण आकार वाले रैखिक डेल्टा मॉडुलेटर का निवेश आवृत्ति fm और शिखर आयाम Em वाली ज्या तरंग है। यदि प्रतिचयन आवृत्ति fs = 40 kHz है, तो ढाल अतिभार किस संयोजन पर होगा",
+  "options_hi": [
+   "Em = 0.3 V, fm = 8 kHz",
+   "Em = 1.5 V, fm = 4 kHz",
+   "Em = 1.5 V, fm = 2 kHz",
+   "Em = 3.0 V, fm = 1 kHz"
+  ],
+  "solution_hi": "ढाल अतिभार तब होता है जब 2 pi fm Em, चरण आकार x fs = 25120 V/s से अधिक हो; केवल Em = 1.5 V, fm = 4 kHz यह शर्त पूरी करता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2003,
+  "source": "GATE EC 2003 Q36 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2003/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Digital Circuits",
+  "topic": "Counters",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 0 to 6 counter consists of 3 flip-flops and a combinational circuit of 2-input gate(s). The combinational circuit consists of",
+  "options": [
+   "one AND gate",
+   "one OR gate",
+   "one AND gate and one OR gate",
+   "two AND gates"
+  ],
+  "answer": 3,
+  "solution": "Resetting a 3-flip-flop counter after count 6 (110) needs detection of the terminal states, which requires two 2-input AND gates in the standard design.",
+  "question_hi": "0 से 6 काउंटर में 3 फ्लिप-फ्लॉप और 2-निवेश गेटों का संयोजन परिपथ है। संयोजन परिपथ में हैं",
+  "options_hi": [
+   "one AND gate",
+   "one OR gate",
+   "one AND gate and one OR gate",
+   "two AND gates"
+  ],
+  "solution_hi": "गणना 6 (110) के बाद 3-फ्लिप-फ्लॉप काउंटर को रीसेट करने के लिए मानक डिज़ाइन में दो 2-निवेश AND गेट चाहिए।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2003,
+  "source": "GATE EC 2003 Q39 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2003/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Digital Circuits",
+  "topic": "Logic Families",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The output of the 74 series of TTL gates is taken from a BJT in",
+  "options": [
+   "totem pole and common collector configuration",
+   "either totem pole or open collector configuration",
+   "common base configuration",
+   "common collector configuration"
+  ],
+  "answer": 1,
+  "solution": "74-series TTL outputs are available in totem-pole or open-collector configuration.",
+  "question_hi": "74 श्रेणी TTL गेटों का निर्गम BJT की किस संरचना से लिया जाता है",
+  "options_hi": [
+   "totem pole and common collector configuration",
+   "either totem pole or open collector configuration",
+   "common base configuration",
+   "common collector configuration"
+  ],
+  "solution_hi": "74 श्रेणी TTL निर्गम टोटेम-पोल या खुला-संग्राहक संरचना में उपलब्ध होते हैं।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2003,
+  "source": "GATE EC 2003 Q51 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2003/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Electronic Devices",
+  "topic": "Semiconductors",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "n-type silicon is obtained by doping silicon with",
+  "options": [
+   "germanium",
+   "aluminum",
+   "boron",
+   "phosphorus"
+  ],
+  "answer": 3,
+  "solution": "Phosphorus is a pentavalent donor impurity, producing n-type silicon; aluminium and boron are acceptors.",
+  "question_hi": "सिलिकॉन को किससे अपमिश्रित करने पर n-प्रकार सिलिकॉन मिलता है",
+  "options_hi": [
+   "germanium",
+   "aluminum",
+   "boron",
+   "phosphorus"
+  ],
+  "solution_hi": "फॉस्फोरस पंचसंयोजी दाता अपद्रव्य है, जिससे n-प्रकार सिलिकॉन बनता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2003,
+  "source": "GATE EC 2003 Q54 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2003/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Electronic Devices",
+  "topic": "Diode",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "At 300 K, for a diode current of 1 mA, a certain germanium diode requires a forward bias of 0.1435 V, whereas a certain silicon diode requires a forward bias of 0.718 V. Under the conditions stated above, the closest approximation of the ratio of reverse saturation current in the germanium diode to that in the silicon diode is",
+  "options": [
+   "1",
+   "5",
+   "4 x 10^3",
+   "8 x 10^3"
+  ],
+  "answer": 2,
+  "solution": "With ideality factor 1 for Ge and 2 for Si, Is(Ge)/Is(Si) = exp(0.718/(2x0.026) - 0.1435/0.026) = exp(8.3), about 4 x 10^3.",
+  "question_hi": "300 K पर, 1 mA डायोड धारा के लिए जर्मेनियम डायोड को 0.1435 V अग्र अभिनति चाहिए, जबकि सिलिकॉन डायोड को 0.718 V चाहिए। जर्मेनियम डायोड की उत्क्रम संतृप्ति धारा और सिलिकॉन डायोड की उत्क्रम संतृप्ति धारा का अनुपात लगभग है",
+  "options_hi": [
+   "1",
+   "5",
+   "4 x 10^3",
+   "8 x 10^3"
+  ],
+  "solution_hi": "Ge के लिए आदर्शता गुणांक 1 और Si के लिए 2 लेने पर अनुपात exp(0.718/(2x0.026) - 0.1435/0.026) = exp(8.3), लगभग 4 x 10^3 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2003,
+  "source": "GATE EC 2003 Q56 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2003/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Electronic Devices",
+  "topic": "MOSFET",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For an n-channel enhancement type MOSFET, if the source is connected at a higher potential than that of the bulk (i.e. VSB > 0), the threshold voltage VT of the MOSFET will",
+  "options": [
+   "remain unchanged",
+   "decrease",
+   "change polarity",
+   "increase"
+  ],
+  "answer": 3,
+  "solution": "Reverse source-bulk bias widens the depletion region (body effect), so more gate voltage is needed and VT increases.",
+  "question_hi": "n-चैनल संवर्धन प्रकार MOSFET के लिए, यदि स्रोत बल्क से उच्च विभव पर जुड़ा है (अर्थात VSB > 0), तो MOSFET की देहली वोल्टता VT",
+  "options_hi": [
+   "remain unchanged",
+   "decrease",
+   "change polarity",
+   "increase"
+  ],
+  "solution_hi": "उत्क्रम स्रोत-बल्क अभिनति अवक्षय क्षेत्र को चौड़ा करती है (body effect), इसलिए VT बढ़ता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2003,
+  "source": "GATE EC 2003 Q57 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2003/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Electronic Devices",
+  "topic": "MOSFET",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "When the gate-to-source voltage (VGS) of a MOSFET with threshold voltage of 400 mV, working in saturation, is 900 mV, the drain current is observed to be 1 mA. Neglecting channel length modulation and assuming the MOSFET is operating in saturation, the drain current for an applied VGS of 1400 mV is",
+  "options": [
+   "0.5 mA",
+   "2.0 mA",
+   "3.5 mA",
+   "4.0 mA"
+  ],
+  "answer": 3,
+  "solution": "In saturation ID is proportional to (VGS-VT)^2; overdrive rises from 500 mV to 1000 mV, so ID rises fourfold to 4.0 mA.",
+  "question_hi": "400 mV देहली वोल्टता वाले MOSFET की VGS 900 mV होने पर संतृप्ति में ड्रेन धारा 1 mA है। VGS = 1400 mV पर ड्रेन धारा है",
+  "options_hi": [
+   "0.5 mA",
+   "2.0 mA",
+   "3.5 mA",
+   "4.0 mA"
+  ],
+  "solution_hi": "संतृप्ति में ID, (VGS-VT)^2 के समानुपाती है; अतिचालन 500 mV से 1000 mV होने पर ID चार गुना अर्थात 4.0 mA होगा।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2003,
+  "source": "GATE EC 2003 Q16 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2003/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Communications",
+  "topic": "PSK",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If S represents the carrier synchronization at the receiver and rho represents the bandwidth efficiency, then the correct statement for coherent binary PSK is",
+  "options": [
+   "rho = 0.5, S is required",
+   "rho = 1.0, S is required",
+   "rho = 0.5, S is not required",
+   "rho = 1.0, S is not required"
+  ],
+  "answer": 0,
+  "solution": "Coherent BPSK needs carrier synchronization at the receiver, and with the usual bandwidth convention its bandwidth efficiency rho = Rb/B = 0.5 bit/s/Hz.",
+  "question_hi": "यदि S अभिग्राही पर वाहक तुल्यकालन और rho बैंडविड्थ दक्षता दर्शाता है, तो सुसंगत द्विआधारी PSK के लिए सही कथन है",
+  "options_hi": [
+   "rho = 0.5, S is required",
+   "rho = 1.0, S is required",
+   "rho = 0.5, S is not required",
+   "rho = 1.0, S is not required"
+  ],
+  "solution_hi": "सुसंगत BPSK को अभिग्राही पर वाहक तुल्यकालन चाहिए और उसकी बैंडविड्थ दक्षता rho = 0.5 bit/s/Hz है।"
+ }
+]

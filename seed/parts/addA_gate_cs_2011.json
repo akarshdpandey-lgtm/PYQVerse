@@ -1,0 +1,626 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2011,
+  "source": "GATE CSE 2011 Q2 (ExamGOAL PYQ PDF ordering, answer key at end) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2011/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Minimum spanning tree",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An undirected graph G has n>2 nodes v1..vn. Nodes vi, vj are connected iff 0<|i-j|<=2, and edge (vi,vj) has weight i+j. What is the cost of the minimum spanning tree?",
+  "options": [
+   "(11n^2-5n)/12",
+   "n^2-n+1",
+   "6n-11",
+   "2n+1"
+  ],
+  "answer": 1,
+  "solution": "Kruskal picks the cheapest available edges; summing the chosen edge weights gives n^2-n+1.",
+  "question_hi": "n नोडों वाले ग्राफ़ में vi, vj तभी जुड़े हैं जब 0<|i-j|<=2, और किनारे का भार i+j है। न्यूनतम स्पैनिंग ट्री की लागत क्या है?",
+  "options_hi": [
+   "(11n^2-5n)/12",
+   "n^2-n+1",
+   "6n-11",
+   "2n+1"
+  ],
+  "solution_hi": "Kruskal से चुने गए सबसे सस्ते किनारों के भारों का योग n^2-n+1 होता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2011,
+  "source": "GATE CSE 2011 Q3 (ExamGOAL PYQ PDF ordering, answer key at end) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2011/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Minimum spanning tree",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For the graph where vi, vj are connected iff 0<|i-j|<=2 with edge weight i+j, what is the length of the path from v5 to v6 in the MST when n=10?",
+  "options": [
+   "11",
+   "25",
+   "31",
+   "41"
+  ],
+  "answer": 2,
+  "solution": "Tracing the MST edges between v5 and v6 and summing their weights gives 31.",
+  "question_hi": "उसी ग्राफ़ (किनारा भार i+j) में n=10 पर MST में v5 से v6 तक पथ की लंबाई क्या है?",
+  "options_hi": [
+   "11",
+   "25",
+   "31",
+   "41"
+  ],
+  "solution_hi": "MST के किनारों को v5 से v6 तक जोड़ने पर कुल भार 31 मिलता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2011,
+  "source": "GATE CSE 2011 Q4 (ExamGOAL PYQ PDF ordering, answer key at end) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2011/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Dynamic programming",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "To find the longest monotonically increasing sequence in A[0:n-1], let Li be its length starting at i, L(n-1)=1, and Li=1+L(i+1) if A[i]<A[i+1], else 1. The answer is max(Li). Which statement is TRUE?",
+  "options": [
+   "The algorithm uses dynamic programming paradigm",
+   "The algorithm has linear complexity and uses branch and bound",
+   "The algorithm has non-linear polynomial complexity and uses branch and bound",
+   "The algorithm uses divide and conquer paradigm"
+  ],
+  "answer": 0,
+  "solution": "It builds the answer from stored subproblem values Li, the essence of dynamic programming.",
+  "question_hi": "A में सबसे लंबी बढ़ती श्रेणी के लिए Li परिभाषित है: A[i]<A[i+1] हो तो Li=1+L(i+1), अन्यथा 1। कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "The algorithm uses dynamic programming paradigm",
+   "The algorithm has linear complexity and uses branch and bound",
+   "The algorithm has non-linear polynomial complexity and uses branch and bound",
+   "The algorithm uses divide and conquer paradigm"
+  ],
+  "solution_hi": "यह संग्रहीत उप-समस्या मानों Li से उत्तर बनाता है, यही dynamic programming है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2011,
+  "source": "GATE CSE 2011 Q5 (ExamGOAL PYQ PDF ordering, answer key at end) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2011/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Matrix chain multiplication",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Matrices M1..M4 have dimensions p x q, q x r, r x s, s x t. If p=10, q=100, r=20, s=5, t=80, what is the minimum number of scalar multiplications to compute M1 M2 M3 M4?",
+  "options": [
+   "248000",
+   "44000",
+   "19000",
+   "25000"
+  ],
+  "answer": 2,
+  "solution": "Evaluating all parenthesizations: (M1(M2 M3))M4 = 100*20*5 + 10*100*5 + 10*5*80 = 10000+5000+4000=19000, the minimum.",
+  "question_hi": "M1..M4 की विमाएँ p x q, q x r, r x s, s x t हैं; p=10, q=100, r=20, s=5, t=80। न्यूनतम scalar multiplications कितने हैं?",
+  "options_hi": [
+   "248000",
+   "44000",
+   "19000",
+   "25000"
+  ],
+  "solution_hi": "(M1(M2 M3))M4 की लागत 10000+5000+4000=19000 है, जो न्यूनतम है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2011,
+  "source": "GATE CSE 2011 Q14 (ExamGOAL PYQ PDF ordering, answer key at end) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2011/en.pdf",
+  "subject": "Computer Organization",
+  "topic": "Cache memory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An 8 KB direct-mapped write-back cache has 32-byte blocks. The processor generates 32-bit addresses. Each block stores 1 valid bit, 1 modified bit and the minimum tag bits. What is the total metadata (tag) memory at the cache controller?",
+  "options": [
+   "4864 bits",
+   "6144 bits",
+   "6656 bits",
+   "5376 bits"
+  ],
+  "answer": 3,
+  "solution": "256 blocks; offset 5 bits, index 8 bits, tag 19 bits. Per block 21 bits, total 256x21=5376 bits.",
+  "question_hi": "8 KB direct-mapped write-back cache में 32-byte blocks हैं, पता 32-bit है। प्रत्येक block में valid, modified और न्यूनतम tag bits हैं। कुल metadata कितना है?",
+  "options_hi": [
+   "4864 bits",
+   "6144 bits",
+   "6656 bits",
+   "5376 bits"
+  ],
+  "solution_hi": "256 blocks; tag 19 bits, प्रति block 21 bits, कुल 5376 bits।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2011,
+  "source": "GATE CSE 2011 Q17 (ExamGOAL PYQ PDF ordering, answer key at end) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2011/en.pdf",
+  "subject": "Computer Organization",
+  "topic": "Interrupts",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A computer has interrupt sources: CPU temperature sensor, mouse, keyboard and hard disk. Which will be handled at the HIGHEST priority?",
+  "options": [
+   "Interrupt from hard disk",
+   "Interrupt from mouse",
+   "Interrupt from keyboard",
+   "Interrupt from CPU temperature sensor"
+  ],
+  "answer": 3,
+  "solution": "Overheating threatens the hardware itself, so the temperature sensor interrupt has highest priority.",
+  "question_hi": "CPU temperature sensor, mouse, keyboard और hard disk interrupts में सबसे अधिक प्राथमिकता किसे मिलेगी?",
+  "options_hi": [
+   "Interrupt from hard disk",
+   "Interrupt from mouse",
+   "Interrupt from keyboard",
+   "Interrupt from CPU temperature sensor"
+  ],
+  "solution_hi": "अधिक गर्मी hardware के लिए ख़तरा है, इसलिए temperature sensor interrupt की प्राथमिकता सबसे अधिक है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2011,
+  "source": "GATE CSE 2011 Q18 (ExamGOAL PYQ PDF ordering, answer key at end) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2011/en.pdf",
+  "subject": "Computer Organization",
+  "topic": "DMA",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A program transfers 500 bytes from an I/O device: 2 setup instructions, then per byte load and store (2 cycles each) plus increment, decrement and branch (1 cycle each). A DMA controller needs 20 cycles overhead and 2 cycles per byte. Approximate speedup of DMA?",
+  "options": [
+   "3.4",
+   "4.4",
+   "5.1",
+   "6.7"
+  ],
+  "answer": 0,
+  "solution": "Program: 2+500x7=3502 cycles. DMA: 20+1000=1020. Ratio is about 3.4.",
+  "question_hi": "500 bytes स्थानांतरण में program को प्रति byte 7 cycles लगते हैं; DMA को 20 cycles overhead और प्रति byte 2 cycles। DMA की speedup लगभग कितनी है?",
+  "options_hi": [
+   "3.4",
+   "4.4",
+   "5.1",
+   "6.7"
+  ],
+  "solution_hi": "Program: 3502 cycles, DMA: 1020 cycles, अनुपात लगभग 3.4।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2011,
+  "source": "GATE CSE 2011 Q24 (ExamGOAL PYQ PDF ordering, answer key at end) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2011/en.pdf",
+  "subject": "DBMS",
+  "topic": "Indexing",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Table r has attributes A1..An. Q1 selects Ap=c and Q2 selects c1<=Ap<=c2, both projecting all attributes. The database can use ordered indexing or hashing on Ap. Which statement is TRUE?",
+  "options": [
+   "Ordered indexing always outperforms hashing for both queries",
+   "Hashing always outperforms ordered indexing for both queries",
+   "Hashing outperforms ordered indexing on Q1, but not on Q2",
+   "Hashing outperforms ordered indexing on Q2, but not on Q1"
+  ],
+  "answer": 2,
+  "solution": "Hashing is ideal for equality lookup Q1 but cannot answer the range query Q2 efficiently.",
+  "question_hi": "Q1 में Ap=c और Q2 में c1<=Ap<=c2 है। Ap पर ordered indexing या hashing हो सकता है। कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "Ordered indexing always outperforms hashing for both queries",
+   "Hashing always outperforms ordered indexing for both queries",
+   "Hashing outperforms ordered indexing on Q1, but not on Q2",
+   "Hashing outperforms ordered indexing on Q2, but not on Q1"
+  ],
+  "solution_hi": "Hashing समानता खोज Q1 के लिए उत्तम है, पर range query Q2 के लिए नहीं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2011,
+  "source": "GATE CSE 2011 Q25 (ExamGOAL PYQ PDF ordering, answer key at end) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2011/en.pdf",
+  "subject": "Digital Circuits",
+  "topic": "Boolean algebra",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The simplified SOP form of (P+Q'+R')(P+Q'+R)(P+Q+R') is",
+  "options": [
+   "P'Q+R'",
+   "P+Q'R'",
+   "P'Q+R",
+   "PQ+R"
+  ],
+  "answer": 1,
+  "solution": "First two factors give P+Q'; AND with (P+Q+R') gives P+Q'R'.",
+  "question_hi": "(P+Q'+R')(P+Q'+R)(P+Q+R') का सरल SOP रूप क्या है?",
+  "options_hi": [
+   "P'Q+R'",
+   "P+Q'R'",
+   "P'Q+R",
+   "PQ+R"
+  ],
+  "solution_hi": "पहले दो गुणनखंडों से P+Q' मिलता है; तीसरे से AND करने पर P+Q'R'।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2011,
+  "source": "GATE CSE 2011 Q30 (ExamGOAL PYQ PDF ordering, answer key at end) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2011/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If R = E[X^2] - (E[X])^2 for a random variable X, then",
+  "options": [
+   "R=0",
+   "R<0",
+   "R>=0",
+   "R>0"
+  ],
+  "answer": 2,
+  "solution": "R is the variance of X, which is never negative.",
+  "question_hi": "यदि R = E[X^2] - (E[X])^2 है, तो R के बारे में क्या सत्य है?",
+  "options_hi": [
+   "R=0",
+   "R<0",
+   "R>=0",
+   "R>0"
+  ],
+  "solution_hi": "R, X का variance है, जो कभी ऋणात्मक नहीं होता।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2011,
+  "source": "GATE CSE 2011 Q33 (ExamGOAL PYQ PDF ordering, answer key at end) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2011/en.pdf",
+  "subject": "Discrete Mathematics",
+  "topic": "Predicate logic",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For positive integers x, y, z, P(x) = not(x=1) AND for all y, (exists z, x=y*z) implies (y=x or y=1). Which option is correct?",
+  "options": [
+   "P(x) true means x is prime",
+   "P(x) true means x is other than 1",
+   "P(x) is always true",
+   "P(x) true means x has exactly two factors other than 1 and x"
+  ],
+  "answer": 0,
+  "solution": "P(x) says x is not 1 and every divisor y of x is 1 or x: exactly primality.",
+  "question_hi": "P(x) कहता है x!=1 और x के हर भाजक y के लिए y=1 या y=x। सही विकल्प कौन-सा है?",
+  "options_hi": [
+   "P(x) true means x is prime",
+   "P(x) true means x is other than 1",
+   "P(x) is always true",
+   "P(x) true means x has exactly two factors other than 1 and x"
+  ],
+  "solution_hi": "यही अभाज्य संख्या की परिभाषा है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2011,
+  "source": "GATE CSE 2011 Q35 (ExamGOAL PYQ PDF ordering, answer key at end) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2011/en.pdf",
+  "subject": "Discrete Mathematics",
+  "topic": "Planar graphs",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "K4 is the complete graph on 4 vertices and Q3 is the 3-dimensional cube graph. Which statement is TRUE?",
+  "options": [
+   "K4 is planar while Q3 is not",
+   "Both K4 and Q3 are planar",
+   "Q3 is planar while K4 is not",
+   "Neither K4 nor Q3 is planar"
+  ],
+  "answer": 1,
+  "solution": "Both can be drawn in the plane without edge crossings.",
+  "question_hi": "K4 और Q3 (cube graph) के बारे में कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "K4 is planar while Q3 is not",
+   "Both K4 and Q3 are planar",
+   "Q3 is planar while K4 is not",
+   "Neither K4 nor Q3 is planar"
+  ],
+  "solution_hi": "दोनों को तल में बिना किनारे काटे बनाया जा सकता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2011,
+  "source": "GATE CSE 2011 Q36 (ExamGOAL PYQ PDF ordering, answer key at end) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2011/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Eigenvalues",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Matrix A = [[1,2,3],[0,4,7],[0,0,3]]. Its eigenvalues are",
+  "options": [
+   "1, 4, 3",
+   "3, 7, 3",
+   "7, 3, 2",
+   "1, 2, 3"
+  ],
+  "answer": 0,
+  "solution": "A is upper triangular, so eigenvalues are its diagonal entries 1, 4, 3.",
+  "question_hi": "A = [[1,2,3],[0,4,7],[0,0,3]] के eigenvalues क्या हैं?",
+  "options_hi": [
+   "1, 4, 3",
+   "3, 7, 3",
+   "7, 3, 2",
+   "1, 2, 3"
+  ],
+  "solution_hi": "A upper triangular है, इसलिए eigenvalues विकर्ण प्रविष्टियाँ 1, 4, 3 हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2011,
+  "source": "GATE CSE 2011 Q37 (ExamGOAL PYQ PDF ordering, answer key at end) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2011/en.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Y is derived from X by yi = a*xi + b with a, b positive. Means and standard deviations are mu and sigma. Which statement is INCORRECT?",
+  "options": [
+   "Index position of mode of X equals that of Y",
+   "Index position of median of X equals that of Y",
+   "mu_y = a*mu_x + b",
+   "sigma_y = a*sigma_x + b"
+  ],
+  "answer": 3,
+  "solution": "Adding b shifts the mean but not the spread: sigma_y = a*sigma_x.",
+  "question_hi": "yi = a*xi + b (a, b धनात्मक) है। कौन-सा कथन गलत है?",
+  "options_hi": [
+   "Index position of mode of X equals that of Y",
+   "Index position of median of X equals that of Y",
+   "mu_y = a*mu_x + b",
+   "sigma_y = a*sigma_x + b"
+  ],
+  "solution_hi": "b जोड़ने से mean बदलता है, फैलाव नहीं: sigma_y = a*sigma_x।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2011,
+  "source": "GATE CSE 2011 Q38 (ExamGOAL PYQ PDF ordering, answer key at end) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2011/en.pdf",
+  "subject": "Operating Systems",
+  "topic": "Context switch",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "t1 is the time to switch between user and kernel modes; t2 is the time to switch between two processes. Which is TRUE?",
+  "options": [
+   "t1 > t2",
+   "t1 = t2",
+   "t1 < t2",
+   "Nothing can be said"
+  ],
+  "answer": 2,
+  "solution": "A mode switch saves far less state than a full process switch, so t1 < t2.",
+  "question_hi": "t1 user-kernel mode switch का समय है और t2 दो processes के बीच switch का। क्या सत्य है?",
+  "options_hi": [
+   "t1 > t2",
+   "t1 = t2",
+   "t1 < t2",
+   "Nothing can be said"
+  ],
+  "solution_hi": "Mode switch में process switch से बहुत कम state सहेजना पड़ता है, इसलिए t1 < t2।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2011,
+  "source": "GATE CSE 2011 Q40 (ExamGOAL PYQ PDF ordering, answer key at end) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2011/en.pdf",
+  "subject": "Operating Systems",
+  "topic": "CPU scheduling",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Processes P0, P1, P2 arrive at 0, 1, 2 ms with bursts 9, 4, 9 ms. Preemptive shortest job first is used, scheduling only at arrivals/completions. Average waiting time?",
+  "options": [
+   "5 ms",
+   "4.33 ms",
+   "6.33 ms",
+   "7.33 ms"
+  ],
+  "answer": 0,
+  "solution": "Order: P0 (0-1), P1 (1-5), P0 (5-13), P2 (13-22). Waiting times 4, 0, 11; average 5 ms.",
+  "question_hi": "P0, P1, P2 के arrival 0, 1, 2 ms और burst 9, 4, 9 ms हैं। Preemptive SJF में औसत waiting time क्या है?",
+  "options_hi": [
+   "5 ms",
+   "4.33 ms",
+   "6.33 ms",
+   "7.33 ms"
+  ],
+  "solution_hi": "क्रम P0, P1, P0, P2 है; waiting times 4, 0, 11, औसत 5 ms।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2011,
+  "source": "GATE CSE 2011 Q43 (ExamGOAL PYQ PDF ordering, answer key at end) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2011/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "C programming",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "unsigned int foo(unsigned int n, unsigned int r){ if(n>0) return (n%r + foo(n/r, r)); else return 0; } What does foo(513, 2) return?",
+  "options": [
+   "9",
+   "8",
+   "5",
+   "2"
+  ],
+  "answer": 3,
+  "solution": "It sums binary digits of 513 = 1000000001, which has two 1s.",
+  "question_hi": "foo(n,r) ऊपर दिया गया है। foo(513, 2) क्या लौटाएगा?",
+  "options_hi": [
+   "9",
+   "8",
+   "5",
+   "2"
+  ],
+  "solution_hi": "यह 513 के binary अंकों का योग है; 513=1000000001 में दो 1 हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2011,
+  "source": "GATE CSE 2011 Q51 (ExamGOAL PYQ PDF ordering, answer key at end) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2011/en.pdf",
+  "subject": "Theory of Computation",
+  "topic": "Context-free languages",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "L1={0^p 1^q}, L2={0^p 1^q : p=q}, L3={0^p 1^q 0^r : p=q=r}, p,q,r in N. Which statement is NOT TRUE?",
+  "options": [
+   "PDA can recognize L1 and L2",
+   "L1 is regular",
+   "All three languages are context free",
+   "Turing machines can recognize all the languages"
+  ],
+  "answer": 2,
+  "solution": "L3 needs two independent equalities and is not context free.",
+  "question_hi": "L1={0^p 1^q}, L2={p=q}, L3={0^p 1^q 0^r : p=q=r} में कौन-सा कथन सत्य नहीं है?",
+  "options_hi": [
+   "PDA can recognize L1 and L2",
+   "L1 is regular",
+   "All three languages are context free",
+   "Turing machines can recognize all the languages"
+  ],
+  "solution_hi": "L3 को दो स्वतंत्र समानताएँ चाहिए, इसलिए वह context free नहीं है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2011,
+  "source": "GATE CSE 2011 Q54 (ExamGOAL PYQ PDF ordering, answer key at end) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2011/en.pdf",
+  "subject": "Theory of Computation",
+  "topic": "Regular languages",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "P is regular, Q is context free and Q is a subset of P. Which is ALWAYS regular?",
+  "options": [
+   "P intersect Q",
+   "P - Q",
+   "Sigma* - P",
+   "Sigma* - Q"
+  ],
+  "answer": 2,
+  "solution": "Regular languages are closed under complement, so Sigma* - P is regular.",
+  "question_hi": "P regular है, Q context free है और Q, P का subset है। कौन-सा हमेशा regular है?",
+  "options_hi": [
+   "P intersect Q",
+   "P - Q",
+   "Sigma* - P",
+   "Sigma* - Q"
+  ],
+  "solution_hi": "Regular भाषाएँ complement के अंतर्गत बंद हैं, इसलिए Sigma* - P regular है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2011,
+  "source": "GATE CSE 2011 Q56 (ExamGOAL PYQ PDF ordering, answer key at end) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2011/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Vocabulary",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which word is closest in meaning to 'Inexplicable'?",
+  "options": [
+   "Incomprehensible",
+   "Indelible",
+   "Inextricable",
+   "Infallible"
+  ],
+  "answer": 0,
+  "solution": "Inexplicable means impossible to explain or understand: incomprehensible.",
+  "question_hi": "'Inexplicable' के सबसे निकट अर्थ वाला शब्द कौन-सा है?",
+  "options_hi": [
+   "Incomprehensible",
+   "Indelible",
+   "Inextricable",
+   "Infallible"
+  ],
+  "solution_hi": "Inexplicable का अर्थ है समझाया न जा सकने वाला: incomprehensible।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2011,
+  "source": "GATE CSE 2011 Q57 (ExamGOAL PYQ PDF ordering, answer key at end) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2011/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Logarithms",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If log(P) = (1/2) log(Q) = (1/3) log(R), which option is TRUE?",
+  "options": [
+   "P^2 = Q^3 R^2",
+   "Q^2 = P R",
+   "Q^2 = R^3 P",
+   "R = P^2 Q^2"
+  ],
+  "answer": 1,
+  "solution": "Q=P^2 and R=P^3, so Q^2=P^4=P R.",
+  "question_hi": "यदि log(P) = (1/2) log(Q) = (1/3) log(R) है, तो क्या सत्य है?",
+  "options_hi": [
+   "P^2 = Q^3 R^2",
+   "Q^2 = P R",
+   "Q^2 = R^3 P",
+   "R = P^2 Q^2"
+  ],
+  "solution_hi": "Q=P^2 और R=P^3, इसलिए Q^2=P^4=P R।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2011,
+  "source": "GATE CSE 2011 Q58 (ExamGOAL PYQ PDF ordering, answer key at end) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2011/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Grammar",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "I contemplated _________ Singapore for my vacation but decided against it.",
+  "options": [
+   "to visit",
+   "having to visit",
+   "visiting",
+   "for a visit"
+  ],
+  "answer": 2,
+  "solution": "'Contemplate' takes a gerund: contemplated visiting.",
+  "question_hi": "I contemplated _________ Singapore for my vacation but decided against it. सही शब्द कौन-सा है?",
+  "options_hi": [
+   "to visit",
+   "having to visit",
+   "visiting",
+   "for a visit"
+  ],
+  "solution_hi": "'Contemplate' के बाद gerund आता है: contemplated visiting।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2011,
+  "source": "GATE CSE 2011 Q59 (ExamGOAL PYQ PDF ordering, answer key at end) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2011/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Vocabulary",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If you are trying to make a strong impression on your audience, you cannot do so by being understated, tentative or _________.",
+  "options": [
+   "hyperbolic",
+   "restrained",
+   "argumentative",
+   "indifferent"
+  ],
+  "answer": 1,
+  "solution": "Understated, tentative and restrained are all low-key qualities that fail to impress strongly.",
+  "question_hi": "मज़बूत प्रभाव डालने के लिए understated, tentative या _________ होना काम नहीं करेगा।",
+  "options_hi": [
+   "hyperbolic",
+   "restrained",
+   "argumentative",
+   "indifferent"
+  ],
+  "solution_hi": "Understated, tentative और restrained तीनों दबे हुए गुण हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2011,
+  "source": "GATE CSE 2011 Q65 (ExamGOAL PYQ PDF ordering, answer key at end) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2011/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Mixtures",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A container has 10 litres of pure spirit. One litre is replaced with water, and this is repeated twice more (three times in all). How much spirit remains?",
+  "options": [
+   "7.58 litres",
+   "7.84 litres",
+   "7 litres",
+   "7.29 litres"
+  ],
+  "answer": 3,
+  "solution": "Each step keeps 9/10 of the spirit: 10 x (0.9)^3 = 7.29 litres.",
+  "question_hi": "10 litre शुद्ध spirit में से 1 litre निकालकर पानी मिलाया जाता है, कुल तीन बार। कितनी spirit बचेगी?",
+  "options_hi": [
+   "7.58 litres",
+   "7.84 litres",
+   "7 litres",
+   "7.29 litres"
+  ],
+  "solution_hi": "हर चरण में 9/10 spirit बचती है: 10 x (0.9)^3 = 7.29 litre।"
+ }
+]

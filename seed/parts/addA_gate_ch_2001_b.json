@@ -1,0 +1,158 @@
+[
+ {
+  "exam": "GATE-CH",
+  "year": 2001,
+  "source": "GATE CH 2001 Q2-4 https://msubbu.in/gate-ch/td/ThermodynamicRelations.htm",
+  "subject": "Thermodynamics",
+  "topic": "Thermodynamic Relations",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "From dA = -S dT - P dV (A = Helmholtz free energy), the Maxwell relation obtained is",
+  "options": [
+   "(dS/dV)_T = -(dP/dT)_V",
+   "(dT/dV)_S = -(dP/dS)_V",
+   "(dS/dP)_T = -(dV/dT)_P",
+   "(dS/dV)_T = (dP/dT)_V"
+  ],
+  "answer": 3,
+  "solution": "A is function of T and V; mixed derivatives: -(dS/dV)_T = -(dP/dT)_V, so (dS/dV)_T = (dP/dT)_V.",
+  "question_hi": "dA = -S dT - P dV (A = हेल्महोल्ट्ज़ मुक्त ऊर्जा) से प्राप्त मैक्सवेल संबंध है",
+  "options_hi": [
+   "(dS/dV)_T = -(dP/dT)_V",
+   "(dT/dV)_S = -(dP/dS)_V",
+   "(dS/dP)_T = -(dV/dT)_P",
+   "(dS/dV)_T = (dP/dT)_V"
+  ],
+  "solution_hi": "A, T और V का फलन है; मिश्रित अवकलजों से (dS/dV)_T = (dP/dT)_V।"
+ },
+ {
+  "exam": "GATE-CH",
+  "year": 2001,
+  "source": "GATE CH 2001 Q2-11 https://msubbu.in/gate-ch/ht/Conduction.htm",
+  "subject": "Heat Transfer",
+  "topic": "Conduction",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An insulating wall of thermal conductivity 0.04 W/mK and thickness 0.16 m has heat flux 10 W/m2. If inside surface temperature is -5 degC, outside surface temperature is",
+  "options": [
+   "-45 degC",
+   "5 degC",
+   "35 degC",
+   "45 degC"
+  ],
+  "answer": 2,
+  "solution": "Delta T = q L/k = 10 x 0.16/0.04 = 40 K. Heat flows from outside to inside, so outside = -5 + 40 = 35 degC.",
+  "question_hi": "0.04 W/mK तापीय चालकता और 0.16 m मोटाई वाली ऊष्मारोधी दीवार में ऊष्मा फ्लक्स 10 W/m2 है। यदि आंतरिक सतह ताप -5 degC है, तो बाहरी सतह ताप है",
+  "options_hi": [
+   "-45 degC",
+   "5 degC",
+   "35 degC",
+   "45 degC"
+  ],
+  "solution_hi": "Delta T = q L/k = 40 K। ऊष्मा बाहर से अंदर जाती है, अतः बाहरी ताप = -5 + 40 = 35 degC।"
+ },
+ {
+  "exam": "GATE-CH",
+  "year": 2001,
+  "source": "GATE CH 2001 Q2-17 https://msubbu.in/gate-ch/cre/ReactionKinetics.htm",
+  "subject": "Chemical Reaction Engineering",
+  "topic": "Reaction Kinetics",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "First-order gas phase reaction A -> 2B is carried out in a batch reactor at constant pressure starting with pure A. If X_A is conversion and k1 rate constant, dX_A/dt equals",
+  "options": [
+   "k1 (1-X_A)",
+   "k1 (1-X_A)^2",
+   "k1 (1+X_A)/(1-X_A)",
+   "k1 (1-X_A)/(1+X_A)"
+  ],
+  "answer": 3,
+  "solution": "C_A = C_A0 (1-X_A)/(1+X_A) for epsilon_A = 1; batch balance gives dX_A/dt = k1 C_A/C_A0 = k1(1-X_A)/(1+X_A).",
+  "question_hi": "प्रथम-कोटि गैस प्रावस्था अभिक्रिया A -> 2B स्थिर दाब बैच रिएक्टर में शुद्ध A से शुरू होती है। यदि X_A रूपांतरण और k1 दर स्थिरांक है, तो dX_A/dt बराबर है",
+  "options_hi": [
+   "k1 (1-X_A)",
+   "k1 (1-X_A)^2",
+   "k1 (1+X_A)/(1-X_A)",
+   "k1 (1-X_A)/(1+X_A)"
+  ],
+  "solution_hi": "epsilon_A = 1 के लिए C_A = C_A0 (1-X_A)/(1+X_A); बैच संतुलन से dX_A/dt = k1(1-X_A)/(1+X_A)।"
+ },
+ {
+  "exam": "GATE-CH",
+  "year": 2001,
+  "source": "GATE CH 2001 Q1-18 https://msubbu.in/gate-ch/ctrl/OpenLoopResponse.htm",
+  "subject": "Instrumentation Engineering",
+  "topic": "Open-Loop Response",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A process is initially at steady state with output y = 1 for input u = 1. Input is suddenly changed to 2 at t = 0 and output response is y(t) = 1 + 2t. Transfer function of the process (deviation variables) is",
+  "options": [
+   "2/s",
+   "1 + 2/s^2",
+   "1 + 2/s",
+   "(1/s)(1 + 2/s)"
+  ],
+  "answer": 0,
+  "solution": "Deviation input is unit step, deviation output is 2t, Laplace 2/s^2. G(s) = (2/s^2)/(1/s) = 2/s.",
+  "question_hi": "प्रक्रिया प्रारंभ में निवेश u = 1 पर निर्गम y = 1 के साथ स्थायी अवस्था में है। t = 0 पर निवेश अचानक 2 कर दिया जाता है और निर्गम अनुक्रिया y(t) = 1 + 2t है। प्रक्रिया का अंतरण फलन (विचलन चर) है",
+  "options_hi": [
+   "2/s",
+   "1 + 2/s^2",
+   "1 + 2/s",
+   "(1/s)(1 + 2/s)"
+  ],
+  "solution_hi": "विचलन निवेश इकाई सोपान, विचलन निर्गम 2t (लाप्लास 2/s^2)। G(s) = 2/s।"
+ },
+ {
+  "exam": "GATE-CH",
+  "year": 2001,
+  "source": "GATE CH 2001 Q2-20 https://msubbu.in/gate-ch/ctrl/OpenLoopResponse.htm",
+  "subject": "Instrumentation Engineering",
+  "topic": "Open-Loop Response",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A second-order system is obtained by connecting two first-order systems 1/(tau1 s+1) and 1/(tau2 s+1) in series, with tau1 not equal to tau2. Damping ratio of resultant system will be",
+  "options": [
+   "greater than 1",
+   "equal to 1",
+   "less than 1",
+   "equal to tau2/tau1"
+  ],
+  "answer": 0,
+  "solution": "zeta = (tau1+tau2)/(2 sqrt(tau1 tau2)) > 1 by AM-GM inequality when tau1 != tau2: overdamped.",
+  "question_hi": "दो प्रथम-कोटि तंत्रों 1/(tau1 s+1) और 1/(tau2 s+1) को श्रेणी में जोड़कर द्वितीय-कोटि तंत्र बनता है, tau1, tau2 के बराबर नहीं है। परिणामी तंत्र का अवमंदन अनुपात होगा",
+  "options_hi": [
+   "1 से अधिक",
+   "1 के बराबर",
+   "1 से कम",
+   "tau2/tau1 के बराबर"
+  ],
+  "solution_hi": "zeta = (tau1+tau2)/(2 sqrt(tau1 tau2)) > 1 जब tau1 != tau2: अति-अवमंदित।"
+ },
+ {
+  "exam": "GATE-CH",
+  "year": 2001,
+  "source": "GATE CH 2001 Q1-25 https://msubbu.in/gate-ch/chtech/Petroleum.htm",
+  "subject": "Chemical Technology",
+  "topic": "Petroleum Technology",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In fluid catalytic cracking (FCC), the cracking reaction and catalyst regeneration are respectively",
+  "options": [
+   "exothermic and endothermic",
+   "both exothermic",
+   "both endothermic",
+   "endothermic and exothermic"
+  ],
+  "answer": 3,
+  "solution": "Cracking is endothermic; burning coke off catalyst in regenerator is exothermic and supplies heat.",
+  "question_hi": "तरल उत्प्रेरकी भंजन (FCC) में भंजन अभिक्रिया और उत्प्रेरक पुनर्जनन क्रमशः हैं",
+  "options_hi": [
+   "ऊष्माक्षेपी और ऊष्माशोषी",
+   "दोनों ऊष्माक्षेपी",
+   "दोनों ऊष्माशोषी",
+   "ऊष्माशोषी और ऊष्माक्षेपी"
+  ],
+  "solution_hi": "भंजन ऊष्माशोषी है; पुनर्जनित्र में उत्प्रेरक से कोक जलाना ऊष्माक्षेपी है और ऊष्मा देता है।"
+ }
+]

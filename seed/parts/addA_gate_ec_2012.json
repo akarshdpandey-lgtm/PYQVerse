@@ -1,0 +1,756 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2012,
+  "source": "GATE EC 2012 Code A EC Q2 - https://docs.aglasem.com/view/335dc644-d555-11ec-915f-0a5e36bc6706",
+  "subject": "Communications",
+  "topic": "Random signals",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "PSD of real process X(t) for omega>0 has triangular component from 9x10^3 to 11x10^3 rad/s with peak 6, plus impulse 400 delta(omega-10^4), symmetric for omega<0. E[X^2(t)] and |E[X(t)]| are",
+  "options": [
+   "6000/pi, 0",
+   "6400/pi, 0",
+   "6400/pi, 20/(pi sqrt(2))",
+   "6000/pi, 20/(pi sqrt(2))"
+  ],
+  "answer": 1,
+  "solution": "Area both sides: triangles 2*(1/2*2000*6)=12000, impulses 800; divide 2pi gives 6400/pi. No DC impulse, mean 0.",
+  "question_hi": "वास्तविक process X(t) की PSD में omega>0 पर 9x10^3 से 11x10^3 तक शिखर 6 का त्रिभुज और 400 delta(omega-10^4) है, सममित। E[X^2] और |E[X]| क्या हैं?",
+  "options_hi": [
+   "6000/pi, 0",
+   "6400/pi, 0",
+   "6400/pi, 20/(pi sqrt(2))",
+   "6000/pi, 20/(pi sqrt(2))"
+  ],
+  "solution_hi": "दोनों ओर क्षेत्रफल 12800 है; 2pi से भाग देने पर 6400/pi, माध्य शून्य है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2012,
+  "source": "GATE EC 2012 Code A EC Q9 - https://docs.aglasem.com/view/335dc644-d555-11ec-915f-0a5e36bc6706",
+  "subject": "Electric Circuits",
+  "topic": "Capacitor transients",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Ideal capacitor C1 charged to 12 V is connected by ideal switch at t=0 to initially uncharged ideal capacitor C2 in a loop with no resistance. Current i(t) is",
+  "options": [
+   "zero",
+   "a step function",
+   "an exponentially decaying function",
+   "an impulse function"
+  ],
+  "answer": 3,
+  "solution": "Charge redistribution in zero-resistance loop requires impulse current.",
+  "question_hi": "12 V आवेशित C1 को t=0 पर अनावेशित C2 से बिना प्रतिरोध जोड़ा जाता है। धारा i(t) क्या है?",
+  "options_hi": [
+   "zero",
+   "a step function",
+   "an exponentially decaying function",
+   "an impulse function"
+  ],
+  "solution_hi": "शून्य-प्रतिरोध loop में आवेश पुनर्वितरण के लिए impulse धारा चाहिए।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2012,
+  "source": "GATE EC 2012 Code A EC Q11 - https://docs.aglasem.com/view/335dc644-d555-11ec-915f-0a5e36bc6706",
+  "subject": "Signals and Systems",
+  "topic": "Laplace transform",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Given unilateral Laplace transform F(s)=1/(s^2+s+1) for f(t), Laplace transform of t f(t) is",
+  "options": [
+   "-s/(s^2+s+1)^2",
+   "-(2s+1)/(s^2+s+1)^2",
+   "s/(s^2+s+1)^2",
+   "(2s+1)/(s^2+s+1)^2"
+  ],
+  "answer": 3,
+  "solution": "L{t f(t)}=-dF/ds=(2s+1)/(s^2+s+1)^2.",
+  "question_hi": "f(t) का Laplace transform 1/(s^2+s+1) है। t f(t) का transform क्या है?",
+  "options_hi": [
+   "-s/(s^2+s+1)^2",
+   "-(2s+1)/(s^2+s+1)^2",
+   "s/(s^2+s+1)^2",
+   "(2s+1)/(s^2+s+1)^2"
+  ],
+  "solution_hi": "L{t f(t)}=-dF/ds=(2s+1)/(s^2+s+1)^2 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2012,
+  "source": "GATE EC 2012 Code A EC Q12 - https://docs.aglasem.com/view/335dc644-d555-11ec-915f-0a5e36bc6706",
+  "subject": "Engineering Mathematics",
+  "topic": "Differential equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "With x(1)=0.5, solution of t dx/dt+x=t is",
+  "options": [
+   "x=t-1/2",
+   "x=t^2-1/2",
+   "x=t^2/2",
+   "x=t/2"
+  ],
+  "answer": 3,
+  "solution": "d(tx)/dt=t gives tx=t^2/2+C; x(1)=0.5 gives C=0.",
+  "question_hi": "x(1)=0.5 के साथ t dx/dt+x=t का हल क्या है?",
+  "options_hi": [
+   "x=t-1/2",
+   "x=t^2-1/2",
+   "x=t^2/2",
+   "x=t/2"
+  ],
+  "solution_hi": "d(tx)/dt=t से tx=t^2/2+C; प्रारंभिक शर्त से C=0 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2012,
+  "source": "GATE EC 2012 Code A EC Q13 - https://docs.aglasem.com/view/335dc644-d555-11ec-915f-0a5e36bc6706",
+  "subject": "Analog Circuits",
+  "topic": "Diode clamper",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Ideal source cos(omega t) V feeds series capacitor C1 to node X. D1 anode is X, cathode ground. A second ideal diode-capacitor peak-detector branch from X does not discharge C1. Voltage v(t) across D1, anode minus cathode, is",
+  "options": [
+   "cos(omega t)-1",
+   "sin(omega t)",
+   "1-cos(omega t)",
+   "1-sin(omega t)"
+  ],
+  "answer": 0,
+  "solution": "D1 clamps X at maximum 0, C1 charges to 1 V, so X=cos(omega t)-1.",
+  "question_hi": "आदर्श स्रोत cos(omega t) श्रेणी C1 से node X को देता है। D1 anode X, cathode ground है। D1 पर voltage क्या है?",
+  "options_hi": [
+   "cos(omega t)-1",
+   "sin(omega t)",
+   "1-cos(omega t)",
+   "1-sin(omega t)"
+  ],
+  "solution_hi": "D1 X को अधिकतम 0 पर clamp करता है, C1 1 V आवेशित होता है, X=cos(omega t)-1 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2012,
+  "source": "GATE EC 2012 Code A EC Q17 - https://docs.aglasem.com/view/335dc644-d555-11ec-915f-0a5e36bc6706",
+  "subject": "Electromagnetics",
+  "topic": "Antennas",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Antenna radiation pattern F(theta)=cos^4 theta for 0<=theta<=pi/2, zero elsewhere. Directivity is",
+  "options": [
+   "10 dB",
+   "12 dB",
+   "11.5 dB",
+   "18 dB"
+  ],
+  "answer": 0,
+  "solution": "Beam solid angle=2pi integral cos^4 theta sin theta d theta=2pi/5; D=4pi/(2pi/5)=10=10 dB.",
+  "question_hi": "Antenna pattern F(theta)=cos^4 theta, 0<=theta<=pi/2, अन्यत्र शून्य है। directivity क्या है?",
+  "options_hi": [
+   "10 dB",
+   "12 dB",
+   "11.5 dB",
+   "18 dB"
+  ],
+  "solution_hi": "Beam solid angle 2pi/5 है; D=10 अर्थात 10 dB है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2012,
+  "source": "GATE EC 2012 Code A EC Q18 - https://docs.aglasem.com/view/335dc644-d555-11ec-915f-0a5e36bc6706",
+  "subject": "Signals and Systems",
+  "topic": "Z-transform ROC",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "x[n]=(1/3)^|n|-(1/2)^n u[n]. ROC of its Z-transform is",
+  "options": [
+   "1/3<|z|<3",
+   "1/3<|z|<1/2",
+   "1/2<|z|<3",
+   "1/3<|z|"
+  ],
+  "answer": 2,
+  "solution": "First ROC 1/3<|z|<3, second |z|>1/2; intersection 1/2<|z|<3.",
+  "question_hi": "x[n]=(1/3)^|n|-(1/2)^n u[n] के Z-transform का ROC क्या है?",
+  "options_hi": [
+   "1/3<|z|<3",
+   "1/3<|z|<1/2",
+   "1/2<|z|<3",
+   "1/3<|z|"
+  ],
+  "solution_hi": "पहला ROC 1/3<|z|<3, दूसरा |z|>1/2; प्रतिच्छेदन 1/2<|z|<3 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2012,
+  "source": "GATE EC 2012 Code A EC Q23 - https://docs.aglasem.com/view/335dc644-d555-11ec-915f-0a5e36bc6706",
+  "subject": "Engineering Mathematics",
+  "topic": "Contour integral",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "f(z)=1/(z+1)-2/(z+3). C is counterclockwise |z+1|=1. (1/(2 pi j)) contour integral f(z)dz is",
+  "options": [
+   "-2",
+   "-1",
+   "1",
+   "2"
+  ],
+  "answer": 2,
+  "solution": "Only pole z=-1 inside, residue 1.",
+  "question_hi": "f(z)=1/(z+1)-2/(z+3), C वामावर्त |z+1|=1 है। (1/(2 pi j)) समाकल क्या है?",
+  "options_hi": [
+   "-2",
+   "-1",
+   "1",
+   "2"
+  ],
+  "solution_hi": "अंदर केवल pole z=-1 है, residue 1 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2012,
+  "source": "GATE EC 2012 Code A EC Q25 - https://docs.aglasem.com/view/335dc644-d555-11ec-915f-0a5e36bc6706",
+  "subject": "Engineering Mathematics",
+  "topic": "Complex numbers",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If x=sqrt(-1), value of x^x is",
+  "options": [
+   "e^(-pi/2)",
+   "e^(pi/2)",
+   "x",
+   "1"
+  ],
+  "answer": 0,
+  "solution": "i^i=e^(i Log i)=e^(i*j pi/2)=e^(-pi/2).",
+  "question_hi": "x=sqrt(-1) हो तो x^x का मान क्या है?",
+  "options_hi": [
+   "e^(-pi/2)",
+   "e^(pi/2)",
+   "x",
+   "1"
+  ],
+  "solution_hi": "i^i=e^(-pi/2) होता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2012,
+  "source": "GATE EC 2012 Code A EC Q30 - https://docs.aglasem.com/view/335dc644-d555-11ec-915f-0a5e36bc6706",
+  "subject": "Control Systems",
+  "topic": "Oscillation",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Unity negative feedback system has forward path K(s+1)/(s^3+a s^2+2s+1). It oscillates at 2 rad/s when",
+  "options": [
+   "K=2 and a=0.75",
+   "K=3 and a=0.75",
+   "K=4 and a=0.5",
+   "K=2 and a=0.5"
+  ],
+  "answer": 0,
+  "solution": "Characteristic at s=j2: real and imaginary parts give a=0.75, K=2.",
+  "question_hi": "Unity negative feedback में forward path K(s+1)/(s^3+a s^2+2s+1) है। 2 rad/s पर oscillation कब होगा?",
+  "options_hi": [
+   "K=2 and a=0.75",
+   "K=3 and a=0.75",
+   "K=4 and a=0.5",
+   "K=2 and a=0.5"
+  ],
+  "solution_hi": "s=j2 पर characteristic समीकरण से a=0.75, K=2 मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2012,
+  "source": "GATE EC 2012 Code A EC Q34 - https://docs.aglasem.com/view/335dc644-d555-11ec-915f-0a5e36bc6706",
+  "subject": "Engineering Mathematics",
+  "topic": "Differential equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "y''+2y'+y=delta(t), y(0-)=-2, y'(0-)=0. Value y'(0+) is",
+  "options": [
+   "-2",
+   "-1",
+   "0",
+   "1"
+  ],
+  "answer": 3,
+  "solution": "Integrating across impulse, y' jumps by 1 from 0 to 1.",
+  "question_hi": "y''+2y'+y=delta(t), y(0-)=-2, y'(0-)=0 है। y'(0+) क्या है?",
+  "options_hi": [
+   "-2",
+   "-1",
+   "0",
+   "1"
+  ],
+  "solution_hi": "Impulse के पार समाकलन से y' में 1 की वृद्धि होती है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2012,
+  "source": "GATE EC 2012 Code A EC Q39 - https://docs.aglasem.com/view/335dc644-d555-11ec-915f-0a5e36bc6706",
+  "subject": "Communications",
+  "topic": "Angle modulation",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "m(t) is square wave amplitude 2, period 4 s, applied to phase modulator kp and frequency modulator kf (Hz per unit) with same carrier. Ratio kp/kf in rad/Hz for same maximum phase deviation is",
+  "options": [
+   "8 pi",
+   "4 pi",
+   "2 pi",
+   "pi"
+  ],
+  "answer": 1,
+  "solution": "PM max phase=2kp. FM integral max=4, phase=2pi kf*4=8pi kf. Equality gives kp/kf=4pi.",
+  "question_hi": "m(t) आयाम 2, अवधि 4 s की square wave है। PM kp और FM kf के लिए समान अधिकतम phase deviation पर kp/kf क्या है?",
+  "options_hi": [
+   "8 pi",
+   "4 pi",
+   "2 pi",
+   "pi"
+  ],
+  "solution_hi": "PM अधिकतम phase 2kp, FM 8pi kf है; अनुपात 4pi है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2012,
+  "source": "GATE EC 2012 Code A EC Q46 - https://docs.aglasem.com/view/335dc644-d555-11ec-915f-0a5e36bc6706",
+  "subject": "Engineering Mathematics",
+  "topic": "Maxima and minima",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "On interval [1,6], maximum value of f(x)=x^3-9x^2+24x+5 is",
+  "options": [
+   "21",
+   "25",
+   "41",
+   "46"
+  ],
+  "answer": 2,
+  "solution": "Critical points 2 and4; f(2)=25, f(6)=41, maximum 41.",
+  "question_hi": "[1,6] पर f(x)=x^3-9x^2+24x+5 का अधिकतम क्या है?",
+  "options_hi": [
+   "21",
+   "25",
+   "41",
+   "46"
+  ],
+  "solution_hi": "क्रांतिक बिंदु 2,4 हैं; f(6)=41 अधिकतम है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2012,
+  "source": "GATE EC 2012 Code A EC Q47 - https://docs.aglasem.com/view/335dc644-d555-11ec-915f-0a5e36bc6706",
+  "subject": "Engineering Mathematics",
+  "topic": "Matrix algebra",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A=[[-5,-3],[2,0]], I identity. A^3 equals",
+  "options": [
+   "15A+12I",
+   "19A+30I",
+   "17A+15I",
+   "17A+21I"
+  ],
+  "answer": 1,
+  "solution": "Characteristic A^2+5A+6I=0; multiply by A and substitute gives 19A+30I.",
+  "question_hi": "A=[[-5,-3],[2,0]] है। A^3 क्या है?",
+  "options_hi": [
+   "15A+12I",
+   "19A+30I",
+   "17A+15I",
+   "17A+21I"
+  ],
+  "solution_hi": "Characteristic समीकरण A^2+5A+6I=0 से A^3=19A+30I मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2012,
+  "source": "GATE EC 2012 Code A EC Q48 - https://docs.aglasem.com/view/335dc644-d555-11ec-915f-0a5e36bc6706",
+  "subject": "Electric Circuits",
+  "topic": "Two-port networks",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Linear nonreciprocal two-port: 10 V at port A; 1 ohm at port B draws 3 A; 2.5 ohm draws 2 A. Current drawn by 7 ohm at port B is",
+  "options": [
+   "3/7 A",
+   "5/7 A",
+   "1 A",
+   "9/7 A"
+  ],
+  "answer": 2,
+  "solution": "Thevenin at B: Vth=10 V, Rth=7/3 ohm; current=10/(7+7/3)=1 A.",
+  "question_hi": "Linear two-port में port A पर 10 V; port B पर 1 ohm 3 A और 2.5 ohm 2 A लेता है। 7 ohm कितनी धारा लेगा?",
+  "options_hi": [
+   "3/7 A",
+   "5/7 A",
+   "1 A",
+   "9/7 A"
+  ],
+  "solution_hi": "Port B Thevenin Vth=10 V, Rth=7/3 ohm; धारा 1 A है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2012,
+  "source": "GATE EC 2012 Code A EC Q49 - https://docs.aglasem.com/view/335dc644-d555-11ec-915f-0a5e36bc6706",
+  "subject": "Electric Circuits",
+  "topic": "Two-port networks",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Same two-port: 10 V at A gives B currents 3 A into 1 ohm and 2 A into 2.5 ohm. With 6 V at A, 1 ohm at B draws 7/3 A. With 8 V at A, open-circuit voltage at B is",
+  "options": [
+   "6 V",
+   "7 V",
+   "8 V",
+   "9 V"
+  ],
+  "answer": 2,
+  "solution": "Linearity and Thevenin relations give open-circuit B voltage equal to A voltage here, 8 V.",
+  "question_hi": "उसी two-port में 6 V at A पर 1 ohm 7/3 A लेता है। 8 V at A पर port B open-circuit voltage क्या है?",
+  "options_hi": [
+   "6 V",
+   "7 V",
+   "8 V",
+   "9 V"
+  ],
+  "solution_hi": "रैखिकता से open-circuit B voltage 8 V है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2012,
+  "source": "GATE EC 2012 Code A EC Q50 - https://docs.aglasem.com/view/335dc644-d555-11ec-915f-0a5e36bc6706",
+  "subject": "Electronic Devices",
+  "topic": "MOS capacitance",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Silicon nMOS width 1 micrometre, source-body junction area approximately 1x0.2 micrometre^2, depletion width 10 nm, epsilon_Si=11.7, epsilon0=8.9e-12 F/m. Source-body junction capacitance approx",
+  "options": [
+   "2 fF",
+   "7 fF",
+   "2 pF",
+   "7 pF"
+  ],
+  "answer": 0,
+  "solution": "C=epsilon_Si epsilon0 A/W=11.7*8.9e-12*0.2e-12/10e-9 approx2 fF.",
+  "question_hi": "nMOS width 1 micrometre, source-body junction area 1x0.2 micrometre^2, depletion width 10 nm है। junction capacitance लगभग क्या है?",
+  "options_hi": [
+   "2 fF",
+   "7 fF",
+   "2 pF",
+   "7 pF"
+  ],
+  "solution_hi": "C=epsilon A/W से लगभग 2 fF मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2012,
+  "source": "GATE EC 2012 Code A EC Q51 - https://docs.aglasem.com/view/335dc644-d555-11ec-915f-0a5e36bc6706",
+  "subject": "Electronic Devices",
+  "topic": "MOS capacitance",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "nMOS width 1 micrometre, gate-source overlap length 20 nm, oxide thickness 1 nm, epsilon_ox=3.9, epsilon0=8.9e-12 F/m. Gate-source overlap capacitance approx",
+  "options": [
+   "0.7 fF",
+   "0.7 pF",
+   "0.35 fF",
+   "0.24 pF"
+  ],
+  "answer": 0,
+  "solution": "C=3.9*8.9e-12*(1e-6*20e-9)/1e-9=0.7 fF.",
+  "question_hi": "nMOS width 1 micrometre, overlap length 20 nm, oxide thickness 1 nm है। gate-source overlap capacitance क्या है?",
+  "options_hi": [
+   "0.7 fF",
+   "0.7 pF",
+   "0.35 fF",
+   "0.24 pF"
+  ],
+  "solution_hi": "C=epsilon_ox epsilon0 A/tox से 0.7 fF मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2012,
+  "source": "GATE EC 2012 Code A EC Q54 - https://docs.aglasem.com/view/335dc644-d555-11ec-915f-0a5e36bc6706",
+  "subject": "Control Systems",
+  "topic": "Compensators",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Compensator Gc(s)=(s+a)/(s+b) is a lead compensator if",
+  "options": [
+   "a=1, b=2",
+   "a=3, b=2",
+   "a=-3, b=-1",
+   "a=3, b=1"
+  ],
+  "answer": 0,
+  "solution": "Lead requires zero closer to origin than pole: 0<a<b.",
+  "question_hi": "Gc(s)=(s+a)/(s+b) lead compensator कब है?",
+  "options_hi": [
+   "a=1, b=2",
+   "a=3, b=2",
+   "a=-3, b=-1",
+   "a=3, b=1"
+  ],
+  "solution_hi": "Lead के लिए zero pole से origin के निकट होता है: 0<a<b।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2012,
+  "source": "GATE EC 2012 Code A EC Q55 - https://docs.aglasem.com/view/335dc644-d555-11ec-915f-0a5e36bc6706",
+  "subject": "Control Systems",
+  "topic": "Compensators",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Lead compensator Gc(s)=(s+1)/(s+2) has maximum phase at frequency",
+  "options": [
+   "sqrt(2) rad/s",
+   "sqrt(3) rad/s",
+   "sqrt(6) rad/s",
+   "1/sqrt(3) rad/s"
+  ],
+  "answer": 0,
+  "solution": "omega_m=sqrt(a b)=sqrt2 rad/s.",
+  "question_hi": "Lead compensator (s+1)/(s+2) का अधिकतम phase किस आवृत्ति पर है?",
+  "options_hi": [
+   "sqrt(2) rad/s",
+   "sqrt(3) rad/s",
+   "sqrt(6) rad/s",
+   "1/sqrt(3) rad/s"
+  ],
+  "solution_hi": "omega_m=sqrt(ab)=sqrt2 rad/s है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2012,
+  "source": "GATE EC 2012 Code A GA Q56 - https://docs.aglasem.com/view/335dc644-d555-11ec-915f-0a5e36bc6706",
+  "subject": "General Aptitude",
+  "topic": "Exponents",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If (1.001)^1259=3.52 and (1.001)^2062=7.85, then (1.001)^3321 equals",
+  "options": [
+   "2.23",
+   "4.33",
+   "11.37",
+   "27.64"
+  ],
+  "answer": 3,
+  "solution": "Exponents add: 1259+2062=3321, product 3.52*7.85=27.64.",
+  "question_hi": "(1.001)^1259=3.52 और (1.001)^2062=7.85 हो तो (1.001)^3321 क्या है?",
+  "options_hi": [
+   "2.23",
+   "4.33",
+   "11.37",
+   "27.64"
+  ],
+  "solution_hi": "घातांक जुड़ते हैं; गुणनफल 27.64 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2012,
+  "source": "GATE EC 2012 Code A GA Q58 - https://docs.aglasem.com/view/335dc644-d555-11ec-915f-0a5e36bc6706",
+  "subject": "General Aptitude",
+  "topic": "Vocabulary",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Given the seriousness of the situation, his ______ was impressive.",
+  "options": [
+   "beggary",
+   "nomenclature",
+   "jealousy",
+   "nonchalance"
+  ],
+  "answer": 3,
+  "solution": "Nonchalance means calm unconcern, impressive in a serious situation.",
+  "question_hi": "गंभीर स्थिति में उसका ______ प्रभावशाली था। सही शब्द चुनिए।",
+  "options_hi": [
+   "beggary",
+   "nomenclature",
+   "jealousy",
+   "nonchalance"
+  ],
+  "solution_hi": "Nonchalance का अर्थ शांत बेपरवाही है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2012,
+  "source": "GATE EC 2012 Code A GA Q59 - https://docs.aglasem.com/view/335dc644-d555-11ec-915f-0a5e36bc6706",
+  "subject": "General Aptitude",
+  "topic": "Vocabulary",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Closest meaning of 'latitude' is",
+  "options": [
+   "eligibility",
+   "freedom",
+   "coercion",
+   "meticulousness"
+  ],
+  "answer": 1,
+  "solution": "Latitude can mean freedom of action.",
+  "question_hi": "'Latitude' का निकटतम अर्थ क्या है?",
+  "options_hi": [
+   "eligibility",
+   "freedom",
+   "coercion",
+   "meticulousness"
+  ],
+  "solution_hi": "Latitude का अर्थ कार्य की स्वतंत्रता भी है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2012,
+  "source": "GATE EC 2012 Code A GA Q60 - https://docs.aglasem.com/view/335dc644-d555-11ec-915f-0a5e36bc6706",
+  "subject": "General Aptitude",
+  "topic": "Grammar",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Sentence parts: (A) I requested that he (B) should be given (C) the driving licence (D) as soon as possible. Which part has an error?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": 1,
+  "solution": "After requested that, subjunctive 'be given' is required, not 'should be given'.",
+  "question_hi": "वाक्य भाग: (A) I requested that he (B) should be given (C) the driving licence (D) as soon as possible. त्रुटि किस भाग में है?",
+  "options_hi": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "solution_hi": "Requested that के बाद subjunctive 'be given' चाहिए।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2012,
+  "source": "GATE EC 2012 Code A GA Q61 - https://docs.aglasem.com/view/335dc644-d555-11ec-915f-0a5e36bc6706",
+  "subject": "General Aptitude",
+  "topic": "Reading comprehension",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "One legacy of Roman legions was discipline. Military law prevailed and discipline was brutal; on battlefield it kept units obedient, intact and fighting even when odds were against them. Best summary is",
+  "options": [
+   "thorough regimentation was main reason for efficiency even in adverse circumstances",
+   "legions were treated inhumanly as if men were animals",
+   "discipline was armies inheritance from seniors",
+   "harsh discipline led to odds and conditions being against them"
+  ],
+  "answer": 0,
+  "solution": "Passage attributes success to discipline and training.",
+  "question_hi": "Roman legions अनुशासित और नियमित प्रशिक्षित थे; अनुशासन से वे बड़े असंगठित बलों को हराते थे। मुख्य निष्कर्ष क्या है?",
+  "options_hi": [
+   "thorough regimentation was main reason for efficiency even in adverse circumstances",
+   "legions were treated inhumanly as if men were animals",
+   "discipline was armies inheritance from seniors",
+   "harsh discipline led to odds and conditions being against them"
+  ],
+  "solution_hi": "गद्यांश सफलता का कारण अनुशासन और प्रशिक्षण बताता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2012,
+  "source": "GATE EC 2012 Code A GA Q62 - https://docs.aglasem.com/view/335dc644-d555-11ec-915f-0a5e36bc6706",
+  "subject": "General Aptitude",
+  "topic": "Arithmetic",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Raju has 14 notes of Rs20 and Rs10 denominations, total Rs230. Number of Rs10 notes is",
+  "options": [
+   "5",
+   "6",
+   "9",
+   "10"
+  ],
+  "answer": 0,
+  "solution": "Let x Rs10 notes:10x+20(14-x)=230 gives x=5.",
+  "question_hi": "Raju के पास Rs20 और Rs10 के कुल 14 नोट, कुल Rs230 हैं। Rs10 नोट कितने हैं?",
+  "options_hi": [
+   "5",
+   "6",
+   "9",
+   "10"
+  ],
+  "solution_hi": "10x+20(14-x)=230 से x=5 मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2012,
+  "source": "GATE EC 2012 Code A GA Q63 - https://docs.aglasem.com/view/335dc644-d555-11ec-915f-0a5e36bc6706",
+  "subject": "General Aptitude",
+  "topic": "Logic",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Eight rice bags, one heavier than others, balance scale available. Minimum weighings to identify heavier bag is",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "8"
+  ],
+  "answer": 0,
+  "solution": "Split 3-3-2; two weighings suffice.",
+  "question_hi": "आठ चावल थैलों में एक भारी है। तराजू से पहचानने के लिए न्यूनतम तौल कितनी हैं?",
+  "options_hi": [
+   "2",
+   "3",
+   "4",
+   "8"
+  ],
+  "solution_hi": "3-3-2 विभाजन से दो तौल पर्याप्त हैं।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2012,
+  "source": "GATE EC 2012 Code A GA Q64 - https://docs.aglasem.com/view/335dc644-d555-11ec-915f-0a5e36bc6706",
+  "subject": "General Aptitude",
+  "topic": "Data interpretation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Monthly budget: Food Rs4000, Clothing Rs1200, Rent Rs2000, Savings Rs1500, Other Rs1800. Percentage not spent on savings approx",
+  "options": [
+   "10%",
+   "14%",
+   "81%",
+   "86%"
+  ],
+  "answer": 3,
+  "solution": "Total=10500, non-savings=9000, percentage=85.7 approx86%.",
+  "question_hi": "मासिक बजट: भोजन 4000, कपड़े 1200, किराया 2000, बचत 1500, अन्य 1800 रुपये। बचत पर न खर्च प्रतिशत लगभग क्या है?",
+  "options_hi": [
+   "10%",
+   "14%",
+   "81%",
+   "86%"
+  ],
+  "solution_hi": "कुल 10500, बचत के अलावा 9000, प्रतिशत लगभग 86% है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2012,
+  "source": "GATE EC 2012 Code A GA Q65 - https://docs.aglasem.com/view/335dc644-d555-11ec-915f-0a5e36bc6706",
+  "subject": "General Aptitude",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A and B agree to meet between 1 PM and 2 PM, each waits at most 15 minutes. Probability they meet is",
+  "options": [
+   "1/4",
+   "1/16",
+   "7/16",
+   "9/16"
+  ],
+  "answer": 2,
+  "solution": "Geometric probability area where |x-y|<=15 in 60x60 square =7/16.",
+  "question_hi": "A और B 1 से 2 बजे के बीच मिलने का तय करते हैं, प्रत्येक अधिकतम 15 मिनट प्रतीक्षा करता है। मिलने की प्रायिकता क्या है?",
+  "options_hi": [
+   "1/4",
+   "1/16",
+   "7/16",
+   "9/16"
+  ],
+  "solution_hi": "Geometric probability से क्षेत्रफल अनुपात 7/16 है।"
+ }
+]

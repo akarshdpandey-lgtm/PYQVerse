@@ -1,0 +1,600 @@
+[
+ {
+  "exam": "GATE-IN",
+  "year": 1999,
+  "source": "GATE IN 1999 Q1.3 — https://www.onestopgate.com/sample-papers/gate-instrumentation-sample-pa-120 (answer self-solved; no official key in archive)",
+  "subject": "Control Systems",
+  "topic": "Time Response",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A first-order system with transfer function 1/(τs + 1), subjected to a step input, takes 10 seconds to reach 50% of the step height. The value of τ is",
+  "options": [
+   "6.9 s",
+   "10 s",
+   "14.4 s",
+   "20 s"
+  ],
+  "answer": 2,
+  "solution": "Step response 1 - e^(-t/τ) = 0.5 gives t = τ ln 2, so τ = 10/0.693 ≈ 14.4 s.",
+  "question_hi": "अंतरण फलन 1/(τs + 1) वाला प्रथम-कोटि तंत्र, चरण निवेश पर, चरण ऊँचाई के 50% तक पहुँचने में 10 सेकंड लेता है। τ का मान है",
+  "options_hi": [
+   "6.9 s",
+   "10 s",
+   "14.4 s",
+   "20 s"
+  ],
+  "solution_hi": "चरण अनुक्रिया 1 - e^(-t/τ) = 0.5 से t = τ ln 2, अतः τ = 10/0.693 ≈ 14.4 s।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 1999,
+  "source": "GATE IN 1999 Q1.5 — https://www.onestopgate.com/sample-papers/gate-instrumentation-sample-pa-120 (answer self-solved; no official key in archive)",
+  "subject": "Control Systems",
+  "topic": "Transfer Function",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A transfer function has two zeroes at infinity. Then the relation between the numerator degree (N) and the denominator degree (M) of the transfer function is",
+  "options": [
+   "N = M + 2",
+   "N = M - 2",
+   "N = M + 1",
+   "N = M - 1"
+  ],
+  "answer": 1,
+  "solution": "Zeros at infinity = M - N = 2, so N = M - 2.",
+  "question_hi": "एक अंतरण फलन के अनंत पर दो शून्य हैं। तब अंतरण फलन के अंश की घात (N) और हर की घात (M) के बीच संबंध है",
+  "options_hi": [
+   "N = M + 2",
+   "N = M - 2",
+   "N = M + 1",
+   "N = M - 1"
+  ],
+  "solution_hi": "अनंत पर शून्य = M - N = 2, अतः N = M - 2।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 1999,
+  "source": "GATE IN 1999 Q1.8 — https://www.onestopgate.com/sample-papers/gate-instrumentation-sample-pa-120 (answer self-solved; no official key in archive)",
+  "subject": "Control Systems",
+  "topic": "Stability Margins",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In control system design, gain and phase margins are usually provided to",
+  "options": [
+   "account for the uncertainties in the system",
+   "make the system respond fast",
+   "reduce the overshoot in step response",
+   "reduce the steady state offset"
+  ],
+  "answer": 0,
+  "solution": "Margins give robustness against modelling and parameter uncertainties.",
+  "question_hi": "नियंत्रण तंत्र अभिकल्प में लाभ और कला मार्जिन सामान्यतः इसलिए दिए जाते हैं",
+  "options_hi": [
+   "तंत्र में अनिश्चितताओं का ध्यान रखने के लिए",
+   "तंत्र को तेज़ अनुक्रिया देने के लिए",
+   "चरण अनुक्रिया में अतिक्रमण घटाने के लिए",
+   "स्थायी-अवस्था ऑफसेट घटाने के लिए"
+  ],
+  "solution_hi": "मार्जिन मॉडलिंग और प्राचल अनिश्चितताओं के विरुद्ध मजबूती देते हैं।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 1999,
+  "source": "GATE IN 1999 Q1.16 — https://www.onestopgate.com/sample-papers/gate-instrumentation-sample-pa-120 (answer self-solved; no official key in archive)",
+  "subject": "Measurements",
+  "topic": "Oscilloscope",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An oscilloscope input impedance consists of 1 MΩ in parallel with 100 pF. A compensated 20:1 attenuator is obtained by connecting a parallel combination of",
+  "options": [
+   "19 MΩ and 5.26 pF",
+   "20 MΩ and 5 pF",
+   "19 MΩ and 1900 pF",
+   "20 MΩ and 2000 pF"
+  ],
+  "answer": 0,
+  "solution": "Series resistance = 19 MΩ for 20:1 division; compensation needs R1C1 = R2C2, so C1 = 100/19 ≈ 5.26 pF.",
+  "question_hi": "एक दोलनदर्शी की निवेश प्रतिबाधा 100 pF के समांतर 1 MΩ है। प्रतिपूरित 20:1 क्षीणक किस समांतर संयोजन को जोड़कर प्राप्त होता है",
+  "options_hi": [
+   "19 MΩ and 5.26 pF",
+   "20 MΩ and 5 pF",
+   "19 MΩ and 1900 pF",
+   "20 MΩ and 2000 pF"
+  ],
+  "solution_hi": "20:1 विभाजन के लिए श्रेणी प्रतिरोध 19 MΩ है; प्रतिपूरण हेतु R1C1 = R2C2, अतः C1 = 100/19 ≈ 5.26 pF।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 1999,
+  "source": "GATE IN 1999 Q1.18 — https://www.onestopgate.com/sample-papers/gate-instrumentation-sample-pa-120 (answer self-solved; no official key in archive)",
+  "subject": "Instrumentation Engineering",
+  "topic": "Communication Systems",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A phase locked loop can be employed for demodulation of",
+  "options": [
+   "pulse amplitude modulated signals",
+   "pulse code modulated signals",
+   "frequency modulated signals",
+   "single side band amplitude modulated signals"
+  ],
+  "answer": 2,
+  "solution": "A PLL tracks instantaneous frequency, so it demodulates FM.",
+  "question_hi": "कला-बंधित लूप का उपयोग किसके विमॉडुलन के लिए किया जा सकता है",
+  "options_hi": [
+   "स्पंद आयाम मॉडुलित संकेत",
+   "स्पंद कोड मॉडुलित संकेत",
+   "आवृत्ति मॉडुलित संकेत",
+   "एकल पार्श्व-बैंड आयाम मॉडुलित संकेत"
+  ],
+  "solution_hi": "PLL तात्क्षणिक आवृत्ति का अनुसरण करता है, अतः यह FM का विमॉडुलन करता है।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 1999,
+  "source": "GATE IN 1999 Q1.19 — https://www.onestopgate.com/sample-papers/gate-instrumentation-sample-pa-120 (answer self-solved; no official key in archive)",
+  "subject": "Digital Circuits",
+  "topic": "Number Systems",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A number in 4-bit two's complement representation is X3 X2 X1 X0. This number when stored using 8 bits will be",
+  "options": [
+   "0000 X3 X2 X1 X0",
+   "1111 X3 X2 X1 X0",
+   "X3 X3 X3 X3 X3 X2 X1 X0",
+   "X0 X0 X0 X0 X3 X2 X1 X0"
+  ],
+  "answer": 2,
+  "solution": "Sign extension replicates the sign bit X3 into all higher positions.",
+  "question_hi": "4-बिट द्वि-पूरक निरूपण में एक संख्या X3 X2 X1 X0 है। 8 बिट में संग्रहीत करने पर यह संख्या होगी",
+  "options_hi": [
+   "0000 X3 X2 X1 X0",
+   "1111 X3 X2 X1 X0",
+   "X3 X3 X3 X3 X3 X2 X1 X0",
+   "X0 X0 X0 X0 X3 X2 X1 X0"
+  ],
+  "solution_hi": "चिह्न-विस्तार में चिह्न बिट X3 सभी उच्च स्थानों में दोहराया जाता है।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 1999,
+  "source": "GATE IN 1999 Q1.20 — https://www.onestopgate.com/sample-papers/gate-instrumentation-sample-pa-120 (answer self-solved; no official key in archive)",
+  "subject": "Digital Circuits",
+  "topic": "Memory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A computer has a memory space of 2^16 words and word length of 24 bits. The memory chips available have 10 address lines and 8 data lines. The number of chips required for the computer memory space is",
+  "options": [
+   "192",
+   "256",
+   "512",
+   "1024"
+  ],
+  "answer": 0,
+  "solution": "Chips needed = (2^16/2^10) × (24/8) = 64 × 3 = 192.",
+  "question_hi": "एक कंप्यूटर की स्मृति क्षमता 2^16 शब्द और शब्द-लंबाई 24 बिट है। उपलब्ध स्मृति चिपों में 10 पता लाइनें और 8 डेटा लाइनें हैं। कंप्यूटर स्मृति के लिए आवश्यक चिपों की संख्या है",
+  "options_hi": [
+   "192",
+   "256",
+   "512",
+   "1024"
+  ],
+  "solution_hi": "आवश्यक चिप = (2^16/2^10) × (24/8) = 64 × 3 = 192।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 1999,
+  "source": "GATE IN 1999 Q1.21 — https://www.onestopgate.com/sample-papers/gate-instrumentation-sample-pa-120 (answer self-solved; no official key in archive)",
+  "subject": "Digital Circuits",
+  "topic": "Encoders",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "For a shaft encoder, the most appropriate 2-bit code is",
+  "options": [
+   "11, 10, 01, 00",
+   "11, 10, 00, 01",
+   "01, 10, 11, 00",
+   "01, 00, 11, 10"
+  ],
+  "answer": 1,
+  "solution": "Gray code changes only one bit at a time: 11, 10, 00, 01.",
+  "question_hi": "शाफ्ट एनकोडर के लिए सबसे उपयुक्त 2-बिट कोड है",
+  "options_hi": [
+   "11, 10, 01, 00",
+   "11, 10, 00, 01",
+   "01, 10, 11, 00",
+   "01, 00, 11, 10"
+  ],
+  "solution_hi": "ग्रे कोड में एक समय में केवल एक बिट बदलता है: 11, 10, 00, 01।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 1999,
+  "source": "GATE IN 1999 Q1.22 — https://www.onestopgate.com/sample-papers/gate-instrumentation-sample-pa-120 (answer self-solved; no official key in archive)",
+  "subject": "Measurements",
+  "topic": "Measurement Basics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The term 'precision' used in instrumentation means",
+  "options": [
+   "gradual departure of the measured value from the calibrated value",
+   "smallest increment in the measurand that can be detected by the instrument",
+   "maximum distance or angle through which any part of a mechanical system may be moved in one direction without causing motion of the next part",
+   "the ability of the instrument to give output readings close to each other, when the input is constant"
+  ],
+  "answer": 3,
+  "solution": "Precision is repeatability of readings for a constant input.",
+  "question_hi": "यंत्रीकरण में प्रयुक्त शब्द 'परिशुद्धता' का अर्थ है",
+  "options_hi": [
+   "मापित मान का अंशांकित मान से क्रमिक विचलन",
+   "माप्य में सबसे छोटी वृद्धि जिसे यंत्र पहचान सके",
+   "अधिकतम दूरी या कोण जिससे यांत्रिक तंत्र का कोई भाग अगले भाग को चलाए बिना एक दिशा में चल सके",
+   "निवेश स्थिर होने पर यंत्र की परस्पर निकट निर्गम पाठ्यांक देने की क्षमता"
+  ],
+  "solution_hi": "परिशुद्धता स्थिर निवेश पर पाठ्यांकों की पुनरावृत्ति-क्षमता है।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 1999,
+  "source": "GATE IN 1999 Q1.23 — https://www.onestopgate.com/sample-papers/gate-instrumentation-sample-pa-120 (answer self-solved; no official key in archive)",
+  "subject": "Measurements",
+  "topic": "Potentiometer",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A resistance potentiometer has a total resistance of 10000 Ω and is rated 4 W. If the range of the potentiometer is 0 to 100 mm, then its sensitivity in V/mm is",
+  "options": [
+   "1.0",
+   "2.0",
+   "2.5",
+   "25"
+  ],
+  "answer": 1,
+  "solution": "Maximum voltage = √(P·R) = √(4×10000) = 200 V over 100 mm, giving 2 V/mm.",
+  "question_hi": "एक प्रतिरोध विभवमापी का कुल प्रतिरोध 10000 Ω और रेटिंग 4 W है। यदि विभवमापी की परास 0 से 100 mm है, तो V/mm में इसकी संवेदनशीलता है",
+  "options_hi": [
+   "1.0",
+   "2.0",
+   "2.5",
+   "25"
+  ],
+  "solution_hi": "अधिकतम वोल्टेज = √(P·R) = √(4×10000) = 200 V, 100 mm पर, अर्थात 2 V/mm।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 1999,
+  "source": "GATE IN 1999 Q1.26 — https://www.onestopgate.com/sample-papers/gate-instrumentation-sample-pa-120 (answer self-solved; no official key in archive)",
+  "subject": "Instrumentation Engineering",
+  "topic": "Flow Measurement",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A rotameter with a heavy float for measuring gas flow is calibrated with a gas of density 1.2 kg/m^3. It measures the flow rate of a different gas having density of 2 kg/m^3 and indicates a flow rate of 2.2 m^3/min. The actual flow rate in m^3/min is",
+  "options": [
+   "0.79",
+   "1.32",
+   "1.70",
+   "2.20"
+  ],
+  "answer": 2,
+  "solution": "For a heavy float, actual flow ≈ indicated × √(1.2/2) = 2.2 × 0.775 ≈ 1.70 m^3/min.",
+  "question_hi": "गैस प्रवाह मापने के लिए भारी फ्लोट वाला रोटामीटर 1.2 kg/m^3 घनत्व की गैस से अंशांकित है। यह 2 kg/m^3 घनत्व की अन्य गैस का प्रवाह मापता है और 2.2 m^3/min दर्शाता है। m^3/min में वास्तविक प्रवाह दर है",
+  "options_hi": [
+   "0.79",
+   "1.32",
+   "1.70",
+   "2.20"
+  ],
+  "solution_hi": "भारी फ्लोट के लिए वास्तविक प्रवाह ≈ दर्शाया गया × √(1.2/2) = 2.2 × 0.775 ≈ 1.70 m^3/min।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 1999,
+  "source": "GATE IN 1999 Q1.27 — https://www.onestopgate.com/sample-papers/gate-instrumentation-sample-pa-120 (answer self-solved; no official key in archive)",
+  "subject": "Instrumentation Engineering",
+  "topic": "Acoustics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The sound pressure level (SPL) measured in open space (free field), at a distance of 6 m from a noise source is 80 dB. At a distance of 60 m, the SPL is",
+  "options": [
+   "80 dB",
+   "60 dB",
+   "8 dB",
+   "1.34 dB"
+  ],
+  "answer": 1,
+  "solution": "Ten times the distance reduces SPL by 20 dB in free field: 80 - 20 = 60 dB.",
+  "question_hi": "खुले स्थान (मुक्त क्षेत्र) में शोर स्रोत से 6 m दूरी पर मापा गया ध्वनि दाब स्तर (SPL) 80 dB है। 60 m दूरी पर SPL है",
+  "options_hi": [
+   "80 dB",
+   "60 dB",
+   "8 dB",
+   "1.34 dB"
+  ],
+  "solution_hi": "मुक्त क्षेत्र में दस गुनी दूरी SPL को 20 dB घटाती है: 80 - 20 = 60 dB।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 1999,
+  "source": "GATE IN 1999 Q1.28 — https://www.onestopgate.com/sample-papers/gate-instrumentation-sample-pa-120 (answer self-solved; no official key in archive)",
+  "subject": "Instrumentation Engineering",
+  "topic": "Optical Instrumentation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "An optical fibre has a refractive index of 1.641 for the core and 1.422 for the cladding. The critical angle above which a ray will be totally internally reflected is",
+  "options": [
+   "37°",
+   "41°",
+   "45°",
+   "60°"
+  ],
+  "answer": 3,
+  "solution": "Critical angle = sin^-1(1.422/1.641) = sin^-1(0.866) ≈ 60°.",
+  "question_hi": "एक प्रकाशिक तंतु के क्रोड का अपवर्तनांक 1.641 और आवरण का 1.422 है। क्रांतिक कोण, जिससे ऊपर किरण का पूर्ण आंतरिक परावर्तन होगा, है",
+  "options_hi": [
+   "37°",
+   "41°",
+   "45°",
+   "60°"
+  ],
+  "solution_hi": "क्रांतिक कोण = sin^-1(1.422/1.641) = sin^-1(0.866) ≈ 60°।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 1999,
+  "source": "GATE IN 1999 Q1.29 — https://www.onestopgate.com/sample-papers/gate-instrumentation-sample-pa-120 (answer self-solved; no official key in archive)",
+  "subject": "Instrumentation Engineering",
+  "topic": "Optical Instrumentation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A frequency stabilised He-Ne laser with a wavelength of 6328 Å has a bandwidth of 1 MHz. Its coherence length is",
+  "options": [
+   "0.3 m",
+   "3 m",
+   "30 m",
+   "300 m"
+  ],
+  "answer": 3,
+  "solution": "Coherence length ≈ c/Δν = 3×10^8/10^6 = 300 m.",
+  "question_hi": "6328 Å तरंगदैर्घ्य वाले आवृत्ति-स्थिरीकृत He-Ne लेज़र की बैंडविड्थ 1 MHz है। इसकी संसक्तता लंबाई है",
+  "options_hi": [
+   "0.3 m",
+   "3 m",
+   "30 m",
+   "300 m"
+  ],
+  "solution_hi": "संसक्तता लंबाई ≈ c/Δν = 3×10^8/10^6 = 300 m।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 1999,
+  "source": "GATE IN 1999 Q1.30 — https://www.onestopgate.com/sample-papers/gate-instrumentation-sample-pa-120 (answer self-solved; no official key in archive)",
+  "subject": "Instrumentation Engineering",
+  "topic": "Analytical Instrumentation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Attenuation of a narrow monochromatic X-ray beam in a metal plate of thickness d is given by the equation",
+  "options": [
+   "I = I0 exp(-μd)",
+   "I = I0 exp(-μd^2)",
+   "I = I0 exp(-μ/d)",
+   "I = I0 exp(-μ/d^2)"
+  ],
+  "answer": 0,
+  "solution": "Beer-Lambert attenuation is exponential in thickness: I = I0 e^(-μd).",
+  "question_hi": "मोटाई d की धातु प्लेट में संकीर्ण एकवर्णी X-किरण पुंज का क्षीणन किस समीकरण से दिया जाता है",
+  "options_hi": [
+   "I = I0 exp(-μd)",
+   "I = I0 exp(-μd^2)",
+   "I = I0 exp(-μ/d)",
+   "I = I0 exp(-μ/d^2)"
+  ],
+  "solution_hi": "बीयर-लैंबर्ट क्षीणन मोटाई में चरघातांकी होता है: I = I0 e^(-μd)।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 1999,
+  "source": "GATE IN 1999 Q2.2 — https://www.onestopgate.com/sample-papers/gate-instrumentation-sample-pa-120 (answer self-solved; no official key in archive)",
+  "subject": "Control Systems",
+  "topic": "Controllers",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A first order system with a proportional controller in the negative feedback loop has an offset to a step input. This offset can be eliminated by",
+  "options": [
+   "adding a derivative mode to the controller",
+   "adding an integral mode to the controller",
+   "decreasing the magnitude of the gain of the proportional controller",
+   "adding a delay in the controller loop"
+  ],
+  "answer": 1,
+  "solution": "Integral action drives steady-state offset to zero.",
+  "question_hi": "ऋणात्मक पुनर्भरण लूप में आनुपातिक नियंत्रक वाले प्रथम-कोटि तंत्र में चरण निवेश पर ऑफसेट है। यह ऑफसेट किससे समाप्त किया जा सकता है",
+  "options_hi": [
+   "नियंत्रक में अवकलज विधा जोड़कर",
+   "नियंत्रक में समाकल विधा जोड़कर",
+   "आनुपातिक नियंत्रक के लाभ का परिमाण घटाकर",
+   "नियंत्रक लूप में विलंब जोड़कर"
+  ],
+  "solution_hi": "समाकल क्रिया स्थायी-अवस्था ऑफसेट को शून्य कर देती है।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 1999,
+  "source": "GATE IN 1999 Q2.3 — https://www.onestopgate.com/sample-papers/gate-instrumentation-sample-pa-120 (answer self-solved; no official key in archive)",
+  "subject": "Analog Circuits",
+  "topic": "Amplifiers",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Bootstrapping in a buffer amplifier circuit is used for",
+  "options": [
+   "increasing the input resistance",
+   "reducing the power consumption",
+   "decreasing the output resistance",
+   "improving the frequency response"
+  ],
+  "answer": 0,
+  "solution": "Bootstrapping raises effective input resistance by reducing voltage across the bias resistor.",
+  "question_hi": "बफर प्रवर्धक परिपथ में बूटस्ट्रैपिंग का उपयोग किसके लिए होता है",
+  "options_hi": [
+   "निवेश प्रतिरोध बढ़ाने के लिए",
+   "शक्ति खपत घटाने के लिए",
+   "निर्गम प्रतिरोध घटाने के लिए",
+   "आवृत्ति अनुक्रिया सुधारने के लिए"
+  ],
+  "solution_hi": "बूटस्ट्रैपिंग बायस प्रतिरोधक पर वोल्टेज घटाकर प्रभावी निवेश प्रतिरोध बढ़ाती है।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 1999,
+  "source": "GATE IN 1999 Q2.6 — https://www.onestopgate.com/sample-papers/gate-instrumentation-sample-pa-120 (answer self-solved; no official key in archive)",
+  "subject": "Digital Circuits",
+  "topic": "Data Converters",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The conversion time of an 8-bit successive approximation converter with a 1 MHz clock is nearly",
+  "options": [
+   "512 µs",
+   "256 µs",
+   "128 µs",
+   "8 µs"
+  ],
+  "answer": 3,
+  "solution": "SAR needs one clock per bit: 8 cycles at 1 MHz = 8 µs.",
+  "question_hi": "1 MHz घड़ी वाले 8-बिट क्रमिक सन्निकटन परिवर्तक का रूपांतरण समय लगभग है",
+  "options_hi": [
+   "512 µs",
+   "256 µs",
+   "128 µs",
+   "8 µs"
+  ],
+  "solution_hi": "SAR को प्रति बिट एक घड़ी चक्र चाहिए: 1 MHz पर 8 चक्र = 8 µs।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 1999,
+  "source": "GATE IN 1999 Q2.9 — https://www.onestopgate.com/sample-papers/gate-instrumentation-sample-pa-120 (answer self-solved; no official key in archive)",
+  "subject": "Instrumentation Engineering",
+  "topic": "Pressure Measurement",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "An elastic transducer is used to measure pressure in a vessel and it indicates a pressure of 3.2 bar. Atmospheric pressure is 1.01 bar. The absolute pressure in the vessel in bar is",
+  "options": [
+   "1.01",
+   "2.19",
+   "3.20",
+   "4.21"
+  ],
+  "answer": 3,
+  "solution": "Indicated (gauge) pressure plus atmospheric: 3.2 + 1.01 = 4.21 bar.",
+  "question_hi": "एक प्रत्यास्थ ट्रांसड्यूसर से पात्र का दाब मापा जाता है और यह 3.2 bar दर्शाता है। वायुमंडलीय दाब 1.01 bar है। पात्र में निरपेक्ष दाब bar में है",
+  "options_hi": [
+   "1.01",
+   "2.19",
+   "3.20",
+   "4.21"
+  ],
+  "solution_hi": "दर्शाया गया (गेज) दाब + वायुमंडलीय दाब = 3.2 + 1.01 = 4.21 bar।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 1999,
+  "source": "GATE IN 1999 Q2.10 — https://www.onestopgate.com/sample-papers/gate-instrumentation-sample-pa-120 (answer self-solved; no official key in archive)",
+  "subject": "Instrumentation Engineering",
+  "topic": "Sensors",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A photoconductive transducer works on the principle that when a light beam strikes",
+  "options": [
+   "the material, its resistance decreases, which is sensed by an external circuit",
+   "the barrier between transparent metal layer and a semiconductor material, a voltage is generated",
+   "the barrier between transparent metal layer and a semiconductor material, a current is generated in the external circuit",
+   "the cathode, it releases electrons, which are attracted towards anode, thereby producing electric current in the external circuit"
+  ],
+  "answer": 0,
+  "solution": "Photoconductivity: light lowers the material resistance.",
+  "question_hi": "प्रकाशचालक ट्रांसड्यूसर इस सिद्धांत पर कार्य करता है कि जब प्रकाश पुंज आपतित होता है",
+  "options_hi": [
+   "पदार्थ पर, तो उसका प्रतिरोध घटता है, जिसे बाहरी परिपथ से संवेदित किया जाता है",
+   "पारदर्शी धातु परत और अर्धचालक पदार्थ के बीच अवरोध पर, तो वोल्टेज उत्पन्न होता है",
+   "पारदर्शी धातु परत और अर्धचालक पदार्थ के बीच अवरोध पर, तो बाहरी परिपथ में धारा उत्पन्न होती है",
+   "कैथोड पर, तो इलेक्ट्रॉन मुक्त होते हैं जो एनोड की ओर आकर्षित होकर बाहरी परिपथ में धारा उत्पन्न करते हैं"
+  ],
+  "solution_hi": "प्रकाशचालकता में प्रकाश पदार्थ का प्रतिरोध घटाता है।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 1999,
+  "source": "GATE IN 1999 Q2.11 — https://www.onestopgate.com/sample-papers/gate-instrumentation-sample-pa-120 (answer self-solved; no official key in archive)",
+  "subject": "Instrumentation Engineering",
+  "topic": "Optical Instrumentation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "For alignment and testing of two surfaces at right angles, a constant deviation prism, also called an optical square, is used. It is a",
+  "options": [
+   "right angled prism",
+   "square prism",
+   "pentagonal prism",
+   "hexagonal prism"
+  ],
+  "answer": 2,
+  "solution": "An optical square is a pentagonal (penta) prism giving constant 90° deviation.",
+  "question_hi": "समकोण पर स्थित दो सतहों के संरेखण और परीक्षण के लिए नियत विचलन प्रिज़्म, जिसे प्रकाशिक वर्ग भी कहते हैं, प्रयुक्त होता है। यह है",
+  "options_hi": [
+   "समकोण प्रिज़्म",
+   "वर्ग प्रिज़्म",
+   "पंचभुजीय प्रिज़्म",
+   "षट्भुजीय प्रिज़्म"
+  ],
+  "solution_hi": "प्रकाशिक वर्ग पंचभुजीय प्रिज़्म होता है जो नियत 90° विचलन देता है।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 1999,
+  "source": "GATE IN 1999 Q2.14 — https://www.onestopgate.com/sample-papers/gate-instrumentation-sample-pa-120 (answer self-solved; no official key in archive)",
+  "subject": "Instrumentation Engineering",
+  "topic": "Biomedical Instrumentation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Korotkoff sounds are used",
+  "options": [
+   "as a reference for sound level measurement",
+   "for studying heart muscle functioning",
+   "for blood pressure measurement",
+   "for study of heart valve functioning"
+  ],
+  "answer": 2,
+  "solution": "Korotkoff sounds mark systolic and diastolic blood pressure.",
+  "question_hi": "कोरोटकॉफ़ ध्वनियों का उपयोग होता है",
+  "options_hi": [
+   "ध्वनि स्तर मापन के संदर्भ के रूप में",
+   "हृदय पेशी कार्यप्रणाली के अध्ययन के लिए",
+   "रक्तचाप मापन के लिए",
+   "हृदय कपाट कार्यप्रणाली के अध्ययन के लिए"
+  ],
+  "solution_hi": "कोरोटकॉफ़ ध्वनियाँ प्रकुंचन और अनुशिथिलन रक्तचाप दर्शाती हैं।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 1999,
+  "source": "GATE IN 1999 Q2.15 — https://www.onestopgate.com/sample-papers/gate-instrumentation-sample-pa-120 (answer self-solved; no official key in archive)",
+  "subject": "Instrumentation Engineering",
+  "topic": "Biomedical Instrumentation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In an electromagnetic blood flow meter, the induced voltage is directly proportional to the",
+  "options": [
+   "blood flow rate",
+   "square root of the blood flow rate",
+   "square of the blood flow rate",
+   "logarithm of the blood flow rate"
+  ],
+  "answer": 0,
+  "solution": "Faraday induction: induced emf is proportional to flow velocity, hence flow rate.",
+  "question_hi": "विद्युतचुंबकीय रक्त प्रवाह मीटर में प्रेरित वोल्टेज किसके अनुक्रमानुपाती होता है",
+  "options_hi": [
+   "रक्त प्रवाह दर",
+   "रक्त प्रवाह दर का वर्गमूल",
+   "रक्त प्रवाह दर का वर्ग",
+   "रक्त प्रवाह दर का लघुगणक"
+  ],
+  "solution_hi": "फैराडे प्रेरण से प्रेरित emf प्रवाह वेग, अतः प्रवाह दर, के अनुक्रमानुपाती होता है।"
+ }
+]

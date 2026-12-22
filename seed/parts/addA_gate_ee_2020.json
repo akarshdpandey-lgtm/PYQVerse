@@ -1,0 +1,340 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 2020,
+  "source": "GATE EE 2020 Q1 (IIT Delhi official answer key cross-checked) https://www.qualifygate.com/gate-previous-years-papers/ee/2020/",
+  "subject": "General Aptitude",
+  "topic": "Verbal Ability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "This book, including all its chapters, ________ interesting. The students as well as the instructor ________ in agreement about it.",
+  "options": [
+   "is, was",
+   "are, are",
+   "is, are",
+   "were, was"
+  ],
+  "answer": 2,
+  "solution": "Book is singular (is); students plural (are). Official key C.",
+  "question_hi": "यह पुस्तक, अपने सभी अध्यायों सहित, ________ रोचक है। छात्र और शिक्षक इस पर सहमत ________।",
+  "options_hi": [
+   "is, was",
+   "are, are",
+   "is, are",
+   "were, was"
+  ],
+  "solution_hi": "पुस्तक एकवचन (is); छात्र बहुवचन (are)। आधिकारिक कुंजी C।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2020,
+  "source": "GATE EE 2020 Q12 (IIT Delhi official answer key cross-checked) https://www.qualifygate.com/gate-previous-years-papers/ee/2020/",
+  "subject": "Engineering Mathematics",
+  "topic": "Fourier Series",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which is true for all non-zero integers m,n with m not equal n, or all non-zero reals p,q with p not equal q, as applicable?",
+  "options": [
+   "(1/pi) integral 0 to pi sin(m theta) sin(n theta) d theta = 0",
+   "(1/2pi) integral -pi/2 to pi/2 sin(p theta) sin(q theta) d theta = 0",
+   "(1/2pi) integral -pi to pi sin(p theta) cos(q theta) d theta = 0",
+   "limit alpha->inf (1/2alpha) integral -alpha to alpha sin(p theta) sin(q theta) d theta = 0"
+  ],
+  "answer": 2,
+  "solution": "sin(p theta)cos(q theta) is odd, integral over symmetric interval is zero for all p,q. Official key C.",
+  "question_hi": "सभी अशून्य पूर्णांक m,n (m != n) या सभी अशून्य वास्तविक p,q (p != q) के लिए कौन सत्य है?",
+  "options_hi": [
+   "(1/pi) integral 0 to pi sin(m theta) sin(n theta) d theta = 0",
+   "(1/2pi) integral -pi/2 to pi/2 sin(p theta) sin(q theta) d theta = 0",
+   "(1/2pi) integral -pi to pi sin(p theta) cos(q theta) d theta = 0",
+   "limit alpha->inf (1/2alpha) integral -alpha to alpha sin(p theta) sin(q theta) d theta = 0"
+  ],
+  "solution_hi": "sin(p theta)cos(q theta) विषम है, सममित अंतराल पर समाकल शून्य है। आधिकारिक कुंजी C।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2020,
+  "source": "GATE EE 2020 Q13 (IIT Delhi official answer key cross-checked) https://www.qualifygate.com/gate-previous-years-papers/ee/2020/",
+  "subject": "Signals and Systems",
+  "topic": "Laplace Transform",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which statement is true about the two-sided Laplace transform?",
+  "options": [
+   "It exists for every signal that may or may not have a Fourier transform.",
+   "It has no poles for any bounded signal that is non-zero only inside a finite time interval.",
+   "The number of finite poles and finite zeroes must be equal.",
+   "If a signal is a weighted sum of shifted one-sided exponentials, its Laplace transform will have no poles."
+  ],
+  "answer": 1,
+  "solution": "Finite-duration bounded signal transform is entire, hence no poles. Official key B.",
+  "question_hi": "द्विपक्षीय लाप्लास रूपांतरण के बारे में कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "यह हर संकेत के लिए विद्यमान है, चाहे फूरिये रूपांतरण हो या न हो।",
+   "परिमित समय अंतराल में ही अशून्य परिबद्ध संकेत के लिए इसके कोई ध्रुव नहीं होते।",
+   "परिमित ध्रुवों और शून्यों की संख्या बराबर होनी चाहिए।",
+   "यदि संकेत स्थानांतरित एकपक्षीय चरघातांकियों का भारित योग है तो रूपांतरण के ध्रुव नहीं होंगे।"
+  ],
+  "solution_hi": "परिमित अवधि के परिबद्ध संकेत का रूपांतरण संपूर्ण फलन है, अतः ध्रुव नहीं। आधिकारिक कुंजी B।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2020,
+  "source": "GATE EE 2020 Q14 (IIT Delhi official answer key cross-checked) https://www.qualifygate.com/gate-previous-years-papers/ee/2020/",
+  "subject": "Signals and Systems",
+  "topic": "Z-Transform",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "x[n]=(1/2)^n for n>=0, zero otherwise. Z-transform of x[n-k], k>0, is z^-k/(1-(1/2)z^-1) with ROC",
+  "options": [
+   "|z| < 2",
+   "|z| > 2",
+   "|z| < 1/2",
+   "|z| > 1/2"
+  ],
+  "answer": 3,
+  "solution": "Causal sequence pole at z=1/2, ROC outside: |z|>1/2. Official key D.",
+  "question_hi": "x[n]=(1/2)^n, n>=0 के लिए, अन्यथा शून्य। x[n-k], k>0 का Z-रूपांतरण z^-k/(1-(1/2)z^-1) है, ROC है",
+  "options_hi": [
+   "|z| < 2",
+   "|z| > 2",
+   "|z| < 1/2",
+   "|z| > 1/2"
+  ],
+  "solution_hi": "कारणात्मक अनुक्रम का ध्रुव z=1/2 पर है, ROC बाहर: |z|>1/2। आधिकारिक कुंजी D।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2020,
+  "source": "GATE EE 2020 Q15 (IIT Delhi official answer key cross-checked) https://www.qualifygate.com/gate-previous-years-papers/ee/2020/",
+  "subject": "Engineering Mathematics",
+  "topic": "Complex Variables",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Value of contour integral of (z^2+1)/(z^2-2z) dz over unit circle anticlockwise is",
+  "options": [
+   "8 pi i",
+   "-8 pi i",
+   "-pi i",
+   "pi i"
+  ],
+  "answer": 2,
+  "solution": "Pole inside unit circle at z=0, residue 1/(-2)=-1/2; integral=2 pi i x (-1/2)=-pi i. Official key C.",
+  "question_hi": "इकाई वृत्त पर वामावर्त (z^2+1)/(z^2-2z) dz के समोच्च समाकल का मान है",
+  "options_hi": [
+   "8 pi i",
+   "-8 pi i",
+   "-pi i",
+   "pi i"
+  ],
+  "solution_hi": "इकाई वृत्त के अंदर ध्रुव z=0, अवशेष -1/2; समाकल -pi i। आधिकारिक कुंजी C।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2020,
+  "source": "GATE EE 2020 Q16 (IIT Delhi official answer key cross-checked) https://www.qualifygate.com/gate-previous-years-papers/ee/2020/",
+  "subject": "Electric Circuits",
+  "topic": "RMS and Average",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "xR, xA are rms and average of periodic x(t); yR, yA are rms and average of y(t)=k x(t), k constant. Which is true?",
+  "options": [
+   "yA=k xA; yR=k xR",
+   "yA=k xA; yR != k xR",
+   "yA != k xA; yR=k xR",
+   "yA != k xA; yR != k xR"
+  ],
+  "answer": 0,
+  "solution": "Scaling signal by constant k scales average and rms by k (official key A).",
+  "question_hi": "xR, xA आवर्ती x(t) के rms और औसत हैं; yR, yA, y(t)=k x(t) के हैं, k अचर है। कौन सत्य है?",
+  "options_hi": [
+   "yA=k xA; yR=k xR",
+   "yA=k xA; yR != k xR",
+   "yA != k xA; yR=k xR",
+   "yA != k xA; yR != k xR"
+  ],
+  "solution_hi": "संकेत को अचर k से गुणा करने पर औसत और rms k गुना होते हैं (आधिकारिक कुंजी A)।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2020,
+  "source": "GATE EE 2020 Q17 (IIT Delhi official answer key cross-checked) https://www.qualifygate.com/gate-previous-years-papers/ee/2020/",
+  "subject": "Electrical Machines",
+  "topic": "Synchronous Machines",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Cylindrical-rotor synchronous generator, reactance Xs, negligible resistance, terminal voltage magnitude VA, induced emf magnitude EA. P: for any balanced leading load VA always more than EA. Q: for any balanced lagging load VA always less than EA.",
+  "options": [
+   "P is false and Q is true",
+   "P is true and Q is false",
+   "P is false and Q is false",
+   "P is true and Q is true"
+  ],
+  "answer": 0,
+  "solution": "Leading load can still have VA<EA at heavy current; lagging load always VA<EA. Official key A.",
+  "question_hi": "बेलनाकार-रोटर तुल्यकालिक जनरेटर, प्रतिघात Xs, नगण्य प्रतिरोध, टर्मिनल वोल्टता VA, प्रेरित emf EA। P: किसी संतुलित अग्रगामी भार पर VA सदैव EA से अधिक। Q: किसी संतुलित पश्चगामी भार पर VA सदैव EA से कम।",
+  "options_hi": [
+   "P असत्य और Q सत्य है",
+   "P सत्य और Q असत्य है",
+   "P असत्य और Q असत्य है",
+   "P सत्य और Q सत्य है"
+  ],
+  "solution_hi": "अग्रगामी भार पर भारी धारा में VA<EA हो सकता है; पश्चगामी भार पर सदैव VA<EA। आधिकारिक कुंजी A।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2020,
+  "source": "GATE EE 2020 Q18 (IIT Delhi official answer key cross-checked) https://www.qualifygate.com/gate-previous-years-papers/ee/2020/",
+  "subject": "Power Systems",
+  "topic": "Protection",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Lossless line 0.2 pu reactance, distance relay at generator bus protects 80% of length, generator voltage 1 pu, no generation at load bus. Threshold pu current for solid three-phase fault operation is closest to",
+  "options": [
+   "1",
+   "3.61",
+   "5",
+   "6.25"
+  ],
+  "answer": 3,
+  "solution": "Reach reactance 0.8x0.2=0.16 pu; current=1/0.16=6.25 pu. Official key D.",
+  "question_hi": "हानिरहित लाइन 0.2 pu प्रतिघात, जनरेटर बस पर दूरी रिले लंबाई के 80% की रक्षा करती है, जनरेटर वोल्टता 1 pu। त्रि-कला दोष पर प्रचालन हेतु देहली pu धारा निकटतम है",
+  "options_hi": [
+   "1",
+   "3.61",
+   "5",
+   "6.25"
+  ],
+  "solution_hi": "पहुँच प्रतिघात 0.16 pu; धारा=1/0.16=6.25 pu। आधिकारिक कुंजी D।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2020,
+  "source": "GATE EE 2020 Q19 (IIT Delhi official answer key cross-checked) https://www.qualifygate.com/gate-previous-years-papers/ee/2020/",
+  "subject": "Power Systems",
+  "topic": "Load Flow",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Most relevant information needed to specify real power P at PV buses in load flow analysis is",
+  "options": [
+   "solution of economic load dispatch",
+   "rated power output of the generator",
+   "rated voltage of the generator",
+   "base power of the generator"
+  ],
+  "answer": 0,
+  "solution": "PV bus P comes from economic dispatch schedule. Official key A.",
+  "question_hi": "भार प्रवाह विश्लेषण में PV बसों पर वास्तविक शक्ति P निर्दिष्ट करने हेतु सबसे प्रासंगिक जानकारी है",
+  "options_hi": [
+   "आर्थिक भार प्रेषण का हल",
+   "जनरेटर की निर्धारित शक्ति",
+   "जनरेटर की निर्धारित वोल्टता",
+   "जनरेटर की आधार शक्ति"
+  ],
+  "solution_hi": "PV बस P आर्थिक प्रेषण अनुसूची से आता है। आधिकारिक कुंजी A।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2020,
+  "source": "GATE EE 2020 Q20 (IIT Delhi official answer key cross-checked) https://www.qualifygate.com/gate-previous-years-papers/ee/2020/",
+  "subject": "Control Systems",
+  "topic": "Poles",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "LTI system d2y/dt2 + 4y = 6r(t). Poles of this system are at",
+  "options": [
+   "+2j, -2j",
+   "+2, -2",
+   "+4, -4",
+   "+4j, -4j"
+  ],
+  "answer": 0,
+  "solution": "Characteristic s^2+4=0 gives s=+-2j. Official key A.",
+  "question_hi": "LTI तंत्र d2y/dt2 + 4y = 6r(t) के ध्रुव हैं",
+  "options_hi": [
+   "+2j, -2j",
+   "+2, -2",
+   "+4, -4",
+   "+4j, -4j"
+  ],
+  "solution_hi": "अभिलाक्षणिक s^2+4=0 से s=+-2j। आधिकारिक कुंजी A।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2020,
+  "source": "GATE EE 2020 Q21 (IIT Delhi official answer key cross-checked) https://www.qualifygate.com/gate-previous-years-papers/ee/2020/",
+  "subject": "Power Electronics",
+  "topic": "Rectifiers",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Single-phase full-bridge diode rectifier from 230 V, 50 Hz source supplies series R and very large L. Two most dominant frequency components in source current are",
+  "options": [
+   "50 Hz, 0 Hz",
+   "50 Hz, 100 Hz",
+   "50 Hz, 150 Hz",
+   "50 Hz, 250 Hz"
+  ],
+  "answer": 2,
+  "solution": "Source current is quasi-square wave: fundamental 50 Hz and third harmonic 150 Hz dominate. Official key C.",
+  "question_hi": "230 V, 50 Hz स्रोत से एक-कला पूर्ण-ब्रिज डायोड दिष्टकारी श्रेणी R और बहुत बड़े L को आपूर्ति करता है। स्रोत धारा के दो प्रमुख आवृत्ति घटक हैं",
+  "options_hi": [
+   "50 Hz, 0 Hz",
+   "50 Hz, 100 Hz",
+   "50 Hz, 150 Hz",
+   "50 Hz, 250 Hz"
+  ],
+  "solution_hi": "स्रोत धारा अर्ध-वर्ग तरंग है: मूल 50 Hz और तृतीय हार्मोनिक 150 Hz प्रमुख हैं। आधिकारिक कुंजी C।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2020,
+  "source": "GATE EE 2020 Q24 (IIT Delhi official answer key cross-checked) https://www.qualifygate.com/gate-previous-years-papers/ee/2020/",
+  "subject": "Analog Circuits",
+  "topic": "MOSFET Amplifier",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Common-source amplifier, drain resistance RD=4.7 k ohm, transconductance gm=520 uA/V. Voltage gain closest to",
+  "options": [
+   "-2.44",
+   "-1.22",
+   "1.22",
+   "2.44"
+  ],
+  "answer": 0,
+  "solution": "Gain=-gm RD=-520e-6 x 4700=-2.44. Official key A.",
+  "question_hi": "उभयनिष्ठ-स्रोत प्रवर्धक, ड्रेन प्रतिरोध RD=4.7 k ohm, gm=520 uA/V। वोल्टता लाभ निकटतम है",
+  "options_hi": [
+   "-2.44",
+   "-1.22",
+   "1.22",
+   "2.44"
+  ],
+  "solution_hi": "लाभ=-gm RD=-2.44। आधिकारिक कुंजी A।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2020,
+  "source": "GATE EE 2020 Q25 (IIT Delhi official answer key cross-checked) https://www.qualifygate.com/gate-previous-years-papers/ee/2020/",
+  "subject": "Digital Circuits",
+  "topic": "Sequence Detector",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Sequence detector for (1,0,1) with overlapping, input data (1,1,0,1,0,0,1,1,0,1,0,1,1,0). Output is",
+  "options": [
+   "1,1,0,0,0,0,1,1,0,1,0,0",
+   "0,1,0,0,0,0,0,1,0,1,0,0",
+   "0,1,0,0,0,0,0,1,0,1,1,0",
+   "0,1,0,0,0,0,0,0,1,0,0,0"
+  ],
+  "answer": 1,
+  "solution": "101 occurs ending at positions 4, 10, 12 of input; output sequence B. Official key B.",
+  "question_hi": "(1,0,1) हेतु अतिव्यापन सहित अनुक्रम संसूचक, निवेश (1,1,0,1,0,0,1,1,0,1,0,1,1,0)। निर्गम है",
+  "options_hi": [
+   "1,1,0,0,0,0,1,1,0,1,0,0",
+   "0,1,0,0,0,0,0,1,0,1,0,0",
+   "0,1,0,0,0,0,0,1,0,1,1,0",
+   "0,1,0,0,0,0,0,0,1,0,0,0"
+  ],
+  "solution_hi": "101 निवेश के स्थान 4, 10, 12 पर समाप्त होता है; निर्गम B। आधिकारिक कुंजी B।"
+ }
+]

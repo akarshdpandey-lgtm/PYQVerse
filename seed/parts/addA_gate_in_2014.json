@@ -1,0 +1,80 @@
+[
+ {
+  "exam": "GATE-IN",
+  "year": 2014,
+  "source": "GATE IN 2014 QQ23 — https://www.qualifygate.com/gate-previous-years-papers/in/2014/ (cross-checked with official GATE archive at https://gate2027.iitm.ac.in/download)",
+  "subject": "Analog Circuits",
+  "topic": "Operational Amplifiers",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Op-amp bias currents are Ib1=450 nA and Ib2=350 nA. Input bias current IB and input offset current Ios are",
+  "options": [
+   "IB=800 nA, Ios=50 nA",
+   "IB=800 nA, Ios=100 nA",
+   "IB=400 nA, Ios=50 nA",
+   "IB=400 nA, Ios=100 nA"
+  ],
+  "answer": 3,
+  "solution": "IB=(450+350)/2=400 nA; Ios=|450-350|=100 nA.",
+  "question_hi": "op-amp बायस धाराएँ Ib1=450 nA और Ib2=350 nA हैं। निवेश बायस धारा IB और निवेश ऑफसेट धारा Ios हैं",
+  "options_hi": [
+   "IB=800 nA, Ios=50 nA",
+   "IB=800 nA, Ios=100 nA",
+   "IB=400 nA, Ios=50 nA",
+   "IB=400 nA, Ios=100 nA"
+  ],
+  "solution_hi": "IB=(450+350)/2=400 nA; Ios=|450-350|=100 nA।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2014,
+  "source": "GATE IN 2014 QQ52 — https://www.qualifygate.com/gate-previous-years-papers/in/2014/ (cross-checked with official GATE archive at https://gate2027.iitm.ac.in/download)",
+  "subject": "Digital Circuits",
+  "topic": "Microprocessor",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Microprocessor accepts external interrupts through programmable interrupt controller. Correct sequence for Ext INT1 is",
+  "options": [
+   "Ext INT1 → INTA → Data Read → INT",
+   "Ext INT1 → INT → INTA → Data Read",
+   "Ext INT1 → INT → INTA → Address Write",
+   "Ext INT1 → INT → Data Read → Address Write"
+  ],
+  "answer": 1,
+  "solution": "Controller raises INT, processor acknowledges INTA, then reads vector data.",
+  "question_hi": "माइक्रोप्रोसेसर प्रोग्रामयोग्य इंटरप्ट नियंत्रक से बाहरी इंटरप्ट लेता है। Ext INT1 हेतु सही क्रम है",
+  "options_hi": [
+   "Ext INT1 → INTA → Data Read → INT",
+   "Ext INT1 → INT → INTA → Data Read",
+   "Ext INT1 → INT → INTA → Address Write",
+   "Ext INT1 → INT → Data Read → Address Write"
+  ],
+  "solution_hi": "नियंत्रक INT उठाता है, प्रोसेसर INTA से स्वीकृति देता है, फिर सदिश डेटा पढ़ता है।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2014,
+  "source": "GATE IN 2014 QQ53 — https://www.qualifygate.com/gate-previous-years-papers/in/2014/ (cross-checked with official GATE archive at https://gate2027.iitm.ac.in/download)",
+  "subject": "Digital Circuits",
+  "topic": "Data Converters",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Counter-based unipolar ADC resets counter at SOC and counts up until DAC output reaches input. For full-scale input, conversion time is",
+  "options": [
+   "directly proportional to Vref",
+   "inversely proportional to Vref",
+   "independent of Vref",
+   "directly proportional to clock frequency"
+  ],
+  "answer": 1,
+  "solution": "DAC step size proportional to Vref; larger Vref needs fewer counts for same full-scale voltage.",
+  "question_hi": "काउंटर-आधारित एकध्रुवी ADC SOC पर काउंटर रीसेट कर DAC निर्गम निवेश तक पहुँचने तक गिनता है। पूर्ण-पैमाना निवेश हेतु रूपांतरण समय है",
+  "options_hi": [
+   "Vref के अनुक्रमानुपाती",
+   "Vref के व्युत्क्रमानुपाती",
+   "Vref से स्वतंत्र",
+   "घड़ी आवृत्ति के अनुक्रमानुपाती"
+  ],
+  "solution_hi": "DAC चरण आकार Vref के अनुक्रमानुपाती है; बड़ा Vref समान पूर्ण-पैमाना वोल्टेज हेतु कम काउंट चाहता है।"
+ }
+]

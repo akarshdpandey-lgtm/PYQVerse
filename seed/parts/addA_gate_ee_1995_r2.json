@@ -1,0 +1,314 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 1995,
+  "source": "GATE EE 1995 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Signals and Systems",
+  "topic": "Impulse Response",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The impulse response of an initially relaxed linear system is e^-2t u(t). To produce a response of t e^-2t u(t), the input must be equal to",
+  "options": [
+   "2e^-t u(t)",
+   "(1/2)e^-2t u(t)",
+   "e^-2t u(t)",
+   "e^-t u(t)"
+  ],
+  "answer": 2,
+  "solution": "H(s)=1/(s+2) and desired Y(s)=1/(s+2)^2, so X(s)=1/(s+2), i.e. input e^-2t u(t).",
+  "question_hi": "प्रारंभ में शिथिल रैखिक प्रणाली की आवेग अनुक्रिया e^-2t u(t) है। t e^-2t u(t) अनुक्रिया उत्पन्न करने के लिए निवेश बराबर होना चाहिए",
+  "options_hi": [
+   "2e^-t u(t)",
+   "(1/2)e^-2t u(t)",
+   "e^-2t u(t)",
+   "e^-t u(t)"
+  ],
+  "solution_hi": "H(s)=1/(s+2) और वांछित Y(s)=1/(s+2)^2 है, अतः X(s)=1/(s+2), अर्थात निवेश e^-2t u(t) है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1995,
+  "source": "GATE EE 1995 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Control Systems",
+  "topic": "Step Response",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The closed loop transfer function of a control system is C(s)/R(s) = 2(s-1)/((s+2)(s+1)). For a unit step input the output is",
+  "options": [
+   "-3e^-2t + 4e^-t - 1",
+   "-3e^-2t - 4e^-t + 1",
+   "zero",
+   "infinity"
+  ],
+  "answer": 0,
+  "solution": "Partial fractions of 2(s-1)/(s(s+1)(s+2)) give -1 + 4/(s+1) - 3/(s+2), whose inverse transform is -1 + 4e^-t - 3e^-2t.",
+  "question_hi": "नियंत्रण प्रणाली का बंद-पाश स्थानांतरण फलन C(s)/R(s) = 2(s-1)/((s+2)(s+1)) है। इकाई सोपान निवेश के लिए निर्गम है",
+  "options_hi": [
+   "-3e^-2t + 4e^-t - 1",
+   "-3e^-2t - 4e^-t + 1",
+   "शून्य",
+   "अनंत"
+  ],
+  "solution_hi": "2(s-1)/(s(s+1)(s+2)) के आंशिक भिन्न -1 + 4/(s+1) - 3/(s+2) देते हैं, जिसका व्युत्क्रम रूपांतरण -1 + 4e^-t - 3e^-2t है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1995,
+  "source": "GATE EE 1995 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Control Systems",
+  "topic": "State Space",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A system is described by x_dot = Ax + Bu, y = Cx with A = [[-4,-1],[3,-1]], B = [1,1]^T, C = [1,0]. The transfer function G(s) of the system is",
+  "options": [
+   "s/(s^2+5s+7)",
+   "1/(s^2+5s+7)",
+   "s/(s^2+3s+2)",
+   "1/(s^2+3s+2)"
+  ],
+  "answer": 0,
+  "solution": "det(sI-A) = (s+4)(s+1)+3 = s^2+5s+7 and C adj(sI-A) B = s, so G(s) = s/(s^2+5s+7).",
+  "question_hi": "प्रणाली x_dot = Ax + Bu, y = Cx से वर्णित है, जहाँ A = [[-4,-1],[3,-1]], B = [1,1]^T, C = [1,0] है। प्रणाली का स्थानांतरण फलन G(s) है",
+  "options_hi": [
+   "s/(s^2+5s+7)",
+   "1/(s^2+5s+7)",
+   "s/(s^2+3s+2)",
+   "1/(s^2+3s+2)"
+  ],
+  "solution_hi": "det(sI-A) = (s+4)(s+1)+3 = s^2+5s+7 और C adj(sI-A) B = s है, अतः G(s) = s/(s^2+5s+7) है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1995,
+  "source": "GATE EE 1995 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Electromagnetics",
+  "topic": "Electrostatics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A spherical conductor of radius a with charge q is placed concentrically inside an uncharged and unearthed spherical conducting shell of inner and outer radii r1 and r2 respectively. Taking potential zero at infinity, the potential at any point P within the shell (r1 < r < r2) will be",
+  "options": [
+   "q/(4 pi epsilon_0 r)",
+   "q/(4 pi epsilon_0 a)",
+   "q/(4 pi epsilon_0 r2)",
+   "q/(4 pi epsilon_0 r1)"
+  ],
+  "answer": 2,
+  "solution": "Induced charge -q on the inner surface and +q on the outer surface make the shell an equipotential at q/(4 pi epsilon_0 r2).",
+  "question_hi": "त्रिज्या a और आवेश q वाला गोलीय चालक, आंतरिक व बाह्य त्रिज्या क्रमशः r1 और r2 वाले अनावेशित व अनर्थित गोलीय चालक कोश के अंदर संकेंद्री रखा है। अनंत पर विभव शून्य लेने पर, कोश के भीतर किसी बिंदु P (r1 < r < r2) पर विभव होगा",
+  "options_hi": [
+   "q/(4 pi epsilon_0 r)",
+   "q/(4 pi epsilon_0 a)",
+   "q/(4 pi epsilon_0 r2)",
+   "q/(4 pi epsilon_0 r1)"
+  ],
+  "solution_hi": "आंतरिक सतह पर प्रेरित आवेश -q और बाह्य सतह पर +q कोश को q/(4 pi epsilon_0 r2) विभव पर समविभव बनाते हैं।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1995,
+  "source": "GATE EE 1995 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Electromagnetics",
+  "topic": "Plane Waves",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A monochromatic plane electromagnetic wave travels in vacuum in the positive x direction. With E(x,t) = E0 cos(kx - omega t) a_y, the magnetic field is",
+  "options": [
+   "H(x,t) = H0 cos(kx - omega t) a_z",
+   "H(x,t) = H0 cos(kx - omega t - pi/2) a_z",
+   "H(x,t) = -H0 cos(kx - omega t) a_z",
+   "H(x,t) = -H0 cos(kx - omega t - pi/2) a_z"
+  ],
+  "answer": 0,
+  "solution": "E and H are in phase in vacuum and E x H must point along +x; a_y x a_z = a_x, so H is along +a_z in phase with E.",
+  "question_hi": "एकवर्णी समतल विद्युतचुंबकीय तरंग निर्वात में धनात्मक x दिशा में चलती है। E(x,t) = E0 cos(kx - omega t) a_y होने पर चुंबकीय क्षेत्र है",
+  "options_hi": [
+   "H(x,t) = H0 cos(kx - omega t) a_z",
+   "H(x,t) = H0 cos(kx - omega t - pi/2) a_z",
+   "H(x,t) = -H0 cos(kx - omega t) a_z",
+   "H(x,t) = -H0 cos(kx - omega t - pi/2) a_z"
+  ],
+  "solution_hi": "निर्वात में E और H समान कला में होते हैं और E x H, +x दिशा में होना चाहिए; a_y x a_z = a_x है, अतः H, E के समान कला में +a_z दिशा में है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1995,
+  "source": "GATE EE 1995 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Systems",
+  "topic": "Surge Impedance",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The surge impedance of a 400 km long overhead transmission line is 400 ohms. For a 200 km length of the same line, the surge impedance will be",
+  "options": [
+   "200 ohms",
+   "800 ohms",
+   "400 ohms",
+   "100 ohms"
+  ],
+  "answer": 2,
+  "solution": "Surge impedance sqrt(L/C) depends on per-unit-length parameters only, not on line length.",
+  "question_hi": "400 km लंबी शिरोपरि संचरण लाइन की सर्ज प्रतिबाधा 400 ओम है। उसी लाइन की 200 km लंबाई के लिए सर्ज प्रतिबाधा होगी",
+  "options_hi": [
+   "200 ओम",
+   "800 ओम",
+   "400 ओम",
+   "100 ओम"
+  ],
+  "solution_hi": "सर्ज प्रतिबाधा sqrt(L/C) केवल प्रति-इकाई-लंबाई प्राचलों पर निर्भर करती है, लाइन लंबाई पर नहीं।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1995,
+  "source": "GATE EE 1995 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Systems",
+  "topic": "Distribution Systems",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The main criterion for selection of the size of a distributor for a radial distribution system is",
+  "options": [
+   "voltage drop",
+   "corona loss",
+   "temperature rise",
+   "capital cost"
+  ],
+  "answer": 0,
+  "solution": "Distributors are sized mainly so that voltage drop to consumers stays within permissible limits.",
+  "question_hi": "रेडियल वितरण प्रणाली के लिए वितरक के आकार चयन का मुख्य मापदंड है",
+  "options_hi": [
+   "वोल्टेज पतन",
+   "कोरोना हानि",
+   "ताप वृद्धि",
+   "पूंजी लागत"
+  ],
+  "solution_hi": "वितरकों का आकार मुख्यतः इसलिए चुना जाता है कि उपभोक्ताओं तक वोल्टेज पतन अनुमेय सीमा में रहे।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1995,
+  "source": "GATE EE 1995 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Electric Circuits",
+  "topic": "Cable Insulation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The insulation resistance of a cable of length 10 km is 1 mega-ohm. For a length of 100 km of the same cable, the insulation resistance will be",
+  "options": [
+   "1 mega-ohm",
+   "10 mega-ohm",
+   "0.1 mega-ohm",
+   "0.01 mega-ohm"
+  ],
+  "answer": 2,
+  "solution": "Leakage paths of cable sections are in parallel, so insulation resistance is inversely proportional to length: 1 x 10/100 = 0.1 mega-ohm.",
+  "question_hi": "10 km लंबी केबल का विद्युतरोधन प्रतिरोध 1 मेगा-ओम है। उसी केबल की 100 km लंबाई के लिए विद्युतरोधन प्रतिरोध होगा",
+  "options_hi": [
+   "1 मेगा-ओम",
+   "10 मेगा-ओम",
+   "0.1 मेगा-ओम",
+   "0.01 मेगा-ओम"
+  ],
+  "solution_hi": "केबल खंडों के क्षरण पथ समांतर में होते हैं, अतः विद्युतरोधन प्रतिरोध लंबाई के व्युत्क्रमानुपाती है: 1 x 10/100 = 0.1 मेगा-ओम।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1995,
+  "source": "GATE EE 1995 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Measurements",
+  "topic": "Instrument Accuracy",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Four ammeters are available: M1 (3.5 digit dual slope, 20 A FS, +/-0.10% of FS), M2 (PMMC, 10 A FS, +/-0.20% of FS), M3 (electrodynamic, 5 A FS, +/-0.50% of FS), M4 (moving iron, 1 A FS, +/-1.00% of FS). A current of 1 A is to be measured. To obtain minimum error in the reading, one should select meter",
+  "options": [
+   "M1",
+   "M2",
+   "M3",
+   "M4"
+  ],
+  "answer": 3,
+  "solution": "Absolute errors are 0.02, 0.02, 0.025 and 0.01 A respectively; M4 gives the smallest error at 1 A.",
+  "question_hi": "चार ऐमीटर उपलब्ध हैं: M1 (3.5 अंक द्वि-ढलान, 20 A FS, FS का +/-0.10%), M2 (PMMC, 10 A FS, FS का +/-0.20%), M3 (विद्युतगतिक, 5 A FS, FS का +/-0.50%), M4 (चल लौह, 1 A FS, FS का +/-1.00%)। 1 A धारा मापनी है। पाठ्यांक में न्यूनतम त्रुटि के लिए मीटर चुनना चाहिए",
+  "options_hi": [
+   "M1",
+   "M2",
+   "M3",
+   "M4"
+  ],
+  "solution_hi": "निरपेक्ष त्रुटियाँ क्रमशः 0.02, 0.02, 0.025 और 0.01 A हैं; 1 A पर M4 सबसे छोटी त्रुटि देता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1995,
+  "source": "GATE EE 1995 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Digital Circuits",
+  "topic": "8085 Microprocessor",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In an 8085 microprocessor, after the execution of XRA A instruction",
+  "options": [
+   "the carry flag is set",
+   "the accumulator contains FFH",
+   "the zero flag is set",
+   "the accumulator contents are shifted left by one bit"
+  ],
+  "answer": 2,
+  "solution": "XRA A XORs the accumulator with itself, giving 00H, so the zero flag is set and carry is reset.",
+  "question_hi": "8085 माइक्रोप्रोसेसर में XRA A निर्देश के निष्पादन के बाद",
+  "options_hi": [
+   "कैरी फ्लैग सेट होता है",
+   "संचायक में FFH होता है",
+   "शून्य फ्लैग सेट होता है",
+   "संचायक की सामग्री एक बिट बाईं ओर खिसकती है"
+  ],
+  "solution_hi": "XRA A संचायक का स्वयं से XOR करता है, जिससे 00H मिलता है, अतः शून्य फ्लैग सेट और कैरी रीसेट होता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1995,
+  "source": "GATE EE 1995 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Electronics",
+  "topic": "Chopper",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A dc to dc transistor chopper supplied from a fixed voltage dc source feeds a fixed resistive-inductive load with a free-wheeling diode. The chopper operates at 1 kHz and 50% duty cycle. Without changing the average dc current through the load, to reduce the ripple content of load current, the control action needed will be",
+  "options": [
+   "increase the chopper frequency keeping its duty cycle constant",
+   "increase the chopper frequency and duty cycle in equal ratio",
+   "decrease only the chopper frequency",
+   "decrease only the duty cycle"
+  ],
+  "answer": 0,
+  "solution": "Average voltage (hence current) depends on duty cycle, while current ripple falls as switching frequency rises.",
+  "question_hi": "निश्चित वोल्टेज dc स्रोत से आपूर्त dc से dc ट्रांजिस्टर चॉपर मुक्त-चक्रण डायोड के साथ निश्चित प्रतिरोधी-प्रेरणिक भार को आपूर्ति करता है। चॉपर 1 kHz और 50% ड्यूटी चक्र पर कार्य करता है। भार में औसत dc धारा बदले बिना, भार धारा की ऊर्मिका घटाने के लिए आवश्यक नियंत्रण क्रिया होगी",
+  "options_hi": [
+   "ड्यूटी चक्र स्थिर रखकर चॉपर आवृत्ति बढ़ाना",
+   "चॉपर आवृत्ति और ड्यूटी चक्र समान अनुपात में बढ़ाना",
+   "केवल चॉपर आवृत्ति घटाना",
+   "केवल ड्यूटी चक्र घटाना"
+  ],
+  "solution_hi": "औसत वोल्टेज (अतः धारा) ड्यूटी चक्र पर निर्भर करता है, जबकि स्विचन आवृत्ति बढ़ने पर धारा ऊर्मिका घटती है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1995,
+  "source": "GATE EE 1995 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Electrical Machines",
+  "topic": "Induction Motor Drive",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An inverter supplying a balanced three-phase variable voltage variable frequency output feeds a three-phase induction motor rated 50 Hz, 440 V, with negligible stator resistance. During starting, current inrush can be avoided without sacrificing starting torque by suitably applying",
+  "options": [
+   "low voltage at rated frequency",
+   "low voltage keeping the V/f ratio constant",
+   "rated voltage at low frequency",
+   "rated voltage at rated frequency"
+  ],
+  "answer": 1,
+  "solution": "Keeping V/f constant keeps flux and torque capability at rated value while low frequency limits inrush current.",
+  "question_hi": "संतुलित त्रि-चरण परिवर्ती वोल्टेज परिवर्ती आवृत्ति निर्गम देने वाला इन्वर्टर 50 Hz, 440 V रेटिंग वाले त्रि-चरण प्रेरण मोटर को आपूर्ति करता है, जिसका स्टेटर प्रतिरोध नगण्य है। प्रारंभ के दौरान, प्रारंभ बलाघूर्ण त्यागे बिना धारा अंतर्वाह टाला जा सकता है",
+  "options_hi": [
+   "रेटेड आवृत्ति पर निम्न वोल्टेज लगाकर",
+   "V/f अनुपात स्थिर रखकर निम्न वोल्टेज लगाकर",
+   "निम्न आवृत्ति पर रेटेड वोल्टेज लगाकर",
+   "रेटेड आवृत्ति पर रेटेड वोल्टेज लगाकर"
+  ],
+  "solution_hi": "V/f स्थिर रखने से फ्लक्स और बलाघूर्ण क्षमता रेटेड मान पर रहती है, जबकि निम्न आवृत्ति अंतर्वाह धारा सीमित करती है।"
+ }
+]

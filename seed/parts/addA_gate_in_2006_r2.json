@@ -1,0 +1,236 @@
+[
+ {
+  "exam": "GATE-IN",
+  "year": 2006,
+  "source": "GATE IN 2006 solved paper https://www.mywbut.com/gate/gate%20solved%20papers/in/2006.pdf",
+  "subject": "Digital Circuits",
+  "topic": "Memory-mapped IO",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A memory-mapped I/O device has address 00F0H. Which 8085 sequence outputs accumulator content to it?",
+  "options": [
+   "LXI H,00F0H; MOV M,A",
+   "LXI H,00F0H; OUT M",
+   "LXI H,00F0H; OUT F0H",
+   "LXI H,00F0H; MOV A,M"
+  ],
+  "answer": 0,
+  "solution": "Memory-mapped output is a memory write MOV M,A.",
+  "question_hi": "स्मृति-मानचित्रित I/O युक्ति का पता 00F0H है। संचायक सामग्री भेजने का 8085 क्रम कौन-सा है?",
+  "options_hi": [
+   "विकल्प LXI H,00F0H; MOV M,A",
+   "विकल्प LXI H,00F0H; OUT M",
+   "विकल्प LXI H,00F0H; OUT F0H",
+   "विकल्प LXI H,00F0H; MOV A,M"
+  ],
+  "solution_hi": "स्मृति लेखन MOV M,A है।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2006,
+  "source": "GATE IN 2006 solved paper https://www.mywbut.com/gate/gate%20solved%20papers/in/2006.pdf",
+  "subject": "Instrumentation Engineering",
+  "topic": "Fibre displacement sensor",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a fibre-optic displacement sensor, ratio of output light intensity does NOT depend on",
+  "options": [
+   "numerical aperture of fibres",
+   "length of fibres",
+   "distance to mirror",
+   "reflectivity of mirror"
+  ],
+  "answer": 1,
+  "solution": "Common fibre length attenuation cancels in intensity ratio.",
+  "question_hi": "प्रकाश-तंतु विस्थापन संवेदक में निर्गम तीव्रता अनुपात किस पर निर्भर नहीं करता?",
+  "options_hi": [
+   "तंतुओं का संख्यात्मक द्वारक",
+   "तंतुओं की लंबाई",
+   "दर्पण से दूरी",
+   "दर्पण की परावर्तकता"
+  ],
+  "solution_hi": "सामान्य लंबाई क्षीणन निरस्त होता है।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2006,
+  "source": "GATE IN 2006 solved paper https://www.mywbut.com/gate/gate%20solved%20papers/in/2006.pdf",
+  "subject": "Electricity and Magnetism",
+  "topic": "Stretched wire resistance",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A wire of length l and resistance R is uniformly stretched to length αl at constant volume. New resistance is",
+  "options": [
+   "αR",
+   "α^2 R",
+   "R/α",
+   "R/α^2"
+  ],
+  "answer": 1,
+  "solution": "Area falls by α and length rises by α, so R'=α^2R.",
+  "question_hi": "लंबाई l और प्रतिरोध R वाला तार स्थिर आयतन पर αl तक खींचा जाता है। नया प्रतिरोध कितना है?",
+  "options_hi": [
+   "विकल्प αR",
+   "विकल्प α^2 R",
+   "विकल्प R/α",
+   "विकल्प R/α^2"
+  ],
+  "solution_hi": "क्षेत्रफल α गुना घटता है।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2006,
+  "source": "GATE IN 2006 solved paper https://www.mywbut.com/gate/gate%20solved%20papers/in/2006.pdf",
+  "subject": "Instrumentation Engineering",
+  "topic": "LVDT null voltage",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "LVDT secondary voltages at null are 1.0∠0° V and 1.0∠10° V in opposition. Null voltage magnitude is about",
+  "options": [
+   "0 V",
+   "0.014 V",
+   "0.174 V",
+   "2 V"
+  ],
+  "answer": 2,
+  "solution": "Difference magnitude=2 sin5°=0.174 V.",
+  "question_hi": "शून्य स्थिति पर LVDT द्वितीयक वोल्टेज 1.0∠0° V और 1.0∠10° V विरोध में हैं। शून्य वोल्टेज कितना है?",
+  "options_hi": [
+   "0 वोल्ट",
+   "0.014 वोल्ट",
+   "0.174 वोल्ट",
+   "2 वोल्ट"
+  ],
+  "solution_hi": "अंतर परिमाण 2 sin5° है।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2006,
+  "source": "GATE IN 2006 solved paper https://www.mywbut.com/gate/gate%20solved%20papers/in/2006.pdf",
+  "subject": "Digital Circuits",
+  "topic": "Boolean minimisation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "f(A,B,C)=Σm(0,1,2,3,5,6), A is MSB. Minimized expression is",
+  "options": [
+   "A' + (B xor C)",
+   "A + (B xor C)",
+   "A' + BC",
+   "ABC"
+  ],
+  "answer": 0,
+  "solution": "K-map gives A' plus B xor C terms.",
+  "question_hi": "f(A,B,C)=Σm(0,1,2,3,5,6) है। न्यूनतम व्यंजक क्या है?",
+  "options_hi": [
+   "विकल्प A' + (B xor C)",
+   "विकल्प A + (B xor C)",
+   "विकल्प A' + BC",
+   "विकल्प ABC"
+  ],
+  "solution_hi": "K-मानचित्र से A' और B xor C मिलता है।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2006,
+  "source": "GATE IN 2006 solved paper https://www.mywbut.com/gate/gate%20solved%20papers/in/2006.pdf",
+  "subject": "Digital Circuits",
+  "topic": "Twos complement shift",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 4-bit two's complement number N=a3a2a1a0 is copied to 6 bits as a3a3a2a1a01. Its value is",
+  "options": [
+   "32a3+2N+1",
+   "32a3-2N-1",
+   "2N-1",
+   "2N+1"
+  ],
+  "answer": 3,
+  "solution": "Sign extension then left shift with LSB 1 gives 2N+1.",
+  "question_hi": "4-बिट द्वि-पूरक संख्या N=a3a2a1a0 को 6 बिट में a3a3a2a1a01 लिखा जाता है। मान कितना है?",
+  "options_hi": [
+   "विकल्प 32a3+2N+1",
+   "विकल्प 32a3-2N-1",
+   "विकल्प 2N-1",
+   "विकल्प 2N+1"
+  ],
+  "solution_hi": "चिह्न विस्तार और बायाँ स्थानांतरण है।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2006,
+  "source": "GATE IN 2006 solved paper https://www.mywbut.com/gate/gate%20solved%20papers/in/2006.pdf",
+  "subject": "Control Systems",
+  "topic": "Feedforward control",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Control action recommended to reduce effect of a measurable disturbance at output is",
+  "options": [
+   "cascade control",
+   "P-D control",
+   "ratio control",
+   "feedback-feedforward control"
+  ],
+  "answer": 3,
+  "solution": "Measurable disturbance is compensated by feedforward with feedback.",
+  "question_hi": "मापनीय विक्षोभ का प्रभाव घटाने के लिए कौन-सा नियंत्रण उपयुक्त है?",
+  "options_hi": [
+   "कैस्केड नियंत्रण",
+   "P-D नियंत्रण",
+   "अनुपात नियंत्रण",
+   "पुनर्भरण-अग्रभरण नियंत्रण"
+  ],
+  "solution_hi": "मापनीय विक्षोभ का अग्रभरण प्रतिकार होता है।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2006,
+  "source": "GATE IN 2006 solved paper https://www.mywbut.com/gate/gate%20solved%20papers/in/2006.pdf",
+  "subject": "Instrumentation Engineering",
+  "topic": "Fibre numerical aperture",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Step-index fibre core index 1.501 and cladding index 1.499. Numerical aperture is",
+  "options": [
+   "0.077",
+   "0.501",
+   "1.499",
+   "1.501"
+  ],
+  "answer": 0,
+  "solution": "NA=√(1.501^2-1.499^2)=0.077.",
+  "question_hi": "चरण-सूचक तंतु के अपवर्तनांक 1.501 और 1.499 हैं। संख्यात्मक द्वारक कितना है?",
+  "options_hi": [
+   "विकल्प 0.077",
+   "विकल्प 0.501",
+   "विकल्प 1.499",
+   "विकल्प 1.501"
+  ],
+  "solution_hi": "NA वर्गों के अंतर का वर्गमूल है।"
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 2006,
+  "source": "GATE IN 2006 solved paper https://www.mywbut.com/gate/gate%20solved%20papers/in/2006.pdf",
+  "subject": "Instrumentation Engineering",
+  "topic": "LED fibre coupling",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Lambertian LED is butt-coupled to fibre of numerical aperture 0.077. Coupling efficiency is about",
+  "options": [
+   "7.70%",
+   "1.02%",
+   "0.60%",
+   "0.57%"
+  ],
+  "answer": 2,
+  "solution": "Efficiency≈NA^2=0.006=0.60%.",
+  "question_hi": "लैम्बर्टियन LED, 0.077 संख्यात्मक द्वारक वाले तंतु से जुड़ा है। युग्मन दक्षता कितनी है?",
+  "options_hi": [
+   "7.70 प्रतिशत",
+   "1.02 प्रतिशत",
+   "0.60 प्रतिशत",
+   "0.57 प्रतिशत"
+  ],
+  "solution_hi": "दक्षता लगभग NA^2 है।"
+ }
+]

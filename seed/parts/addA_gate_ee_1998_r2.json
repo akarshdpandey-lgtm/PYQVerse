@@ -1,0 +1,392 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 1998,
+  "source": "GATE EE 1998 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Electric Circuits",
+  "topic": "Resonance",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A circuit with a resistor, inductor and capacitor in series is resonant at f0 Hz. If all the component values are now doubled, the new resonant frequency is",
+  "options": [
+   "2f0",
+   "still f0",
+   "f0/4",
+   "f0/2"
+  ],
+  "answer": 3,
+  "solution": "f0 = 1/(2 pi sqrt(LC)); doubling L and C multiplies sqrt(LC) by 2, so frequency halves.",
+  "question_hi": "श्रेणी में प्रतिरोधक, प्रेरक और संधारित्र वाला परिपथ f0 Hz पर अनुनादी है। यदि अब सभी घटक मान दोगुने कर दिए जाएँ, तो नई अनुनाद आवृत्ति है",
+  "options_hi": [
+   "2f0",
+   "फिर भी f0",
+   "f0/4",
+   "f0/2"
+  ],
+  "solution_hi": "f0 = 1/(2 pi sqrt(LC)) है; L और C दोगुने करने से sqrt(LC) दोगुना हो जाता है, अतः आवृत्ति आधी हो जाती है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1998,
+  "source": "GATE EE 1998 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Electric Circuits",
+  "topic": "Inductor",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "It is desired to have a constant direct current i(t) through an ideal inductor L connected across a voltage source v(t). The nature of the voltage source v(t) must be",
+  "options": [
+   "constant voltage",
+   "linearly increasing voltage",
+   "an ideal impulse",
+   "exponentially increasing voltage"
+  ],
+  "answer": 2,
+  "solution": "i = (1/L) integral of v dt; a step of current needs an impulse of voltage at t = 0 and zero thereafter.",
+  "question_hi": "वोल्टेज स्रोत v(t) के सिरों पर जुड़े आदर्श प्रेरक L में स्थिर दिष्ट धारा i(t) चाहिए। वोल्टेज स्रोत v(t) की प्रकृति होनी चाहिए",
+  "options_hi": [
+   "स्थिर वोल्टेज",
+   "रैखिक रूप से बढ़ता वोल्टेज",
+   "आदर्श आवेग",
+   "चरघातांकी रूप से बढ़ता वोल्टेज"
+  ],
+  "solution_hi": "i = (1/L) v dt का समाकल है; धारा के सोपान के लिए t = 0 पर वोल्टेज आवेग और उसके बाद शून्य चाहिए।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1998,
+  "source": "GATE EE 1998 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Electromagnetics",
+  "topic": "Electromagnetic Induction",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The laws of electromagnetic induction (Faraday's and Lenz's laws) are summarized in the equation",
+  "options": [
+   "e = iR",
+   "e = L di/dt",
+   "e = -d(psi)/dt",
+   "none of the above"
+  ],
+  "answer": 2,
+  "solution": "Faraday's law with Lenz's sign gives induced emf e = -d(psi)/dt, opposing the change of flux linkage.",
+  "question_hi": "विद्युतचुंबकीय प्रेरण के नियम (फैराडे और लेंज़ के नियम) निम्न समीकरण में सारांशित हैं",
+  "options_hi": [
+   "e = iR",
+   "e = L di/dt",
+   "e = -d(psi)/dt",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "लेंज़ चिह्न सहित फैराडे नियम प्रेरित emf e = -d(psi)/dt देता है, जो फ्लक्स बंधन के परिवर्तन का विरोध करता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1998,
+  "source": "GATE EE 1998 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Electrical Machines",
+  "topic": "Transformer",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The magnetizing current in a transformer is rich in",
+  "options": [
+   "3rd harmonic",
+   "5th harmonic",
+   "7th harmonic",
+   "13th harmonic"
+  ],
+  "answer": 0,
+  "solution": "Core saturation makes magnetizing current peaky, dominated by the third harmonic component.",
+  "question_hi": "ट्रांसफार्मर में चुंबकन धारा समृद्ध होती है",
+  "options_hi": [
+   "3rd हार्मोनिक में",
+   "5th हार्मोनिक में",
+   "7th हार्मोनिक में",
+   "13th हार्मोनिक में"
+  ],
+  "solution_hi": "कोर संतृप्ति चुंबकन धारा को शिखरयुक्त बनाती है, जिसमें तृतीय हार्मोनिक घटक प्रधान होता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1998,
+  "source": "GATE EE 1998 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Systems",
+  "topic": "Series Compensation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Series capacitive compensation in EHV transmission lines is used to",
+  "options": [
+   "reduce the line loading",
+   "improve the stability of the system",
+   "reduce the voltage profile",
+   "improve the protection of the line"
+  ],
+  "answer": 1,
+  "solution": "Series capacitors cancel part of line inductive reactance, raising power transfer limit and improving stability.",
+  "question_hi": "EHV संचरण लाइनों में श्रेणी धारितीय क्षतिपूर्ति का उपयोग होता है",
+  "options_hi": [
+   "लाइन भारण घटाने के लिए",
+   "प्रणाली की स्थिरता सुधारने के लिए",
+   "वोल्टेज प्रोफ़ाइल घटाने के लिए",
+   "लाइन की सुरक्षा सुधारने के लिए"
+  ],
+  "solution_hi": "श्रेणी संधारित्र लाइन प्रेरणिक प्रतिघात का भाग निरस्त करते हैं, जिससे शक्ति स्थानांतरण सीमा बढ़ती है और स्थिरता सुधरती है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1998,
+  "source": "GATE EE 1998 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Systems",
+  "topic": "HVDC",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Bulk power transmission over long HVDC lines is preferred on account of",
+  "options": [
+   "low cost of HVDC terminals",
+   "no harmonic problems",
+   "minimum line power losses",
+   "simple protection"
+  ],
+  "answer": 2,
+  "solution": "DC lines have no reactive power flow or skin effect, giving lower losses for long-distance bulk transmission.",
+  "question_hi": "लंबी HVDC लाइनों पर थोक शक्ति संचरण को प्राथमिकता दी जाती है",
+  "options_hi": [
+   "HVDC टर्मिनलों की कम लागत के कारण",
+   "हार्मोनिक समस्या न होने के कारण",
+   "न्यूनतम लाइन शक्ति हानि के कारण",
+   "सरल सुरक्षा के कारण"
+  ],
+  "solution_hi": "DC लाइनों में प्रतिघाती शक्ति प्रवाह या स्किन प्रभाव नहीं होता, जिससे लंबी दूरी के थोक संचरण में हानि कम होती है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1998,
+  "source": "GATE EE 1998 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Signals and Systems",
+  "topic": "Time Delay",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The output of a linear time invariant control system is c(t) for a certain input r(t). If r(t) is modified by passing it through a block whose transfer function is e^-s and then applied to the system, the modified output of the system would be",
+  "options": [
+   "c(t)/(1+e^t)",
+   "c(t)/(1+e^-t)",
+   "c(t-1) u(t-1)",
+   "c(t) u(t-1)"
+  ],
+  "answer": 2,
+  "solution": "e^-s is a unit time delay, so the output is the delayed response c(t-1) u(t-1).",
+  "question_hi": "किसी निवेश r(t) के लिए रैखिक समय-अपरिवर्ती नियंत्रण प्रणाली का निर्गम c(t) है। यदि r(t) को e^-s स्थानांतरण फलन वाले ब्लॉक से गुज़ारकर प्रणाली पर लगाया जाए, तो प्रणाली का संशोधित निर्गम होगा",
+  "options_hi": [
+   "c(t)/(1+e^t)",
+   "c(t)/(1+e^-t)",
+   "c(t-1) u(t-1)",
+   "c(t) u(t-1)"
+  ],
+  "solution_hi": "e^-s इकाई समय विलंब है, अतः निर्गम विलंबित अनुक्रिया c(t-1) u(t-1) है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1998,
+  "source": "GATE EE 1998 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Control Systems",
+  "topic": "Compensator",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Phase lead compensation is used to",
+  "options": [
+   "increase rise time and decrease overshoot",
+   "decrease both rise time and overshoot",
+   "increase both rise time and overshoot",
+   "decrease rise time and increase overshoot"
+  ],
+  "answer": 1,
+  "solution": "Lead compensation adds phase margin and bandwidth, reducing both rise time and overshoot.",
+  "question_hi": "कला अग्रता क्षतिपूर्ति का उपयोग होता है",
+  "options_hi": [
+   "उत्थान समय बढ़ाने और अतिक्षेप घटाने के लिए",
+   "उत्थान समय और अतिक्षेप दोनों घटाने के लिए",
+   "उत्थान समय और अतिक्षेप दोनों बढ़ाने के लिए",
+   "उत्थान समय घटाने और अतिक्षेप बढ़ाने के लिए"
+  ],
+  "solution_hi": "अग्रता क्षतिपूर्ति कला मार्जिन और बैंडविड्थ बढ़ाती है, जिससे उत्थान समय और अतिक्षेप दोनों घटते हैं।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1998,
+  "source": "GATE EE 1998 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Engineering Mathematics",
+  "topic": "Linear Equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A set of linear equations is represented by the matrix equation Ax = b. The necessary condition for the existence of a solution for this system is",
+  "options": [
+   "A must be invertible",
+   "b must be linearly dependent on the columns of A",
+   "b must be linearly independent of the columns of A",
+   "none of the above"
+  ],
+  "answer": 1,
+  "solution": "A solution exists only if b lies in the column space of A, i.e. rank[A] = rank[A|b].",
+  "question_hi": "रैखिक समीकरणों का समुच्चय मैट्रिक्स समीकरण Ax = b से निरूपित है। इस प्रणाली के हल के अस्तित्व की आवश्यक शर्त है",
+  "options_hi": [
+   "A व्युत्क्रमणीय होना चाहिए",
+   "b, A के स्तंभों पर रैखिक रूप से आश्रित होना चाहिए",
+   "b, A के स्तंभों से रैखिक रूप से स्वतंत्र होना चाहिए",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "हल तभी अस्तित्व में है जब b, A के स्तंभ समष्टि में हो, अर्थात rank[A] = rank[A|b] हो।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1998,
+  "source": "GATE EE 1998 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Engineering Mathematics",
+  "topic": "Eigenvalues",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The vector [1, 2, -1]^T is an eigenvector of A = [[-2,2,-3],[2,1,-6],[-1,-2,0]]. The corresponding eigenvalue is",
+  "options": [
+   "1",
+   "2",
+   "5",
+   "-1"
+  ],
+  "answer": 2,
+  "solution": "A[1,2,-1]^T = [5,10,-5]^T = 5[1,2,-1]^T, so the eigenvalue is 5.",
+  "question_hi": "सदिश [1, 2, -1]^T, A = [[-2,2,-3],[2,1,-6],[-1,-2,0]] का आइगेनसदिश है। संगत आइगेनमान है",
+  "options_hi": [
+   "1",
+   "2",
+   "5",
+   "-1"
+  ],
+  "solution_hi": "A[1,2,-1]^T = [5,10,-5]^T = 5[1,2,-1]^T है, अतः आइगेनमान 5 है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1998,
+  "source": "GATE EE 1998 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Engineering Mathematics",
+  "topic": "Eigenvalues",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "For A = [[2,0,0,-1],[0,1,0,0],[0,0,3,0],[-1,0,0,4]], the sum of the eigenvalues of matrix A is",
+  "options": [
+   "10",
+   "-10",
+   "24",
+   "22"
+  ],
+  "answer": 0,
+  "solution": "Sum of eigenvalues equals trace of A = 2+1+3+4 = 10.",
+  "question_hi": "A = [[2,0,0,-1],[0,1,0,0],[0,0,3,0],[-1,0,0,4]] के लिए, मैट्रिक्स A के आइगेनमानों का योग है",
+  "options_hi": [
+   "10",
+   "-10",
+   "24",
+   "22"
+  ],
+  "solution_hi": "आइगेनमानों का योग A के ट्रेस के बराबर है = 2+1+3+4 = 10।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1998,
+  "source": "GATE EE 1998 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Digital Circuits",
+  "topic": "TTL Logic",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In standard TTL gates, the totem pole output stage is primarily used to",
+  "options": [
+   "increase the noise margin of the gate",
+   "decrease the output switching delay",
+   "facilitate a wired OR logic connection",
+   "increase the output impedance of the circuit"
+  ],
+  "answer": 1,
+  "solution": "The active pull-up of the totem pole charges load capacitance quickly, reducing propagation delay.",
+  "question_hi": "मानक TTL गेटों में, टोटेम पोल निर्गम चरण मुख्यतः उपयोग होता है",
+  "options_hi": [
+   "गेट का शोर मार्जिन बढ़ाने के लिए",
+   "निर्गम स्विचन विलंब घटाने के लिए",
+   "वायर्ड OR तर्क संयोजन सुगम बनाने के लिए",
+   "परिपथ की निर्गम प्रतिबाधा बढ़ाने के लिए"
+  ],
+  "solution_hi": "टोटेम पोल का सक्रिय पुल-अप भार धारिता को शीघ्र आवेशित करता है, जिससे संचरण विलंब घटता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1998,
+  "source": "GATE EE 1998 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Analog Circuits",
+  "topic": "Current Mirror",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "One of the applications of a current mirror is",
+  "options": [
+   "output current limiting",
+   "obtaining a very high current gain",
+   "current feedback",
+   "temperature stabilized biasing"
+  ],
+  "answer": 3,
+  "solution": "Current mirrors provide stable, temperature-tracking bias currents in integrated circuits.",
+  "question_hi": "धारा दर्पण का एक अनुप्रयोग है",
+  "options_hi": [
+   "निर्गम धारा सीमित करना",
+   "अत्यधिक उच्च धारा लब्धि प्राप्त करना",
+   "धारा पुनर्भरण",
+   "तापमान-स्थिर अभिनति"
+  ],
+  "solution_hi": "धारा दर्पण एकीकृत परिपथों में स्थिर, तापमान-अनुगामी अभिनति धाराएँ प्रदान करते हैं।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1998,
+  "source": "GATE EE 1998 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Electronics",
+  "topic": "Power Devices",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The uncontrolled electronic switch employed in power electronic converters is",
+  "options": [
+   "thyristor",
+   "bipolar junction transistor",
+   "diode",
+   "MOSFET"
+  ],
+  "answer": 2,
+  "solution": "A diode has no control terminal; its conduction is decided only by circuit voltages and currents.",
+  "question_hi": "शक्ति इलेक्ट्रॉनिक परिवर्तकों में प्रयुक्त अनियंत्रित इलेक्ट्रॉनिक स्विच है",
+  "options_hi": [
+   "थायरिस्टर",
+   "द्विध्रुवी संधि ट्रांजिस्टर",
+   "डायोड",
+   "MOSFET"
+  ],
+  "solution_hi": "डायोड में कोई नियंत्रण टर्मिनल नहीं होता; इसका चालन केवल परिपथ वोल्टेज और धाराओं से तय होता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1998,
+  "source": "GATE EE 1998 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Electronics",
+  "topic": "MOSFET",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The MOSFET switch in its on-state may be considered equivalent to a",
+  "options": [
+   "resistor",
+   "inductor",
+   "capacitor",
+   "battery"
+  ],
+  "answer": 0,
+  "solution": "In the on state a power MOSFET behaves as a resistance R_DS(on) between drain and source.",
+  "question_hi": "MOSFET स्विच अपनी ऑन-अवस्था में समतुल्य माना जा सकता है",
+  "options_hi": [
+   "प्रतिरोधक के",
+   "प्रेरक के",
+   "संधारित्र के",
+   "बैटरी के"
+  ],
+  "solution_hi": "ऑन अवस्था में शक्ति MOSFET ड्रेन और स्रोत के बीच प्रतिरोध R_DS(on) की तरह व्यवहार करता है।"
+ }
+]

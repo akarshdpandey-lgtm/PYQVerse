@@ -1,0 +1,158 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2008,
+  "source": "GATE EC 2008 Q11 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2008/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Communications",
+  "topic": "TDM",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Four messages band limited to W, W, 2W and 3W respectively are to be multiplexed using Time Division Multiplexing (TDM). The minimum bandwidth required for transmission of this TDM signal is",
+  "options": [
+   "W",
+   "3W",
+   "6W",
+   "7W"
+  ],
+  "answer": 3,
+  "solution": "Nyquist sample rates sum to 2W+2W+4W+6W = 14W samples/s; minimum transmission bandwidth is half the sample rate, 7W.",
+  "question_hi": "W, W, 2W और 3W तक बैंड सीमित चार संदेशों को समय विभाजन बहुसंकेतन (TDM) से बहुसंकेतित करना है। इस TDM संकेत के संचरण के लिए न्यूनतम बैंडविड्थ है",
+  "options_hi": [
+   "W",
+   "3W",
+   "6W",
+   "7W"
+  ],
+  "solution_hi": "Nyquist प्रतिचयन दरों का योग 14W नमूने/सेकंड है; न्यूनतम संचरण बैंडविड्थ उसकी आधी, 7W, है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2008,
+  "source": "GATE EC 2008 Q12 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2008/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Communications",
+  "topic": "Quantization",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A speech signal, band limited to 4 kHz and peak voltage varying between +5 V and -5 V, is sampled at the Nyquist rate. Each sample is quantized and represented by 8 bits. Assuming the signal to be uniformly distributed between its peak values, the signal to noise ratio at the quantizer output is",
+  "options": [
+   "16 dB",
+   "32 dB",
+   "48 dB",
+   "64 dB"
+  ],
+  "answer": 2,
+  "solution": "For a uniformly distributed signal with 8-bit quantization, SNR is about 6.02 x 8 = 48 dB.",
+  "question_hi": "4 kHz तक बैंड सीमित और +5 V से -5 V के बीच शिखर वोल्टता वाला वाक् संकेत Nyquist दर पर प्रतिचयित है। प्रत्येक नमूना 8 बिट में क्वांटाइज़ किया गया है। संकेत को शिखर मानों के बीच एकसमान वितरित मानते हुए क्वांटाइज़र निर्गम पर संकेत-शोर अनुपात है",
+  "options_hi": [
+   "16 dB",
+   "32 dB",
+   "48 dB",
+   "64 dB"
+  ],
+  "solution_hi": "8-बिट क्वांटाइज़ेशन के लिए SNR लगभग 6.02 x 8 = 48 dB होता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2008,
+  "source": "GATE EC 2008 Q13 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2008/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Communications",
+  "topic": "PCM Bandwidth",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A speech signal, band limited to 4 kHz and peak voltage varying between +5 V and -5 V, is sampled at the Nyquist rate. Each sample is quantized and represented by 8 bits. If the bits 0 and 1 are transmitted using bipolar pulses, the minimum bandwidth required for distortion free transmission is",
+  "options": [
+   "64 kHz",
+   "32 kHz",
+   "8 kHz",
+   "4 kHz"
+  ],
+  "answer": 1,
+  "solution": "Sample rate is 8 kHz and 8 bits per sample give 64 kbps; bipolar (AMI-type) signalling needs minimum bandwidth half the bit rate, 32 kHz.",
+  "question_hi": "4 kHz तक बैंड सीमित वाक् संकेत Nyquist दर पर प्रतिचयित है। प्रत्येक नमूना 8 बिट में निरूपित है। यदि बिट 0 और 1 द्विध्रुवी स्पंदों से भेजे जाएँ, तो विरूपण-मुक्त संचरण के लिए न्यूनतम बैंडविड्थ है",
+  "options_hi": [
+   "64 kHz",
+   "32 kHz",
+   "8 kHz",
+   "4 kHz"
+  ],
+  "solution_hi": "प्रतिचयन दर 8 kHz और 8 बिट प्रति नमूना से 64 kbps मिलता है; द्विध्रुवी संकेतन को न्यूनतम बैंडविड्थ बिट दर की आधी, 32 kHz, चाहिए।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2008,
+  "source": "GATE EC 2008 Q40 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2008/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Electromagnetics",
+  "topic": "Antennas",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "At 20 GHz, the gain of a parabolic dish antenna of 1 metre diameter and 70% efficiency is",
+  "options": [
+   "15 dB",
+   "25 dB",
+   "35 dB",
+   "45 dB"
+  ],
+  "answer": 3,
+  "solution": "lambda = 1.5 cm; G = 0.7 (pi D/lambda)^2 = 0.7 x (209)^2, about 3.1 x 10^4, i.e. about 45 dB.",
+  "question_hi": "20 GHz पर, 1 मीटर व्यास और 70% दक्षता वाले परवलयिक डिश एंटेना का लाभ है",
+  "options_hi": [
+   "15 dB",
+   "25 dB",
+   "35 dB",
+   "45 dB"
+  ],
+  "solution_hi": "lambda = 1.5 cm; G = 0.7 (pi D/lambda)^2 लगभग 3.1 x 10^4, अर्थात लगभग 45 dB है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2008,
+  "source": "GATE EC 2008 Q63 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2008/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Engineering Mathematics",
+  "topic": "Complex Analysis",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The equation sin(z) = 10 has",
+  "options": [
+   "no real or complex solution",
+   "exactly two distinct complex solutions",
+   "a unique solution",
+   "an infinite number of complex solutions"
+  ],
+  "answer": 3,
+  "solution": "sin(z) is periodic and unbounded in the complex plane; sin(z) = 10 has infinitely many complex solutions spaced by 2 pi.",
+  "question_hi": "समीकरण sin(z) = 10 के हैं",
+  "options_hi": [
+   "no real or complex solution",
+   "exactly two distinct complex solutions",
+   "a unique solution",
+   "an infinite number of complex solutions"
+  ],
+  "solution_hi": "sin(z) सम्मिश्र तल में आवर्ती और अपरिबद्ध है; sin(z) = 10 के अनंत सम्मिश्र हल हैं।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2008,
+  "source": "GATE EC 2008 Q82 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2008/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Signals and Systems",
+  "topic": "Laplace Transform",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A linear, time-invariant, causal continuous time system has a rational transfer function with simple poles at s = -2 and s = -4, and one simple zero at s = -1. A unit step u(t) is applied at the input of the system. At steady state, the output has a constant value of 1. The impulse response of this system is",
+  "options": [
+   "[exp(-2t) + exp(-4t)]u(t)",
+   "[ -4exp(-2t) + 12exp(-4t) - exp(-t)]u(t)",
+   "[-4exp(-2t) + 12exp(-4t)]u(t)",
+   "[-0.5exp(-2t) + 1.5exp(-4t)]u(t)"
+  ],
+  "answer": 2,
+  "solution": "H(s) = k(s+1)/((s+2)(s+4)) and H(0) = k/8 = 1 gives k = 8; partial fractions give -4/(s+2) + 12/(s+4), whose inverse transform is [-4exp(-2t) + 12exp(-4t)]u(t).",
+  "question_hi": "रैखिक, समय-अपरिवर्ती, कारणात्मक सतत-समय तंत्र के स्थानांतरण फलन के सरल ध्रुव s = -2 और s = -4 पर और एक सरल शून्य s = -1 पर है। निवेश पर एकक चरण u(t) दिया गया है। स्थायी अवस्था में निर्गम का स्थिर मान 1 है। इस तंत्र की आवेग अनुक्रिया है",
+  "options_hi": [
+   "[exp(-2t) + exp(-4t)]u(t)",
+   "[ -4exp(-2t) + 12exp(-4t) - exp(-t)]u(t)",
+   "[-4exp(-2t) + 12exp(-4t)]u(t)",
+   "[-0.5exp(-2t) + 1.5exp(-4t)]u(t)"
+  ],
+  "solution_hi": "H(s) = k(s+1)/((s+2)(s+4)) और H(0) = k/8 = 1 से k = 8; आंशिक भिन्नों से आवेग अनुक्रिया [-4exp(-2t) + 12exp(-4t)]u(t) मिलती है।"
+ }
+]

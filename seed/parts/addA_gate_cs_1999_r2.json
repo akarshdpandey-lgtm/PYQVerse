@@ -1,0 +1,106 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 1999,
+  "source": "GATE CS 1999 Q2.20; ExamGoal paper PDF with answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-1999/en.pdf (Q8 there); answer cross-verified against GATEOverflow GO-PDFs (github.com/GATEOverflow/GO-PDFs/releases/tag/gatecse-2026) answer key",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Greedy Algorithms",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The minimum number of record movements required to merge five files A (with 10 records), B (with 20 records), C (with 15 records), D (with 5 records) and E (with 25 records) is",
+  "options": [
+   "165",
+   "90",
+   "75",
+   "65"
+  ],
+  "answer": 0,
+  "solution": "Optimal merge pattern (Huffman-like): merge 5+10=15, then 15+15=30, then 20+25=45, then 30+45=75. Total movements = 15+30+45+75 = 165.",
+  "question_hi": "पाँच फ़ाइलों A (10 रिकॉर्ड), B (20 रिकॉर्ड), C (15 रिकॉर्ड), D (5 रिकॉर्ड) और E (25 रिकॉर्ड) को मर्ज करने के लिए आवश्यक न्यूनतम रिकॉर्ड मूवमेंट हैं",
+  "options_hi": [
+   "165",
+   "90",
+   "75",
+   "65"
+  ],
+  "solution_hi": "इष्टतम मर्ज क्रम: 5+10=15, 15+15=30, 20+25=45, 30+45=75। कुल मूवमेंट = 15+30+45+75 = 165।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1999,
+  "source": "GATE CS 1999 Q2.16; ExamGoal paper PDF with answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-1999/en.pdf (Q11 there); answer cross-verified against GATEOverflow GO-PDFs (github.com/GATEOverflow/GO-PDFs/releases/tag/gatecse-2026) answer key",
+  "subject": "Digital Circuits",
+  "topic": "Adder",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The number of full and half-adders required to add 16-bit numbers is:",
+  "options": [
+   "8 half-adders, 8 full-adders",
+   "1 half-adder, 15 full-adders",
+   "16 half-adders, 0 full-adders",
+   "4 half-adders, 12 full-adders"
+  ],
+  "answer": 1,
+  "solution": "The least significant bit needs no incoming carry, so one half-adder suffices there; the remaining 15 bit positions each need a full-adder to include the carry-in.",
+  "question_hi": "16-बिट संख्याओं को जोड़ने के लिए आवश्यक पूर्ण (full) और अर्ध (half) एडरों की संख्या है",
+  "options_hi": [
+   "8 अर्ध-एडर, 8 पूर्ण-एडर",
+   "1 अर्ध-एडर, 15 पूर्ण-एडर",
+   "16 अर्ध-एडर, 0 पूर्ण-एडर",
+   "4 अर्ध-एडर, 12 पूर्ण-एडर"
+  ],
+  "solution_hi": "सबसे कम महत्वपूर्ण बिट पर कैरी-इन नहीं होता, वहाँ अर्ध-एडर पर्याप्त है; शेष 15 स्थानों पर कैरी सहित पूर्ण-एडर चाहिए।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1999,
+  "source": "GATE CS 1999 Q2.12; ExamGoal paper PDF with answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-1999/en.pdf (Q42 there); answer cross-verified against GATEOverflow GO-PDFs (github.com/GATEOverflow/GO-PDFs/releases/tag/gatecse-2026) answer key",
+  "subject": "Operating Systems",
+  "topic": "Context Switch",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following actions is/are typically not performed by the operating system when switching context from process A to process B ?",
+  "options": [
+   "Saving current register values and restoring saved register values for process B",
+   "Changing address translation tables.",
+   "Swapping out the memory image of process A to the disk.",
+   "Invalidating the translation look-aside buffer."
+  ],
+  "answer": 2,
+  "solution": "On a context switch the OS saves/restores registers, switches address-translation tables and invalidates/updates TLB entries, but it does not swap the whole memory image of the outgoing process to disk; that is done only under memory pressure.",
+  "question_hi": "प्रोसेस A से प्रोसेस B पर संदर्भ (context) बदलते समय ऑपरेटिंग सिस्टम द्वारा सामान्यतः कौन-सी क्रिया नहीं की जाती है?",
+  "options_hi": [
+   "वर्तमान रजिस्टर मान सहेजना और प्रोसेस B के सहेजे रजिस्टर मान पुनः स्थापित करना",
+   "एड्रेस अनुवाद तालिकाएँ बदलना",
+   "प्रोसेस A की मेमोरी छवि को डिस्क पर स्वैप आउट करना",
+   "ट्रांसलेशन लुक-असाइड बफ़र (TLB) को अमान्य करना"
+  ],
+  "solution_hi": "संदर्भ परिवर्तन पर रजिस्टर सहेजे/पुनः स्थापित होते हैं, एड्रेस तालिकाएँ बदलती हैं और TLB अमान्य होता है, परंतु पूरी मेमोरी छवि डिस्क पर स्वैप नहीं की जाती।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1999,
+  "source": "GATE CS 1999 Q1.10; ExamGoal paper PDF with answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-1999/en.pdf (Q46 there); answer cross-verified against GATEOverflow GO-PDFs (github.com/GATEOverflow/GO-PDFs/releases/tag/gatecse-2026) answer key",
+  "subject": "Operating Systems",
+  "topic": "Disk Scheduling",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following disk scheduling strategies is likely to give the best throughput?",
+  "options": [
+   "Farthest cylinder next",
+   "Nearest cylinder next",
+   "First come first served",
+   "Elevator algorithm"
+  ],
+  "answer": 1,
+  "solution": "Nearest cylinder next (SSTF-like) minimises seek distance on each request, giving the best throughput among the listed strategies (though it can starve far requests).",
+  "question_hi": "कौन-सी डिस्क शेड्यूलिंग रणनीति सर्वोत्तम थ्रूपुट देने की संभावना रखती है?",
+  "options_hi": [
+   "सबसे दूर का सिलिंडर अगला",
+   "सबसे निकट का सिलिंडर अगला",
+   "पहले आओ पहले पाओ (FCFS)",
+   "एलिवेटर एल्गोरिथ्म"
+  ],
+  "solution_hi": "निकटतम सिलिंडर अगला चुनने से प्रत्येक अनुरोध पर सीक दूरी न्यूनतम होती है, इसलिए थ्रूपुट सर्वोत्तम रहता है।"
+ }
+]

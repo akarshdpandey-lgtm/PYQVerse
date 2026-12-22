@@ -1,0 +1,184 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2002,
+  "source": "GATE CS 2002 Q2-3; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2002/#q-gate-cse-digital-logic-boolean-algebra-103 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2002/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Digital Circuits",
+  "topic": "Boolean Algebra",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Let f(A,B) = A' + B. Simplified expression for function f(f(x+y,y),z) is",
+  "options": [
+   "x' + z",
+   "xyz",
+   "xy' + z",
+   "None of the above"
+  ],
+  "answer": 2,
+  "solution": "f(A,B) = A' + B. f(x+y, y) = (x+y)' + y = x'y' + y = x' + y. Then f(x'+y, z) = (x'+y)' + z = xy' + z.",
+  "question_hi": "मान लीजिए f(A,B) = A' + B। फलन f(f(x+y,y),z) का सरलीकृत व्यंजक है",
+  "options_hi": [
+   "x' + z",
+   "xyz",
+   "xy' + z",
+   "None of the above"
+  ],
+  "solution_hi": "f(x+y,y) = (x+y)' + y = x' + y; फिर f(x'+y,z) = (x'+y)' + z = xy' + z।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2002,
+  "source": "GATE CS 2002 Q2.9; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2002/#q-gate-cse-data-structure-n-ary-tree-5 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2002/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Data Structures and Algorithms",
+  "topic": "N Ary Tree",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The number of leaf nodes in a rooted tree of n nodes, with each node having 0 or 3 children is",
+  "options": [
+   "n/2",
+   "$\\frac{(n-1)}{3}$",
+   "$\\frac{(n-1)}{2}$",
+   "$\\frac{(2n+1)}{3}$"
+  ],
+  "answer": 3,
+  "solution": "Let I = internal nodes, L = leaves, I+L = n and edges: n-1 = 3I (each internal node has 3 children). So I = (n-1)/3 and L = n - I = (2n+1)/3.",
+  "question_hi": "n नोडों वाले मूलयुक्त वृक्ष में पत्ती नोडों की संख्या, जहाँ प्रत्येक नोड के 0 या 3 बच्चे हैं, है",
+  "options_hi": [
+   "n/2",
+   "$\\frac{(n-1)}{3}$",
+   "$\\frac{(n-1)}{2}$",
+   "$\\frac{(2n+1)}{3}$"
+  ],
+  "solution_hi": "आंतरिक नोड I हों तो n-1 = 3I, अर्थात I = (n-1)/3; पत्तियाँ L = n - I = (2n+1)/3।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2002,
+  "source": "GATE CS 2002 Q2.12; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2002/#q-gate-cse-data-structure-avl-tree-10 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2002/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Avl Tree",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A weight-balanced tree is a binary tree in which for each node, the number of nodes in the left sub tree is at least half and at most twice the number of nodes in the right sub tree. The maximum possible height (number of nodes on the path from the root to the furthest leaf) of such a tree on n nodes is best described by which of the following ?",
+  "options": [
+   "$log_{2}n$",
+   "$log_{4/3}n$",
+   "$log_{3}n$",
+   "$log_{3/2}n$"
+  ],
+  "answer": 3,
+  "solution": "In a weight-balanced tree the heavier side can hold at most 2/3 of the nodes, so height grows like log base 3/2 of n.",
+  "question_hi": "भार-संतुलित वृक्ष वह द्विआधारी वृक्ष है जिसमें प्रत्येक नोड के लिए बाएँ उपवृक्ष के नोडों की संख्या दाएँ उपवृक्ष के नोडों की संख्या की कम से कम आधी और अधिकतम दोगुनी होती है। n नोडों वाले ऐसे वृक्ष की अधिकतम संभव ऊँचाई (मूल से सबसे दूर पत्ती तक के पथ पर नोडों की संख्या) निम्न में से किससे सर्वोत्तम वर्णित होती है?",
+  "options_hi": [
+   "$log_{2}n$",
+   "$log_{4/3}n$",
+   "$log_{3}n$",
+   "$log_{3/2}n$"
+  ],
+  "solution_hi": "भारी पक्ष में अधिकतम 2/3 नोड हो सकते हैं, इसलिए ऊँचाई log_{3/2} n की कोटि की होती है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2002,
+  "source": "GATE CS 2002 Q1.3; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2002/#q-gate-cse-algorithm-recurrence-relation-29 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2002/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Recurrence Relation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The solution to the recurrence equation $T(2^{k})=3T(2^{k-1})+1,T(1)=1$ is",
+  "options": [
+   "$2^{k}$",
+   "$\\frac{3^{k+1}-1}{2}$",
+   "$3^{\\log_{2} k}$",
+   "$2^{\\log_{3} k}$"
+  ],
+  "answer": 1,
+  "solution": "Unrolling: T(2^k) = 3^k T(1) + (3^k - 1)/(3 - 1) = 3^k + (3^k - 1)/2 = (3^(k+1) - 1)/2.",
+  "question_hi": "पुनरावृत्ति समीकरण $T(2^{k})=3T(2^{k-1})+1, T(1)=1$ का हल है",
+  "options_hi": [
+   "$2^{k}$",
+   "$\\frac{3^{k+1}-1}{2}$",
+   "$3^{\\log_{2} k}$",
+   "$2^{\\log_{3} k}$"
+  ],
+  "solution_hi": "विस्तार करने पर T(2^k) = 3^k + (3^k - 1)/2 = (3^(k+1) - 1)/2 मिलता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2002,
+  "source": "GATE CS 2002 Q2.13; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2002/#q-gate-cse-theory-of-computation-finite-automata-67 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2002/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Theory of Computation",
+  "topic": "Finite Automata",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The smallest finite automaton which accepts the language {x length of x is divisible by 3} has",
+  "options": [
+   "2 states",
+   "3 states",
+   "4 states",
+   "5 states"
+  ],
+  "answer": 1,
+  "solution": "The automaton only needs the length modulo 3, giving 3 states (remainders 0, 1, 2), and all three are distinguishable.",
+  "question_hi": "वह सबसे छोटा परिमित ऑटोमेटन जो भाषा {x | x की लंबाई 3 से विभाज्य है} स्वीकार करता है, उसमें हैं",
+  "options_hi": [
+   "2 अवस्थाएँ",
+   "3 अवस्थाएँ",
+   "4 अवस्थाएँ",
+   "5 अवस्थाएँ"
+  ],
+  "solution_hi": "केवल लंबाई मॉड्यूलो 3 चाहिए, अतः 3 अवस्थाएँ (शेषफल 0, 1, 2) पर्याप्त और आवश्यक हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2002,
+  "source": "GATE CS 2002 Q2.21; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2002/#q-gate-cse-operating-system-cpu-scheduling-64 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2002/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Operating Systems",
+  "topic": "CPU Scheduling",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which combination of the following features will suffice to characterize an OS as a multi-programmed OS ? \n(A)More than one program may be loaded into main memory at the same time for execution. \n (B) If a program waits for certain events such as I/O, another program is immediately scheduled for execution. \n (C) If the execution of a program terminates, another program is immediately scheduled for execution.",
+  "options": [
+   "A",
+   "A and B",
+   "A and C",
+   "A,B and C"
+  ],
+  "answer": 1,
+  "solution": "Multiprogramming means several programs reside in memory (A) and the CPU switches to another when one waits for I/O (B). A and B suffice; C alone does not give multiprogramming.",
+  "question_hi": "निम्न विशेषताओं का कौन-सा संयोजन किसी OS को बहु-प्रोग्रामित (multi-programmed) OS के रूप में चिह्नित करने के लिए पर्याप्त होगा? (A) एक से अधिक प्रोग्राम एक ही समय में मुख्य मेमोरी में निष्पादन हेतु लोड हो सकते हैं। (B) यदि कोई प्रोग्राम I/O जैसी घटना की प्रतीक्षा करता है, तो दूसरा प्रोग्राम तुरंत निष्पादन हेतु अनुसूचित होता है। (C) यदि किसी प्रोग्राम का निष्पादन समाप्त होता है, तो दूसरा प्रोग्राम तुरंत अनुसूचित होता है।",
+  "options_hi": [
+   "A",
+   "A और B",
+   "A और C",
+   "A, B और C"
+  ],
+  "solution_hi": "बहु-प्रोग्रामिंग का अर्थ है कई प्रोग्राम मेमोरी में रहें (A) और I/O प्रतीक्षा पर CPU दूसरे को मिले (B); A और B पर्याप्त हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2002,
+  "source": "GATE CS 2002 Q2.24; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2002/#q-gate-cse-database-management-system-normal-form-44 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2002/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "DBMS",
+  "topic": "Normal Form",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Relation R is decomposed using a set of functional dependencies, F ,and relation S is decomposed using another set of functional dependencies, G. One decomposition is definitely BCNF , the other is definitely. 3NF , but it is not known which is which. To make a guaranteed identification, which one of the following tests should be used on the decompositions ? (Assume that the closures of F and G are available).",
+  "options": [
+   "Dependency-preservation",
+   "Lossless-join",
+   "BCNF definition",
+   "3NF definition"
+  ],
+  "answer": 2,
+  "solution": "Only testing the BCNF definition on each decomposition guarantees identification: the BCNF one passes everywhere, the merely-3NF one has a violating FD. Dependency preservation and lossless join do not distinguish them.",
+  "question_hi": "संबंध R को फलनात्मक निर्भरताओं के समुच्चय F से और संबंध S को G से विघटित किया गया है। एक विघटन निश्चित रूप से BCNF है, दूसरा निश्चित रूप से 3NF है, परंतु यह ज्ञात नहीं कि कौन-सा कौन है। गारंटीकृत पहचान के लिए विघटनों पर कौन-सा परीक्षण उपयोग करना चाहिए? (मान लें F और G के संवरण उपलब्ध हैं।)",
+  "options_hi": [
+   "निर्भरता-संरक्षण",
+   "हानिरहित-संयोजन (lossless-join)",
+   "BCNF परिभाषा",
+   "3NF परिभाषा"
+  ],
+  "solution_hi": "केवल BCNF परिभाषा का परीक्षण पहचान की गारंटी देता है; निर्भरता-संरक्षण और हानिरहित-संयोजन दोनों में हो सकते हैं।"
+ }
+]

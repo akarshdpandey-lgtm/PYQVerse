@@ -1,0 +1,54 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 1998,
+  "source": "GATE CS 1998 Q2.11; ExamGoal paper PDF with answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-1998/en.pdf (Q13 there); answer cross-verified against GATEOverflow GO-PDFs (github.com/GATEOverflow/GO-PDFs/releases/tag/gatecse-2026) answer key",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Trees",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A complete n-ary tree is one in which every node has 0 or n sons. If x is the number of internal nodes of a complete n-ary tree, the number of leaves in it is given by",
+  "options": [
+   "x(n – 1) +1",
+   "xn - 1",
+   "xn + 1",
+   "x(n+1)"
+  ],
+  "answer": 0,
+  "solution": "Total nodes = x + L where L = leaves. Edges = total nodes - 1 = x + L - 1. Also each internal node has n children, so edges = nx. Hence nx = x + L - 1, giving L = x(n-1) + 1.",
+  "question_hi": "एक पूर्ण n-ary वृक्ष वह है जिसमें प्रत्येक नोड के 0 या n पुत्र (children) होते हैं। यदि x आंतरिक नोडों की संख्या है, तो पत्तियों (leaves) की संख्या होगी",
+  "options_hi": [
+   "x(n – 1) +1",
+   "xn - 1",
+   "xn + 1",
+   "x(n+1)"
+  ],
+  "solution_hi": "कुल नोड = x + L (L = पत्तियाँ)। किनारे = x + L - 1 और also nx, अतः nx = x + L - 1 से L = x(n-1) + 1 मिलता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 1998,
+  "source": "GATE CS 1998 Q2-9; ExamGoal paper PDF with answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-1998/en.pdf (Q54 there); answer cross-verified against GATEOverflow GO-PDFs (github.com/GATEOverflow/GO-PDFs/releases/tag/gatecse-2026) answer key",
+  "subject": "Operating Systems",
+  "topic": "Disk",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Formatting of floppy disk refers to",
+  "options": [
+   "Arranging the data on the disk in contiguous fashion",
+   "Writing the directory",
+   "Erasing the system area",
+   "Writing identification information on all tracks and sectors."
+  ],
+  "answer": 3,
+  "solution": "Formatting (low-level) writes the track/sector identification marks and address fields on every track and sector so the controller can locate data; it does not arrange files contiguously or merely write the directory.",
+  "question_hi": "फ्लॉपी डिस्क की फ़ॉर्मेटिंग का अर्थ है",
+  "options_hi": [
+   "डिस्क पर डेटा को सन्निहित (contiguous) रूप से व्यवस्थित करना",
+   "डायरेक्टरी लिखना",
+   "सिस्टम क्षेत्र को मिटाना",
+   "सभी ट्रैक और सेक्टरों पर पहचान सूचना लिखना"
+  ],
+  "solution_hi": "फ़ॉर्मेटिंग में प्रत्येक ट्रैक और सेक्टर पर पहचान चिह्न व एड्रेस फ़ील्ड लिखे जाते हैं ताकि कंट्रोलर डेटा खोज सके।"
+ }
+]

@@ -1,0 +1,522 @@
+[
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2011,
+    "source": "IIT-JEE 2011 Paper 1, 10 April 2011, Mathematics Section I Q1 (mirror: Aktira) https://jee.aktira.app/advanced/papers/2011/paper-1/maths",
+    "subject": "Mathematics",
+    "topic": "Logarithms",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "Let (x0, y0) be the solution of the equations (2x)^(ln 2) = (3y)^(ln 3) and 3^(ln x) = 2^(ln y). Then x0 is",
+    "options": [
+      "1/6",
+      "1/3",
+      "1/2",
+      "6"
+    ],
+    "answer": 2,
+    "solution": "Taking ln: (ln2)^2 + (ln2)(ln x) = (ln3)^2 + (ln3)(ln y), and (ln3)(ln x) = (ln2)(ln y). Substituting ln y = (ln3/ln2) ln x gives ln x = -ln 2, so x0 = 1/2.",
+    "question_hi": "मान लीजिए (x0, y0) समीकरणों (2x)^(ln 2) = (3y)^(ln 3) और 3^(ln x) = 2^(ln y) का हल है। तब x0 है",
+    "options_hi": [
+      "1/6",
+      "1/3",
+      "1/2",
+      "6"
+    ],
+    "solution_hi": "ln लेने पर (ln2)^2 + (ln2)(ln x) = (ln3)^2 + (ln3)(ln y) तथा (ln3)(ln x) = (ln2)(ln y) मिलता है। ln y = (ln3/ln2) ln x रखने पर ln x = -ln 2, अतः x0 = 1/2।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2011,
+    "source": "IIT-JEE 2011 Paper 1, 10 April 2011, Mathematics Section I Q2 (mirror: Aktira) https://jee.aktira.app/advanced/papers/2011/paper-1/maths",
+    "subject": "Mathematics",
+    "topic": "Definite Integrals",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "The value of the integral from sqrt(ln 2) to sqrt(ln 3) of [x sin(x^2) / (sin(x^2) + sin(ln 6 - x^2))] dx is",
+    "options": [
+      "(1/4) ln(3/2)",
+      "(1/2) ln(3/2)",
+      "ln(3/2)",
+      "(1/6) ln(3/2)"
+    ],
+    "answer": 0,
+    "solution": "Put t = x^2: I = (1/2) integral from ln2 to ln3 of sin t/(sin t + sin(ln6 - t)) dt. Using the property integral f(t) = integral f(a+b-t) with a+b = ln6, adding the two forms gives 2I = (1/2)(ln3 - ln2), so I = (1/4) ln(3/2).",
+    "question_hi": "sqrt(ln 2) से sqrt(ln 3) तक [x sin(x^2) / (sin(x^2) + sin(ln 6 - x^2))] dx के समाकल का मान है",
+    "options_hi": [
+      "(1/4) ln(3/2)",
+      "(1/2) ln(3/2)",
+      "ln(3/2)",
+      "(1/6) ln(3/2)"
+    ],
+    "solution_hi": "t = x^2 रखने पर I = (1/2) ∫ sin t/(sin t + sin(ln6 - t)) dt (सीमाएँ ln2 से ln3)। a+b = ln6 के साथ ∫f(t) = ∫f(a+b-t) गुण का प्रयोग कर दोनों रूप जोड़ने पर 2I = (1/2)(ln3 - ln2), अतः I = (1/4) ln(3/2)।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2011,
+    "source": "IIT-JEE 2011 Paper 1, 10 April 2011, Mathematics Section I Q3 (mirror: Aktira) https://jee.aktira.app/advanced/papers/2011/paper-1/maths",
+    "subject": "Mathematics",
+    "topic": "Vectors",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "Let a = i + j + k, b = i - j + k and c = i - j - k be three vectors. A vector v in the plane of a and b, whose projection on c is 1/sqrt(3), is given by",
+    "options": [
+      "i - 3j + 3k",
+      "-3i - 3j - k",
+      "3i - j + 3k",
+      "i + 3j - 3k"
+    ],
+    "answer": 2,
+    "solution": "v in the plane of a, b has the form (p, q, p). Its projection on c is (p - q - p)/sqrt(3) = -q/sqrt(3) = 1/sqrt(3), so q = -1. Only 3i - j + 3k has equal x and z components and y-component -1.",
+    "question_hi": "मान लीजिए a = i + j + k, b = i - j + k और c = i - j - k तीन सदिश हैं। a और b के तल में स्थित वह सदिश v, जिसका c पर प्रक्षेप 1/sqrt(3) है, है",
+    "options_hi": [
+      "i - 3j + 3k",
+      "-3i - 3j - k",
+      "3i - j + 3k",
+      "i + 3j - 3k"
+    ],
+    "solution_hi": "a, b के तल का सदिश (p, q, p) रूप का होता है। c पर इसका प्रक्षेप (p - q - p)/sqrt(3) = -q/sqrt(3) = 1/sqrt(3), अतः q = -1। केवल 3i - j + 3k में x व z घटक बराबर हैं और y-घटक -1 है।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2011,
+    "source": "IIT-JEE 2011 Paper 1, 10 April 2011, Mathematics Section I Q4 (mirror: Aktira) https://jee.aktira.app/advanced/papers/2011/paper-1/maths",
+    "subject": "Mathematics",
+    "topic": "Trigonometry",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "Let P = {theta : sin(theta) - cos(theta) = sqrt(2) cos(theta)} and Q = {theta : sin(theta) + cos(theta) = sqrt(2) sin(theta)} be two sets. Then",
+    "options": [
+      "P is a subset of Q and Q - P is non-empty",
+      "Q is not a subset of P",
+      "P is not a subset of Q",
+      "P = Q"
+    ],
+    "answer": 3,
+    "solution": "P gives sin(theta) = (1 + sqrt(2)) cos(theta); Q gives cos(theta) = (sqrt(2) - 1) sin(theta), i.e. sin(theta) = (1 + sqrt(2)) cos(theta) since 1/(sqrt(2)-1) = sqrt(2)+1. The conditions are identical, so P = Q.",
+    "question_hi": "मान लीजिए P = {theta : sin(theta) - cos(theta) = sqrt(2) cos(theta)} और Q = {theta : sin(theta) + cos(theta) = sqrt(2) sin(theta)} दो समुच्चय हैं। तब",
+    "options_hi": [
+      "P, Q का उपसमुच्चय है और Q - P अरिक्त है",
+      "Q, P का उपसमुच्चय नहीं है",
+      "P, Q का उपसमुच्चय नहीं है",
+      "P = Q"
+    ],
+    "solution_hi": "P से sin(theta) = (1 + sqrt(2)) cos(theta) मिलता है; Q से cos(theta) = (sqrt(2) - 1) sin(theta), अर्थात् sin(theta) = (1 + sqrt(2)) cos(theta), क्योंकि 1/(sqrt(2)-1) = sqrt(2)+1। दोनों शर्तें समान हैं, अतः P = Q।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2011,
+    "source": "IIT-JEE 2011 Paper 1, 10 April 2011, Mathematics Section I Q5 (mirror: Aktira) https://jee.aktira.app/advanced/papers/2011/paper-1/maths",
+    "subject": "Mathematics",
+    "topic": "Area Under Curves",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "Let the straight line x = b divide the area enclosed by y = (1 - x)^2, y = 0 and x = 0 into two parts R1 (0 <= x <= b) and R2 (b <= x <= 1) such that R1 - R2 = 1/4. Then b equals",
+    "options": [
+      "3/4",
+      "1/2",
+      "1/3",
+      "1/4"
+    ],
+    "answer": 1,
+    "solution": "Total area = integral 0 to 1 of (1-x)^2 dx = 1/3. With R1 - R2 = 1/4, R1 = 7/24. Also R1 = [1 - (1-b)^3]/3 = 7/24 gives (1-b)^3 = 1/8, so b = 1/2.",
+    "question_hi": "मान लीजिए सरल रेखा x = b, y = (1 - x)^2, y = 0 और x = 0 से घिरे क्षेत्रफल को दो भागों R1 (0 <= x <= b) और R2 (b <= x <= 1) में इस प्रकार बाँटती है कि R1 - R2 = 1/4। तब b बराबर है",
+    "options_hi": [
+      "3/4",
+      "1/2",
+      "1/3",
+      "1/4"
+    ],
+    "solution_hi": "कुल क्षेत्रफल = ∫0 से 1 (1-x)^2 dx = 1/3। R1 - R2 = 1/4 से R1 = 7/24। साथ ही R1 = [1 - (1-b)^3]/3 = 7/24 से (1-b)^3 = 1/8, अतः b = 1/2।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2011,
+    "source": "IIT-JEE 2011 Paper 1, 10 April 2011, Mathematics Section I Q6 (mirror: Aktira) https://jee.aktira.app/advanced/papers/2011/paper-1/maths",
+    "subject": "Mathematics",
+    "topic": "Sequences and Series",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "Let alpha and beta be the roots of x^2 - 6x - 2 = 0, with alpha > beta. If a_n = alpha^n - beta^n for n >= 1, then the value of (a_10 - 2 a_8)/(2 a_9) is",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "solution": "alpha, beta satisfy t^2 = 6t + 2, so a_n = 6 a_(n-1) + 2 a_(n-2). Hence a_10 = 6 a_9 + 2 a_8, giving (a_10 - 2 a_8)/(2 a_9) = 3.",
+    "question_hi": "मान लीजिए alpha और beta, x^2 - 6x - 2 = 0 के मूल हैं, जहाँ alpha > beta। यदि n >= 1 के लिए a_n = alpha^n - beta^n, तो (a_10 - 2 a_8)/(2 a_9) का मान है",
+    "options_hi": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "solution_hi": "alpha, beta समीकरण t^2 = 6t + 2 को संतुष्ट करते हैं, अतः a_n = 6 a_(n-1) + 2 a_(n-2)। इसलिए a_10 = 6 a_9 + 2 a_8, जिससे (a_10 - 2 a_8)/(2 a_9) = 3।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2011,
+    "source": "IIT-JEE 2011 Paper 1, 10 April 2011, Mathematics Section I Q7 (mirror: Aktira) https://jee.aktira.app/advanced/papers/2011/paper-1/maths",
+    "subject": "Mathematics",
+    "topic": "Straight Lines",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "A straight line L through the point (3, -2) is inclined at an angle 60 degrees to the line sqrt(3) x + y = 1. If L also intersects the x-axis, then the equation of L is",
+    "options": [
+      "y + sqrt(3) x + 2 - 3 sqrt(3) = 0",
+      "y - sqrt(3) x + 2 + 3 sqrt(3) = 0",
+      "sqrt(3) y - x + 3 + 2 sqrt(3) = 0",
+      "sqrt(3) y + x - 3 + 2 sqrt(3) = 0"
+    ],
+    "answer": 1,
+    "solution": "The given line has slope -sqrt(3) (direction 120 degrees). A line at 60 degrees to it has direction 60 or 180 degrees; among the options only y - sqrt(3) x + 2 + 3 sqrt(3) = 0 passes through (3, -2) with slope sqrt(3).",
+    "question_hi": "बिंदु (3, -2) से होकर जाने वाली सरल रेखा L, रेखा sqrt(3) x + y = 1 से 60 डिग्री के कोण पर झुकी है। यदि L, x-अक्ष को भी काटती है, तो L का समीकरण है",
+    "options_hi": [
+      "y + sqrt(3) x + 2 - 3 sqrt(3) = 0",
+      "y - sqrt(3) x + 2 + 3 sqrt(3) = 0",
+      "sqrt(3) y - x + 3 + 2 sqrt(3) = 0",
+      "sqrt(3) y + x - 3 + 2 sqrt(3) = 0"
+    ],
+    "solution_hi": "दी गई रेखा की प्रवणता -sqrt(3) है (दिशा 120 डिग्री)। उससे 60 डिग्री पर स्थित रेखा की दिशा 60 या 180 डिग्री होगी; विकल्पों में केवल y - sqrt(3) x + 2 + 3 sqrt(3) = 0 बिंदु (3, -2) से होकर sqrt(3) प्रवणता के साथ जाती है।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2011,
+    "source": "IIT-JEE 2011 Paper 2, 10 April 2011, Mathematics Section I Q1 (mirror: Aktira) https://jee.aktira.app/advanced/papers/2011/paper-2/maths",
+    "subject": "Mathematics",
+    "topic": "Hyperbola",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "Let P(6, 3) be a point on the hyperbola x^2/a^2 - y^2/b^2 = 1. If the normal at the point P intersects the x-axis at (9, 0), then the eccentricity of the hyperbola is",
+    "options": [
+      "sqrt(5/2)",
+      "sqrt(3/2)",
+      "sqrt(2)",
+      "sqrt(3)"
+    ],
+    "answer": 1,
+    "solution": "The normal at (6,3) is a^2 x/6 + b^2 y/3 = a^2 + b^2. It meets y = 0 at x = 9, so 3a^2/2 = a^2 + b^2, i.e. b^2 = a^2/2. Eccentricity e = sqrt(1 + b^2/a^2) = sqrt(3/2).",
+    "question_hi": "मान लीजिए P(6, 3) अतिपरवलय x^2/a^2 - y^2/b^2 = 1 पर एक बिंदु है। यदि बिंदु P पर अभिलंब x-अक्ष को (9, 0) पर काटता है, तो अतिपरवलय की उत्केंद्रता है",
+    "options_hi": [
+      "sqrt(5/2)",
+      "sqrt(3/2)",
+      "sqrt(2)",
+      "sqrt(3)"
+    ],
+    "solution_hi": "(6,3) पर अभिलंब a^2 x/6 + b^2 y/3 = a^2 + b^2 है। यह y = 0 को x = 9 पर मिलता है, अतः 3a^2/2 = a^2 + b^2, अर्थात् b^2 = a^2/2। उत्केंद्रता e = sqrt(1 + b^2/a^2) = sqrt(3/2)।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2011,
+    "source": "IIT-JEE 2011 Paper 2, 10 April 2011, Mathematics Section I Q2 (mirror: Aktira) https://jee.aktira.app/advanced/papers/2011/paper-2/maths",
+    "subject": "Mathematics",
+    "topic": "Quadratic Equations",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "A value of b for which the equations x^2 + b x - 1 = 0 and x^2 + x + b = 0 have one root in common is",
+    "options": [
+      "-sqrt(2)",
+      "-i sqrt(3)",
+      "i sqrt(5)",
+      "sqrt(2)"
+    ],
+    "answer": 1,
+    "solution": "Subtracting, a common root r satisfies r = (b+1)/(b-1). Substituting in x^2 + x + b = 0 gives b(b^2 + 3) = 0, so b = 0 or b = +/- i sqrt(3). Among the options, -i sqrt(3).",
+    "question_hi": "b का वह मान जिसके लिए समीकरणों x^2 + b x - 1 = 0 और x^2 + x + b = 0 का एक मूल उभयनिष्ठ है, है",
+    "options_hi": [
+      "-sqrt(2)",
+      "-i sqrt(3)",
+      "i sqrt(5)",
+      "sqrt(2)"
+    ],
+    "solution_hi": "घटाने पर उभयनिष्ठ मूल r के लिए r = (b+1)/(b-1) मिलता है। x^2 + x + b = 0 में रखने पर b(b^2 + 3) = 0, अतः b = 0 या b = +/- i sqrt(3)। विकल्पों में -i sqrt(3) है।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2011,
+    "source": "IIT-JEE 2011 Paper 2, 10 April 2011, Mathematics Section I Q3 (mirror: Aktira) https://jee.aktira.app/advanced/papers/2011/paper-2/maths",
+    "subject": "Mathematics",
+    "topic": "Matrices and Determinants",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "Let omega != 1 be a cube root of unity and S be the set of all non-singular matrices of the form [[1, a, b], [omega, 1, c], [omega^2, omega, 1]], where each of a, b and c is either omega or omega^2. Then the number of distinct matrices in the set S is",
+    "options": [
+      "2",
+      "6",
+      "4",
+      "8"
+    ],
+    "answer": 2,
+    "solution": "The determinant is 1 - c omega - a omega + a c omega^2. Checking the four (a, c) choices, it is non-zero exactly when a = c (2 choices); b has 2 choices. Hence 2 x 2 = 4 matrices.",
+    "question_hi": "मान लीजिए omega != 1 एकता का घनमूल है और S उन सभी अव्युत्क्रमणीय आव्यूहों [[1, a, b], [omega, 1, c], [omega^2, omega, 1]] का समुच्चय है, जहाँ a, b, c में से प्रत्येक omega या omega^2 है। तब समुच्चय S में भिन्न आव्यूहों की संख्या है",
+    "options_hi": [
+      "2",
+      "6",
+      "4",
+      "8"
+    ],
+    "solution_hi": "सारणिक 1 - c omega - a omega + a c omega^2 है। (a, c) के चारों विकल्प जाँचने पर यह ठीक तभी अशून्य है जब a = c (2 विकल्प); b के 2 विकल्प हैं। अतः 2 x 2 = 4 आव्यूह।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2011,
+    "source": "IIT-JEE 2011 Paper 2, 10 April 2011, Mathematics Section I Q4 (mirror: Aktira) https://jee.aktira.app/advanced/papers/2011/paper-2/maths",
+    "subject": "Mathematics",
+    "topic": "Circles",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "The circle passing through the point (-1, 0) and touching the y-axis at (0, 2) also passes through the point",
+    "options": [
+      "(-3/2, 0)",
+      "(-5/2, 2)",
+      "(-3/2, 5/2)",
+      "(-4, 0)"
+    ],
+    "answer": 3,
+    "solution": "Centre is (h, 2) with radius |h|. Passing through (-1, 0): (h+1)^2 + 4 = h^2 gives h = -5/2, radius 5/2. Distance from (-5/2, 2) to (-4, 0) is sqrt((3/2)^2 + 2^2) = 5/2, so (-4, 0) lies on the circle.",
+    "question_hi": "बिंदु (-1, 0) से होकर जाने वाला और y-अक्ष को (0, 2) पर स्पर्श करने वाला वृत्त निम्न बिंदु से भी होकर जाता है",
+    "options_hi": [
+      "(-3/2, 0)",
+      "(-5/2, 2)",
+      "(-3/2, 5/2)",
+      "(-4, 0)"
+    ],
+    "solution_hi": "केंद्र (h, 2) और त्रिज्या |h| है। (-1, 0) से होकर जाने पर (h+1)^2 + 4 = h^2 से h = -5/2, त्रिज्या 5/2। (-5/2, 2) से (-4, 0) की दूरी sqrt((3/2)^2 + 2^2) = 5/2 है, अतः (-4, 0) वृत्त पर है।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2011,
+    "source": "IIT-JEE 2011 Paper 2, 10 April 2011, Mathematics Section I Q5 (mirror: Aktira) https://jee.aktira.app/advanced/papers/2011/paper-2/maths",
+    "subject": "Mathematics",
+    "topic": "Limits",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "If limit as x -> 0 of [1 + x ln(1 + b^2)]^(1/x) = 2 b sin^2(theta), where b > 0 and theta is in (-pi, pi], then the value of theta is",
+    "options": [
+      "+/- pi/4",
+      "+/- pi/3",
+      "+/- pi/6",
+      "+/- pi/2"
+    ],
+    "answer": 3,
+    "solution": "The limit equals e^{ln(1+b^2)} = 1 + b^2. So sin^2(theta) = (1 + b^2)/(2b) >= 1 by AM-GM, forcing b = 1 and sin^2(theta) = 1, i.e. theta = +/- pi/2.",
+    "question_hi": "यदि x -> 0 पर [1 + x ln(1 + b^2)]^(1/x) की सीमा = 2 b sin^2(theta) है, जहाँ b > 0 और theta, (-pi, pi] में है, तो theta का मान है",
+    "options_hi": [
+      "+/- pi/4",
+      "+/- pi/3",
+      "+/- pi/6",
+      "+/- pi/2"
+    ],
+    "solution_hi": "सीमा e^{ln(1+b^2)} = 1 + b^2 है। अतः sin^2(theta) = (1 + b^2)/(2b) >= 1 (AM-GM से), जिससे b = 1 और sin^2(theta) = 1, अर्थात् theta = +/- pi/2।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2011,
+    "source": "IIT-JEE 2011 Paper 2, 10 April 2011, Mathematics Section I Q8 (mirror: Aktira) https://jee.aktira.app/advanced/papers/2011/paper-2/maths",
+    "subject": "Mathematics",
+    "topic": "Parabola",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "Let (x, y) be any point on the parabola y^2 = 4x. Let P be the point that divides the line segment from (0, 0) to (x, y) in the ratio 1 : 3. Then the locus of P is",
+    "options": [
+      "x^2 = y",
+      "y^2 = 2x",
+      "y^2 = x",
+      "x^2 = 2y"
+    ],
+    "answer": 2,
+    "solution": "If P = (h, k), then (x, y) = (4h, 4k). Since y^2 = 4x, 16k^2 = 16h, so k^2 = h. The locus is y^2 = x.",
+    "question_hi": "मान लीजिए (x, y) परवलय y^2 = 4x पर कोई बिंदु है। मान लीजिए P वह बिंदु है जो (0, 0) से (x, y) तक के रेखाखंड को 1 : 3 के अनुपात में बाँटता है। तब P का बिंदुपथ है",
+    "options_hi": [
+      "x^2 = y",
+      "y^2 = 2x",
+      "y^2 = x",
+      "x^2 = 2y"
+    ],
+    "solution_hi": "यदि P = (h, k), तो (x, y) = (4h, 4k)। y^2 = 4x से 16k^2 = 16h, अतः k^2 = h। बिंदुपथ y^2 = x है।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2011,
+    "source": "IIT-JEE 2011 Paper 1, 10 April 2011, Chemistry Section I Q3 (mirror: Aktira) https://jee.aktira.app/advanced/papers/2011/paper-1/chemistry",
+    "subject": "Chemistry",
+    "topic": "Nuclear Chemistry",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "Bombardment of aluminium by an alpha-particle leads to its artificial disintegration in two ways, (i) and (ii), as shown in words here: (i) Al-27 + He-4 -> Si-30 + X; (ii) Al-27 + He-4 -> P-30 + Y, and then P-30 -> Si-30 + Z. Products X, Y and Z respectively are",
+    "options": [
+      "proton, neutron, positron",
+      "neutron, positron, proton",
+      "proton, positron, neutron",
+      "positron, proton, neutron"
+    ],
+    "answer": 0,
+    "solution": "Balancing mass and atomic numbers: X has A = 1, Z = 1 (proton); Y has A = 1, Z = 0 (neutron); Z has A = 0, Z = +1 (positron).",
+    "question_hi": "ऐलुमिनियम पर alpha-कण की बमबारी से उसका कृत्रिम विघटन दो प्रकारों (i) और (ii) से होता है, जो यहाँ शब्दों में दिए गए हैं: (i) Al-27 + He-4 -> Si-30 + X; (ii) Al-27 + He-4 -> P-30 + Y, और फिर P-30 -> Si-30 + Z। उत्पाद X, Y और Z क्रमशः हैं",
+    "options_hi": [
+      "प्रोटॉन, न्यूट्रॉन, पॉज़िट्रॉन",
+      "न्यूट्रॉन, पॉज़िट्रॉन, प्रोटॉन",
+      "प्रोटॉन, पॉज़िट्रॉन, न्यूट्रॉन",
+      "पॉज़िट्रॉन, प्रोटॉन, न्यूट्रॉन"
+    ],
+    "solution_hi": "द्रव्यमान और परमाणु क्रमांक संतुलित करने पर: X के लिए A = 1, Z = 1 (प्रोटॉन); Y के लिए A = 1, Z = 0 (न्यूट्रॉन); Z के लिए A = 0, Z = +1 (पॉज़िट्रॉन)।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2011,
+    "source": "IIT-JEE 2011 Paper 2, 10 April 2011, Chemistry Section I Q1 in Code-5 version (mirror: SlideShare solutions) https://www.slideshare.net/slideshow/iit-jee-2011-solved-paper-by-prabhat-gaurav/73322694",
+    "subject": "Chemistry",
+    "topic": "Solutions",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "The freezing point (in degree C) of a solution containing 0.1 g of K3[Fe(CN)6] (mol. wt. 329) in 100 g of water (Kf = 1.86 K kg mol^-1) is",
+    "options": [
+      "-2.3 x 10^-2",
+      "-5.7 x 10^-2",
+      "-5.7 x 10^-3",
+      "-1.2 x 10^-2"
+    ],
+    "answer": 0,
+    "solution": "K3[Fe(CN)6] gives 4 ions, so i = 4. Depression = i Kf m = 4 x 1.86 x (0.1/329) x (1000/100) = 2.3 x 10^-2 K. Freezing point = -2.3 x 10^-2 degree C.",
+    "question_hi": "100 g जल में 0.1 g K3[Fe(CN)6] (अणुभार 329) वाले विलयन का हिमांक (डिग्री C में) है (Kf = 1.86 K kg mol^-1)",
+    "options_hi": [
+      "-2.3 x 10^-2",
+      "-5.7 x 10^-2",
+      "-5.7 x 10^-3",
+      "-1.2 x 10^-2"
+    ],
+    "solution_hi": "K3[Fe(CN)6] से 4 आयन मिलते हैं, अतः i = 4। अवनमन = i Kf m = 4 x 1.86 x (0.1/329) x (1000/100) = 2.3 x 10^-2 K। हिमांक = -2.3 x 10^-2 डिग्री C।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2011,
+    "source": "IIT-JEE 2011 Paper 1, 10 April 2011, Physics Section I Q2 (mirror: Aktira) https://jee.aktira.app/advanced/papers/2011/paper-1",
+    "subject": "Physics",
+    "topic": "Thermodynamics",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "5.6 litre of helium gas at STP is adiabatically compressed to 0.7 litre. Taking the initial temperature to be T1, the work done in the process is",
+    "options": [
+      "(9/8) R T1",
+      "(3/2) R T1",
+      "(15/8) R T1",
+      "(9/2) R T1"
+    ],
+    "answer": 0,
+    "solution": "n = 5.6/22.4 = 0.25 mol. For helium gamma = 5/3, so T2 = T1 (5.6/0.7)^(2/3) = 4 T1. Work done on the gas = change in internal energy = n (3R/2)(4T1 - T1) = (9/8) R T1.",
+    "question_hi": "STP पर 5.6 लीटर हीलियम गैस को रुद्धोष्म रूप से 0.7 लीटर तक संपीडित किया जाता है। प्रारंभिक ताप T1 मानते हुए, इस प्रक्रम में किया गया कार्य है",
+    "options_hi": [
+      "(9/8) R T1",
+      "(3/2) R T1",
+      "(15/8) R T1",
+      "(9/2) R T1"
+    ],
+    "solution_hi": "n = 5.6/22.4 = 0.25 mol। हीलियम के लिए gamma = 5/3, अतः T2 = T1 (5.6/0.7)^(2/3) = 4 T1। गैस पर किया गया कार्य = आंतरिक ऊर्जा में परिवर्तन = n (3R/2)(4T1 - T1) = (9/8) R T1।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2011,
+    "source": "IIT-JEE 2011 Paper 2, 10 April 2011, Physics Section I Q2 (mirror: Aktira) https://jee.aktira.app/advanced/papers/2011/paper-2",
+    "subject": "Physics",
+    "topic": "Gravitation",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "A satellite is moving with a constant speed V in a circular orbit about the earth. An object of mass m is ejected from the satellite such that it just escapes from the gravitational pull of the earth. At the time of its ejection, the kinetic energy of the object is",
+    "options": [
+      "(1/2) m V^2",
+      "m V^2",
+      "(3/2) m V^2",
+      "2 m V^2"
+    ],
+    "answer": 1,
+    "solution": "At the orbit radius, escape speed is sqrt(2) times the circular-orbit speed V. Hence the required kinetic energy is (1/2) m (sqrt(2) V)^2 = m V^2.",
+    "question_hi": "एक उपग्रह पृथ्वी के चारों ओर वृत्तीय कक्षा में नियत चाल V से गति कर रहा है। द्रव्यमान m की एक वस्तु उपग्रह से इस प्रकार छोड़ी जाती है कि वह पृथ्वी के गुरुत्वीय आकर्षण से ठीक निकल जाए। छोड़ने के समय वस्तु की गतिज ऊर्जा है",
+    "options_hi": [
+      "(1/2) m V^2",
+      "m V^2",
+      "(3/2) m V^2",
+      "2 m V^2"
+    ],
+    "solution_hi": "कक्षा की त्रिज्या पर पलायन चाल वृत्तीय-कक्षा चाल V की sqrt(2) गुनी होती है। अतः आवश्यक गतिज ऊर्जा (1/2) m (sqrt(2) V)^2 = m V^2 है।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2011,
+    "source": "IIT-JEE 2011 Paper 2, 10 April 2011, Physics Section I Q3 (mirror: Aktira) https://jee.aktira.app/advanced/papers/2011/paper-2",
+    "subject": "Physics",
+    "topic": "Magnetic Effects of Current",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "A long insulated copper wire is closely wound as a spiral of N turns. The spiral has inner radius a and outer radius b. The spiral lies in the X-Y plane and a steady current I flows through the wire. The Z-component of the magnetic field at the centre of the spiral is",
+    "options": [
+      "(mu0 N I / (2(b - a))) ln(b/a)",
+      "(mu0 N I / (2(b - a))) ln((b + a)/(b - a))",
+      "(mu0 N I / (2b)) ln(b/a)",
+      "(mu0 N I / (2b)) ln((b + a)/(b - a))"
+    ],
+    "answer": 0,
+    "solution": "Turns per unit radial length = N/(b-a). A ring of radius r contributes dB = mu0 I/(2r) x (N/(b-a)) dr. Integrating r from a to b gives B = (mu0 N I/(2(b-a))) ln(b/a).",
+    "question_hi": "एक लंबे विद्युतरोधी ताँबे के तार को N फेरों की सर्पिल के रूप में निकटता से लपेटा गया है। सर्पिल की आंतरिक त्रिज्या a और बाहरी त्रिज्या b है। सर्पिल X-Y तल में है और तार में स्थायी धारा I बहती है। सर्पिल के केंद्र पर चुंबकीय क्षेत्र का Z-घटक है",
+    "options_hi": [
+      "(mu0 N I / (2(b - a))) ln(b/a)",
+      "(mu0 N I / (2(b - a))) ln((b + a)/(b - a))",
+      "(mu0 N I / (2b)) ln(b/a)",
+      "(mu0 N I / (2b)) ln((b + a)/(b - a))"
+    ],
+    "solution_hi": "प्रति इकाई त्रिज्य लंबाई फेरे = N/(b-a)। त्रिज्या r का वलय dB = mu0 I/(2r) x (N/(b-a)) dr योगदान देता है। r = a से b तक समाकलन करने पर B = (mu0 N I/(2(b-a))) ln(b/a) मिलता है।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2011,
+    "source": "IIT-JEE 2011 Paper 2, 10 April 2011, Physics Section I Q6 (mirror: Aktira) https://jee.aktira.app/advanced/papers/2011/paper-2",
+    "subject": "Physics",
+    "topic": "Centre of Mass and Collisions",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "A ball of mass 0.2 kg rests on a vertical post of height 5 m. A bullet of mass 0.01 kg, travelling with a velocity V m/s in a horizontal direction, hits the centre of the ball. After the collision, the ball and bullet travel independently. The ball hits the ground at a distance of 20 m and the bullet at a distance of 100 m from the foot of the post. The initial velocity V of the bullet is",
+    "options": [
+      "250 m/s",
+      "250 sqrt(2) m/s",
+      "400 m/s",
+      "500 m/s"
+    ],
+    "answer": 3,
+    "solution": "Fall time from 5 m is 1 s (g = 10 m/s^2), so the ball's horizontal speed is 20 m/s and the bullet's is 100 m/s. Momentum conservation: 0.01 V = 0.2 x 20 + 0.01 x 100 = 5, giving V = 500 m/s.",
+    "question_hi": "0.2 kg द्रव्यमान की एक गेंद 5 m ऊँचे ऊर्ध्वाधर खंभे पर रखी है। 0.01 kg द्रव्यमान की एक गोली क्षैतिज दिशा में V m/s वेग से चलती हुई गेंद के केंद्र से टकराती है। टक्कर के बाद गेंद और गोली स्वतंत्र रूप से चलती हैं। गेंद खंभे के पाद से 20 m और गोली 100 m दूरी पर ज़मीन से टकराती है। गोली का प्रारंभिक वेग V है",
+    "options_hi": [
+      "250 m/s",
+      "250 sqrt(2) m/s",
+      "400 m/s",
+      "500 m/s"
+    ],
+    "solution_hi": "5 m से गिरने का समय 1 s है (g = 10 m/s^2), अतः गेंद की क्षैतिज चाल 20 m/s और गोली की 100 m/s है। संवेग संरक्षण: 0.01 V = 0.2 x 20 + 0.01 x 100 = 5, जिससे V = 500 m/s।"
+  },
+  {
+    "exam": "JEE-ADVANCED",
+    "year": 2011,
+    "source": "IIT-JEE 2011 Paper 2, 10 April 2011, Physics Section I Q8 (mirror: Aktira) https://jee.aktira.app/advanced/papers/2011/paper-2",
+    "subject": "Physics",
+    "topic": "Simple Harmonic Motion",
+    "type": "MCQ",
+    "difficulty": 1,
+    "question": "A wooden block performs SHM on a frictionless surface with frequency nu0. The block carries a charge +Q on its surface. If now a uniform electric field E is switched on along the direction of oscillation (as shown in the original figure; figure described in words), then the SHM of the block will be",
+    "options": [
+      "of the same frequency and with shifted mean position",
+      "of the same frequency and with the same mean position",
+      "of changed frequency and with shifted mean position",
+      "of changed frequency and with the same mean position"
+    ],
+    "answer": 0,
+    "solution": "The electric force Q E is constant, so it only shifts the equilibrium (mean) position. The restoring force constant is unchanged, hence the frequency stays nu0.",
+    "question_hi": "एक लकड़ी का गुटका घर्षणरहित सतह पर आवृत्ति nu0 से सरल आवर्त गति करता है। गुटके की सतह पर +Q आवेश है। यदि अब दोलन की दिशा में एकसमान विद्युत क्षेत्र E चालू किया जाए (जैसा मूल आकृति में दिखाया गया था; आकृति शब्दों में वर्णित है), तो गुटके की सरल आवर्त गति होगी",
+    "options_hi": [
+      "उसी आवृत्ति की और विस्थापित माध्य स्थिति के साथ",
+      "उसी आवृत्ति की और उसी माध्य स्थिति के साथ",
+      "बदली आवृत्ति की और विस्थापित माध्य स्थिति के साथ",
+      "बदली आवृत्ति की और उसी माध्य स्थिति के साथ"
+    ],
+    "solution_hi": "विद्युत बल Q E नियत है, अतः यह केवल साम्य (माध्य) स्थिति को विस्थापित करता है। प्रत्यानयन बल नियतांक अपरिवर्तित रहता है, इसलिए आवृत्ति nu0 ही रहती है।"
+  }
+]

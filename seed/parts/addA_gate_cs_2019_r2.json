@@ -1,0 +1,28 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2019,
+  "source": "GATE CS 2019 Q39; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2019/#q-gate-cse-operating-system-deadlock-7 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2019/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Operating Systems",
+  "topic": "Deadlock",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the following snapshot of a system running n concurrent processes. Process $i$ is holding $X_i$ instances of a resource R, $1\\leq i\\leq n$ . Assume that all instances of R are currently in use. Further, for all $i$ , process $i$ can place a request for at most $Y_i$ additional instances of R while holding the $X_i$ instances it already has. Of the n processes, there are exactly two processes p and q such that $Y_p=Y_q=0$ . Which one of the following conditions guarantees that no other process apart from p and q can complete execution?",
+  "options": [
+   "$X_p+X_q \\lt Min \\{Y_k|1\\leq k\\leq n,k\\neq p,k\\neq q\\}$",
+   "$X_p+X_q \\lt Max \\{Y_k|1\\leq k\\leq n,k\\neq p,k\\neq q\\}$",
+   "$Min(X_p,X_q)\\geq Min \\{Y_k|1\\leq k\\leq n,k\\neq p,k\\neq q\\}$",
+   "$Min(X_p,X_q)\\leq Max \\{Y_k|1\\leq k\\leq n,k\\neq p,k\\neq q\\}$"
+  ],
+  "answer": 0,
+  "solution": "Only p and q can finish without more instances, releasing X_p + X_q in total. If X_p + X_q < min{Y_k : k ≠ p,q}, no other process's maximum additional need can be met, so no other process can complete.",
+  "question_hi": "n समवर्ती प्रोसेस चलाने वाली प्रणाली के स्नैपशॉट पर विचार करें। प्रोसेस i संसाधन R के X_i उदाहरण धारण करता है, 1 ≤ i ≤ n। मान लें R के सभी उदाहरण वर्तमान में उपयोग में हैं। प्रत्येक i के लिए प्रोसेस i, धारण किए X_i उदाहरणों के साथ R के अधिकतम Y_i अतिरिक्त उदाहरणों का अनुरोध कर सकता है। n प्रोसेसों में ठीक दो प्रोसेस p और q ऐसे हैं कि Y_p = Y_q = 0। निम्न में से कौन-सी शर्त गारंटी देती है कि p और q के अलावा कोई अन्य प्रोसेस निष्पादन पूरा नहीं कर सकता?",
+  "options_hi": [
+   "$X_p+X_q \\lt Min \\{Y_k|1\\leq k\\leq n,k\\neq p,k\\neq q\\}$",
+   "$X_p+X_q \\lt Max \\{Y_k|1\\leq k\\leq n,k\\neq p,k\\neq q\\}$",
+   "$Min(X_p,X_q)\\geq Min \\{Y_k|1\\leq k\\leq n,k\\neq p,k\\neq q\\}$",
+   "$Min(X_p,X_q)\\leq Max \\{Y_k|1\\leq k\\leq n,k\\neq p,k\\neq q\\}$"
+  ],
+  "solution_hi": "केवल p और q बिना अतिरिक्त उदाहरणों के समाप्त हो सकते हैं, कुल X_p + X_q छोड़कर। यदि यह सबसे छोटे Y_k से भी कम है, तो कोई अन्य प्रोसेस पूरा नहीं हो सकता।"
+ }
+]

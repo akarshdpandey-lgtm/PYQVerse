@@ -1,0 +1,288 @@
+[
+ {
+  "exam": "GATE-CH",
+  "year": 2000,
+  "source": "GATE CH 2000 Q1-3 https://msubbu.in/gate-ch/math/DifferentialEquations.htm",
+  "subject": "Engineering Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The integrating factor for cos^2 x dy/dx + y = tan x is",
+  "options": [
+   "e^(tan x)",
+   "e^(-tan x)",
+   "sec x",
+   "e^(sec x)"
+  ],
+  "answer": 0,
+  "solution": "Divide by cos^2 x: dy/dx + sec^2 x y = tan x sec^2 x. IF = e^(integral sec^2 x dx) = e^(tan x).",
+  "question_hi": "cos^2 x dy/dx + y = tan x का समाकलन गुणक है",
+  "options_hi": [
+   "e^(tan x)",
+   "e^(-tan x)",
+   "sec x",
+   "e^(sec x)"
+  ],
+  "solution_hi": "cos^2 x से भाग देने पर dy/dx + sec^2 x y = tan x sec^2 x। समाकलन गुणक = e^(tan x)।"
+ },
+ {
+  "exam": "GATE-CH",
+  "year": 2000,
+  "source": "GATE CH 2000 Q2-2 https://msubbu.in/gate-ch/math/Matrices.htm",
+  "subject": "Engineering Mathematics",
+  "topic": "Matrices",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The inverse of matrix [[1,-1],[-1,-1]] is",
+  "options": [
+   "[[1,1],[-1,1]]",
+   "[[-0.5,0.5],[0.5,0.5]]",
+   "[[0.5,-0.5],[-0.5,-0.5]]",
+   "[[-1,1],[1,1]]"
+  ],
+  "answer": 2,
+  "solution": "Determinant = -1-1 = -2. Inverse = (1/-2)[[-1,1],[1,1]] = [[0.5,-0.5],[-0.5,-0.5]].",
+  "question_hi": "आव्यूह [[1,-1],[-1,-1]] का व्युत्क्रम है",
+  "options_hi": [
+   "[[1,1],[-1,1]]",
+   "[[-0.5,0.5],[0.5,0.5]]",
+   "[[0.5,-0.5],[-0.5,-0.5]]",
+   "[[-1,1],[1,1]]"
+  ],
+  "solution_hi": "सारणिक = -2। व्युत्क्रम = (1/-2)[[-1,1],[1,1]] = [[0.5,-0.5],[-0.5,-0.5]]।"
+ },
+ {
+  "exam": "GATE-CH",
+  "year": 2000,
+  "source": "GATE CH 2000 Q2-4 https://msubbu.in/gate-ch/math/DifferentialEquations.htm",
+  "subject": "Engineering Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The general solution of y'''' + 2y'' + y = 0 is",
+  "options": [
+   "C1 cos x + C2 sin x",
+   "(C1 + C2 x) e^x + (C3 + C4 x) e^(-x)",
+   "C1 e^x + C2 e^(-x) + C3 cos x + C4 sin x",
+   "(C1 + C2 x) cos x + (C3 + C4 x) sin x"
+  ],
+  "answer": 3,
+  "solution": "Auxiliary equation (m^2+1)^2 = 0 gives repeated roots m = +/- i, hence (C1+C2x)cos x + (C3+C4x)sin x.",
+  "question_hi": "y'''' + 2y'' + y = 0 का व्यापक हल है",
+  "options_hi": [
+   "C1 cos x + C2 sin x",
+   "(C1 + C2 x) e^x + (C3 + C4 x) e^(-x)",
+   "C1 e^x + C2 e^(-x) + C3 cos x + C4 sin x",
+   "(C1 + C2 x) cos x + (C3 + C4 x) sin x"
+  ],
+  "solution_hi": "सहायक समीकरण (m^2+1)^2 = 0 से पुनरावृत्त मूल m = +/- i, अतः (C1+C2x)cos x + (C3+C4x)sin x।"
+ },
+ {
+  "exam": "GATE-CH",
+  "year": 2000,
+  "source": "GATE CH 2000 Q2-12 https://msubbu.in/gate-ch/ht/Conduction.htm",
+  "subject": "Heat Transfer",
+  "topic": "Conduction",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A composite wall consists of layers A and B. Thermal conductivity of A is twice that of B, and thickness of A is half that of B. Total temperature drop across wall is 800 K. Temperature drop across layer A is",
+  "options": [
+   "400 K",
+   "200 K",
+   "320 K",
+   "160 K"
+  ],
+  "answer": 3,
+  "solution": "Resistance A = (L/2)/(2k) = L/(4k); resistance B = L/k. Drop across A = 800 x (0.25/1.25) = 160 K.",
+  "question_hi": "संयुक्त दीवार में परतें A और B हैं। A की तापीय चालकता B की दोगुनी और A की मोटाई B की आधी है। दीवार पर कुल ताप पतन 800 K है। परत A पर ताप पतन है",
+  "options_hi": [
+   "400 K",
+   "200 K",
+   "320 K",
+   "160 K"
+  ],
+  "solution_hi": "प्रतिरोध A = L/(4k); प्रतिरोध B = L/k। A पर पतन = 800 x (0.25/1.25) = 160 K।"
+ },
+ {
+  "exam": "GATE-CH",
+  "year": 2000,
+  "source": "GATE CH 2000 Q2-13 https://msubbu.in/gate-ch/ht/Convection.htm",
+  "subject": "Heat Transfer",
+  "topic": "Convection",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "By Dittus-Boelter correlation, if tube diameter is halved and mass flow rate is doubled (same fluid, turbulent flow), heat transfer coefficient increases by a factor of about",
+  "options": [
+   "2.0",
+   "3.4",
+   "6.1",
+   "8.0"
+  ],
+  "answer": 2,
+  "solution": "Velocity increases 8 times (flow x2, area /4), Re = vD increases 4 times. h proportional to Re^0.8/D, factor = 4^0.8 x 2 = 6.06 approx 6.1.",
+  "question_hi": "डिटस-बोल्टर सहसंबंध से, यदि नली व्यास आधा और द्रव्यमान प्रवाह दर दोगुनी कर दी जाए (वही तरल, विक्षुब्ध प्रवाह), तो ऊष्मा अंतरण गुणांक लगभग कितने गुणक से बढ़ेगा?",
+  "options_hi": [
+   "2.0",
+   "3.4",
+   "6.1",
+   "8.0"
+  ],
+  "solution_hi": "वेग 8 गुना, Re 4 गुना बढ़ता है। h, Re^0.8/D के समानुपाती है, गुणक = 4^0.8 x 2 = लगभग 6.1।"
+ },
+ {
+  "exam": "GATE-CH",
+  "year": 2000,
+  "source": "GATE CH 2000 Q1-05 https://msubbu.in/gate-ch/mt/Distillation.htm",
+  "subject": "Mass Transfer",
+  "topic": "Distillation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Benzene is insoluble in water. Normal boiling points of benzene and water are 80.1 degC and 100 degC respectively. At 1 atm, boiling point of a mixture of benzene and water is",
+  "options": [
+   "80.1 degC",
+   "less than 80.1 degC",
+   "100 degC",
+   "between 80.1 degC and 100 degC"
+  ],
+  "answer": 1,
+  "solution": "For immiscible liquids total vapour pressure is sum of pure vapour pressures, reaching 1 atm below the lower boiling point.",
+  "question_hi": "बेंजीन पानी में अघुलनशील है। बेंजीन और पानी के सामान्य क्वथनांक क्रमशः 80.1 degC और 100 degC हैं। 1 atm पर बेंजीन-पानी मिश्रण का क्वथनांक है",
+  "options_hi": [
+   "80.1 degC",
+   "80.1 degC से कम",
+   "100 degC",
+   "80.1 degC और 100 degC के बीच"
+  ],
+  "solution_hi": "अमिश्रणीय द्रवों के लिए कुल वाष्प दाब शुद्ध वाष्प दाबों का योग है, जो निम्न क्वथनांक से नीचे 1 atm पहुँचता है।"
+ },
+ {
+  "exam": "GATE-CH",
+  "year": 2000,
+  "source": "GATE CH 2000 Q2-16 https://msubbu.in/gate-ch/cre/IdealReactors.htm",
+  "subject": "Chemical Reaction Engineering",
+  "topic": "Ideal Reactors",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Conversion for first-order liquid-phase reaction A -> B in a CSTR is 50%. If another CSTR of same volume is connected in series, percent conversion at exit of second reactor will be",
+  "options": [
+   "60",
+   "75",
+   "90",
+   "100"
+  ],
+  "answer": 1,
+  "solution": "First CSTR: k tau = X/(1-X) = 1. Two equal CSTRs: 1-X = 1/(1+k tau)^2 = 1/4, so X = 75%.",
+  "question_hi": "CSTR में प्रथम-कोटि द्रव-प्रावस्था अभिक्रिया A -> B का रूपांतरण 50% है। यदि समान आयतन का दूसरा CSTR श्रेणी में जोड़ा जाए, तो दूसरे रिएक्टर के निर्गम पर प्रतिशत रूपांतरण होगा",
+  "options_hi": [
+   "60",
+   "75",
+   "90",
+   "100"
+  ],
+  "solution_hi": "प्रथम CSTR: k tau = 1। दो समान CSTR: 1-X = 1/(1+k tau)^2 = 1/4, अतः X = 75%।"
+ },
+ {
+  "exam": "GATE-CH",
+  "year": 2000,
+  "source": "GATE CH 2000 Q1-26 https://msubbu.in/gate-ch/ctrl/OpenLoopResponse.htm",
+  "subject": "Instrumentation Engineering",
+  "topic": "Open-Loop Response",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The unit step response of transfer function 1/(s^2 + 2s + 3)",
+  "options": [
+   "has non-zero slope at origin",
+   "has damped oscillatory characteristic",
+   "is overdamped",
+   "is unstable"
+  ],
+  "answer": 1,
+  "solution": "Poles are -1 +/- i sqrt2, complex with negative real part: damped oscillatory response.",
+  "question_hi": "अंतरण फलन 1/(s^2 + 2s + 3) की इकाई सोपान अनुक्रिया",
+  "options_hi": [
+   "मूलबिंदु पर अशून्य ढाल रखती है",
+   "अवमंदित दोलनी लक्षण रखती है",
+   "अति-अवमंदित है",
+   "अस्थायी है"
+  ],
+  "solution_hi": "ध्रुव -1 +/- i sqrt2 हैं, ऋणात्मक वास्तविक भाग वाले सम्मिश्र: अवमंदित दोलनी अनुक्रिया।"
+ },
+ {
+  "exam": "GATE-CH",
+  "year": 2000,
+  "source": "GATE CH 2000 Q2-22 https://msubbu.in/gate-ch/ctrl/OpenLoopResponse.htm",
+  "subject": "Instrumentation Engineering",
+  "topic": "Open-Loop Response",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The initial value (t = 0+) of unit step response of transfer function (s+1)/(2s+1) is",
+  "options": [
+   "0",
+   "1/2",
+   "1",
+   "2"
+  ],
+  "answer": 1,
+  "solution": "Initial value = limit s->infinity s x (1/s) x (s+1)/(2s+1) = 1/2.",
+  "question_hi": "अंतरण फलन (s+1)/(2s+1) की इकाई सोपान अनुक्रिया का प्रारंभिक मान (t = 0+) है",
+  "options_hi": [
+   "0",
+   "1/2",
+   "1",
+   "2"
+  ],
+  "solution_hi": "प्रारंभिक मान = limit s->अनंत (s+1)/(2s+1) = 1/2।"
+ },
+ {
+  "exam": "GATE-CH",
+  "year": 2000,
+  "source": "GATE CH 2000 Q1-7 https://msubbu.in/gate-ch/pc/MaterialBalanceWithOutReaction.htm",
+  "subject": "Process Calculations",
+  "topic": "Material Balance",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Molar composition of a gas is 10% H2, 10% O2, 30% CO2 and balance H2O. If 50% of the H2O condenses, the mole percent of H2 in the dry gas (dry basis) will be",
+  "options": [
+   "10%",
+   "5%",
+   "18.18%",
+   "20%"
+  ],
+  "answer": 3,
+  "solution": "Dry gas contains 10+10+30 = 50 mol per 100 mol wet gas; H2 = 10/50 = 20%.",
+  "question_hi": "गैस का मोलर संघटन 10% H2, 10% O2, 30% CO2 और शेष H2O है। यदि 50% H2O संघनित हो जाए, तो शुष्क गैस (शुष्क आधार) में H2 का मोल प्रतिशत होगा",
+  "options_hi": [
+   "10%",
+   "5%",
+   "18.18%",
+   "20%"
+  ],
+  "solution_hi": "शुष्क गैस में प्रति 100 mol आर्द्र गैस 50 mol हैं; H2 = 10/50 = 20%।"
+ },
+ {
+  "exam": "GATE-CH",
+  "year": 2000,
+  "source": "GATE CH 2000 Q18-b https://msubbu.in/gate-ch/chtech/Petroleum.htm",
+  "subject": "Chemical Technology",
+  "topic": "Petroleum Technology",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Synthesis gas is a mixture of",
+  "options": [
+   "CO and H2",
+   "CO2 and H2",
+   "CO and CO2",
+   "CH4 and H2"
+  ],
+  "answer": 0,
+  "solution": "Synthesis gas (syngas) is mainly carbon monoxide and hydrogen.",
+  "question_hi": "संश्लेषण गैस किसका मिश्रण है?",
+  "options_hi": [
+   "CO और H2",
+   "CO2 और H2",
+   "CO और CO2",
+   "CH4 और H2"
+  ],
+  "solution_hi": "संश्लेषण गैस (सिनगैस) मुख्यतः कार्बन मोनोऑक्साइड और हाइड्रोजन है।"
+ }
+]

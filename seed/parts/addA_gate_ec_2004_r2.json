@@ -1,0 +1,418 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2004,
+  "source": "GATE EC 2004 Q6 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2004/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Analog Circuits",
+  "topic": "Feedback",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Voltage series feedback (also called series-shunt feedback) results in",
+  "options": [
+   "increase in both input and output impedances",
+   "decrease in both input and output impedances",
+   "increase in input impedance and decrease in output impedance",
+   "decrease in input impedance and increase in output impedance"
+  ],
+  "answer": 2,
+  "solution": "Series mixing raises input impedance and voltage (shunt) sampling lowers output impedance.",
+  "question_hi": "वोल्टता श्रेणी पुनर्भरण (series-shunt feedback) का परिणाम है",
+  "options_hi": [
+   "increase in both input and output impedances",
+   "decrease in both input and output impedances",
+   "increase in input impedance and decrease in output impedance",
+   "decrease in input impedance and increase in output impedance"
+  ],
+  "solution_hi": "श्रेणी मिश्रण निवेश प्रतिबाधा बढ़ाता है और वोल्टता प्रतिचयन निर्गम प्रतिबाधा घटाता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2004,
+  "source": "GATE EC 2004 Q9 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2004/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Communications",
+  "topic": "AM and FM",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "An AM signal and a narrow-band FM signal with identical carriers, modulating signals and modulation indices of 0.1 are added together. The resultant signal can be closely approximated by",
+  "options": [
+   "broadband FM",
+   "SSB with carrier",
+   "DSB-SC",
+   "SSB without carrier"
+  ],
+  "answer": 1,
+  "solution": "For small modulation index the AM and NBFM sidebands add in one sideband and cancel in the other, leaving carrier plus one sideband: SSB with carrier.",
+  "question_hi": "समान वाहक, मॉडुलन संकेत और 0.1 मॉडुलन सूचकांक वाले AM संकेत और संकीर्ण-बैंड FM संकेत को जोड़ा जाता है। परिणामी संकेत का निकट सन्निकटन है",
+  "options_hi": [
+   "broadband FM",
+   "SSB with carrier",
+   "DSB-SC",
+   "SSB without carrier"
+  ],
+  "solution_hi": "छोटे मॉडुलन सूचकांक पर AM और NBFM पार्श्व बैंड एक ओर जुड़ते और दूसरी ओर निरस्त होते हैं, जिससे वाहक सहित SSB मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2004,
+  "source": "GATE EC 2004 Q10 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2004/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Communications",
+  "topic": "FM",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Two sinusoidal signals of same amplitude and frequencies 10 kHz and 10.1 kHz are added together. The combined signal is given to an ideal frequency detector. The output of the detector is",
+  "options": [
+   "0.1 kHz sinusoid",
+   "20.1 kHz sinusoid",
+   "a linear function of time",
+   "a constant"
+  ],
+  "answer": 3,
+  "solution": "The sum is a carrier at the average frequency 10.05 kHz with a slowly varying envelope; its instantaneous frequency is constant (phase jumps aside), so the frequency detector output is constant.",
+  "question_hi": "समान आयाम और 10 kHz तथा 10.1 kHz आवृत्तियों वाले दो ज्यावक्रीय संकेत जोड़े जाते हैं। संयुक्त संकेत आदर्श आवृत्ति संसूचक को दिया जाता है। संसूचक का निर्गम है",
+  "options_hi": [
+   "0.1 kHz sinusoid",
+   "20.1 kHz sinusoid",
+   "a linear function of time",
+   "a constant"
+  ],
+  "solution_hi": "योग का तात्क्षणिक आवृत्ति मान स्थिर रहता है, इसलिए आवृत्ति संसूचक का निर्गम स्थिर होगा।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2004,
+  "source": "GATE EC 2004 Q13 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2004/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Communications",
+  "topic": "SNR",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 1 mW video signal having a bandwidth of 100 MHz is transmitted to a receiver through a cable that has 40 dB loss. If the effective one-sided noise spectral density at the receiver is 10^-20 Watt/Hz, then the signal-to-noise ratio at the receiver is",
+  "options": [
+   "50 dB",
+   "30 dB",
+   "40 dB",
+   "60 dB"
+  ],
+  "answer": 0,
+  "solution": "Received signal = 1 mW - 40 dB = 10^-7 W; noise = 10^-20 x 10^8 = 10^-12 W; SNR = 10^5 = 50 dB.",
+  "question_hi": "100 MHz बैंडविड्थ वाला 1 mW वीडियो संकेत 40 dB हानि वाली केबल से अभिग्राही तक भेजा जाता है। अभिग्राही पर एकपक्षीय शोर स्पेक्ट्रमी घनत्व 10^-20 Watt/Hz है, तो अभिग्राही पर संकेत-शोर अनुपात है",
+  "options_hi": [
+   "50 dB",
+   "30 dB",
+   "40 dB",
+   "60 dB"
+  ],
+  "solution_hi": "प्राप्त संकेत 10^-7 W और शोर 10^-12 W है; SNR = 10^5 = 50 dB।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2004,
+  "source": "GATE EC 2004 Q14 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2004/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Communications",
+  "topic": "TDM",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Three analog signals, having bandwidths 1200 Hz, 600 Hz and 600 Hz, are sampled at their respective Nyquist rates, encoded with 12 bit words, and time division multiplexed. The bit rate for the multiplexed signal is",
+  "options": [
+   "115.2 kbps",
+   "28.8 kbps",
+   "57.6 kbps",
+   "38.4 kbps"
+  ],
+  "answer": 2,
+  "solution": "Total sample rate = 2400 + 1200 + 1200 = 4800 samples/s; at 12 bits per sample the bit rate is 57.6 kbps.",
+  "question_hi": "1200 Hz, 600 Hz और 600 Hz बैंडविड्थ वाले तीन एनालॉग संकेत Nyquist दरों पर प्रतिचयित, 12 बिट शब्दों में कूटित और समय विभाजन बहुसंकेतित हैं। बहुसंकेतित संकेत की बिट दर है",
+  "options_hi": [
+   "115.2 kbps",
+   "28.8 kbps",
+   "57.6 kbps",
+   "38.4 kbps"
+  ],
+  "solution_hi": "कुल प्रतिचयन दर 4800 नमूने/सेकंड है; 12 बिट प्रति नमूना पर बिट दर 57.6 kbps है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2004,
+  "source": "GATE EC 2004 Q19 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2004/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Control Systems",
+  "topic": "Stability",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "For the polynomial P(s) = s^5 + s^4 + 2s^3 + 2s^2 + 3s + 15, the number of roots which lie in the right half of the s-plane is",
+  "options": [
+   "4",
+   "2",
+   "3",
+   "1"
+  ],
+  "answer": 1,
+  "solution": "The Routh array for P(s) has two sign changes in the first column, so two roots lie in the right half of the s-plane.",
+  "question_hi": "बहुपद P(s) = s^5 + s^4 + 2s^3 + 2s^2 + 3s + 15 के लिए, s-तल के दाएँ अर्ध भाग में स्थित मूलों की संख्या है",
+  "options_hi": [
+   "4",
+   "2",
+   "3",
+   "1"
+  ],
+  "solution_hi": "P(s) की Routh सरणी के पहले स्तंभ में दो चिह्न परिवर्तन हैं, इसलिए दो मूल दाएँ अर्ध-तल में हैं।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2004,
+  "source": "GATE EC 2004 Q27 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2004/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Digital Circuits",
+  "topic": "Number Systems",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The range of signed decimal numbers that can be represented by a 6-bit 1's complement number is",
+  "options": [
+   "-31 to +31",
+   "-63 to +64",
+   "-64 to +63",
+   "-32 to +31"
+  ],
+  "answer": 0,
+  "solution": "With 6 bits in 1's complement, one bit is the sign and 5 bits give magnitude up to 31, so the range is -31 to +31.",
+  "question_hi": "6-बिट 1's complement संख्या द्वारा निरूपित चिह्नित दशमलव संख्याओं का परास है",
+  "options_hi": [
+   "-31 to +31",
+   "-63 to +64",
+   "-64 to +63",
+   "-32 to +31"
+  ],
+  "solution_hi": "6 बिट में एक बिट चिह्न है और 5 बिट परिमाण 31 तक देते हैं, इसलिए परास -31 से +31 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2004,
+  "source": "GATE EC 2004 Q28 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2004/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Digital Circuits",
+  "topic": "Number Systems",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "11001, 1001 and 111001 correspond to the 2's complement representation of which one of the following sets of numbers?",
+  "options": [
+   "25, 9 and 57 respectively",
+   "-6, -6 and -6 respectively",
+   "-7, -7 and -7 respectively",
+   "-25, -9 and -57 respectively"
+  ],
+  "answer": 2,
+  "solution": "Each is the sign-extended 2's complement form of -7: 1001 = -7 in 4 bits, and 11001 and 111001 are its sign extensions.",
+  "question_hi": "11001, 1001 और 111001 निम्नलिखित में से किस संख्या समूह के 2's complement निरूपण हैं?",
+  "options_hi": [
+   "25, 9 and 57 respectively",
+   "-6, -6 and -6 respectively",
+   "-7, -7 and -7 respectively",
+   "-25, -9 and -57 respectively"
+  ],
+  "solution_hi": "प्रत्येक -7 का चिह्न-विस्तारित 2's complement रूप है: 4 बिट में 1001 = -7।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2004,
+  "source": "GATE EC 2004 Q31 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2004/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Digital Circuits",
+  "topic": "Multiplexers",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The minimum number of 2 to 1 multiplexers required to realize a 4 to 1 multiplexer is",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 2,
+  "solution": "Two 2-to-1 multiplexers select within pairs and a third selects between their outputs, so 3 are required.",
+  "question_hi": "4 से 1 मल्टीप्लेक्सर बनाने के लिए आवश्यक 2 से 1 मल्टीप्लेक्सरों की न्यूनतम संख्या है",
+  "options_hi": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "solution_hi": "दो मल्टीप्लेक्सर युग्मों के भीतर चयन करते हैं और तीसरा उनके निर्गमों के बीच चयन करता है, इसलिए 3 चाहिए।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2004,
+  "source": "GATE EC 2004 Q32 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2004/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Digital Circuits",
+  "topic": "Flip-Flops",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A master slave flip-flop has the characteristic that",
+  "options": [
+   "change in the input is immediately reflected in the output",
+   "change in the output occurs when the state of the master is affected",
+   "change in the output occurs when the state of the slave is affected",
+   "both the master and the slave states are affected at the same time"
+  ],
+  "answer": 2,
+  "solution": "The master loads during one clock phase and the slave copies it during the other, so the output changes only when the slave state is affected.",
+  "question_hi": "मास्टर-स्लेव फ्लिप-फ्लॉप का अभिलक्षण है कि",
+  "options_hi": [
+   "change in the input is immediately reflected in the output",
+   "change in the output occurs when the state of the master is affected",
+   "change in the output occurs when the state of the slave is affected",
+   "both the master and the slave states are affected at the same time"
+  ],
+  "solution_hi": "मास्टर एक क्लॉक कला में लोड होता है और स्लेव दूसरी कला में उसे लेता है, इसलिए निर्गम तभी बदलता है जब स्लेव की अवस्था बदलती है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2004,
+  "source": "GATE EC 2004 Q42 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2004/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Electronic Devices",
+  "topic": "BJT",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The impurity commonly used for realizing the base region of a silicon n-p-n transistor is",
+  "options": [
+   "gallium",
+   "indium",
+   "boron",
+   "phosphorus"
+  ],
+  "answer": 2,
+  "solution": "The base of an n-p-n transistor is p-type, commonly doped with boron in silicon technology.",
+  "question_hi": "सिलिकॉन n-p-n ट्रांजिस्टर के आधार क्षेत्र के लिए सामान्यतः प्रयुक्त अपद्रव्य है",
+  "options_hi": [
+   "gallium",
+   "indium",
+   "boron",
+   "phosphorus"
+  ],
+  "solution_hi": "n-p-n ट्रांजिस्टर का आधार p-प्रकार होता है, जिसे सिलिकॉन तकनीक में सामान्यतः बोरॉन से अपमिश्रित किया जाता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2004,
+  "source": "GATE EC 2004 Q44 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2004/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Electronic Devices",
+  "topic": "MOSFET",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The drain of an n-channel MOSFET is shorted to the gate so that VGS = VDS. The threshold voltage (VT) of the MOSFET is 1 V. If the drain current (ID) is 1 mA for VGS = 2 V, then for VGS = 3 V, ID is",
+  "options": [
+   "2 mA",
+   "3 mA",
+   "9 mA",
+   "4 mA"
+  ],
+  "answer": 3,
+  "solution": "With VGS = VDS the device is in saturation and ID is proportional to (VGS-VT)^2; overdrive doubles from 1 V to 2 V, so ID becomes 4 mA.",
+  "question_hi": "n-चैनल MOSFET का ड्रेन गेट से लघुपथित है जिससे VGS = VDS है। VT = 1 V है। VGS = 2 V पर ID = 1 mA है, तो VGS = 3 V पर ID है",
+  "options_hi": [
+   "2 mA",
+   "3 mA",
+   "9 mA",
+   "4 mA"
+  ],
+  "solution_hi": "VGS = VDS पर युक्ति संतृप्ति में है और ID, (VGS-VT)^2 के समानुपाती है; अतिचालन दोगुना होने पर ID = 4 mA होगा।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2004,
+  "source": "GATE EC 2004 Q15 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2004/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Communications",
+  "topic": "PSK Bandwidth",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A source produces binary data at the rate of 10 kbps. The source output is transmitted using two modulation schemes, namely Binary PSK (BPSK) and Quadrature PSK (QPSK). Let Bb and Bq be the bandwidth requirements of BPSK and QPSK respectively. Assuming that the bandwidth of the rectangular pulses is 10 kHz, Bb and Bq are",
+  "options": [
+   "Bb = 20 kHz, Bq = 20 kHz",
+   "Bb = 10 kHz, Bq = 20 kHz",
+   "Bb = 20 kHz, Bq = 10 kHz",
+   "Bb = 10 kHz, Bq = 10 kHz"
+  ],
+  "answer": 2,
+  "solution": "BPSK sends 1 bit per symbol so its bandwidth is twice the pulse bandwidth, 20 kHz; QPSK sends 2 bits per symbol, halving the symbol rate and giving 10 kHz.",
+  "question_hi": "एक स्रोत 10 kbps दर से द्विआधारी डेटा देता है। निर्गम Binary PSK (BPSK) और Quadrature PSK (QPSK) से भेजा जाता है। Bb और Bq क्रमशः BPSK और QPSK की बैंडविड्थ आवश्यकताएँ हैं। आयताकार स्पंदों की बैंडविड्थ 10 kHz मानते हुए Bb और Bq हैं",
+  "options_hi": [
+   "Bb = 20 kHz, Bq = 20 kHz",
+   "Bb = 10 kHz, Bq = 20 kHz",
+   "Bb = 20 kHz, Bq = 10 kHz",
+   "Bb = 10 kHz, Bq = 10 kHz"
+  ],
+  "solution_hi": "BPSK प्रति प्रतीक 1 बिट भेजता है, बैंडविड्थ 20 kHz; QPSK प्रति प्रतीक 2 बिट भेजता है, बैंडविड्थ 10 kHz।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2004,
+  "source": "GATE EC 2004 Q37 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2004/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Electromagnetics",
+  "topic": "Smith Chart",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider an impedance Z = R + jX marked with point P in an impedance Smith chart. The movement from point P along a constant resistance circle in the clockwise direction is equivalent to",
+  "options": [
+   "adding an inductance in series with Z",
+   "adding a capacitance in series with Z",
+   "adding an inductance in shunt across Z",
+   "adding a capacitance in shunt across Z"
+  ],
+  "answer": 0,
+  "solution": "Moving clockwise along a constant-resistance circle increases the reactance, which corresponds to adding a series inductance.",
+  "question_hi": "प्रतिबाधा Smith चार्ट में बिंदु P से चिह्नित प्रतिबाधा Z = R + jX पर विचार कीजिए। स्थिर प्रतिरोध वृत्त पर दक्षिणावर्त गति किसके समतुल्य है",
+  "options_hi": [
+   "adding an inductance in series with Z",
+   "adding a capacitance in series with Z",
+   "adding an inductance in shunt across Z",
+   "adding a capacitance in shunt across Z"
+  ],
+  "solution_hi": "स्थिर प्रतिरोध वृत्त पर दक्षिणावर्त गति प्रतिघात बढ़ाती है, जो श्रेणी प्रेरकत्व जोड़ने के समतुल्य है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2004,
+  "source": "GATE EC 2004 Q2 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2004/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Analog Circuits",
+  "topic": "BJT Small Signal",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A bipolar transistor is operating in the active region with a collector current of 1 mA. Assuming that the beta of the transistor is 100 and the thermal voltage VT is 25 mV, the transconductance (gm) and the input resistance (r_pi) of the transistor in the common emitter configuration are",
+  "options": [
+   "gm = 25 mA/V and r_pi = 15.625 kohm",
+   "gm = 40 mA/V and r_pi = 4.0 kohm",
+   "gm = 25 mA/V and r_pi = 2.5 kohm",
+   "gm = 40 mA/V and r_pi = 2.5 kohm"
+  ],
+  "answer": 3,
+  "solution": "gm = IC/VT = 1 mA/25 mV = 40 mA/V; r_pi = beta/gm = 100/0.04 = 2.5 kohm.",
+  "question_hi": "द्विध्रुवी ट्रांजिस्टर सक्रिय क्षेत्र में 1 mA संग्राहक धारा के साथ कार्यरत है। beta = 100 और तापीय वोल्टता VT = 25 mV मानते हुए, उभयनिष्ठ उत्सर्जक विन्यास में ट्रांसकंडक्टेंस (gm) और निवेश प्रतिरोध (r_pi) हैं",
+  "options_hi": [
+   "gm = 25 mA/V and r_pi = 15.625 kohm",
+   "gm = 40 mA/V and r_pi = 4.0 kohm",
+   "gm = 25 mA/V and r_pi = 2.5 kohm",
+   "gm = 40 mA/V and r_pi = 2.5 kohm"
+  ],
+  "solution_hi": "gm = IC/VT = 40 mA/V; r_pi = beta/gm = 2.5 kohm।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2004,
+  "source": "GATE EC 2004 Q47 — https://pdf.questions.examgoal.com/download/paper/gate/gate-ece/gate-ece-2004/en.pdf (ExamGoal paper PDF with answer key; answer cross-checked by solving)",
+  "subject": "Digital Circuits",
+  "topic": "8085",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "It is desired to multiply the numbers 0AH by 0BH and store the result in the accumulator. The numbers are available in registers B and C respectively. A part of the 8085 program for this purpose is: MVI A, 00H; LOOP: .........; ...............; HLT. The sequence of instructions to complete the program would be",
+  "options": [
+   "JNZ LOOP, ADD B, DCR C",
+   "ADD B, JNZ LOOP, DCR C",
+   "DCR C, JNZ LOOP, ADD B",
+   "ADD B, DCR C, JNZ LOOP"
+  ],
+  "answer": 3,
+  "solution": "Repeated addition: add B to the accumulator, decrement the counter C, and jump back while C is non-zero: ADD B, DCR C, JNZ LOOP.",
+  "question_hi": "0AH को 0BH से गुणा करके परिणाम संचायक में रखना है। संख्याएँ क्रमशः रजिस्टर B और C में हैं। प्रोग्राम का भाग है: MVI A, 00H; LOOP: .........; ...............; HLT. प्रोग्राम पूरा करने के निर्देशों का क्रम होगा",
+  "options_hi": [
+   "JNZ LOOP, ADD B, DCR C",
+   "ADD B, JNZ LOOP, DCR C",
+   "DCR C, JNZ LOOP, ADD B",
+   "ADD B, DCR C, JNZ LOOP"
+  ],
+  "solution_hi": "पुनरावृत्त योग: संचायक में B जोड़ें, काउंटर C घटाएँ और C शून्य न होने तक वापस जाएँ: ADD B, DCR C, JNZ LOOP।"
+ }
+]

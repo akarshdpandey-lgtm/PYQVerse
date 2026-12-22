@@ -1,0 +1,158 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 1994,
+  "source": "GATE EE 1994 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Systems",
+  "topic": "Shunt Reactor",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a 400 kV network, 360 kV is recorded at a 400 kV bus. The reactive power absorbed by a shunt reactor rated for 50 MVAR, 400 kV connected at the bus is",
+  "options": [
+   "61.73 MVAR",
+   "55.56 MVAR",
+   "45 MVAR",
+   "40.5 MVAR"
+  ],
+  "answer": 3,
+  "solution": "Reactor MVAR varies as V^2: 50 x (360/400)^2 = 50 x 0.81 = 40.5 MVAR.",
+  "question_hi": "400 kV नेटवर्क में, 400 kV बस पर 360 kV दर्ज होता है। बस पर जुड़े 50 MVAR, 400 kV रेटिंग वाले शंट रिएक्टर द्वारा अवशोषित प्रतिघाती शक्ति है",
+  "options_hi": [
+   "61.73 MVAR",
+   "55.56 MVAR",
+   "45 MVAR",
+   "40.5 MVAR"
+  ],
+  "solution_hi": "रिएक्टर MVAR, V^2 के अनुसार बदलता है: 50 x (360/400)^2 = 50 x 0.81 = 40.5 MVAR।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1994,
+  "source": "GATE EE 1994 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Engineering Mathematics",
+  "topic": "Matrix Rank",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A 5 x 7 matrix has all its entries equal to -1. The rank of the matrix is",
+  "options": [
+   "7",
+   "5",
+   "1",
+   "zero"
+  ],
+  "answer": 2,
+  "solution": "All rows are identical, so there is only one linearly independent row; rank is 1.",
+  "question_hi": "5 x 7 मैट्रिक्स के सभी अवयव -1 के बराबर हैं। मैट्रिक्स की कोटि (rank) है",
+  "options_hi": [
+   "7",
+   "5",
+   "1",
+   "शून्य"
+  ],
+  "solution_hi": "सभी पंक्तियाँ समान हैं, अतः केवल एक रैखिक स्वतंत्र पंक्ति है; कोटि 1 है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1994,
+  "source": "GATE EE 1994 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Measurements",
+  "topic": "PMMC Instrument",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 0-10 mA PMMC ammeter reads 4 mA in a circuit. Its bottom control spring snaps suddenly. The meter will now read nearly",
+  "options": [
+   "10 mA",
+   "8 mA",
+   "2 mA",
+   "zero"
+  ],
+  "answer": 1,
+  "solution": "Losing one of the two control springs halves the control torque constant, so deflection for the same current doubles to about 8 mA.",
+  "question_hi": "0-10 mA PMMC ऐमीटर परिपथ में 4 mA पढ़ता है। इसकी निचली नियंत्रण स्प्रिंग अचानक टूट जाती है। मीटर अब लगभग पढ़ेगा",
+  "options_hi": [
+   "10 mA",
+   "8 mA",
+   "2 mA",
+   "शून्य"
+  ],
+  "solution_hi": "दो नियंत्रण स्प्रिंगों में से एक टूटने पर नियंत्रण बलाघूर्ण नियतांक आधा हो जाता है, अतः समान धारा पर विक्षेप दोगुना होकर लगभग 8 mA हो जाता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1994,
+  "source": "GATE EE 1994 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Digital Circuits",
+  "topic": "ADC",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The number of comparisons carried out in a 4-bit flash-type A/D converter is",
+  "options": [
+   "16",
+   "15",
+   "4",
+   "3"
+  ],
+  "answer": 1,
+  "solution": "A 4-bit flash ADC uses 2^4 - 1 = 15 comparators, all comparing simultaneously.",
+  "question_hi": "4-बिट फ्लैश-प्रकार A/D परिवर्तक में की जाने वाली तुलनाओं की संख्या है",
+  "options_hi": [
+   "16",
+   "15",
+   "4",
+   "3"
+  ],
+  "solution_hi": "4-बिट फ्लैश ADC में 2^4 - 1 = 15 तुलनित्र होते हैं, सभी एक साथ तुलना करते हैं।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1994,
+  "source": "GATE EE 1994 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Digital Circuits",
+  "topic": "8085 Microprocessor",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The contents of the accumulator in an 8085 microprocessor are altered after the execution of the instruction",
+  "options": [
+   "CMP C",
+   "CPI 3AH",
+   "ANI 5CH",
+   "ORA A"
+  ],
+  "answer": 2,
+  "solution": "CMP and CPI only set flags, and ORA A leaves A unchanged; ANI ANDs A with immediate data, changing its contents.",
+  "question_hi": "8085 माइक्रोप्रोसेसर में संचायक की सामग्री निम्न निर्देश के निष्पादन के बाद बदल जाती है",
+  "options_hi": [
+   "CMP C",
+   "CPI 3AH",
+   "ANI 5CH",
+   "ORA A"
+  ],
+  "solution_hi": "CMP और CPI केवल फ्लैग सेट करते हैं, और ORA A से A अपरिवर्तित रहता है; ANI, A का तत्काल डेटा से AND करता है, जिससे सामग्री बदलती है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1994,
+  "source": "GATE EE 1994 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Electronics",
+  "topic": "SMPS",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A switched mode power supply operating in the 20 kHz to 100 kHz range uses as the main switching element",
+  "options": [
+   "thyristor",
+   "MOSFET",
+   "triac",
+   "UJT"
+  ],
+  "answer": 1,
+  "solution": "MOSFETs switch fast with low gate drive power, suiting 20-100 kHz SMPS operation.",
+  "question_hi": "20 kHz से 100 kHz परिसर में कार्यरत स्विच्ड मोड शक्ति आपूर्ति मुख्य स्विचन अवयव के रूप में उपयोग करती है",
+  "options_hi": [
+   "थायरिस्टर",
+   "MOSFET",
+   "ट्रायक",
+   "UJT"
+  ],
+  "solution_hi": "MOSFET कम गेट ड्राइव शक्ति के साथ तेज़ स्विच करते हैं, जो 20-100 kHz SMPS प्रचालन के लिए उपयुक्त है।"
+ }
+]

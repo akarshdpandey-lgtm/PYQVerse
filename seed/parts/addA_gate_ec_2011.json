@@ -1,0 +1,1094 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q1 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Poynting vector",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A point source in a lossless medium radiates power. For a sphere centred on the source, which statement about total average power crossing the sphere is correct?",
+  "options": [
+   "It increases with sphere radius",
+   "It decreases with sphere radius",
+   "It is independent of sphere radius",
+   "It is zero"
+  ],
+  "answer": 2,
+  "solution": "In lossless medium all radiated power crosses every enclosing sphere, so total is constant.",
+  "question_hi": "Lossless माध्यम में point source शक्ति विकिरित करता है। स्रोत-केंद्रित गोले से कुल औसत शक्ति के बारे में सही कथन क्या है?",
+  "options_hi": [
+   "It increases with sphere radius",
+   "It decreases with sphere radius",
+   "It is independent of sphere radius",
+   "It is zero"
+  ],
+  "solution_hi": "Lossless माध्यम में सारी विकिरित शक्ति प्रत्येक गोले को पार करती है, कुल स्थिर रहता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q2 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Transmission lines",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 50 ohm transmission line terminated in 50 ohm is excited at 10 GHz. Phase difference between two points 2 mm apart is pi/4 rad. Phase velocity is",
+  "options": [
+   "0.8 x 10^8 m/s",
+   "1.2 x 10^8 m/s",
+   "1.6 x 10^8 m/s",
+   "3 x 10^8 m/s"
+  ],
+  "answer": 2,
+  "solution": "beta=(pi/4)/0.002=392.7 rad/m; vp=omega/beta=1.6e8 m/s.",
+  "question_hi": "50 ohm line 50 ohm load से terminated है, आवृत्ति 10 GHz है। 2 mm दूरी पर phase अंतर pi/4 है। phase velocity क्या है?",
+  "options_hi": [
+   "0.8 x 10^8 m/s",
+   "1.2 x 10^8 m/s",
+   "1.6 x 10^8 m/s",
+   "3 x 10^8 m/s"
+  ],
+  "solution_hi": "beta=392.7 rad/m; vp=omega/beta=1.6x10^8 m/s है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q5 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Signals and Systems",
+  "topic": "System properties",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A system has impulse response h[n]=2^n u[n-2]. The system is",
+  "options": [
+   "stable and causal",
+   "causal but not stable",
+   "stable but not causal",
+   "unstable and non-causal"
+  ],
+  "answer": 1,
+  "solution": "h[n]=0 for n<0 so causal; sum |h[n]| diverges so unstable.",
+  "question_hi": "h[n]=2^n u[n-2] वाला system कैसा है?",
+  "options_hi": [
+   "stable and causal",
+   "causal but not stable",
+   "stable but not causal",
+   "unstable and non-causal"
+  ],
+  "solution_hi": "n<0 पर h[n]=0 अतः causal; |h[n]| का योग अपसारी है अतः unstable।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q6 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Step and impulse response",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Unit step response of a network is (1-e^(-alpha t))u(t), alpha>0. Its unit impulse response is",
+  "options": [
+   "alpha e^(-alpha t)u(t)",
+   "(1/alpha)e^(-alpha t)u(t)",
+   "(1-1/alpha)e^(alpha t)u(t)",
+   "(1-alpha)e^(-alpha t)u(t)"
+  ],
+  "answer": 0,
+  "solution": "Impulse response is derivative of step response.",
+  "question_hi": "Network की unit step response (1-e^(-alpha t))u(t) है। unit impulse response क्या है?",
+  "options_hi": [
+   "alpha e^(-alpha t)u(t)",
+   "(1/alpha)e^(-alpha t)u(t)",
+   "(1-1/alpha)e^(alpha t)u(t)",
+   "(1-alpha)e^(-alpha t)u(t)"
+  ],
+  "solution_hi": "Impulse response step response का अवकलज है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q7 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Digital Circuits",
+  "topic": "Logic gates",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A logic circuit implements Y=PQ+QR+RP. Output Y is always 1 when",
+  "options": [
+   "two or more of P,Q,R are 0",
+   "two or more of P,Q,R are 1",
+   "any odd number of P,Q,R is 0",
+   "any odd number of P,Q,R is 1"
+  ],
+  "answer": 1,
+  "solution": "Y is majority function, 1 when at least two inputs are 1.",
+  "question_hi": "Logic circuit Y=PQ+QR+RP लागू करता है। Y हमेशा 1 कब होता है?",
+  "options_hi": [
+   "two or more of P,Q,R are 0",
+   "two or more of P,Q,R are 1",
+   "any odd number of P,Q,R is 0",
+   "any odd number of P,Q,R is 1"
+  ],
+  "solution_hi": "Y majority function है; कम से कम दो निवेश 1 होने पर 1 होता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q8 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Analog Circuits",
+  "topic": "Tuned amplifier",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A tuned BJT amplifier has parallel tank L=10 microH and C=1 nF as collector load, capacitors short at signal frequency. At angular frequency 10 Mrad/s, gain magnitude |vo/vi| is",
+  "options": [
+   "maximum",
+   "minimum",
+   "unity",
+   "zero"
+  ],
+  "answer": 0,
+  "solution": "Tank resonance 1/sqrt(LC)=10 Mrad/s, load impedance and gain are maximum.",
+  "question_hi": "Tuned BJT amplifier में L=10 microH, C=1 nF parallel tank collector load है। 10 Mrad/s पर gain magnitude कैसा है?",
+  "options_hi": [
+   "maximum",
+   "minimum",
+   "unity",
+   "zero"
+  ],
+  "solution_hi": "Tank resonance 1/sqrt(LC)=10 Mrad/s है; load impedance और gain अधिकतम हैं।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q9 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Electronic Devices",
+  "topic": "Drift current",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Drift current in semiconductors depends upon",
+  "options": [
+   "only the electric field",
+   "only the carrier concentration gradient",
+   "both the electric field and the carrier concentration",
+   "both the electric field and the carrier concentration gradient"
+  ],
+  "answer": 2,
+  "solution": "Drift current density is q n mu E, depending on field and carrier concentration.",
+  "question_hi": "Semiconductors में drift current किस पर निर्भर करता है?",
+  "options_hi": [
+   "only the electric field",
+   "only the carrier concentration gradient",
+   "both the electric field and the carrier concentration",
+   "both the electric field and the carrier concentration gradient"
+  ],
+  "solution_hi": "Drift current density q n mu E है; field और carrier concentration दोनों पर निर्भर है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q10 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Electronic Devices",
+  "topic": "Zener diode",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A Zener diode used in voltage stabilization circuits is biased in",
+  "options": [
+   "reverse bias below breakdown",
+   "reverse breakdown region",
+   "forward bias region",
+   "forward bias constant-current mode"
+  ],
+  "answer": 1,
+  "solution": "Voltage regulation uses sharp reverse breakdown characteristic.",
+  "question_hi": "Voltage stabilization में Zener diode किस क्षेत्र में biased होता है?",
+  "options_hi": [
+   "reverse bias below breakdown",
+   "reverse breakdown region",
+   "forward bias region",
+   "forward bias constant-current mode"
+  ],
+  "solution_hi": "Voltage regulation तीक्ष्ण reverse breakdown अभिलक्षण का उपयोग करता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q11 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Electric Circuits",
+  "topic": "AC circuits",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Input vi=Vp cos(t/(RC)) drives a series impedance R+1/(j omega C) feeding a shunt impedance R in parallel with 1/(j omega C); vo is across the shunt. Steady-state vo is",
+  "options": [
+   "(Vp/3)cos(t/(RC))",
+   "(Vp/3)sin(t/(RC))",
+   "(Vp/2)cos(t/(RC))",
+   "(Vp/2)sin(t/(RC))"
+  ],
+  "answer": 0,
+  "solution": "At omega=1/(RC), voltage divider ratio is 1/3 with zero phase.",
+  "question_hi": "vi=Vp cos(t/(RC)) श्रेणी R+1/(j omega C) से shunt R || 1/(j omega C) को दिया जाता है; vo shunt पर है। steady-state vo क्या है?",
+  "options_hi": [
+   "(Vp/3)cos(t/(RC))",
+   "(Vp/3)sin(t/(RC))",
+   "(Vp/2)cos(t/(RC))",
+   "(Vp/2)sin(t/(RC))"
+  ],
+  "solution_hi": "omega=1/(RC) पर voltage divider अनुपात 1/3 और phase शून्य है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q13 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Waveguides",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Modes in a rectangular waveguide are denoted TE_mn/TM_mn. Which statement is TRUE?",
+  "options": [
+   "TM10 mode does not exist",
+   "TE10 mode does not exist",
+   "TM10 and TE10 both exist with same cutoff",
+   "TM10 and TM01 both exist with same cutoff"
+  ],
+  "answer": 0,
+  "solution": "TM modes require m>=1 and n>=1, so TM10 cannot exist.",
+  "question_hi": "Rectangular waveguide modes TE_mn/TM_mn हैं। कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "TM10 mode does not exist",
+   "TE10 mode does not exist",
+   "TM10 and TE10 both exist with same cutoff",
+   "TM10 and TM01 both exist with same cutoff"
+  ],
+  "solution_hi": "TM modes के लिए m>=1 और n>=1 चाहिए, अतः TM10 नहीं होता।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q14 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Differential equations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Solution of dy/dx=k y, y(0)=c is",
+  "options": [
+   "y=c e^(-k x)",
+   "y=k e^(c x)",
+   "y=c e^(k x)",
+   "y=c e^(-k x) with k replaced by c"
+  ],
+  "answer": 2,
+  "solution": "Separation gives y=c e^(kx).",
+  "question_hi": "dy/dx=k y, y(0)=c का हल क्या है?",
+  "options_hi": [
+   "y=c e^(-k x)",
+   "y=k e^(c x)",
+   "y=c e^(k x)",
+   "y=c e^(-k x) with k replaced by c"
+  ],
+  "solution_hi": "चर पृथक करने से y=c e^(kx) मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q19 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Digital Circuits",
+  "topic": "Flip-flops",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Data enters first D flip-flop. Second D flip-flop input is Q1' (complement of first output), both share clock, and Y=AND(Q1,Q2). When Y=1, data has",
+  "options": [
+   "changed from 0 to 1",
+   "changed from 1 to 0",
+   "changed in either direction",
+   "not changed"
+  ],
+  "answer": 0,
+  "solution": "Y=1 requires present Q1=1 and Q2=1, meaning previous data was 0; data changed 0 to 1.",
+  "question_hi": "Data पहले D flip-flop में जाता है। दूसरे का निवेश Q1' है, clock साझा है और Y=AND(Q1,Q2) है। Y=1 होने का अर्थ है data ने क्या किया?",
+  "options_hi": [
+   "changed from 0 to 1",
+   "changed from 1 to 0",
+   "changed in either direction",
+   "not changed"
+  ],
+  "solution_hi": "Y=1 के लिए वर्तमान data 1 और पिछला data 0 चाहिए; परिवर्तन 0 से 1 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q23 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Electric Circuits",
+  "topic": "Norton equivalent",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A 16 angle 0 degrees A source is in parallel with 25 ohm. That node connects through 15+j30 ohm to terminal P; -j50 ohm is directly between P and Q, Q reference. Norton current from P to Q is",
+  "options": [
+   "6.4-j4.8 A",
+   "6.56-j7.87 A",
+   "10+j0 A",
+   "16+j0 A"
+  ],
+  "answer": 0,
+  "solution": "Short P-Q: current through 15+j30 branch from source network gives 6.4-j4.8 A; -j50 is shorted.",
+  "question_hi": "16 angle 0 A स्रोत 25 ohm के समानांतर है। वह node 15+j30 ohm से P से जुड़ा है; P-Q के बीच -j50 ohm है। Norton current क्या है?",
+  "options_hi": [
+   "6.4-j4.8 A",
+   "6.56-j7.87 A",
+   "10+j0 A",
+   "16+j0 A"
+  ],
+  "solution_hi": "P-Q short करने पर 15+j30 शाखा से 6.4-j4.8 A मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q25 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Contour integral",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Value of contour integral of (-3z+4)/(z^2+4z+5) dz around |z|=1 is",
+  "options": [
+   "0",
+   "1/10",
+   "4/5",
+   "1"
+  ],
+  "answer": 0,
+  "solution": "Poles -2+j and -2-j lie outside unit circle, integrand analytic inside.",
+  "question_hi": "|z|=1 पर (-3z+4)/(z^2+4z+5) dz का contour integral क्या है?",
+  "options_hi": [
+   "0",
+   "1/10",
+   "4/5",
+   "1"
+  ],
+  "solution_hi": "Poles -2+j और -2-j इकाई वृत्त के बाहर हैं; अंदर फलन analytic है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q26 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Boundary conditions",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Current sheet Js=10 a_y A/m lies at x=0 between region 1 (x<0, mu_r1=1) and region 2 (x>0, mu_r2=2). H1=3 a_x+30 a_y A/m at x=0-. H2 at x=0+ is",
+  "options": [
+   "1.5 a_x+30 a_y-10 a_z A/m",
+   "3 a_x+30 a_y-10 a_z A/m",
+   "1.5 a_x+40 a_y A/m",
+   "3 a_x+30 a_y+10 a_z A/m"
+  ],
+  "answer": 0,
+  "solution": "Normal B continuity gives H2x=1.5; tangential H jump from Js gives -10 a_z component.",
+  "question_hi": "x=0 पर Js=10 a_y A/m है, region1 mu_r=1, region2 mu_r=2, H1=3 a_x+30 a_y है। H2 क्या है?",
+  "options_hi": [
+   "1.5 a_x+30 a_y-10 a_z A/m",
+   "3 a_x+30 a_y-10 a_z A/m",
+   "1.5 a_x+40 a_y A/m",
+   "3 a_x+30 a_y+10 a_z A/m"
+  ],
+  "solution_hi": "Normal B सातत्य से H2x=1.5 और Js से tangential jump -10 a_z मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q27 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Transmission lines",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 50 ohm line has VSWR 5 and first voltage maximum lambda/4 from load. Load impedance Z_L is",
+  "options": [
+   "10 ohm",
+   "250 ohm",
+   "19.23+j46.15 ohm",
+   "19.23-j46.15 ohm"
+  ],
+  "answer": 0,
+  "solution": "Maximum at lambda/4 implies load is voltage minimum, Z_L=Z0/VSWR=10 ohm.",
+  "question_hi": "50 ohm line का VSWR 5 है और पहला voltage maximum load से lambda/4 पर है। Z_L क्या है?",
+  "options_hi": [
+   "10 ohm",
+   "250 ohm",
+   "19.23+j46.15 ohm",
+   "19.23-j46.15 ohm"
+  ],
+  "solution_hi": "lambda/4 पर maximum का अर्थ load पर minimum है; Z_L=50/5=10 ohm।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q28 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Communications",
+  "topic": "Random processes",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Stationary X(t) has autocorrelation exp(-pi tau^2). It passes through system y(t)=x'(t)-x(t). Output PSD is",
+  "options": [
+   "(4 pi^2 f^2+1)exp(-pi f^2)",
+   "(4 pi^2 f^2-1)exp(-pi f^2)",
+   "(4 pi^2 f^2+1)exp(-pi f)",
+   "(4 pi^2 f^2-1)exp(-pi f)"
+  ],
+  "answer": 0,
+  "solution": "Sx(f)=exp(-pi f^2); |j2pi f-1|^2=4pi^2 f^2+1.",
+  "question_hi": "X(t) का autocorrelation exp(-pi tau^2) है। y(t)=x'(t)-x(t) से निर्गत PSD क्या है?",
+  "options_hi": [
+   "(4 pi^2 f^2+1)exp(-pi f^2)",
+   "(4 pi^2 f^2-1)exp(-pi f^2)",
+   "(4 pi^2 f^2+1)exp(-pi f)",
+   "(4 pi^2 f^2-1)exp(-pi f)"
+  ],
+  "solution_hi": "Sx(f)=exp(-pi f^2) और |j2pi f-1|^2=4pi^2 f^2+1 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q30 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Digital Circuits",
+  "topic": "Counters",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Two D flip-flops form synchronous counter with Q_B Q_A sequence 00->11->01->10->00. Inputs D_A and D_B are",
+  "options": [
+   "D_A=Q_B, D_B=Q_A",
+   "D_A=Q_A', D_B=Q_B'",
+   "D_A=Q_A Q_B'+Q_A' Q_B, D_B=Q_A",
+   "D_A=Q_A Q_B+Q_A' Q_B', D_B=Q_B'"
+  ],
+  "answer": 3,
+  "solution": "Next-state table gives D_A=XNOR(Q_A,Q_B), D_B=Q_B'.",
+  "question_hi": "दो D flip-flops का Q_B Q_A क्रम 00->11->01->10->00 है। D_A और D_B क्या हैं?",
+  "options_hi": [
+   "D_A=Q_B, D_B=Q_A",
+   "D_A=Q_A', D_B=Q_B'",
+   "D_A=Q_A Q_B'+Q_A' Q_B, D_B=Q_A",
+   "D_A=Q_A Q_B+Q_A' Q_B', D_B=Q_B'"
+  ],
+  "solution_hi": "Next-state table से D_A=XNOR(Q_A,Q_B), D_B=Q_B' मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q31 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Analog Circuits",
+  "topic": "MOSFET circuits",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Upper NMOS W/L=4, gate 5 V, drain 6 V, source Vx; lower NMOS W/L=1, gate=drain=Vx, source ground. mu_n Cox=100 microA/V^2, VT=1 V. Vx is",
+  "options": [
+   "1 V",
+   "2 V",
+   "3 V",
+   "3.67 V"
+  ],
+  "answer": 2,
+  "solution": "Equal saturation currents: 4(5-Vx-1)^2=(Vx-1)^2, giving Vx=3 V.",
+  "question_hi": "ऊपरी NMOS W/L=4, gate 5 V, drain 6 V, source Vx; निचला W/L=1, gate=drain=Vx, source ground है। VT=1 V है। Vx क्या है?",
+  "options_hi": [
+   "1 V",
+   "2 V",
+   "3 V",
+   "3.67 V"
+  ],
+  "solution_hi": "समान saturation धाराओं से 4(4-Vx)^2=(Vx-1)^2, Vx=3 V मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q32 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Convolution",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "x(t)=e^(-2t)u(t)+delta(t-6) is applied to LTI system h(t)=u(t). Output is",
+  "options": [
+   "[1-e^(-2t)]u(t)+u(t+6)",
+   "[1-e^(-2t)]u(t)+u(t-6)",
+   "0.5[1-e^(-2t)]u(t)+u(t+6)",
+   "0.5[1-e^(-2t)]u(t)+u(t-6)"
+  ],
+  "answer": 3,
+  "solution": "Convolution with step integrates exponential to 0.5[1-e^-2t]u(t), delta gives u(t-6).",
+  "question_hi": "x(t)=e^(-2t)u(t)+delta(t-6), h(t)=u(t) है। निर्गत क्या है?",
+  "options_hi": [
+   "[1-e^(-2t)]u(t)+u(t+6)",
+   "[1-e^(-2t)]u(t)+u(t-6)",
+   "0.5[1-e^(-2t)]u(t)+u(t+6)",
+   "0.5[1-e^(-2t)]u(t)+u(t-6)"
+  ],
+  "solution_hi": "Step से convolution exponential का समाकल देता है; delta से u(t-6) मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q37 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Plane waves",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "TEM wave at 14 GHz has E=Ep e^(j(omega t-280 pi y)) a_z V/m and H=3 e^(j(omega t-280 pi y)) a_x A/m, mu_r=1, c=3e8 m/s, eta0=120 pi. epsilon_r and Ep are",
+  "options": [
+   "epsilon_r=3, Ep=120 pi",
+   "epsilon_r=3, Ep=360 pi",
+   "epsilon_r=9, Ep=360 pi",
+   "epsilon_r=9, Ep=120 pi"
+  ],
+  "answer": 3,
+  "solution": "beta=280pi=omega sqrt(epsilon_r)/c gives epsilon_r=9; eta=120pi/3=40pi, Ep=3*40pi=120pi.",
+  "question_hi": "14 GHz TEM wave में E=Ep e^(j(omega t-280 pi y)) a_z, H=3 e^(j(omega t-280 pi y)) a_x, mu_r=1 है। epsilon_r और Ep क्या हैं?",
+  "options_hi": [
+   "epsilon_r=3, Ep=120 pi",
+   "epsilon_r=3, Ep=360 pi",
+   "epsilon_r=9, Ep=360 pi",
+   "epsilon_r=9, Ep=120 pi"
+  ],
+  "solution_hi": "beta से epsilon_r=9; eta=40pi से Ep=120pi मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q39 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Control Systems",
+  "topic": "State space",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Input u feeds parallel blocks 1/(s+2) giving y1 and 2/(s+2) giving y2. A state-space model is",
+  "options": [
+   "xdot=2x+u; y=[1 2]^T x",
+   "xdot=-2x+u; y=[1 2]^T x",
+   "xdot=diag(-2,-2)x+[1 1]^T u; y=[1 2]x",
+   "xdot=diag(2,2)x+[1 1]^T u; y=[1 2]^T x"
+  ],
+  "answer": 1,
+  "solution": "One state x with xdot=-2x+u gives y1=x, y2=2x.",
+  "question_hi": "निवेश u समानांतर blocks 1/(s+2) से y1 और 2/(s+2) से y2 देता है। state-space model क्या है?",
+  "options_hi": [
+   "xdot=2x+u; y=[1 2]^T x",
+   "xdot=-2x+u; y=[1 2]^T x",
+   "xdot=diag(-2,-2)x+[1 1]^T u; y=[1 2]x",
+   "xdot=diag(2,2)x+[1 1]^T u; y=[1 2]^T x"
+  ],
+  "solution_hi": "एक state x, xdot=-2x+u से y1=x, y2=2x मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q40 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Signals and Systems",
+  "topic": "Cascade systems",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "H1(z)=(1-0.4z^-1)/(1-0.6z^-1) cascaded with H2(z) gives output delayed input by one unit. H2(z) is",
+  "options": [
+   "(1-0.6z^-1)/(z^-1(1-0.4z^-1))",
+   "z^-1(1-0.6z^-1)/(1-0.4z^-1)",
+   "z^-1(1-0.4z^-1)/(1-0.6z^-1)",
+   "(1-0.4z^-1)/(z^-1(1-0.6z^-1))"
+  ],
+  "answer": 1,
+  "solution": "H1 H2=z^-1, so H2=z^-1/H1.",
+  "question_hi": "H1(z)=(1-0.4z^-1)/(1-0.6z^-1) के cascade से निर्गत निवेश का एक इकाई विलंब है। H2(z) क्या है?",
+  "options_hi": [
+   "(1-0.6z^-1)/(z^-1(1-0.4z^-1))",
+   "z^-1(1-0.6z^-1)/(1-0.4z^-1)",
+   "z^-1(1-0.4z^-1)/(1-0.6z^-1)",
+   "(1-0.4z^-1)/(z^-1(1-0.6z^-1))"
+  ],
+  "solution_hi": "H1 H2=z^-1, अतः H2=z^-1/H1 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q44 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Electric Circuits",
+  "topic": "Two-port networks",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Two-port Y=[[0.1,-0.01],[0.01,0.1]] S. Port 2 load is 100 ohm. Voltage gain V2/V1 is",
+  "options": [
+   "1/90",
+   "-1/90",
+   "-1/99",
+   "-1/11"
+  ],
+  "answer": 3,
+  "solution": "I2=-V2/100=0.01V1+0.1V2 gives V2/V1=-1/11.",
+  "question_hi": "Two-port Y=[[0.1,-0.01],[0.01,0.1]] S, port2 load 100 ohm है। V2/V1 क्या है?",
+  "options_hi": [
+   "1/90",
+   "-1/90",
+   "-1/99",
+   "-1/11"
+  ],
+  "solution_hi": "I2=-V2/100=0.01V1+0.1V2 से V2/V1=-1/11 मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q45 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Electric Circuits",
+  "topic": "Transients",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "100 V source in series with 10 ohm and 50 microF capacitor; capacitor initial charge 2.5 mC with polarity aiding source, switch closed at t=0. Current i(t) in source direction is",
+  "options": [
+   "15 e^(-2000t) A",
+   "5 e^(-2000t) A",
+   "10 e^(-2000t) A",
+   "-5 e^(-2000t) A"
+  ],
+  "answer": 0,
+  "solution": "Initial capacitor voltage=50 V aiding, total 150 V across 10 ohm gives 15 A; tau=0.5 ms.",
+  "question_hi": "100 V स्रोत, 10 ohm और 50 microF श्रेणी में हैं; capacitor प्रारंभिक आवेश 2.5 mC स्रोत की सहायता दिशा में है। i(t) क्या है?",
+  "options_hi": [
+   "15 e^(-2000t) A",
+   "5 e^(-2000t) A",
+   "10 e^(-2000t) A",
+   "-5 e^(-2000t) A"
+  ],
+  "solution_hi": "प्रारंभिक capacitor voltage 50 V सहायता करता है; कुल 150 V/10 ohm=15 A, tau=0.5 ms है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q46 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Linear equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "System x+y+z=6; x+4y+6z=20; x+4y+lambda z=mu has no solution when",
+  "options": [
+   "lambda=6, mu=20",
+   "lambda=6, mu!=20",
+   "lambda!=6, mu=20",
+   "lambda!=6, mu!=20"
+  ],
+  "answer": 1,
+  "solution": "Last two equations conflict only if lambda=6 and mu!=20.",
+  "question_hi": "x+y+z=6; x+4y+6z=20; x+4y+lambda z=mu का कोई हल कब नहीं है?",
+  "options_hi": [
+   "lambda=6, mu=20",
+   "lambda=6, mu!=20",
+   "lambda!=6, mu=20",
+   "lambda!=6, mu!=20"
+  ],
+  "solution_hi": "अंतिम दो समीकरण तभी विरोधी हैं जब lambda=6 और mu!=20।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q47 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A fair die is tossed twice. Probability second toss is higher than first is",
+  "options": [
+   "2/36",
+   "2/6",
+   "5/12",
+   "1/2"
+  ],
+  "answer": 2,
+  "solution": "15 of 36 ordered pairs have second greater.",
+  "question_hi": "निष्पक्ष पासा दो बार फेंका जाता है। दूसरी संख्या पहली से बड़ी होने की प्रायिकता क्या है?",
+  "options_hi": [
+   "2/36",
+   "2/6",
+   "5/12",
+   "1/2"
+  ],
+  "solution_hi": "36 क्रमित युग्मों में 15 में दूसरी संख्या बड़ी है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q48 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Electronic Devices",
+  "topic": "JFET",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "N-channel JFET channel resistance is 600 ohm for full thickness 10 micrometre. Built-in voltage magnitude is 1 V; at V_GS=0 depletion is 1 micrometre each side. Channel resistance at V_GS=-3 V is",
+  "options": [
+   "360 ohm",
+   "917 ohm",
+   "1000 ohm",
+   "3000 ohm"
+  ],
+  "answer": 2,
+  "solution": "Depletion width scales sqrt(1+3)=2, so 2 micrometre each side, thickness 6 micrometre, R=600*10/6=1000 ohm.",
+  "question_hi": "JFET channel resistance पूर्ण मोटाई 10 micrometre पर 600 ohm है। V_GS=0 पर प्रत्येक ओर depletion 1 micrometre है। V_GS=-3 V पर resistance क्या है?",
+  "options_hi": [
+   "360 ohm",
+   "917 ohm",
+   "1000 ohm",
+   "3000 ohm"
+  ],
+  "solution_hi": "Depletion चौड़ाई sqrt(4)=2 गुना, मोटाई 6 micrometre, R=1000 ohm है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q49 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Electronic Devices",
+  "topic": "JFET",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "N-channel JFET channel resistance is 600 ohm for full thickness 10 micrometre. At V_GS=0, depletion leaves 8 micrometre thickness. Channel resistance at V_GS=0 is",
+  "options": [
+   "480 ohm",
+   "600 ohm",
+   "750 ohm",
+   "1000 ohm"
+  ],
+  "answer": 2,
+  "solution": "Resistance inversely proportional to thickness: 600*10/8=750 ohm.",
+  "question_hi": "JFET resistance पूर्ण मोटाई 10 micrometre पर 600 ohm है। V_GS=0 पर मोटाई 8 micrometre रहती है। resistance क्या है?",
+  "options_hi": [
+   "480 ohm",
+   "600 ohm",
+   "750 ohm",
+   "1000 ohm"
+  ],
+  "solution_hi": "Resistance मोटाई के व्युत्क्रमानुपाती है: 600*10/8=750 ohm।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q50 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Control Systems",
+  "topic": "Gain margin",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Plant H(s)=100/[s(s+10)^2] is in unity negative feedback. Gain margin is",
+  "options": [
+   "0 dB",
+   "20 dB",
+   "26 dB",
+   "46 dB"
+  ],
+  "answer": 2,
+  "solution": "Phase crossover at omega=10 rad/s, |H|=0.05, gain margin=20log20=26 dB.",
+  "question_hi": "H(s)=100/[s(s+10)^2] unity negative feedback में है। gain margin क्या है?",
+  "options_hi": [
+   "0 dB",
+   "20 dB",
+   "26 dB",
+   "46 dB"
+  ],
+  "solution_hi": "Phase crossover omega=10 पर |H|=0.05, gain margin 26 dB है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q52 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Analog Circuits",
+  "topic": "Diode circuits",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Four forward diodes in series are biased from 12.7 V through 9900 ohm. Each diode drop is 0.7 V. Bias current is",
+  "options": [
+   "1 mA",
+   "1.28 mA",
+   "1.5 mA",
+   "2 mA"
+  ],
+  "answer": 0,
+  "solution": "Current=(12.7-4*0.7)/9900=1 mA.",
+  "question_hi": "चार forward diodes श्रेणी में 12.7 V से 9900 ohm द्वारा biased हैं। प्रत्येक drop 0.7 V है। bias current क्या है?",
+  "options_hi": [
+   "1 mA",
+   "1.28 mA",
+   "1.5 mA",
+   "2 mA"
+  ],
+  "solution_hi": "धारा=(12.7-2.8)/9900=1 mA है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q53 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Analog Circuits",
+  "topic": "Diode small signal",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Four series diodes biased at 1 mA have input vi=100 cos(omega t) mV in series with 9900 ohm bias resistor; Vt=25 mV, ideality factor 1. AC voltage across the diode string is",
+  "options": [
+   "0.25 cos(omega t) mV",
+   "1 cos(omega t) mV",
+   "2 cos(omega t) mV",
+   "22 cos(omega t) mV"
+  ],
+  "answer": 1,
+  "solution": "Each rd=25 ohm, total 100 ohm; divider 100/(9900+100) of 100 mV =1 mV.",
+  "question_hi": "1 mA biased चार श्रेणी diodes में vi=100 cos(omega t) mV और 9900 ohm है; Vt=25 mV है। diode string पर AC voltage क्या है?",
+  "options_hi": [
+   "0.25 cos(omega t) mV",
+   "1 cos(omega t) mV",
+   "2 cos(omega t) mV",
+   "22 cos(omega t) mV"
+  ],
+  "solution_hi": "प्रत्येक rd=25 ohm, कुल 100 ohm; divider से 1 mV मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q54 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Communications",
+  "topic": "PSK constellations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "4-PSK and 8-PSK constellations have same minimum distance d between adjacent points. Radii r1 and r2 are",
+  "options": [
+   "r1=0.707d, r2=2.782d",
+   "r1=0.707d, r2=1.932d",
+   "r1=0.707d, r2=1.545d",
+   "r1=0.707d, r2=1.307d"
+  ],
+  "answer": 3,
+  "solution": "d=2r sin(pi/M): r1=d/(2sin45)=0.707d, r2=d/(2sin22.5)=1.307d.",
+  "question_hi": "4-PSK और 8-PSK में न्यूनतम दूरी d समान है। त्रिज्याएँ r1, r2 क्या हैं?",
+  "options_hi": [
+   "r1=0.707d, r2=2.782d",
+   "r1=0.707d, r2=1.932d",
+   "r1=0.707d, r2=1.545d",
+   "r1=0.707d, r2=1.307d"
+  ],
+  "solution_hi": "d=2r sin(pi/M) से r1=0.707d, r2=1.307d मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B EC Q55 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "Communications",
+  "topic": "PSK energy",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "At high SNR, additional average transmitted energy required by 8-PSK over 4-PSK for same error probability is",
+  "options": [
+   "11.90 dB",
+   "8.73 dB",
+   "6.79 dB",
+   "5.33 dB"
+  ],
+  "answer": 3,
+  "solution": "Energy ratio=(sin45/sin22.5)^2=3.414, i.e. 5.33 dB.",
+  "question_hi": "उच्च SNR पर समान error probability के लिए 8-PSK को 4-PSK से कितनी अतिरिक्त औसत ऊर्जा चाहिए?",
+  "options_hi": [
+   "11.90 dB",
+   "8.73 dB",
+   "6.79 dB",
+   "5.33 dB"
+  ],
+  "solution_hi": "ऊर्जा अनुपात (sin45/sin22.5)^2=3.414 अर्थात 5.33 dB है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B GA Q56 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "General Aptitude",
+  "topic": "Percentages",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "40% voters promised to vote for P and rest for Q. On election day 15% of P-promised voters voted Q, and 25% of Q-promised voters voted P. P lost by 2 votes. Total voters were",
+  "options": [
+   "100",
+   "110",
+   "90",
+   "95"
+  ],
+  "answer": 0,
+  "solution": "Final P share=40-6+15=49%, Q=51%; 2% equals 2 votes, total 100.",
+  "question_hi": "40% मतदाताओं ने P और शेष ने Q को मत देने का वादा किया। P-वादे वालों के 15% ने Q को और Q-वादे वालों के 25% ने P को मत दिया। P 2 मतों से हारा। कुल मतदाता कितने थे?",
+  "options_hi": [
+   "100",
+   "110",
+   "90",
+   "95"
+  ],
+  "solution_hi": "अंतिम P हिस्सा 49%, Q 51% है; 2% = 2 मत, कुल 100 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B GA Q57 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "General Aptitude",
+  "topic": "Vocabulary",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The country's problems had been ______ by foreign technocrats.",
+  "options": [
+   "identified",
+   "ascertained",
+   "exacerbated",
+   "analysed"
+  ],
+  "answer": 2,
+  "solution": "Exacerbated means made worse.",
+  "question_hi": "वाक्य 'The country's problems had been ______ by foreign technocrats' पूरा कीजिए।",
+  "options_hi": [
+   "identified",
+   "ascertained",
+   "exacerbated",
+   "analysed"
+  ],
+  "solution_hi": "Exacerbated का अर्थ और बिगाड़ना है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B GA Q58 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "General Aptitude",
+  "topic": "Vocabulary",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Opposite of 'frequency' is",
+  "options": [
+   "periodicity",
+   "rarity",
+   "gradualness",
+   "persistency"
+  ],
+  "answer": 1,
+  "solution": "Rarity is opposite of frequent occurrence.",
+  "question_hi": "'Frequency' का विपरीत शब्द क्या है?",
+  "options_hi": [
+   "periodicity",
+   "rarity",
+   "gradualness",
+   "persistency"
+  ],
+  "solution_hi": "Rarity बार-बार होने का विपरीत है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B GA Q59 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "General Aptitude",
+  "topic": "Vocabulary",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Genes should be manipulated only to correct diseases for which ______ treatments are unsatisfactory.",
+  "options": [
+   "similar",
+   "most",
+   "uncommon",
+   "available"
+  ],
+  "answer": 3,
+  "solution": "Available treatments fits context.",
+  "question_hi": "Genes केवल उन रोगों के लिए बदले जाएँ जिनके ______ उपचार असंतोषजनक हैं। सही शब्द चुनिए।",
+  "options_hi": [
+   "similar",
+   "most",
+   "uncommon",
+   "available"
+  ],
+  "solution_hi": "संदर्भ में available treatments उपयुक्त है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B GA Q60 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "General Aptitude",
+  "topic": "Analogy",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Gladiator : Arena :: ______ : ______",
+  "options": [
+   "dancer : stage",
+   "commuter : train",
+   "teacher : classroom",
+   "lawyer : courtroom"
+  ],
+  "answer": 3,
+  "solution": "Gladiator performs/fights in arena; lawyer works in courtroom. Original key option is lawyer:courtroom.",
+  "question_hi": "Gladiator : Arena के समान संबंध वाला युग्म चुनिए।",
+  "options_hi": [
+   "dancer : stage",
+   "commuter : train",
+   "teacher : classroom",
+   "lawyer : courtroom"
+  ],
+  "solution_hi": "Gladiator arena में और lawyer courtroom में कार्य करता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B GA Q61 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "General Aptitude",
+  "topic": "Data interpretation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Motorcycle laps: P 15 km at economy 60 km/litre; Q 75 km at 90 km/litre; R 40 km at 75 km/litre; S 10 km at 30 km/litre. Fuel consumed per kilometre is least for lap",
+  "options": [
+   "P",
+   "Q",
+   "R",
+   "S"
+  ],
+  "answer": 1,
+  "solution": "Fuel per km is reciprocal of economy; highest economy Q=90 gives least.",
+  "question_hi": "Motorcycle laps: P 60 km/litre, Q 90, R 75, S 30। प्रति किलोमीटर ईंधन सबसे कम किस lap में है?",
+  "options_hi": [
+   "P",
+   "Q",
+   "R",
+   "S"
+  ],
+  "solution_hi": "प्रति km ईंधन economy का व्युत्क्रम है; Q की economy सबसे अधिक है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B GA Q63 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "General Aptitude",
+  "topic": "Functions",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "f(y)=|y|/y for nonzero real y. For nonzero real q, |f(q)-f(-q)| equals",
+  "options": [
+   "0",
+   "-1",
+   "1",
+   "2"
+  ],
+  "answer": 3,
+  "solution": "f(q)=sign q and f(-q)=-sign q, difference magnitude 2.",
+  "question_hi": "f(y)=|y|/y, q अशून्य वास्तविक है। |f(q)-f(-q)| क्या है?",
+  "options_hi": [
+   "0",
+   "-1",
+   "1",
+   "2"
+  ],
+  "solution_hi": "f(q)=sign q और f(-q)=-sign q, अंतर का परिमाण 2 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2011,
+  "source": "GATE EC 2011 Code B GA Q64 - https://cn.edurev.in/files/467414_6e0e704a-5991-40d2-b777-c8d490f4c65f.pdf",
+  "subject": "General Aptitude",
+  "topic": "Series",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Sum of n terms of 4+44+444+... is",
+  "options": [
+   "(4/81)[10^(n+1)-9n-1]",
+   "(4/81)[10^(n-1)-9n-1]",
+   "(4/81)[10^(n+1)-9n-10]",
+   "(4/81)[10^n-9n-10]"
+  ],
+  "answer": 2,
+  "solution": "Term=(4/9)(10^k-1); summing gives (4/81)[10^(n+1)-9n-10].",
+  "question_hi": "4+44+444+... के n पदों का योग क्या है?",
+  "options_hi": [
+   "(4/81)[10^(n+1)-9n-1]",
+   "(4/81)[10^(n-1)-9n-1]",
+   "(4/81)[10^(n+1)-9n-10]",
+   "(4/81)[10^n-9n-10]"
+  ],
+  "solution_hi": "पद=(4/9)(10^k-1); योग से (4/81)[10^(n+1)-9n-10] मिलता है।"
+ }
+]

@@ -1,0 +1,444 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2013,
+  "source": "GATE CS 2013 Q27; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2013/#q-gate-cse-discrete-mathematics-propositional-logic-29 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2013/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Discrete Mathematics",
+  "topic": "Propositional Logic",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the logical translation of the following statement? \n \"None of my friends are perfect.\"",
+  "options": [
+   "$\\exists x(F(x)\\wedge \\neg P(x))$",
+   "$\\exists x(\\neg F(x)\\wedge P(x))$",
+   "$\\exists x(\\neg F(x)\\wedge \\neg P(x))$",
+   "$\\neg \\exists x( F(x) \\wedge P(x))$"
+  ],
+  "answer": 3,
+  "solution": "'None of my friends are perfect' = there is no x who is a friend and perfect: ¬∃x(F(x) ∧ P(x)).",
+  "question_hi": "निम्न कथन का तार्किक अनुवाद क्या है? \"मेरे कोई मित्र पूर्ण (perfect) नहीं हैं।\"",
+  "options_hi": [
+   "$\\exists x(F(x)\\wedge \\neg P(x))$",
+   "$\\exists x(\\neg F(x)\\wedge P(x))$",
+   "$\\exists x(\\neg F(x)\\wedge \\neg P(x))$",
+   "$\\neg \\exists x( F(x) \\wedge P(x))$"
+  ],
+  "solution_hi": "कोई x ऐसा नहीं जो मित्र भी हो और पूर्ण भी: ¬∃x(F(x) ∧ P(x))।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2013,
+  "source": "GATE CS 2013 Q24; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2013/#q-gate-cse-discrete-mathematics-graph-theory-53 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2013/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Discrete Mathematics",
+  "topic": "Graph Theory",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider an undirected random graph of eight vertices. The probability that there is an edge between a pair of vertices is 1/2. What is the expected number of unordered cycles of length three?",
+  "options": [
+   "$1/8$",
+   "1",
+   "7",
+   "8"
+  ],
+  "answer": 2,
+  "solution": "There are C(8,3) = 56 triples of vertices; each forms a triangle with probability (1/2)^3 = 1/8. Expected number = 56/8 = 7.",
+  "question_hi": "आठ शीर्षों वाले अनिर्दिष्ट यादृच्छिक ग्राफ़ पर विचार करें। शीर्षों के युग्म के बीच किनारा होने की प्रायिकता 1/2 है। लंबाई तीन के अक्रमित चक्रों की अपेक्षित संख्या क्या है?",
+  "options_hi": [
+   "$1/8$",
+   "1",
+   "7",
+   "8"
+  ],
+  "solution_hi": "C(8,3) = 56 त्रिक हैं; प्रत्येक प्रायिकता (1/2)^3 = 1/8 से त्रिभुज बनाता है; अपेक्षित संख्या = 56/8 = 7।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2013,
+  "source": "GATE CS 2013 Q2; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2013/#q-gate-cse-discrete-mathematics-probability-theory-44 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2013/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability Theory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Suppose p is the number of cars per minute passing through a certain road junction between 5 PM and 6 PM, and p has a Poisson distribution with mean 3. What is the probability of observing fewer than 3 cars during any given minute in this interval?",
+  "options": [
+   "$8/(2e^{3})$",
+   "$9/(2e^{3})$",
+   "$17/(2e^{3})$",
+   "$26/(2e^{3})$"
+  ],
+  "answer": 2,
+  "solution": "P(p<3) = e^-3 (1 + 3 + 3^2/2) = e^-3 × 17/2 = 17/(2e^3).",
+  "question_hi": "मान लीजिए p सायं 5 से 6 बजे के बीच किसी सड़क चौराहे से प्रति मिनट गुजरने वाली कारों की संख्या है, और p का माध्य 3 वाला प्वासों वितरण है। इस अंतराल में किसी दिए गए मिनट में 3 से कम कारें देखने की प्रायिकता क्या है?",
+  "options_hi": [
+   "$8/(2e^{3})$",
+   "$9/(2e^{3})$",
+   "$17/(2e^{3})$",
+   "$26/(2e^{3})$"
+  ],
+  "solution_hi": "P(p<3) = e^-3 (1 + 3 + 9/2) = 17/(2e^3)।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2013,
+  "source": "GATE CS 2013 Q21; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2013/#q-gate-cse-digital-logic-boolean-algebra-52 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2013/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Digital Circuits",
+  "topic": "Boolean Algebra",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following expressions does NOT represent exclusive NOR of x and y?",
+  "options": [
+   "xy + x' y'",
+   "x $\\bigoplus$ y'",
+   "x' $\\bigoplus$ y",
+   "x' $\\bigoplus$ y'"
+  ],
+  "answer": 3,
+  "solution": "XNOR is xy + x'y'. x ⊕ y' and x' ⊕ y both equal XNOR, but x' ⊕ y' = x ⊕ y = XOR, not XNOR.",
+  "question_hi": "निम्न में से कौन-सा व्यंजक x और y के exclusive NOR को निरूपित नहीं करता?",
+  "options_hi": [
+   "xy + x' y'",
+   "x $\\bigoplus$ y'",
+   "x' $\\bigoplus$ y",
+   "x' $\\bigoplus$ y'"
+  ],
+  "solution_hi": "XNOR = xy + x'y' है; x ⊕ y' और x' ⊕ y भी XNOR हैं, परंतु x' ⊕ y' = x ⊕ y = XOR है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2013,
+  "source": "GATE CS 2013 Q45; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2013/#q-gate-cse-computer-organization-pipeline-processor-33 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2013/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Computer Organization",
+  "topic": "Pipeline Processor",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider an instruction pipeline with five stages without any branch prediction: Fetch Instruction\n(FI), Decode Instruction (DI), Fetch Operand (FO), Execute Instruction (EI) and Write Operand\n(WO). The stage delays for FI, DI, FO, EI and WO are 5 ns, 7 ns, 10 ns, 8 ns and 6 ns, respectively. There are intermediate storage buffers after each stage and the delay of each buffer is 1 ns. A program consisting of 12 instructions I1, I2, I3,..., I12 is executed in this pipelined processor. Instruction I4 is the only branch instruction and its branch target is I9. If the branch is taken during the execution of this program, the time (in ns) needed to complete the program is",
+  "options": [
+   "132",
+   "165",
+   "176",
+   "328"
+  ],
+  "answer": 1,
+  "solution": "Cycle time = max stage delay + buffer = 10 + 1 = 11 ns. Executed instructions are I1-I4 then I9-I12 (8 instructions); with 4 cycles pipeline fill and 3 wasted fetch slots after the taken branch, total = 15 cycles × 11 ns = 165 ns.",
+  "question_hi": "बिना शाखा भविष्यवाणी के पाँच चरणों वाली निर्देश पाइपलाइन पर विचार करें: Fetch Instruction (FI), Decode Instruction (DI), Fetch Operand (FO), Execute Instruction (EI), Write Operand (WO)। FI, DI, FO, EI, WO के चरण विलंब क्रमशः 5 ns, 7 ns, 10 ns, 8 ns, 6 ns हैं। प्रत्येक चरण के बाद मध्यवर्ती भंडारण बफ़र हैं, प्रत्येक बफ़र का विलंब 1 ns है। 12 निर्देशों I1...I12 का प्रोग्राम इस पाइपलाइन प्रोसेसर पर चलता है। I4 एकमात्र शाखा निर्देश है और उसका लक्ष्य I9 है। यदि शाखा ली जाती है, तो प्रोग्राम पूरा करने में आवश्यक समय (ns में) है",
+  "options_hi": [
+   "132",
+   "165",
+   "176",
+   "328"
+  ],
+  "solution_hi": "चक्र समय = 10 + 1 = 11 ns। निष्पादित निर्देश I1-I4 फिर I9-I12 हैं; पाइपलाइन भरने और शाखा के बाद बर्बाद स्लॉट सहित कुल 15 चक्र × 11 ns = 165 ns।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2013,
+  "source": "GATE CS 2013 Q44; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2013/#q-gate-cse-data-structure-queue-10 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2013/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Queue",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the following operation along with Enqueue and Dequeue operations on queues, where k is a global parameter. \n MultiDequeue(Q){\nm = k\nwhile (Q is not empty) and (m > 0) {\n Dequeue(Q)\n m = m - 1\n }\n} What is the worst case time complexity of a sequence of n queue operations on an initially empty queue?",
+  "options": [
+   "$\\Theta (n)$",
+   "$\\Theta (n+k)$",
+   "$\\Theta (nk)$",
+   "$\\Theta (n^{2})$"
+  ],
+  "answer": 0,
+  "solution": "Each element is enqueued once and dequeued at most once across all operations, so total work over n operations is Θ(n) by amortised analysis.",
+  "question_hi": "कतारों पर Enqueue और Dequeue के साथ निम्न क्रिया पर विचार करें, जहाँ k वैश्विक पैरामीटर है: MultiDequeue(Q){ m = k; while (Q रिक्त नहीं है) और (m > 0) { Dequeue(Q); m = m - 1; } } प्रारंभ में रिक्त कतार पर n कतार क्रियाओं के अनुक्रम की सबसे खराब स्थिति समय जटिलता क्या है?",
+  "options_hi": [
+   "$\\Theta (n)$",
+   "$\\Theta (n+k)$",
+   "$\\Theta (nk)$",
+   "$\\Theta (n^{2})$"
+  ],
+  "solution_hi": "प्रत्येक अवयव एक बार enqueue और अधिकतम एक बार dequeue होता है, अतः n क्रियाओं का कुल कार्य Θ(n) है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2013,
+  "source": "GATE CS 2013 Q17; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2013/#q-gate-cse-theory-of-computation-turing-machine-12 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2013/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Theory of Computation",
+  "topic": "Turing Machine",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following statements is/are FALSE? \n1. For every non-deterministic Turing machine, there exists an equivalent deterministic Turing machine. \n2. Turing recognizable languages are closed under union and complementation. \n3. Turing decidable languages are closed under intersection and complementation. \n4. Turing recognizable languages are closed under union and intersection.",
+  "options": [
+   "1 and 4 only",
+   "1 and 3 only",
+   "2 only",
+   "3 only"
+  ],
+  "answer": 2,
+  "solution": "Turing-recognizable languages are closed under union and intersection but NOT under complementation, so statement 2 is false; 1, 3, 4 are true.",
+  "question_hi": "निम्न में से कौन-सा/कौन-से कथन असत्य है/हैं? 1. प्रत्येक अनिर्धारित ट्यूरिंग मशीन के लिए तुल्य निर्धारित ट्यूरिंग मशीन है। 2. ट्यूरिंग पहचान योग्य भाषाएँ संघ और पूरक के अंतर्गत बंद हैं। 3. ट्यूरिंग निर्णेय भाषाएँ प्रतिच्छेद और पूरक के अंतर्गत बंद हैं। 4. ट्यूरिंग पहचान योग्य भाषाएँ संघ और प्रतिच्छेद के अंतर्गत बंद हैं।",
+  "options_hi": [
+   "केवल 1 और 4",
+   "केवल 1 और 3",
+   "केवल 2",
+   "केवल 3"
+  ],
+  "solution_hi": "ट्यूरिंग पहचान योग्य भाषाएँ संघ और प्रतिच्छेद के अंतर्गत बंद हैं परंतु पूरक के अंतर्गत नहीं; अतः केवल कथन 2 असत्य है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2013,
+  "source": "GATE CS 2013 Q41; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2013/#q-gate-cse-theory-of-computation-undecidability-7 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2013/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Theory of Computation",
+  "topic": "Undecidability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following is/are undecidable? \n1. G is a CFG. Is L(G) = $\\Phi$ ? \n2. G is a CFG. Is L(G) = $\\Sigma ^{*}$ ? \n3. M is a Turing machine. Is L(M) regular? \n4. A is a DFA and N is an NFA. Is L(A) = L(N)?",
+  "options": [
+   "3 only",
+   "3 and 4 only",
+   "1, 2 and 3 only",
+   "2 and 3 only"
+  ],
+  "answer": 3,
+  "solution": "CFG emptiness (1) is decidable and DFA/NFA equivalence (4) is decidable. CFG universality L(G) = Σ* (2) and regularity of L(M) (3) are undecidable. So 2 and 3 only.",
+  "question_hi": "निम्न में से कौन-सा/कौन-से अनिर्णेय है/हैं? 1. G CFG है। क्या L(G) = Φ? 2. G CFG है। क्या L(G) = Σ*? 3. M ट्यूरिंग मशीन है। क्या L(M) नियमित है? 4. A DFA है और N NFA है। क्या L(A) = L(N)?",
+  "options_hi": [
+   "केवल 3",
+   "केवल 3 और 4",
+   "केवल 1, 2 और 3",
+   "केवल 2 और 3"
+  ],
+  "solution_hi": "CFG रिक्तता और DFA/NFA तुल्यता निर्णेय हैं; CFG सार्वभौमिकता और L(M) की नियमितता अनिर्णेय हैं; अतः केवल 2 और 3।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2013,
+  "source": "GATE CS 2013 Q48; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2013/#q-gate-cse-compiler-design-intermediate-code-generation-27 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2013/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Compiler Design",
+  "topic": "Intermediate Code Generation",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The following code segment is executed on a processor which allows only register operands in its instructions. Each instruction can have atmost two source operands and one destination operand. Assume that all variables are dead after this code segment. c = a + b;\nd = c * a;\ne = c + a;\nx = c * c;\nif (x > a) {\n y = a * a;\n}\nelse {\n d = d * d;\n e = e * e;\n} Suppose the instruction set architecture of the processor has only two registers. The only allowed compiler optimization is code motion, which moves statements from one place to another while preserving correctness. What is the minimum number of spills to memory in the compiled code?",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": 1,
+  "solution": "With two registers, values a, c and intermediate results compete; by moving code (e.g. computing y or the else-branch values early) all but one spill can be avoided, and one spill is unavoidable. Minimum spills = 1.",
+  "question_hi": "कोड खंड ऐसे प्रोसेसर पर चलता है जो निर्देशों में केवल रजिस्टर ऑपरेंड अनुमत करता है। प्रत्येक निर्देश में अधिकतम दो स्रोत ऑपरेंड और एक गंतव्य ऑपरेंड हो सकता है। सभी चर इस खंड के बाद मृत हैं। c = a + b; d = c * a; e = c + a; x = c * c; if (x > a) { y = a * a; } else { d = d * d; e = e * e; } प्रोसेसर में केवल दो रजिस्टर हैं। एकमात्र अनुमत संकलक अनुकूलन कोड गति है, जो शुद्धता बनाए रखते हुए कथन इधर-उधर करता है। संकलित कोड में मेमोरी में न्यूनतम कितने स्पिल होंगे?",
+  "options_hi": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "solution_hi": "दो रजिस्टरों में a, c और मध्यवर्ती मानों की प्रतिस्पर्धा है; कोड गति से एक को छोड़कर सभी स्पिल टाले जा सकते हैं और एक स्पिल अपरिहार्य है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2013,
+  "source": "GATE CS 2013 Q34; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2013/#q-gate-cse-operating-system-process-synchronization-27 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2013/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Operating Systems",
+  "topic": "Process Synchronization",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A shared variable x, initialized to zero, is operated on by four concurrent processes W, X, Y, Z as follows. Each of the processes W and X reads x from memory, increments by one, stores it to memory, and then terminates. Each of the processes Y and Z reads x from memory, decrements by two, stores it to memory, and then terminates. Each process before reading x invokes the P operation (i.e., wait) on a counting semaphore S and invokes the V operation (i.e., signal) on the semaphore S after storing x to memory. Semaphore S is initialized to two. What is the maximum possible value of x after all processes complete execution?",
+  "options": [
+   "-2",
+   "-1",
+   "1",
+   "2"
+  ],
+  "answer": 3,
+  "solution": "At most two processes run together. Interleaving: W and Y enter; W reads 0, Y reads 0 and stores -2, exits; Z enters, reads -2, stores -4, exits; W stores 1, exits; X enters, reads 1, stores 2. Final x = 2, the maximum possible.",
+  "question_hi": "शून्य से प्रारंभ साझा चर x पर चार समवर्ती प्रोसेस W, X, Y, Z क्रिया करते हैं। W और X प्रत्येक x को मेमोरी से पढ़ता है, एक बढ़ाता है, मेमोरी में रखता है और समाप्त होता है। Y और Z प्रत्येक x पढ़ता है, दो घटाता है, रखता है और समाप्त होता है। प्रत्येक प्रोसेस x पढ़ने से पहले गणना सेमाफोर S पर P क्रिया और x रखने के बाद V क्रिया करता है। सेमाफोर S प्रारंभ में दो है। सभी प्रोसेस पूर्ण होने के बाद x का अधिकतम संभव मान क्या है?",
+  "options_hi": [
+   "-2",
+   "-1",
+   "1",
+   "2"
+  ],
+  "solution_hi": "एक समय में अधिकतम दो प्रोसेस चलते हैं; उपयुक्त अंतर्गुंथन से घटावों का प्रभाव खो जाता है और दोनों वृद्धियाँ गिनी जाती हैं, जिससे अंतिम x = 2 मिलता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2013,
+  "source": "GATE CS 2013 Q53; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2013/#q-gate-cse-operating-system-memory-management-57 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2013/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Operating Systems",
+  "topic": "Memory Management",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A computer uses 46-bit virtual address, 32-bit physical address, and a three-level paged page table organization. The page table base register stores the base address of the first-level table\n(T1) ,which occupies exactly one page. Each entry of T1 stores the base address of a page of the second-level table (T2 ) Each entry of T2 stores the base address of a page of the third-level table (T3 ) Each entry of T3 stores a page table entry (PTE). The PTE is 32 bits in size. The processor used in the computer has a 1 MB 16 way set associative virtually indexed physically tagged cache. The cache block size is 64 bytes. \nWhat is the minimum number of page colours needed to guarantee that no two synonyms map to different sets in the processor cache of this computer?",
+  "options": [
+   "2",
+   "4",
+   "8",
+   "16"
+  ],
+  "answer": 2,
+  "solution": "Page size is 8 KB (13-bit offset). Cache: 1 MB, 16-way, 64 B blocks → 1024 sets, 10-bit set index plus 6-bit block offset = 16 bits; 3 of these index bits lie beyond the 13-bit page offset, so 2^3 = 8 page colours are needed.",
+  "question_hi": "कंप्यूटर 46-बिट आभासी एड्रेस, 32-बिट भौतिक एड्रेस और तीन-स्तरीय पेज तालिका संगठन उपयोग करता है। पेज तालिका आधार रजिस्टर प्रथम-स्तर तालिका (T1) का आधार एड्रेस रखता है, जो ठीक एक पेज घेरती है। T1 की प्रत्येक प्रविष्टि द्वितीय-स्तर तालिका (T2) के पेज का आधार एड्रेस रखती है; T2 की प्रत्येक प्रविष्टि तृतीय-स्तर तालिका (T3) के पेज का आधार एड्रेस रखती है; T3 की प्रत्येक प्रविष्टि पेज तालिका प्रविष्टि (PTE) रखती है। PTE 32 बिट आकार की है। प्रोसेसर में 1 MB 16-वे सेट-सहयोगी आभासी-सूचकांकित भौतिक-टैग कैश है, कैश ब्लॉक आकार 64 बाइट है। यह गारंटी देने हेतु न्यूनतम कितने पेज रंग चाहिए कि कोई दो पर्याय (synonyms) कैश के भिन्न सेटों में मैप न हों?",
+  "options_hi": [
+   "2",
+   "4",
+   "8",
+   "16"
+  ],
+  "solution_hi": "पेज आकार 8 KB (13-बिट ऑफसेट) है। कैश में 1024 सेट हैं; सूचकांक के 3 बिट पेज ऑफसेट से बाहर हैं, अतः 2^3 = 8 पेज रंग चाहिए।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2013,
+  "source": "GATE CS 2013 Q52; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2013/#q-gate-cse-operating-system-memory-management-58 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2013/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Operating Systems",
+  "topic": "Memory Management",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A computer uses 46-bit virtual address, 32-bit physical address, and a three-level paged page table organization. The page table base register stores the base address of the first-level table\n(T1) ,which occupies exactly one page. Each entry of T1 stores the base address of a page of the second-level table (T2 ) Each entry of T2 stores the base address of a page of the third-level table (T3 ) Each entry of T3 stores a page table entry (PTE). The PTE is 32 bits in size. The processor used in the computer has a 1 MB 16 way set associative virtually indexed physically tagged cache. The cache block size is 64 bytes. \nWhat is the size of a page in KB in this computer?",
+  "options": [
+   "2",
+   "4",
+   "8",
+   "16"
+  ],
+  "answer": 2,
+  "solution": "Let page size be 2^p bytes. Each table page holds 2^p/4 = 2^(p-2) entries, so each level index is p-2 bits. Total: 3(p-2) + p = 46, giving p = 13, page size 8 KB.",
+  "question_hi": "कंप्यूटर 46-बिट आभासी एड्रेस, 32-बिट भौतिक एड्रेस और तीन-स्तरीय पेज तालिका संगठन उपयोग करता है। पेज तालिका आधार रजिस्टर प्रथम-स्तर तालिका (T1) का आधार एड्रेस रखता है, जो ठीक एक पेज घेरती है। T1 की प्रत्येक प्रविष्टि द्वितीय-स्तर तालिका (T2) के पेज का आधार एड्रेस रखती है; T2 की प्रत्येक प्रविष्टि तृतीय-स्तर तालिका (T3) के पेज का आधार एड्रेस रखती है; T3 की प्रत्येक प्रविष्टि पेज तालिका प्रविष्टि (PTE) रखती है। PTE 32 बिट आकार की है। प्रोसेसर में 1 MB 16-वे सेट-सहयोगी आभासी-सूचकांकित भौतिक-टैग कैश है, कैश ब्लॉक आकार 64 बाइट है। इस कंप्यूटर में पेज का आकार KB में क्या है?",
+  "options_hi": [
+   "2",
+   "4",
+   "8",
+   "16"
+  ],
+  "solution_hi": "पेज आकार 2^p बाइट हो तो प्रत्येक स्तर सूचकांक p-2 बिट है; 3(p-2) + p = 46 से p = 13, अर्थात पेज आकार 8 KB।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2013,
+  "source": "GATE CS 2013 Q54; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2013/#q-gate-cse-database-management-system-normal-form-23 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2013/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "DBMS",
+  "topic": "Normal Form",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Relation R has eight attributes ABCDEFGH. Fields of R contain only atomic values. \n $F=\\{CH\\rightarrow G, A\\rightarrow BC,B\\rightarrow CFH,E\\rightarrow A,F\\rightarrow EG\\}$ is a set of functional dependencies (FDs) so that $F^{+}$ is exactly the set of FDs that hold for R. \nHow many candidate keys does the relation R have?",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 1,
+  "solution": "D appears on no right-hand side, so D is in every key. Closures: A, B, E and F each determine all other attributes except D, giving candidate keys AD, BD, ED, FD: 4 keys.",
+  "question_hi": "संबंध R में आठ गुण ABCDEFGH हैं। R के फ़ील्ड केवल परमाण्विक मान रखते हैं। F = {CH → G, A → BC, B → CFH, E → A, F → EG} फलनात्मक निर्भरताओं का समुच्चय है जिससे F+ ठीक वे FD हैं जो R के लिए सत्य हैं। संबंध R की कितनी उम्मीदवार कुंजियाँ हैं?",
+  "options_hi": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "solution_hi": "D किसी दाएँ पक्ष में नहीं है, अतः हर कुंजी में है। A, B, E, F प्रत्येक D को छोड़कर सभी गुण निर्धारित करते हैं; कुंजियाँ AD, BD, ED, FD कुल 4 हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2013,
+  "source": "GATE CS 2013 Q51; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2013/#q-gate-cse-software-engineering-and-web-technology-software-engineering-1 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2013/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Programming",
+  "topic": "Software Engineering",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The procedure given below is required to find and replace certain characters inside an input character string supplied in array A. The characters to be replaced are supplied in array oldc, while their respective replacement characters are supplied in array newc. Array A has a fixed length of five characters, while arrays oldc and newc contain three characters each. However, the procedure is flawed void find_and_replace (char *A, char *oldc, char *newc) {\nfor (int i=0; i<5; i++)\nfor (int j=0; j<3; j++)\nif (A[i] == oldc[j]) A[i] = newc[j];\n}\n The procedure is tested with the following four test cases. \n (1) oldc = \"abc\", newc = \"dab\" \n(2) oldc = \"cde\", newc = \"bcd\" \n(3) oldc = \"bca\", newc = \"cda\" \n(4) oldc = \"abc\", newc = \"bac\" \nIf array A is made to hold the string \"abcde\", which of the above four test cases will be successful in exposing the flaw in this procedure?",
+  "options": [
+   "None",
+   "2 only",
+   "3 and 4 only",
+   "4 only"
+  ],
+  "answer": 2,
+  "solution": "The flaw is that a replaced character can match again later in the inner loop. With A = 'abcde', test cases 3 and 4 expose this re-matching, while 1 and 2 do not.",
+  "question_hi": "निम्न प्रक्रिया ऐरे A में दी गई इनपुट स्ट्रिंग के भीतर कुछ वर्ण खोजकर बदलने हेतु है। बदले जाने वाले वर्ण ऐरे oldc में और उनके प्रतिस्थापन वर्ण ऐरे newc में हैं। A की निश्चित लंबाई पाँच वर्ण है, oldc और newc में तीन-तीन वर्ण हैं। प्रक्रिया त्रुटिपूर्ण है: void find_and_replace(char *A, char *oldc, char *newc){ for (int i=0;i<5;i++) for (int j=0;j<3;j++) if (A[i]==oldc[j]) A[i]=newc[j]; } चार परीक्षण मामले: (1) oldc = \"abc\", newc = \"dab\" (2) oldc = \"cde\", newc = \"bcd\" (3) oldc = \"bca\", newc = \"cda\" (4) oldc = \"abc\", newc = \"bac\"। यदि A में स्ट्रिंग \"abcde\" हो, तो कौन-से परीक्षण मामले प्रक्रिया की त्रुटि उजागर करने में सफल होंगे?",
+  "options_hi": [
+   "कोई नहीं",
+   "केवल 2",
+   "केवल 3 और 4",
+   "केवल 4"
+  ],
+  "solution_hi": "त्रुटि यह है कि बदला गया वर्ण आंतरिक लूप में पुनः मिल सकता है; A = 'abcde' पर परीक्षण मामले 3 और 4 इसे उजागर करते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2013,
+  "source": "GATE CS 2013 Q50; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2013/#q-gate-cse-software-engineering-and-web-technology-software-engineering-2 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2013/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Programming",
+  "topic": "Software Engineering",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The procedure given below is required to find and replace certain characters inside an input character string supplied in array A. The characters to be replaced are supplied in array oldc, while their respective replacement characters are supplied in array newc. Array A has a fixed length of five characters, while arrays oldc and newc contain three characters each. However, the procedure is flawed void find_and_replace (char *A, char *oldc, char *newc) {\nfor (int i=0; i<5; i++)\nfor (int j=0; j<3; j++)\nif (A[i] == oldc[j]) A[i] = newc[j];\n}\n The procedure is tested with the following four test cases. \n (1) oldc = \"abc\", newc = \"dab\" \n(2) oldc = \"cde\", newc = \"bcd\" \n(3) oldc = \"bca\", newc = \"cda\" \n(4) oldc = \"abc\", newc = \"bac\" \n The tester now tests the program on all input strings of length five consisting of characters 'a', 'b', 'c', 'd' and 'e' with duplicates allowed. If the tester carries out this testing with the four test cases given above, how many test cases will be able to capture the flaw?",
+  "options": [
+   "Only one",
+   "Only two",
+   "Only three",
+   "All four"
+  ],
+  "answer": 1,
+  "solution": "The flaw is exposed exactly for those oldc/newc pairs where a replacement character can be re-matched; among the four test cases, two (cases 3 and 4) can capture it for suitable length-5 inputs over {a,b,c,d,e}.",
+  "question_hi": "निम्न प्रक्रिया ऐरे A में दी गई इनपुट स्ट्रिंग के भीतर कुछ वर्ण खोजकर बदलने हेतु है। बदले जाने वाले वर्ण ऐरे oldc में और उनके प्रतिस्थापन वर्ण ऐरे newc में हैं। A की निश्चित लंबाई पाँच वर्ण है, oldc और newc में तीन-तीन वर्ण हैं। प्रक्रिया त्रुटिपूर्ण है: void find_and_replace(char *A, char *oldc, char *newc){ for (int i=0;i<5;i++) for (int j=0;j<3;j++) if (A[i]==oldc[j]) A[i]=newc[j]; } चार परीक्षण मामले: (1) oldc = \"abc\", newc = \"dab\" (2) oldc = \"cde\", newc = \"bcd\" (3) oldc = \"bca\", newc = \"cda\" (4) oldc = \"abc\", newc = \"bac\"। परीक्षक अब 'a','b','c','d','e' वर्णों से बनी, दोहराव सहित, लंबाई पाँच की सभी इनपुट स्ट्रिंगों पर प्रोग्राम परीक्षण करता है। उपरोक्त चार परीक्षण मामलों से कितने परीक्षण मामले त्रुटि पकड़ पाएँगे?",
+  "options_hi": [
+   "केवल एक",
+   "केवल दो",
+   "केवल तीन",
+   "चारों"
+  ],
+  "solution_hi": "त्रुटि तभी उजागर होती है जब प्रतिस्थापन वर्ण पुनः मिल सके; चार मामलों में से दो (3 और 4) उपयुक्त इनपुटों पर इसे पकड़ सकते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2013,
+  "source": "GATE CS 2013 Q57; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2013/#q-gate-cse-general-aptitude-verbal-ability-100 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2013/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "General Aptitude",
+  "topic": "Verbal Ability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Complete the sentence:\n Universalism is to particularism as diffuseness is to ________.",
+  "options": [
+   "specificity",
+   "neutrality",
+   "generality",
+   "adaptation"
+  ],
+  "answer": 0,
+  "solution": "Universalism : particularism are opposites; diffuseness : specificity are likewise opposites in Parsons' pattern variables.",
+  "question_hi": "वाक्य पूरा करें: Universalism is to particularism as diffuseness is to ________.",
+  "options_hi": [
+   "specificity",
+   "neutrality",
+   "generality",
+   "adaptation"
+  ],
+  "solution_hi": "Universalism और particularism विपरीत हैं; उसी प्रकार diffuseness का विपरीत specificity है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2013,
+  "source": "GATE CS 2013 Q65; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2013/#q-gate-cse-general-aptitude-numerical-ability-135 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2013/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Numerical Ability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The current erection cost of a structure is Rs. 13,200. If the labour wages per day increase by 1/5 of the current wages and the working hours decrease by 1/24 of the current period, then the new cost of erection in Rs. Is",
+  "options": [
+   "16500",
+   "15180",
+   "11000",
+   "10120"
+  ],
+  "answer": 1,
+  "solution": "New cost = 13200 × (1 + 1/5) × (1 - 1/24) = 13200 × (6/5) × (23/24) = 13200 × 1.15 = Rs. 15,180.",
+  "question_hi": "किसी संरचना की वर्तमान निर्माण लागत रु. 13,200 है। यदि प्रति दिन श्रम मजदूरी वर्तमान मजदूरी के 1/5 से बढ़ जाए और कार्य घंटे वर्तमान अवधि के 1/24 से घट जाएँ, तो निर्माण की नई लागत रु. में है",
+  "options_hi": [
+   "16500",
+   "15180",
+   "11000",
+   "10120"
+  ],
+  "solution_hi": "नई लागत = 13200 × (6/5) × (23/24) = 13200 × 1.15 = रु. 15,180।"
+ }
+]

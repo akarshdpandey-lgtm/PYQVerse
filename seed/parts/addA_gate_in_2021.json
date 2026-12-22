@@ -1,0 +1,28 @@
+[
+ {
+  "exam": "GATE-IN",
+  "year": 2021,
+  "source": "GATE IN 2021 QQ39 — https://www.qualifygate.com/gate-previous-years-papers/in/2021/ (cross-checked with official GATE archive at https://gate2027.iitm.ac.in/download)",
+  "subject": "Control Systems",
+  "topic": "Stability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Unity feedback plant G(s)=1/((s+1)(s+3)), PID controller C(s)=K(s+3-j)(s+3+j)/s. Closed loop is",
+  "options": [
+   "only stable for K > 0",
+   "only stable for K between -1 and +1",
+   "only stable for K < 0",
+   "stable for all K"
+  ],
+  "answer": 0,
+  "solution": "Characteristic s³+4s²+(3+K)s+10K; Routh requires K>0 (and K<2), so stability only possible for K>0.",
+  "question_hi": "इकाई पुनर्भरण संयंत्र G(s)=1/((s+1)(s+3)), PID नियंत्रक C(s)=K(s+3-j)(s+3+j)/s है। बंद लूप है",
+  "options_hi": [
+   "केवल K > 0 पर स्थिर",
+   "केवल K -1 और +1 के बीच स्थिर",
+   "केवल K < 0 पर स्थिर",
+   "सभी K पर स्थिर"
+  ],
+  "solution_hi": "अभिलाक्षणिक s³+4s²+(3+K)s+10K; राउथ हेतु K>0 (और K<2) चाहिए, अतः स्थिरता केवल K>0 पर संभव है।"
+ }
+]

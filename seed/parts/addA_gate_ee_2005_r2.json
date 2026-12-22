@@ -1,0 +1,236 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Engineering Mathematics",
+  "topic": "Linear Equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In the matrix equation Px = q, which of the following is a necessary condition for the existence of at least one solution for the unknown vector x?",
+  "options": [
+   "Augmented matrix [P q] must have the same rank as matrix P",
+   "Vector q must have only non-zero elements",
+   "Matrix P must be singular",
+   "Matrix P must be square"
+  ],
+  "answer": 0,
+  "solution": "Consistency requires rank(P) = rank([P q]), so q lies in the column space of P.",
+  "question_hi": "मैट्रिक्स समीकरण Px = q में, अज्ञात सदिश x के कम से कम एक हल के अस्तित्व की आवश्यक शर्त निम्न में से कौन है?",
+  "options_hi": [
+   "संवर्धित मैट्रिक्स [P q] की कोटि मैट्रिक्स P के समान होनी चाहिए",
+   "सदिश q के सभी अवयव अशून्य होने चाहिए",
+   "मैट्रिक्स P व्युत्क्रमणीय नहीं होना चाहिए",
+   "मैट्रिक्स P वर्ग होना चाहिए"
+  ],
+  "solution_hi": "संगति के लिए rank(P) = rank([P q]) चाहिए, ताकि q, P के स्तंभ समष्टि में हो।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If P and Q are two random events, then the following is true:",
+  "options": [
+   "Independence of P and Q implies that probability (P and Q) = 0",
+   "Probability (P or Q) >= Probability (P) + Probability (Q)",
+   "If P and Q are mutually exclusive, then they must be independent",
+   "Probability (P and Q) <= Probability (P)"
+  ],
+  "answer": 3,
+  "solution": "P and Q is a subset of P, so its probability cannot exceed Probability(P).",
+  "question_hi": "यदि P और Q दो यादृच्छिक घटनाएँ हैं, तो निम्न सत्य है:",
+  "options_hi": [
+   "P और Q की स्वतंत्रता का अर्थ है प्रायिकता (P और Q) = 0",
+   "प्रायिकता (P या Q) >= प्रायिकता (P) + प्रायिकता (Q)",
+   "यदि P और Q परस्पर अपवर्जी हैं, तो वे स्वतंत्र होने चाहिए",
+   "प्रायिकता (P और Q) <= प्रायिकता (P)"
+  ],
+  "solution_hi": "P और Q, P का उपसमुच्चय है, अतः इसकी प्रायिकता प्रायिकता(P) से अधिक नहीं हो सकती।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Engineering Mathematics",
+  "topic": "Differential Equation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The solution of the first order differential equation dx/dt = -3x(t), x(0) = x0 is",
+  "options": [
+   "x(t) = x0 e^-3t",
+   "x(t) = x0 e^-t/3",
+   "x(t) = x0 e^3t",
+   "x(t) = x0 e^-t"
+  ],
+  "answer": 0,
+  "solution": "Separating variables gives x(t) = x0 e^-3t, satisfying x(0) = x0.",
+  "question_hi": "प्रथम क्रम अवकल समीकरण dx/dt = -3x(t), x(0) = x0 का हल है",
+  "options_hi": [
+   "x(t) = x0 e^-3t",
+   "x(t) = x0 e^-t/3",
+   "x(t) = x0 e^3t",
+   "x(t) = x0 e^-t"
+  ],
+  "solution_hi": "चर पृथक करने पर x(t) = x0 e^-3t मिलता है, जो x(0) = x0 को संतुष्ट करता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Electrical Machines",
+  "topic": "Induction Motor Power",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For an induction motor operating at slip s, the ratio of gross power output (mechanical power developed) to air-gap power is equal to",
+  "options": [
+   "(1-s)^2",
+   "1/(1-s)",
+   "1-s",
+   "s"
+  ],
+  "answer": 2,
+  "solution": "Air-gap power Pg splits into rotor copper loss sPg and mechanical power (1-s)Pg, so the ratio is 1-s.",
+  "question_hi": "सर्पण s पर कार्यरत प्रेरण मोटर के लिए, सकल निर्गम शक्ति (विकसित यांत्रिक शक्ति) का वायु-अंतराल शक्ति से अनुपात बराबर है",
+  "options_hi": [
+   "(1-s)^2",
+   "1/(1-s)",
+   "1-s",
+   "s"
+  ],
+  "solution_hi": "वायु-अंतराल शक्ति Pg रोटर ताँबा हानि sPg और यांत्रिक शक्ति (1-s)Pg में बँटती है, अतः अनुपात 1-s है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Systems",
+  "topic": "EHV Insulation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The insulation strength of an EHV transmission line is mainly governed by",
+  "options": [
+   "load power factor",
+   "switching over-voltages",
+   "harmonics",
+   "corona"
+  ],
+  "answer": 1,
+  "solution": "At EHV levels switching surges, not lightning, decide insulation coordination.",
+  "question_hi": "EHV संचरण लाइन की विद्युतरोधन सामर्थ्य मुख्यतः नियंत्रित होती है",
+  "options_hi": [
+   "भार शक्ति गुणांक द्वारा",
+   "स्विचन अतिवोल्टेज द्वारा",
+   "हार्मोनिकों द्वारा",
+   "कोरोना द्वारा"
+  ],
+  "solution_hi": "EHV स्तरों पर विद्युतरोधन समन्वय तड़ित नहीं, स्विचन सर्ज तय करते हैं।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Measurements",
+  "topic": "Q Meter",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The Q-meter works on the principle of",
+  "options": [
+   "mutual inductance",
+   "self inductance",
+   "series resonance",
+   "parallel resonance"
+  ],
+  "answer": 2,
+  "solution": "A Q-meter uses series resonance, where capacitor voltage magnification equals the Q of the coil.",
+  "question_hi": "Q-मीटर निम्न सिद्धांत पर कार्य करता है",
+  "options_hi": [
+   "पारस्परिक प्रेरकत्व",
+   "स्व-प्रेरकत्व",
+   "श्रेणी अनुनाद",
+   "समांतर अनुनाद"
+  ],
+  "solution_hi": "Q-मीटर श्रेणी अनुनाद का उपयोग करता है, जहाँ संधारित्र वोल्टेज आवर्धन कुंडली के Q के बराबर होता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Digital Circuits",
+  "topic": "8085 Microprocessor",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The 8085 assembly language instruction that stores the contents of H and L registers into memory locations 2050H and 2051H respectively is",
+  "options": [
+   "SPHL 2050H",
+   "SPHL 2051H",
+   "SHLD 2050H",
+   "STAX 2050H"
+  ],
+  "answer": 2,
+  "solution": "SHLD addr stores L at addr and H at addr+1, here 2050H and 2051H.",
+  "question_hi": "H और L रजिस्टरों की सामग्री को क्रमशः स्मृति स्थानों 2050H और 2051H में संचित करने वाला 8085 असेंबली भाषा निर्देश है",
+  "options_hi": [
+   "SPHL 2050H",
+   "SPHL 2051H",
+   "SHLD 2050H",
+   "STAX 2050H"
+  ],
+  "solution_hi": "SHLD addr, L को addr पर और H को addr+1 पर संचित करता है, यहाँ 2050H और 2051H पर।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Power Systems",
+  "topic": "Per Unit Inertia",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The p.u. parameters for a 500 MVA machine on its own base are: inertia M = 20 p.u., reactance X = 2 p.u. The p.u. values of inertia and reactance on 100 MVA common base, respectively, are",
+  "options": [
+   "4, 0.4",
+   "100, 10",
+   "4, 10",
+   "100, 0.4"
+  ],
+  "answer": 3,
+  "solution": "Inertia constant scales inversely with base MVA: 20 x 500/100 = 100. Reactance p.u. scales with base MVA: 2 x 100/500 = 0.4.",
+  "question_hi": "500 MVA मशीन के अपने आधार पर p.u. प्राचल हैं: जड़त्व M = 20 p.u., प्रतिघात X = 2 p.u.। 100 MVA उभयनिष्ठ आधार पर जड़त्व और प्रतिघात के p.u. मान क्रमशः हैं",
+  "options_hi": [
+   "4, 0.4",
+   "100, 10",
+   "4, 10",
+   "100, 0.4"
+  ],
+  "solution_hi": "जड़त्व नियतांक आधार MVA के व्युत्क्रमानुपाती बदलता है: 20 x 500/100 = 100। प्रतिघात p.u. आधार MVA के समानुपाती बदलता है: 2 x 100/500 = 0.4।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2005,
+  "source": "GATE EE 2005 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Measurements",
+  "topic": "PMMC Voltmeter",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A PMMC voltmeter is connected across a series combination of a DC voltage source V1 = 2 V and an AC voltage source v2(t) = 3 sin(4t) V. The meter reads",
+  "options": [
+   "2 V",
+   "5 V",
+   "(2 + 3/sqrt(2)) V",
+   "sqrt(17/2) V"
+  ],
+  "answer": 0,
+  "solution": "A PMMC meter responds to the average value; the sine term averages to zero, leaving 2 V.",
+  "question_hi": "PMMC वोल्टमीटर DC वोल्टेज स्रोत V1 = 2 V और AC वोल्टेज स्रोत v2(t) = 3 sin(4t) V के श्रेणी संयोजन के सिरों पर जुड़ा है। मीटर पढ़ता है",
+  "options_hi": [
+   "2 V",
+   "5 V",
+   "(2 + 3/sqrt(2)) V",
+   "sqrt(17/2) V"
+  ],
+  "solution_hi": "PMMC मीटर औसत मान पर अनुक्रिया करता है; ज्या पद का औसत शून्य होता है, शेष 2 V रहता है।"
+ }
+]

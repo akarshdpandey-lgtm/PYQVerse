@@ -1,0 +1,496 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 2019,
+  "source": "GATE EE 2019 Q11 (official paper; solved-source cross-check) https://www.qualifygate.com/gate-previous-years-papers/ee/2019/",
+  "subject": "Signals and Systems",
+  "topic": "Laplace Transform",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Inverse Laplace transform of H(s)=(s+3)/(s^2+2s+1) for t>=0 is",
+  "options": [
+   "3t e^-t + e^-t",
+   "3 e^-t",
+   "2t e^-t + e^-t",
+   "4t e^-t + e^-t"
+  ],
+  "answer": 2,
+  "solution": "(s+3)/(s+1)^2 = 1/(s+1)+2/(s+1)^2, inverse e^-t+2t e^-t.",
+  "question_hi": "t>=0 के लिए H(s)=(s+3)/(s^2+2s+1) का व्युत्क्रम लाप्लास रूपांतरण है",
+  "options_hi": [
+   "3t e^-t + e^-t",
+   "3 e^-t",
+   "2t e^-t + e^-t",
+   "4t e^-t + e^-t"
+  ],
+  "solution_hi": "(s+3)/(s+1)^2 = 1/(s+1)+2/(s+1)^2, व्युत्क्रम e^-t+2t e^-t।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2019,
+  "source": "GATE EE 2019 Q12 (official paper; solved-source cross-check) https://www.qualifygate.com/gate-previous-years-papers/ee/2019/",
+  "subject": "Engineering Mathematics",
+  "topic": "Eigenvalues",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "M is a 2x2 matrix with eigenvalues 4 and 9. Eigenvalues of M^2 are",
+  "options": [
+   "4 and 9",
+   "2 and 3",
+   "-2 and -3",
+   "16 and 81"
+  ],
+  "answer": 3,
+  "solution": "Eigenvalues square: 16 and 81.",
+  "question_hi": "M 2x2 आव्यूह है, अभिलाक्षणिक मान 4 और 9 हैं। M^2 के अभिलाक्षणिक मान हैं",
+  "options_hi": [
+   "4 and 9",
+   "2 and 3",
+   "-2 and -3",
+   "16 and 81"
+  ],
+  "solution_hi": "अभिलाक्षणिक मानों का वर्ग: 16 और 81।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2019,
+  "source": "GATE EE 2019 Q13 (official paper; solved-source cross-check) https://www.qualifygate.com/gate-previous-years-papers/ee/2019/",
+  "subject": "Engineering Mathematics",
+  "topic": "Partial Differential Equations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "PDE d2u/dt2 - c^2(d2u/dx2 + d2u/dy2)=0, c nonzero, is known as",
+  "options": [
+   "heat equation",
+   "wave equation",
+   "Poisson's equation",
+   "Laplace equation"
+  ],
+  "answer": 1,
+  "solution": "Second derivative in time equals c^2 Laplacian: wave equation.",
+  "question_hi": "PDE d2u/dt2 - c^2(d2u/dx2 + d2u/dy2)=0, c अशून्य, कहलाती है",
+  "options_hi": [
+   "ऊष्मा समीकरण",
+   "तरंग समीकरण",
+   "प्वासों समीकरण",
+   "लाप्लास समीकरण"
+  ],
+  "solution_hi": "समय में द्वितीय अवकलज c^2 लाप्लासियन के बराबर है: तरंग समीकरण।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2019,
+  "source": "GATE EE 2019 Q14 (official paper; solved-source cross-check) https://www.qualifygate.com/gate-previous-years-papers/ee/2019/",
+  "subject": "Engineering Mathematics",
+  "topic": "Complex Variables",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which function is analytic in region |z| <= 1?",
+  "options": [
+   "(z^2-1)/z",
+   "(z^2-1)/(z+2)",
+   "(z^2-1)/(z-0.5)",
+   "(z^2-1)/(z+j0.5)"
+  ],
+  "answer": 1,
+  "solution": "Only (z^2-1)/(z+2) has pole at z=-2 outside unit disc.",
+  "question_hi": "क्षेत्र |z| <= 1 में कौन-सा फलन विश्लेषिक है?",
+  "options_hi": [
+   "(z^2-1)/z",
+   "(z^2-1)/(z+2)",
+   "(z^2-1)/(z-0.5)",
+   "(z^2-1)/(z+j0.5)"
+  ],
+  "solution_hi": "केवल (z^2-1)/(z+2) का ध्रुव z=-2 पर इकाई चक्र के बाहर है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2019,
+  "source": "GATE EE 2019 Q15 (official paper; solved-source cross-check) https://www.qualifygate.com/gate-previous-years-papers/ee/2019/",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Mean-square of zero-mean random process is kT/C. Standard deviation is",
+  "options": [
+   "kT/C",
+   "sqrt(kT/C)",
+   "C/(kT)",
+   "sqrt(kT)/C"
+  ],
+  "answer": 1,
+  "solution": "Variance = mean-square for zero mean; sd = sqrt(kT/C).",
+  "question_hi": "शून्य-माध्य यादृच्छिक प्रक्रिया का माध्य-वर्ग kT/C है। मानक विचलन है",
+  "options_hi": [
+   "kT/C",
+   "sqrt(kT/C)",
+   "C/(kT)",
+   "sqrt(kT)/C"
+  ],
+  "solution_hi": "शून्य माध्य पर प्रसरण = माध्य-वर्ग; मानक विचलन = sqrt(kT/C)।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2019,
+  "source": "GATE EE 2019 Q16 (official paper; solved-source cross-check) https://www.qualifygate.com/gate-previous-years-papers/ee/2019/",
+  "subject": "Analog Circuits",
+  "topic": "Filters",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "H(s)=(a1 s^2+b1 s+c1)/(a2 s^2+b2 s+c2), a1=b1=0, other coefficients positive. It represents a",
+  "options": [
+   "low pass filter",
+   "high pass filter",
+   "band pass filter",
+   "notch filter"
+  ],
+  "answer": 0,
+  "solution": "Constant numerator, quadratic denominator: gain falls at high frequency, low pass.",
+  "question_hi": "H(s)=(a1 s^2+b1 s+c1)/(a2 s^2+b2 s+c2), a1=b1=0, अन्य गुणांक धनात्मक। यह दर्शाता है",
+  "options_hi": [
+   "निम्न-पारक फ़िल्टर",
+   "उच्च-पारक फ़िल्टर",
+   "बैंड-पारक फ़िल्टर",
+   "नॉच फ़िल्टर"
+  ],
+  "solution_hi": "अचर अंश, द्विघात हर: उच्च आवृत्ति पर लाभ घटता है, निम्न-पारक।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2019,
+  "source": "GATE EE 2019 Q17 (official paper; solved-source cross-check) https://www.qualifygate.com/gate-previous-years-papers/ee/2019/",
+  "subject": "Signals and Systems",
+  "topic": "Causality",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "a,T positive, u(t) unit step. Which impulse response is NOT output of a causal LTI system?",
+  "options": [
+   "e^(+at) u(t)",
+   "e^(-a(t+T)) u(t)",
+   "1 + e^(-at) u(t)",
+   "e^(-a(t-T)) u(t)"
+  ],
+  "answer": 2,
+  "solution": "1+e^(-at)u(t) is nonzero for t<0, hence non-causal.",
+  "question_hi": "a,T धनात्मक, u(t) इकाई चरण। कौन-सी आवेग अनुक्रिया कारणात्मक LTI तंत्र का निर्गम नहीं है?",
+  "options_hi": [
+   "e^(+at) u(t)",
+   "e^(-a(t+T)) u(t)",
+   "1 + e^(-at) u(t)",
+   "e^(-a(t-T)) u(t)"
+  ],
+  "solution_hi": "1+e^(-at)u(t), t<0 पर अशून्य है, अतः अकारणात्मक।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2019,
+  "source": "GATE EE 2019 Q18 (official paper; solved-source cross-check) https://www.qualifygate.com/gate-previous-years-papers/ee/2019/",
+  "subject": "Electrical Machines",
+  "topic": "Transformers",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "5 kVA, 50 V/100 V single-phase transformer has secondary terminal voltage 95 V when loaded. Regulation is",
+  "options": [
+   "4.50%",
+   "9%",
+   "5%",
+   "1%"
+  ],
+  "answer": 2,
+  "solution": "Regulation=(100-95)/100 x100=5%.",
+  "question_hi": "5 kVA, 50 V/100 V एक-कला ट्रांसफ़ॉर्मर की भार पर द्वितीयक टर्मिनल वोल्टता 95 V है। नियमन है",
+  "options_hi": [
+   "4.50%",
+   "9%",
+   "5%",
+   "1%"
+  ],
+  "solution_hi": "नियमन=(100-95)/100 x100=5%।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2019,
+  "source": "GATE EE 2019 Q19 (official paper; solved-source cross-check) https://www.qualifygate.com/gate-previous-years-papers/ee/2019/",
+  "subject": "Power Electronics",
+  "topic": "Rectifiers",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Six-pulse thyristor bridge on balanced 50 Hz source, constant DC output current. Lowest harmonic in AC input current is",
+  "options": [
+   "100 Hz",
+   "150 Hz",
+   "250 Hz",
+   "300 Hz"
+  ],
+  "answer": 2,
+  "solution": "Characteristic harmonics 6k+-1: lowest above fundamental is 5th, 250 Hz.",
+  "question_hi": "संतुलित 50 Hz स्रोत पर छह-पल्स थायरिस्टर ब्रिज, अचर DC निर्गम धारा। AC निवेश धारा में निम्नतम हार्मोनिक है",
+  "options_hi": [
+   "100 Hz",
+   "150 Hz",
+   "250 Hz",
+   "300 Hz"
+  ],
+  "solution_hi": "अभिलाक्षणिक हार्मोनिक 6k+-1: मूल से ऊपर निम्नतम 5वाँ, 250 Hz।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2019,
+  "source": "GATE EE 2019 Q20 (official paper; solved-source cross-check) https://www.qualifygate.com/gate-previous-years-papers/ee/2019/",
+  "subject": "Electrical Machines",
+  "topic": "Induction Motor",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Parameter of equivalent circuit of three-phase induction motor affected by reducing rms supply voltage at rated frequency is",
+  "options": [
+   "rotor resistance",
+   "rotor leakage reactance",
+   "magnetizing reactance",
+   "stator resistance"
+  ],
+  "answer": 2,
+  "solution": "Flux level changes saturation, affecting magnetizing reactance.",
+  "question_hi": "निर्धारित आवृत्ति पर आपूर्ति वोल्टता का rms घटाने से त्रि-कला प्रेरण मोटर के तुल्य परिपथ का प्रभावित प्राचल है",
+  "options_hi": [
+   "रोटर प्रतिरोध",
+   "रोटर क्षरण प्रतिघात",
+   "चुंबकन प्रतिघात",
+   "स्टेटर प्रतिरोध"
+  ],
+  "solution_hi": "फ़्लक्स स्तर संतृप्ति बदलता है, चुंबकन प्रतिघात प्रभावित होता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2019,
+  "source": "GATE EE 2019 Q23 (official paper; solved-source cross-check) https://www.qualifygate.com/gate-previous-years-papers/ee/2019/",
+  "subject": "Control Systems",
+  "topic": "Final Value Theorem",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Y(s)=10/(s(s^2+s+100 sqrt(2))). Steady-state value of y(t) is",
+  "options": [
+   "1/(10 sqrt(2))",
+   "10 sqrt(2)",
+   "1/(100 sqrt(2))",
+   "100 sqrt(2)"
+  ],
+  "answer": 0,
+  "solution": "Final value = lim s->0 sY(s)=10/(100 sqrt2)=1/(10 sqrt2).",
+  "question_hi": "Y(s)=10/(s(s^2+s+100 sqrt(2)))। y(t) का स्थायी मान है",
+  "options_hi": [
+   "1/(10 sqrt(2))",
+   "10 sqrt(2)",
+   "1/(100 sqrt(2))",
+   "100 sqrt(2)"
+  ],
+  "solution_hi": "अंतिम मान = lim s->0 sY(s)=1/(10 sqrt2)।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2019,
+  "source": "GATE EE 2019 Q24 (official paper; solved-source cross-check) https://www.qualifygate.com/gate-previous-years-papers/ee/2019/",
+  "subject": "Control Systems",
+  "topic": "Nyquist Plot",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Unity feedback open loop G(s)=pi e^(-0.25s)/s. Nyquist plot passes negative real axis at",
+  "options": [
+   "(-0.5, j0)",
+   "(-0.75, j0)",
+   "(-1.25, j0)",
+   "(-1.5, j0)"
+  ],
+  "answer": 0,
+  "solution": "Phase -90-0.25w(180/pi)=-180 gives w=2pi; magnitude pi/w=0.5.",
+  "question_hi": "इकाई पुनर्भरण खुला पाश G(s)=pi e^(-0.25s)/s। Nyquist आलेख ऋणात्मक वास्तविक अक्ष को काटता है",
+  "options_hi": [
+   "(-0.5, j0)",
+   "(-0.75, j0)",
+   "(-1.25, j0)",
+   "(-1.5, j0)"
+  ],
+  "solution_hi": "कला -180 degrees पर w=2pi; परिमाण pi/w=0.5।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2019,
+  "source": "GATE EE 2019 Q25 (official paper; solved-source cross-check) https://www.qualifygate.com/gate-previous-years-papers/ee/2019/",
+  "subject": "Control Systems",
+  "topic": "Stability",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Characteristic equation s^4+3s^3+3s^2+s+k=0. System is BIBO stable if",
+  "options": [
+   "0 < k < 12/9",
+   "k > 3",
+   "0 < k < 8/9",
+   "k > 6"
+  ],
+  "answer": 2,
+  "solution": "Routh array gives k>0 and 1-9k/8>0, i.e. k<8/9.",
+  "question_hi": "अभिलाक्षणिक समीकरण s^4+3s^3+3s^2+s+k=0। तंत्र BIBO स्थिर है यदि",
+  "options_hi": [
+   "0 < k < 12/9",
+   "k > 3",
+   "0 < k < 8/9",
+   "k > 6"
+  ],
+  "solution_hi": "Routh सारणी से k>0 और k<8/9 मिलता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2019,
+  "source": "GATE EE 2019 Q26 (official paper; solved-source cross-check) https://www.qualifygate.com/gate-previous-years-papers/ee/2019/",
+  "subject": "Analog Circuits",
+  "topic": "MOSFET Biasing",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Enhancement NMOS: conditions for saturation bias are",
+  "options": [
+   "Vgs < Vth; Vds >= Vgs-Vth",
+   "Vgs > Vth; Vds >= Vgs-Vth",
+   "Vgs > Vth; Vds <= Vgs-Vth",
+   "Vgs < Vth; Vds <= Vgs-Vth"
+  ],
+  "answer": 1,
+  "solution": "Saturation needs Vgs>Vth and Vds>=Vgs-Vth.",
+  "question_hi": "संवर्धन NMOS: संतृप्ति बायस की शर्तें हैं",
+  "options_hi": [
+   "Vgs < Vth; Vds >= Vgs-Vth",
+   "Vgs > Vth; Vds >= Vgs-Vth",
+   "Vgs > Vth; Vds <= Vgs-Vth",
+   "Vgs < Vth; Vds <= Vgs-Vth"
+  ],
+  "solution_hi": "संतृप्ति हेतु Vgs>Vth और Vds>=Vgs-Vth चाहिए।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2019,
+  "source": "GATE EE 2019 Q27 (official paper; solved-source cross-check) https://www.qualifygate.com/gate-previous-years-papers/ee/2019/",
+  "subject": "Analog Circuits",
+  "topic": "Feedback Amplifier",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "CCCS input impedance 10 ohm, output impedance 100 k ohm. Negative feedback loop gain 9: closed-loop output impedance is",
+  "options": [
+   "10 ohm",
+   "100 ohm",
+   "100 k ohm",
+   "1000 k ohm"
+  ],
+  "answer": 3,
+  "solution": "Current sampling multiplies output impedance by (1+9)=10: 1000 k ohm.",
+  "question_hi": "CCCS निवेश प्रतिबाधा 10 ohm, निर्गम प्रतिबाधा 100 k ohm। ऋणात्मक पुनर्भरण पाश लाभ 9: बंद-पाश निर्गम प्रतिबाधा है",
+  "options_hi": [
+   "10 ohm",
+   "100 ohm",
+   "100 k ohm",
+   "1000 k ohm"
+  ],
+  "solution_hi": "धारा प्रतिचयन निर्गम प्रतिबाधा को (1+9)=10 गुना करता है: 1000 k ohm।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2019,
+  "source": "GATE EE 2019 Q36 (official paper; solved-source cross-check) https://www.qualifygate.com/gate-previous-years-papers/ee/2019/",
+  "subject": "Engineering Mathematics",
+  "topic": "Matrix Algebra",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "M=[v1 v2], M^-1 has rows u1^T, u2^T. Statement 1: u1^T v1=1 and u2^T v2=1. Statement 2: u1^T v2=0 and u2^T v1=0.",
+  "options": [
+   "Statement 1 true, statement 2 false",
+   "Statement 2 true, statement 1 false",
+   "Both statements true",
+   "Both statements false"
+  ],
+  "answer": 2,
+  "solution": "M^-1 M = I gives both statements.",
+  "question_hi": "M=[v1 v2], M^-1 की पंक्तियाँ u1^T, u2^T हैं। कथन 1: u1^T v1=1 और u2^T v2=1। कथन 2: u1^T v2=0 और u2^T v1=0।",
+  "options_hi": [
+   "कथन 1 सत्य, कथन 2 असत्य",
+   "कथन 2 सत्य, कथन 1 असत्य",
+   "दोनों कथन सत्य",
+   "दोनों कथन असत्य"
+  ],
+  "solution_hi": "M^-1 M = I से दोनों कथन मिलते हैं।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2019,
+  "source": "GATE EE 2019 Q37 (official paper; solved-source cross-check) https://www.qualifygate.com/gate-previous-years-papers/ee/2019/",
+  "subject": "Engineering Mathematics",
+  "topic": "Complex Variables",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Closed-loop integral of (z^3+z^2+8)/(z+2) dz over |z|=5 anticlockwise is",
+  "options": [
+   "+8j pi",
+   "-8j pi",
+   "-4j pi",
+   "+4j pi"
+  ],
+  "answer": 0,
+  "solution": "Residue at z=-2: -8+4+8=4; integral=2 pi j x4=8j pi.",
+  "question_hi": "|z|=5 पर वामावर्त (z^3+z^2+8)/(z+2) dz का बंद-पाश समाकल है",
+  "options_hi": [
+   "+8j pi",
+   "-8j pi",
+   "-4j pi",
+   "+4j pi"
+  ],
+  "solution_hi": "z=-2 पर अवशेष 4; समाकल=8j pi।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2019,
+  "source": "GATE EE 2019 Q38 (official paper; solved-source cross-check) https://www.qualifygate.com/gate-previous-years-papers/ee/2019/",
+  "subject": "Signals and Systems",
+  "topic": "Fourier Series",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "f(t)=A sin t for 0<=t<=pi, 0 for pi<t<2pi, period 2pi. Fourier coefficients a1 and b1 are",
+  "options": [
+   "a1=A/pi; b1=0",
+   "a1=A/2; b1=0",
+   "a1=0; b1=A/pi",
+   "a1=0; b1=A/2"
+  ],
+  "answer": 3,
+  "solution": "a1=(1/pi) integral A sin t cos t =0; b1=(1/pi) integral A sin^2 t =A/2.",
+  "question_hi": "f(t)=A sin t, 0<=t<=pi के लिए, pi<t<2pi पर 0, आवर्त 2pi। फूरिये गुणांक a1 और b1 हैं",
+  "options_hi": [
+   "a1=A/pi; b1=0",
+   "a1=A/2; b1=0",
+   "a1=0; b1=A/pi",
+   "a1=0; b1=A/2"
+  ],
+  "solution_hi": "a1=0; b1=(1/pi) A sin^2 t का समाकल =A/2।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2019,
+  "source": "GATE EE 2019 Q40 (official paper; solved-source cross-check) https://www.qualifygate.com/gate-previous-years-papers/ee/2019/",
+  "subject": "Control Systems",
+  "topic": "Compensator",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Phase lead compensator D(s)=3(s+1/(3T))/(s+1/T). Frequency where angle D(jw) is maximum is",
+  "options": [
+   "sqrt(3/T^2)",
+   "sqrt(1/(3T^2))",
+   "sqrt(3T)",
+   "sqrt(3T^3)"
+  ],
+  "answer": 1,
+  "solution": "wm=sqrt(zero x pole)=sqrt(1/(3T) x 1/T)=sqrt(1/(3T^2)).",
+  "question_hi": "कला अग्र क्षतिपूरक D(s)=3(s+1/(3T))/(s+1/T)। कोण D(jw) अधिकतम होने की आवृत्ति है",
+  "options_hi": [
+   "sqrt(3/T^2)",
+   "sqrt(1/(3T^2))",
+   "sqrt(3T)",
+   "sqrt(3T^3)"
+  ],
+  "solution_hi": "wm=sqrt(शून्य x ध्रुव)=sqrt(1/(3T^2))।"
+ }
+]

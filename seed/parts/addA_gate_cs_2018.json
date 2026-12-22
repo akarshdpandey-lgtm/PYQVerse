@@ -1,0 +1,418 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2018,
+  "source": "GATE CSE 2018 Q1 (ExamGOAL PYQ PDF ordering; official key IIT Guwahati via IAE) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2018/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Matrix chain multiplication",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Matrix chain F1 F2 F3 F4 F5 has dimensions 2x25, 25x3, 3x16, 16x1, 1x1000. In the parenthesization minimizing scalar multiplications, the explicitly computed pairs (directly multiplied adjacent matrices) are",
+  "options": [
+   "F1F2 and F3F4 only",
+   "F2F3 only",
+   "F3F4 only",
+   "F2F3 and F4F5 only"
+  ],
+  "answer": 2,
+  "solution": "DP gives optimal tree ((F1(F2(F3F4)))F5), whose only directly multiplied original adjacent pair is F3F4.",
+  "question_hi": "F1..F5 की विमाएँ 2x25, 25x3, 3x16, 16x1, 1x1000 हैं। न्यूनतम लागत वाले parenthesization में explicitly computed pairs कौन-से हैं?",
+  "options_hi": [
+   "F1F2 and F3F4 only",
+   "F2F3 only",
+   "F3F4 only",
+   "F2F3 and F4F5 only"
+  ],
+  "solution_hi": "DP से इष्टतम वृक्ष में मूल आसन्न युग्म केवल F3F4 सीधे गुणा होता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2018,
+  "source": "GATE CSE 2018 Q24 (ExamGOAL PYQ PDF ordering; official key IIT Guwahati via IAE) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2018/en.pdf",
+  "subject": "DBMS",
+  "topic": "Relational algebra",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Relations r(A,B) and s(B,C): s.B is a primary key, r.B is a foreign key referencing s.B, no nulls. Q = r join (select B<5 from s). LOJ is natural left outer join. Which query is NOT equivalent to Q?",
+  "options": [
+   "select B<5 from (r join s)",
+   "select B<5 from (r LOJ s)",
+   "r LOJ (select B<5 from s)",
+   "(select B<5 from r) LOJ s"
+  ],
+  "answer": 2,
+  "solution": "Option C keeps every r tuple, padding those with B>=5 with nulls, unlike Q.",
+  "question_hi": "r(A,B), s(B,C) में s.B primary key और r.B foreign key है। Q = r join (B<5 वाला s)। कौन-सी query Q के समतुल्य नहीं है?",
+  "options_hi": [
+   "select B<5 from (r join s)",
+   "select B<5 from (r LOJ s)",
+   "r LOJ (select B<5 from s)",
+   "(select B<5 from r) LOJ s"
+  ],
+  "solution_hi": "विकल्प C हर r tuple रखता है और B>=5 वालों में null भरता है, Q से भिन्न।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2018,
+  "source": "GATE CSE 2018 Q38 (ExamGOAL PYQ PDF ordering; official key IIT Guwahati via IAE) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2018/en.pdf",
+  "subject": "Discrete Mathematics",
+  "topic": "First-order logic",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Sentence phi = exists s exists t exists u, for all v w x y, psi(s,t,u,v,w,x,y), where psi is quantifier-free with only predicate symbols and possibly equality, no function symbols. Phi has a model with 7 elements. Which is necessarily true?",
+  "options": [
+   "There is a model of phi with universe size at most 3",
+   "There is no model of phi with universe size at most 3",
+   "There is no model of phi with universe size greater than 7",
+   "Every model of phi has universe size exactly 7"
+  ],
+  "answer": 0,
+  "solution": "Restrict the model to the three witnesses s, t, u; with no function symbols this substructure still satisfies phi.",
+  "question_hi": "phi में तीन existential witnesses हैं और कोई function symbol नहीं। phi का 7 तत्वों वाला model है। आवश्यक रूप से क्या सत्य है?",
+  "options_hi": [
+   "There is a model of phi with universe size at most 3",
+   "There is no model of phi with universe size at most 3",
+   "There is no model of phi with universe size greater than 7",
+   "Every model of phi has universe size exactly 7"
+  ],
+  "solution_hi": "Model को तीन witnesses तक सीमित करने से भी phi संतुष्ट रहता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2018,
+  "source": "GATE CSE 2018 Q43 (ExamGOAL PYQ PDF ordering; official key IIT Guwahati via IAE) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2018/en.pdf",
+  "subject": "Operating Systems",
+  "topic": "Deadlock avoidance",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Resources E, F, G; Allocation rows P0(1,0,1) P1(1,1,2) P2(1,0,3) P3(2,0,0); Max rows P0(4,3,1) P1(2,1,4) P2(1,3,3) P3(5,4,1). Available: 3 of E, 3 of F, 0 of G. From deadlock avoidance, which is true?",
+  "options": [
+   "The system is in a safe state",
+   "Not safe, but would be if one more E were available",
+   "Not safe, but would be if one more F were available",
+   "Not safe, but would be if one more G were available"
+  ],
+  "answer": 0,
+  "solution": "Banker's algorithm finds a safe sequence (P0, then P2, then others), so the state is safe.",
+  "question_hi": "Allocation और Max matrices दिए गए हैं; उपलब्ध E=3, F=3, G=0। Deadlock avoidance की दृष्टि से क्या सत्य है?",
+  "options_hi": [
+   "The system is in a safe state",
+   "Not safe, but would be if one more E were available",
+   "Not safe, but would be if one more F were available",
+   "Not safe, but would be if one more G were available"
+  ],
+  "solution_hi": "Banker's algorithm से safe sequence मिलता है, इसलिए state safe है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2018,
+  "source": "GATE CSE 2018 Q45 (ExamGOAL PYQ PDF ordering; official key IIT Guwahati via IAE) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2018/en.pdf",
+  "subject": "Operating Systems",
+  "topic": "Synchronization",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Producer-consumer with buffer size N. Semaphores empty=0 (slots ready for consumer), full=N (slots ready for producer), mutex=1. Producer: wait(P); wait(mutex); add; signal(mutex); signal(Q). Consumer: wait(R); wait(mutex); consume; signal(mutex); signal(S). Correct assignment?",
+  "options": [
+   "P:full, Q:full, R:empty, S:empty",
+   "P:empty, Q:empty, R:full, S:full",
+   "P:full, Q:empty, R:empty, S:full",
+   "P:empty, Q:full, R:full, S:empty"
+  ],
+  "answer": 2,
+  "solution": "Producer waits for a writable slot (full) and signals a readable slot (empty); consumer does the reverse.",
+  "question_hi": "Producer-consumer में empty=0, full=N है। P, Q, R, S का सही assignment कौन-सा है?",
+  "options_hi": [
+   "P:full, Q:full, R:empty, S:empty",
+   "P:empty, Q:empty, R:full, S:full",
+   "P:full, Q:empty, R:empty, S:full",
+   "P:empty, Q:full, R:full, S:empty"
+  ],
+  "solution_hi": "Producer लिखने योग्य slot (full) की प्रतीक्षा कर readable slot (empty) signal करता है; consumer उल्टा करता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2018,
+  "source": "GATE CSE 2018 Q46 (ExamGOAL PYQ PDF ordering; official key IIT Guwahati via IAE) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2018/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "C programming",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "struct Ournode{ char x,y,z; }; struct Ournode p={'1','0','a'+2}; struct Ournode *q=&p; printf(\"%c, %c\", *((char*)q+1), *((char*)q+2)); Output?",
+  "options": [
+   "0, c",
+   "0, a+2",
+   "'0', 'a+2'",
+   "'0', 'c'"
+  ],
+  "answer": 0,
+  "solution": "Bytes of p are '1','0','c' since 'a'+2='c'; offsets 1 and 2 print 0, c.",
+  "question_hi": "struct Ournode p={'1','0','a'+2} के byte offsets 1 और 2 print करने पर क्या आएगा?",
+  "options_hi": [
+   "0, c",
+   "0, a+2",
+   "'0', 'a+2'",
+   "'0', 'c'"
+  ],
+  "solution_hi": "p के bytes '1','0','c' हैं, इसलिए output 0, c है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2018,
+  "source": "GATE CSE 2018 Q48 (ExamGOAL PYQ PDF ordering; official key IIT Guwahati via IAE) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2018/en.pdf",
+  "subject": "Data Structures and Algorithms",
+  "topic": "C programming",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "fun1(char *s1, char *s2) swaps its local copies; fun2(char **s1, char **s2) swaps *s1 and *s2. str1=\"Hi\", str2=\"Bye\"; fun1(str1,str2); print str1 str2; fun2(&str1,&str2); print str1 str2. Output?",
+  "options": [
+   "Hi Bye Bye Hi",
+   "Hi Bye Hi Bye",
+   "Bye Hi Hi Bye",
+   "Bye Hi Bye Hi"
+  ],
+  "answer": 0,
+  "solution": "fun1 cannot change the caller's pointers; fun2 swaps them, giving Hi Bye then Bye Hi.",
+  "question_hi": "fun1 स्थानीय प्रतियाँ बदलता है, fun2 *s1 और *s2 बदलता है। str1=\"Hi\", str2=\"Bye\" पर output क्या होगा?",
+  "options_hi": [
+   "Hi Bye Bye Hi",
+   "Hi Bye Hi Bye",
+   "Bye Hi Hi Bye",
+   "Bye Hi Bye Hi"
+  ],
+  "solution_hi": "fun1 caller के pointers नहीं बदल सकता; fun2 उन्हें बदल देता है: Hi Bye फिर Bye Hi।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2018,
+  "source": "GATE CSE 2018 Q56 (ExamGOAL PYQ PDF ordering; official key IIT Guwahati via IAE) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2018/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Grammar",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "\"From where are they bringing their books? ________ bringing _______ books from _____.\" Best fillers?",
+  "options": [
+   "Their, they're, there",
+   "They're, their, there",
+   "There, their, they're",
+   "They're, there, there"
+  ],
+  "answer": 1,
+  "solution": "They're = they are; their = possessive; there = place.",
+  "question_hi": "\"________ bringing _______ books from _____.\" सही शब्द कौन-से हैं?",
+  "options_hi": [
+   "Their, they're, there",
+   "They're, their, there",
+   "There, their, they're",
+   "They're, there, there"
+  ],
+  "solution_hi": "They're = they are, their = संबंधवाचक, there = स्थान।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2018,
+  "source": "GATE CSE 2018 Q57 (ExamGOAL PYQ PDF ordering; official key IIT Guwahati via IAE) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2018/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Vocabulary",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "\"A _________ investigation can sometimes yield new facts, but typically organized ones are more successful.\" Best word?",
+  "options": [
+   "meandering",
+   "timely",
+   "consistent",
+   "systematic"
+  ],
+  "answer": 0,
+  "solution": "Meandering (wandering, unorganized) contrasts with organized investigations.",
+  "question_hi": "\"A _________ investigation can sometimes yield new facts, but typically organized ones are more successful.\" सही शब्द कौन-सा है?",
+  "options_hi": [
+   "meandering",
+   "timely",
+   "consistent",
+   "systematic"
+  ],
+  "solution_hi": "Meandering अर्थात भटकती हुई, organized के विपरीत है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2018,
+  "source": "GATE CSE 2018 Q58 (ExamGOAL PYQ PDF ordering; official key IIT Guwahati via IAE) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2018/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Geometry",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The area of a square is d. What is the area of the circle which has the diagonal of the square as its diameter?",
+  "options": [
+   "pi d",
+   "(pi d^2)/2",
+   "(pi d)/4",
+   "(pi d)/2"
+  ],
+  "answer": 3,
+  "solution": "Diagonal squared = 2d, so radius squared = d/2 and circle area = pi d/2.",
+  "question_hi": "वर्ग का क्षेत्रफल d है। वर्ग के विकर्ण को व्यास मानने वाले वृत्त का क्षेत्रफल क्या है?",
+  "options_hi": [
+   "pi d",
+   "(pi d^2)/2",
+   "(pi d)/4",
+   "(pi d)/2"
+  ],
+  "solution_hi": "विकर्ण का वर्ग 2d है, त्रिज्या का वर्ग d/2, क्षेत्रफल pi d/2।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2018,
+  "source": "GATE CSE 2018 Q59 (ExamGOAL PYQ PDF ordering; official key IIT Guwahati via IAE) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2018/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Sequences",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the missing number: 2, 12, 60, 240, 720, 1440, ______, 0?",
+  "options": [
+   "2880",
+   "1440",
+   "720",
+   "0"
+  ],
+  "answer": 1,
+  "solution": "Multipliers are 6,5,4,3,2, then 1, then 0; missing term is 1440x1=1440.",
+  "question_hi": "श्रेणी 2, 12, 60, 240, 720, 1440, ______, 0 में लुप्त संख्या क्या है?",
+  "options_hi": [
+   "2880",
+   "1440",
+   "720",
+   "0"
+  ],
+  "solution_hi": "गुणक 6,5,4,3,2, फिर 1, फिर 0 हैं; लुप्त पद 1440 है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2018,
+  "source": "GATE CSE 2018 Q60 (ExamGOAL PYQ PDF ordering; official key IIT Guwahati via IAE) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2018/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Number theory",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Smallest natural number which when divided by 20, 42 or 76 leaves remainder 7 each time?",
+  "options": [
+   "3047",
+   "6047",
+   "7987",
+   "63847"
+  ],
+  "answer": 2,
+  "solution": "N-7 = lcm(20,42,76)=7980, so N=7987.",
+  "question_hi": "20, 42 या 76 से भाग देने पर हर बार शेष 7 देने वाली सबसे छोटी प्राकृतिक संख्या कौन-सी है?",
+  "options_hi": [
+   "3047",
+   "6047",
+   "7987",
+   "63847"
+  ],
+  "solution_hi": "N-7 = lcm(20,42,76)=7980, इसलिए N=7987।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2018,
+  "source": "GATE CSE 2018 Q61 (ExamGOAL PYQ PDF ordering; official key IIT Guwahati via IAE) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2018/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Percentages",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A philanthropist gifts Rs 750 to each eligible male senior citizen and Rs 1000 to each eligible female; 300 are eligible. Only 8/9 of men and 2/3 of women claimed. Total given away?",
+  "options": [
+   "Rs 1,50,000",
+   "Rs 2,00,000",
+   "Rs 1,75,000",
+   "Rs 1,51,000"
+  ],
+  "answer": 1,
+  "solution": "Per eligible person payout is (8/9)x750 = (2/3)x1000 = 2000/3 rupees; times 300 = Rs 2,00,000.",
+  "question_hi": "300 वरिष्ठ नागरिकों में पुरुषों को Rs 750 और महिलाओं को Rs 1000; 8/9 पुरुषों और 2/3 महिलाओं ने लिया। कुल कितना दिया गया?",
+  "options_hi": [
+   "Rs 1,50,000",
+   "Rs 2,00,000",
+   "Rs 1,75,000",
+   "Rs 1,51,000"
+  ],
+  "solution_hi": "प्रति पात्र व्यक्ति भुगतान 2000/3 रुपये है; 300 से गुणा करने पर Rs 2,00,000।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2018,
+  "source": "GATE CSE 2018 Q62 (ExamGOAL PYQ PDF ordering; official key IIT Guwahati via IAE) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2018/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Exponents",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If pqr != 0 and p^(-x)=1/q, q^(-y)=1/r, r^(-z)=1/p, what is xyz?",
+  "options": [
+   "-1",
+   "1/(pqr)",
+   "1",
+   "pqr"
+  ],
+  "answer": 2,
+  "solution": "p^x=q, q^y=r, r^z=p gives p^(xyz)=p, so xyz=1.",
+  "question_hi": "यदि p^(-x)=1/q, q^(-y)=1/r, r^(-z)=1/p है, तो xyz क्या है?",
+  "options_hi": [
+   "-1",
+   "1/(pqr)",
+   "1",
+   "pqr"
+  ],
+  "solution_hi": "p^x=q, q^y=r, r^z=p से p^(xyz)=p, इसलिए xyz=1।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2018,
+  "source": "GATE CSE 2018 Q63 (ExamGOAL PYQ PDF ordering; official key IIT Guwahati via IAE) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2018/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Percentages",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a party, 60% of invited guests are male and 40% female. 80% of invited guests attended and all invited females attended. Ratio of males to females among attendees?",
+  "options": [
+   "2:3",
+   "1:1",
+   "3:2",
+   "2:1"
+  ],
+  "answer": 1,
+  "solution": "Out of 100 invited, 80 attended including all 40 females, so 40 males attended: ratio 1:1.",
+  "question_hi": "आमंत्रितों में 60% पुरुष, 40% महिलाएँ हैं। 80% आए और सभी महिलाएँ आईं। उपस्थितों में पुरुष:महिला अनुपात क्या है?",
+  "options_hi": [
+   "2:3",
+   "1:1",
+   "3:2",
+   "2:1"
+  ],
+  "solution_hi": "100 में से 80 आए, जिनमें 40 महिलाएँ, इसलिए 40 पुरुष: अनुपात 1:1।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2018,
+  "source": "GATE CSE 2018 Q65 (ExamGOAL PYQ PDF ordering; official key IIT Guwahati via IAE) https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2018/en.pdf",
+  "subject": "General Aptitude",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A six-sided unbiased die with four green and two red faces is rolled seven times. Most likely outcome?",
+  "options": [
+   "Three green and four red",
+   "Four green and three red",
+   "Five green and two red",
+   "Six green and one red"
+  ],
+  "answer": 2,
+  "solution": "Green probability 2/3; binomial mode for 7 trials is 5 green.",
+  "question_hi": "चार हरे और दो लाल फलकों वाला पासा सात बार फेंका गया। सबसे संभावित परिणाम क्या है?",
+  "options_hi": [
+   "Three green and four red",
+   "Four green and three red",
+   "Five green and two red",
+   "Six green and one red"
+  ],
+  "solution_hi": "हरे की प्रायिकता 2/3 है; 7 trials में binomial mode 5 हरे हैं।"
+ }
+]

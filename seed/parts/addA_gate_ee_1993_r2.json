@@ -1,0 +1,132 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 1993,
+  "source": "GATE EE 1993 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Control Systems",
+  "topic": "State Space",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The transfer function for the state variable representation x_dot = Ax + Bu, y = Cx + Du is given by",
+  "options": [
+   "C(sI-A)^-1 B + D",
+   "B(sI-A)^-1 C + D",
+   "D(sI-A)^-1 B + C",
+   "C(sI-A)^-1 D + B"
+  ],
+  "answer": 0,
+  "solution": "Taking Laplace transforms, X(s) = (sI-A)^-1 B U(s), so Y/U = C(sI-A)^-1 B + D.",
+  "question_hi": "अवस्था चर निरूपण x_dot = Ax + Bu, y = Cx + Du के लिए स्थानांतरण फलन है",
+  "options_hi": [
+   "C(sI-A)^-1 B + D",
+   "B(sI-A)^-1 C + D",
+   "D(sI-A)^-1 B + C",
+   "C(sI-A)^-1 D + B"
+  ],
+  "solution_hi": "लाप्लास रूपांतरण लेने पर X(s) = (sI-A)^-1 B U(s), अतः Y/U = C(sI-A)^-1 B + D है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1993,
+  "source": "GATE EE 1993 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Digital Circuits",
+  "topic": "ADC",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 10-bit A/D converter is used to digitize an analog signal in the 0 to 5 V range. The maximum peak-to-peak ripple voltage that can be allowed in the DC supply voltage is",
+  "options": [
+   "nearly 100 mV",
+   "nearly 50 mV",
+   "nearly 25 mV",
+   "nearly 5.0 mV"
+  ],
+  "answer": 3,
+  "solution": "One LSB is 5/2^10 = 4.88 mV, so supply ripple must stay below about 5 mV peak-to-peak.",
+  "question_hi": "0 से 5 V परिसर के एनालॉग संकेत को डिजिटाइज़ करने के लिए 10-बिट A/D परिवर्तक उपयोग होता है। DC आपूर्ति वोल्टेज में अनुमत अधिकतम शिखर-से-शिखर ऊर्मिका वोल्टेज है",
+  "options_hi": [
+   "लगभग 100 mV",
+   "लगभग 50 mV",
+   "लगभग 25 mV",
+   "लगभग 5.0 mV"
+  ],
+  "solution_hi": "एक LSB 5/2^10 = 4.88 mV है, अतः आपूर्ति ऊर्मिका लगभग 5 mV शिखर-से-शिखर से नीचे रहनी चाहिए।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1993,
+  "source": "GATE EE 1993 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Digital Circuits",
+  "topic": "8085 Interrupts",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Three devices A, B and C have to be connected to an 8085 microprocessor. Device A has the highest priority and device C the lowest. The correct assignment of interrupt inputs is",
+  "options": [
+   "A uses TRAP, B uses RST 5.5 and C uses RST 6.5",
+   "A uses RST 7.5, B uses RST 6.5 and C uses RST 5.5",
+   "A uses RST 5.5, B uses RST 6.5 and C uses RST 7.5",
+   "A uses RST 5.5, B uses RST 6.5 and C uses TRAP"
+  ],
+  "answer": 1,
+  "solution": "8085 interrupt priority is TRAP > RST 7.5 > RST 6.5 > RST 5.5, so among the RST inputs A, B, C take 7.5, 6.5, 5.5 respectively.",
+  "question_hi": "तीन युक्तियाँ A, B और C 8085 माइक्रोप्रोसेसर से जोड़नी हैं। A की प्राथमिकता सबसे अधिक और C की सबसे कम है। इंटरप्ट निवेशों का सही आवंटन है",
+  "options_hi": [
+   "A TRAP, B RST 5.5 और C RST 6.5 उपयोग करता है",
+   "A RST 7.5, B RST 6.5 और C RST 5.5 उपयोग करता है",
+   "A RST 5.5, B RST 6.5 और C RST 7.5 उपयोग करता है",
+   "A RST 5.5, B RST 6.5 और C TRAP उपयोग करता है"
+  ],
+  "solution_hi": "8085 इंटरप्ट प्राथमिकता TRAP > RST 7.5 > RST 6.5 > RST 5.5 है, अतः RST निवेशों में A, B, C क्रमशः 7.5, 6.5, 5.5 लेते हैं।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1993,
+  "source": "GATE EE 1993 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Measurements",
+  "topic": "CRO",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A CRO screen has ten divisions on the horizontal scale. If a voltage signal 5 sin(314t + 45 degrees) is examined with a time base setting of 5 ms/div, the number of cycles of signal displayed on the screen will be",
+  "options": [
+   "0.5 cycles",
+   "2.5 cycles",
+   "5 cycles",
+   "10 cycles"
+  ],
+  "answer": 1,
+  "solution": "Signal period is 2pi/314 = 20 ms; screen width is 10 x 5 = 50 ms, so 50/20 = 2.5 cycles are displayed.",
+  "question_hi": "CRO स्क्रीन के क्षैतिज पैमाने पर दस विभाजन हैं। यदि वोल्टेज संकेत 5 sin(314t + 45 डिग्री) को 5 ms/div समय आधार पर देखा जाए, तो स्क्रीन पर प्रदर्शित संकेत चक्रों की संख्या होगी",
+  "options_hi": [
+   "0.5 चक्र",
+   "2.5 चक्र",
+   "5 चक्र",
+   "10 चक्र"
+  ],
+  "solution_hi": "संकेत आवर्तकाल 2pi/314 = 20 ms है; स्क्रीन चौड़ाई 10 x 5 = 50 ms है, अतः 50/20 = 2.5 चक्र प्रदर्शित होते हैं।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1993,
+  "source": "GATE EE 1993 paper+key https://esenotes.com/gate-previous-year-question-papers/electrical-engineering/",
+  "subject": "Measurements",
+  "topic": "Strain Gauge",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A metal strain gauge has a gauge factor of two. Its nominal resistance is 120 ohms. If it undergoes a strain of 10^-5, the change of resistance in response to the strain is",
+  "options": [
+   "240 ohms",
+   "2 x 10^-5 ohms",
+   "2.4 x 10^-3 ohms",
+   "1.2 x 10^-3 ohms"
+  ],
+  "answer": 2,
+  "solution": "Delta R/R = gauge factor x strain = 2 x 10^-5, so Delta R = 120 x 2 x 10^-5 = 2.4 x 10^-3 ohms.",
+  "question_hi": "धातु विकृति गेज का गेज गुणांक दो है। इसका नाममात्र प्रतिरोध 120 ओम है। यदि इसमें 10^-5 विकृति हो, तो विकृति के कारण प्रतिरोध में परिवर्तन है",
+  "options_hi": [
+   "240 ओम",
+   "2 x 10^-5 ओम",
+   "2.4 x 10^-3 ओम",
+   "1.2 x 10^-3 ओम"
+  ],
+  "solution_hi": "Delta R/R = गेज गुणांक x विकृति = 2 x 10^-5, अतः Delta R = 120 x 2 x 10^-5 = 2.4 x 10^-3 ओम है।"
+ }
+]

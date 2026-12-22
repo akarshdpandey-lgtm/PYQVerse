@@ -1,0 +1,314 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2001,
+  "source": "GATE CS 2001 Q2.3; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2001/#q-gate-cse-discrete-mathematics-set-theory-50 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2001/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Discrete Mathematics",
+  "topic": "Set Theory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let $f:A\\rightarrow B$ be a function, and let E and F be subsets of A. Consider the following statements about images. \n $S1: f (E \\cup F) = f (E) \\cup f (F)$ \n $S2: f (E \\cap F) = f (E) \\cap f (F)$ \n Which of the following is true about S1 and S2?",
+  "options": [
+   "Only S1 is correct",
+   "Only S2 is correct",
+   "Both S1 and S2 are correct",
+   "None of S1 and S2 is correct"
+  ],
+  "answer": 0,
+  "solution": "Images preserve union: f(E ∪ F) = f(E) ∪ f(F). For intersection only f(E ∩ F) ⊆ f(E) ∩ f(F) holds in general, since different elements of E and F may map to the same value. So only S1 is correct.",
+  "question_hi": "मान लीजिए $f:A\\rightarrow B$ एक फलन है और E तथा F, A के उपसमुच्चय हैं। प्रतिबिंबों के बारे में कथनों पर विचार करें: $S1: f(E \\cup F) = f(E) \\cup f(F)$, $S2: f(E \\cap F) = f(E) \\cap f(F)$। S1 और S2 के बारे में कौन-सा सत्य है?",
+  "options_hi": [
+   "केवल S1 सही है",
+   "केवल S2 सही है",
+   "S1 और S2 दोनों सही हैं",
+   "S1 और S2 में से कोई सही नहीं है"
+  ],
+  "solution_hi": "प्रतिबिंब संघ को बनाए रखता है, परंतु सर्वनिष्ठ के लिए केवल समावेश सत्य है; अतः केवल S1 सही है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2001,
+  "source": "GATE CS 2001 Q1.2; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2001/#q-gate-cse-discrete-mathematics-relation-26 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2001/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Discrete Mathematics",
+  "topic": "Relation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following relations:\nR1(a,b) iff (a+b) is even over the set of integers\nR2(a,b) iff (a+b) is odd over the set of integers\nR3(a,b) iff a.b > 0 over the set of non-zero rational numbers\nR4(a,b) iff |a - b| <= 2 over the set of natural numbers\n Which of the following statements is correct?",
+  "options": [
+   "R1 and R2 are equivalence relations, R3 and R4 are not",
+   "R1 and R3 are equivalence relations, R2 and R4 are not",
+   "R1 and R4 are equivalence relations, R2 and R3 are not",
+   "R1, R2, R3 and R4 are all equivalence relations"
+  ],
+  "answer": 1,
+  "solution": "R1 (same parity) and R3 (same sign) are equivalence relations. R2 is not reflexive (a+a is even), and R4 is not transitive. Hence R1 and R3 are equivalence relations, R2 and R4 are not.",
+  "question_hi": "निम्न संबंधों पर विचार करें: R1(a,b) यदि (a+b) सम है (पूर्णांकों पर); R2(a,b) यदि (a+b) विषम है (पूर्णांकों पर); R3(a,b) यदि a.b > 0 (शून्येतर परिमेय संख्याओं पर); R4(a,b) यदि |a - b| <= 2 (प्राकृतिक संख्याओं पर)। निम्न में से कौन-सा कथन सही है?",
+  "options_hi": [
+   "R1 और R2 तुल्यता संबंध हैं, R3 और R4 नहीं",
+   "R1 और R3 तुल्यता संबंध हैं, R2 और R4 नहीं",
+   "R1 और R4 तुल्यता संबंध हैं, R2 और R3 नहीं",
+   "R1, R2, R3 और R4 सभी तुल्यता संबंध हैं"
+  ],
+  "solution_hi": "R1 (समान समता) और R3 (समान चिह्न) तुल्यता संबंध हैं; R2 स्वतुल्य नहीं है और R4 संक्रामक नहीं है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2001,
+  "source": "GATE CS 2001 Q2.4; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2001/#q-gate-cse-discrete-mathematics-probability-theory-92 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2001/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Engineering Mathematics",
+  "topic": "Probability Theory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Seven (distinct) car accidents occurred in a week. What is the probability that they all occurred on the same day?",
+  "options": [
+   "$\\frac{1}{7^{7}}$",
+   "$\\frac{1}{7^{6}}$",
+   "$\\frac{1}{2^{7}}$",
+   "$\\frac{7}{2^{7}}$"
+  ],
+  "answer": 1,
+  "solution": "Each accident independently falls on one of 7 days: 7^7 outcomes, of which 7 have all on the same day. Probability = 7/7^7 = 1/7^6.",
+  "question_hi": "एक सप्ताह में सात (भिन्न) कार दुर्घटनाएँ हुईं। प्रायिकता क्या है कि वे सभी एक ही दिन हुईं?",
+  "options_hi": [
+   "$\\frac{1}{7^{7}}$",
+   "$\\frac{1}{7^{6}}$",
+   "$\\frac{1}{2^{7}}$",
+   "$\\frac{7}{2^{7}}$"
+  ],
+  "solution_hi": "कुल परिणाम 7^7 हैं, जिनमें 7 में सभी दुर्घटनाएँ एक ही दिन होती हैं; प्रायिकता = 7/7^7 = 1/7^6।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2001,
+  "source": "GATE CS 2001 Q1.7; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2001/#q-gate-cse-computer-organization-cache-memory-82 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2001/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Computer Organization",
+  "topic": "Cache Memory",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "More than one word are put in one cache block to",
+  "options": [
+   "Exploit the temporal locality of reference in a program",
+   "Exploit the spatial locality of reference in a program",
+   "Reduce the miss penalty",
+   "None of the above"
+  ],
+  "answer": 1,
+  "solution": "Putting several words in one cache block brings neighbouring words together on a miss, exploiting spatial locality of reference.",
+  "question_hi": "एक कैश ब्लॉक में एक से अधिक शब्द रखे जाते हैं ताकि",
+  "options_hi": [
+   "प्रोग्राम में संदर्भ की कालिक स्थानीयता (temporal locality) का लाभ मिले",
+   "प्रोग्राम में संदर्भ की स्थानिक स्थानीयता (spatial locality) का लाभ मिले",
+   "मिस पेनल्टी घटे",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "ब्लॉक में पड़ोसी शब्द एक साथ आने से स्थानिक स्थानीयता का लाभ मिलता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2001,
+  "source": "GATE CS 2001 Q1.12; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2001/#q-gate-cse-computer-organization-interrupt-23 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2001/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Computer Organization",
+  "topic": "Interrupt",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A processor needs software interrupt to",
+  "options": [
+   "Test the interrupt system of the processor.",
+   "Implement co-routines.",
+   "Obtain system services which need execution of privileged instructions.",
+   "Return from subroutine"
+  ],
+  "answer": 2,
+  "solution": "A software interrupt (trap) is the mechanism by which a user program requests operating-system services that require privileged instructions.",
+  "question_hi": "प्रोसेसर को सॉफ़्टवेयर इंटरप्ट की आवश्यकता होती है",
+  "options_hi": [
+   "प्रोसेसर की इंटरप्ट प्रणाली का परीक्षण करने के लिए",
+   "सह-रूटीन (co-routines) लागू करने के लिए",
+   "वे सिस्टम सेवाएँ प्राप्त करने के लिए जिनमें विशेषाधिकार प्राप्त निर्देशों का निष्पादन चाहिए",
+   "सबरूटीन से लौटने के लिए"
+  ],
+  "solution_hi": "सॉफ़्टवेयर इंटरप्ट (ट्रैप) द्वारा उपयोगकर्ता प्रोग्राम ऑपरेटिंग सिस्टम की विशेषाधिकार वाली सेवाएँ माँगता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2001,
+  "source": "GATE CS 2001 Q50; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2001/#q-gate-cse-c-programming-function-107 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2001/en.pdf",
+  "subject": "Programming",
+  "topic": "Function",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following program Program P2 \n var n: int: \n procedure W(var x: int) \n begin \n x=x+1; \n print x; \n end \n procedure D \n begin \n var n: int; \n n=3; \n W(n); \n end \nbegin //beginP2 \n n=10; \n D; \nend If the language has dynamic scoping and parameters are passed by reference, what will be printed by the program ?",
+  "options": [
+   "10",
+   "11",
+   "3",
+   "None of the above"
+  ],
+  "answer": 3,
+  "solution": "W receives D's local n (=3) by reference; x=x+1 makes it 4 and prints 4, which is none of 10, 11 or 3.",
+  "question_hi": "निम्न प्रोग्राम पर विचार करें: var n: int; procedure W(var x: int) begin x=x+1; print x; end; procedure D begin var n: int; n=3; W(n); end; begin n=10; D; end। यदि भाषा में गतिशील स्कोपिंग (dynamic scoping) है और पैरामीटर संदर्भ द्वारा (by reference) दिए जाते हैं, तो प्रोग्राम क्या छापेगा?",
+  "options_hi": [
+   "10",
+   "11",
+   "3",
+   "None of the above"
+  ],
+  "solution_hi": "W को D का स्थानीय n (=3) संदर्भ द्वारा मिलता है; x=x+1 से वह 4 होकर छपता है, जो दिए विकल्पों में नहीं है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2001,
+  "source": "GATE CS 2001 Q1.6; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2001/#q-gate-cse-theory-of-computation-finite-automata-77 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2001/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Theory of Computation",
+  "topic": "Finite Automata",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Given an arbitrary non-deterministic finite automaton (NFA) with N states, the maximum number of states in an equivalent minimized DFA is at least.",
+  "options": [
+   "$N^{2}$",
+   "$2^{N}$",
+   "2N",
+   "N!"
+  ],
+  "answer": 1,
+  "solution": "Subset construction gives at most 2^N DFA states, and this bound is tight: some N-state NFAs need all 2^N states in any equivalent DFA.",
+  "question_hi": "N अवस्थाओं वाले किसी मनमाने अनिर्धारित परिमित ऑटोमेटन (NFA) के लिए, तुल्य न्यूनतम DFA में अवस्थाओं की अधिकतम संख्या कम से कम होती है",
+  "options_hi": [
+   "$N^{2}$",
+   "$2^{N}$",
+   "2N",
+   "N!"
+  ],
+  "solution_hi": "उपसमुच्चय निर्माण से अधिकतम 2^N अवस्थाएँ मिलती हैं और यह सीमा प्राप्त भी होती है; कुछ NFA को सभी 2^N अवस्थाएँ चाहिए।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2001,
+  "source": "GATE CS 2001 Q2.6; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2001/#q-gate-cse-theory-of-computation-regular-language-34 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2001/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Theory of Computation",
+  "topic": "Regular Language",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the following languages :\n L1 = {ww| w $\\in$ {a,b}*}\n L2 = {w $w^{R}|$ w $\\in$ {a,b} *, $w^{R}$ is the reverse of w} \n L3 = { $0^{2i}$ | i is an integer}\n L4 ={ $0^{{i}^{2}}$ | i is an integer} \n Which of the languages are regular ?",
+  "options": [
+   "Only L1 and L2",
+   "Only L2, L3 and L4",
+   "Only L3 and L4",
+   "Only L3"
+  ],
+  "answer": 3,
+  "solution": "L1 = {ww} and L2 = {ww^R} are not regular (need unbounded memory), and L4 = {0^(i^2)} is not regular by pumping. L3 = {0^(2i)} = even-length strings of 0s is regular. Only L3 is regular.",
+  "question_hi": "निम्न भाषाओं पर विचार करें: L1 = {ww | w ∈ {a,b}*}, L2 = {w w^R | w ∈ {a,b}*, w^R, w का उल्टा है}, L3 = {0^(2i) | i पूर्णांक है}, L4 = {0^(i^2) | i पूर्णांक है}। इनमें से कौन-सी भाषाएँ नियमित (regular) हैं?",
+  "options_hi": [
+   "केवल L1 और L2",
+   "केवल L2, L3 और L4",
+   "केवल L3 और L4",
+   "केवल L3"
+  ],
+  "solution_hi": "L1, L2 और L4 नियमित नहीं हैं; L3 सम लंबाई की 0-स्ट्रिंगों की भाषा है, जो नियमित है। अतः केवल L3।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2001,
+  "source": "GATE CS 2001 Q2.7; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2001/#q-gate-cse-theory-of-computation-turing-machine-15 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2001/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Theory of Computation",
+  "topic": "Turing Machine",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following problem x . \n Given a Turing machine M over the input alphabet $\\Sigma$ , any state q of M. And a word w $\\in \\Sigma *$ ) does the computation of M on w visit the state q ?\n Which of the following statements about x is correct ?",
+  "options": [
+   "x is decidable",
+   "x is undecidable but partially decidable",
+   "x is undecidable and not even partially decidable",
+   "x is not a decision problem"
+  ],
+  "answer": 1,
+  "solution": "Simulating M on w and accepting if q is visited shows partial decidability; deciding it in general would solve halting-type problems, so it is undecidable but partially decidable.",
+  "question_hi": "समस्या x पर विचार करें: इनपुट वर्णमाला Σ पर ट्यूरिंग मशीन M, M की कोई अवस्था q और शब्द w ∈ Σ* दिए गए हैं; क्या w पर M की गणना अवस्था q से गुजरती है? x के बारे में कौन-सा कथन सही है?",
+  "options_hi": [
+   "x निर्णेय है",
+   "x अनिर्णेय है परंतु आंशिक रूप से निर्णेय है",
+   "x अनिर्णेय है और आंशिक रूप से भी निर्णेय नहीं है",
+   "x निर्णय समस्या नहीं है"
+  ],
+  "solution_hi": "M का अनुकरण करके q पर पहुँचने पर स्वीकार करना आंशिक निर्णेयता देता है, परंतु सामान्यतः यह अनिर्णेय है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2001,
+  "source": "GATE CS 2001 Q1.20; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2001/#q-gate-cse-operating-system-process-27 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2001/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Operating Systems",
+  "topic": "Process",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Where does the swap space reside ?",
+  "options": [
+   "RAM",
+   "Disk",
+   "ROM",
+   "On-chip cache"
+  ],
+  "answer": 1,
+  "solution": "Swap space is an area of secondary storage, i.e. on disk, used to hold swapped-out pages/processes.",
+  "question_hi": "स्वैप स्पेस कहाँ रहता है?",
+  "options_hi": [
+   "RAM",
+   "डिस्क",
+   "ROM",
+   "ऑन-चिप कैश"
+  ],
+  "solution_hi": "स्वैप स्पेस द्वितीयक भंडारण अर्थात डिस्क पर होता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2001,
+  "source": "GATE CS 2001 Q2.22; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2001/#q-gate-cse-operating-system-process-synchronization-56 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2001/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "Operating Systems",
+  "topic": "Process Synchronization",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider Peterson's algorithm for mutual exclusion between two concurrent processes i and j . The program executed by process is shown below. repeat \n flag [i] = true; \n turn = j; \n while ( P ) do no-op; \n Enter critical section, perform actions, then exit critical \n section \n flag [ i ] = false; \n Perform other non-critical section actions. \n until false; For the program to guarantee mutual exclusion, the predicate P in the while loop should be",
+  "options": [
+   "flag [j]= true and turn =i",
+   "flag [j]=true and turn =j",
+   "flag [i]=true and turn=j",
+   "flag [i]=true and turn=i"
+  ],
+  "answer": 1,
+  "solution": "In Peterson's algorithm process i waits while the other process is interested and it is the other's turn: flag[j] = true and turn = j.",
+  "question_hi": "दो समवर्ती प्रोसेसों i और j के बीच पारस्परिक अपवर्जन (mutual exclusion) के लिए पीटरसन एल्गोरिथ्म पर विचार करें। प्रोसेस i का प्रोग्राम: repeat flag[i] = true; turn = j; while (P) do no-op; क्रांतिक खंड में प्रवेश, क्रियाएँ, फिर बाहर; flag[i] = false; अन्य अकांतिक क्रियाएँ; until false। पारस्परिक अपवर्जन की गारंटी के लिए while लूप में विधेय P होना चाहिए",
+  "options_hi": [
+   "flag [j]= true and turn =i",
+   "flag [j]=true and turn =j",
+   "flag [i]=true and turn=j",
+   "flag [i]=true and turn=i"
+  ],
+  "solution_hi": "प्रोसेस i तब प्रतीक्षा करता है जब दूसरा प्रोसेस इच्छुक हो और बारी भी दूसरे की हो: flag[j] = true और turn = j।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2001,
+  "source": "GATE CS 2001 Q1.25; QualifyGate https://www.qualifygate.com/gate-previous-years-papers/cs/2001/#q-gate-cse-database-management-system-relational-algebra-33 ; answer verified against ExamGoal paper PDF answer key https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-2001/en.pdf + GATEOverflow GO-PDFs answer key",
+  "subject": "DBMS",
+  "topic": "Relational Algebra",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Let r and s be two relations over the relation schemes R and S respectively, and let A be an attribute in R. Then the relational algebra expression $\\sigma _{A=a}(r\\Join s)$ is always equal to :",
+  "options": [
+   "$\\sigma _{A=a}(r)$",
+   "r",
+   "$\\sigma _{A=a}(r)\\Join s$",
+   "None of the above"
+  ],
+  "answer": 2,
+  "solution": "Selection σ_{A=a}(r ⋈ s) can be pushed to r since A is an attribute of R: it equals σ_{A=a}(r) ⋈ s.",
+  "question_hi": "मान लीजिए r और s क्रमशः संबंध योजनाओं R और S पर दो संबंध हैं, और A, R का एक गुण है। तब संबंध बीजगणित व्यंजक σ_{A=a}(r ⋈ s) सदैव बराबर है",
+  "options_hi": [
+   "$\\sigma _{A=a}(r)$",
+   "r",
+   "$\\sigma _{A=a}(r)\\Join s$",
+   "None of the above"
+  ],
+  "solution_hi": "A, R का गुण है, इसलिए चयन को r पर धकेला जा सकता है: σ_{A=a}(r) ⋈ s।"
+ }
+]
