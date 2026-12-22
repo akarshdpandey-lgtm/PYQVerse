@@ -71,6 +71,7 @@ FLASHCARDS_PATH = os.path.join(BASE_DIR, "seed", "flashcards.json")
 FLASHCARDS_EXTRA_PATH = os.path.join(BASE_DIR, "seed", "flashcards_extra.json")
 NOTES_PATH = os.path.join(BASE_DIR, "seed", "notes.json")
 DIAGRAMS_PATH = os.path.join(BASE_DIR, "seed", "diagrams.json")
+UPDATES_PATH = os.path.join(BASE_DIR, "seed", "updates.json")
 SECRET_KEY = os.environ.get("PYQVERSE_SECRET", "").strip()
 IS_PRODUCTION = (os.environ.get("PYQVERSE_ENV", "").lower() == "production"
                  or os.environ.get("RENDER", "").lower() == "true"
@@ -106,6 +107,17 @@ if APP_BASE_URL and not APP_BASE_URL.startswith(("https://", "http://localhost",
 UPI_ID = os.environ.get("UPI_ID", "").strip()
 UPI_NAME = os.environ.get("UPI_NAME", "PYQVerse").strip() or "PYQVerse"
 ADMIN_EMAIL = os.environ.get("ADMIN_EMAIL", "").strip().lower()
+# Super Admin (founder decision, 14 Dec 2026): exactly ONE account may
+# open the admin panel - the founder's own. This is deliberately NOT an
+# env var and NOT a database role: no config mistake and no user-row
+# edit can grant it to anyone else. ADMIN_EMAIL above remains only the
+# dormant UPI-payment approver; the panel below is stricter.
+SUPER_ADMIN_EMAIL = "akarshdpandey@gmail.com"
+# Step-up session length after the email OTP is verified. Short on
+# purpose: a stolen admin token dies in hours, not the 30 days a
+# normal login token lives.
+ADMIN_TOKEN_TTL_SECONDS = 2 * 3600
+_PROCESS_STARTED_AT = time.time()
 # Launch strategy: everything is FREE right now. The single paid plan
 # (Pro, backend only) stays dormant until PAYMENTS_ENABLED=1 is set.
 # While disabled, logged-in users get full unlimited limits (no paywall)
@@ -151,7 +163,24 @@ MESSAGES = {
                  "hi": "बहुत अधिक प्रयास — एक मिनट प्रतीक्षा करके फिर प्रयास करें"},
     "login_required": {"en": "login required", "hi": "लॉगिन आवश्यक है"},
     "admin_only": {"en": "admin only", "hi": "केवल व्यवस्थापक के लिए"},
+    "admin_otp_required": {
+        "en": "Super Admin verification required. Request the email "
+              "OTP and verify it to open the admin panel.",
+        "hi": "सुपर व्यवस्थापक सत्यापन आवश्यक है। व्यवस्थापक पैनल "
+              "खोलने के लिए ईमेल OTP माँगकर सत्यापित करें।"},
+    "admin_otp_sent": {
+        "en": "A Super Admin OTP has been sent to {email}. The code "
+              "is valid for {minutes} minutes.",
+        "hi": "{email} पर सुपर व्यवस्थापक OTP भेज दिया गया है। यह "
+              "कोड {minutes} मिनट तक मान्य है।"},
     "not_found": {"en": "not found", "hi": "नहीं मिला"},
+    "update_not_found": {"en": "Update not found.",
+                         "hi": "अपडेट नहीं मिला।"},
+    "update_invalid": {
+        "en": "Check the update details: exam, category, title, "
+              "official https source link and dates (YYYY-MM-DD).",
+        "hi": "अपडेट का विवरण जाँचें: परीक्षा, श्रेणी, शीर्षक, "
+              "आधिकारिक https स्रोत लिंक और तिथियाँ (YYYY-MM-DD)।"},
     "email_service_unavailable": {
         "en": "The email service is being set up, so we cannot send an OTP "
               "right now. Please try again in a little while.",
@@ -519,7 +548,13 @@ EXAM_CATEGORIES = [
         ("GATE-ME", "GATE ME (Mechanical)"),
         ("GATE-EE", "GATE EE (Electrical)"),
         ("GATE-CE", "GATE CE (Civil)"),
+        ("GATE-IN", "GATE IN (Instrumentation)"),
+        ("GATE-CH", "GATE CH (Chemical)"),
         ("GATE-DA", "GATE DA (Data Science & AI)"),
+        ("ESE-EC", "ESE Electronics & Telecommunication"),
+        ("ESE-EE", "ESE Electrical"),
+        ("ESE-ME", "ESE Mechanical"),
+        ("ESE-CE", "ESE Civil"),
         ("JEE-MAIN", "JEE Main"),
         ("JEE-ADVANCED", "JEE Advanced"),
     ]),
@@ -528,6 +563,11 @@ EXAM_CATEGORIES = [
     ]),
     ("Govt Jobs · Central", [
         ("UPSC-CSE", "UPSC Civil Services"),
+        ("UPSC-CAPF", "UPSC CAPF Assistant Commandant"),
+        ("UPSC-EPFO", "UPSC EPFO"),
+        ("UPSC-CMS", "UPSC CMS (Medical)"),
+        ("UPSC-CISF", "UPSC CISF LDCE"),
+        ("UPSC-GEOSC", "UPSC Geo-Scientist"),
     ]),
     ("Govt Jobs · SSC", [
         ("SSC-CGL", "SSC CGL"),
@@ -560,6 +600,9 @@ EXAM_CATEGORIES = [
     ]),
     ("State PSC", [
         ("MPPSC", "MPPSC (Madhya Pradesh)"),
+        ("MPPSC-FOREST", "MPPSC Forest Service"),
+        ("MPPSC-AP", "MPPSC Assistant Professor"),
+        ("MPPSC-AE", "MPPSC State Engineering Service"),
         ("UPPSC", "UPPSC (Uttar Pradesh)"),
         ("BPSC", "BPSC (Bihar)"),
         ("RAS", "RAS (Rajasthan PSC)"),
@@ -608,6 +651,57 @@ EXAM_CATEGORIES = [
     ]),
 ]
 EXAM_NAMES = {code: name for _cat, exams in EXAM_CATEGORIES for code, name in exams}
+
+# --------------------------------------------------------------------------
+# Stream-wise Updates (founder decision, 14 Dec 2026): jobs, exam dates,
+# admit cards, results and notifications per exam/stream. An update is
+# tagged either with one catalogue exam code (GATE-EC) or with a family
+# code (GATE) that applies to every exam in that family - a GATE-EC
+# student sees GATE-EC updates AND all-GATE updates (exam dates, PSU
+# jobs), never another stream's noise. Seed rows live in
+# seed/updates.json (verified official notices only); the founder adds
+# more from the Super Admin panel. Expired updates (last/event date
+# passed) are never shown as active.
+# --------------------------------------------------------------------------
+UPDATE_CATEGORIES = ("job", "exam_date", "admit_card", "result",
+                     "notification")
+UPDATE_FAMILIES = {
+    "GATE": "GATE (all branches)",
+    "ESE": "ESE / IES (all branches)",
+    "JEE": "JEE (Main + Advanced)",
+    "SSC": "SSC (all exams)",
+    "RRB": "Railway RRB (all exams)",
+    "BANKING-ALL": "Banking (all exams)",
+}
+# catalogue code -> family code it also receives updates from
+_EXAM_FAMILY = {}
+for _code in EXAM_NAMES:
+    if _code.startswith("GATE-"):
+        _EXAM_FAMILY[_code] = "GATE"
+    elif _code.startswith("ESE-"):
+        _EXAM_FAMILY[_code] = "ESE"
+    elif _code.startswith("JEE-"):
+        _EXAM_FAMILY[_code] = "JEE"
+    elif _code.startswith("SSC-"):
+        _EXAM_FAMILY[_code] = "SSC"
+    elif _code.startswith("RRB-"):
+        _EXAM_FAMILY[_code] = "RRB"
+    elif _code in ("BANKING", "IBPS-CLERK", "SBI-CLERK",
+                   "RBI-ASSISTANT", "LIC-AAO"):
+        _EXAM_FAMILY[_code] = "BANKING-ALL"
+
+
+def update_exam_codes_for(code):
+    """Update tags that apply to a selected exam: itself + its family.
+    Selecting a family returns the family tag plus every member exam."""
+    if code in UPDATE_FAMILIES:
+        return [code] + [c for c, f in _EXAM_FAMILY.items() if f == code]
+    codes = [code]
+    fam = _EXAM_FAMILY.get(code)
+    if fam:
+        codes.append(fam)
+    return codes
+
 EXAM_CATEGORY = {code: cat for cat, exams in EXAM_CATEGORIES for code, _n in exams}
 _CATEGORY_ORDER = {cat: i for i, (cat, _e) in enumerate(EXAM_CATEGORIES)}
 _EXAM_ORDER = {code: i for i, code in enumerate(EXAM_NAMES)}
@@ -941,7 +1035,8 @@ CREATE TABLE IF NOT EXISTS questions (
     year INTEGER, type TEXT NOT NULL DEFAULT 'MCQ',
     text TEXT NOT NULL, options TEXT, answer TEXT NOT NULL,
     solution TEXT, difficulty INTEGER NOT NULL DEFAULT 2, source TEXT,
-    text_hi TEXT, options_hi TEXT, solution_hi TEXT);
+    text_hi TEXT, options_hi TEXT, solution_hi TEXT,
+    chapter TEXT, session TEXT, shift TEXT, paper TEXT);
 CREATE TABLE IF NOT EXISTS users (
     id {pk}, email TEXT UNIQUE NOT NULL, passhash TEXT,
     name TEXT, google_sub TEXT,
@@ -1048,6 +1143,11 @@ CREATE UNIQUE INDEX IF NOT EXISTS idx_users_google_sub
 CREATE INDEX IF NOT EXISTS idx_questions_exam ON questions(exam_id);
 CREATE INDEX IF NOT EXISTS idx_questions_subject ON questions(subject_id);
 CREATE INDEX IF NOT EXISTS idx_questions_topic ON questions(topic_id);
+CREATE INDEX IF NOT EXISTS idx_questions_year ON questions(year);
+CREATE INDEX IF NOT EXISTS idx_questions_chapter ON questions(chapter);
+CREATE INDEX IF NOT EXISTS idx_questions_session ON questions(session);
+CREATE INDEX IF NOT EXISTS idx_questions_shift ON questions(shift);
+CREATE INDEX IF NOT EXISTS idx_questions_paper ON questions(paper);
 CREATE INDEX IF NOT EXISTS idx_subjects_exam ON subjects(exam_id);
 CREATE INDEX IF NOT EXISTS idx_topics_subject ON topics(subject_id);
 CREATE INDEX IF NOT EXISTS idx_attempts_user_q ON attempts(user_id, question_id);
@@ -1061,6 +1161,19 @@ CREATE INDEX IF NOT EXISTS idx_bookmarks_user ON bookmarks(user_id);
 CREATE INDEX IF NOT EXISTS idx_revision_cards_user ON revision_cards(user_id);
 CREATE TABLE IF NOT EXISTS used_signup_tokens (
     jti TEXT PRIMARY KEY, used_at TEXT NOT NULL DEFAULT {now});
+CREATE TABLE IF NOT EXISTS exam_updates (
+    id {pk}, seed_key TEXT UNIQUE,
+    exam_code TEXT NOT NULL, category TEXT NOT NULL,
+    title TEXT NOT NULL, title_hi TEXT,
+    summary TEXT, summary_hi TEXT,
+    source_name TEXT, source_url TEXT NOT NULL,
+    posted_date TEXT, last_date TEXT, event_date TEXT,
+    is_active INTEGER NOT NULL DEFAULT 1,
+    deleted INTEGER NOT NULL DEFAULT 0,
+    created_by TEXT,
+    created_at TEXT NOT NULL DEFAULT {now});
+CREATE INDEX IF NOT EXISTS idx_exam_updates_exam
+    ON exam_updates(exam_code, is_active, deleted);
 """
 
 
@@ -1202,8 +1315,14 @@ def today_str():
     return today_ist().isoformat()
 
 
+_SEED_CACHE = None
+
+
 def load_seed_items():
     """Read the merged bank, falling back to per-chunk part files."""
+    global _SEED_CACHE
+    if _SEED_CACHE is not None:
+        return _SEED_CACHE
     items = []
     if os.path.isdir(SEED_PARTS_DIR):
         for name in sorted(os.listdir(SEED_PARTS_DIR)):
@@ -1212,8 +1331,168 @@ def load_seed_items():
                     items.extend(json.load(fh))
     if not items and os.path.exists(SEED_PATH):
         with open(SEED_PATH, encoding="utf-8") as fh:
-            return json.load(fh)
+            items = json.load(fh)
+    _SEED_CACHE = items
     return items
+
+
+
+# --------------------------------------------------------------------------
+# Stream-wise Updates: validation, serialisation, seed sync
+# --------------------------------------------------------------------------
+_UPDATE_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
+def _update_date(value):
+    """ISO date string or None; raises ValueError on a malformed date."""
+    if value is None or value == "":
+        return None
+    if not isinstance(value, str) or not _UPDATE_DATE_RE.match(value.strip()):
+        raise ValueError("bad date")
+    return date.fromisoformat(value.strip()).isoformat()
+
+
+def validate_update_payload(data):
+    """Clean an admin/seed update payload. Returns dict or None when
+    invalid. Source link must be https (official notices) - a
+    javascript:/data: URL can never reach the page."""
+    if not isinstance(data, dict):
+        return None
+    exam_code = body_str(data, "exam_code", 40)
+    category = body_str(data, "category", 30)
+    title = body_str(data, "title", 220)
+    title_hi = body_str(data, "title_hi", 220)
+    summary = body_str(data, "summary", 600)
+    summary_hi = body_str(data, "summary_hi", 600)
+    source_name = body_str(data, "source_name", 120)
+    source_url = body_str(data, "source_url", 500)
+    if None in (exam_code, category, title, title_hi, summary,
+                summary_hi, source_name, source_url):
+        return None
+    exam_code = exam_code.strip().upper()
+    category = category.strip().lower()
+    title = title.strip()
+    source_url = source_url.strip()
+    if exam_code not in EXAM_NAMES and exam_code not in UPDATE_FAMILIES:
+        return None
+    if category not in UPDATE_CATEGORIES:
+        return None
+    if len(title) < 5:
+        return None
+    parsed = urllib.parse.urlparse(source_url)
+    if parsed.scheme != "https" or not parsed.netloc or \
+            any(c in source_url for c in '<>"\' \t\n'):
+        return None
+    try:
+        posted = _update_date(data.get("posted_date"))
+        last = _update_date(data.get("last_date"))
+        event = _update_date(data.get("event_date"))
+    except ValueError:
+        return None
+    return {
+        "exam_code": exam_code, "category": category, "title": title,
+        "title_hi": title_hi.strip() or None,
+        "summary": summary.strip() or None,
+        "summary_hi": summary_hi.strip() or None,
+        "source_name": source_name.strip() or None,
+        "source_url": source_url,
+        "posted_date": posted, "last_date": last, "event_date": event,
+    }
+
+
+def update_status(row, today=None):
+    """expired / closing_soon / upcoming / active, from real dates.
+    The deadline that matters: last_date for applications, else the
+    event date (exam/result/admit-card day). Once it passes, the
+    update is expired and must never read as a live opportunity."""
+    today = today or today_ist()
+    deadline = row.get("last_date") or row.get("event_date")
+    if deadline:
+        try:
+            d = date.fromisoformat(str(deadline)[:10])
+        except ValueError:
+            d = None
+        if d is not None:
+            if d < today:
+                return "expired"
+            if row.get("last_date") and (d - today).days <= 7:
+                return "closing_soon"
+            if row.get("event_date") and d > today:
+                return "upcoming"
+    return "active"
+
+
+def update_dict(row, today=None):
+    code = row["exam_code"]
+    deadline = row.get("last_date") or row.get("event_date")
+    days_left = None
+    if deadline:
+        try:
+            days_left = (date.fromisoformat(str(deadline)[:10])
+                         - (today or today_ist())).days
+        except ValueError:
+            days_left = None
+    return {
+        "id": row["id"], "exam_code": code,
+        "exam_name": EXAM_NAMES.get(code) or UPDATE_FAMILIES.get(code, code),
+        "category": row["category"], "title": row["title"],
+        "title_hi": row.get("title_hi"), "summary": row.get("summary"),
+        "summary_hi": row.get("summary_hi"),
+        "source_name": row.get("source_name"),
+        "source_url": row["source_url"],
+        "posted_date": row.get("posted_date"),
+        "last_date": row.get("last_date"),
+        "event_date": row.get("event_date"),
+        "status": update_status(row, today), "days_left": days_left,
+        "is_active": bool(row.get("is_active", 1)),
+        "seeded": bool(row.get("seed_key")),
+    }
+
+
+def sync_seed_updates(db):
+    """Upsert seed/updates.json into exam_updates. Seed rows the
+    founder deleted in the panel stay deleted (deleted=1 tombstone);
+    edited seed text/dates refresh on deploy. Invalid seed rows are
+    skipped with a log line, never crash the boot."""
+    try:
+        with open(UPDATES_PATH, encoding="utf-8") as fh:
+            items = json.load(fh)
+    except (OSError, ValueError):
+        return
+    if not isinstance(items, list):
+        return
+    changed = 0
+    for item in items:
+        if not isinstance(item, dict):
+            continue
+        seed_key = str(item.get("seed_key") or "").strip()[:80]
+        clean = validate_update_payload(item)
+        if not seed_key or clean is None:
+            app.logger.warning("Skipping invalid seed update %r", seed_key)
+            continue
+        row = db.execute(
+            "SELECT * FROM exam_updates WHERE seed_key=?",
+            (seed_key,)).fetchone()
+        cols = ("exam_code", "category", "title", "title_hi", "summary",
+                "summary_hi", "source_name", "source_url", "posted_date",
+                "last_date", "event_date")
+        if row is None:
+            db.execute(
+                "INSERT INTO exam_updates(seed_key, " + ", ".join(cols) +
+                ", created_by) VALUES (" +
+                ", ".join("?" * (len(cols) + 1)) + ", 'seed')",
+                (seed_key,) + tuple(clean[c] for c in cols))
+            changed += 1
+        elif not row.get("deleted") and \
+                tuple(row[c] for c in cols) != tuple(clean[c] for c in cols):
+            db.execute(
+                "UPDATE exam_updates SET " +
+                ", ".join(c + "=?" for c in cols) + " WHERE seed_key=?",
+                tuple(clean[c] for c in cols) + (seed_key,))
+            changed += 1
+    if changed:
+        db.commit()
+        app.logger.info("Synced %d seed updates", changed)
 
 
 def _columns(db, table):
@@ -1240,7 +1519,8 @@ def _migrate(db):
         if col not in cols:
             db.execute(f"ALTER TABLE users ADD COLUMN {col} {ddl}")
     qcols = _columns(db, "questions")
-    for col in ("text_hi", "options_hi", "solution_hi"):
+    for col in ("text_hi", "options_hi", "solution_hi",
+                "chapter", "session", "shift", "paper"):
         if col not in qcols:
             db.execute(f"ALTER TABLE questions ADD COLUMN {col} TEXT")
     if "lang" not in _columns(db, "pending_signups"):
@@ -1251,9 +1531,55 @@ def _migrate(db):
                 "CREATE INDEX IF NOT EXISTS idx_study_tasks_user ON study_tasks(user_id)",
                 "CREATE INDEX IF NOT EXISTS idx_test_sessions_user ON test_sessions(user_id)",
                 "CREATE INDEX IF NOT EXISTS idx_password_resets_user ON password_resets(user_id)",
-                "CREATE INDEX IF NOT EXISTS idx_password_resets_hash ON password_resets(token_hash)"):
+                "CREATE INDEX IF NOT EXISTS idx_password_resets_hash ON password_resets(token_hash)",
+                "CREATE INDEX IF NOT EXISTS idx_questions_year ON questions(year)",
+                "CREATE INDEX IF NOT EXISTS idx_questions_chapter ON questions(chapter)",
+                "CREATE INDEX IF NOT EXISTS idx_questions_session ON questions(session)",
+                "CREATE INDEX IF NOT EXISTS idx_questions_shift ON questions(shift)",
+                "CREATE INDEX IF NOT EXISTS idx_questions_paper ON questions(paper)"):
         db.execute(idx)
     db.commit()
+
+
+def _meta_str(value):
+    """Normalise optional question metadata (chapter/session/shift/paper):
+    blank -> None so facet filters only ever show real values."""
+    if value is None:
+        return None
+    value = str(value).strip()
+    return value or None
+
+
+def _difficulty(value):
+    """Bank carries both 1/2/3 and Easy/Medium/Hard; normalise to int."""
+    if isinstance(value, str):
+        return {"easy": 1, "medium": 2, "hard": 3}.get(
+            value.strip().lower(), 2)
+    try:
+        return int(value)
+    except (TypeError, ValueError):
+        return 2
+
+
+def _seed_key(exam, text):
+    return hashlib.md5((exam + "\x00" + text).encode("utf-8")).digest()
+
+
+def iter_seed_items():
+    """Stream the bank file-by-file. The full bank is 225k+ questions /
+    ~290MB of JSON; loading it all at once peaked at 573MB RSS, over
+    Render free tier's 512MB, so seeding must never materialise it."""
+    if os.path.isdir(SEED_PARTS_DIR):
+        for name in sorted(os.listdir(SEED_PARTS_DIR)):
+            if name.endswith(".json"):
+                with open(os.path.join(SEED_PARTS_DIR, name),
+                          encoding="utf-8") as fh:
+                    for it in json.load(fh):
+                        yield it
+    elif os.path.exists(SEED_PATH):
+        with open(SEED_PATH, encoding="utf-8") as fh:
+            for it in json.load(fh):
+                yield it
 
 
 def init_db():
@@ -1263,80 +1589,145 @@ def init_db():
             db.execute(stmt)
     db.commit()
     _migrate(db)
-    count = db.execute("SELECT COUNT(*) AS n FROM questions").fetchone()["n"]
-    items = load_seed_items()
-    if count < len(items):
-        # Seed the missing questions even into a non-empty DB (deploying a
-        # bigger bank must reach existing users). Dedupe key: exam + text.
-        existing = {(r["code"], r["text"]) for r in db.execute(
-            "SELECT e.code AS code, q.text AS text FROM questions q "
-            "JOIN exams e ON e.id = q.exam_id")}
-        items = [it for it in items
-                 if (it["exam"], it["question"]) not in existing]
-        exam_ids, subject_ids, topic_ids = {}, {}, {}
-        for it in items:
-            code = it["exam"]
-            if code not in exam_ids:
-                db.execute("INSERT OR IGNORE INTO exams(code, name) VALUES (?, ?)",
-                           (code, EXAM_NAMES.get(code, code)))
-                exam_ids[code] = db.execute(
-                    "SELECT id FROM exams WHERE code=?", (code,)).fetchone()["id"]
-            exam_id = exam_ids[code]
-            skey = (exam_id, it["subject"])
-            if skey not in subject_ids:
-                db.execute("INSERT OR IGNORE INTO subjects(exam_id, name) VALUES (?, ?)",
-                           skey)
-                subject_ids[skey] = db.execute(
-                    "SELECT id FROM subjects WHERE exam_id=? AND name=?",
-                    skey).fetchone()["id"]
-            subject_id = subject_ids[skey]
-            tkey = (subject_id, it["topic"])
-            if tkey not in topic_ids:
-                db.execute("INSERT OR IGNORE INTO topics(subject_id, name) VALUES (?, ?)",
-                           tkey)
-                topic_ids[tkey] = db.execute(
-                    "SELECT id FROM topics WHERE subject_id=? AND name=?",
-                    tkey).fetchone()["id"]
-            options = it.get("options")
-            db.execute(
-                """INSERT INTO questions(exam_id, subject_id, topic_id, year, type, text,
-                   options, answer, solution, difficulty, source,
-                   text_hi, options_hi, solution_hi)
-                   VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
-                (exam_id, subject_id, topic_ids[tkey], it.get("year"),
-                 it.get("type", "MCQ"), it["question"],
-                 json.dumps(options) if options is not None else None,
-                 str(it["answer"]), it.get("solution", ""),
-                 int(it.get("difficulty", 2)), it.get("source", ""),
-                 it.get("question_hi") or None,
-                 json.dumps(it["options_hi"], ensure_ascii=False)
-                 if it.get("options_hi") else None,
-                 it.get("solution_hi") or None))
-        db.commit()
-        app.logger.info("Seeded %d new questions", len(items))
-    # Backfill Hindi translations into already-seeded rows (deploying
-    # translated seed parts must reach the existing production DB).
-    hi_map = {(it["exam"], it["question"]): it for it in load_seed_items()
-              if it.get("question_hi")}
-    if hi_map:
-        updated = 0
-        for r in db.execute(
-                "SELECT q.id AS id, e.code AS code, q.text AS text, "
-                "q.text_hi AS text_hi FROM questions q "
-                "JOIN exams e ON e.id = q.exam_id"):
-            it = hi_map.get((r["code"], r["text"]))
-            if it and r["text_hi"] != it["question_hi"]:
-                db.execute(
-                    "UPDATE questions SET text_hi=?, options_hi=?, "
-                    "solution_hi=? WHERE id=?",
-                    (it["question_hi"],
-                     json.dumps(it["options_hi"], ensure_ascii=False)
-                     if it.get("options_hi") else None,
-                     it.get("solution_hi") or None, r["id"]))
-                updated += 1
-        if updated:
+    # Pre-existing rows (production had ~14k): remember them so the same
+    # streaming pass can backfill Hindi/subject/topic/metadata into them
+    # without a second full-bank scan.
+    old = {}
+    for r in db.execute(
+            "SELECT q.id AS id, e.code AS code, q.text AS text, "
+            "q.text_hi AS text_hi, s.name AS subject_name, "
+            "t.name AS topic_name, q.chapter AS chapter, "
+            "q.session AS session, q.shift AS shift, q.paper AS paper "
+            "FROM questions q JOIN exams e ON e.id = q.exam_id "
+            "JOIN subjects s ON s.id = q.subject_id "
+            "JOIN topics t ON t.id = q.topic_id"):
+        old[_seed_key(r["code"], r["text"])] = dict(r)
+    existing = set(old)
+    # Fast path: a manifest written at deploy time records the bank's
+    # unique-question total and every part file's size. If the DB already
+    # holds that many questions and no part file changed, skip streaming
+    # 290MB of JSON on every boot/restart.
+    try:
+        with open(os.path.join(BASE_DIR, "seed", "manifest.json"),
+                  encoding="utf-8") as fh:
+            manifest = json.load(fh)
+        files_ok = all(
+            os.path.getsize(os.path.join(SEED_PARTS_DIR, n)) == s
+            for n, s in manifest["files"].items())
+        if files_ok and len(old) >= manifest["unique_total"]:
+            sync_seed_updates(db)
+            for code, name in EXAM_NAMES.items():
+                db.execute("UPDATE exams SET name=? WHERE code=?",
+                           (name, code))
             db.commit()
-            app.logger.info("Backfilled Hindi for %d questions", updated)
+            db.close()
+            return
+    except (OSError, ValueError, KeyError, TypeError):
+        pass
+    exam_ids, subject_ids, topic_ids = {}, {}, {}
+
+    def taxonomy(it):
+        code = it["exam"]
+        if code not in exam_ids:
+            db.execute("INSERT OR IGNORE INTO exams(code, name) VALUES (?, ?)",
+                       (code, EXAM_NAMES.get(code, code)))
+            exam_ids[code] = db.execute(
+                "SELECT id FROM exams WHERE code=?", (code,)).fetchone()["id"]
+        exam_id = exam_ids[code]
+        skey = (exam_id, it["subject"])
+        if skey not in subject_ids:
+            db.execute("INSERT OR IGNORE INTO subjects(exam_id, name) "
+                       "VALUES (?, ?)", skey)
+            subject_ids[skey] = db.execute(
+                "SELECT id FROM subjects WHERE exam_id=? AND name=?",
+                skey).fetchone()["id"]
+        subject_id = subject_ids[skey]
+        tkey = (subject_id, it["topic"])
+        if tkey not in topic_ids:
+            db.execute("INSERT OR IGNORE INTO topics(subject_id, name) "
+                       "VALUES (?, ?)", tkey)
+            topic_ids[tkey] = db.execute(
+                "SELECT id FROM topics WHERE subject_id=? AND name=?",
+                tkey).fetchone()["id"]
+        return exam_id, subject_id, topic_ids[tkey]
+
+    insert_sql = (
+        "INSERT INTO questions(exam_id, subject_id, topic_id, year, type, "
+        "text, options, answer, solution, difficulty, source, text_hi, "
+        "options_hi, solution_hi, chapter, session, shift, paper) "
+        "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)")
+    batch, seeded, updated = [], 0, 0
+
+    def flush():
+        nonlocal batch
+        if batch:
+            if db.postgres:
+                with db._conn.cursor() as cur:
+                    cur.executemany(_translate_pg(insert_sql), batch)
+            else:
+                db._conn.executemany(insert_sql, batch)
+            db.commit()
+            batch = []
+
+    for it in iter_seed_items():
+        key = _seed_key(it["exam"], it["question"])
+        if key in existing:
+            row = old.pop(key, None)
+            if row is not None:
+                want_meta = tuple(_meta_str(it.get(k)) for k in
+                                  ("chapter", "session", "shift", "paper"))
+                have_meta = (row["chapter"], row["session"],
+                             row["shift"], row["paper"])
+                if (row["text_hi"] != (it.get("question_hi") or None)
+                        or it["subject"] != row["subject_name"]
+                        or it["topic"] != row["topic_name"]
+                        or want_meta != have_meta):
+                    _, subject_id, topic_id = taxonomy(it)
+                    db.execute(
+                        "UPDATE questions SET subject_id=?, topic_id=?, "
+                        "text_hi=?, options_hi=?, solution_hi=?, chapter=?, "
+                        "session=?, shift=?, paper=? WHERE id=?",
+                        (subject_id, topic_id,
+                         it.get("question_hi") or None,
+                         json.dumps(it["options_hi"], ensure_ascii=False)
+                         if it.get("options_hi") else None,
+                         it.get("solution_hi") or None)
+                        + want_meta + (row["id"],))
+                    updated += 1
+                    if updated % 2000 == 0:
+                        db.commit()
+            continue
+        existing.add(key)
+        exam_id, subject_id, topic_id = taxonomy(it)
+        options = it.get("options")
+        batch.append(
+            (exam_id, subject_id, topic_id, it.get("year"),
+             it.get("type", "MCQ"), it["question"],
+             json.dumps(options) if options is not None else None,
+             str(it["answer"]), it.get("solution", ""),
+             _difficulty(it.get("difficulty", 2)), it.get("source", ""),
+             it.get("question_hi") or None,
+             json.dumps(it["options_hi"], ensure_ascii=False)
+             if it.get("options_hi") else None,
+             it.get("solution_hi") or None,
+             _meta_str(it.get("chapter")), _meta_str(it.get("session")),
+             _meta_str(it.get("shift")), _meta_str(it.get("paper"))))
+        seeded += 1
+        if len(batch) >= 2000:
+            flush()
+    flush()
+    db.commit()
+    if seeded or updated:
+        app.logger.info("Seeded %d new questions, backfilled %d",
+                        seeded, updated)
+    # Drop orphan topics left behind by reclassification (keep any a user
+    # has study logs against).
+    db.execute(
+        "DELETE FROM topics WHERE id NOT IN "
+        "(SELECT topic_id FROM questions) AND id NOT IN "
+        "(SELECT topic_id FROM study_logs)")
+    db.commit()
+    sync_seed_updates(db)
     # Keep exam display names in sync with the catalogue.
     for code, name in EXAM_NAMES.items():
         db.execute("UPDATE exams SET name=? WHERE code=?", (name, code))
@@ -1364,9 +1755,12 @@ def check_password(password, stored):
         return False
 
 
-def make_token(user_id, token_version=0):
+def make_token(user_id, token_version=0, scope=None, ttl_seconds=None):
     payload = {"uid": user_id, "ver": token_version,
-               "iat": int(time.time()), "exp": int(time.time()) + 30 * 24 * 3600}
+               "iat": int(time.time()),
+               "exp": int(time.time()) + (ttl_seconds or 30 * 24 * 3600)}
+    if scope:
+        payload["scope"] = scope
     body = base64.urlsafe_b64encode(json.dumps(payload).encode()).decode()
     sig = hmac.new(SECRET_KEY.encode(), body.encode(), hashlib.sha256).hexdigest()
     return body + "." + sig
@@ -1391,7 +1785,9 @@ def current_user():
     if not header.startswith("Bearer "):
         return None
     payload = parse_token(header[7:].strip())
-    if not payload:
+    if not payload or payload.get("scope"):
+        # A scoped token (Super Admin step-up) is NOT a normal login
+        # session and must never work as one.
         return None
     row = get_db().execute("SELECT * FROM users WHERE id=?",
                            (payload.get("uid"),)).fetchone()
@@ -1413,6 +1809,57 @@ def current_user():
     return user
 
 
+def is_super_admin(user):
+    """True only for the founder account. Server-side, every time -
+    the frontend flag only decides whether to show the menu link."""
+    return bool(user) and (user.get("email") or "").strip().lower() \
+        == SUPER_ADMIN_EMAIL
+
+
+def current_super_admin():
+    """The user behind a valid Super Admin step-up token, else None.
+    Token arrives in X-Admin-Token (separate from the normal Bearer
+    login, so both sessions can coexist and neither substitutes for
+    the other). Checks: signature+expiry (parse_token), scope claim,
+    token_version (logout/password change revokes it), email is the
+    founder's, and that email is verified."""
+    token = request.headers.get("X-Admin-Token", "").strip()
+    if not token:
+        return None
+    payload = parse_token(token)
+    if not payload or payload.get("scope") != "super_admin":
+        return None
+    row = get_db().execute("SELECT * FROM users WHERE id=?",
+                           (payload.get("uid"),)).fetchone()
+    if not row:
+        return None
+    user = dict(row)
+    if int(payload.get("ver") or 0) != int(user.get("token_version") or 0):
+        return None
+    if not is_super_admin(user) or not user.get("email_verified"):
+        return None
+    return user
+
+
+def super_admin_required(view):
+    @wraps(view)
+    def wrapper(*args, **kwargs):
+        admin = current_super_admin()
+        if admin:
+            g.admin = admin
+            return view(*args, **kwargs)
+        user = current_user()
+        if user and is_super_admin(user):
+            # Founder is logged in but has not done the OTP step-up
+            # (or it expired): tell the UI to ask for the OTP.
+            return jsonify({"error": msg("admin_otp_required"),
+                            "admin_otp_required": True}), 403
+        if user:
+            return jsonify({"error": msg("admin_only")}), 403
+        return jsonify({"error": msg("login_required")}), 401
+    return wrapper
+
+
 def login_required(view):
     @wraps(view)
     def wrapper(*args, **kwargs):
@@ -1431,12 +1878,15 @@ def public_user(user):
         "name": user.get("name"), "daily_goal": user.get("daily_goal") or 20,
         "lang": norm_lang(user.get("lang")) or "en",
         "display_name": user.get("display_name"),
+        "target_exam_id": user.get("target_exam_id"),
         "leaderboard_opt_in": bool(user.get("leaderboard_opt_in")),
         "google_linked": bool(user.get("google_sub")),
         "email_verified": bool(user.get("email_verified")),
         "plan_since": user.get("plan_since"),
         "plan_until": user.get("plan_until") if user["plan"] != "free" else None,
-        "is_admin": bool(ADMIN_EMAIL) and user["email"].lower() == ADMIN_EMAIL,
+        "is_admin": is_super_admin(user) or (bool(ADMIN_EMAIL)
+                    and user["email"].lower() == ADMIN_EMAIL),
+        "is_super_admin": is_super_admin(user),
         "early_access": not PAYMENTS_ENABLED,
         "limits": {k: limits[k] for k in
                    ("fresh_sets_per_day", "mocks_per_day", "mock_max_questions",
@@ -1516,6 +1966,8 @@ def question_dict(row, include_answer=False, bookmarked_ids=None):
         "options_hi": (json.loads(_col("options_hi"))
                        if _col("options_hi") else None),
         "difficulty": row["difficulty"], "source": row["source"],
+        "chapter": _col("chapter"), "session": _col("session"),
+        "shift": _col("shift"), "paper": _col("paper"),
         "exam": row["exam_code"], "subject": row["subject_name"],
         "topic": row["topic_name"],
     }
@@ -1680,9 +2132,10 @@ def _brevo_api_key():
 
 
 def _email_configured():
-    """Email can be sent: Resend HTTPS API (first choice), Brevo HTTPS
-    API, or plain SMTP fallback. HTTPS APIs are preferred because
-    Render free blocks outbound SMTP ports."""
+    """Email can be sent: Brevo HTTPS API (first choice — the sender
+    address is verified there), Resend HTTPS API, or plain SMTP
+    fallback. HTTPS APIs are preferred because Render free blocks
+    outbound SMTP ports."""
     return bool(_resend_api_key() or _brevo_api_key()
                 or os.environ.get("SMTP_HOST", "").strip())
 
@@ -1714,7 +2167,7 @@ def _email_html_shell(body_html):
         'border-radius:0 0 10px 10px;padding:20px;line-height:1.55">'
         f"{body_html}"
         '<p style="color:#6b7d76;font-size:12px;margin-top:24px">'
-        "PYQVerse — previous-year questions for 65 Indian exams, "
+        "PYQVerse — previous-year questions for 71 Indian exams, "
         "free for early users.</p>"
         "</div></div>")
 
@@ -1796,27 +2249,30 @@ def _send_email_brevo(api_key, email, subject, text, html=None):
 
 
 def _send_email(email, subject, text, html=None):
-    """Send email: Resend HTTPS API when RESEND_API_KEY is set, else
-    Brevo HTTPS API, else SMTP env vars. Returns True when sent,
-    False when no email service is configured at all. Raises on a
+    """Send email: Brevo HTTPS API first (the sender address is
+    verified there, so OTPs go straight out), then Resend HTTPS API,
+    else SMTP env vars. Resend has no verified sending domain yet, so
+    trying it first only added a guaranteed 403 + delay to every real
+    user's OTP (reported 2026-12-14). Returns True when sent, False
+    when no email service is configured at all. Raises on a
     configured-but-failing service so callers can answer honestly
     instead of faking success. OTP, welcome and reset emails all go
     through here."""
     errors = []
-    api_key = _resend_api_key()
-    if api_key:
-        try:
-            return _send_email_resend(api_key, email, subject, text, html)
-        except Exception as e:  # fall through to Brevo/SMTP below
-            errors.append(e)
-            app.logger.error("Resend failed, trying next email route: %s", e)
     api_key = _brevo_api_key()
     if api_key:
         try:
             return _send_email_brevo(api_key, email, subject, text, html)
-        except Exception as e:
+        except Exception as e:  # fall through to Resend/SMTP below
             errors.append(e)
             app.logger.error("Brevo failed, trying next email route: %s", e)
+    api_key = _resend_api_key()
+    if api_key:
+        try:
+            return _send_email_resend(api_key, email, subject, text, html)
+        except Exception as e:
+            errors.append(e)
+            app.logger.error("Resend failed, trying next email route: %s", e)
     host = os.environ.get("SMTP_HOST", "").strip()
     if not host:
         if errors:
@@ -1874,6 +2330,10 @@ def _alert_admin(kind, problem, detail="", endpoint=""):
         with _ALERT_LOCK:
             if now - _ALERT_LAST.get(kind, 0) < ALERT_DEDUPE_SECONDS:
                 return False
+            # kind can carry an attacker-influenced path; cap the
+            # dedupe table so it cannot grow without bound.
+            if len(_ALERT_LAST) > 500:
+                _ALERT_LAST.clear()
             _ALERT_LAST[kind] = now
         when = datetime.now(_IST).strftime("%d %b %Y, %I:%M:%S %p IST")
         subject = f"PYQVerse alert: {problem}"
@@ -1937,22 +2397,27 @@ def _otp_hash(user_id, otp):
                     hashlib.sha256).hexdigest()
 
 
-def _send_otp_email(email, otp, name=None, lang="en"):
+def _send_otp_email(email, otp, name=None, lang="en", purpose=None):
     """Verification-code email, kept deliberately plain (deliverability):
     From name PYQVerse, clear subject, plain text + simple HTML, no
     links, no marketing words. English unless lang is 'hi'."""
+    admin = purpose == "super_admin"
     if norm_lang(lang) == "hi":
         hello = f"नमस्ते {name}," if name else "नमस्ते,"
-        subject = "आपका PYQVerse सत्यापन कोड"
+        subject = ("आपका PYQVerse सुपर व्यवस्थापक कोड" if admin
+                   else "आपका PYQVerse सत्यापन कोड")
         text = (f"{hello}\n\n"
-                f"आपका PYQVerse सत्यापन कोड है: {otp}\n\n"
-                f"यह कोड {OTP_TTL_MINUTES} मिनट तक मान्य है।\n\n"
+                + (f"आपका PYQVerse सुपर व्यवस्थापक कोड है: {otp}\n\n"
+                 if admin else
+                 f"आपका PYQVerse सत्यापन कोड है: {otp}\n\n")
+                + f"यह कोड {OTP_TTL_MINUTES} मिनट तक मान्य है।\n\n"
                 "यदि आपने यह कोड नहीं माँगा था, तो इस ईमेल को अनदेखा "
                 "कर सकते हैं।\n\n"
                 "PYQVerse")
         html = (f"<p>{html_escape(hello)}</p>"
-                "<p>आपका PYQVerse सत्यापन कोड है:</p>"
-                f'<p style="font-size:28px;font-weight:bold;'
+                + ("<p>आपका PYQVerse सुपर व्यवस्थापक कोड है:</p>" if admin
+                 else "<p>आपका PYQVerse सत्यापन कोड है:</p>")
+                + f'<p style="font-size:28px;font-weight:bold;'
                 f'letter-spacing:4px">{otp}</p>'
                 f"<p>यह कोड {OTP_TTL_MINUTES} मिनट तक मान्य है।</p>"
                 "<p>यदि आपने यह कोड नहीं माँगा था, तो इस ईमेल को "
@@ -1960,15 +2425,20 @@ def _send_otp_email(email, otp, name=None, lang="en"):
                 "<p>PYQVerse</p>")
     else:
         hello = f"Hello {name}," if name else "Hello,"
-        subject = "Your PYQVerse verification code"
+        subject = ("Your PYQVerse Super Admin code" if admin
+                   else "Your PYQVerse verification code")
         text = (f"{hello}\n\n"
-                f"Your PYQVerse verification code is: {otp}\n\n"
-                f"This code is valid for {OTP_TTL_MINUTES} minutes.\n\n"
+                + (f"Your PYQVerse Super Admin code is: {otp}\n\n"
+                 if admin else
+                 f"Your PYQVerse verification code is: {otp}\n\n")
+                + f"This code is valid for {OTP_TTL_MINUTES} minutes.\n\n"
                 "If you did not request this code, you can ignore this "
                 "email.\n\n"
                 "PYQVerse")
         html = (f"<p>{html_escape(hello)}</p>"
-                "<p>Your PYQVerse verification code is:</p>"
+                + ("<p>Your PYQVerse Super Admin code is:</p>" if admin
+                   else "<p>Your PYQVerse verification code is:</p>")
+                +
                 f'<p style="font-size:28px;font-weight:bold;'
                 f'letter-spacing:4px">{otp}</p>'
                 f"<p>This code is valid for {OTP_TTL_MINUTES} minutes.</p>"
@@ -2180,7 +2650,7 @@ def _issue_otp(db, user, purpose, lang=None):
     sent = False
     try:
         sent = _send_otp_email(user["email"], otp,
-                               user.get("name"), lang)
+                               user.get("name"), lang, purpose=purpose)
     except Exception as e:
         _alert_admin("otp_email_failed", "OTP email failed to send",
                      f"{type(e).__name__}: {e}", "login OTP")
@@ -2190,7 +2660,8 @@ def _issue_otp(db, user, purpose, lang=None):
         db.commit()
         return ({"error": msg("otp_email_failed", lang)}, 502)
     resp = {"otp_required": True, "email": user["email"],
-            "detail": msg("otp_sent", lang, email=user["email"],
+            "detail": msg("admin_otp_sent" if purpose == "super_admin"
+                          else "otp_sent", lang, email=user["email"],
                           minutes=OTP_TTL_MINUTES)}
     if not sent:
         # Local development only (PYQVERSE_DEV_OTP=1, no SMTP): hand the
@@ -2407,6 +2878,12 @@ def login():
         return too_many()
     if rate_limited(f"login:{client_ip()}:{email}", 10):
         return too_many()
+    # Per-account cap across ALL IPs: a distributed brute-force
+    # (many IPs, one victim) must also slow down. 100/hour is far
+    # above any human's typos, far below a useful guessing rate
+    # against PBKDF2-600k hashes.
+    if rate_limited(f"login-email:{email}", 100, 3600):
+        return too_many()
     user = _check_credentials(email, password)
     if not user:
         _note_login_failure()  # admin alert on a failure spike
@@ -2468,14 +2945,19 @@ def verify_otp():
     otp = otp.strip()
     if rate_limited(f"otp-verify:{client_ip()}:{email}", 20):
         return too_many()
+    if rate_limited(f"otp-verify-email:{email}", 30, 3600):
+        return too_many()
     db = get_db()
     row = db.execute("SELECT * FROM users WHERE email=?", (email,)).fetchone()
     if row:
         remember_lang(resolve_lang(data, fallback=row.get("lang")))
     if not row or not re.fullmatch(r"\d{6}", otp):
         return jsonify({"error": msg("otp_invalid")}), 401
+    # Purpose-scoped: a Super Admin OTP must never mint a normal login
+    # token here, and a login OTP must never open the admin panel.
     rec = db.execute(
         "SELECT * FROM login_otps WHERE user_id=? AND used=0 "
+        "AND purpose IN ('login', 'verify-email') "
         "ORDER BY id DESC", (row["id"],)).fetchone()
     if not rec:
         return jsonify({"error": msg("otp_expired")}), 401
@@ -2584,7 +3066,9 @@ def exams():
                 n = db.execute(
                     "SELECT COUNT(*) FROM questions WHERE topic_id=?", (topic["id"],)
                 ).fetchone()[0]
-                topics.append({"id": topic["id"], "name": topic["name"], "questions": n})
+                if n:
+                    topics.append({"id": topic["id"], "name": topic["name"],
+                                   "questions": n})
             n = db.execute(
                 "SELECT COUNT(*) FROM questions WHERE subject_id=?", (subj["id"],)
             ).fetchone()[0]
@@ -2661,29 +3145,128 @@ def overview():
     })
 
 
+# --------------------------------------------------------------------------
+# PW-style faceted filtering for the PYQ library.
+# Every dimension accepts comma-separated values (multi-select). Facet
+# counts in /api/filters are computed with all OTHER filters applied
+# (the dimension itself excluded), so counts are always real and live.
+# chapter/session/shift/paper only appear when the bank actually has
+# those values - never invented.
+# --------------------------------------------------------------------------
+_FILTER_COLS = {
+    "exam": "q.exam_id", "subject": "q.subject_id", "topic": "q.topic_id",
+    "chapter": "q.chapter", "year": "q.year", "session": "q.session",
+    "shift": "q.shift", "paper": "q.paper",
+    "difficulty": "q.difficulty", "type": "q.type",
+}
+_STATUS_VALUES = ("attempted", "unattempted", "bookmarked", "wrong",
+                  "correct")
+_SORT_ORDERS = {
+    "newest": "q.year DESC, q.id DESC",
+    "oldest": "q.year ASC, q.id ASC",
+    "chapter": "s.name ASC, COALESCE(q.chapter, t.name) ASC, t.name ASC, "
+               "q.year DESC, q.id",
+    # subject A-Z, newest first inside each subject
+    "subject": "s.name ASC, q.year DESC, q.id",
+    # grouped by subject, biggest subject first, A-Z inside equal sizes
+    "subject_group": "(SELECT COUNT(*) FROM questions q2 "
+                     "WHERE q2.subject_id = q.subject_id) DESC, "
+                     "s.name ASC, q.year DESC, q.id",
+    "difficulty": "q.difficulty ASC, q.year DESC, q.id",
+    "difficulty_desc": "q.difficulty DESC, q.year DESC, q.id",
+}
+
+
+def _filter_values(name):
+    raw = request.args.get(name) or ""
+    return [v.strip() for v in raw.split(",") if v.strip()][:50]
+
+
+def _status_clause(status, user_id):
+    """SQL for one personal-status filter (attempted/bookmarked/...).
+    'wrong'/'correct' look at the LATEST attempt, matching the
+    mistakes notebook."""
+    if status == "attempted":
+        return ("EXISTS (SELECT 1 FROM attempts a WHERE a.user_id=? "
+                "AND a.question_id=q.id)"), [user_id]
+    if status == "unattempted":
+        return ("NOT EXISTS (SELECT 1 FROM attempts a WHERE a.user_id=? "
+                "AND a.question_id=q.id)"), [user_id]
+    if status == "bookmarked":
+        return ("EXISTS (SELECT 1 FROM bookmarks b WHERE b.user_id=? "
+                "AND b.question_id=q.id)"), [user_id]
+    if status in ("wrong", "correct"):
+        want = 0 if status == "wrong" else 1
+        return ("EXISTS (SELECT 1 FROM attempts a WHERE a.user_id=? "
+                "AND a.question_id=q.id AND a.correct=? AND a.id = "
+                "(SELECT MAX(a2.id) FROM attempts a2 "
+                "WHERE a2.user_id=a.user_id "
+                "AND a2.question_id=a.question_id))"), [user_id, want]
+    return None, []
+
+
+# Cascade dimensions also drop their descendants when counting facets,
+# otherwise picking a subject would collapse the exam list to one exam
+# (subject ids belong to a single exam) and the user could never switch.
+_FACET_EXCLUDE = {
+    "exam": {"exam", "subject", "chapter", "topic", "session", "shift",
+             "paper"},
+    "subject": {"subject", "chapter", "topic"},
+    "chapter": {"chapter", "topic"},
+}
+
+
+def _question_where(user, exclude=None):
+    """(clauses, params) for the current request's filters.
+    exclude drops one dimension (facet-count computation)."""
+    excluded = _FACET_EXCLUDE.get(exclude, {exclude} if exclude else set())
+    clauses, params = [], []
+    for key, col in _FILTER_COLS.items():
+        if key in excluded:
+            continue
+        vals = _filter_values(key)
+        if vals:
+            clauses.append("%s IN (%s)" % (col, ",".join("?" * len(vals))))
+            params.extend(vals)
+    if exclude != "status":
+        statuses = [v for v in _filter_values("status")
+                    if v in _STATUS_VALUES]
+        if statuses and user:
+            parts = []
+            for st in statuses:
+                clause, p = _status_clause(st, user["id"])
+                if clause:
+                    parts.append(clause)
+                    params.extend(p)
+            if parts:
+                clauses.append("(" + " OR ".join(parts) + ")")
+    if exclude != "q":
+        search = (request.args.get("q") or "").strip()
+        if search:
+            # Question text only (EN + Hindi): searching solutions would
+            # leak answers before an attempt (search oracle).
+            like = "%" + search.replace("\\", "\\\\") \
+                .replace("%", "\\%").replace("_", "\\_") + "%"
+            clauses.append("(q.text LIKE ? ESCAPE '\\' OR "
+                           "COALESCE(q.text_hi,'') LIKE ? ESCAPE '\\')")
+            params.extend([like, like])
+    return clauses, params
+
+
+def _where_sql(clauses):
+    return (" WHERE " + " AND ".join(clauses)) if clauses else ""
+
+
 @app.get("/api/questions")
 def questions_list():
     db = get_db()
-    clauses, params = [], []
-    for key, col in (("exam", "q.exam_id"), ("subject", "q.subject_id"),
-                     ("topic", "q.topic_id"), ("year", "q.year"),
-                     ("difficulty", "q.difficulty"), ("type", "q.type")):
-        val = request.args.get(key)
-        if val:
-            clauses.append(f"{col}=?")
-            params.append(val)
-    search = request.args.get("q")
-    if search:
-        # Search question text only: searching solutions would leak answers
-        # (a search-oracle for the solution before any attempt).
-        clauses.append("q.text LIKE ? ESCAPE '\\'")
-        params.append("%" + search.replace("\\", "\\\\")
-                      .replace("%", "\\%").replace("_", "\\_") + "%")
-    sql = QUESTION_SELECT
-    if clauses:
-        sql += " WHERE " + " AND ".join(clauses)
-    total = db.execute("SELECT COUNT(*) AS n FROM questions q" +
-                       (" WHERE " + " AND ".join(clauses) if clauses else ""),
+    user = current_user()
+    statuses = [v for v in _filter_values("status") if v in _STATUS_VALUES]
+    if statuses and not user:
+        return jsonify({"error": msg("login_required")}), 401
+    clauses, params = _question_where(user)
+    where = _where_sql(clauses)
+    total = db.execute("SELECT COUNT(*) AS n FROM questions q" + where,
                        params).fetchone()["n"]
     try:
         limit = int(request.args.get("limit") or 50)
@@ -2695,21 +3278,101 @@ def questions_list():
         offset = 0
     limit = max(1, min(limit, 50))
     offset = max(0, offset)
-    sql += " ORDER BY q.year DESC, q.id LIMIT ? OFFSET ?"
-    rows = db.execute(sql, params + [limit, offset]).fetchall()
-    user = current_user()
-    bookmarked = set()
+    order = _SORT_ORDERS.get(request.args.get("sort") or "newest",
+                             _SORT_ORDERS["newest"])
+    rows = db.execute(QUESTION_SELECT + where +
+                      f" ORDER BY {order} LIMIT ? OFFSET ?",
+                      params + [limit, offset]).fetchall()
+    bookmarked, attempted = set(), {}
     if user:
         bookmarked = {r["question_id"] for r in db.execute(
-            "SELECT question_id FROM bookmarks WHERE user_id=?", (user["id"],))}
+            "SELECT question_id FROM bookmarks WHERE user_id=?",
+            (user["id"],))}
+        if rows:
+            ids = [r["id"] for r in rows]
+            for r in db.execute(
+                    "SELECT a.question_id AS qid, a.correct AS correct "
+                    "FROM attempts a WHERE a.user_id=? AND a.question_id "
+                    "IN (%s) AND a.id = (SELECT MAX(a2.id) FROM attempts "
+                    "a2 WHERE a2.user_id=a.user_id AND "
+                    "a2.question_id=a.question_id)"
+                    % ",".join("?" * len(ids)), [user["id"]] + ids):
+                attempted[r["qid"]] = bool(r["correct"])
+    questions = []
+    for r in rows:
+        q = question_dict(r, bookmarked_ids=bookmarked)
+        q["attempted"] = r["id"] in attempted
+        q["last_correct"] = attempted.get(r["id"])
+        questions.append(q)
     # Gated: browsing never includes answer/solution - they are returned
     # only after an attempt is submitted (see /api/attempt, /api/guest/attempt).
-    return jsonify({"questions": [question_dict(r,
-                                                bookmarked_ids=bookmarked)
-                                  for r in rows],
+    return jsonify({"questions": questions,
                     "count": total, "returned": len(rows),
                     "limit": limit, "offset": offset,
                     "has_more": offset + len(rows) < total})
+
+
+@app.get("/api/filters")
+def question_filters():
+    """Facet options + live counts for the library filter panel.
+    Each dimension's counts respect every other active filter."""
+    db = get_db()
+    user = current_user()
+
+    def facet(dim, select, group, order, extra_where=""):
+        clauses, params = _question_where(user, exclude=dim)
+        if extra_where:
+            clauses = clauses + [extra_where]
+        sql = ("SELECT " + select + ", COUNT(*) AS n FROM questions q "
+               "JOIN exams e ON e.id = q.exam_id "
+               "JOIN subjects s ON s.id = q.subject_id "
+               "JOIN topics t ON t.id = q.topic_id" +
+               _where_sql(clauses) + " GROUP BY " + group +
+               " ORDER BY " + order)
+        return [dict(r) for r in db.execute(sql, params)]
+
+    clauses, params = _question_where(user)
+    total = db.execute("SELECT COUNT(*) AS n FROM questions q" +
+                       _where_sql(clauses), params).fetchone()["n"]
+    out = {
+        "total": total,
+        "exams": facet("exam", "e.id AS id, e.code AS code, e.name AS name",
+                       "e.id, e.code, e.name", "n DESC"),
+        "subjects": facet("subject", "s.id AS id, s.name AS name, "
+                          "s.exam_id AS exam_id",
+                          "s.id, s.name, s.exam_id", "s.name ASC"),
+        "chapters": facet("chapter", "q.chapter AS name",
+                          "q.chapter", "q.chapter ASC",
+                          "q.chapter IS NOT NULL AND q.chapter != ''"),
+        "topics": facet("topic", "t.id AS id, t.name AS name, "
+                        "t.subject_id AS subject_id",
+                        "t.id, t.name, t.subject_id", "t.name ASC"),
+        "years": facet("year", "q.year AS year", "q.year", "q.year DESC",
+                       "q.year IS NOT NULL"),
+        "sessions": facet("session", "q.session AS name", "q.session",
+                          "q.session ASC",
+                          "q.session IS NOT NULL AND q.session != ''"),
+        "shifts": facet("shift", "q.shift AS name", "q.shift",
+                        "q.shift ASC",
+                        "q.shift IS NOT NULL AND q.shift != ''"),
+        "papers": facet("paper", "q.paper AS name", "q.paper",
+                        "q.paper ASC",
+                        "q.paper IS NOT NULL AND q.paper != ''"),
+        "difficulties": facet("difficulty", "q.difficulty AS difficulty",
+                              "q.difficulty", "q.difficulty ASC"),
+        "types": facet("type", "q.type AS type", "q.type", "q.type ASC"),
+        "status": [],
+    }
+    if user:
+        for st in _STATUS_VALUES:
+            clauses, params = _question_where(user, exclude="status")
+            clause, p = _status_clause(st, user["id"])
+            clauses = clauses + [clause]
+            n = db.execute("SELECT COUNT(*) AS n FROM questions q" +
+                           _where_sql(clauses),
+                           params + p).fetchone()["n"]
+            out["status"].append({"status": st, "n": n})
+    return jsonify(out)
 
 
 @app.get("/api/questions/<int:qid>")
@@ -3701,16 +4364,30 @@ UTR_RE = re.compile(r"^[A-Z0-9]{12,22}$")
 
 
 def is_admin(user):
-    return bool(user) and bool(ADMIN_EMAIL) \
-        and user["email"].lower() == ADMIN_EMAIL
+    # Dormant UPI-payment approval: the configured ADMIN_EMAIL, and
+    # always the Super Admin founder account.
+    return bool(user) and (is_super_admin(user) or (bool(ADMIN_EMAIL)
+                           and user["email"].lower() == ADMIN_EMAIL))
 
 
 def admin_required(view):
+    """Payment-admin endpoints. The founder must ALSO have done the
+    email-OTP step-up (X-Admin-Token): a stolen 30-day login token
+    alone must never approve payments or read buyer emails. A
+    non-founder ADMIN_EMAIL approver (env-chosen, dormant flow) keeps
+    the plain login path."""
     @wraps(view)
     def wrapper(*args, **kwargs):
+        admin = current_super_admin()
+        if admin:
+            g.user = admin
+            return view(*args, **kwargs)
         user = current_user()
         if not user:
             return jsonify({"error": msg("login_required")}), 401
+        if is_super_admin(user):
+            return jsonify({"error": msg("admin_otp_required"),
+                            "admin_otp_required": True}), 403
         if not is_admin(user):
             return jsonify({"error": msg("admin_only")}), 403
         g.user = user
@@ -3855,6 +4532,284 @@ def payment_orders_mine():
                     if g.user["plan"] != "free" else None})
 
 
+# --------------------------------------------------------------------------
+# Super Admin panel (founder only, 14 Dec 2026).
+# Two locks, both server-side: (1) normal login as SUPER_ADMIN_EMAIL,
+# (2) a fresh email OTP (purpose 'super_admin', 10-min expiry, hashed,
+# max 5 attempts, rate-limited below) exchanged for a 2-hour token
+# with scope='super_admin'. No shared password exists anywhere: the
+# founder uses his own account password + the OTP in his own inbox.
+# --------------------------------------------------------------------------
+@app.post("/api/admin/request-otp")
+@login_required
+def admin_request_otp():
+    if not is_super_admin(g.user):
+        return jsonify({"error": msg("admin_only")}), 403
+    if not g.user.get("email_verified"):
+        return jsonify({"error": msg("admin_only")}), 403
+    # Tight buckets: this endpoint mails the founder, so it must not be
+    # usable as an inbox-flooding button even with his login token.
+    if rate_limited(f"admin-otp:{g.user['id']}", 5, 3600):
+        return too_many()
+    if rate_limited(f"admin-otp-ip:{client_ip()}", 10, 3600):
+        return too_many()
+    resp, status = _issue_otp(get_db(), g.user, "super_admin")
+    return jsonify(resp), status
+
+
+@app.post("/api/admin/verify-otp")
+@login_required
+def admin_verify_otp():
+    if not is_super_admin(g.user):
+        return jsonify({"error": msg("admin_only")}), 403
+    data = request.get_json(force=True, silent=True) or {}
+    otp = body_str(data, "otp", 20)
+    if otp is None or not re.fullmatch(r"\d{6}", otp.strip()):
+        return jsonify({"error": msg("otp_invalid")}), 401
+    otp = otp.strip()
+    if rate_limited(f"admin-otp-verify:{g.user['id']}", 15, 3600):
+        return too_many()
+    if rate_limited(f"admin-otp-verify-ip:{client_ip()}", 30, 3600):
+        return too_many()
+    db = get_db()
+    rec = db.execute(
+        "SELECT * FROM login_otps WHERE user_id=? AND used=0 "
+        "AND purpose='super_admin' ORDER BY id DESC",
+        (g.user["id"],)).fetchone()
+    if not rec:
+        return jsonify({"error": msg("otp_expired")}), 401
+    try:
+        expires = datetime.fromisoformat(str(rec["expires_at"]))
+        if expires.tzinfo is None:
+            expires = expires.replace(tzinfo=timezone.utc)
+    except ValueError:
+        expires = None
+    if not expires or expires < datetime.now(timezone.utc):
+        db.execute("UPDATE login_otps SET used=1 WHERE id=?", (rec["id"],))
+        db.commit()
+        return jsonify({"error": msg("otp_expired")}), 401
+    # Atomic attempt claim (same pattern as login OTP): parallel
+    # guesses cannot exceed OTP_MAX_ATTEMPTS.
+    claimed = db.execute(
+        "UPDATE login_otps SET attempts=attempts+1 "
+        "WHERE id=? AND used=0 AND attempts<?",
+        (rec["id"], OTP_MAX_ATTEMPTS))
+    db.commit()
+    if claimed.rowcount != 1:
+        db.execute("UPDATE login_otps SET used=1 WHERE id=?", (rec["id"],))
+        db.commit()
+        return jsonify({"error": msg("otp_too_many_wrong")}), 401
+    attempts = db.execute("SELECT attempts FROM login_otps WHERE id=?",
+                          (rec["id"],)).fetchone()["attempts"]
+    if not hmac.compare_digest(_otp_hash(g.user["id"], otp),
+                               rec["otp_hash"]):
+        if attempts >= OTP_MAX_ATTEMPTS:
+            db.execute("UPDATE login_otps SET used=1 WHERE id=?",
+                       (rec["id"],))
+            db.commit()
+            return jsonify({"error": msg("otp_too_many_wrong")}), 401
+        return jsonify({"error": msg(
+            "otp_invalid_left", left=OTP_MAX_ATTEMPTS - attempts)}), 401
+    # One-time: every outstanding OTP for this account dies now.
+    db.execute("UPDATE login_otps SET used=1 WHERE user_id=?",
+               (g.user["id"],))
+    db.commit()
+    token = make_token(g.user["id"], g.user.get("token_version") or 0,
+                       scope="super_admin",
+                       ttl_seconds=ADMIN_TOKEN_TTL_SECONDS)
+    return jsonify({"admin_token": token,
+                    "expires_in": ADMIN_TOKEN_TTL_SECONDS,
+                    "user": public_user(g.user)})
+
+
+def _ist_day_utc_range(day):
+    """UTC [start, end) text bounds for one IST calendar day, matching
+    the 'YYYY-MM-DD HH:MM:SS' UTC text stored in created_at/ts."""
+    start = datetime(day.year, day.month, day.day, tzinfo=IST) \
+        .astimezone(timezone.utc)
+    fmt = "%Y-%m-%d %H:%M:%S"
+    return start.strftime(fmt), (start + timedelta(days=1)).strftime(fmt)
+
+
+def _parse_stored_ts(value):
+    try:
+        dt = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+    except (TypeError, ValueError):
+        return None
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt
+
+
+@app.get("/api/admin/dashboard")
+@super_admin_required
+def admin_dashboard():
+    """Everything the Super Admin panel shows, in one call. Counts are
+    read live from the database - the panel never shows a number the
+    bank/users table does not back."""
+    db = get_db()
+    today = today_ist()
+    t_start, t_end = _ist_day_utc_range(today)
+
+    def one(sql, params=()):
+        return db.execute(sql, params).fetchone()["n"]
+
+    users = {
+        "total": one("SELECT COUNT(*) AS n FROM users"),
+        "verified": one("SELECT COUNT(*) AS n FROM users "
+                        "WHERE email_verified=1"),
+        "signups_today": one(
+            "SELECT COUNT(*) AS n FROM users "
+            "WHERE created_at>=? AND created_at<?", (t_start, t_end)),
+        "paid": one("SELECT COUNT(*) AS n FROM users "
+                    "WHERE plan='pro49'"),
+    }
+    # Signups per IST day, last 7 days (today included).
+    week_start, _ = _ist_day_utc_range(today - timedelta(days=6))
+    per_day = {(today - timedelta(days=i)).isoformat(): 0
+               for i in range(6, -1, -1)}
+    for r in db.execute(
+            "SELECT created_at FROM users WHERE created_at>=?",
+            (week_start,)):
+        dt = _parse_stored_ts(r["created_at"])
+        if dt:
+            key = dt.astimezone(IST).date().isoformat()
+            if key in per_day:
+                per_day[key] += 1
+    users["signups_last_7_days"] = [
+        {"date": d, "count": per_day[d]} for d in sorted(per_day)]
+
+    q = (request.args.get("q") or "").strip()[:100]
+    recent_sql = (
+        "SELECT u.id, u.name, u.email, u.plan, u.email_verified, "
+        "u.lang, u.created_at, "
+        "(SELECT COUNT(*) FROM attempts a WHERE a.user_id=u.id) "
+        "AS attempts FROM users u ")
+    recent_params = ()
+    if q:
+        # Parameterised LIKE; %/_ in the search text are escaped so
+        # they cannot widen the match. (Translator turns LIKE into
+        # ILIKE on Postgres, so search is case-insensitive there;
+        # SQLite LIKE is case-insensitive for ASCII by default.)
+        like = "%" + q.replace("\\", "\\\\").replace("%", "\\%") \
+                      .replace("_", "\\_") + "%"
+        recent_sql += ("WHERE (u.email LIKE ? ESCAPE '\\' "
+                       "OR u.name LIKE ? ESCAPE '\\') ")
+        recent_params = (like, like)
+    recent_sql += "ORDER BY u.id DESC LIMIT 50"
+    recent_users = [{
+        "id": r["id"], "name": r["name"], "email": r["email"],
+        "plan": normalise_plan(r["plan"]),
+        "email_verified": bool(r["email_verified"]),
+        "lang": norm_lang(r["lang"]) or "en",
+        "created_at": str(r["created_at"]) if r["created_at"] else None,
+        "attempts": r["attempts"],
+    } for r in db.execute(recent_sql, recent_params)]
+
+    activity = {
+        "attempts_total": one("SELECT COUNT(*) AS n FROM attempts"),
+        "attempts_today": one(
+            "SELECT COUNT(*) AS n FROM attempts "
+            "WHERE ts>=? AND ts<?", (t_start, t_end)),
+        "active_users_today": one(
+            "SELECT COUNT(DISTINCT user_id) AS n FROM attempts "
+            "WHERE ts>=? AND ts<?", (t_start, t_end)),
+        "tests_total": one("SELECT COUNT(*) AS n FROM test_results"),
+        "pending_payment_orders": one(
+            "SELECT COUNT(*) AS n FROM payment_orders "
+            "WHERE status='pending'"),
+    }
+
+    bank = {
+        "total_questions": one("SELECT COUNT(*) AS n FROM questions"),
+        "exams": one("SELECT COUNT(*) AS n FROM exams"),
+        "exams_with_questions": one(
+            "SELECT COUNT(DISTINCT exam_id) AS n FROM questions"),
+        "subjects": one("SELECT COUNT(*) AS n FROM subjects"),
+        "topics": one("SELECT COUNT(*) AS n FROM topics"),
+        "with_solution": one(
+            "SELECT COUNT(*) AS n FROM questions WHERE solution "
+            "IS NOT NULL AND solution != ''"),
+        "with_hindi": one(
+            "SELECT COUNT(*) AS n FROM questions WHERE text_hi "
+            "IS NOT NULL AND text_hi != ''"),
+    }
+    years_row = db.execute(
+        "SELECT MIN(year) AS lo, MAX(year) AS hi FROM questions "
+        "WHERE year IS NOT NULL").fetchone()
+    bank["year_min"] = years_row["lo"]
+    bank["year_max"] = years_row["hi"]
+    bank["year_counts"] = {
+        str(r["year"]): r["n"] for r in db.execute(
+            "SELECT year, COUNT(*) AS n FROM questions "
+            "WHERE year IS NOT NULL GROUP BY year ORDER BY year")}
+
+    # Per-exam coverage, incl. the year-by-year split the founder
+    # asked for (which years of each exam are in, and how deep).
+    exam_years = {}
+    for r in db.execute(
+            "SELECT exam_id, year, COUNT(*) AS n FROM questions "
+            "WHERE year IS NOT NULL GROUP BY exam_id, year "
+            "ORDER BY year"):
+        exam_years.setdefault(r["exam_id"], {})[str(r["year"])] = r["n"]
+    exams_out = []
+    for e in sorted(db.execute("SELECT * FROM exams").fetchall(),
+                    key=lambda x: exam_sort_key(x["code"])):
+        n = one("SELECT COUNT(*) AS n FROM questions WHERE exam_id=?",
+                (e["id"],))
+        yrs = exam_years.get(e["id"], {})
+        exams_out.append({
+            "code": e["code"], "name": e["name"],
+            "category": exam_category(e["code"]),
+            "questions": n,
+            "subjects": one("SELECT COUNT(*) AS n FROM subjects "
+                            "WHERE exam_id=?", (e["id"],)),
+            "topics": one(
+                "SELECT COUNT(*) AS n FROM topics t "
+                "JOIN subjects s ON s.id=t.subject_id "
+                "WHERE s.exam_id=?", (e["id"],)),
+            "with_hindi": one(
+                "SELECT COUNT(*) AS n FROM questions WHERE exam_id=? "
+                "AND text_hi IS NOT NULL AND text_hi != ''",
+                (e["id"],)),
+            "with_solution": one(
+                "SELECT COUNT(*) AS n FROM questions WHERE exam_id=? "
+                "AND solution IS NOT NULL AND solution != ''",
+                (e["id"],)),
+            "year_min": min((int(y) for y in yrs), default=None),
+            "year_max": max((int(y) for y in yrs), default=None),
+            "years": yrs,
+        })
+    bank["exams_detail"] = exams_out
+
+    try:
+        db.execute("SELECT 1").fetchone()
+        db_status = "ok"
+    except Exception:
+        db_status = "error"
+    health = {
+        "db": db_status,
+        "db_engine": "postgres" if USE_POSTGRES else "sqlite",
+        "email_configured": _email_configured(),
+        "email_providers": {
+            "brevo": bool(_brevo_api_key()),
+            "resend": bool(_resend_api_key()),
+            "smtp": bool(os.environ.get("SMTP_HOST", "").strip()),
+        },
+        "payments_enabled": PAYMENTS_ENABLED,
+        "google_login_enabled": GOOGLE_LOGIN_ENABLED,
+        "production": IS_PRODUCTION,
+        "server_time_ist": datetime.now(IST).strftime(
+            "%Y-%m-%d %H:%M:%S IST"),
+        "uptime_seconds": int(time.time() - _PROCESS_STARTED_AT),
+    }
+    return jsonify({
+        "admin_email": g.admin["email"],
+        "users": users, "recent_users": recent_users,
+        "activity": activity, "bank": bank, "health": health,
+    })
+
+
 @app.get("/api/admin/stats")
 @admin_required
 def admin_stats():
@@ -3912,9 +4867,13 @@ def admin_payment_decide(oid, decision):
     if decision == "approve":
         # If the admin UI sends what it verified against the bank
         # statement, it must match the order exactly (L13).
-        if confirm.get("confirm_amount") is not None and \
-                int(confirm["confirm_amount"]) != int(row["amount"]):
-            return jsonify({"error": msg("bad_request")}), 400
+        if confirm.get("confirm_amount") is not None:
+            try:
+                confirmed = int(confirm["confirm_amount"])
+            except (TypeError, ValueError):
+                return jsonify({"error": msg("bad_request")}), 400
+            if confirmed != int(row["amount"]):
+                return jsonify({"error": msg("bad_request")}), 400
         if confirm.get("confirm_utr") and \
                 str(confirm["confirm_utr"]).upper() != str(row["utr"] or ""):
             return jsonify({"error": msg("bad_request")}), 400
@@ -3946,6 +4905,178 @@ def admin_payment_decide(oid, decision):
     db.commit()
     row = db.execute("SELECT * FROM payment_orders WHERE id=?", (oid,)).fetchone()
     return jsonify({"order": order_dict(row), "plan_until": plan_until})
+
+
+
+# --------------------------------------------------------------------------
+# API: stream-wise Updates (public read, Super Admin write)
+# --------------------------------------------------------------------------
+@app.get("/api/updates")
+def updates_list():
+    """Updates for one exam/stream (its own + family-wide), newest
+    first, expired ones last and clearly marked. No exam param +
+    logged in = the user's target exam; guests get all exams."""
+    if rate_limited(f"updates:{client_ip()}", 120, 3600):
+        return too_many()
+    db = get_db()
+    exam = (request.args.get("exam") or "").strip().upper()
+    category = (request.args.get("category") or "").strip().lower()
+    if category and category not in UPDATE_CATEGORIES:
+        return jsonify({"error": msg("bad_request")}), 400
+    user = current_user()
+    selected = exam or None
+    if not selected and user and user.get("target_exam_id"):
+        row = db.execute("SELECT code FROM exams WHERE id=?",
+                         (user["target_exam_id"],)).fetchone()
+        if row:
+            selected = row["code"]
+    if selected and selected not in EXAM_NAMES \
+            and selected not in UPDATE_FAMILIES:
+        return jsonify({"error": msg("bad_request")}), 400
+    try:
+        limit = max(1, min(100, int(request.args.get("limit", 50))))
+    except (TypeError, ValueError):
+        limit = 50
+    include_expired = request.args.get("include_expired") == "1"
+    sql = ("SELECT * FROM exam_updates WHERE is_active=1 AND deleted=0")
+    params = []
+    if selected:
+        codes = update_exam_codes_for(selected)
+        sql += " AND exam_code IN (" + ",".join("?" * len(codes)) + ")"
+        params.extend(codes)
+    if category:
+        sql += " AND category=?"
+        params.append(category)
+    rows = db.execute(sql, tuple(params)).fetchall()
+    today = today_ist()
+    items = [update_dict(r, today) for r in rows]
+    # Live first (soonest deadline first), then dateless/newest, and
+    # expired always at the back - an old job never reads as current.
+    def sort_key(u):
+        expired = 1 if u["status"] == "expired" else 0
+        deadline = u["last_date"] or u["event_date"] or "9999-12-31"
+        posted = u["posted_date"] or ""
+        return (expired, deadline, _NegStr(posted), -u["id"])
+    items.sort(key=sort_key)
+    expired_count = sum(1 for u in items if u["status"] == "expired")
+    if not include_expired:
+        items = [u for u in items if u["status"] != "expired"]
+    total = len(items)
+    items = items[:limit]
+    counts = {}
+    for r in db.execute(
+            "SELECT exam_code, COUNT(*) AS n FROM exam_updates "
+            "WHERE is_active=1 AND deleted=0 GROUP BY exam_code"):
+        counts[r["exam_code"]] = r["n"]
+    return jsonify({
+        "updates": items, "total": total,
+        "expired_count": expired_count,
+        "selected_exam": selected,
+        "selected_exam_name": (EXAM_NAMES.get(selected)
+                               or UPDATE_FAMILIES.get(selected)),
+        "categories": list(UPDATE_CATEGORIES),
+        "families": [{"code": c, "name": n}
+                     for c, n in UPDATE_FAMILIES.items()],
+        "counts_by_exam": counts,
+        "today": today.isoformat(),
+    })
+
+
+class _NegStr(str):
+    """String that sorts descending inside an ascending tuple sort."""
+    def __lt__(self, other):
+        return str(self) > str(other)
+
+
+@app.get("/api/admin/updates")
+@super_admin_required
+def admin_updates_list():
+    rows = get_db().execute(
+        "SELECT * FROM exam_updates WHERE deleted=0 "
+        "ORDER BY id DESC LIMIT 200").fetchall()
+    today = today_ist()
+    return jsonify({"updates": [update_dict(r, today) for r in rows],
+                    "categories": list(UPDATE_CATEGORIES),
+                    "families": [{"code": c, "name": n}
+                                 for c, n in UPDATE_FAMILIES.items()]})
+
+
+@app.post("/api/admin/updates")
+@super_admin_required
+def admin_updates_create():
+    if rate_limited(f"admin-updates:{g.admin['id']}", 60, 3600):
+        return too_many()
+    data = request.get_json(force=True, silent=True) or {}
+    clean = validate_update_payload(data)
+    if clean is None:
+        return jsonify({"error": msg("update_invalid")}), 400
+    if not clean["posted_date"]:
+        clean["posted_date"] = today_str()
+    db = get_db()
+    cols = ("exam_code", "category", "title", "title_hi", "summary",
+            "summary_hi", "source_name", "source_url", "posted_date",
+            "last_date", "event_date")
+    cur = db.execute(
+        "INSERT INTO exam_updates(" + ", ".join(cols) +
+        ", created_by) VALUES (" + ", ".join("?" * len(cols)) + ", ?)"
+        + (" RETURNING id" if db.postgres else ""),
+        tuple(clean[c] for c in cols) + (g.admin["email"],))
+    uid = cur.fetchone()["id"] if db.postgres else cur.lastrowid
+    db.commit()
+    row = db.execute("SELECT * FROM exam_updates WHERE id=?",
+                     (uid,)).fetchone()
+    return jsonify({"update": update_dict(row)}), 201
+
+
+@app.patch("/api/admin/updates/<int:uid>")
+@super_admin_required
+def admin_updates_patch(uid):
+    db = get_db()
+    row = db.execute(
+        "SELECT * FROM exam_updates WHERE id=? AND deleted=0",
+        (uid,)).fetchone()
+    if not row:
+        return jsonify({"error": msg("update_not_found")}), 404
+    data = request.get_json(force=True, silent=True) or {}
+    merged = {k: row.get(k) for k in
+              ("exam_code", "category", "title", "title_hi", "summary",
+               "summary_hi", "source_name", "source_url", "posted_date",
+               "last_date", "event_date")}
+    for k in merged:
+        if k in data:
+            merged[k] = data[k]
+    clean = validate_update_payload(merged)
+    if clean is None:
+        return jsonify({"error": msg("update_invalid")}), 400
+    is_active = row.get("is_active", 1)
+    if "is_active" in data:
+        is_active = 1 if data["is_active"] else 0
+    cols = tuple(merged.keys())
+    db.execute(
+        "UPDATE exam_updates SET " +
+        ", ".join(c + "=?" for c in cols) +
+        ", is_active=? WHERE id=?",
+        tuple(clean[c] for c in cols) + (is_active, uid))
+    db.commit()
+    row = db.execute("SELECT * FROM exam_updates WHERE id=?",
+                     (uid,)).fetchone()
+    return jsonify({"update": update_dict(row)})
+
+
+@app.delete("/api/admin/updates/<int:uid>")
+@super_admin_required
+def admin_updates_delete(uid):
+    db = get_db()
+    row = db.execute(
+        "SELECT * FROM exam_updates WHERE id=? AND deleted=0",
+        (uid,)).fetchone()
+    if not row:
+        return jsonify({"error": msg("update_not_found")}), 404
+    # Soft delete: a deleted seed row must not resurrect on next boot.
+    db.execute("UPDATE exam_updates SET deleted=1, is_active=0 "
+               "WHERE id=?", (uid,))
+    db.commit()
+    return jsonify({"ok": True, "id": uid})
 
 
 # --------------------------------------------------------------------------
@@ -5076,6 +6207,15 @@ def pwa_icon(name):
     resp = Response(_icon_cache[name], mimetype="image/png")
     resp.headers["Cache-Control"] = "public, max-age=86400"
     return resp
+
+@app.get("/robots.txt")
+def robots_txt():
+    # Keep crawlers/scrapers out of the API (question bank harvesting);
+    # the landing page itself stays indexable.
+    from flask import Response
+    return Response("User-agent: *\nDisallow: /api/\n",
+                    mimetype="text/plain")
+
 
 @app.get("/privacy")
 def privacy_page():
