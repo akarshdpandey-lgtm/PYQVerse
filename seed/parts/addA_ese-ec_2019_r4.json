@@ -1,0 +1,496 @@
+[
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "ESE 2019 EC Prelims Paper-II Q4, GateForum solved paper; coaching key labelled, independently checked https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2019-Final-Prelims.pdf",
+  "subject": "Electronics",
+  "topic": "System stability",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "What is the range of values of a and b for which the linear time-invariant system with impulse response h[n] = a^n for n ≥ 0 and h[n] = b^n for n < 0 is stable?",
+  "options": [
+   "Both |a| < 1 and |b| > 1 are satisfied",
+   "Both |a| > 1 and |b| < 1 are satisfied",
+   "Both |a| > 1 and |b| > 1 are satisfied",
+   "Both |a| < 1 and |b| < 1 are satisfied"
+  ],
+  "answer": 0,
+  "solution": "Absolute summability needs the right-sided part to decay (|a|<1) and the left-sided part to decay as n→−∞ (|b|>1).",
+  "question_hi": "a और b के किन मानों के लिए आवेग अनुक्रिया h[n] = a^n (n ≥ 0) और h[n] = b^n (n < 0) वाला LTI तंत्र स्थिर है?",
+  "options_hi": [
+   "Both |a| < 1 and |b| > 1 are satisfied",
+   "Both |a| > 1 and |b| < 1 are satisfied",
+   "Both |a| > 1 and |b| > 1 are satisfied",
+   "Both |a| < 1 and |b| < 1 are satisfied"
+  ],
+  "solution_hi": "निरपेक्ष संकलनीयता हेतु दायाँ भाग घटे (|a|<1) और बायाँ भाग n→−∞ पर घटे (|b|>1)।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "ESE 2019 EC Prelims Paper-II Q8, GateForum solved paper; coaching key labelled, independently checked https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2019-Final-Prelims.pdf",
+  "subject": "Computer Organization",
+  "topic": "DMA",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A controller that takes control of the buses and transfers data directly between source and destination, bypassing the microprocessor, is known as",
+  "options": [
+   "DMA controller",
+   "Read-write controller",
+   "High-speed controller",
+   "Master-slave controller"
+  ],
+  "answer": 0,
+  "solution": "Direct Memory Access controller transfers data without CPU involvement per byte.",
+  "question_hi": "बसों का नियंत्रण लेकर माइक्रोप्रोसेसर को bypass करते हुए स्रोत से गंतव्य तक सीधे डेटा स्थानांतरित करने वाला नियंत्रक क्या कहलाता है?",
+  "options_hi": [
+   "DMA controller",
+   "Read-write controller",
+   "High-speed controller",
+   "Master-slave controller"
+  ],
+  "solution_hi": "DMA नियंत्रक प्रति बाइट CPU हस्तक्षेप के बिना डेटा स्थानांतरित करता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "ESE 2019 EC Prelims Paper-II Q9, GateForum solved paper; coaching key labelled, independently checked https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2019-Final-Prelims.pdf",
+  "subject": "Computer Organization",
+  "topic": "8085 instructions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 2-byte instruction which accepts the data from the input port specified in the second byte and loads it into the accumulator is",
+  "options": [
+   "OUT <8-bit port address>",
+   "IN <8-bit port address>",
+   "OUT R <8-bit port address>",
+   "IN R <8-bit port address>"
+  ],
+  "answer": 1,
+  "solution": "IN port-address loads the accumulator from the specified input port.",
+  "question_hi": "दूसरे बाइट में निर्दिष्ट निवेश पोर्ट से डेटा लेकर एक्युमुलेटर में लोड करने वाला 2-बाइट निर्देश कौन सा है?",
+  "options_hi": [
+   "OUT <8-bit port address>",
+   "IN <8-bit port address>",
+   "OUT R <8-bit port address>",
+   "IN R <8-bit port address>"
+  ],
+  "solution_hi": "IN पोर्ट-पता निर्दिष्ट निवेश पोर्ट से एक्युमुलेटर लोड करता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "ESE 2019 EC Prelims Paper-II Q13, GateForum solved paper; coaching key labelled, independently checked https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2019-Final-Prelims.pdf",
+  "subject": "Computer Organization",
+  "topic": "OSI model",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following is the correct combination for a layer providing a service by means of primitives in open systems interconnection?",
+  "options": [
+   "Request, Indication, Response and Confirm",
+   "Request, Inform, Response and Service",
+   "Request, Command, Response and Action",
+   "Request, Confirm, Indication and Action"
+  ],
+  "answer": 0,
+  "solution": "OSI service primitives are Request, Indication, Response and Confirm.",
+  "question_hi": "ओपन सिस्टम इंटरकनेक्शन में प्रिमिटिव द्वारा सेवा देने वाली परत का सही संयोजन कौन सा है?",
+  "options_hi": [
+   "Request, Indication, Response and Confirm",
+   "Request, Inform, Response and Service",
+   "Request, Command, Response and Action",
+   "Request, Confirm, Indication and Action"
+  ],
+  "solution_hi": "OSI सेवा प्रिमिटिव Request, Indication, Response और Confirm हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "ESE 2019 EC Prelims Paper-II Q14, GateForum solved paper; coaching key labelled, independently checked https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2019-Final-Prelims.pdf",
+  "subject": "Computer Organization",
+  "topic": "Network topology",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A network uses a fully interconnected mesh topology to connect 10 nodes together. The number of links required will be",
+  "options": [
+   "35",
+   "40",
+   "45",
+   "50"
+  ],
+  "answer": 2,
+  "solution": "Links = n(n−1)/2 = 10×9/2 = 45.",
+  "question_hi": "10 नोड जोड़ने के लिए पूर्णतः अंतःसंबद्ध मेश टोपोलॉजी में कितने लिंक चाहिए?",
+  "options_hi": [
+   "35",
+   "40",
+   "45",
+   "50"
+  ],
+  "solution_hi": "लिंक = n(n−1)/2 = 10×9/2 = 45।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "ESE 2019 EC Prelims Paper-II Q22, GateForum solved paper; coaching key labelled, independently checked https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2019-Final-Prelims.pdf (GateForum key B is wrong; independently corrected to C)",
+  "subject": "Communications",
+  "topic": "Optical instruments",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following instruments is useful while measuring the optical power as a function of wavelength?",
+  "options": [
+   "Optical power attenuator",
+   "Optical power meter",
+   "Optical spectrum analyzer",
+   "Optical return loss tester"
+  ],
+  "answer": 2,
+  "solution": "An optical spectrum analyzer displays power versus wavelength; a power meter gives total power only.",
+  "question_hi": "तरंगदैर्घ्य के फलन के रूप में ऑप्टिकल शक्ति मापने में कौन सा उपकरण उपयोगी है?",
+  "options_hi": [
+   "Optical power attenuator",
+   "Optical power meter",
+   "Optical spectrum analyzer",
+   "Optical return loss tester"
+  ],
+  "solution_hi": "ऑप्टिकल स्पेक्ट्रम विश्लेषक शक्ति बनाम तरंगदैर्घ्य दिखाता है; शक्ति मीटर केवल कुल शक्ति देता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "ESE 2019 EC Prelims Paper-II Q23, GateForum solved paper; coaching key labelled, independently checked https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2019-Final-Prelims.pdf",
+  "subject": "Communications",
+  "topic": "Optical monitoring",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Optical performance monitoring involves",
+  "options": [
+   "Transport layer monitoring, optical signal monitoring and protocol performance monitoring",
+   "Physical layer, network layer and application layer monitoring",
+   "Data-link layer, presentation layer and session layer monitoring",
+   "Transport layer, session layer and application layer monitoring"
+  ],
+  "answer": 0,
+  "solution": "Optical performance monitoring covers transport, optical-signal and protocol performance.",
+  "question_hi": "ऑप्टिकल प्रदर्शन निगरानी में क्या शामिल है?",
+  "options_hi": [
+   "Transport layer monitoring, optical signal monitoring and protocol performance monitoring",
+   "Physical layer, network layer and application layer monitoring",
+   "Data-link layer, presentation layer and session layer monitoring",
+   "Transport layer, session layer and application layer monitoring"
+  ],
+  "solution_hi": "ऑप्टिकल प्रदर्शन निगरानी में परिवहन, ऑप्टिकल-सिग्नल और प्रोटोकॉल प्रदर्शन शामिल हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "ESE 2019 Prelims Paper-I General Studies & Engineering Aptitude Q4; answer independently verified, official key not available online https://docs.aglasem.com/view/69e05c70-bb84-11ed-a426-0a5e36bc6706",
+  "subject": "General Awareness",
+  "topic": "Perfect competition",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "With respect to the conduct and performance of a company, 'perfect competition' refers to",
+  "options": [
+   "Large number of small firms producing differentiated products",
+   "Complete freedom in economic life and absence of rivalry among firms",
+   "Many companies selling similar products with free entry",
+   "Sole producer selling a distinct product"
+  ],
+  "answer": 2,
+  "solution": "Perfect competition: many sellers of homogeneous products with free entry and exit.",
+  "question_hi": "कंपनी के आचरण और प्रदर्शन के संदर्भ में 'पूर्ण प्रतिस्पर्धा' का अर्थ क्या है?",
+  "options_hi": [
+   "Large number of small firms producing differentiated products",
+   "Complete freedom in economic life and absence of rivalry among firms",
+   "Many companies selling similar products with free entry",
+   "Sole producer selling a distinct product"
+  ],
+  "solution_hi": "पूर्ण प्रतिस्पर्धा में समरूप उत्पादों के अनेक विक्रेता और स्वतंत्र प्रवेश-निकास होता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "ESE 2019 Prelims Paper-I General Studies & Engineering Aptitude Q5; answer independently verified, official key not available online https://docs.aglasem.com/view/69e05c70-bb84-11ed-a426-0a5e36bc6706",
+  "subject": "General Awareness",
+  "topic": "Securities marketing",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The cheapest method of marketing securities, with the only cost incurred being on sending 'letters of rights' to existing holders, is",
+  "options": [
+   "Public issue through prospectus method",
+   "Offer for sale method",
+   "Rights issue",
+   "Subscription by inside coterie method"
+  ],
+  "answer": 2,
+  "solution": "A rights issue to existing holders avoids prospectus and underwriting costs.",
+  "question_hi": "प्रतिभूतियों के विपणन की सबसे सस्ती विधि, जिसमें केवल मौजूदा धारकों को 'अधिकार पत्र' भेजने का खर्च होता है, कौन सी है?",
+  "options_hi": [
+   "Public issue through prospectus method",
+   "Offer for sale method",
+   "Rights issue",
+   "Subscription by inside coterie method"
+  ],
+  "solution_hi": "मौजूदा धारकों को राइट्स इश्यू में प्रॉस्पेक्टस और अभिगोपन खर्च नहीं होता।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "ESE 2019 Prelims Paper-I General Studies & Engineering Aptitude Q9; answer independently verified, official key not available online https://docs.aglasem.com/view/69e05c70-bb84-11ed-a426-0a5e36bc6706",
+  "subject": "General Awareness",
+  "topic": "Gold Monetisation Scheme",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following are the main objectives of the Gold Monetisation Scheme launched in the country? 1. To monetize gold holdings in the country 2. To increase export of gold from the country 3. To reduce India's import bill 4. To meet targets of reduction in fiscal deficit",
+  "options": [
+   "1 and 4 only",
+   "2 and 4 only",
+   "2 and 3 only",
+   "1 and 3 only"
+  ],
+  "answer": 3,
+  "solution": "The scheme mobilises domestic gold holdings and thereby reduces gold imports.",
+  "question_hi": "देश में शुरू स्वर्ण मुद्रीकरण योजना के मुख्य उद्देश्य कौन से हैं? 1. देश में स्वर्ण धारण का मुद्रीकरण 2. स्वर्ण निर्यात बढ़ाना 3. भारत का आयात बिल घटाना 4. राजकोषीय घाटा लक्ष्य पूरे करना।",
+  "options_hi": [
+   "1 and 4 only",
+   "2 and 4 only",
+   "2 and 3 only",
+   "1 and 3 only"
+  ],
+  "solution_hi": "योजना घरेलू स्वर्ण धारण जुटाकर स्वर्ण आयात घटाती है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "ESE 2019 Prelims Paper-I General Studies & Engineering Aptitude Q10; answer independently verified, official key not available online https://docs.aglasem.com/view/69e05c70-bb84-11ed-a426-0a5e36bc6706",
+  "subject": "General Awareness",
+  "topic": "Direction sense",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A person travelled by car 70 km towards north to A, then covered 30 km turning left to B. Again he turned towards left and travelled 110 km to C. Then he cycled at 10 km/hour towards the starting point. The time taken by him to reach the starting point from C will be",
+  "options": [
+   "3 hours",
+   "5 hours",
+   "7 hours",
+   "21 hours"
+  ],
+  "answer": 1,
+  "solution": "C is 30 km west and 40 km south of start, distance 50 km; at 10 km/h it takes 5 hours.",
+  "question_hi": "एक व्यक्ति कार से उत्तर 70 km A तक, फिर बाएँ मुड़कर 30 km B तक, फिर बाएँ मुड़कर 110 km C तक गया। फिर वह 10 km/घंटा से प्रारंभ बिंदु की ओर साइकिल चलाता है। C से प्रारंभ बिंदु तक समय कितना होगा?",
+  "options_hi": [
+   "3 hours",
+   "5 hours",
+   "7 hours",
+   "21 hours"
+  ],
+  "solution_hi": "C प्रारंभ से 30 km पश्चिम और 40 km दक्षिण है, दूरी 50 km; 10 km/घंटा से 5 घंटे लगेंगे।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "ESE 2019 Prelims Paper-I General Studies & Engineering Aptitude Q11; answer independently verified, official key not available online https://docs.aglasem.com/view/69e05c70-bb84-11ed-a426-0a5e36bc6706",
+  "subject": "General Awareness",
+  "topic": "Algebra",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A student purchases some books for Rs. 1600. If he had bought 8 more books for the same amount, each book would cost Rs. 10 less. The number of books he buys is",
+  "options": [
+   "30",
+   "32",
+   "34",
+   "36"
+  ],
+  "answer": 1,
+  "solution": "1600/x − 1600/(x+8) = 10 gives x²+8x−1280=0, so x = 32.",
+  "question_hi": "छात्र Rs. 1600 में कुछ पुस्तकें खरीदता है। उतनी ही राशि में 8 पुस्तकें अधिक खरीदने पर प्रत्येक पुस्तक Rs. 10 सस्ती होती। पुस्तकों की संख्या कितनी है?",
+  "options_hi": [
+   "30",
+   "32",
+   "34",
+   "36"
+  ],
+  "solution_hi": "1600/x − 1600/(x+8) = 10 से x = 32 मिलता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "ESE 2019 Prelims Paper-I General Studies & Engineering Aptitude Q15; answer independently verified, official key not available online https://docs.aglasem.com/view/69e05c70-bb84-11ed-a426-0a5e36bc6706",
+  "subject": "General Awareness",
+  "topic": "Average speed",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A tourist covers half of his journey by train at 60 km/h, half of the remainder by bus at 30 km/h and the rest by cycle at 10 km/h. The average speed of the tourist during the journey is",
+  "options": [
+   "36 km/h",
+   "33 km/h",
+   "24 km/h",
+   "18 km/h"
+  ],
+  "answer": 2,
+  "solution": "Time per unit distance = 0.5/60+0.25/30+0.25/10 = 1/24 h, so average speed is 24 km/h.",
+  "question_hi": "पर्यटक यात्रा का आधा भाग ट्रेन से 60 km/h, शेष का आधा बस से 30 km/h और बाकी साइकिल से 10 km/h तय करता है। औसत गति कितनी है?",
+  "options_hi": [
+   "36 km/h",
+   "33 km/h",
+   "24 km/h",
+   "18 km/h"
+  ],
+  "solution_hi": "प्रति इकाई दूरी समय = 0.5/60+0.25/30+0.25/10 = 1/24 घंटा, अतः औसत गति 24 km/h है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "ESE 2019 Prelims Paper-I General Studies & Engineering Aptitude Q16; answer independently verified, official key not available online https://docs.aglasem.com/view/69e05c70-bb84-11ed-a426-0a5e36bc6706",
+  "subject": "General Awareness",
+  "topic": "Geometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a lake, the tip of a bud of lotus is seen 10 cm above the surface of water. Forced by the wind, it gradually moved and just submerged at a distance of 30 cm. The depth of water at the root of the lotus plant will be",
+  "options": [
+   "40 cm",
+   "50 cm",
+   "60 cm",
+   "70 cm"
+  ],
+  "answer": 0,
+  "solution": "If depth is d, stem length d+10: (d+10)² = d²+30² gives d = 40 cm.",
+  "question_hi": "झील में कमल कली का सिरा जल सतह से 10 cm ऊपर दिखता है। हवा से झुककर वह 30 cm दूरी पर ठीक डूब जाता है। कमल जड़ पर जल की गहराई कितनी है?",
+  "options_hi": [
+   "40 cm",
+   "50 cm",
+   "60 cm",
+   "70 cm"
+  ],
+  "solution_hi": "गहराई d हो तो तना d+10: (d+10)² = d²+30² से d = 40 cm।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "ESE 2019 Prelims Paper-I General Studies & Engineering Aptitude Q17; answer independently verified, official key not available online https://docs.aglasem.com/view/69e05c70-bb84-11ed-a426-0a5e36bc6706",
+  "subject": "General Awareness",
+  "topic": "Profit and loss",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A man sold a chair and a table together for Rs. 7,600, thereby making a profit of 25% on the chair and 10% on the table. By selling them together for Rs. 7,500 he would make a profit of 10% on the chair and 20% on the table. Then the cost prices of the chair and table will be",
+  "options": [
+   "Rs. 3000 and Rs. 4000",
+   "Rs. 3500 and Rs. 4000",
+   "Rs. 3000 and Rs. 3500",
+   "Rs. 3500 and Rs. 3500"
+  ],
+  "answer": 2,
+  "solution": "Solving 1.25C+1.10T=7600 and 1.10C+1.20T=7500 gives C = Rs. 3000, T = Rs. 3500.",
+  "question_hi": "व्यक्ति कुर्सी और मेज़ साथ Rs. 7,600 में बेचकर कुर्सी पर 25% और मेज़ पर 10% लाभ कमाता है। Rs. 7,500 में बेचने पर कुर्सी पर 10% और मेज़ पर 20% लाभ होता। कुर्सी और मेज़ के क्रय मूल्य क्या हैं?",
+  "options_hi": [
+   "Rs. 3000 and Rs. 4000",
+   "Rs. 3500 and Rs. 4000",
+   "Rs. 3000 and Rs. 3500",
+   "Rs. 3500 and Rs. 3500"
+  ],
+  "solution_hi": "1.25C+1.10T=7600 और 1.10C+1.20T=7500 हल करने से C = Rs. 3000, T = Rs. 3500।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "ESE 2019 Prelims Paper-I General Studies & Engineering Aptitude Q18; answer independently verified, official key not available online https://docs.aglasem.com/view/69e05c70-bb84-11ed-a426-0a5e36bc6706",
+  "subject": "General Awareness",
+  "topic": "Circles",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In two concentric circles, a chord of length 80 cm of the larger circle becomes a tangent to the smaller circle whose radius is 9 cm. The radius of the larger circle will be",
+  "options": [
+   "13 cm",
+   "41 cm",
+   "52 cm",
+   "75 cm"
+  ],
+  "answer": 1,
+  "solution": "R² = 40²+9² = 1681, so R = 41 cm.",
+  "question_hi": "दो संकेंद्री वृत्तों में बड़े वृत्त की 80 cm जीवा छोटे वृत्त (त्रिज्या 9 cm) की स्पर्श रेखा है। बड़े वृत्त की त्रिज्या कितनी होगी?",
+  "options_hi": [
+   "13 cm",
+   "41 cm",
+   "52 cm",
+   "75 cm"
+  ],
+  "solution_hi": "R² = 40²+9² = 1681, अतः R = 41 cm।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "ESE 2019 Prelims Paper-I General Studies & Engineering Aptitude Q19; answer independently verified, official key not available online https://docs.aglasem.com/view/69e05c70-bb84-11ed-a426-0a5e36bc6706",
+  "subject": "General Awareness",
+  "topic": "Professional ethics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Professionals who breach the 'duty of care' are liable for injuries their negligence causes. This liability is commonly referred to as",
+  "options": [
+   "Professional offense",
+   "Professional negligence",
+   "Professional misdeed",
+   "Professional malpractice"
+  ],
+  "answer": 3,
+  "solution": "Breach of professional duty of care causing injury is professional malpractice.",
+  "question_hi": "'देखभाल के कर्तव्य' का उल्लंघन करने वाले पेशेवर अपनी लापरवाही से हुई क्षति के लिए उत्तरदायी हैं। यह दायित्व सामान्यतः क्या कहलाता है?",
+  "options_hi": [
+   "Professional offense",
+   "Professional negligence",
+   "Professional misdeed",
+   "Professional malpractice"
+  ],
+  "solution_hi": "देखभाल कर्तव्य के उल्लंघन से क्षति पेशेवर कदाचार (मालप्रैक्टिस) कहलाती है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "ESE 2019 Prelims Paper-I General Studies & Engineering Aptitude Q20; answer independently verified, official key not available online https://docs.aglasem.com/view/69e05c70-bb84-11ed-a426-0a5e36bc6706",
+  "subject": "General Awareness",
+  "topic": "Intellectual property",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Information used in a business, generally unknown to the public, that the company has taken strong measures to keep confidential is called",
+  "options": [
+   "A patent",
+   "A copyright",
+   "A trade secret",
+   "A trade mark"
+  ],
+  "answer": 2,
+  "solution": "Confidential business information protected by the company is a trade secret.",
+  "question_hi": "व्यवसाय में प्रयुक्त जानकारी, जो सामान्यतः जनता को अज्ञात है और कंपनी ने गोपनीय रखने के कड़े उपाय किए हैं, क्या कहलाती है?",
+  "options_hi": [
+   "A patent",
+   "A copyright",
+   "A trade secret",
+   "A trade mark"
+  ],
+  "solution_hi": "कंपनी द्वारा संरक्षित गोपनीय व्यावसायिक जानकारी व्यापार रहस्य कहलाती है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2019,
+  "source": "ESE 2019 Prelims Paper-I General Studies & Engineering Aptitude Q26; answer independently verified, official key not available online https://docs.aglasem.com/view/69e05c70-bb84-11ed-a426-0a5e36bc6706",
+  "subject": "General Awareness",
+  "topic": "Product management",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which term refers to a single person having authority to oversee all aspects of a product's production scheduling, inventory, distribution and sales?",
+  "options": [
+   "Project management",
+   "Product management",
+   "Commercial management",
+   "Venture management"
+  ],
+  "answer": 1,
+  "solution": "A product manager oversees all aspects of a product from scheduling to sales.",
+  "question_hi": "उत्पाद के उत्पादन समय-निर्धारण, भंडार, वितरण और बिक्री के सभी पहलुओं की देखरेख करने वाले एक व्यक्ति हेतु कौन सा शब्द है?",
+  "options_hi": [
+   "Project management",
+   "Product management",
+   "Commercial management",
+   "Venture management"
+  ],
+  "solution_hi": "उत्पाद प्रबंधक समय-निर्धारण से बिक्री तक उत्पाद के सभी पहलू देखता है।"
+ }
+]

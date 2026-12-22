@@ -1,0 +1,912 @@
+[
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q19 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Electrical Machines",
+  "topic": "Synchronous motor flux and no-load current",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The flux per pole in a synchronous motor with stator not connected to supply is phi1 and when connected to supply it is (3/4) phi1. The no-load current drawn from the supply under this condition would be",
+  "options": [
+   "Lagging the supply voltage",
+   "Leading the supply voltage",
+   "In phase with the supply voltage",
+   "Zero lag p.f."
+  ],
+  "answer": 0,
+  "solution": "Resultant flux is less than the field flux alone, so armature reaction is demagnetizing in effect and the no-load current lags the supply voltage (under-excited).",
+  "question_hi": "Stator supply से न जुड़ा होने पर synchronous motor में प्रति pole flux phi1 है और supply से जुड़ने पर (3/4) phi1 है। इस स्थिति में supply से लिया गया no-load current होगा",
+  "options_hi": [
+   "Supply voltage से lagging",
+   "Supply voltage से leading",
+   "Supply voltage के phase में",
+   "Zero lag p.f."
+  ],
+  "solution_hi": "Resultant flux अकेले field flux से कम है, अतः armature reaction प्रभाव में demagnetizing है और no-load current supply voltage से lag करता है (under-excited)।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q33 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Power Systems",
+  "topic": "Transmission line surge impedance loading",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A long overhead lossless power transmission line is terminated with its characteristic impedance. While the line is in operation",
+  "options": [
+   "A resonance of reactive powers occurs in the line",
+   "The line becomes purely inductive",
+   "The line becomes purely capacitive",
+   "There is no reflected wave on the line"
+  ],
+  "answer": 3,
+  "solution": "Termination in the characteristic (surge) impedance gives zero reflection coefficient, so there is no reflected wave.",
+  "question_hi": "लंबी overhead lossless power transmission line को उसके characteristic impedance से terminated किया गया है। Line के operation के दौरान",
+  "options_hi": [
+   "Line में reactive powers का resonance होता है",
+   "Line शुद्ध inductive बन जाती है",
+   "Line शुद्ध capacitive बन जाती है",
+   "Line पर कोई reflected wave नहीं होती"
+  ],
+  "solution_hi": "Characteristic (surge) impedance में termination से reflection coefficient शून्य होता है, अतः कोई reflected wave नहीं होती।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q35 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Power Systems",
+  "topic": "Turbo-generator frequency drop on load throw-on",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 100 MVA, 50 Hz turbo-generator operates at no load at 3000 rpm. A load of 25 MW is suddenly applied to the machine and the steam valve to the turbine commences to open after 0.6 seconds due to the governor time-lag. Assuming the inertia constant H = 5.0 kW-s per kVA of the generator rating, the frequency to which the generator voltage drops before the steam-flow commences to meet the new load is",
+  "options": [
+   "49.0 Hz",
+   "50.15 Hz",
+   "49.24 Hz",
+   "49.82 Hz"
+  ],
+  "answer": 2,
+  "solution": "Stored energy = 5 x 100 = 500 MJ. Energy lost in 0.6 s = 25 x 0.6 = 15 MJ. New frequency = 50 x sqrt((500-15)/500) = 49.24 Hz.",
+  "question_hi": "100 MVA, 50 Hz turbo-generator no load पर 3000 rpm पर चल रहा है। Machine पर अचानक 25 MW load लगाया जाता है और governor time-lag के कारण turbine का steam valve 0.6 second बाद खुलना शुरू होता है। Inertia constant H = 5.0 kW-s प्रति kVA मानते हुए, steam-flow शुरू होने से पहले generator voltage की frequency गिरकर होगी",
+  "options_hi": [
+   "49.0 Hz",
+   "50.15 Hz",
+   "49.24 Hz",
+   "49.82 Hz"
+  ],
+  "solution_hi": "Stored energy = 5 x 100 = 500 MJ। 0.6 s में खोई energy = 25 x 0.6 = 15 MJ। नई frequency = 50 x sqrt((500-15)/500) = 49.24 Hz।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q36 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Power Systems",
+  "topic": "Single line to ground fault sequence networks",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In case of single line to ground fault",
+  "options": [
+   "All sequence networks are connected in parallel",
+   "All sequence networks are connected in series",
+   "Positive and negative sequence networks are connected in parallel",
+   "Zero and negative sequence networks are connected in series"
+  ],
+  "answer": 1,
+  "solution": "For an LG fault the positive, negative and zero sequence networks are connected in series.",
+  "question_hi": "Single line to ground fault की स्थिति में",
+  "options_hi": [
+   "सभी sequence networks parallel में जुड़े होते हैं",
+   "सभी sequence networks series में जुड़े होते हैं",
+   "Positive और negative sequence networks parallel में जुड़े होते हैं",
+   "Zero और negative sequence networks series में जुड़े होते हैं"
+  ],
+  "solution_hi": "LG fault के लिए positive, negative और zero sequence networks series में जुड़े होते हैं।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q38 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Power Systems",
+  "topic": "Circuit breaker voltage range",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following circuit breakers has the lowest voltage range?",
+  "options": [
+   "SF6 circuit breaker",
+   "Air-blast circuit breaker",
+   "Tank type oil circuit breaker",
+   "Air-break circuit breaker"
+  ],
+  "answer": 3,
+  "solution": "Air-break circuit breakers are low-voltage devices (about 400 V to 12 kV), lower than SF6, air-blast and tank oil breakers.",
+  "question_hi": "निम्न में से किस circuit breaker की voltage range सबसे कम है?",
+  "options_hi": [
+   "SF6 circuit breaker",
+   "Air-blast circuit breaker",
+   "Tank type oil circuit breaker",
+   "Air-break circuit breaker"
+  ],
+  "solution_hi": "Air-break circuit breakers low-voltage devices हैं (लगभग 400 V से 12 kV), SF6, air-blast और tank oil breakers से कम।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q39 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Power Systems",
+  "topic": "HVDC harmonics reduction",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following will be provided to reduce the harmonics on the ac side of an HVDC transmission line?",
+  "options": [
+   "Synchronous motors in over excited condition",
+   "Shunt capacitor",
+   "Static compensator",
+   "Shunt filters"
+  ],
+  "answer": 3,
+  "solution": "AC-side harmonic filters connected in shunt absorb the converter harmonic currents in an HVDC station.",
+  "question_hi": "HVDC transmission line के ac side पर harmonics कम करने के लिए निम्न में से क्या दिया जाएगा?",
+  "options_hi": [
+   "Over excited स्थिति में synchronous motors",
+   "Shunt capacitor",
+   "Static compensator",
+   "Shunt filters"
+  ],
+  "solution_hi": "Shunt में जुड़े AC-side harmonic filters HVDC station में converter harmonic currents को absorb करते हैं।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q41 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Electronics",
+  "topic": "PNP transistor carrier flow",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "When a PNP transistor is properly biased, the holes from the emitter",
+  "options": [
+   "Diffuse through the base into the collector region",
+   "Recombine with the electrons in the base region",
+   "Recombine with the electrons in the emitter region",
+   "Diffuse through the emitter to collector"
+  ],
+  "answer": 0,
+  "solution": "In a properly biased PNP transistor, holes injected from the emitter diffuse across the thin base into the collector.",
+  "question_hi": "जब PNP transistor ठीक से biased हो, तो emitter से holes",
+  "options_hi": [
+   "Base से diffuse होकर collector region में जाते हैं",
+   "Base region में electrons से recombine होते हैं",
+   "Emitter region में electrons से recombine होते हैं",
+   "Emitter से diffuse होकर collector तक जाते हैं"
+  ],
+  "solution_hi": "ठीक से biased PNP transistor में emitter से injected holes पतले base को पार करके collector में diffuse होते हैं।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q40 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Power Electronics",
+  "topic": "McMurray inverter commutation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Modified McMurray full-bridge inverter works on",
+  "options": [
+   "Voltage commutation",
+   "Current commutation",
+   "Load commutation",
+   "Complementary commutation"
+  ],
+  "answer": 0,
+  "solution": "The modified McMurray full-bridge inverter uses voltage commutation (auxiliary thyristors and LC circuit apply reverse voltage to the main thyristors).",
+  "question_hi": "Modified McMurray full-bridge inverter कार्य करता है",
+  "options_hi": [
+   "Voltage commutation पर",
+   "Current commutation पर",
+   "Load commutation पर",
+   "Complementary commutation पर"
+  ],
+  "solution_hi": "Modified McMurray full-bridge inverter voltage commutation उपयोग करता है (auxiliary thyristors और LC circuit main thyristors पर reverse voltage लगाते हैं)।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q43 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Electronics",
+  "topic": "Silicon vs germanium diode",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A silicon diode is preferred to a germanium diode because of its",
+  "options": [
+   "Higher reverse current",
+   "Lower reverse current and higher reverse break down voltage",
+   "Higher reverse current and lower reverse break down voltage",
+   "None of the above"
+  ],
+  "answer": 1,
+  "solution": "Silicon has much lower reverse saturation current and higher reverse breakdown voltage than germanium.",
+  "question_hi": "Silicon diode को germanium diode की तुलना में पसंद किया जाता है क्योंकि उसका",
+  "options_hi": [
+   "Reverse current अधिक है",
+   "Reverse current कम और reverse break down voltage अधिक है",
+   "Reverse current अधिक और reverse break down voltage कम है",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "Silicon का reverse saturation current germanium से बहुत कम और reverse breakdown voltage अधिक होता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q44 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Electronics",
+  "topic": "Schottky diode characteristics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Compared to an ordinary semiconductor diode, a Schottky diode has",
+  "options": [
+   "Higher reverse saturation current and zero cut-in voltage",
+   "Higher reverse saturation current and higher cut-in voltage",
+   "Higher reverse saturation current and lower cut-in voltage",
+   "Lower reverse saturation current and lower cut-in voltage"
+  ],
+  "answer": 2,
+  "solution": "A Schottky (metal-semiconductor) diode has lower cut-in voltage and higher reverse saturation current than an ordinary PN diode.",
+  "question_hi": "साधारण semiconductor diode की तुलना में Schottky diode का होता है",
+  "options_hi": [
+   "अधिक reverse saturation current और शून्य cut-in voltage",
+   "अधिक reverse saturation current और अधिक cut-in voltage",
+   "अधिक reverse saturation current और कम cut-in voltage",
+   "कम reverse saturation current और कम cut-in voltage"
+  ],
+  "solution_hi": "Schottky (metal-semiconductor) diode का cut-in voltage साधारण PN diode से कम और reverse saturation current अधिक होता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q45 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Electronics",
+  "topic": "Hot carrier diode",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following is called 'hot carrier diode'?",
+  "options": [
+   "PIN diode",
+   "LED",
+   "Photo diode",
+   "Schottky diode"
+  ],
+  "answer": 3,
+  "solution": "The Schottky diode is called a hot-carrier diode because majority carriers cross the barrier with excess energy.",
+  "question_hi": "निम्न में से किसे 'hot carrier diode' कहते हैं?",
+  "options_hi": [
+   "PIN diode",
+   "LED",
+   "Photo diode",
+   "Schottky diode"
+  ],
+  "solution_hi": "Schottky diode को hot-carrier diode कहते हैं क्योंकि majority carriers अतिरिक्त energy के साथ barrier पार करते हैं।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q47 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Electronics",
+  "topic": "Voltage regulator ripple rejection",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Ripple-rejection ratio of voltage regulator is the ratio of",
+  "options": [
+   "Output voltage to input ripple voltage",
+   "Output power to input power of regulator",
+   "Input power to output power of regulator",
+   "Input ripple voltage to output ripple voltage"
+  ],
+  "answer": 3,
+  "solution": "Ripple rejection ratio = input ripple voltage / output ripple voltage.",
+  "question_hi": "Voltage regulator का ripple-rejection ratio अनुपात है",
+  "options_hi": [
+   "Output voltage और input ripple voltage का",
+   "Regulator की output power और input power का",
+   "Regulator की input power और output power का",
+   "Input ripple voltage और output ripple voltage का"
+  ],
+  "solution_hi": "Ripple rejection ratio = input ripple voltage / output ripple voltage।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q51 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Digital Circuits",
+  "topic": "K-map adjacency",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For a four variable K-Map, if each cell is assigned one integer value in range 0-15 then which are the cells adjacent to the cell corresponding to decimal value 7?",
+  "options": [
+   "3, 5, 6 and 8",
+   "3, 5, 10 and 11",
+   "3, 5, 6 and 15",
+   "4, 6, 8 and 15"
+  ],
+  "answer": 2,
+  "solution": "Adjacent cells differ in exactly one bit: 0111 neighbours are 0011=3, 0101=5, 0110=6 and 1111=15.",
+  "question_hi": "Four variable K-Map के लिए, यदि प्रत्येक cell को 0-15 range में एक integer मान दिया गया हो, तो decimal मान 7 वाले cell के adjacent cells कौन-से हैं?",
+  "options_hi": [
+   "3, 5, 6 and 8",
+   "3, 5, 10 and 11",
+   "3, 5, 6 and 15",
+   "4, 6, 8 and 15"
+  ],
+  "solution_hi": "Adjacent cells में ठीक एक bit भिन्न होता है: 0111 के पड़ोसी 0011=3, 0101=5, 0110=6 और 1111=15 हैं।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q53 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Digital Circuits",
+  "topic": "Quantization error",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "An analog voltage in the range of 0-8 V is divided in eight equal intervals for conversion to 3-bit digital output. The maximum quantization error is",
+  "options": [
+   "0 V",
+   "0.5 V",
+   "1.0 V",
+   "2.0 V"
+  ],
+  "answer": 1,
+  "solution": "Step size = 8/8 = 1 V. Maximum quantization error = step/2 = 0.5 V.",
+  "question_hi": "0-8 V range के analog voltage को 3-bit digital output में conversion के लिए आठ बराबर intervals में बाँटा गया है। अधिकतम quantization error है",
+  "options_hi": [
+   "0 V",
+   "0.5 V",
+   "1.0 V",
+   "2.0 V"
+  ],
+  "solution_hi": "Step size = 8/8 = 1 V। अधिकतम quantization error = step/2 = 0.5 V।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q54 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Digital Circuits",
+  "topic": "Boolean simplification",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The logic function A + BC is the simplified form of which of the following?",
+  "options": [
+   "AB + BC",
+   "A + ABC",
+   "ABC",
+   "(A + B)(A + C)"
+  ],
+  "answer": 3,
+  "solution": "By the distributive law, (A + B)(A + C) = A + AC + AB + BC = A + BC.",
+  "question_hi": "Logic function A + BC निम्न में से किसका simplified रूप है?",
+  "options_hi": [
+   "AB + BC",
+   "A + ABC",
+   "ABC",
+   "(A + B)(A + C)"
+  ],
+  "solution_hi": "Distributive law से, (A + B)(A + C) = A + AC + AB + BC = A + BC।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q55 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Computer",
+  "topic": "Program counter function",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Program counter in a digital computer",
+  "options": [
+   "Counts the numbers of programs run in the machine",
+   "Counts the number of times a subroutine is called",
+   "Counts the number of times the loops are executed",
+   "Points the memory address of the current or the next instruction to be executed"
+  ],
+  "answer": 3,
+  "solution": "The program counter holds the memory address of the next instruction to be executed.",
+  "question_hi": "Digital computer में program counter",
+  "options_hi": [
+   "Machine में चलाए गए programs की संख्या गिनता है",
+   "Subroutine कितनी बार called हुआ, गिनता है",
+   "Loops कितनी बार executed हुए, गिनता है",
+   "Execute होने वाले वर्तमान या अगले instruction के memory address को point करता है"
+  ],
+  "solution_hi": "Program counter execute होने वाले अगले instruction का memory address रखता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q58 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Digital Circuits",
+  "topic": "Synchronous counter maximum frequency",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 4-bit synchronous counter has flip-flops having propagation delay of 50 ns each and AND gates having propagation delay of 20 ns each. The maximum frequency of clock pulses can be",
+  "options": [
+   "20 MHz",
+   "50 MHz",
+   "14.3 MHz",
+   "5 MHz"
+  ],
+  "answer": 2,
+  "solution": "Minimum clock period = flip-flop delay + AND delay = 50 + 20 = 70 ns, so f_max = 1/70 ns = 14.3 MHz.",
+  "question_hi": "4-bit synchronous counter में flip-flops का propagation delay 50 ns प्रत्येक और AND gates का 20 ns प्रत्येक है। Clock pulses की अधिकतम frequency हो सकती है",
+  "options_hi": [
+   "20 MHz",
+   "50 MHz",
+   "14.3 MHz",
+   "5 MHz"
+  ],
+  "solution_hi": "न्यूनतम clock period = flip-flop delay + AND delay = 50 + 20 = 70 ns, अतः f_max = 1/70 ns = 14.3 MHz।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q59 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Digital Circuits",
+  "topic": "Self-starting counter",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A self-starting counter is one that can start",
+  "options": [
+   "The sequence from initial count and continues its sequence",
+   "The sequence from any state among the sequence and continues its normal count sequence",
+   "From any state but eventually reaches the required count sequence",
+   "None of the above"
+  ],
+  "answer": 2,
+  "solution": "A self-starting counter eventually enters the required count sequence from any starting state, including unused states.",
+  "question_hi": "Self-starting counter वह है जो शुरू कर सकता है",
+  "options_hi": [
+   "Initial count से sequence और अपनी sequence जारी रखता है",
+   "Sequence के किसी state से sequence और सामान्य count sequence जारी रखता है",
+   "किसी भी state से पर अंततः आवश्यक count sequence तक पहुँचता है",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "Self-starting counter किसी भी starting state, unused states सहित, से अंततः आवश्यक count sequence में प्रवेश करता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q61 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Computer",
+  "topic": "8085 DAD H instruction",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 'DAD H' instruction is the same as shifting each bit by one position to the",
+  "options": [
+   "Left",
+   "Right",
+   "Left with a zero inserted in LSB position",
+   "Right with a zero inserted in LSB position"
+  ],
+  "answer": 2,
+  "solution": "DAD H adds HL to itself, doubling it, which is a left shift with zero inserted in the LSB.",
+  "question_hi": "'DAD H' instruction प्रत्येक bit को एक position shift करने के समान है",
+  "options_hi": [
+   "बाईं ओर",
+   "दाईं ओर",
+   "बाईं ओर, LSB position में शून्य डालकर",
+   "दाईं ओर, LSB position में शून्य डालकर"
+  ],
+  "solution_hi": "DAD H, HL को स्वयं में जोड़कर दोगुना करता है, जो LSB में शून्य डालकर left shift है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q64 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Computer",
+  "topic": "8085 TRAP interrupt address",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In 8085 microprocessor, the address for 'TRAP' interrupt is",
+  "options": [
+   "0024 H",
+   "002C H",
+   "0034 H",
+   "003C H"
+  ],
+  "answer": 0,
+  "solution": "TRAP is RST 4.5, so its vector address is 4.5 x 8 = 36 = 0024H.",
+  "question_hi": "8085 microprocessor में 'TRAP' interrupt का address है",
+  "options_hi": [
+   "0024 H",
+   "002C H",
+   "0034 H",
+   "003C H"
+  ],
+  "solution_hi": "TRAP, RST 4.5 है, अतः इसका vector address 4.5 x 8 = 36 = 0024H है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q65 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Computer",
+  "topic": "8085 flag register undefined bits",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Assuming LSB is at position 0 and MSB at position 7, which bit positions are not used (undefined) in Flag Register of an 8085 microprocessor?",
+  "options": [
+   "1, 3, 5",
+   "2, 3, 5",
+   "1, 2, 5",
+   "1, 3, 4"
+  ],
+  "answer": 0,
+  "solution": "8085 flags are S Z - AC - P - CY at bits 7 to 0, so bits 1, 3 and 5 are undefined.",
+  "question_hi": "LSB position 0 और MSB position 7 पर मानते हुए, 8085 microprocessor के Flag Register में कौन-सी bit positions उपयोग नहीं होतीं (undefined)?",
+  "options_hi": [
+   "1, 3, 5",
+   "2, 3, 5",
+   "1, 2, 5",
+   "1, 3, 4"
+  ],
+  "solution_hi": "8085 flags bits 7 से 0 पर S Z - AC - P - CY हैं, अतः bits 1, 3 और 5 undefined हैं।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q67 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Computer",
+  "topic": "8085 register pair instructions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What will be the contents of DE and HL register pairs respectively after the execution of the following instructions? LXI H, 2500H; LXI D, 0200H; DAD D; XCHG",
+  "options": [
+   "0200H, 2500H",
+   "0200H, 2700H",
+   "2500H, 0200H",
+   "2700H, 0200H"
+  ],
+  "answer": 3,
+  "solution": "DAD D makes HL = 2500H + 0200H = 2700H. XCHG exchanges HL and DE, giving DE = 2700H and HL = 0200H.",
+  "question_hi": "निम्न instructions के execution के बाद DE और HL register pairs की contents क्रमशः क्या होंगी? LXI H, 2500H; LXI D, 0200H; DAD D; XCHG",
+  "options_hi": [
+   "0200H, 2500H",
+   "0200H, 2700H",
+   "2500H, 0200H",
+   "2700H, 0200H"
+  ],
+  "solution_hi": "DAD D से HL = 2500H + 0200H = 2700H होता है। XCHG, HL और DE को exchange करता है, जिससे DE = 2700H और HL = 0200H मिलता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q69 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Computer",
+  "topic": "8085 XCHG instruction",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "XCHG instruction of 8085 exchanges the content of",
+  "options": [
+   "Top of stack with contents of register pair",
+   "BC and DE register pairs",
+   "HL and DE register pairs",
+   "None of the above"
+  ],
+  "answer": 2,
+  "solution": "XCHG exchanges the contents of the HL and DE register pairs.",
+  "question_hi": "8085 की XCHG instruction contents को exchange करती है",
+  "options_hi": [
+   "Stack के top को register pair की contents से",
+   "BC और DE register pairs को",
+   "HL और DE register pairs को",
+   "उपरोक्त में से कोई नहीं"
+  ],
+  "solution_hi": "XCHG, HL और DE register pairs की contents को exchange करती है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q71 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Digital Circuits",
+  "topic": "Ripple counter division ratio",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A ripple counter with n flip-flops can function as a",
+  "options": [
+   "n:1 counter",
+   "(n/2):1 counter",
+   "2n:1 counter",
+   "2^n:1 counter"
+  ],
+  "answer": 3,
+  "solution": "n flip-flops give 2^n states, so the counter divides the clock frequency by 2^n.",
+  "question_hi": "n flip-flops वाला ripple counter कार्य कर सकता है",
+  "options_hi": [
+   "n:1 counter के रूप में",
+   "(n/2):1 counter के रूप में",
+   "2n:1 counter के रूप में",
+   "2^n:1 counter के रूप में"
+  ],
+  "solution_hi": "n flip-flops से 2^n states मिलते हैं, अतः counter clock frequency को 2^n से divide करता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q73 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Computer",
+  "topic": "Assembly language fields order",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Each instruction in an assembly language program has the following fields: 1. Label field 2. Mnemonic field 3. Operand field 4. Comment field. What is the correct sequence of these fields?",
+  "options": [
+   "1, 2, 3 and 4",
+   "2, 1, 4 and 3",
+   "1, 3, 2 and 4",
+   "2, 4, 1 and 3"
+  ],
+  "answer": 0,
+  "solution": "Assembly statement order is label, mnemonic (opcode), operand, then comment.",
+  "question_hi": "Assembly language program में प्रत्येक instruction के fields हैं: 1. Label field 2. Mnemonic field 3. Operand field 4. Comment field। इन fields का सही क्रम क्या है?",
+  "options_hi": [
+   "1, 2, 3 and 4",
+   "2, 1, 4 and 3",
+   "1, 3, 2 and 4",
+   "2, 4, 1 and 3"
+  ],
+  "solution_hi": "Assembly statement का क्रम label, mnemonic (opcode), operand, फिर comment है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q77 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Computer",
+  "topic": "Memory mapped I/O 8085",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In 8085 microprocessor with memory mapped I/O, which one of the following is correct?",
+  "options": [
+   "I/O devices have 16 bit addresses",
+   "I/O devices are accessed during IN and OUT instructions",
+   "There can be a maximum of 256 input and 256 output devices",
+   "Logic operations cannot be performed"
+  ],
+  "answer": 0,
+  "solution": "In memory-mapped I/O, devices are given 16-bit memory addresses and accessed with memory-reference instructions, not IN/OUT.",
+  "question_hi": "Memory mapped I/O वाले 8085 microprocessor में निम्न में से कौन सही है?",
+  "options_hi": [
+   "I/O devices के 16 bit addresses होते हैं",
+   "I/O devices IN और OUT instructions के दौरान accessed होते हैं",
+   "अधिकतम 256 input और 256 output devices हो सकते हैं",
+   "Logic operations नहीं किए जा सकते"
+  ],
+  "solution_hi": "Memory-mapped I/O में devices को 16-bit memory addresses दिए जाते हैं और memory-reference instructions से access किया जाता है, IN/OUT से नहीं।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q79 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Computer",
+  "topic": "DMA cycle stealing",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The DMA transfer technique where one word data is transferred at a time is called",
+  "options": [
+   "Cycle stealing",
+   "Memory stealing",
+   "Hand shaking",
+   "Interleaving"
+  ],
+  "answer": 0,
+  "solution": "In cycle-stealing DMA, one word is transferred at a time by stealing a bus cycle from the CPU.",
+  "question_hi": "DMA transfer technique जिसमें एक बार में एक word data transfer होता है, कहलाती है",
+  "options_hi": [
+   "Cycle stealing",
+   "Memory stealing",
+   "Hand shaking",
+   "Interleaving"
+  ],
+  "solution_hi": "Cycle-stealing DMA में CPU से bus cycle चुराकर एक बार में एक word transfer होता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q84 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Signals and Systems",
+  "topic": "FM transmitted power",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In FM modulation, when the modulation index increases, the transmitted power is",
+  "options": [
+   "Increased",
+   "Decreased",
+   "Unchanged",
+   "Not related"
+  ],
+  "answer": 2,
+  "solution": "FM transmitted power depends only on carrier amplitude, Pt = Ac^2/2, independent of modulation index.",
+  "question_hi": "FM modulation में, जब modulation index बढ़ता है, तो transmitted power",
+  "options_hi": [
+   "बढ़ जाती है",
+   "घट जाती है",
+   "अपरिवर्तित रहती है",
+   "संबंधित नहीं है"
+  ],
+  "solution_hi": "FM transmitted power केवल carrier amplitude पर निर्भर करती है, Pt = Ac^2/2, modulation index से स्वतंत्र।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q87 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Signals and Systems",
+  "topic": "PCM encoder range",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In a PCM system, a five bit-encoder is used. If the difference between two consecutive levels is 1 V, then the range of the encoder is",
+  "options": [
+   "0-31 V",
+   "0-30 V",
+   "1-32 V",
+   "1-30 V"
+  ],
+  "answer": 0,
+  "solution": "5 bits give 32 levels; with 1 V spacing from 0, the levels run from 0 V to 31 V.",
+  "question_hi": "PCM system में five bit-encoder उपयोग किया गया है। यदि दो consecutive levels के बीच अंतर 1 V हो, तो encoder की range है",
+  "options_hi": [
+   "0-31 V",
+   "0-30 V",
+   "1-32 V",
+   "1-30 V"
+  ],
+  "solution_hi": "5 bits से 32 levels मिलते हैं; 0 से 1 V spacing पर levels 0 V से 31 V तक जाते हैं।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q92 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Power Electronics",
+  "topic": "SCR string efficiency",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Maximum string efficiency is achieved when",
+  "options": [
+   "Uniform distribution of voltage across SCRs in a string appears",
+   "Uneven voltage distribution of voltages across SCRs in a string appears",
+   "One of the SCRs shares maximum voltage and rest share same voltage in a string",
+   "Derating factor = 1 - string efficiency"
+  ],
+  "answer": 0,
+  "solution": "String efficiency is maximum (unity) when voltage is uniformly distributed across all SCRs in the string.",
+  "question_hi": "अधिकतम string efficiency तब प्राप्त होती है जब",
+  "options_hi": [
+   "String में SCRs पर voltage का uniform distribution होता है",
+   "String में SCRs पर voltages का uneven distribution होता है",
+   "एक SCR अधिकतम voltage लेता है और बाकी string में समान voltage लेते हैं",
+   "Derating factor = 1 - string efficiency"
+  ],
+  "solution_hi": "String efficiency अधिकतम (unity) तब होती है जब voltage string के सभी SCRs पर uniform रूप से वितरित हो।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q93 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Power Electronics",
+  "topic": "Half-wave controlled rectifier average voltage",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For a firing angle of 60 degrees in respect of a single-phase half-wave controlled rectifier with resistive load supplied from a 230 V (rms), 50 Hz supply, the average output voltage would be",
+  "options": [
+   "52 V",
+   "77.5 V",
+   "104 V",
+   "155 V"
+  ],
+  "answer": 1,
+  "solution": "Vo(avg) = (Vm/2pi)(1 + cos alpha) = (230 x 1.414 / 6.283)(1 + cos 60) = 77.5 V.",
+  "question_hi": "230 V (rms), 50 Hz supply से resistive load वाले single-phase half-wave controlled rectifier के लिए 60 degrees firing angle पर average output voltage होगा",
+  "options_hi": [
+   "52 V",
+   "77.5 V",
+   "104 V",
+   "155 V"
+  ],
+  "solution_hi": "Vo(avg) = (Vm/2pi)(1 + cos alpha) = (230 x 1.414 / 6.283)(1 + cos 60) = 77.5 V।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q94 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Power Electronics",
+  "topic": "Three-phase bridge rectifier ripple frequency",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The frequency of ripple in the output voltage of a three phase controlled bridge rectifier depends on",
+  "options": [
+   "Firing angle",
+   "Load inductance",
+   "Load resistance",
+   "Supply frequency"
+  ],
+  "answer": 3,
+  "solution": "Ripple frequency is six times the supply frequency for a three-phase bridge, so it depends on supply frequency.",
+  "question_hi": "Three phase controlled bridge rectifier के output voltage में ripple की frequency निर्भर करती है",
+  "options_hi": [
+   "Firing angle पर",
+   "Load inductance पर",
+   "Load resistance पर",
+   "Supply frequency पर"
+  ],
+  "solution_hi": "Three-phase bridge के लिए ripple frequency supply frequency की छह गुना होती है, अतः supply frequency पर निर्भर करती है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q97 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Power Electronics",
+  "topic": "IGBT statements",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the following statements about IGBT: 1. It has high input impedance. 2. It has low ON state voltage drop. 3. Its switching speed is higher than that of the MOSFET. 4. It is a voltage controlled device. Which of the above statements are correct?",
+  "options": [
+   "1, 2 and 3 only",
+   "2, 3 and 4 only",
+   "1, 2 and 4 only",
+   "1, 2, 3 and 4"
+  ],
+  "answer": 2,
+  "solution": "IGBT has high input impedance, low ON-state drop and is voltage controlled, but it switches slower than a MOSFET.",
+  "question_hi": "IGBT के बारे में कथन: 1. इसका input impedance अधिक है। 2. इसका ON state voltage drop कम है। 3. इसकी switching speed MOSFET से अधिक है। 4. यह voltage controlled device है। कौन-से कथन सही हैं?",
+  "options_hi": [
+   "केवल 1, 2 और 3",
+   "केवल 2, 3 और 4",
+   "केवल 1, 2 और 4",
+   "1, 2, 3 और 4"
+  ],
+  "solution_hi": "IGBT का input impedance अधिक, ON-state drop कम है और यह voltage controlled है, पर MOSFET से धीरे switch करता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q101 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Power Electronics",
+  "topic": "Dual converter DC motor drive",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "It is required to control the speed and braking operation of a dc shunt motor in both the directions of rotation. The most suitable power electronic circuit will be",
+  "options": [
+   "A half-controlled converter",
+   "A fully-controlled converter",
+   "A diode-bridge converter",
+   "A dual converter"
+  ],
+  "answer": 3,
+  "solution": "A dual converter allows four-quadrant operation, giving speed control and braking in both directions of rotation.",
+  "question_hi": "Dc shunt motor की speed और braking operation को rotation की दोनों दिशाओं में control करना आवश्यक है। सबसे उपयुक्त power electronic circuit होगा",
+  "options_hi": [
+   "Half-controlled converter",
+   "Fully-controlled converter",
+   "Diode-bridge converter",
+   "Dual converter"
+  ],
+  "solution_hi": "Dual converter four-quadrant operation देता है, जिससे rotation की दोनों दिशाओं में speed control और braking मिलती है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2015,
+  "source": "UPSC ESE 2015 Electrical Engineering Objective Paper-II Set-A Q103 — https://www.scribd.com/document/393416115/EE-ESE-2015-Objective-Paper-II-Set-A-new3-pdf (GateForum solved paper); official key not available online; answer independently verified",
+  "subject": "Power Electronics",
+  "topic": "Full-bridge inverter fundamental voltage",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For a 1-phase full-bridge inverter fed from 48 V dc and connected to load resistance of 2.4 ohm, the rms value of fundamental component of output voltage is",
+  "options": [
+   "20 V",
+   "21.6 V",
+   "34.4 V",
+   "43.2 V"
+  ],
+  "answer": 3,
+  "solution": "Fundamental rms = (4 Vs / pi) / sqrt(2) = 4 x 48 / (3.1416 x 1.414) = 43.2 V.",
+  "question_hi": "48 V dc से fed और 2.4 ohm load resistance से जुड़े 1-phase full-bridge inverter के लिए output voltage के fundamental component का rms मान है",
+  "options_hi": [
+   "20 V",
+   "21.6 V",
+   "34.4 V",
+   "43.2 V"
+  ],
+  "solution_hi": "Fundamental rms = (4 Vs / pi) / sqrt(2) = 4 x 48 / (3.1416 x 1.414) = 43.2 V।"
+ }
+]

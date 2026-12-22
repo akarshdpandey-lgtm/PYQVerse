@@ -1,0 +1,600 @@
+[
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "ESE 2020 EC Prelims Paper-II Q1, GateForum solved paper; coaching key labelled, independently checked https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf",
+  "subject": "Electrical Engineering",
+  "topic": "Rectifiers",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A three-phase full-wave rectifier with resistive load has a ripple factor of",
+  "options": [
+   "0.482",
+   "1.000",
+   "0.055",
+   "0.500"
+  ],
+  "answer": 2,
+  "solution": "The six-pulse output has low ripple, about 0.055 (5.5%).",
+  "question_hi": "प्रतिरोधी भार वाले त्रि-फेज़ पूर्ण-तरंग दिष्टकारी का ऊर्मिका गुणांक कितना है?",
+  "options_hi": [
+   "0.482",
+   "1.000",
+   "0.055",
+   "0.500"
+  ],
+  "solution_hi": "छह-पल्स निर्गम में ऊर्मिका कम, लगभग 0.055 होती है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "ESE 2020 EC Prelims Paper-II Q3, GateForum solved paper; coaching key labelled, independently checked https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf",
+  "subject": "Electronics",
+  "topic": "Differential amplifier CMRR",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "In a differential amplifier, there are two sets of input signals. In the first set, v1 = +50 µV and v2 = −50 µV, and in the second set, v1 = 1050 µV and v2 = 950 µV. If the common-mode rejection ratio is 100, the percentage difference in the output voltage for the two sets of input signals will be",
+  "options": [
+   "10%",
+   "15%",
+   "20%",
+   "25%"
+  ],
+  "answer": 0,
+  "solution": "Differential input is 100 µV in both; second set adds common-mode 1000 µV/CMRR = 10 µV, i.e. 10% more output.",
+  "question_hi": "विभेदक प्रवर्धक में निवेश के दो सेट हैं: पहले में v1=+50 µV, v2=−50 µV; दूसरे में v1=1050 µV, v2=950 µV। CMRR 100 है तो निर्गम वोल्टेज में प्रतिशत अंतर कितना होगा?",
+  "options_hi": [
+   "10%",
+   "15%",
+   "20%",
+   "25%"
+  ],
+  "solution_hi": "दोनों में विभेदक निवेश 100 µV है; दूसरा सेट उभयनिष्ठ-मोड 1000 µV/100 = 10 µV जोड़ता है, अर्थात 10% अधिक निर्गम।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "ESE 2020 EC Prelims Paper-II Q4, GateForum solved paper; coaching key labelled, independently checked https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf",
+  "subject": "Digital Circuits",
+  "topic": "Ramp ADC",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A linear ramp ADC uses a 10-bit counting register and a 15 kHz clock frequency. The register output is 1111111111 when the input voltage is 100 mV. The required ramp rate-of-change and the ADC conversion time are nearly",
+  "options": [
+   "1.5 V/s and 75 ms",
+   "2.5 V/s and 90 ms",
+   "1.5 V/s and 90 ms",
+   "2.5 V/s and 75 ms"
+  ],
+  "answer": 0,
+  "solution": "Full count 1023 at 15 kHz takes about 68 ms (≈75 ms with overhead); ramp rate ≈ 0.1 V/0.068 s ≈ 1.5 V/s.",
+  "question_hi": "रैखिक रैंप ADC 10-बिट काउंटर और 15 kHz क्लॉक उपयोग करता है। निवेश 100 mV पर रजिस्टर 1111111111 है। रैंप दर और रूपांतरण समय लगभग कितने हैं?",
+  "options_hi": [
+   "1.5 V/s and 75 ms",
+   "2.5 V/s and 90 ms",
+   "1.5 V/s and 90 ms",
+   "2.5 V/s and 75 ms"
+  ],
+  "solution_hi": "15 kHz पर पूर्ण गणना 1023 में लगभग 68 ms लगते हैं; रैंप दर ≈ 0.1/0.068 ≈ 1.5 V/s।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "ESE 2020 EC Prelims Paper-II Q18, GateForum solved paper; coaching key labelled, independently checked https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf",
+  "subject": "Communications",
+  "topic": "Balanced modulator",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "An output of a balanced modulator contains",
+  "options": [
+   "Carrier, LSB and USB",
+   "Modulation frequency, carrier frequency and LSB",
+   "Modulation frequency, carrier frequency and USB",
+   "Modulation frequency, LSB and USB"
+  ],
+  "answer": 3,
+  "solution": "Balanced modulator suppresses the carrier, leaving sidebands (with modulating-frequency terms in the product).",
+  "question_hi": "संतुलित मॉड्युलेटर के निर्गम में क्या होता है?",
+  "options_hi": [
+   "Carrier, LSB and USB",
+   "Modulation frequency, carrier frequency and LSB",
+   "Modulation frequency, carrier frequency and USB",
+   "Modulation frequency, LSB and USB"
+  ],
+  "solution_hi": "संतुलित मॉड्युलेटर वाहक दबाकर पार्श्व-बैंड छोड़ता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "ESE 2020 EC Prelims Paper-II Q21, GateForum solved paper; coaching key labelled, independently checked https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf",
+  "subject": "Communications",
+  "topic": "Delta modulation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "To avoid slope-overload error in delta modulation, the maximum amplitude of the input signal is",
+  "options": [
+   "Δ/(2π f_m)",
+   "Δ sin(2π f_m)",
+   "2π f_m/Δ",
+   "Δ f_s/(2π f_m)"
+  ],
+  "answer": 3,
+  "solution": "Slope overload is avoided when 2π f_m A ≤ Δ f_s, i.e. A_max = Δ f_s/(2π f_m).",
+  "question_hi": "डेल्टा मॉड्युलेशन में ढाल-अतिभार त्रुटि से बचने हेतु निवेश सिग्नल का अधिकतम आयाम कितना है?",
+  "options_hi": [
+   "Δ/(2π f_m)",
+   "Δ sin(2π f_m)",
+   "2π f_m/Δ",
+   "Δ f_s/(2π f_m)"
+  ],
+  "solution_hi": "ढाल अतिभार तब नहीं होता जब 2π f_m A ≤ Δ f_s, अर्थात A_max = Δ f_s/(2π f_m)।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "ESE 2020 EC Prelims Paper-II Q24, GateForum solved paper; coaching key labelled, independently checked https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf",
+  "subject": "Communications",
+  "topic": "Optical fibre dispersion",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following types of fibre suffers from modal dispersion?",
+  "options": [
+   "Single-mode step-index fibre",
+   "Multimode graded-index fibre",
+   "Multimode step-index fibre",
+   "Single-mode graded-index fibre"
+  ],
+  "answer": 2,
+  "solution": "Multimode step-index fibre has the largest modal (intermodal) dispersion.",
+  "question_hi": "किस प्रकार के फाइबर में मोडल विक्षेपण होता है?",
+  "options_hi": [
+   "Single-mode step-index fibre",
+   "Multimode graded-index fibre",
+   "Multimode step-index fibre",
+   "Single-mode graded-index fibre"
+  ],
+  "solution_hi": "बहु-मोड स्टेप-इंडेक्स फाइबर में मोडल विक्षेपण सर्वाधिक होता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "ESE 2020 EC Prelims Paper-II Q25, GateForum solved paper; coaching key labelled, independently checked https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf",
+  "subject": "Electric Circuits",
+  "topic": "Inverse system",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An inductor is described by the input-output relation y(t) = (1/L) ∫ x(τ) dτ. The operation representing the inverse system x(t) will be",
+  "options": [
+   "L dy(t)/dt",
+   "L/y(t)",
+   "(1/L) dy(t)/dt",
+   "L y(t)"
+  ],
+  "answer": 0,
+  "solution": "Differentiating: x(t) = L dy/dt, the inductor voltage-current relation.",
+  "question_hi": "प्रेरक का निवेश-निर्गम संबंध y(t) = (1/L) ∫ x(τ) dτ है। व्युत्क्रम तंत्र x(t) का संक्रिया क्या होगा?",
+  "options_hi": [
+   "L dy(t)/dt",
+   "L/y(t)",
+   "(1/L) dy(t)/dt",
+   "L y(t)"
+  ],
+  "solution_hi": "अवकलन से x(t) = L dy/dt मिलता है, जो प्रेरक वोल्टेज-धारा संबंध है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "ESE 2020 EC Prelims Paper-II Q29, GateForum solved paper; coaching key labelled, independently checked https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf",
+  "subject": "Control Systems",
+  "topic": "Steady-state error",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A unity feedback system is characterised by the open-loop transfer function G(s) = 1/[s(0.5s+1)(0.2s+1)]. The steady-state errors for unit-step and unit-ramp inputs are respectively",
+  "options": [
+   "0 and 0",
+   "0 and 1",
+   "1 and 0",
+   "1 and 1"
+  ],
+  "answer": 1,
+  "solution": "Type-1 system: step error zero; K_v = 1, so ramp error = 1/K_v = 1.",
+  "question_hi": "एकक फीडबैक तंत्र का खुला-लूप स्थानांतरण फलन G(s) = 1/[s(0.5s+1)(0.2s+1)] है। इकाई-चरण और इकाई-रैंप निवेश हेतु स्थायी-अवस्था त्रुटियाँ क्रमशः क्या हैं?",
+  "options_hi": [
+   "0 and 0",
+   "0 and 1",
+   "1 and 0",
+   "1 and 1"
+  ],
+  "solution_hi": "टाइप-1 तंत्र में चरण त्रुटि शून्य; K_v=1 अतः रैंप त्रुटि 1 है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "ESE 2020 EC Prelims Paper-II Q37, GateForum solved paper; coaching key labelled, independently checked https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf",
+  "subject": "Computer Organization",
+  "topic": "Disk transfer time",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The transfer time T of a disk is (b = number of bytes to be transferred, N = number of bytes on a track, r = rotation speed in rps)",
+  "options": [
+   "2b/(rN)",
+   "rb/N",
+   "rN/b",
+   "b/(rN)"
+  ],
+  "answer": 3,
+  "solution": "One revolution transfers N bytes in 1/r seconds, so b bytes take b/(rN) seconds.",
+  "question_hi": "डिस्क का स्थानांतरण समय T क्या है (b = स्थानांतरित बाइट, N = ट्रैक पर बाइट, r = rps में घूर्णन गति)?",
+  "options_hi": [
+   "2b/(rN)",
+   "rb/N",
+   "rN/b",
+   "b/(rN)"
+  ],
+  "solution_hi": "एक चक्कर में N बाइट 1/r सेकंड में स्थानांतरित होते हैं, अतः b बाइट में b/(rN) सेकंड लगते हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "ESE 2020 EC Prelims Paper-II Q42, GateForum solved paper; coaching key labelled, independently checked https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf",
+  "subject": "Computer Organization",
+  "topic": "Memory hierarchy",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The memory that communicates directly with the CPU is called",
+  "options": [
+   "Auxiliary memory",
+   "USB storage",
+   "Main memory",
+   "Micro-program memory"
+  ],
+  "answer": 2,
+  "solution": "Main memory communicates directly with the CPU; auxiliary storage does so via main memory.",
+  "question_hi": "CPU से सीधे संचार करने वाली स्मृति क्या कहलाती है?",
+  "options_hi": [
+   "Auxiliary memory",
+   "USB storage",
+   "Main memory",
+   "Micro-program memory"
+  ],
+  "solution_hi": "मुख्य स्मृति CPU से सीधे संचार करती है; सहायक भंडारण मुख्य स्मृति के माध्यम से करता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "ESE 2020 EC Prelims Paper-II Q43, GateForum solved paper; coaching key labelled, independently checked https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf",
+  "subject": "Computer Organization",
+  "topic": "Virtual memory",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Virtual memory is normally implemented by",
+  "options": [
+   "Demand paging",
+   "Buses",
+   "Device drivers",
+   "Bus matrix"
+  ],
+  "answer": 0,
+  "solution": "Virtual memory is normally implemented with demand paging.",
+  "question_hi": "आभासी स्मृति सामान्यतः किससे कार्यान्वित होती है?",
+  "options_hi": [
+   "Demand paging",
+   "Buses",
+   "Device drivers",
+   "Bus matrix"
+  ],
+  "solution_hi": "आभासी स्मृति सामान्यतः डिमांड पेजिंग से कार्यान्वित होती है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "ESE 2020 EC Prelims Paper-II Q44, GateForum solved paper; coaching key labelled, independently checked https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf",
+  "subject": "Computer Organization",
+  "topic": "Memory performance",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following are computer memory performance parameters? 1. Access time (latency) 2. Memory cycle time 3. Transfer rate",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 3,
+  "solution": "Access time, cycle time and transfer rate all characterise memory performance.",
+  "question_hi": "कंप्यूटर स्मृति प्रदर्शन प्राचल कौन से हैं? 1. अभिगम समय 2. स्मृति चक्र समय 3. स्थानांतरण दर।",
+  "options_hi": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "solution_hi": "अभिगम समय, चक्र समय और स्थानांतरण दर सभी स्मृति प्रदर्शन बताते हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "ESE 2020 EC Prelims Paper-II Q46, GateForum solved paper; coaching key labelled, independently checked https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf",
+  "subject": "Computer Organization",
+  "topic": "Database transactions",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following makes a permanently recorded transaction in the database?",
+  "options": [
+   "View",
+   "Commit",
+   "Rollback",
+   "Flashback"
+  ],
+  "answer": 1,
+  "solution": "COMMIT makes transaction changes permanent in the database.",
+  "question_hi": "डेटाबेस में लेनदेन को स्थायी रूप से दर्ज कौन करता है?",
+  "options_hi": [
+   "View",
+   "Commit",
+   "Rollback",
+   "Flashback"
+  ],
+  "solution_hi": "COMMIT लेनदेन परिवर्तनों को डेटाबेस में स्थायी बनाता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "ESE 2020 EC Prelims Paper-II Q47, GateForum solved paper; coaching key labelled, independently checked https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf",
+  "subject": "Computer Organization",
+  "topic": "Optimistic locking",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The advantage of optimistic locking is",
+  "options": [
+   "The lock is obtained only after the transaction has processed",
+   "The lock is obtained only before the transaction has processed",
+   "The lock never needs to be obtained",
+   "The lock transactions are best suited with a lot of activity"
+  ],
+  "answer": 0,
+  "solution": "Optimistic concurrency control validates/locks at commit time, after processing.",
+  "question_hi": "आशावादी लॉकिंग का लाभ क्या है?",
+  "options_hi": [
+   "The lock is obtained only after the transaction has processed",
+   "The lock is obtained only before the transaction has processed",
+   "The lock never needs to be obtained",
+   "The lock transactions are best suited with a lot of activity"
+  ],
+  "solution_hi": "आशावादी समवर्तिता नियंत्रण प्रसंस्करण के बाद, कमिट समय पर सत्यापन/लॉक करता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "ESE 2020 EC Prelims Paper-II Q48, GateForum solved paper; coaching key labelled, independently checked https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf",
+  "subject": "Computer Organization",
+  "topic": "Database languages",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The ability to query information from the database and to insert, delete and modify tuples is provided by",
+  "options": [
+   "Data Definition Language (DDL)",
+   "Data Manipulation Language (DML)",
+   "Storage Definition Language (SDL)",
+   "Relational schema"
+  ],
+  "answer": 1,
+  "solution": "DML handles query, insert, delete and update operations on tuples.",
+  "question_hi": "डेटाबेस से जानकारी पूछने और ट्यूपल डालने, हटाने व बदलने की क्षमता किससे मिलती है?",
+  "options_hi": [
+   "Data Definition Language (DDL)",
+   "Data Manipulation Language (DML)",
+   "Storage Definition Language (SDL)",
+   "Relational schema"
+  ],
+  "solution_hi": "DML ट्यूपल पर क्वेरी, इन्सर्ट, डिलीट और अपडेट संक्रियाएँ संभालता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "ESE 2020 EC Prelims Paper-II Q49, GateForum solved paper; coaching key labelled, independently checked https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Force between conductors",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a pair of straight parallel bus bars of circular cross-section spaced 23 cm between centres, each carries a current of 70,000 A. The force required to be withstood will be nearly",
+  "options": [
+   "4,800 N/m",
+   "4,620 N/m",
+   "4,440 N/m",
+   "4,260 N/m"
+  ],
+  "answer": 3,
+  "solution": "F/L = μ0 I1 I2/(2πd) = 2×10^(−7)×(7×10^4)²/0.23 ≈ 4260 N/m.",
+  "question_hi": "23 cm केंद्र-दूरी पर स्थित सीधे समांतर बस बारों में प्रत्येक में 70,000 A धारा है। सहन किया जाने वाला बल लगभग कितना होगा?",
+  "options_hi": [
+   "4,800 N/m",
+   "4,620 N/m",
+   "4,440 N/m",
+   "4,260 N/m"
+  ],
+  "solution_hi": "F/L = μ0 I1 I2/(2πd) ≈ 4260 N/m।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "ESE 2020 EC Prelims Paper-II Q50, GateForum solved paper; coaching key labelled, independently checked https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Vector geometry",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the two points M(2, 5, −3) and N(−3, 1, 4). The distance from the origin to the mid-point of the line MN will be nearly",
+  "options": [
+   "3.1 units",
+   "2.3 units",
+   "1.5 units",
+   "0.7 units"
+  ],
+  "answer": 0,
+  "solution": "Mid-point is (−0.5, 3, 0.5); distance = √(0.25+9+0.25) ≈ 3.1 units.",
+  "question_hi": "बिंदु M(2, 5, −3) और N(−3, 1, 4) पर विचार करें। मूलबिंदु से MN के मध्य-बिंदु की दूरी लगभग कितनी है?",
+  "options_hi": [
+   "3.1 units",
+   "2.3 units",
+   "1.5 units",
+   "0.7 units"
+  ],
+  "solution_hi": "मध्य-बिंदु (−0.5, 3, 0.5) है; दूरी = √9.5 ≈ 3.1 इकाई।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "ESE 2020 EC Prelims Paper-II Q52, GateForum solved paper; coaching key labelled, independently checked https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf",
+  "subject": "Electrical Engineering",
+  "topic": "DC generator EMF",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 4-pole, wave-wound armature having 45 slots with 18 conductors per slot is driven at 1200 rpm. If the flux per pole is 0.016 Wb, the generated emf will be",
+  "options": [
+   "534.4 V",
+   "526.8 V",
+   "518.4 V",
+   "502.8 V"
+  ],
+  "answer": 2,
+  "solution": "Z = 810, wave winding A = 2: E = PΦNZ/(60A) = 4×0.016×1200×810/120 = 518.4 V.",
+  "question_hi": "4-ध्रुव, तरंग-कुंडलित आर्मेचर में 45 खाँचे, प्रति खाँचा 18 चालक, गति 1200 rpm और प्रति ध्रुव फ्लक्स 0.016 Wb है। उत्पन्न emf कितना होगा?",
+  "options_hi": [
+   "534.4 V",
+   "526.8 V",
+   "518.4 V",
+   "502.8 V"
+  ],
+  "solution_hi": "Z=810, तरंग कुंडलन A=2: E = PΦNZ/(60A) = 518.4 V।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "ESE 2020 EC Prelims Paper-II Q55, GateForum solved paper; coaching key labelled, independently checked https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Waveguide cutoff",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A rectangular waveguide is 5.1 cm by 2.4 cm (inside measurements). The cutoff frequency of the dominant mode will be nearly",
+  "options": [
+   "5.38 GHz",
+   "4.54 GHz",
+   "3.78 GHz",
+   "2.94 GHz"
+  ],
+  "answer": 3,
+  "solution": "Dominant TE10 cutoff f_c = c/(2a) = 3×10^8/(2×0.051) ≈ 2.94 GHz.",
+  "question_hi": "आयताकार तरंगपथक 5.1 cm × 2.4 cm है। प्रमुख मोड की कट-ऑफ आवृत्ति लगभग कितनी है?",
+  "options_hi": [
+   "5.38 GHz",
+   "4.54 GHz",
+   "3.78 GHz",
+   "2.94 GHz"
+  ],
+  "solution_hi": "प्रमुख TE10 कट-ऑफ f_c = c/(2a) ≈ 2.94 GHz।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "ESE 2020 EC Prelims Paper-II Q57, GateForum solved paper; coaching key labelled, independently checked https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Radiation resistance",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "An antenna radiates isotropically over a half-space above a perfectly conducting flat ground plane. If E = 50 mV/m r.m.s. at a distance of 1 km and the antenna terminal current I = 3.5 A, the radiation resistance will be nearly",
+  "options": [
+   "3.4 Ω",
+   "4.3 Ω",
+   "5.2 Ω",
+   "6.1 Ω"
+  ],
+  "answer": 0,
+  "solution": "Radiated power = (E²/377)×2πr² ≈ 41.7 W; R_r = P/I² ≈ 41.7/12.25 ≈ 3.4 Ω.",
+  "question_hi": "एंटेना पूर्ण चालक भूमि तल के ऊपर अर्ध-स्थान में समदैशिक विकिरण करता है। 1 km पर E = 50 mV/m r.m.s. और टर्मिनल धारा 3.5 A है। विकिरण प्रतिरोध लगभग कितना है?",
+  "options_hi": [
+   "3.4 Ω",
+   "4.3 Ω",
+   "5.2 Ω",
+   "6.1 Ω"
+  ],
+  "solution_hi": "विकिरित शक्ति ≈ 41.7 W; R_r = P/I² ≈ 3.4 Ω।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "ESE 2020 EC Prelims Paper-II Q62, GateForum solved paper; coaching key labelled, independently checked https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf",
+  "subject": "Electronics",
+  "topic": "IC fabrication",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Silicon dioxide (SiO2) is used in ICs because it",
+  "options": [
+   "Facilitates the penetration of diffusants",
+   "Has high heat conduction",
+   "Prevents diffusion of impurities",
+   "Controls the concentration of diffusants"
+  ],
+  "answer": 2,
+  "solution": "SiO2 masks selected areas against impurity diffusion during IC fabrication.",
+  "question_hi": "IC में सिलिकॉन डाइऑक्साइड (SiO2) क्यों प्रयुक्त होता है?",
+  "options_hi": [
+   "Facilitates the penetration of diffusants",
+   "Has high heat conduction",
+   "Prevents diffusion of impurities",
+   "Controls the concentration of diffusants"
+  ],
+  "solution_hi": "SiO2 IC निर्माण में चयनित क्षेत्रों को अशुद्धि विसरण से बचाता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "ESE 2020 EC Prelims Paper-II Q65, GateForum solved paper; coaching key labelled, independently checked https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf",
+  "subject": "Electronics",
+  "topic": "Class-B amplifier",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The advantage of using a Class-B push-pull transistor amplifier over a Class-A push-pull transistor amplifier is",
+  "options": [
+   "Negligible power loss at no input signal",
+   "Harmonic distortion is lower",
+   "Self-bias can be used",
+   "Supply voltages have good regulation"
+  ],
+  "answer": 0,
+  "solution": "Class-B devices conduct on alternate half-cycles and draw negligible power with no signal.",
+  "question_hi": "Class-A की तुलना में Class-B पुश-पुल प्रवर्धक का लाभ क्या है?",
+  "options_hi": [
+   "Negligible power loss at no input signal",
+   "Harmonic distortion is lower",
+   "Self-bias can be used",
+   "Supply voltages have good regulation"
+  ],
+  "solution_hi": "Class-B युक्तियाँ एकांतर अर्ध-चक्रों में चालन करती हैं और बिना सिग्नल नगण्य शक्ति लेती हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2020,
+  "source": "ESE 2020 EC Prelims Paper-II Q66, GateForum solved paper; coaching key labelled, independently checked https://gateforumonline.com/wp-content/uploads/2021/11/IES-EC-2020-Final-Prelims.pdf",
+  "subject": "Electronics",
+  "topic": "Multistage gain",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The overall decibel (dB) voltage gain of a multistage amplifier is",
+  "options": [
+   "The dB voltage gain of the first stage",
+   "The product of the dB voltage gains of the individual stages",
+   "The sum of the dB voltage gains of the individual stages",
+   "The dB voltage gain of the last stage"
+  ],
+  "answer": 2,
+  "solution": "Stage gains multiply, so their decibel values add.",
+  "question_hi": "बहु-चरण प्रवर्धक का कुल डेसिबल (dB) वोल्टेज लाभ क्या होता है?",
+  "options_hi": [
+   "The dB voltage gain of the first stage",
+   "The product of the dB voltage gains of the individual stages",
+   "The sum of the dB voltage gains of the individual stages",
+   "The dB voltage gain of the last stage"
+  ],
+  "solution_hi": "चरण लाभ गुणा होते हैं, इसलिए उनके डेसिबल मान जुड़ते हैं।"
+ }
+]

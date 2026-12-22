@@ -1,0 +1,236 @@
+[
+ {
+  "exam": "CAT",
+  "year": 2011,
+  "source": "CAT 2011 memory-based/reproduced paper, official key public nahi https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2011-paper/",
+  "subject": "Quantitative Aptitude",
+  "topic": "Permutation and Combination",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Rajat draws a 10 x 10 grid on the ground such that there are 100 identical squares numbered 1 to 100. If he has to place two identical stones on any two separate squares in the grid, how many distinct ways are possible?",
+  "options": [
+   "2475",
+   "4950",
+   "9900",
+   "1000"
+  ],
+  "answer": 1,
+  "solution": "Choose any 2 of the 100 squares: C(100,2) = 4950.",
+  "question_hi": "Rajat ज़मीन पर 10 x 10 ग्रिड बनाता है जिसमें 1 से 100 तक क्रमांकित 100 एक जैसे वर्ग हैं। उसे दो एक जैसे पत्थर किन्हीं दो अलग वर्गों पर रखने हैं। कितने अलग तरीके संभव हैं?",
+  "options_hi": [
+   "2475",
+   "4950",
+   "9900",
+   "1000"
+  ],
+  "solution_hi": "100 वर्गों में से कोई 2 चुनें: C(100,2) = 4950।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2011,
+  "source": "CAT 2011 memory-based/reproduced paper, official key public nahi https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2011-paper/",
+  "subject": "Quantitative Aptitude",
+  "topic": "Quadratic Equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Mohan is a carpenter who specializes in making chairs. For every assignment he undertakes, he charges his commission and cost. His commission is fixed and equals Rs. 560 per assignment while the cost equals Rs. 2n^2, where n is the total number of chairs he makes. If for a certain assignment the average cost per chair is not more than Rs. 68, then the minimum and maximum possible numbers of chairs in the assignment are, respectively.",
+  "options": [
+   "13 and 19",
+   "13 and 20",
+   "14 and 19",
+   "14 and 20"
+  ],
+  "answer": 3,
+  "solution": "(560+2n^2)/n <= 68 gives n^2-34n+280 <= 0, i.e. (n-14)(n-20) <= 0, so 14 <= n <= 20.",
+  "question_hi": "Mohan एक बढ़ई है जो कुर्सियाँ बनाने में माहिर है। हर काम पर उसका कमीशन Rs. 560 निश्चित है और लागत Rs. 2n^2 है, जहाँ n कुर्सियों की संख्या है। यदि प्रति कुर्सी औसत लागत Rs. 68 से अधिक न हो, तो कुर्सियों की न्यूनतम और अधिकतम संभव संख्या क्रमशः है:",
+  "options_hi": [
+   "13 and 19",
+   "13 and 20",
+   "14 and 19",
+   "14 and 20"
+  ],
+  "solution_hi": "(560+2n^2)/n <= 68 से n^2-34n+280 <= 0, अर्थात् (n-14)(n-20) <= 0, इसलिए 14 <= n <= 20।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2011,
+  "source": "CAT 2011 memory-based/reproduced paper, official key public nahi https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2011-paper/",
+  "subject": "Quantitative Aptitude",
+  "topic": "Functions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let f_{n+1}(x) = f_n(x) + 1 if n is a multiple of 3, and f_{n+1}(x) = f_n(x) - 1 otherwise. If f_1(1) = 0, then what is f_50(1)?",
+  "options": [
+   "18",
+   "-16",
+   "-17",
+   "Cannot be determined"
+  ],
+  "answer": 2,
+  "solution": "From n=1 to 49 there are 16 multiples of 3 (+1 each) and 33 other values (-1 each), so f_50(1) = 16-33 = -17.",
+  "question_hi": "मान लें f_{n+1}(x) = f_n(x) + 1 यदि n, 3 का गुणज है, अन्यथा f_{n+1}(x) = f_n(x) - 1। यदि f_1(1) = 0, तो f_50(1) क्या है?",
+  "options_hi": [
+   "18",
+   "-16",
+   "-17",
+   "Cannot be determined"
+  ],
+  "solution_hi": "n=1 से 49 तक 3 के 16 गुणज हैं (हर पर +1) और 33 अन्य मान हैं (हर पर -1), इसलिए f_50(1) = 16-33 = -17।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2011,
+  "source": "CAT 2011 memory-based/reproduced paper, official key public nahi https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2011-paper/",
+  "subject": "Quantitative Aptitude",
+  "topic": "Permutation and Combination",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Vaibhav wrote a certain number of positive prime numbers on a piece of paper. Vikram wrote down the product of all the possible triplets among those numbers. For every pair of numbers written by Vikram, Vishal wrote down the corresponding GCD. If 90 of the numbers written by Vishal were prime, how many numbers did Vaibhav write?",
+  "options": [
+   "6",
+   "8",
+   "10",
+   "Cannot be determined"
+  ],
+  "answer": 0,
+  "solution": "With n primes, a GCD is prime exactly when two triplets share exactly one prime. Counting such pairs gives n(n-1)(n-2)(n-3)(n-4)/4 = 90, so n(n-1)(n-2)(n-3)(n-4) = 720 = 6x5x4x3x2 and n = 6.",
+  "question_hi": "Vaibhav ने कागज़ पर कुछ धनात्मक अभाज्य संख्याएँ लिखीं। Vikram ने उन संख्याओं के सभी संभव त्रिकों (triplets) के गुणनफल लिखे। Vikram की हर जोड़ी के लिए Vishal ने उनका GCD लिखा। यदि Vishal की 90 संख्याएँ अभाज्य थीं, तो Vaibhav ने कितनी संख्याएँ लिखीं?",
+  "options_hi": [
+   "6",
+   "8",
+   "10",
+   "Cannot be determined"
+  ],
+  "solution_hi": "n अभाज्यों के साथ GCD तभी अभाज्य होता है जब दो त्रिक ठीक एक अभाज्य साझा करें। ऐसी जोड़ियों की गिनती n(n-1)(n-2)(n-3)(n-4)/4 = 90 देती है, इसलिए गुणनफल 720 = 6x5x4x3x2 और n = 6।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2011,
+  "source": "CAT 2011 memory-based/reproduced paper, official key public nahi https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2011-paper/",
+  "subject": "Quantitative Aptitude",
+  "topic": "Time Speed Distance",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Two cars A and B start from two points P and Q respectively towards each other simultaneously. After travelling some distance, at a point R, car A develops engine trouble. It continues to travel at 2/3rd of its usual speed to meet car B at a point S where PR = QS. If the engine trouble had occurred after car A had travelled double the distance it would have met car B at a point T where ST = SQ/9. Find the ratio of speeds of A and B.",
+  "options": [
+   "4 : 1",
+   "2 : 1",
+   "3 : 1",
+   "3 : 2"
+  ],
+  "answer": 2,
+  "solution": "Let PR = r of the unit distance PQ and speeds be a and b. Equating meeting times at S and at T gives r = 3/10 and a/b = 3, so the ratio is 3 : 1.",
+  "question_hi": "दो गाड़ियाँ A और B क्रमशः बिंदु P और Q से एक दूसरे की ओर एक साथ चलती हैं। कुछ दूरी के बाद बिंदु R पर A में इंजन खराबी आ जाती है। वह अपनी आम गति के 2/3 से चलकर B से बिंदु S पर मिलती है जहाँ PR = QS। यदि खराबी A के दुगुनी दूरी तय करने के बाद होती, तो वह B से बिंदु T पर मिलती जहाँ ST = SQ/9। A और B की गतियों का अनुपात ज्ञात करें।",
+  "options_hi": [
+   "4 : 1",
+   "2 : 1",
+   "3 : 1",
+   "3 : 2"
+  ],
+  "solution_hi": "PQ को इकाई दूरी और PR = r, गतियाँ a और b मानें। S और T पर मिलने के समय बराबर रखने से r = 3/10 और a/b = 3 मिलता है, इसलिए अनुपात 3 : 1 है।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2011,
+  "source": "CAT 2011 memory-based/reproduced paper, official key public nahi https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2011-paper/",
+  "subject": "Quantitative Aptitude",
+  "topic": "Progressions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let S_n denote the sum of the squares of the first n odd natural numbers. If S_n = 533n, find the value of n.",
+  "options": [
+   "18",
+   "20",
+   "24",
+   "30"
+  ],
+  "answer": 1,
+  "solution": "S_n = n(2n-1)(2n+1)/3 = 533n gives 4n^2-1 = 1599, so n^2 = 400 and n = 20.",
+  "question_hi": "मान लें S_n पहली n विषम प्राकृतिक संख्याओं के वर्गों का योग है। यदि S_n = 533n, तो n का मान ज्ञात करें।",
+  "options_hi": [
+   "18",
+   "20",
+   "24",
+   "30"
+  ],
+  "solution_hi": "S_n = n(2n-1)(2n+1)/3 = 533n से 4n^2-1 = 1599, इसलिए n^2 = 400 और n = 20।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2011,
+  "source": "CAT 2011 memory-based/reproduced paper, official key public nahi https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2011-paper/",
+  "subject": "Quantitative Aptitude",
+  "topic": "Coordinate Geometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A is standing 5 m East and 4 m North of a point P while B is standing 15 m East and 24 m North of P. A walks at a speed of 1.4 m/s while B walks at a speed of 2.1 m/s. If A and B simultaneously start walking towards each other and finally meet at a point Q, then find the distance PQ.",
+  "options": [
+   "13 m",
+   "12√3 m",
+   "15 m",
+   "13√2 m"
+  ],
+  "answer": 2,
+  "solution": "Speeds are in ratio 2:3, so Q divides AB in ratio 2:3 from A, giving Q = (9,12) relative to P. Hence PQ = √(81+144) = 15 m.",
+  "question_hi": "A बिंदु P से 5 m पूर्व और 4 m उत्तर खड़ा है, जबकि B, P से 15 m पूर्व और 24 m उत्तर है। A की गति 1.4 m/s और B की 2.1 m/s है। यदि A और B एक साथ एक दूसरे की ओर चलकर बिंदु Q पर मिलें, तो दूरी PQ ज्ञात करें।",
+  "options_hi": [
+   "13 m",
+   "12√3 m",
+   "15 m",
+   "13√2 m"
+  ],
+  "solution_hi": "गतियों का अनुपात 2:3 है, इसलिए Q, AB को A से 2:3 में बाँटता है और P के सापेक्ष Q = (9,12) है। अतः PQ = √(81+144) = 15 m।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2011,
+  "source": "CAT 2011 memory-based/reproduced paper, official key public nahi https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2011-paper/",
+  "subject": "Quantitative Aptitude",
+  "topic": "Coordinate Geometry",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A is standing 5 m East and 4 m North of a point P while B is standing 15 m East and 24 m North of P. A walks at a speed of 1.4 m/s while B walks at a speed of 2.1 m/s. If A and B simultaneously start walking East and South respectively, then which of the following is true of the distance of closest approach 'd1' between them?",
+  "options": [
+   "d1 > 5 m",
+   "d1 < 5 m",
+   "d1 = 5 m",
+   "Cannot be determined"
+  ],
+  "answer": 1,
+  "solution": "Positions are A(5+1.4t,4) and B(15,24-2.1t). Minimising the squared distance (10-1.4t)^2+(20-2.1t)^2 gives a closest distance of about 2.8 m, which is less than 5 m.",
+  "question_hi": "A बिंदु P से 5 m पूर्व और 4 m उत्तर है, B 15 m पूर्व और 24 m उत्तर है। A की गति 1.4 m/s, B की 2.1 m/s है। यदि A पूर्व और B दक्षिण की ओर एक साथ चलें, तो उनके बीच सबसे कम दूरी 'd1' के बारे में क्या सत्य है?",
+  "options_hi": [
+   "d1 > 5 m",
+   "d1 < 5 m",
+   "d1 = 5 m",
+   "Cannot be determined"
+  ],
+  "solution_hi": "स्थितियाँ A(5+1.4t,4) और B(15,24-2.1t) हैं। दूरी के वर्ग (10-1.4t)^2+(20-2.1t)^2 को न्यूनतम करने पर सबसे कम दूरी लगभग 2.8 m आती है, जो 5 m से कम है।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2011,
+  "source": "CAT 2011 memory-based/reproduced paper, official key public nahi https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2011-paper/",
+  "subject": "Quantitative Aptitude",
+  "topic": "Functions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For the function given by f(x) = |x - 1| - x, what is the area of the triangle bounded by the graph of the given function with the coordinate axes x = 0 and y = 0?",
+  "options": [
+   "2",
+   "1/4",
+   "1/2",
+   "1"
+  ],
+  "answer": 1,
+  "solution": "For x < 1, f(x) = 1-2x, with intercepts (0,1) and (1/2,0). The triangle area is (1 x 1/2)/2 = 1/4.",
+  "question_hi": "फलन f(x) = |x - 1| - x के ग्राफ़ और निर्देशांक अक्षों x = 0 तथा y = 0 से घिरे त्रिभुज का क्षेत्रफल क्या है?",
+  "options_hi": [
+   "2",
+   "1/4",
+   "1/2",
+   "1"
+  ],
+  "solution_hi": "x < 1 के लिए f(x) = 1-2x है, जिसके अंतःखंड (0,1) और (1/2,0) हैं। त्रिभुज का क्षेत्रफल (1 x 1/2)/2 = 1/4 है।"
+ }
+]

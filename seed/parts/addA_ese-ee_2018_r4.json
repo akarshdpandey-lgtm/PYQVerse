@@ -1,0 +1,54 @@
+[
+ {
+  "exam": "ESE-EE",
+  "year": 2018,
+  "source": "UPSC ESE (Preliminary) 2018 Electrical Engineering Paper-II Q36 — https://www.examrace.com/IES/Prelims/Past-Papers/Paper-2/Electrical-Engineering/IES-Prelims-Electrical-Engineering-Official-Paper-2018-Part-1.html; answer independently verified, official key not available online",
+  "subject": "Digital Circuits",
+  "topic": "Truth table minterms",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Truth table for function f(ABCD) = sum m(0, 1, 3, 4, 8, 9) has rows ABC = 000, 001, 010, 100 with f = W, X, Y, Z respectively (d is complement of D). W, X, Y, Z are given by",
+  "options": [
+   "D, d, 1, 1",
+   "1, d, D, 1",
+   "1, 1, D, d",
+   "1, D, d, 1"
+  ],
+  "answer": 3,
+  "solution": "ABC=000: m0,m1 both 1 so W=1; 001: m2=0,m3=1 so X=D; 010: m4=1,m5=0 so Y=d; 100: m8,m9 both 1 so Z=1.",
+  "question_hi": "Function f(ABCD) = sum m(0, 1, 3, 4, 8, 9) की truth table में ABC = 000, 001, 010, 100 rows के लिए f क्रमशः W, X, Y, Z है (d, D का complement है)। W, X, Y, Z हैं",
+  "options_hi": [
+   "D, d, 1, 1",
+   "1, d, D, 1",
+   "1, 1, D, d",
+   "1, D, d, 1"
+  ],
+  "solution_hi": "ABC=000: m0,m1 दोनों 1 अतः W=1; 001: m2=0,m3=1 अतः X=D; 010: m4=1,m5=0 अतः Y=d; 100: m8,m9 दोनों 1 अतः Z=1।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2018,
+  "source": "UPSC ESE (Preliminary) 2018 Electrical Engineering Paper-II Q38 — https://www.examrace.com/IES/Prelims/Past-Papers/Paper-2/Electrical-Engineering/IES-Prelims-Electrical-Engineering-Official-Paper-2018-Part-1.html; answer independently verified, official key not available online",
+  "subject": "Digital Circuits",
+  "topic": "ADC types",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider statements: 1. Flash type ADCs are considered fastest. 2. In successive approximation ADCs, conversion time depends upon magnitude of analog voltage. 3. Counter-type ADCs work with fixed conversion time. 4. Dual slope ADCs are considered slowest. Which statements are correct?",
+  "options": [
+   "2 and 3 only",
+   "2 and 4 only",
+   "1 and 4 only",
+   "1 and 3 only"
+  ],
+  "answer": 2,
+  "solution": "Flash ADC is fastest and dual-slope slowest; SAR time is fixed by bits and counter ADC time varies with input.",
+  "question_hi": "कथनों पर विचार करें: 1. Flash type ADCs fastest माने जाते हैं। 2. Successive approximation ADCs में conversion time analog voltage के magnitude पर निर्भर करता है। 3. Counter-type ADCs fixed conversion time से कार्य करते हैं। 4. Dual slope ADCs slowest माने जाते हैं। कौन से कथन सही हैं?",
+  "options_hi": [
+   "2 and 3 only",
+   "2 and 4 only",
+   "1 and 4 only",
+   "1 and 3 only"
+  ],
+  "solution_hi": "Flash ADC fastest और dual-slope slowest है; SAR time bits से fixed होता है और counter ADC time input के साथ बदलता है।"
+ }
+]

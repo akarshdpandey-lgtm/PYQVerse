@@ -1,0 +1,548 @@
+[
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "ESE 2012 EC Objective Paper-II Part-3, Examrace old papers; official key not available online; answer independently verified https://cdn.mindspritesolutions.com/examrace/IES/IES-Old-Papers/Electronics-and-Telecommunications/Paper-I-and-II/ESE-Electronics-Prelims-2012-Official-Paper-II-Part-3.pdf Q79",
+  "subject": "Computer Organization",
+  "topic": "Infix to prefix",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The data structure needed to convert infix notation to prefix notation is",
+  "options": [
+   "Queue",
+   "Stack",
+   "Tree",
+   "Graph"
+  ],
+  "answer": 1,
+  "solution": "A stack handles operators while converting infix to prefix notation.",
+  "question_hi": "Infix संकेतन को prefix में बदलने के लिए आवश्यक डेटा संरचना है",
+  "options_hi": [
+   "Queue",
+   "Stack",
+   "Tree",
+   "Graph"
+  ],
+  "solution_hi": "Stack ऑपरेटरों को संभालकर infix को prefix में बदलता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "ESE 2012 EC Objective Paper-II Part-3, Examrace old papers; official key not available online; answer independently verified https://cdn.mindspritesolutions.com/examrace/IES/IES-Old-Papers/Electronics-and-Telecommunications/Paper-I-and-II/ESE-Electronics-Prelims-2012-Official-Paper-II-Part-3.pdf Q80",
+  "subject": "Computer Organization",
+  "topic": "Addressing modes",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In case the code is position-dependent, the most suitable addressing mode is:",
+  "options": [
+   "Direct mode",
+   "Indirect mode",
+   "Relative mode",
+   "Indexed mode"
+  ],
+  "answer": 2,
+  "solution": "Relative addressing keeps position-dependent code relocatable relative to the PC.",
+  "question_hi": "कोड position-dependent हो तो सबसे उपयुक्त addressing mode है:",
+  "options_hi": [
+   "Direct mode",
+   "Indirect mode",
+   "Relative mode",
+   "Indexed mode"
+  ],
+  "solution_hi": "Relative addressing कोड को PC के सापेक्ष स्थानांतरित करने योग्य रखती है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "ESE 2012 EC Objective Paper-II Part-3, Examrace old papers; official key not available online; answer independently verified https://cdn.mindspritesolutions.com/examrace/IES/IES-Old-Papers/Electronics-and-Telecommunications/Paper-I-and-II/ESE-Electronics-Prelims-2012-Official-Paper-II-Part-3.pdf Q81",
+  "subject": "Computer Organization",
+  "topic": "Flynn classification",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The incorrect match (when n > 1) is",
+  "options": [
+   "SISD Model of computer: 1 control unit and 1 ALU",
+   "SIMD Model of computer: 1 control unit and n ALUs",
+   "MISD Model of computer: n control units and n ALUs",
+   "MIMD Model of computer: n control units and 1 ALU"
+  ],
+  "answer": 3,
+  "solution": "MIMD has n control units and n ALUs, not 1 ALU.",
+  "question_hi": "गलत मिलान है (n > 1):",
+  "options_hi": [
+   "SISD Model of computer: 1 control unit and 1 ALU",
+   "SIMD Model of computer: 1 control unit and n ALUs",
+   "MISD Model of computer: n control units and n ALUs",
+   "MIMD Model of computer: n control units and 1 ALU"
+  ],
+  "solution_hi": "MIMD में n नियंत्रण इकाइयाँ और n ALU होते हैं, 1 ALU नहीं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "ESE 2012 EC Objective Paper-II Part-3, Examrace old papers; official key not available online; answer independently verified https://cdn.mindspritesolutions.com/examrace/IES/IES-Old-Papers/Electronics-and-Telecommunications/Paper-I-and-II/ESE-Electronics-Prelims-2012-Official-Paper-II-Part-3.pdf Q82",
+  "subject": "Computer Organization",
+  "topic": "MPDRAM",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Among memory types, the abbreviation MPDRAM stands for",
+  "options": [
+   "Multiport Dynamic Random Access Memory",
+   "Multipoint Dynamic Random Access Memory",
+   "Multipoint Disk Random Access Memory",
+   "Multiport Dimensional Random Access Memory"
+  ],
+  "answer": 0,
+  "solution": "MPDRAM is Multiport Dynamic Random Access Memory.",
+  "question_hi": "मेमोरी प्रकारों में MPDRAM का पूर्ण रूप है",
+  "options_hi": [
+   "Multiport Dynamic Random Access Memory",
+   "Multipoint Dynamic Random Access Memory",
+   "Multipoint Disk Random Access Memory",
+   "Multiport Dimensional Random Access Memory"
+  ],
+  "solution_hi": "MPDRAM अर्थात Multiport Dynamic Random Access Memory।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "ESE 2012 EC Objective Paper-II Part-3, Examrace old papers; official key not available online; answer independently verified https://cdn.mindspritesolutions.com/examrace/IES/IES-Old-Papers/Electronics-and-Telecommunications/Paper-I-and-II/ESE-Electronics-Prelims-2012-Official-Paper-II-Part-3.pdf Q83",
+  "subject": "Computer Organization",
+  "topic": "LRU page faults",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A virtual memory system has an address space of 8 k words, a memory space of 4 k words, and page and block sizes of 1 k words. The number of page faults using LRU policy, for the following page references 1 0 2 4 6 2 1 5 7 0 0 is",
+  "options": [
+   "5",
+   "7",
+   "9",
+   "10"
+  ],
+  "answer": 2,
+  "solution": "There are 4 frames; simulating LRU on the reference string gives 9 page faults.",
+  "question_hi": "वर्चुअल मेमोरी में एड्रेस स्पेस 8 k words, मेमोरी स्पेस 4 k words, पेज व ब्लॉक आकार 1 k words हैं। LRU नीति से पेज संदर्भ 1 0 2 4 6 2 1 5 7 0 0 पर page faults की संख्या है",
+  "options_hi": [
+   "5",
+   "7",
+   "9",
+   "10"
+  ],
+  "solution_hi": "4 फ्रेम हैं; LRU अनुकरण से 9 page faults आते हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "ESE 2012 EC Objective Paper-II Part-3, Examrace old papers; official key not available online; answer independently verified https://cdn.mindspritesolutions.com/examrace/IES/IES-Old-Papers/Electronics-and-Telecommunications/Paper-I-and-II/ESE-Electronics-Prelims-2012-Official-Paper-II-Part-3.pdf Q85",
+  "subject": "Computer Organization",
+  "topic": "DRAM",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the following statements for a DRAM: 1. Bit is stored as a charge. 2. It is made of MOS transistors. 3. Speed of DRAM is faster than processors. 4. Each memory cell requires six transistors. Which of these statements are correct?",
+  "options": [
+   "1 and 2 only",
+   "2 and 3 only",
+   "3 and 4 only",
+   "1, 2, 3 and 4"
+  ],
+  "answer": 0,
+  "solution": "A DRAM cell stores charge on a capacitor with one MOS transistor; six transistors is SRAM.",
+  "question_hi": "DRAM के कथन: 1. बिट आवेश के रूप में संग्रहीत होता है। 2. यह MOS ट्रांजिस्टरों से बना है। 3. DRAM की गति प्रोसेसर से तेज है। 4. प्रत्येक सेल में छह ट्रांजिस्टर चाहिए। सही कथन हैं:",
+  "options_hi": [
+   "1 and 2 only",
+   "2 and 3 only",
+   "3 and 4 only",
+   "1, 2, 3 and 4"
+  ],
+  "solution_hi": "DRAM सेल एक MOS ट्रांजिस्टर के साथ संधारित्र पर आवेश रखता है; छह ट्रांजिस्टर SRAM में होते हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "ESE 2012 EC Objective Paper-II Part-3, Examrace old papers; official key not available online; answer independently verified https://cdn.mindspritesolutions.com/examrace/IES/IES-Old-Papers/Electronics-and-Telecommunications/Paper-I-and-II/ESE-Electronics-Prelims-2012-Official-Paper-II-Part-3.pdf Q86",
+  "subject": "Computer Organization",
+  "topic": "Interrupts",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a microprocessor, the service routine for a certain interrupt starts from a fixed location of memory which cannot be externally set, but the interrupt can be delayed or rejected. Such an interrupt is",
+  "options": [
+   "Nonmaskable and nonvectored",
+   "Maskable and nonvectored",
+   "Nonmaskable and vectored",
+   "Maskable and vectored"
+  ],
+  "answer": 3,
+  "solution": "A fixed service address means vectored; being delayable/rejectable means maskable.",
+  "question_hi": "माइक्रोप्रोसेसर में किसी interrupt की सर्विस रूटीन स्मृति के निश्चित स्थान से शुरू होती है जिसे बाहर से नहीं बदला जा सकता, पर interrupt टाला या अस्वीकार किया जा सकता है। ऐसा interrupt है",
+  "options_hi": [
+   "Nonmaskable and nonvectored",
+   "Maskable and nonvectored",
+   "Nonmaskable and vectored",
+   "Maskable and vectored"
+  ],
+  "solution_hi": "निश्चित सर्विस एड्रेस अर्थात vectored; टालने योग्य अर्थात maskable।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "ESE 2012 EC Objective Paper-II Part-3, Examrace old papers; official key not available online; answer independently verified https://cdn.mindspritesolutions.com/examrace/IES/IES-Old-Papers/Electronics-and-Telecommunications/Paper-I-and-II/ESE-Electronics-Prelims-2012-Official-Paper-II-Part-3.pdf Q88",
+  "subject": "Computer Organization",
+  "topic": "8085 program counter",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "While executing a program, 8085 microprocessor completes fetching of instruction JMP 2050 stored at address 2057H. The contents of the program counter after fetching the instruction would be",
+  "options": [
+   "2050H",
+   "2057H",
+   "205AH",
+   "2051H"
+  ],
+  "answer": 2,
+  "solution": "JMP is a 3-byte instruction, so PC advances from 2057H to 205AH after fetch.",
+  "question_hi": "8085 माइक्रोप्रोसेसर एड्रेस 2057H पर स्थित JMP 2050 instruction का fetch पूरा करता है। fetch के बाद program counter की सामग्री होगी",
+  "options_hi": [
+   "2050H",
+   "2057H",
+   "205AH",
+   "2051H"
+  ],
+  "solution_hi": "JMP 3-बाइट instruction है, अतः PC 2057H से 205AH हो जाता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "ESE 2012 EC Objective Paper-II Part-3, Examrace old papers; official key not available online; answer independently verified https://cdn.mindspritesolutions.com/examrace/IES/IES-Old-Papers/Electronics-and-Telecommunications/Paper-I-and-II/ESE-Electronics-Prelims-2012-Official-Paper-II-Part-3.pdf Q89",
+  "subject": "Computer Organization",
+  "topic": "8086 MOV",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The action performed by the following instruction of 8086: MOV [1234h], AX",
+  "options": [
+   "Move contents of memory location 1234H to register AX",
+   "Move the contents of register AX to memory offset 1234H",
+   "Add contents at 1234H to register AX",
+   "Add contents of 1234H and AX and store the result in 1234H"
+  ],
+  "answer": 1,
+  "solution": "The destination is memory at offset 1234H; AX is the source.",
+  "question_hi": "8086 instruction MOV [1234h], AX की क्रिया है",
+  "options_hi": [
+   "Move contents of memory location 1234H to register AX",
+   "Move the contents of register AX to memory offset 1234H",
+   "Add contents at 1234H to register AX",
+   "Add contents of 1234H and AX and store the result in 1234H"
+  ],
+  "solution_hi": "गंतव्य offset 1234H पर मेमोरी है; AX स्रोत है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "ESE 2012 EC Objective Paper-II Part-3, Examrace old papers; official key not available online; answer independently verified https://cdn.mindspritesolutions.com/examrace/IES/IES-Old-Papers/Electronics-and-Telecommunications/Paper-I-and-II/ESE-Electronics-Prelims-2012-Official-Paper-II-Part-3.pdf Q90",
+  "subject": "Computer Organization",
+  "topic": "8086 short jump",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "For 8086 microprocessor, the jump distance in bytes for short jump range is",
+  "options": [
+   "Forward 255 and Backward 256",
+   "Forward 127 and Backward 128",
+   "Forward 31 and Backward 32",
+   "Forward 15 and Backward 16"
+  ],
+  "answer": 1,
+  "solution": "A signed 8-bit displacement gives +127 to -128 bytes.",
+  "question_hi": "8086 माइक्रोप्रोसेसर में short jump की बाइटों में दूरी है",
+  "options_hi": [
+   "Forward 255 and Backward 256",
+   "Forward 127 and Backward 128",
+   "Forward 31 and Backward 32",
+   "Forward 15 and Backward 16"
+  ],
+  "solution_hi": "Signed 8-बिट विस्थापन +127 से -128 बाइट देता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "ESE 2012 EC Objective Paper-II Part-3, Examrace old papers; official key not available online; answer independently verified https://cdn.mindspritesolutions.com/examrace/IES/IES-Old-Papers/Electronics-and-Telecommunications/Paper-I-and-II/ESE-Electronics-Prelims-2012-Official-Paper-II-Part-3.pdf Q97",
+  "subject": "Computer Organization",
+  "topic": "8254 timer mode",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The 8254 Programmable Interval Timer is set to work in MODE 5. The following would best describe its function:",
+  "options": [
+   "Software triggered strobe",
+   "Hardware triggered strobe",
+   "Square wave generator",
+   "Interrupt on terminal count"
+  ],
+  "answer": 1,
+  "solution": "Mode 5 of the 8254 is the hardware-triggered strobe.",
+  "question_hi": "8254 Programmable Interval Timer MODE 5 में है। इसका कार्य सर्वोत्तम वर्णित है:",
+  "options_hi": [
+   "Software triggered strobe",
+   "Hardware triggered strobe",
+   "Square wave generator",
+   "Interrupt on terminal count"
+  ],
+  "solution_hi": "8254 का Mode 5 hardware-triggered strobe है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "ESE 2012 EC Objective Paper-II Part-3, Examrace old papers; official key not available online; answer independently verified https://cdn.mindspritesolutions.com/examrace/IES/IES-Old-Papers/Electronics-and-Telecommunications/Paper-I-and-II/ESE-Electronics-Prelims-2012-Official-Paper-II-Part-3.pdf Q100",
+  "subject": "Computer Organization",
+  "topic": "8085 timing",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The crystal frequency of 8085 microprocessor is 6 MHz. The time required to execute instruction XTHL over this microprocessor is",
+  "options": [
+   "5.33 microsec",
+   "10.67 microsec",
+   "4.33 microsec",
+   "8.67 microsec"
+  ],
+  "answer": 0,
+  "solution": "8085 clock is 3 MHz (T = 0.333 microsec); XTHL takes 16 T-states, i.e. 5.33 microsec.",
+  "question_hi": "8085 की क्रिस्टल आवृत्ति 6 MHz है। XTHL instruction चलाने में लगा समय है",
+  "options_hi": [
+   "5.33 microsec",
+   "10.67 microsec",
+   "4.33 microsec",
+   "8.67 microsec"
+  ],
+  "solution_hi": "8085 क्लॉक 3 MHz है (T = 0.333 माइक्रोसेकंड); XTHL 16 T-states लेता है, अर्थात 5.33 माइक्रोसेकंड।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "ESE 2012 EC Objective Paper-II Part-3, Examrace old papers; official key not available online; answer independently verified https://cdn.mindspritesolutions.com/examrace/IES/IES-Old-Papers/Electronics-and-Telecommunications/Paper-I-and-II/ESE-Electronics-Prelims-2012-Official-Paper-II-Part-3.pdf Q101",
+  "subject": "Computer Organization",
+  "topic": "RST instruction",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In 8085 microprocessor, after the execution of RST 5 instruction, the program control shifts to",
+  "options": [
+   "0030H",
+   "0005H",
+   "0028H",
+   "0024H"
+  ],
+  "answer": 2,
+  "solution": "RST n vectors to address 8n; RST 5 goes to 40 decimal = 0028H.",
+  "question_hi": "8085 में RST 5 instruction के बाद प्रोग्राम नियंत्रण जाता है",
+  "options_hi": [
+   "0030H",
+   "0005H",
+   "0028H",
+   "0024H"
+  ],
+  "solution_hi": "RST n एड्रेस 8n पर जाता है; RST 5 अर्थात 40 = 0028H।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "ESE 2012 EC Objective Paper-II Part-3, Examrace old papers; official key not available online; answer independently verified https://cdn.mindspritesolutions.com/examrace/IES/IES-Old-Papers/Electronics-and-Telecommunications/Paper-I-and-II/ESE-Electronics-Prelims-2012-Official-Paper-II-Part-3.pdf Q102",
+  "subject": "Computer Organization",
+  "topic": "Software interrupts",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the following 8085 interrupts: 1. TRAP 2. INTR 3. RST 6 4. RST 7.5 5. RST 0. The software interrupts are:",
+  "options": [
+   "1 and 3 only",
+   "2 and 6 only",
+   "3 and 5 only",
+   "1, 2, 3, 4 and 5"
+  ],
+  "answer": 2,
+  "solution": "RST 6 and RST 0 are software (instruction) interrupts; TRAP, INTR and RST 7.5 are hardware.",
+  "question_hi": "8085 interrupts: 1. TRAP 2. INTR 3. RST 6 4. RST 7.5 5. RST 0। Software interrupts हैं:",
+  "options_hi": [
+   "1 and 3 only",
+   "2 and 6 only",
+   "3 and 5 only",
+   "1, 2, 3, 4 and 5"
+  ],
+  "solution_hi": "RST 6 व RST 0 software interrupts हैं; TRAP, INTR व RST 7.5 hardware हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "ESE 2012 EC Objective Paper-II Part-3, Examrace old papers; official key not available online; answer independently verified https://cdn.mindspritesolutions.com/examrace/IES/IES-Old-Papers/Electronics-and-Telecommunications/Paper-I-and-II/ESE-Electronics-Prelims-2012-Official-Paper-II-Part-3.pdf Q103",
+  "subject": "Electronics",
+  "topic": "Power transistor",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Statement (I): In a transistor designed to be used for power amplification, the collector size is largest relative to the emitter and base. Statement (II): The collector is connected to the body of the transistor and hence to a heat sink for heat dissipation to be effective.",
+  "options": [
+   "Both Assertion (A) and Reason (R) are individually true and Reason (R) is the correct explanation of Assertion (A)",
+   "Both Assertion (A) and Reason (R) are individually true but Reason (R) is not the correct explanation of Assertion (A)",
+   "Assertion (A) is true but Reason (R) is false",
+   "Assertion (A) is false but Reason (R) is true"
+  ],
+  "answer": 0,
+  "solution": "The large collector spreads heat to the case and heat sink.",
+  "question_hi": "कथन (I): शक्ति प्रवर्धन हेतु ट्रांजिस्टर में collector का आकार emitter व base से बड़ा होता है। कथन (II): Collector ट्रांजिस्टर के शरीर व heat sink से जुड़ा होता है ताकि ऊष्मा क्षय प्रभावी हो।",
+  "options_hi": [
+   "Both Assertion (A) and Reason (R) are individually true and Reason (R) is the correct explanation of Assertion (A)",
+   "Both Assertion (A) and Reason (R) are individually true but Reason (R) is not the correct explanation of Assertion (A)",
+   "Assertion (A) is true but Reason (R) is false",
+   "Assertion (A) is false but Reason (R) is true"
+  ],
+  "solution_hi": "बड़ा collector ऊष्मा को केस व heat sink तक फैलाता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "ESE 2012 EC Objective Paper-II Part-3, Examrace old papers; official key not available online; answer independently verified https://cdn.mindspritesolutions.com/examrace/IES/IES-Old-Papers/Electronics-and-Telecommunications/Paper-I-and-II/ESE-Electronics-Prelims-2012-Official-Paper-II-Part-3.pdf Q105",
+  "subject": "Control Systems",
+  "topic": "Root locus symmetry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Statement (I): Root loci are symmetrical with respect to real axis of the s-plane. Statement (II): Root loci are normally symmetrical with respect to the perpendicular axis of symmetry of the pole-zero combination of the loop transfer function.",
+  "options": [
+   "Both Assertion (A) and Reason (R) are individually true and Reason (R) is the correct explanation of Assertion (A)",
+   "Both Assertion (A) and Reason (R) are individually true but Reason (R) is not the correct explanation of Assertion (A)",
+   "Assertion (A) is true but Reason (R) is false",
+   "Assertion (A) is false but Reason (R) is true"
+  ],
+  "answer": 2,
+  "solution": "Root loci are symmetric about the real axis only, not about a perpendicular axis in general.",
+  "question_hi": "कथन (I): Root loci s-तल के वास्तविक अक्ष के सापेक्ष सममित होते हैं। कथन (II): Root loci सामान्यतः loop स्थानांतरण फलन के pole-zero संयोजन के लंब अक्ष के सापेक्ष सममित होते हैं।",
+  "options_hi": [
+   "Both Assertion (A) and Reason (R) are individually true and Reason (R) is the correct explanation of Assertion (A)",
+   "Both Assertion (A) and Reason (R) are individually true but Reason (R) is not the correct explanation of Assertion (A)",
+   "Assertion (A) is true but Reason (R) is false",
+   "Assertion (A) is false but Reason (R) is true"
+  ],
+  "solution_hi": "Root loci केवल वास्तविक अक्ष के सापेक्ष सममित होते हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "ESE 2012 EC Objective Paper-II Part-3, Examrace old papers; official key not available online; answer independently verified https://cdn.mindspritesolutions.com/examrace/IES/IES-Old-Papers/Electronics-and-Telecommunications/Paper-I-and-II/ESE-Electronics-Prelims-2012-Official-Paper-II-Part-3.pdf Q106",
+  "subject": "Control Systems",
+  "topic": "Nyquist criterion",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Statement (I): Nyquist criterion is a powerful tool to determine stability of a closed loop system using an open-loop transfer function. Statement (II): Nyquist criterion relates the locations of poles and zeros of the closed loop transfer function.",
+  "options": [
+   "Both Assertion (A) and Reason (R) are individually true and Reason (R) is the correct explanation of Assertion (A)",
+   "Both Assertion (A) and Reason (R) are individually true but Reason (R) is not the correct explanation of Assertion (A)",
+   "Assertion (A) is true but Reason (R) is false",
+   "Assertion (A) is false but Reason (R) is true"
+  ],
+  "answer": 2,
+  "solution": "Nyquist uses the open-loop frequency response to count closed-loop RHP poles.",
+  "question_hi": "कथन (I): Nyquist मापदंड open-loop स्थानांतरण फलन से closed-loop स्थिरता बताने का शक्तिशाली साधन है। कथन (II): Nyquist मापदंड closed-loop स्थानांतरण फलन के pole व zero स्थानों को जोड़ता है।",
+  "options_hi": [
+   "Both Assertion (A) and Reason (R) are individually true and Reason (R) is the correct explanation of Assertion (A)",
+   "Both Assertion (A) and Reason (R) are individually true but Reason (R) is not the correct explanation of Assertion (A)",
+   "Assertion (A) is true but Reason (R) is false",
+   "Assertion (A) is false but Reason (R) is true"
+  ],
+  "solution_hi": "Nyquist open-loop आवृत्ति अनुक्रिया से closed-loop RHP पोल गिनता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "ESE 2012 EC Objective Paper-II Part-3, Examrace old papers; official key not available online; answer independently verified https://cdn.mindspritesolutions.com/examrace/IES/IES-Old-Papers/Electronics-and-Telecommunications/Paper-I-and-II/ESE-Electronics-Prelims-2012-Official-Paper-II-Part-3.pdf Q110",
+  "subject": "Communications",
+  "topic": "FM spectrum",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Statement (I): FM spectrum consists of a carrier and an infinite number of sideband components. Statement (II): FM signals are used only in TV transmission to ensure better picture quality.",
+  "options": [
+   "Both Assertion (A) and Reason (R) are individually true and Reason (R) is the correct explanation of Assertion (A)",
+   "Both Assertion (A) and Reason (R) are individually true but Reason (R) is not the correct explanation of Assertion (A)",
+   "Assertion (A) is true but Reason (R) is false",
+   "Assertion (A) is false but Reason (R) is true"
+  ],
+  "answer": 2,
+  "solution": "FM has infinitely many sidebands and is widely used beyond TV, e.g. FM radio.",
+  "question_hi": "कथन (I): FM स्पेक्ट्रम में carrier व अनंत sideband घटक होते हैं। कथन (II): FM सिग्नल केवल TV प्रसारण में प्रयुक्त होते हैं।",
+  "options_hi": [
+   "Both Assertion (A) and Reason (R) are individually true and Reason (R) is the correct explanation of Assertion (A)",
+   "Both Assertion (A) and Reason (R) are individually true but Reason (R) is not the correct explanation of Assertion (A)",
+   "Assertion (A) is true but Reason (R) is false",
+   "Assertion (A) is false but Reason (R) is true"
+  ],
+  "solution_hi": "FM में अनंत sideband होते हैं और यह TV के अलावा FM रेडियो में भी प्रयुक्त है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "ESE 2012 EC Objective (chapter-wise PYQ, Communication Satellites Q6), Doorsteptutor chapter-wise IES PYQ; official key not available online; answer independently verified https://www.doorsteptutor.com/Exams/IES/Electronics/Questions/Topic-Advanced-Communication-Topics-11/Subtopic-Communication-Satellites-Systems-14/Part-1.html",
+  "subject": "Communications",
+  "topic": "EIRP calculation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For an earth station transmitter, with an antenna output power of 40 dBW (10,000 W), a back-off loss of 3 dB, a total branching and feeder loss of 3 dB, and transmit antenna gain of 4 dB, the effective isotropic radiated power (EIRP) will be",
+  "options": [
+   "40 dBW",
+   "36 dBW",
+   "47 dBW",
+   "38 dBW"
+  ],
+  "answer": 3,
+  "solution": "EIRP = 40 - 3 - 3 + 4 = 38 dBW.",
+  "question_hi": "भू-स्टेशन ट्रांसमीटर: एंटीना आउटपुट शक्ति 40 dBW, back-off हानि 3 dB, branching व feeder हानि 3 dB, एंटीना लाभ 4 dB। EIRP होगा",
+  "options_hi": [
+   "40 dBW",
+   "36 dBW",
+   "47 dBW",
+   "38 dBW"
+  ],
+  "solution_hi": "EIRP = 40 - 3 - 3 + 4 = 38 dBW।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "ESE 2012 EC Objective Paper-II Part-3, Examrace old papers; official key not available online; answer independently verified https://cdn.mindspritesolutions.com/examrace/IES/IES-Old-Papers/Electronics-and-Telecommunications/Paper-I-and-II/ESE-Electronics-Prelims-2012-Official-Paper-II-Part-3.pdf Q108",
+  "subject": "Control Systems",
+  "topic": "Rise time and bandwidth",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Statement (I): The rise time and bandwidth of a prototype second-order system are inversely proportional to each other. Statement (II): Increasing the natural frequency increases the bandwidth and reduces the rise time.",
+  "options": [
+   "Both Assertion (A) and Reason (R) are individually true and Reason (R) is the correct explanation of Assertion (A)",
+   "Both Assertion (A) and Reason (R) are individually true but Reason (R) is not the correct explanation of Assertion (A)",
+   "Assertion (A) is true but Reason (R) is false",
+   "Assertion (A) is false but Reason (R) is true"
+  ],
+  "answer": 0,
+  "solution": "Both rise time and bandwidth scale with natural frequency in opposite directions.",
+  "question_hi": "कथन (I): प्रोटोटाइप द्वितीय-क्रम तंत्र का rise time व bandwidth व्युत्क्रमानुपाती होते हैं। कथन (II): प्राकृतिक आवृत्ति बढ़ाने से bandwidth बढ़ता व rise time घटता है।",
+  "options_hi": [
+   "Both Assertion (A) and Reason (R) are individually true and Reason (R) is the correct explanation of Assertion (A)",
+   "Both Assertion (A) and Reason (R) are individually true but Reason (R) is not the correct explanation of Assertion (A)",
+   "Assertion (A) is true but Reason (R) is false",
+   "Assertion (A) is false but Reason (R) is true"
+  ],
+  "solution_hi": "Rise time व bandwidth प्राकृतिक आवृत्ति के साथ विपरीत दिशाओं में बदलते हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "ESE 2012 EC Objective Paper-II Part-3, Examrace old papers; official key not available online; answer independently verified https://cdn.mindspritesolutions.com/examrace/IES/IES-Old-Papers/Electronics-and-Telecommunications/Paper-I-and-II/ESE-Electronics-Prelims-2012-Official-Paper-II-Part-3.pdf Q109",
+  "subject": "Control Systems",
+  "topic": "Bode phase plot and gain",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Statement (I): The Bode phase plot is unaffected by variation in open-loop gain. Statement (II): The phase margin is unaffected by variation in open-loop gain.",
+  "options": [
+   "Both Assertion (A) and Reason (R) are individually true and Reason (R) is the correct explanation of Assertion (A)",
+   "Both Assertion (A) and Reason (R) are individually true but Reason (R) is not the correct explanation of Assertion (A)",
+   "Assertion (A) is true but Reason (R) is false",
+   "Assertion (A) is false but Reason (R) is true"
+  ],
+  "answer": 2,
+  "solution": "Gain shifts only the magnitude plot, but it moves the gain crossover frequency and hence the phase margin.",
+  "question_hi": "कथन (I): Bode phase आलेख open-loop लाभ परिवर्तन से अप्रभावित रहता है। कथन (II): Phase margin open-loop लाभ परिवर्तन से अप्रभावित रहता है।",
+  "options_hi": [
+   "Both Assertion (A) and Reason (R) are individually true and Reason (R) is the correct explanation of Assertion (A)",
+   "Both Assertion (A) and Reason (R) are individually true but Reason (R) is not the correct explanation of Assertion (A)",
+   "Assertion (A) is true but Reason (R) is false",
+   "Assertion (A) is false but Reason (R) is true"
+  ],
+  "solution_hi": "लाभ केवल magnitude आलेख खिसकाता है, पर gain crossover आवृत्ति बदलकर phase margin बदल देता है।"
+ }
+]
