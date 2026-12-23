@@ -1,0 +1,184 @@
+[
+  {
+    "exam": "GATE-CS",
+    "year": 2015,
+    "source": "GATE CS 2015 Set 2 — https://www.iaeacademy.in/study/papers/cs-2015-2",
+    "subject": "Discrete Mathematics",
+    "topic": "Relations and their properties",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "Let R be the relation on the set of positive integers such that aRb if and only if a and b are distinct and have a common divisor other than 1. Which one of the following statements about R is true?",
+    "options": [
+      "R is symmetric and reflexive but not transitive",
+      "R is reflexive but not symmetric and not transitive",
+      "R is transitive but not reflexive and not symmetric",
+      "R is symmetric but not reflexive and not transitive"
+    ],
+    "answer": 3,
+    "solution": "R is not reflexive because a and a are not distinct. It is symmetric since distinctness and having a common divisor are symmetric conditions. It is not transitive: 2R6 and 6R3, but 2 and 3 have no common divisor other than 1.",
+    "question_hi": "धनात्मक पूर्णांकों के समुच्चय पर relation R इस प्रकार है कि aRb तभी होता है जब a और b भिन्न हों और उनका 1 के अलावा कोई common divisor हो। R के बारे में निम्नलिखित में से कौन-सा कथन सत्य है?",
+    "options_hi": [
+      "R symmetric और reflexive है, परंतु transitive नहीं है",
+      "R reflexive है, परंतु symmetric और transitive नहीं है",
+      "R transitive है, परंतु reflexive और symmetric नहीं है",
+      "R symmetric है, परंतु reflexive और transitive नहीं है"
+    ],
+    "solution_hi": "R reflexive नहीं है क्योंकि a और a भिन्न नहीं होते। यह symmetric है क्योंकि भिन्न होना और common divisor होना दोनों symmetric शर्तें हैं। यह transitive नहीं है: 2R6 और 6R3 हैं, परंतु 2 और 3 का 1 के अलावा कोई common divisor नहीं है।"
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 2015,
+    "source": "GATE CS 2015 Set 2 — https://www.iaeacademy.in/study/papers/cs-2015-2",
+    "subject": "Theory of Computation",
+    "topic": "Polynomial-time reductions and NP",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "Consider two decision problems Q1, Q2 such that Q1 reduces in polynomial time to 3-SAT and 3-SAT reduces in polynomial time to Q2. Then which one of the following is consistent with the above statement?",
+    "options": [
+      "Q1 is in NP, Q2 is NP hard",
+      "Q2 is in NP, Q1 is NP hard",
+      "Both Q1 and Q2 are in NP",
+      "Both Q1 and Q2 are NP hard"
+    ],
+    "answer": 0,
+    "solution": "Since 3-SAT is in NP and Q1 reduces to it in polynomial time, Q1 is in NP. Since 3-SAT is NP-complete and reduces to Q2, every NP problem reduces to Q2, so Q2 is NP-hard.",
+    "question_hi": "दो decision problems Q1, Q2 पर विचार कीजिए, जहाँ Q1 polynomial time में 3-SAT में reduce होता है और 3-SAT polynomial time में Q2 में reduce होता है। निम्नलिखित में से कौन-सा कथन इस स्थिति के अनुरूप है?",
+    "options_hi": [
+      "Q1 NP में है, Q2 NP hard है",
+      "Q2 NP में है, Q1 NP hard है",
+      "Q1 और Q2 दोनों NP में हैं",
+      "Q1 और Q2 दोनों NP hard हैं"
+    ],
+    "solution_hi": "3-SAT NP में है और Q1 polynomial time में उसमें reduce होता है, इसलिए Q1 NP में है। 3-SAT NP-complete है और Q2 में reduce होता है, इसलिए प्रत्येक NP problem Q2 में reduce होती है, अतः Q2 NP-hard है।"
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 2015,
+    "source": "GATE CS 2015 Set 2 — https://www.iaeacademy.in/study/papers/cs-2015-2",
+    "subject": "Compiler Design",
+    "topic": "Abstract syntax tree and control flow graph",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "In the context of abstract-syntax-tree (AST) and control-flow-graph (CFG), which one of the following is TRUE?",
+    "options": [
+      "In both AST and CFG, let node N2 be the successor of node N1. In the input program, the code corresponding to N2 is present after the code corresponding to N1",
+      "For any input program, neither AST nor CFG will contain a cycle",
+      "The maximum number of successors of a node in an AST and a CFG depends on the input program",
+      "Each node in AST and CFG corresponds to at most one statement in the input program"
+    ],
+    "answer": 2,
+    "solution": "A CFG successor may be a loop back-edge to earlier code, and a loop creates a cycle in a CFG; a CFG node is a basic block that may contain many statements. But fan-out, such as call arguments in an AST or switch targets in a CFG, depends on the program.",
+    "question_hi": "Abstract-syntax-tree (AST) और control-flow-graph (CFG) के संदर्भ में निम्नलिखित में से कौन-सा कथन सत्य है?",
+    "options_hi": [
+      "AST और CFG दोनों में, यदि node N2 node N1 का successor है, तो input program में N2 का code N1 के code के बाद आता है",
+      "किसी भी input program के लिए न AST में cycle होगा और न CFG में",
+      "AST और CFG में किसी node के successors की अधिकतम संख्या input program पर निर्भर करती है",
+      "AST और CFG का प्रत्येक node input program के अधिकतम एक statement से संबंधित होता है"
+    ],
+    "solution_hi": "CFG का successor loop की back-edge द्वारा पहले के code पर जा सकता है, और loop CFG में cycle बनाता है; CFG node एक basic block होता है जिसमें कई statements हो सकते हैं। परंतु AST में call arguments या CFG में switch targets जैसा fan-out program पर निर्भर करता है।"
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 2015,
+    "source": "GATE CS 2015 Set 2 — https://www.iaeacademy.in/study/papers/cs-2015-2",
+    "subject": "DBMS",
+    "topic": "Relational algebra: full outer join",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "Consider two relations R1(A, B) with the tuples (1, 5), (3, 7) and R2(A, C) = (1, 7), (4, 9). Assume that R(A, B, C) is the full natural outer join of R1 and R2. Consider the following tuples of the form (A, B, C): a = (1, 5, null), b = (1, null, 7), c = (3, null, 9), d = (4, 7, null), e = (1, 5, 7), f = (3, 7, null), g = (4, null, 9). Which one of the following statements is correct?",
+    "options": [
+      "R contains a, b, e, f, g but not c, d",
+      "R contains all of a, b, c, d, e, f, g",
+      "R contains e, f, g but not a, b",
+      "R contains e but not f, g"
+    ],
+    "answer": 2,
+    "solution": "The natural join on A matches A = 1, giving e = (1, 5, 7). The unmatched tuples (3, 7) and (4, 9) are kept padded with nulls, giving f and g. So R = {e, f, g}; a and b are not produced because A = 1 found a match.",
+    "question_hi": "दो relations R1(A, B) जिनके tuples (1, 5), (3, 7) हैं और R2(A, C) = (1, 7), (4, 9) पर विचार कीजिए। मानिए कि R(A, B, C), R1 और R2 का full natural outer join है। (A, B, C) रूप के tuples हैं: a = (1, 5, null), b = (1, null, 7), c = (3, null, 9), d = (4, 7, null), e = (1, 5, 7), f = (3, 7, null), g = (4, null, 9)। निम्नलिखित में से कौन-सा कथन सही है?",
+    "options_hi": [
+      "R में a, b, e, f, g हैं, परंतु c, d नहीं हैं",
+      "R में a, b, c, d, e, f, g सभी हैं",
+      "R में e, f, g हैं, परंतु a, b नहीं हैं",
+      "R में e है, परंतु f, g नहीं हैं"
+    ],
+    "solution_hi": "A पर natural join से A = 1 का match मिलता है, जिससे e = (1, 5, 7) बनता है। बिना match वाले tuples (3, 7) और (4, 9) nulls के साथ रखे जाते हैं, जिससे f और g बनते हैं। अतः R = {e, f, g}; a और b नहीं बनते क्योंकि A = 1 का match मिल गया।"
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 2015,
+    "source": "GATE CS 2015 Set 2 — https://www.iaeacademy.in/study/papers/cs-2015-2",
+    "subject": "Programming",
+    "topic": "Quickselect with partition",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "Suppose you are provided with the following function declaration in the C programming language.\nint partition(int a[], int n);\nThe function treats the first element of a[] as a pivot and rearranges the array so that all elements less than or equal to the pivot are in the left part of the array, and all elements greater than the pivot are in the right part. In addition, it moves the pivot so that the pivot is the last element of the left part. The return value is the number of elements in the left part.\nThe following partially given function in the C programming language is used to find the kth smallest element in an array a[] of size n using the partition function. We assume k <= n.\nint kth_smallest(int a[], int n, int k) {\n  int left_end = partition(a, n);\n  if (left_end + 1 == k) return a[left_end];\n  if (left_end + 1 > k) return kth_smallest(____________);\n  else return kth_smallest(____________);\n}\nThe missing argument lists are respectively",
+    "options": [
+      "(a, left_end, k) and (a + left_end + 1, n - left_end - 1, k - left_end - 1)",
+      "(a, left_end, k) and (a, n - left_end - 1, k - left_end - 1)",
+      "(a + left_end + 1, n - left_end - 1, k - left_end - 1) and (a, left_end, k)",
+      "(a, n - left_end - 1, k - left_end - 1) and (a, left_end, k)"
+    ],
+    "answer": 0,
+    "solution": "After partition the pivot is at index left_end and is the (left_end + 1)th smallest. If left_end + 1 > k, the answer is the kth smallest of the left_end elements before the pivot: kth_smallest(a, left_end, k). Otherwise it lies in the right part starting at a + left_end + 1, of size n - left_end - 1, with rank k - left_end - 1.",
+    "question_hi": "मानिए कि C भाषा में निम्नलिखित function declaration दिया गया है।\nint partition(int a[], int n);\nयह फलन a[] के पहले element को pivot मानता है और array को इस प्रकार व्यवस्थित करता है कि pivot से छोटे या बराबर सभी elements बाएँ भाग में और pivot से बड़े सभी elements दाएँ भाग में हों। साथ ही pivot को बाएँ भाग का अंतिम element बना दिया जाता है। Return value बाएँ भाग के elements की संख्या है।\nनिम्नलिखित आंशिक C फलन partition का उपयोग करके आकार n के array a[] में kth smallest element खोजता है। मानिए k <= n।\nint kth_smallest(int a[], int n, int k) {\n  int left_end = partition(a, n);\n  if (left_end + 1 == k) return a[left_end];\n  if (left_end + 1 > k) return kth_smallest(____________);\n  else return kth_smallest(____________);\n}\nछूटी हुई argument lists क्रमशः हैं",
+    "options_hi": [
+      "(a, left_end, k) और (a + left_end + 1, n - left_end - 1, k - left_end - 1)",
+      "(a, left_end, k) और (a, n - left_end - 1, k - left_end - 1)",
+      "(a + left_end + 1, n - left_end - 1, k - left_end - 1) और (a, left_end, k)",
+      "(a, n - left_end - 1, k - left_end - 1) और (a, left_end, k)"
+    ],
+    "solution_hi": "Partition के बाद pivot index left_end पर होता है और (left_end + 1)th smallest होता है। यदि left_end + 1 > k, तो उत्तर pivot से पहले के left_end elements का kth smallest है: kth_smallest(a, left_end, k)। अन्यथा उत्तर a + left_end + 1 से शुरू होने वाले, आकार n - left_end - 1 वाले दाएँ भाग में rank k - left_end - 1 पर है।"
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 2015,
+    "source": "GATE CS 2015 Set 3 — https://www.iaeacademy.in/study/papers/cs-2015-3",
+    "subject": "Programming",
+    "topic": "Two-dimensional arrays and row-major order",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "Consider the following two C code segments. Y and X are one and two dimensional arrays of size n and n x n respectively, where 2 <= n <= 10. Assume that in both code segments, elements of Y are initialized to 0 and each element X[i][j] of array X is initialized to i + j. Further assume that when stored in main memory all elements of X are in the same main memory page frame.\nCode segment 1:\nfor (i = 0; i < n; i++) Y[i] += X[0][i];\nCode segment 2:\nfor (i = 0; i < n; i++) Y[i] += X[i][0];\nWhich of the following statements is/are correct?\nS1: Final contents of array Y will be same in both code segments\nS2: Elements of array X accessed inside the for loop shown in code segment 1 are contiguous in main memory\nS3: Elements of array X accessed inside the for loop shown in code segment 2 are contiguous in main memory",
+    "options": [
+      "Only S2 is correct",
+      "Only S3 is correct",
+      "Only S1 and S2 are correct",
+      "Only S1 and S3 are correct"
+    ],
+    "answer": 2,
+    "solution": "Segment 1 sets Y[i] = X[0][i] = i and segment 2 sets Y[i] = X[i][0] = i, so S1 is true. C stores arrays in row-major order, so the row X[0][0..n-1] accessed in segment 1 is contiguous, making S2 true, while the column accessed in segment 2 has stride n, so S3 is false.",
+    "question_hi": "निम्नलिखित दो C code segments पर विचार कीजिए। Y और X क्रमशः आकार n और n x n के one तथा two dimensional arrays हैं, जहाँ 2 <= n <= 10। मानिए कि दोनों segments में Y के elements 0 से और X का प्रत्येक element X[i][j], i + j से initialize किया गया है। यह भी मानिए कि main memory में X के सभी elements एक ही page frame में हैं।\nCode segment 1:\nfor (i = 0; i < n; i++) Y[i] += X[0][i];\nCode segment 2:\nfor (i = 0; i < n; i++) Y[i] += X[i][0];\nनिम्नलिखित में से कौन-से कथन सही हैं?\nS1: दोनों code segments में array Y की अंतिम contents समान होंगी\nS2: Code segment 1 के for loop में access किए गए X के elements main memory में contiguous हैं\nS3: Code segment 2 के for loop में access किए गए X के elements main memory में contiguous हैं",
+    "options_hi": [
+      "केवल S2 सही है",
+      "केवल S3 सही है",
+      "केवल S1 और S2 सही हैं",
+      "केवल S1 और S3 सही हैं"
+    ],
+    "solution_hi": "Segment 1 में Y[i] = X[0][i] = i और segment 2 में Y[i] = X[i][0] = i होता है, इसलिए S1 सत्य है। C arrays को row-major order में रखता है, इसलिए segment 1 में access की गई row X[0][0..n-1] contiguous है और S2 सत्य है, जबकि segment 2 में access किए गए column का stride n है, इसलिए S3 असत्य है।"
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 2015,
+    "source": "GATE CS 2015 Set 3 — https://www.iaeacademy.in/study/papers/cs-2015-3",
+    "subject": "Operating Systems",
+    "topic": "CPU scheduling and turnaround time",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "For the processes listed in the following table, which of the following scheduling schemes will give the lowest average turnaround time?\nProcess: A, Arrival Time: 0, Processing Time: 3\nProcess: B, Arrival Time: 1, Processing Time: 6\nProcess: C, Arrival Time: 4, Processing Time: 4\nProcess: D, Arrival Time: 6, Processing Time: 2",
+    "options": [
+      "First Come First Serve",
+      "Non-preemptive Shortest Job First",
+      "Shortest Remaining Time",
+      "Round Robin with Quantum value two"
+    ],
+    "answer": 2,
+    "solution": "Average turnaround times: FCFS = 29/4 = 7.25; non-preemptive SJF = 27/4 = 6.75; Shortest Remaining Time runs A, B briefly, then C, D, B, giving 25/4 = 6.25; Round Robin with quantum 2 gives 33/4 = 8.25. The lowest is Shortest Remaining Time.",
+    "question_hi": "निम्नलिखित table में दिए गए processes के लिए कौन-सी scheduling scheme सबसे कम average turnaround time देगी?\nProcess: A, Arrival Time: 0, Processing Time: 3\nProcess: B, Arrival Time: 1, Processing Time: 6\nProcess: C, Arrival Time: 4, Processing Time: 4\nProcess: D, Arrival Time: 6, Processing Time: 2",
+    "options_hi": [
+      "First Come First Serve",
+      "Non-preemptive Shortest Job First",
+      "Shortest Remaining Time",
+      "Quantum value two के साथ Round Robin"
+    ],
+    "solution_hi": "Average turnaround times हैं: FCFS = 29/4 = 7.25; non-preemptive SJF = 27/4 = 6.75; Shortest Remaining Time में A, कुछ समय B, फिर C, D, B चलते हैं, जिससे 25/4 = 6.25 मिलता है; quantum 2 वाले Round Robin से 33/4 = 8.25 मिलता है। सबसे कम Shortest Remaining Time है।"
+  }
+]

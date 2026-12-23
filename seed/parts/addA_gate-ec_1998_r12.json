@@ -1,0 +1,132 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 1998,
+  "source": "GATE EC 1998 Q1.37 — https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1998/5a2f175bc49a3",
+  "subject": "Analog Circuits",
+  "topic": "Series Regulator",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In a series regulated power supply circuit, the voltage gain A_v of the 'pass' transistor satisfies the condition:",
+  "options": [
+   "A_v -> infinity",
+   "1 << A_v << infinity",
+   "A_v approx 1",
+   "A_v << 1"
+  ],
+  "answer": 2,
+  "solution": "The pass transistor works as an emitter follower (common collector), whose voltage gain is approximately 1.",
+  "question_hi": "श्रेणी विनियमित विद्युत आपूर्ति परिपथ में 'पास' ट्रांजिस्टर का वोल्टेज लाभ A_v किस शर्त को संतुष्ट करता है?",
+  "options_hi": [
+   "A_v -> infinity",
+   "1 << A_v << infinity",
+   "A_v approx 1",
+   "A_v << 1"
+  ],
+  "solution_hi": "पास ट्रांजिस्टर एमिटर फॉलोअर (कॉमन कलेक्टर) के रूप में कार्य करता है, जिसका वोल्टेज लाभ लगभग 1 होता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1998,
+  "source": "GATE EC 1998 Q14 — https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1998/t2OFfZ0mwtlezqhu",
+  "subject": "Analog Circuits",
+  "topic": "Harmonic Distortion",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A distorted sinusoid has the amplitudes A1, A2, A3, ... of the fundamental, second harmonic, third harmonic, ... respectively. The total harmonic distortion is",
+  "options": [
+   "(A2 + A3 + ...)/A1",
+   "sqrt(A2^2 + A3^2 + ...)/A1",
+   "sqrt(A2^2 + A3^2 + ...)/sqrt(A1^2 + A2^2 + A3^2 + ...)",
+   "(A2^2 + A3^2 + ...)/A1"
+  ],
+  "answer": 1,
+  "solution": "THD is rms of all harmonics divided by rms of fundamental; the 1/sqrt(2) factors cancel, giving sqrt(A2^2+A3^2+...)/A1.",
+  "question_hi": "विकृत ज्यावक्र के मूल, द्वितीय हार्मोनिक, तृतीय हार्मोनिक आदि के आयाम क्रमशः A1, A2, A3, ... हैं। कुल हार्मोनिक विकृति है",
+  "options_hi": [
+   "(A2 + A3 + ...)/A1",
+   "sqrt(A2^2 + A3^2 + ...)/A1",
+   "sqrt(A2^2 + A3^2 + ...)/sqrt(A1^2 + A2^2 + A3^2 + ...)",
+   "(A2^2 + A3^2 + ...)/A1"
+  ],
+  "solution_hi": "THD सभी हार्मोनिकों के rms और मूल के rms का अनुपात है; 1/sqrt(2) गुणक कट जाते हैं, जिससे sqrt(A2^2+A3^2+...)/A1 मिलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1998,
+  "source": "GATE EC 1998 Q15 — https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1998/OVvDKnX4JGH2ppYb",
+  "subject": "Analog Circuits",
+  "topic": "Amplifier Bandwidth",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A multistage amplifier has a low-pass response with three real poles at s = -omega1, -omega2 and -omega3. The approximate overall bandwidth B of the amplifier will be given by",
+  "options": [
+   "B = omega1 + omega2 + omega3",
+   "1/B = 1/omega1 + 1/omega2 + 1/omega3",
+   "B = (omega1 + omega2 + omega3)^(1/3)",
+   "B = sqrt(omega1^2 + omega2^2 + omega3^2)"
+  ],
+  "answer": 1,
+  "solution": "Expanding the denominator and keeping the linear term, 1/B = 1/omega1 + 1/omega2 + 1/omega3; cascading reduces bandwidth.",
+  "question_hi": "बहुचरण प्रवर्धक की निम्न-पास अनुक्रिया में s = -omega1, -omega2 और -omega3 पर तीन वास्तविक ध्रुव हैं। प्रवर्धक की सन्निकट समग्र बैंडविड्थ B होगी",
+  "options_hi": [
+   "B = omega1 + omega2 + omega3",
+   "1/B = 1/omega1 + 1/omega2 + 1/omega3",
+   "B = (omega1 + omega2 + omega3)^(1/3)",
+   "B = sqrt(omega1^2 + omega2^2 + omega3^2)"
+  ],
+  "solution_hi": "हर का विस्तार करके रैखिक पद रखने पर 1/B = 1/omega1 + 1/omega2 + 1/omega3; कैस्केडिंग बैंडविड्थ घटाती है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1998,
+  "source": "GATE EC 1998 Q67 — https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1998/5a168d35ae652",
+  "subject": "Engineering Mathematics",
+  "topic": "Eigenvalues",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The eigen values of the matrix A = [[0, 1], [1, 0]] are",
+  "options": [
+   "1, 1",
+   "-1, -1",
+   "j, -j",
+   "1, -1"
+  ],
+  "answer": 3,
+  "solution": "det(A - lambda I) = lambda^2 - 1 = 0, so lambda = 1, -1.",
+  "question_hi": "मैट्रिक्स A = [[0, 1], [1, 0]] के आइगेन मान हैं",
+  "options_hi": [
+   "1, 1",
+   "-1, -1",
+   "j, -j",
+   "1, -1"
+  ],
+  "solution_hi": "det(A - lambda I) = lambda^2 - 1 = 0, अतः lambda = 1, -1।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 1998,
+  "source": "GATE EC 1998 Q81 — https://questions.examside.com/past-years/year-wise/gate/gate-ece/gate-ece-1998/Mp8tLY8muC9pUT0O",
+  "subject": "Signals and Systems",
+  "topic": "Fourier Transform",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The Fourier transform of a function x(t) is X(f). The Fourier transform of dx(t)/dt will be",
+  "options": [
+   "dX(f)/dt",
+   "j2pi f X(f)",
+   "j f X(f)",
+   "X(f)/(j f)"
+  ],
+  "answer": 1,
+  "solution": "Time differentiation property: dx/dt <-> j2pi f X(f).",
+  "question_hi": "फलन x(t) का फूरियर रूपांतरण X(f) है। dx(t)/dt का फूरियर रूपांतरण होगा",
+  "options_hi": [
+   "dX(f)/dt",
+   "j2pi f X(f)",
+   "j f X(f)",
+   "X(f)/(j f)"
+  ],
+  "solution_hi": "काल अवकलन गुण: dx/dt <-> j2pi f X(f)।"
+ }
+]

@@ -1,0 +1,704 @@
+[
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II Q106; no official UPSC key, independently verified; https://skill-lync.com/ese/electronics-2024-question-paper/part-5",
+  "subject": "Analog Circuits",
+  "topic": "Current-series feedback impedances",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An amplifier with gain A = -200, input resistance Ri = 15 kΩ and output resistance Ro = 25 kΩ has current-series feedback with feedback factor β = -0.25. The input and output resistances with feedback are respectively",
+  "options": [
+   "0.76 kΩ and 1.27 kΩ",
+   "0.76 MΩ and 1.27 MΩ",
+   "765 Ω and 1275 Ω",
+   "7.65 MΩ and 12.75 MΩ"
+  ],
+  "answer": 1,
+  "solution": "Desensitivity factor = 1 + |Aβ| = 1 + 50 = 51. Current-series feedback raises both resistances by this factor: 15×51 = 765 kΩ ≈ 0.76 MΩ and 25×51 = 1275 kΩ ≈ 1.27 MΩ.",
+  "question_hi": "A = -200 लाभ, Ri = 15 kΩ निवेश प्रतिरोध और Ro = 25 kΩ निर्गम प्रतिरोध वाले प्रवर्धक में β = -0.25 के साथ धारा-श्रेणी पुनर्भरण है। पुनर्भरण सहित निवेश और निर्गम प्रतिरोध क्रमशः हैं",
+  "options_hi": [
+   "0.76 kΩ और 1.27 kΩ",
+   "0.76 MΩ और 1.27 MΩ",
+   "765 Ω और 1275 Ω",
+   "7.65 MΩ और 12.75 MΩ"
+  ],
+  "solution_hi": "असंवेदनशीलता गुणक = 1 + |Aβ| = 51। धारा-श्रेणी पुनर्भरण दोनों प्रतिरोधों को इसी गुणक से बढ़ाता है: 765 kΩ ≈ 0.76 MΩ और 1275 kΩ ≈ 1.27 MΩ।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II Q111; no official UPSC key, independently verified; https://skill-lync.com/ese/electronics-2024-question-paper/part-5",
+  "subject": "Analog Circuits",
+  "topic": "Voltage-series feedback",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An amplifier with gain A = -100, Zi = 10 kΩ and Zo = 20 kΩ has voltage-series feedback with β = -0.1. The gain, input impedance and output impedance with feedback are respectively",
+  "options": [
+   "-3.03, 100 kΩ, 2.02 kΩ",
+   "-9.09, 100 kΩ, 2.02 kΩ",
+   "-3.03, 110 kΩ, 1.82 kΩ",
+   "-9.09, 110 kΩ, 1.82 kΩ"
+  ],
+  "answer": 3,
+  "solution": "1 + |Aβ| = 11. Af = -100/11 = -9.09. Series input raises Zi to 10×11 = 110 kΩ; voltage sampling lowers Zo to 20/11 = 1.82 kΩ.",
+  "question_hi": "A = -100 लाभ, Zi = 10 kΩ और Zo = 20 kΩ वाले प्रवर्धक में β = -0.1 के साथ वोल्टेज-श्रेणी पुनर्भरण है। पुनर्भरण सहित लाभ, निवेश प्रतिबाधा और निर्गम प्रतिबाधा क्रमशः हैं",
+  "options_hi": [
+   "-3.03, 100 kΩ, 2.02 kΩ",
+   "-9.09, 100 kΩ, 2.02 kΩ",
+   "-3.03, 110 kΩ, 1.82 kΩ",
+   "-9.09, 110 kΩ, 1.82 kΩ"
+  ],
+  "solution_hi": "1 + |Aβ| = 11। Af = -100/11 = -9.09। श्रेणी निवेश Zi को 110 kΩ करता है; वोल्टेज प्रतिचयन Zo को 20/11 = 1.82 kΩ करता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II Q121; no official UPSC key, independently verified; https://skill-lync.com/ese/electronics-2024-question-paper/part-6",
+  "subject": "Digital Circuits",
+  "topic": "Carry-skip adder delay",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If an n-bit carry-skip adder is divided into M blocks, each block containing P adder cells, then the total worst-case propagation delay time is given by (k1 denotes the time needed by the carry signal to propagate through the adder cell, k2 denotes the time needed for a carry to skip over a block)",
+  "options": [
+   "2(P−1)k1 + (M−2)k2",
+   "2(M−1)k1 + (P−2)k2",
+   "(P−1)k2 + (M−2)k1",
+   "(P−1)k1 + 2(M−2)k2"
+  ],
+  "answer": 0,
+  "solution": "Worst case: carry ripples through P−1 cells of the first block, skips M−2 middle blocks, then ripples through P−1 cells of the last block: 2(P−1)k1 + (M−2)k2.",
+  "question_hi": "यदि n-बिट कैरी-स्किप योजक M खंडों में विभाजित है और प्रत्येक खंड में P योजक सेल हैं, तो कुल अधिकतम प्रसार विलंब है (k1 कैरी का सेल से गुजरने का समय, k2 कैरी का खंड छोड़ने का समय)",
+  "options_hi": [
+   "2(P−1)k1 + (M−2)k2",
+   "2(M−1)k1 + (P−2)k2",
+   "(P−1)k2 + (M−2)k1",
+   "(P−1)k1 + 2(M−2)k2"
+  ],
+  "solution_hi": "सबसे खराब स्थिति में कैरी पहले खंड की P−1 सेलों, फिर M−2 मध्य खंडों को छोड़कर, अंतिम खंड की P−1 सेलों से गुजरती है: 2(P−1)k1 + (M−2)k2।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II Q123; no official UPSC key, independently verified; https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/computer-organization-and-architecture/computer-organization-and-architecture/4/",
+  "subject": "Computer Organization",
+  "topic": "Instruction pipelining",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements regarding instruction pipelining: 1. It is used for increasing the efficiency of advanced microprocessors. 2. Pipelining a processor means breaking down its instruction into a series of discrete pipeline stages which can be completed in sequence by specialized hardware. 3. The performance and programming simplification is achieved by pipelining operation with the elimination of pipeline interlocks and the control of pipeline is simplified. Which of the above statements are correct?",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 0,
+  "solution": "Statements 1 and 2 describe pipelining correctly. Statement 3 is wrong: interlocks/hazard handling are needed, not eliminated, and control becomes more complex.",
+  "question_hi": "निर्देश पाइपलाइनिंग के बारे में कथन: 1. यह उन्नत माइक्रोप्रोसेसरों की दक्षता बढ़ाती है। 2. इसमें निर्देश को विशेष हार्डवेयर द्वारा क्रम से पूरे किए जाने वाले अलग-अलग चरणों में बांटा जाता है। 3. पाइपलाइन इंटरलॉक हटाने से प्रदर्शन और प्रोग्रामिंग सरल होती है तथा नियंत्रण सरल होता है। कौन से कथन सही हैं?",
+  "options_hi": [
+   "केवल 1 और 2",
+   "केवल 1 और 3",
+   "केवल 2 और 3",
+   "1, 2 और 3"
+  ],
+  "solution_hi": "कथन 1 और 2 सही हैं। कथन 3 गलत है: इंटरलॉक/हैज़र्ड प्रबंधन आवश्यक होता है और नियंत्रण अधिक जटिल होता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II Q124; no official UPSC key, independently verified; https://skill-lync.com/ese/electronics-2024-question-paper/part-6",
+  "subject": "Signals and Systems",
+  "topic": "Z-transform ROC",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A continuous-time signal x(t) = [-2e^(-3t) + 3e^(-4t)]u(t) is sampled at 10 samples per second to obtain x(n). The region of convergence of the z-transform of x(n) is",
+  "options": [
+   "Z = 0.7408",
+   "Z = 0.6703",
+   "|Z| > 0.6703",
+   "|Z| > 0.7408"
+  ],
+  "answer": 3,
+  "solution": "Sampling period T = 0.1 s gives poles e^(-3T) = e^(-0.3) = 0.7408 and e^(-4T) = 0.6703. For a causal sequence ROC is outside the outermost pole: |Z| > 0.7408.",
+  "question_hi": "x(t) = [-2e^(-3t) + 3e^(-4t)]u(t) को 10 नमूने प्रति सेकंड पर प्रतिचयित करके x(n) प्राप्त किया जाता है। x(n) के z-रूपांतरण का अभिसरण क्षेत्र है",
+  "options_hi": [
+   "Z = 0.7408",
+   "Z = 0.6703",
+   "|Z| > 0.6703",
+   "|Z| > 0.7408"
+  ],
+  "solution_hi": "T = 0.1 s पर ध्रुव e^(-0.3) = 0.7408 और e^(-0.4) = 0.6703 हैं। कारणात्मक अनुक्रम का क्षेत्र सबसे बाहरी ध्रुव के बाहर होता है: |Z| > 0.7408।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II Q128; no official UPSC key, independently verified; https://skill-lync.com/ese/electronics-2024-question-paper/part-6",
+  "subject": "Digital Circuits",
+  "topic": "Essential prime implicants",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "For a Boolean function with minterms 2, 3, 4, 5, 7, 8, 10, 13 and 15, the essential prime implicants are",
+  "options": [
+   "A'B'C, AB'D', A'B'C",
+   "A'BC', AB'D', BD, A'B'C, A'CD, B'CD'",
+   "AB'C, A'CD, B'CD'",
+   "A'BC', AB'D', BD"
+  ],
+  "answer": 3,
+  "solution": "Grouping the minterms on a K-map, the prime implicants that alone cover some minterm are A'BC', AB'D' and BD.",
+  "question_hi": "मिनटर्म 2, 3, 4, 5, 7, 8, 10, 13 और 15 वाले बूलियन फलन के आवश्यक अभाज्य निहितार्थ हैं",
+  "options_hi": [
+   "A'B'C, AB'D', A'B'C",
+   "A'BC', AB'D', BD, A'B'C, A'CD, B'CD'",
+   "AB'C, A'CD, B'CD'",
+   "A'BC', AB'D', BD"
+  ],
+  "solution_hi": "K-मैप पर समूह बनाने से वे अभाज्य निहितार्थ जो अकेले किसी मिनटर्म को ढकते हैं, A'BC', AB'D' और BD हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II Q129; no official UPSC key, independently verified; https://skill-lync.com/ese/electronics-2024-question-paper/part-6",
+  "subject": "Measurements",
+  "topic": "Counter-type ADC conversion time",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 12-stage counter-type ADC with a 10 V reference is clocked at 1 MHz. Its maximum conversion time is approximately",
+  "options": [
+   "1.20 ms",
+   "4.10 ms",
+   "12.10 ms",
+   "24.40 ms"
+  ],
+  "answer": 1,
+  "solution": "A counter ADC may need up to 2^12 = 4096 clock pulses. At 1 MHz this is 4096 µs ≈ 4.10 ms.",
+  "question_hi": "10 V संदर्भ वाला 12-चरण काउंटर-प्रकार ADC 1 MHz पर चलता है। इसका अधिकतम रूपांतरण समय लगभग है",
+  "options_hi": [
+   "1.20 ms",
+   "4.10 ms",
+   "12.10 ms",
+   "24.40 ms"
+  ],
+  "solution_hi": "काउंटर ADC को अधिकतम 2^12 = 4096 क्लॉक स्पंद चाहिए। 1 MHz पर यह 4096 µs ≈ 4.10 ms है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II Q131; no official UPSC key, independently verified; https://skill-lync.com/ese/electronics-2024-question-paper/part-6",
+  "subject": "Digital Circuits",
+  "topic": "IC 74157 multiplexer",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "IC 74157 is a",
+  "options": [
+   "2-bit two-input multiplexer",
+   "4-bit two-input multiplexer",
+   "8-bit two-input multiplexer",
+   "4-bit four-input multiplexer"
+  ],
+  "answer": 1,
+  "solution": "The 74157 is a quad 2-to-1 data selector/multiplexer, i.e. a 4-bit two-input multiplexer.",
+  "question_hi": "IC 74157 है",
+  "options_hi": [
+   "2-बिट दो-निवेश मल्टीप्लेक्सर",
+   "4-बिट दो-निवेश मल्टीप्लेक्सर",
+   "8-बिट दो-निवेश मल्टीप्लेक्सर",
+   "4-बिट चार-निवेश मल्टीप्लेक्सर"
+  ],
+  "solution_hi": "74157 चार 2-से-1 डेटा चयनकर्ता है, अर्थात 4-बिट दो-निवेश मल्टीप्लेक्सर।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II Q133; no official UPSC key, independently verified; https://skill-lync.com/ese/electronics-2024-question-paper/part-6",
+  "subject": "Digital Circuits",
+  "topic": "IC 74273 flip-flop",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "IC 74273 is a",
+  "options": [
+   "positive-edge triggered D flip-flop with clear",
+   "negative-edge triggered D flip-flop with clear",
+   "pulse-triggered JK flip-flop with preset and clear",
+   "negative-edge triggered JK flip-flop with preset and clear"
+  ],
+  "answer": 0,
+  "solution": "The 74273 is an octal D-type flip-flop with clear, triggered on the positive clock edge.",
+  "question_hi": "IC 74273 है",
+  "options_hi": [
+   "क्लियर सहित धनात्मक-किनारा ट्रिगर D फ्लिप-फ्लॉप",
+   "क्लियर सहित ऋणात्मक-किनारा ट्रिगर D फ्लिप-फ्लॉप",
+   "प्रीसेट और क्लियर सहित स्पंद-ट्रिगर JK फ्लिप-फ्लॉप",
+   "प्रीसेट और क्लियर सहित ऋणात्मक-किनारा JK फ्लिप-फ्लॉप"
+  ],
+  "solution_hi": "74273 क्लियर सहित आठ D-प्रकार फ्लिप-फ्लॉप है, जो धनात्मक क्लॉक किनारे पर ट्रिगर होता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II Q134; no official UPSC key, independently verified; https://skill-lync.com/ese/electronics-2024-question-paper/part-6",
+  "subject": "Digital Circuits",
+  "topic": "Moore and Mealy machines",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements: 1. A Moore machine is called a transition-assigned machine. 2. In a Mealy machine, outputs are associated with state transitions (arcs). 3. In a Moore machine, outputs are functions of both inputs and the present state. Which of the above statements are not correct?",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 1,
+  "solution": "Mealy outputs depend on state and input and are associated with transitions, so 2 is correct. Moore outputs depend only on present state and are state-assigned, so 1 and 3 are incorrect.",
+  "question_hi": "कथन: 1. मूर मशीन संक्रमण-नियत मशीन कहलाती है। 2. मीली मशीन में निर्गम राज्य संक्रमणों से जुड़े होते हैं। 3. मूर मशीन में निर्गम निवेश और वर्तमान राज्य दोनों के फलन होते हैं। कौन से कथन सही नहीं हैं?",
+  "options_hi": [
+   "केवल 1 और 2",
+   "केवल 1 और 3",
+   "केवल 2 और 3",
+   "1, 2 और 3"
+  ],
+  "solution_hi": "मीली निर्गम राज्य और निवेश पर निर्भर होकर संक्रमणों से जुड़े होते हैं, अतः 2 सही है। मूर निर्गम केवल वर्तमान राज्य पर निर्भर होते हैं, अतः 1 और 3 गलत हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II Q135; no official UPSC key, independently verified; https://skill-lync.com/ese/electronics-2024-question-paper/part-6",
+  "subject": "Digital Circuits",
+  "topic": "Programmable array logic",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements regarding PAL: 1. A PAL comprises a programmable AND array and a programmable OR array. 2. Unlike a PROM which generates all 2^n product terms, a PAL generates a limited number of product terms selected by the designer. 3. The overall cost of a PAL is considerably lower than comparable PROMs and FPLAs. Which of the above statements are correct?",
+  "options": [
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 2,
+  "solution": "In a PAL the AND array is programmable but the OR array is fixed, so statement 1 is wrong. Statements 2 and 3 are correct.",
+  "question_hi": "PAL के बारे में कथन: 1. PAL में प्रोग्राम योग्य AND और OR दोनों सरणियां होती हैं। 2. PROM के सभी 2^n गुणन पदों के विपरीत PAL डिज़ाइनर द्वारा चुने सीमित गुणन पद बनाता है। 3. PAL की कुल लागत तुलनीय PROM और FPLA से काफी कम होती है। कौन से कथन सही हैं?",
+  "options_hi": [
+   "केवल 1 और 2",
+   "केवल 1 और 3",
+   "केवल 2 और 3",
+   "1, 2 और 3"
+  ],
+  "solution_hi": "PAL में AND सरणी प्रोग्राम योग्य और OR सरणी स्थिर होती है, अतः कथन 1 गलत है। कथन 2 और 3 सही हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II Q138; no official UPSC key, independently verified; https://skill-lync.com/ese/electronics-2024-question-paper/part-6",
+  "subject": "Computer Organization",
+  "topic": "ASCII control character groups",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Match the ASCII control-character groups: P. Format control, Q. Transmission control, R. Information separator, S. Miscellaneous, with: 1. NAK, ETB; 2. RS, US; 3. EM, DC1, DC2, DC3, DC4; 4. FF, VT.",
+  "options": [
+   "P-2, Q-1, R-3, S-4",
+   "P-4, Q-3, R-1, S-2",
+   "P-3, Q-1, R-4, S-2",
+   "P-4, Q-1, R-2, S-3"
+  ],
+  "answer": 3,
+  "solution": "FF and VT are format controls; NAK and ETB are transmission controls; RS and US are information separators; EM and DC1-DC4 are miscellaneous/device controls.",
+  "question_hi": "ASCII नियंत्रण-अक्षर समूहों का मिलान करें: P. प्रारूप नियंत्रण, Q. संचरण नियंत्रण, R. सूचना विभाजक, S. विविध, तथा: 1. NAK, ETB; 2. RS, US; 3. EM, DC1, DC2, DC3, DC4; 4. FF, VT।",
+  "options_hi": [
+   "P-2, Q-1, R-3, S-4",
+   "P-4, Q-3, R-1, S-2",
+   "P-3, Q-1, R-4, S-2",
+   "P-4, Q-1, R-2, S-3"
+  ],
+  "solution_hi": "FF और VT प्रारूप नियंत्रण हैं; NAK और ETB संचरण नियंत्रण; RS और US सूचना विभाजक; EM और DC1-DC4 विविध/युक्ति नियंत्रण हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II Q141; no official UPSC key, independently verified; https://skill-lync.com/ese/electronics-2024-question-paper/part-6",
+  "subject": "Communications",
+  "topic": "WiseMAC protocol",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Which one of the following is not a property of the WiseMAC protocol?",
+  "options": [
+   "Preamble duration is determined by the potential clock drift since the last synchronization",
+   "It uses additional contents of ACK packets",
+   "Preamble duration TP is min(Lθ, 4TW)",
+   "Packets contain a 'more' bit"
+  ],
+  "answer": 2,
+  "solution": "WiseMAC adapts the wake-up preamble to clock drift since last synchronisation, learns schedules from ACKs and uses a more-bit; the stated min(Lθ, 4TW) preamble rule is not its property.",
+  "question_hi": "निम्न में से कौन सा WiseMAC प्रोटोकॉल का गुण नहीं है?",
+  "options_hi": [
+   "प्रस्तावना अवधि अंतिम तुल्यकालन के बाद संभावित क्लॉक विचलन से तय होती है",
+   "यह ACK पैकेटों की अतिरिक्त सामग्री का उपयोग करता है",
+   "प्रस्तावना अवधि TP = min(Lθ, 4TW) है",
+   "पैकेटों में 'more' बिट होता है"
+  ],
+  "solution_hi": "WiseMAC क्लॉक विचलन के अनुसार जागरण प्रस्तावना बदलता है, ACK से अनुसूची सीखता है और more-बिट उपयोग करता है; दिया गया min(Lθ, 4TW) नियम इसका गुण नहीं है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II Q147; no official UPSC key, independently verified; https://skill-lync.com/ese/electronics-2024-question-paper/part-6",
+  "subject": "Communications",
+  "topic": "ISDN D-channel contention",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Which one of the following statements regarding D-channel contention in ISDN is not correct?",
+  "options": [
+   "When a subscriber device has a LAPD frame to transmit, it transmits a series of binary ones on the D-channel using pseudoternary encoding",
+   "The NT reflects the D-channel bit back as an echo bit",
+   "A terminal ready to transmit listens to the incoming D-channel echo bits",
+   "A transmitting TE monitors the E bits against the transmitted D bits; on a discrepancy it ceases transmission and listens"
+  ],
+  "answer": 0,
+  "solution": "Contention is resolved by monitoring echo (E) bits against transmitted D bits; a terminal does not send a series of binary ones to claim the channel. The other statements describe the echo mechanism.",
+  "question_hi": "ISDN में D-चैनल प्रतिस्पर्धा के बारे में कौन सा कथन सही नहीं है?",
+  "options_hi": [
+   "जब ग्राहक युक्ति को LAPD फ्रेम भेजना होता है, वह छद्म-त्रिआधारी कूटन से D-चैनल पर बाइनरी एकों की श्रृंखला भेजती है",
+   "NT D-चैनल बिट को प्रतिध्वनि बिट के रूप में लौटाता है",
+   "भेजने को तैयार टर्मिनल आने वाले D-चैनल प्रतिध्वनि बिट सुनता है",
+   "भेजने वाला TE E बिटों की तुलना भेजे D बिटों से करता है; अंतर पर वह भेजना रोककर सुनता है"
+  ],
+  "solution_hi": "प्रतिस्पर्धा E बिटों की D बिटों से तुलना से सुलझती है; टर्मिनल चैनल लेने के लिए बाइनरी एकों की श्रृंखला नहीं भेजता। अन्य कथन प्रतिध्वनि क्रियाविधि बताते हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II Q148; no official UPSC key, independently verified; https://skill-lync.com/ese/electronics-2024-question-paper/part-6",
+  "subject": "Communications",
+  "topic": "Wireless LAN advantages",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following is not an advantage of a wireless LAN?",
+  "options": [
+   "Wireless ad-hoc networks allow communication without previous planning",
+   "Government and non-government institutions regulate operation and restrict frequencies to minimize interference",
+   "Wireless networks allow the design of small independent devices",
+   "Wireless networks are robust"
+  ],
+  "answer": 1,
+  "solution": "Frequency regulation and restriction are constraints on WLAN operation, not an advantage of the technology itself.",
+  "question_hi": "निम्न में से कौन सा वायरलेस LAN का लाभ नहीं है?",
+  "options_hi": [
+   "वायरलेस तदर्थ नेटवर्क बिना पूर्व योजना संचार देते हैं",
+   "सरकारी और गैर-सरकारी संस्थाएं संचालन नियंत्रित करती हैं और व्यतिकरण घटाने हेतु आवृत्तियां सीमित करती हैं",
+   "वायरलेस नेटवर्क छोटे स्वतंत्र युक्तियों का डिज़ाइन संभव करते हैं",
+   "वायरलेस नेटवर्क मजबूत होते हैं"
+  ],
+  "solution_hi": "आवृत्ति नियमन और प्रतिबंध WLAN संचालन की बाध्यताएं हैं, तकनीक का लाभ नहीं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II Q150; no official UPSC key, independently verified; https://skill-lync.com/ese/electronics-2024-question-paper/part-6",
+  "subject": "Digital Circuits",
+  "topic": "PLA PAL ROM comparison",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements: 1. In a PLA, the AND array is programmable and the OR array is fixed. 2. An additional PLA input does not require doubling the AND/OR arrays, therefore a PLA is cheaper than a PAL. 3. A PLA is more flexible than a PAL and a ROM. 4. PLA, PAL and ROM can implement a sum of products with any number of terms. Which of the above statements are not correct?",
+  "options": [
+   "1, 2, 3 and 4",
+   "1 and 2 only",
+   "3 and 4 only",
+   "1, 2 and 4 only"
+  ],
+  "answer": 3,
+  "solution": "In a PLA both AND and OR arrays are programmable, making it more flexible but costlier than a PAL; product-term counts are finite. Hence 1, 2 and 4 are incorrect, while 3 is correct.",
+  "question_hi": "कथन: 1. PLA में AND सरणी प्रोग्राम योग्य और OR सरणी स्थिर होती है। 2. अतिरिक्त PLA निवेश से AND/OR सरणियां दोगुनी नहीं करनी पड़तीं, इसलिए PLA PAL से सस्ता है। 3. PLA PAL और ROM से अधिक लचीला है। 4. PLA, PAL और ROM किसी भी संख्या के पदों का गुणन-योग बना सकते हैं। कौन से कथन सही नहीं हैं?",
+  "options_hi": [
+   "1, 2, 3 और 4",
+   "केवल 1 और 2",
+   "केवल 3 और 4",
+   "केवल 1, 2 और 4"
+  ],
+  "solution_hi": "PLA में AND और OR दोनों सरणियां प्रोग्राम योग्य होती हैं; यह अधिक लचीला पर PAL से महंगा है और गुणन पद सीमित होते हैं। अतः 1, 2 और 4 गलत, 3 सही है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II; no official UPSC key, independently verified; https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/communication-systems/random-signals-and-noise/2/",
+  "subject": "Communications",
+  "topic": "Gaussian process properties",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements regarding a Gaussian process: 1. If a Gaussian process is wide-sense stationary, then the process is not stationary in the strict sense. 2. If the Gaussian process X(t) is applied to a stable linear filter, then the random process Y(t) developed at the output of the filter is also Gaussian. 3. If the random variables obtained by sampling a Gaussian process at times t1, t2, ..., tn are uncorrelated, then these random variables are not statistically independent. Which of the above statements is/are correct?",
+  "options": [
+   "1 and 2",
+   "1 and 3",
+   "1 only",
+   "2 only"
+  ],
+  "answer": 3,
+  "solution": "For a Gaussian process wide-sense stationarity implies strict-sense stationarity, and uncorrelated jointly Gaussian variables are independent. A stable linear filter preserves Gaussianity, so only statement 2 is correct.",
+  "question_hi": "गॉसियन प्रक्रिया के बारे में कथन: 1. यदि गॉसियन प्रक्रिया व्यापक-अर्थ स्थिर है तो वह कठोर-अर्थ स्थिर नहीं है। 2. गॉसियन प्रक्रिया X(t) को स्थिर रैखिक फिल्टर से गुजारने पर निर्गम Y(t) भी गॉसियन होता है। 3. गॉसियन प्रक्रिया के असहसंबद्ध नमूने सांख्यिकीय रूप से स्वतंत्र नहीं होते। कौन से कथन सही हैं?",
+  "options_hi": [
+   "1 और 2",
+   "1 और 3",
+   "केवल 1",
+   "केवल 2"
+  ],
+  "solution_hi": "गॉसियन प्रक्रिया में व्यापक-अर्थ स्थिरता से कठोर-अर्थ स्थिरता मिलती है और असहसंबद्ध संयुक्त गॉसियन चर स्वतंत्र होते हैं। स्थिर रैखिक फिल्टर गॉसियनता बनाए रखता है, अतः केवल कथन 2 सही है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II; no official UPSC key, independently verified; https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/communication-systems/random-signals-and-noise/2/",
+  "subject": "Communications",
+  "topic": "Ergodic process power",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If, in addition to being stationary, a random process is also ergodic in nature, then the relation between power content PX and autocorrelation function RX is",
+  "options": [
+   "PX = RX(0)",
+   "PX ≠ RX(0)",
+   "PX = 2RX(0)",
+   "PX = (1/2)RX(0)"
+  ],
+  "answer": 0,
+  "solution": "Autocorrelation at zero lag equals mean-square value, which is the average power: PX = RX(0).",
+  "question_hi": "यदि यादृच्छिक प्रक्रिया स्थिर होने के साथ एर्गोडिक भी है, तो शक्ति PX और स्वसहसंबंध फलन RX का संबंध है",
+  "options_hi": [
+   "PX = RX(0)",
+   "PX ≠ RX(0)",
+   "PX = 2RX(0)",
+   "PX = (1/2)RX(0)"
+  ],
+  "solution_hi": "शून्य विलंब पर स्वसहसंबंध माध्य-वर्ग मान के बराबर होता है, जो औसत शक्ति है: PX = RX(0)।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II; no official UPSC key, independently verified; https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/communication-systems/information-theory-and-coding/",
+  "subject": "Communications",
+  "topic": "Information theory statements",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements regarding information theory: 1. The information capacity of a continuous channel of bandwidth B hertz, perturbed by additive white Gaussian noise of power spectral density N0/2 and limited in bandwidth to B, is C = B log2(1 + P/(N0B)) bits per second, where P is the average transmitted power. 2. The mutual information is always non-negative. 3. The mutual information of a channel is symmetric. 4. The mutual information of the channel is related to the joint entropy of the channel input and channel output by I(x, y) = H(x) - H(y) + H(x, y). Which of the above statements are correct?",
+  "options": [
+   "1, 2 and 3 only",
+   "2 and 3 only",
+   "2, 3 and 4 only",
+   "1, 2, 3 and 4"
+  ],
+  "answer": 0,
+  "solution": "Shannon-Hartley capacity is as stated, mutual information is non-negative and symmetric. The correct entropy relation is I(X;Y) = H(X) + H(Y) - H(X,Y), so statement 4 is wrong.",
+  "question_hi": "सूचना सिद्धांत के बारे में कथन: 1. बैंडविड्थ B हर्ट्ज, N0/2 शक्ति वर्णक्रमीय घनत्व वाले योज्य श्वेत गॉसियन शोर वाले चैनल की क्षमता C = B log2(1 + P/(N0B)) बिट प्रति सेकंड है। 2. पारस्परिक सूचना सदैव ऋणेतर होती है। 3. चैनल की पारस्परिक सूचना सममित होती है। 4. I(x, y) = H(x) - H(y) + H(x, y)। कौन से कथन सही हैं?",
+  "options_hi": [
+   "केवल 1, 2 और 3",
+   "केवल 2 और 3",
+   "केवल 2, 3 और 4",
+   "1, 2, 3 और 4"
+  ],
+  "solution_hi": "शैनन-हार्टली क्षमता कथनानुसार है; पारस्परिक सूचना ऋणेतर और सममित होती है। सही संबंध I(X;Y) = H(X) + H(Y) - H(X,Y) है, अतः कथन 4 गलत है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II; no official UPSC key, independently verified; https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/communication-systems/information-theory-and-coding/",
+  "subject": "Communications",
+  "topic": "TV picture information rate",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A high-resolution black-and-white TV picture consists of about 2 × 10^6 picture elements and 16 different brightness levels. Pictures are repeated at the rate of 32 per second. All picture elements are assumed to be independent and all levels have equal likelihood of occurrence. The average rate of information conveyed by this TV picture source is",
+  "options": [
+   "4 Mb/s",
+   "256 Mb/s",
+   "64 Mb/s",
+   "16 Mb/s"
+  ],
+  "answer": 1,
+  "solution": "Each element carries log2(16) = 4 bits. Rate = 2×10^6 × 4 × 32 = 256×10^6 bit/s = 256 Mb/s.",
+  "question_hi": "उच्च-विभेदन श्वेत-श्याम TV चित्र में लगभग 2 × 10^6 चित्र तत्व और 16 चमक स्तर हैं। चित्र प्रति सेकंड 32 बार दोहराए जाते हैं। सभी तत्व स्वतंत्र और सभी स्तर समान संभाव्य हैं। इस स्रोत की औसत सूचना दर है",
+  "options_hi": [
+   "4 Mb/s",
+   "256 Mb/s",
+   "64 Mb/s",
+   "16 Mb/s"
+  ],
+  "solution_hi": "प्रत्येक तत्व log2(16) = 4 बिट देता है। दर = 2×10^6 × 4 × 32 = 256 Mb/s।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II; no official UPSC key, independently verified; https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/communication-systems/digital-communication-systems/3/",
+  "subject": "Communications",
+  "topic": "Coherent QPSK bit error probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The average probability of bit error in each channel of a coherent QPSK system is (where E is the signal energy per symbol and N0 is the noise spectral density)",
+  "options": [
+   "(1/2) erfc(√(N0/2))",
+   "(1/2) erfc(√((E/2)/N0))",
+   "(1/2) erfc(√((N0/2)/E))",
+   "erfc(√(E/N0))"
+  ],
+  "answer": 1,
+  "solution": "Each QPSK channel carries one bit with energy Eb = E/2, so Pb = (1/2) erfc(√(Eb/N0)) = (1/2) erfc(√((E/2)/N0)).",
+  "question_hi": "सुसंगत QPSK तंत्र के प्रत्येक चैनल में औसत बिट त्रुटि प्रायिकता है (E प्रति प्रतीक संकेत ऊर्जा, N0 शोर वर्णक्रमीय घनत्व)",
+  "options_hi": [
+   "(1/2) erfc(√(N0/2))",
+   "(1/2) erfc(√((E/2)/N0))",
+   "(1/2) erfc(√((N0/2)/E))",
+   "erfc(√(E/N0))"
+  ],
+  "solution_hi": "प्रत्येक QPSK चैनल Eb = E/2 ऊर्जा वाला एक बिट ले जाता है, अतः Pb = (1/2) erfc(√((E/2)/N0))।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II; no official UPSC key, independently verified; https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/digital-circuits/combinational-circuits/2/",
+  "subject": "Digital Circuits",
+  "topic": "4:1 multiplexer implementation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "When implementing F(A, B, C) = AB + B'C with a 4:1 multiplexer, with A and B as select lines, the correct input sequence D0, D1, D2 and D3 respectively is",
+  "options": [
+   "1, C, 0, C",
+   "1, 1, C', C",
+   "C, 1, C, 1",
+   "C, 0, C, 1"
+  ],
+  "answer": 3,
+  "solution": "For AB = 00, F = C; 01, F = 0; 10, F = C; 11, F = 1. Hence D0=C, D1=0, D2=C, D3=1.",
+  "question_hi": "A और B चयन लाइनों के साथ 4:1 मल्टीप्लेक्सर से F(A, B, C) = AB + B'C बनाने पर D0, D1, D2 और D3 का सही क्रम है",
+  "options_hi": [
+   "1, C, 0, C",
+   "1, 1, C', C",
+   "C, 1, C, 1",
+   "C, 0, C, 1"
+  ],
+  "solution_hi": "AB = 00 पर F = C; 01 पर 0; 10 पर C; 11 पर 1। अतः D0=C, D1=0, D2=C, D3=1।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II; no official UPSC key, independently verified; https://skill-lync.com/ese/electronics-2024-question-paper/part-6",
+  "subject": "Communications",
+  "topic": "Multiple-access schemes match",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Match the multiple-access schemes: P. SCMA, Q. MC-CDMA, R. IDMA, S. LAS-CDMA, with: 1. Interleavers are the only means of user separation; 2. New spreading codes with an interference-free window; 3. Two or more users share the same time, frequency and code resources, separated by spatial/code-domain signatures; 4. Each user symbol is spread in the frequency domain.",
+  "options": [
+   "P-2, Q-4, R-3, S-1",
+   "P-3, Q-4, R-1, S-2",
+   "P-1, Q-2, R-4, S-3",
+   "P-4, Q-3, R-2, S-1"
+  ],
+  "answer": 1,
+  "solution": "SCMA shares resources via sparse code signatures, MC-CDMA spreads in frequency, IDMA separates users by interleavers, and LAS-CDMA uses interference-free-window codes.",
+  "question_hi": "बहु-अभिगम योजनाओं का मिलान करें: P. SCMA, Q. MC-CDMA, R. IDMA, S. LAS-CDMA, तथा: 1. इंटरलीवर ही उपयोगकर्ता पृथक्करण का साधन; 2. व्यतिकरण-मुक्त विंडो वाले नए प्रसार कोड; 3. दो या अधिक उपयोगकर्ता समान समय, आवृत्ति और कोड संसाधन साझा करते हैं; 4. प्रत्येक उपयोगकर्ता प्रतीक आवृत्ति क्षेत्र में फैलता है।",
+  "options_hi": [
+   "P-2, Q-4, R-3, S-1",
+   "P-3, Q-4, R-1, S-2",
+   "P-1, Q-2, R-4, S-3",
+   "P-4, Q-3, R-2, S-1"
+  ],
+  "solution_hi": "SCMA विरल कोड हस्ताक्षरों से संसाधन साझा करता है, MC-CDMA आवृत्ति में फैलाता है, IDMA इंटरलीवर से अलग करता है और LAS-CDMA व्यतिकरण-मुक्त विंडो कोड उपयोग करता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II; no official UPSC key, independently verified; https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/advanced-communication-topics/satellite-communication/2/",
+  "subject": "Communications",
+  "topic": "CDMA disadvantage",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following is a disadvantage of CDMA?",
+  "options": [
+   "It is simple to operate",
+   "It does not require transmission synchronization between stations; only receiver synchronization to the sequence is required",
+   "It offers sufficient protection against interference from other stations and multipath",
+   "It has low throughput"
+  ],
+  "answer": 3,
+  "solution": "Among the listed choices, low throughput is the stated disadvantage; the others are advantages of CDMA.",
+  "question_hi": "निम्न में से कौन सा CDMA का दोष है?",
+  "options_hi": [
+   "यह चलाने में सरल है",
+   "स्टेशनों के बीच संचरण तुल्यकालन आवश्यक नहीं; केवल अभिग्राही का अनुक्रम से तुल्यकालन चाहिए",
+   "यह अन्य स्टेशनों और बहुपथ व्यतिकरण से पर्याप्त सुरक्षा देता है",
+   "इसकी थ्रूपुट कम है"
+  ],
+  "solution_hi": "दिए गए विकल्पों में कम थ्रूपुट दोष है; अन्य CDMA के लाभ हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II; no official UPSC key, independently verified; https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/electromagnetics/antenna-and-wave-propagation/3/",
+  "subject": "Electromagnetics",
+  "topic": "Slot antenna dual monopole feed",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A slot antenna of dual monopole feed has",
+  "options": [
+   "3-4 bands, wide bandwidth, low height, high fabrication complexity",
+   "1-4 bands, narrow bandwidth, large height, low fabrication complexity",
+   "2-3 bands, wide bandwidth, low height, low fabrication complexity",
+   "1-2 bands, narrow bandwidth, medium height, low fabrication complexity"
+  ],
+  "answer": 2,
+  "solution": "The dual-monopole-fed slot antenna is a low-profile, easily fabricated wideband design covering about 2-3 bands.",
+  "question_hi": "द्वैध एकध्रुव भरण वाले स्लॉट एंटीना में होता है",
+  "options_hi": [
+   "3-4 बैंड, विस्तृत बैंडविड्थ, कम ऊंचाई, उच्च निर्माण जटिलता",
+   "1-4 बैंड, संकीर्ण बैंडविड्थ, अधिक ऊंचाई, कम निर्माण जटिलता",
+   "2-3 बैंड, विस्तृत बैंडविड्थ, कम ऊंचाई, कम निर्माण जटिलता",
+   "1-2 बैंड, संकीर्ण बैंडविड्थ, मध्यम ऊंचाई, कम निर्माण जटिलता"
+  ],
+  "solution_hi": "यह कम ऊंचाई वाला, आसानी से बनने वाला विस्तृत-बैंड डिज़ाइन लगभग 2-3 बैंड ढकता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II; no official UPSC key, independently verified; https://skill-lync.com/ese/electronics-2024-question-paper/part-5",
+  "subject": "Electromagnetics",
+  "topic": "Antenna types match",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Match the antennas: P. Cavity-backed printed antenna, Q. Triplate antenna, R. Waveguide antenna, S. Microstrip antenna, with: 1. Difficult to make conformal; 2. Low efficiency; 3. Narrow bandwidth; 4. Coupling occurs inside the structure.",
+  "options": [
+   "P-2, Q-3, R-4, S-1",
+   "P-3, Q-4, R-1, S-2",
+   "P-2, Q-1, R-3, S-4",
+   "P-4, Q-1, R-3, S-2"
+  ],
+  "answer": 1,
+  "solution": "Cavity-backed printed antennas are narrowband, triplate has internal coupling, waveguide antennas are hard to make conformal, and microstrip antennas have low efficiency.",
+  "question_hi": "एंटीनाओं का मिलान करें: P. गुहा-समर्थित मुद्रित एंटीना, Q. त्रिप्लेट एंटीना, R. तरंगपथक एंटीना, S. माइक्रोस्ट्रिप एंटीना, तथा: 1. अनुरूप बनाना कठिन; 2. कम दक्षता; 3. संकीर्ण बैंडविड्थ; 4. संरचना के अंदर युग्मन।",
+  "options_hi": [
+   "P-2, Q-3, R-4, S-1",
+   "P-3, Q-4, R-1, S-2",
+   "P-2, Q-1, R-3, S-4",
+   "P-4, Q-1, R-3, S-2"
+  ],
+  "solution_hi": "गुहा-समर्थित मुद्रित एंटीना संकीर्ण-बैंड, त्रिप्लेट में आंतरिक युग्मन, तरंगपथक अनुरूप बनाना कठिन और माइक्रोस्ट्रिप कम दक्ष होता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2024,
+  "source": "UPSC ESE 2024 Electronics & Telecommunication Paper-II; no official UPSC key, independently verified; https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/electronic-devices/pn-junction-diodes-and-special-diodes/2/",
+  "subject": "Electronic Devices",
+  "topic": "MOS depletion region width",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a MOS transistor, the depletion region width d for the junction is (εsi = relative permittivity of silicon, ε0 = permittivity of free space, V = effective voltage across the junction, q = electron charge, N = doping level of substrate)",
+  "options": [
+   "d = √(2εsiε0V/(qN))",
+   "d = √(2εsiε0/(qNV))",
+   "d = √(εsiε0V/(qN))",
+   "d = √(εsiε0V/(2qN))"
+  ],
+  "answer": 0,
+  "solution": "For a one-sided abrupt junction, depletion width d = √(2εV/(qN)) with ε = εsiε0.",
+  "question_hi": "MOS ट्रांजिस्टर में संधि की अवक्षय क्षेत्र चौड़ाई d है (εsi सिलिकॉन की आपेक्षिक पारगम्यता, ε0 मुक्त स्थान की पारगम्यता, V प्रभावी वोल्टेज, q इलेक्ट्रॉन आवेश, N अधःस्तर अपमिश्रण)",
+  "options_hi": [
+   "d = √(2εsiε0V/(qN))",
+   "d = √(2εsiε0/(qNV))",
+   "d = √(εsiε0V/(qN))",
+   "d = √(εsiε0V/(2qN))"
+  ],
+  "solution_hi": "एकपक्षीय आकस्मिक संधि हेतु d = √(2εV/(qN)), जहां ε = εsiε0।"
+ }
+]

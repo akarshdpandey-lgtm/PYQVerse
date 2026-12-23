@@ -1,0 +1,28 @@
+[
+  {
+    "exam": "GATE-CS",
+    "year": 1992,
+    "source": "GATE CS 1992 — https://scomcreater.com/gate-cse-1992-previous-year-questions-pyqs/",
+    "subject": "Data Structures and Algorithms",
+    "topic": "2-3 trees",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "A 2-3 tree is a tree such that (a) all internal nodes have either 2 or 3 children, and (b) all paths from root to the leaves have the same length. The number of internal nodes of a 2-3 tree having 9 leaves could be",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 0,
+    "solution": "With 4 internal nodes, a root with 3 internal children each having 3 leaf children gives 9 leaves at equal depth. Other counts cannot give 9 leaves with all root-to-leaf paths equal: with leaf depth 2 at most 4 internal nodes are possible, and with leaf depth 3 the internal nodes already exceed the counts that could yield only 9 leaves. Hence the number is 4.",
+    "question_hi": "2-3 tree वह tree है जिसमें (a) सभी internal nodes के 2 या 3 children होते हैं, और (b) root से leaves तक सभी paths की लंबाई समान होती है। 9 leaves वाले 2-3 tree के internal nodes की संख्या हो सकती है",
+    "options_hi": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "solution_hi": "4 internal nodes के साथ, root के 3 internal children और प्रत्येक के 3 leaf children होने से समान depth पर 9 leaves मिलते हैं। अन्य संख्याओं से सभी root-to-leaf paths समान रखते हुए 9 leaves नहीं मिल सकते: leaf depth 2 पर अधिकतम 4 internal nodes संभव हैं, और leaf depth 3 पर internal nodes इतने हो जाते हैं कि केवल 9 leaves नहीं बन सकते। अतः संख्या 4 है।"
+  }
+]

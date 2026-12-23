@@ -1,0 +1,28 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 2021,
+  "source": "GATE EE 2021 paper, ExamSIDE https://questions.examside.com/past-years/year-wise/gate/gate-ee/gate-ee-2021/mh6dzqr7",
+  "subject": "Power Systems",
+  "topic": "Load Flow Studies",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider a power system consisting of N number of buses. Buses in this power system are categorized into slack bus, PV buses and PQ buses for load flow study. The number of PQ buses is NL. The balanced Newton-Raphson method is used to carry out load flow study in polar form. H, S, M and R are sub-matrices of the Jacobian matrix J, where [Delta P; Delta Q] = J [Delta delta; Delta V] and J = [[H, S], [M, R]]. The dimension of the sub-matrix M is",
+  "options": [
+   "NL x (N-1)",
+   "(N-1) x (N-1-NL)",
+   "NL x (N-1+NL)",
+   "(N-1) x (N-1+NL)"
+  ],
+  "answer": 0,
+  "solution": "M=dQ/d(delta). Q equations exist only for NL PQ buses and delta unknowns are N-1, so M is NL x (N-1). Hence option A.",
+  "question_hi": "N बसों वाली एक शक्ति प्रणाली पर विचार करें। भार प्रवाह अध्ययन के लिए इस शक्ति प्रणाली में बसों को स्लैक बस, PV बसों और PQ बसों में वर्गीकृत किया गया है। PQ बसों की संख्या NL है। ध्रुवीय रूप में भार प्रवाह अध्ययन करने के लिए संतुलित न्यूटन-रैफसन विधि का उपयोग किया जाता है। H, S, M और R जैकोबियन आव्यूह J के उप-आव्यूह हैं, जहाँ [Delta P; Delta Q] = J [Delta delta; Delta V] और J = [[H, S], [M, R]]। उप-आव्यूह M का आयाम है",
+  "options_hi": [
+   "NL x (N-1)",
+   "(N-1) x (N-1-NL)",
+   "NL x (N-1+NL)",
+   "(N-1) x (N-1+NL)"
+  ],
+  "solution_hi": "M=dQ/d(delta)। Q समीकरण केवल NL PQ बसों के लिए हैं और delta अज्ञात N-1 हैं, इसलिए M का आयाम NL x (N-1) है। अतः विकल्प A सही है।"
+ }
+]

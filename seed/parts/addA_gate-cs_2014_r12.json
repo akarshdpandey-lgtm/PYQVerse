@@ -1,0 +1,106 @@
+[
+  {
+    "exam": "GATE-CS",
+    "year": 2014,
+    "source": "GATE CS 2014 Set 3 — https://www.iaeacademy.in/study/papers/cs-2014-3",
+    "subject": "Compiler Design",
+    "topic": "Runtime environments and recursion",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "Which of the following statements are CORRECT?\n1) Static allocation of all data areas by a compiler makes it impossible to implement recursion.\n2) Automatic garbage collection is essential to implement recursion.\n3) Dynamic allocation of activation records is essential to implement recursion.\n4) Both heap and stack are essential to implement recursion.",
+    "options": [
+      "1 and 2 only",
+      "2 and 3 only",
+      "3 and 4 only",
+      "1 and 3 only"
+    ],
+    "answer": 3,
+    "solution": "Static allocation gives only one data area per procedure, so a recursive activation would overwrite the previous one; statement 1 is true. Each recursive call needs its own activation record created at run time, so statement 3 is true. A stack alone suffices and garbage collection is not required, so statements 2 and 4 are false.",
+    "question_hi": "निम्नलिखित में से कौन-से कथन सही हैं?\n1) compiler द्वारा सभी data areas का static allocation recursion को असंभव बना देता है।\n2) recursion के लिए automatic garbage collection आवश्यक है।\n3) recursion के लिए activation records का dynamic allocation आवश्यक है।\n4) recursion के लिए heap और stack दोनों आवश्यक हैं।",
+    "options_hi": [
+      "केवल 1 और 2",
+      "केवल 2 और 3",
+      "केवल 3 और 4",
+      "केवल 1 और 3"
+    ],
+    "solution_hi": "Static allocation में प्रत्येक procedure का एक ही data area होता है, इसलिए recursive activation पिछले को overwrite कर देगा; कथन 1 सही है। प्रत्येक recursive call को run time पर अपना activation record चाहिए, इसलिए कथन 3 सही है। केवल stack पर्याप्त है और garbage collection आवश्यक नहीं है, इसलिए कथन 2 और 4 गलत हैं।"
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 2014,
+    "source": "GATE CS 2014 Set 3 — https://www.iaeacademy.in/study/papers/cs-2014-3",
+    "subject": "Data Structures and Algorithms",
+    "topic": "Trees: leftmost-child right-sibling representation",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "Consider the pseudocode given below. The function DoSomething() takes as argument a pointer to the root of an arbitrary tree represented by the leftMostChild-rightSibling representation. Each node of the tree is of type treeNode.\ntypedef struct treeNode* treeptr;\nstruct treeNode { treeptr leftMostChild, rightSibling; };\nint DoSomething(treeptr tree) {\n  int value = 0;\n  if (tree != NULL) {\n    if (tree->leftMostChild == NULL) value = 1;\n    else value = DoSomething(tree->leftMostChild);\n    value = value + DoSomething(tree->rightSibling);\n  }\n  return value;\n}\nWhen the pointer to the root of a tree is passed as the argument to DoSomething, the value returned by the function corresponds to the",
+    "options": [
+      "number of internal nodes in the tree",
+      "height of the tree",
+      "number of nodes without a right sibling in the tree",
+      "number of leaf nodes in the tree"
+    ],
+    "answer": 3,
+    "solution": "A node contributes 1 exactly when leftMostChild is NULL, i.e. when it has no children and is a leaf. Internal nodes contribute the count from their children, and right-sibling counts are added, so the total is the number of leaf nodes.",
+    "question_hi": "नीचे दिया गया pseudocode देखिए। DoSomething() फलन leftMostChild-rightSibling निरूपण वाले किसी tree के root का pointer लेता है। प्रत्येक node treeNode प्रकार का है।\ntypedef struct treeNode* treeptr;\nstruct treeNode { treeptr leftMostChild, rightSibling; };\nint DoSomething(treeptr tree) {\n  int value = 0;\n  if (tree != NULL) {\n    if (tree->leftMostChild == NULL) value = 1;\n    else value = DoSomething(tree->leftMostChild);\n    value = value + DoSomething(tree->rightSibling);\n  }\n  return value;\n}\nजब tree के root का pointer DoSomething को दिया जाता है, तो लौटाया गया मान किसके बराबर होता है?",
+    "options_hi": [
+      "tree में internal nodes की संख्या",
+      "tree की height",
+      "tree में बिना right sibling वाले nodes की संख्या",
+      "tree में leaf nodes की संख्या"
+    ],
+    "solution_hi": "कोई node ठीक तभी 1 योगदान देता है जब leftMostChild NULL हो, अर्थात् उसके कोई children न हों और वह leaf हो। Internal nodes अपने children की गिनती देते हैं और right siblings की गिनती जुड़ जाती है, इसलिए कुल leaf nodes की संख्या मिलती है।"
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 2014,
+    "source": "GATE CS 2014 Set 1 — https://www.iaeacademy.in/study/papers/cs-2014-1",
+    "subject": "Programming",
+    "topic": "Pointers and scanf in C",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "Consider the following program in C language:\n#include <stdio.h>\nmain() {\n  int i;\n  int *pi = &i;\n  scanf(\"%d\", pi);\n  printf(\"%d\\n\", i + 5);\n}\nWhich one of the following statements is TRUE?",
+    "options": [
+      "Compilation fails",
+      "Execution results in a run-time error",
+      "On execution, the value printed is 5 more than the address of variable i",
+      "On execution, the value printed is 5 more than the integer value entered"
+    ],
+    "answer": 3,
+    "solution": "pi holds the address of i, which is exactly the int* that scanf needs, so the entered integer is stored in i. The printf then prints i + 5, i.e. 5 more than the value entered.",
+    "question_hi": "C भाषा का निम्नलिखित program देखिए:\n#include <stdio.h>\nmain() {\n  int i;\n  int *pi = &i;\n  scanf(\"%d\", pi);\n  printf(\"%d\\n\", i + 5);\n}\nनिम्नलिखित में से कौन-सा कथन सत्य है?",
+    "options_hi": [
+      "Compilation असफल हो जाता है",
+      "Execution में run-time error आता है",
+      "Execution पर छपा मान variable i के address से 5 अधिक होता है",
+      "Execution पर छपा मान दर्ज किए गए integer मान से 5 अधिक होता है"
+    ],
+    "solution_hi": "pi में i का address है, जो ठीक वही int* है जिसकी scanf को आवश्यकता है, इसलिए दर्ज integer i में store होता है। फिर printf i + 5 छापता है, अर्थात् दर्ज मान से 5 अधिक।"
+  },
+  {
+    "exam": "GATE-CS",
+    "year": 2014,
+    "source": "GATE CS 2014 Set 2 — https://www.iaeacademy.in/study/papers/cs-2014-2",
+    "subject": "Computer Networks",
+    "topic": "Store-and-forward packet switching",
+    "type": "MCQ",
+    "difficulty": 3,
+    "question": "Consider a store and forward packet switched network. Assume that the bandwidth of each link is 10^6 bytes/sec. A user on host A sends a file of size 10^3 bytes to host B through routers R1 and R2 in three different ways. In the first case a single packet containing the complete file is transmitted from A to B. In the second case, the file is split into 10 equal parts, and these packets are transmitted from A to B. In the third case, the file is split into 20 equal parts and these packets are sent from A to B. Each packet contains 100 bytes of header information along with the user data. Consider only transmission time and ignore processing, queuing and propagation delays. Also assume that there are no errors during transmission. Let T1, T2 and T3 be the times taken to transmit the file in the first, second and third case respectively. Which one of the following is CORRECT?",
+    "options": [
+      "T1 < T2 < T3",
+      "T1 > T2 > T3",
+      "T2 = T3, T3 < T1",
+      "T1 = T3, T3 > T2"
+    ],
+    "answer": 3,
+    "solution": "The path A-R1-R2-B has 3 links, so p packets of transmission time t take (3 + p - 1)t. Case 1: one 1100-byte packet, T1 = 3 x 1.1 = 3.3 ms. Case 2: 10 packets of 200 bytes, T2 = 12 x 0.2 = 2.4 ms. Case 3: 20 packets of 150 bytes, T3 = 22 x 0.15 = 3.3 ms. Hence T1 = T3 > T2.",
+    "question_hi": "एक store and forward packet switched network पर विचार कीजिए। मानिए कि प्रत्येक link की bandwidth 10^6 bytes/sec है। Host A पर एक user 10^3 bytes की file routers R1 और R2 से होकर host B को तीन प्रकार से भेजता है। पहले case में पूरी file एक packet में भेजी जाती है। दूसरे case में file 10 बराबर भागों में और तीसरे case में 20 बराबर भागों में बाँटी जाती है। प्रत्येक packet में user data के साथ 100 bytes header है। केवल transmission time मानिए और processing, queuing तथा propagation delays छोड़ दीजिए। मानिए कि transmission में कोई error नहीं है। T1, T2 और T3 क्रमशः तीनों cases में लगे समय हैं। निम्नलिखित में से कौन-सा सही है?",
+    "options_hi": [
+      "T1 < T2 < T3",
+      "T1 > T2 > T3",
+      "T2 = T3, T3 < T1",
+      "T1 = T3, T3 > T2"
+    ],
+    "solution_hi": "पथ A-R1-R2-B में 3 links हैं, इसलिए transmission time t वाले p packets को (3 + p - 1)t समय लगता है। Case 1: एक 1100-byte packet, T1 = 3 x 1.1 = 3.3 ms। Case 2: 200 bytes के 10 packets, T2 = 12 x 0.2 = 2.4 ms। Case 3: 150 bytes के 20 packets, T3 = 22 x 0.15 = 3.3 ms। अतः T1 = T3 > T2।"
+  }
+]
