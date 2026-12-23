@@ -1,0 +1,28 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 1990,
+  "source": "GATE CSE 1990 Q43 — https://questions.examside.com/past-years/gate/question/it-is-decidable-whether-gate-cse-1990-marks-2-s8nb6ioch7j0sbv1.htm (no official key found; answer independently verified)",
+  "subject": "Theory of Computation",
+  "topic": "Decidability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "It is decidable whether:",
+  "options": [
+   "An arbitrary Turing machine halts after 10 steps",
+   "A Turing machine prints a specific letter",
+   "A Turing machine computes the product of two numbers",
+   "None of the above"
+  ],
+  "answer": 0,
+  "solution": "Simulating an arbitrary Turing machine for only 10 steps always terminates, so whether it halts within those steps is decidable. Whether a machine ever prints a specific letter, or computes the product function, is undecidable by reduction from the halting problem (Rice's theorem), so only the first statement is decidable.",
+  "question_hi": "यह निर्णेय है कि:",
+  "options_hi": [
+   "कोई स्वेच्छ ट्यूरिंग मशीन 10 चरणों के बाद रुकती है",
+   "कोई ट्यूरिंग मशीन कोई विशिष्ट अक्षर छापती है",
+   "कोई ट्यूरिंग मशीन दो संख्याओं का गुणनफल परिकलित करती है",
+   "उपर्युक्त में से कोई नहीं"
+  ],
+  "solution_hi": "किसी स्वेच्छ ट्यूरिंग मशीन को केवल 10 चरणों तक चलाना सदैव समाप्त होता है, अतः उन चरणों के भीतर उसके रुकने का प्रश्न निर्णेय है। मशीन कभी कोई विशिष्ट अक्षर छापती है या गुणनफल फलन परिकलित करती है, ये प्रश्न हाल्टिंग समस्या से न्यूनीकरण द्वारा अनिर्णेय हैं, अतः केवल पहला कथन निर्णेय है।"
+ }
+]

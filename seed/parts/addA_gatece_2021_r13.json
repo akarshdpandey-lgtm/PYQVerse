@@ -1,0 +1,106 @@
+[
+ {
+  "exam": "GATE-CE",
+  "year": 2021,
+  "source": "GATE CE 2021 Set 1, Lemyte official-key archive https://lemyte.com/gate/papers/gate-2021-ce-set-1/questions",
+  "subject": "General Aptitude",
+  "topic": "Percentages and sets",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In a group, 35% of people drink coffee, 40% drink tea and 10% drink both coffee and tea. The percentage of people who drink neither coffee nor tea is",
+  "options": [
+   "15",
+   "25",
+   "35",
+   "40"
+  ],
+  "answer": 2,
+  "solution": "Drink at least one = 35+40-10=65%, so neither = 100-65 = 35%.",
+  "question_hi": "एक समूह में 35% लोग कॉफ़ी, 40% चाय और 10% दोनों पीते हैं। न कॉफ़ी न चाय पीने वालों का प्रतिशत है",
+  "options_hi": [
+   "15",
+   "25",
+   "35",
+   "40"
+  ],
+  "solution_hi": "कम से कम एक पीने वाले = 35+40-10=65%, इसलिए कोई भी नहीं = 35%।"
+ },
+ {
+  "exam": "GATE-CE",
+  "year": 2021,
+  "source": "GATE CE 2021 Set 1, Lemyte official-key archive https://lemyte.com/gate/papers/gate-2021-ce-set-1/questions",
+  "subject": "Engineering Mathematics",
+  "topic": "Ordinary differential equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The solution of the second-order differential equation d²y/dx² + 2dy/dx + y = 0 with boundary conditions y(0)=1 and y(1)=3 is",
+  "options": [
+   "e^(-x) + (3e-1) x e^(-x)",
+   "e^(-x) - (3e-1) x e^(-x)",
+   "e^(-x) + [3e sin(πx/2)-1] x e^(-x)",
+   "e^(-x) - [3e sin(πx/2)-1] x e^(-x)"
+  ],
+  "answer": 0,
+  "solution": "Repeated root m=-1 gives y=(C1+C2x)e^(-x). y(0)=1 gives C1=1; y(1)=3 gives C2=3e-1.",
+  "question_hi": "सीमा शर्तों y(0)=1 और y(1)=3 के साथ d²y/dx² + 2dy/dx + y = 0 का हल है",
+  "options_hi": [
+   "e^(-x) + (3e-1) x e^(-x)",
+   "e^(-x) - (3e-1) x e^(-x)",
+   "e^(-x) + [3e sin(πx/2)-1] x e^(-x)",
+   "e^(-x) - [3e sin(πx/2)-1] x e^(-x)"
+  ],
+  "solution_hi": "पुनरावृत्त मूल m=-1 से y=(C1+C2x)e^(-x) मिलता है। सीमा शर्तों से C1=1 और C2=3e-1 मिलते हैं।"
+ },
+ {
+  "exam": "GATE-CE",
+  "year": 2021,
+  "source": "GATE CE 2021 Set 1, Lemyte official-key archive https://lemyte.com/gate/papers/gate-2021-ce-set-1/questions",
+  "subject": "Fluid Mechanics",
+  "topic": "Pipe flow velocity distribution",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A fluid flowing steadily in a circular pipe of radius R has velocity everywhere parallel to the axis. The velocity distribution is Vr = U(1 - r²/R²), where r is radial distance from the pipe axis and U is maximum velocity at r=0. The average velocity of the fluid in the pipe is",
+  "options": [
+   "U/2",
+   "U/3",
+   "U/4",
+   "5U/6"
+  ],
+  "answer": 0,
+  "solution": "Integrating Vr over the cross-section and dividing by πR² gives U/2.",
+  "question_hi": "त्रिज्या R के वृत्ताकार पाइप में स्थिर प्रवाह का वेग वितरण Vr = U(1 - r²/R²) है, जहाँ U अधिकतम वेग है। पाइप में द्रव का औसत वेग है",
+  "options_hi": [
+   "U/2",
+   "U/3",
+   "U/4",
+   "5U/6"
+  ],
+  "solution_hi": "Vr को अनुप्रस्थ काट पर समाकलित करके πR² से भाग देने पर U/2 मिलता है।"
+ },
+ {
+  "exam": "GATE-CE",
+  "year": 2021,
+  "source": "GATE CE 2021 Set 1, Lemyte official-key archive https://lemyte.com/gate/papers/gate-2021-ce-set-1/questions",
+  "subject": "Transportation Engineering",
+  "topic": "Traffic flow and headway",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "On a road, the speed-density relationship of a traffic stream is u = 70 - 0.7k, where speed u is in km/h and density k is in veh/km. At capacity condition, the average time headway will be",
+  "options": [
+   "0.5 s",
+   "1.0 s",
+   "1.6 s",
+   "2.1 s"
+  ],
+  "answer": 3,
+  "solution": "Capacity at k=50 veh/km and u=35 km/h, so q=1750 veh/h. Headway = 3600/1750 ≈ 2.1 s.",
+  "question_hi": "सड़क पर गति-घनत्व संबंध u = 70 - 0.7k है, जहाँ u km/h और k veh/km में है। क्षमता स्थिति पर औसत समय हेडवे होगा",
+  "options_hi": [
+   "0.5 s",
+   "1.0 s",
+   "1.6 s",
+   "2.1 s"
+  ],
+  "solution_hi": "क्षमता पर k=50 veh/km और u=35 km/h, इसलिए q=1750 veh/h। हेडवे = 3600/1750 ≈ 2.1 s।"
+ }
+]
