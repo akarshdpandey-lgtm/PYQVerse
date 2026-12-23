@@ -1,0 +1,1250 @@
+[
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.71 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Differentiation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let the slope of the curve y = cos^(-1)(sin x) be tan(theta). Then, the value of theta in the interval (0, pi) is",
+  "options": [
+   "pi/6",
+   "3pi/4",
+   "pi/4",
+   "pi/2"
+  ],
+  "answer": 1,
+  "solution": "For x in (0, pi/2), cos^(-1)(sin x) = pi/2 - x, so slope dy/dx = -1. Thus tan(theta) = -1, giving theta = 3pi/4 in (0, pi).",
+  "question_hi": "मान लीजिए वक्र y = cos^(-1)(sin x) की प्रवणता tan(theta) है। तब अंतराल (0, pi) में theta का मान है",
+  "options_hi": [
+   "pi/6",
+   "3pi/4",
+   "pi/4",
+   "pi/2"
+  ],
+  "solution_hi": "x in (0, pi/2) के लिए cos^(-1)(sin x) = pi/2 - x, अतः प्रवणता dy/dx = -1 है। इसलिए tan(theta) = -1 और (0, pi) में theta = 3pi/4 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.72 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Functions",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If f(x) = sqrt(x - 1)/(x - 4) defines a function on R, then what is its domain?",
+  "options": [
+   "(-infinity, 4) U (4, infinity)",
+   "[4, infinity)",
+   "(1, 4) U (4, infinity)",
+   "[1, 4) U (4, infinity)"
+  ],
+  "answer": 3,
+  "solution": "sqrt(x-1) requires x >= 1 and the denominator requires x != 4. Hence domain is [1,4) U (4,infinity).",
+  "question_hi": "यदि f(x) = sqrt(x - 1)/(x - 4), R पर फलन परिभाषित करता है, तो इसका प्रांत क्या है?",
+  "options_hi": [
+   "(-infinity, 4) U (4, infinity)",
+   "[4, infinity)",
+   "(1, 4) U (4, infinity)",
+   "[1, 4) U (4, infinity)"
+  ],
+  "solution_hi": "sqrt(x-1) के लिए x >= 1 और हर के लिए x != 4 चाहिए। अतः प्रांत [1,4) U (4,infinity) है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.73 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Continuity",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the function f(x) = sin(2x)/(5x) if x != 0, and f(x) = 2/15 if x = 0. Which one of the following is correct in respect of the function?",
+  "options": [
+   "It is not continuous at x = 0",
+   "It is continuous at every x",
+   "It is not continuous at x = pi",
+   "It is continuous at x = 0"
+  ],
+  "answer": 0,
+  "solution": "lim(x->0) sin(2x)/(5x) = 2/5, which is not equal to f(0) = 2/15. So f is not continuous at x = 0.",
+  "question_hi": "फलन f(x) = sin(2x)/(5x) यदि x != 0, तथा f(x) = 2/15 यदि x = 0, पर विचार कीजिए। फलन के संबंध में निम्नलिखित में से कौन-सा सही है?",
+  "options_hi": [
+   "यह x = 0 पर सतत नहीं है",
+   "यह प्रत्येक x पर सतत है",
+   "यह x = pi पर सतत नहीं है",
+   "यह x = 0 पर सतत है"
+  ],
+  "solution_hi": "lim(x->0) sin(2x)/(5x) = 2/5 है, जो f(0) = 2/15 के बराबर नहीं है। अतः f, x = 0 पर सतत नहीं है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.74 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Continuity and Differentiability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "For the function f(x) = |x - 3|, which one of the following is not correct?",
+  "options": [
+   "The function is not continuous at x = -3",
+   "The function is continuous at x = 3",
+   "The function is differentiable at x = 0",
+   "The function is differentiable at x = -3"
+  ],
+  "answer": 0,
+  "solution": "|x-3| is continuous everywhere and differentiable everywhere except x = 3. Hence the claim that it is not continuous at x = -3 is incorrect.",
+  "question_hi": "फलन f(x) = |x - 3| के लिए निम्नलिखित में से कौन-सा सही नहीं है?",
+  "options_hi": [
+   "फलन x = -3 पर सतत नहीं है",
+   "फलन x = 3 पर सतत है",
+   "फलन x = 0 पर अवकलनीय है",
+   "फलन x = -3 पर अवकलनीय है"
+  ],
+  "solution_hi": "|x-3| सर्वत्र सतत है और x = 3 को छोड़कर सर्वत्र अवकलनीय है। अतः x = -3 पर असतत होने का कथन गलत है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.75 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Limits",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If the function f(x) = (2x - sin^(-1)x)/(2x + tan^(-1)x) is continuous at each point in its domain, then what is the value of f(0)?",
+  "options": [
+   "-1/3",
+   "1/3",
+   "2/3",
+   "2"
+  ],
+  "answer": 1,
+  "solution": "By continuity f(0) = lim(x->0) (2 - sin^(-1)x/x)/(2 + tan^(-1)x/x) = (2-1)/(2+1) = 1/3.",
+  "question_hi": "यदि फलन f(x) = (2x - sin^(-1)x)/(2x + tan^(-1)x) अपने प्रांत के प्रत्येक बिंदु पर सतत है, तो f(0) का मान क्या है?",
+  "options_hi": [
+   "-1/3",
+   "1/3",
+   "2/3",
+   "2"
+  ],
+  "solution_hi": "सततता से f(0) = lim(x->0) (2 - sin^(-1)x/x)/(2 + tan^(-1)x/x) = (2-1)/(2+1) = 1/3 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.76 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Differentiation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If f(x) = sqrt(25 - x^2), then what is lim(x->1) [f(x) - f(1)]/(x - 1) equal to?",
+  "options": [
+   "-1/sqrt(24)",
+   "1/sqrt(24)",
+   "-1/(4sqrt(3))",
+   "1/(4sqrt(3))"
+  ],
+  "answer": 0,
+  "solution": "The limit is f'(1). f'(x) = -x/sqrt(25-x^2), so f'(1) = -1/sqrt(24).",
+  "question_hi": "यदि f(x) = sqrt(25 - x^2) है, तो lim(x->1) [f(x) - f(1)]/(x - 1) किसके बराबर है?",
+  "options_hi": [
+   "-1/sqrt(24)",
+   "1/sqrt(24)",
+   "-1/(4sqrt(3))",
+   "1/(4sqrt(3))"
+  ],
+  "solution_hi": "यह सीमा f'(1) है। f'(x) = -x/sqrt(25-x^2), अतः f'(1) = -1/sqrt(24) है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.77 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Differentiation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If y = tan^(-1)[(5 - 2tan(sqrt(x)))/(2 + 5tan(sqrt(x)))], then what is dy/dx equal to?",
+  "options": [
+   "-1/(2sqrt(x))",
+   "1",
+   "-1",
+   "1/(2sqrt(x))"
+  ],
+  "answer": 0,
+  "solution": "The bracket equals tan(tan^(-1)(5/2) - sqrt(x)), so y = tan^(-1)(5/2) - sqrt(x). Hence dy/dx = -1/(2sqrt(x)).",
+  "question_hi": "यदि y = tan^(-1)[(5 - 2tan(sqrt(x)))/(2 + 5tan(sqrt(x)))] है, तो dy/dx किसके बराबर है?",
+  "options_hi": [
+   "-1/(2sqrt(x))",
+   "1",
+   "-1",
+   "1/(2sqrt(x))"
+  ],
+  "solution_hi": "कोष्ठक tan(tan^(-1)(5/2) - sqrt(x)) के बराबर है, अतः y = tan^(-1)(5/2) - sqrt(x) और dy/dx = -1/(2sqrt(x)) है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.78 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Applications of Derivatives",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following is correct in respect of the function f(x) = x sin x + cos x + (1/2)cos^2 x?",
+  "options": [
+   "It is increasing in the interval (0, pi/2)",
+   "It remains constant in the interval (0, pi/2)",
+   "It is decreasing in the interval (0, pi/2)",
+   "It is decreasing in the interval (pi/4, pi/2)"
+  ],
+  "answer": 0,
+  "solution": "f'(x) = sin x + x cos x - sin x - cos x sin x = cos x (x - sin x) > 0 on (0, pi/2), since cos x > 0 and x > sin x. So f is increasing there.",
+  "question_hi": "फलन f(x) = x sin x + cos x + (1/2)cos^2 x के संबंध में निम्नलिखित में से कौन-सा सही है?",
+  "options_hi": [
+   "यह अंतराल (0, pi/2) में वर्धमान है",
+   "यह अंतराल (0, pi/2) में अचर रहता है",
+   "यह अंतराल (0, pi/2) में ह्रासमान है",
+   "यह अंतराल (pi/4, pi/2) में ह्रासमान है"
+  ],
+  "solution_hi": "f'(x) = cos x (x - sin x) है, जो (0, pi/2) में धनात्मक है क्योंकि cos x > 0 और x > sin x है। अतः f वहाँ वर्धमान है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.79 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Limits",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is lim(theta->0+) sqrt(1 - cos theta)/theta equal to?",
+  "options": [
+   "sqrt(2)",
+   "2sqrt(2)",
+   "1/sqrt(2)",
+   "-1/(2sqrt(2))"
+  ],
+  "answer": 2,
+  "solution": "1 - cos theta = 2sin^2(theta/2), so for theta > 0 the ratio is sqrt(2) sin(theta/2)/theta -> sqrt(2)/2 = 1/sqrt(2).",
+  "question_hi": "lim(theta->0+) sqrt(1 - cos theta)/theta किसके बराबर है?",
+  "options_hi": [
+   "sqrt(2)",
+   "2sqrt(2)",
+   "1/sqrt(2)",
+   "-1/(2sqrt(2))"
+  ],
+  "solution_hi": "1 - cos theta = 2sin^2(theta/2) है, अतः theta > 0 के लिए अनुपात sqrt(2) sin(theta/2)/theta -> sqrt(2)/2 = 1/sqrt(2) है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.80 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Functions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A function f : A -> R is defined by the equation f(x) = x^2 - 4x + 5, where A = (1, 4). What is the range of the function?",
+  "options": [
+   "(2, 5)",
+   "(1, 5)",
+   "[1, 5)",
+   "[1, 5]"
+  ],
+  "answer": 2,
+  "solution": "f(x) = (x-2)^2 + 1 has minimum 1 at x = 2 in A. As x -> 4-, f(x) -> 5 but 5 is not attained. Range is [1,5).",
+  "question_hi": "एक फलन f : A -> R समीकरण f(x) = x^2 - 4x + 5 द्वारा परिभाषित है, जहाँ A = (1, 4) है। फलन का परिसर क्या है?",
+  "options_hi": [
+   "(2, 5)",
+   "(1, 5)",
+   "[1, 5)",
+   "[1, 5]"
+  ],
+  "solution_hi": "f(x) = (x-2)^2 + 1 का न्यूनतम मान x = 2 पर 1 है। x -> 4- पर f(x) -> 5, परंतु 5 प्राप्त नहीं होता। परिसर [1,5) है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.81 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Integration",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is integral from a to b of [x] dx + integral from a to b of [-x] dx equal to, where [.] is the greatest integer function?",
+  "options": [
+   "b - a",
+   "a - b",
+   "0",
+   "2(b - a)"
+  ],
+  "answer": 1,
+  "solution": "For non-integer x, [x] + [-x] = -1 (integers form a null set). So the sum is integral_a^b (-1) dx = a - b.",
+  "question_hi": "integral a से b [x] dx + integral a से b [-x] dx किसके बराबर है, जहाँ [.] महत्तम पूर्णांक फलन है?",
+  "options_hi": [
+   "b - a",
+   "a - b",
+   "0",
+   "2(b - a)"
+  ],
+  "solution_hi": "अपुर्णांक x के लिए [x] + [-x] = -1 है। अतः योग integral_a^b (-1) dx = a - b है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.83 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Integration",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is integral sin^3 x cos x dx equal to?",
+  "options": [
+   "cos^4 x + c",
+   "sin^4 x + c",
+   "(1 - sin^2 x)^2/4 + c",
+   "(1 - cos^2 x)^2/4 + c"
+  ],
+  "answer": 3,
+  "solution": "Put t = sin x, dt = cos x dx. Integral = t^4/4 + c = sin^4 x/4 + c = (1 - cos^2 x)^2/4 + c.",
+  "question_hi": "integral sin^3 x cos x dx किसके बराबर है?",
+  "options_hi": [
+   "cos^4 x + c",
+   "sin^4 x + c",
+   "(1 - sin^2 x)^2/4 + c",
+   "(1 - cos^2 x)^2/4 + c"
+  ],
+  "solution_hi": "t = sin x रखने पर dt = cos x dx मिलता है। समाकल = t^4/4 + c = sin^4 x/4 + c = (1 - cos^2 x)^2/4 + c है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.84 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Integration",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is integral e^(ln(tan x)) dx equal to?",
+  "options": [
+   "ln|tan x| + c",
+   "ln|sec x| + c",
+   "tan x + c",
+   "e^(tan x) + c"
+  ],
+  "answer": 1,
+  "solution": "e^(ln(tan x)) = tan x, and integral tan x dx = ln|sec x| + c.",
+  "question_hi": "integral e^(ln(tan x)) dx किसके बराबर है?",
+  "options_hi": [
+   "ln|tan x| + c",
+   "ln|sec x| + c",
+   "tan x + c",
+   "e^(tan x) + c"
+  ],
+  "solution_hi": "e^(ln(tan x)) = tan x है और integral tan x dx = ln|sec x| + c है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.85 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Integration",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is integral from -1 to 1 of {d/dx (tan^(-1)(1/x))} dx equal to?",
+  "options": [
+   "0",
+   "-pi/4",
+   "-pi/2",
+   "pi/2"
+  ],
+  "answer": 2,
+  "solution": "d/dx tan^(-1)(1/x) = -1/(1+x^2). Integral from -1 to 1 is -[tan^(-1)x] from -1 to 1 = -pi/2.",
+  "question_hi": "integral -1 से 1 {d/dx (tan^(-1)(1/x))} dx किसके बराबर है?",
+  "options_hi": [
+   "0",
+   "-pi/4",
+   "-pi/2",
+   "pi/2"
+  ],
+  "solution_hi": "d/dx tan^(-1)(1/x) = -1/(1+x^2) है। -1 से 1 तक समाकल -[tan^(-1)x] = -pi/2 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.86 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Applications of Derivatives",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In which one of the following intervals is the function f(x) = x^2 - 5x + 6 decreasing?",
+  "options": [
+   "(-infinity, 2]",
+   "[3, infinity)",
+   "(-infinity, infinity)",
+   "2, 3"
+  ],
+  "answer": 0,
+  "solution": "f'(x) = 2x - 5 < 0 for x < 5/2. The interval (-infinity, 2] lies in this region, so f is decreasing there.",
+  "question_hi": "निम्नलिखित में से किस अंतराल में फलन f(x) = x^2 - 5x + 6 ह्रासमान है?",
+  "options_hi": [
+   "(-infinity, 2]",
+   "[3, infinity)",
+   "(-infinity, infinity)",
+   "2, 3"
+  ],
+  "solution_hi": "f'(x) = 2x - 5, x < 5/2 के लिए ऋणात्मक है। अंतराल (-infinity, 2] इसी क्षेत्र में है, अतः f वहाँ ह्रासमान है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.87 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The differential equation of the family of curves y = p cos(ax) + q sin(ax), where p, q are arbitrary constants, is",
+  "options": [
+   "d^2y/dx^2 - a^2y = 0",
+   "d^2y/dx^2 - ay = 0",
+   "d^2y/dx^2 + ay = 0",
+   "d^2y/dx^2 + a^2y = 0"
+  ],
+  "answer": 3,
+  "solution": "Differentiating twice, y'' = -a^2(p cos(ax) + q sin(ax)) = -a^2y. Hence y'' + a^2y = 0.",
+  "question_hi": "वक्र-कुल y = p cos(ax) + q sin(ax), जहाँ p, q स्वेच्छ अचर हैं, का अवकल समीकरण है",
+  "options_hi": [
+   "d^2y/dx^2 - a^2y = 0",
+   "d^2y/dx^2 - ay = 0",
+   "d^2y/dx^2 + ay = 0",
+   "d^2y/dx^2 + a^2y = 0"
+  ],
+  "solution_hi": "दो बार अवकलन करने पर y'' = -a^2(p cos(ax) + q sin(ax)) = -a^2y मिलता है। अतः y'' + a^2y = 0 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.88 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The equation of the curve passing through the point (-1, -2) which satisfies dy/dx = -x^2 - 1/x^3, is",
+  "options": [
+   "17x^2y - 6x^2 + 3x^5 - 2 = 0",
+   "6x^2y + 17x^2 + 2x^5 - 3 = 0",
+   "6xy - 2x^2 + 17x^5 + 3 = 0",
+   "17x^2y + 6xy - 3x^5 + 5 = 0"
+  ],
+  "answer": 1,
+  "solution": "Integrating, y = -x^3/3 + 1/(2x^2) + C. Point (-1,-2) gives -2 = 1/3 + 1/2 + C, so C = -17/6. Multiplying by 6x^2 gives 6x^2y + 17x^2 + 2x^5 - 3 = 0.",
+  "question_hi": "बिंदु (-1, -2) से गुजरने वाले उस वक्र का समीकरण, जो dy/dx = -x^2 - 1/x^3 को संतुष्ट करता है, है",
+  "options_hi": [
+   "17x^2y - 6x^2 + 3x^5 - 2 = 0",
+   "6x^2y + 17x^2 + 2x^5 - 3 = 0",
+   "6xy - 2x^2 + 17x^5 + 3 = 0",
+   "17x^2y + 6xy - 3x^5 + 5 = 0"
+  ],
+  "solution_hi": "समाकलन से y = -x^3/3 + 1/(2x^2) + C मिलता है। बिंदु (-1,-2) से C = -17/6 मिलता है। 6x^2 से गुणा करने पर 6x^2y + 17x^2 + 2x^5 - 3 = 0 मिलता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.89 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the order of the differential equation whose solution is y = a cos x + b sin x + c e^(-x) + d, where a, b, c and d are arbitrary constants?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 3,
+  "solution": "The solution contains four independent arbitrary constants, so the differential equation is of order 4.",
+  "question_hi": "उस अवकल समीकरण की कोटि क्या है जिसका हल y = a cos x + b sin x + c e^(-x) + d है, जहाँ a, b, c और d स्वेच्छ अचर हैं?",
+  "options_hi": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "solution_hi": "हल में चार स्वतंत्र स्वेच्छ अचर हैं, अतः अवकल समीकरण की कोटि 4 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.90 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the solution of the differential equation ln(dy/dx) = ax + by?",
+  "options": [
+   "a e^(ax) + b e^(by) = c",
+   "(1/2)e^(ax) + (1/2)e^(by) = c",
+   "a e^(ax) + b e^(-by) = c",
+   "(1/a)e^(ax) + (1/b)e^(-by) = c"
+  ],
+  "answer": 3,
+  "solution": "dy/dx = e^(ax+by), so e^(-by) dy = e^(ax) dx. Integrating, -e^(-by)/b = e^(ax)/a + const, i.e. (1/a)e^(ax) + (1/b)e^(-by) = c.",
+  "question_hi": "अवकल समीकरण ln(dy/dx) = ax + by का हल क्या है?",
+  "options_hi": [
+   "a e^(ax) + b e^(by) = c",
+   "(1/2)e^(ax) + (1/2)e^(by) = c",
+   "a e^(ax) + b e^(-by) = c",
+   "(1/a)e^(ax) + (1/b)e^(-by) = c"
+  ],
+  "solution_hi": "dy/dx = e^(ax+by) है, अतः e^(-by) dy = e^(ax) dx है। समाकलन से (1/a)e^(ax) + (1/b)e^(-by) = c मिलता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.91 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Differentiation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If u = e^(ax) sin(bx) and v = e^(ax) cos(bx), then what is u du/dx + v dv/dx equal to?",
+  "options": [
+   "a e^(2ax)",
+   "(a^2 + b^2)e^(ax)",
+   "ab e^(2ax)",
+   "(a + b)e^(ax)"
+  ],
+  "answer": 0,
+  "solution": "u du/dx + v dv/dx = (1/2)d/dx(u^2+v^2) = (1/2)d/dx(e^(2ax)) = a e^(2ax).",
+  "question_hi": "यदि u = e^(ax) sin(bx) और v = e^(ax) cos(bx) है, तो u du/dx + v dv/dx किसके बराबर है?",
+  "options_hi": [
+   "a e^(2ax)",
+   "(a^2 + b^2)e^(ax)",
+   "ab e^(2ax)",
+   "(a + b)e^(ax)"
+  ],
+  "solution_hi": "u du/dx + v dv/dx = (1/2)d/dx(u^2+v^2) = (1/2)d/dx(e^(2ax)) = a e^(2ax) है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.92 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Differentiation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If y = sin(ln x), then which one of the following is correct?",
+  "options": [
+   "d^2y/dx^2 + y = 0",
+   "d^2y/dx^2 = 0",
+   "x^2 d^2y/dx^2 + x dy/dx + y = 0",
+   "x^2 d^2y/dx^2 - x dy/dx + y = 0"
+  ],
+  "answer": 2,
+  "solution": "x dy/dx = cos(ln x). Differentiating, x d^2y/dx^2 + dy/dx = -sin(ln x)/x = -y/x. Multiplying by x gives x^2y'' + xy' + y = 0.",
+  "question_hi": "यदि y = sin(ln x) है, तो निम्नलिखित में से कौन-सा सही है?",
+  "options_hi": [
+   "d^2y/dx^2 + y = 0",
+   "d^2y/dx^2 = 0",
+   "x^2 d^2y/dx^2 + x dy/dx + y = 0",
+   "x^2 d^2y/dx^2 - x dy/dx + y = 0"
+  ],
+  "solution_hi": "x dy/dx = cos(ln x) है। अवकलन से x d^2y/dx^2 + dy/dx = -y/x मिलता है। x से गुणा करने पर x^2y'' + xy' + y = 0 मिलता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.93 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Applications of Derivatives",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A flower-bed in the form of a sector has been fenced by a wire of 40 m length. If the flower-bed has the greatest possible area, then what is the radius of the sector?",
+  "options": [
+   "25 m",
+   "20 m",
+   "10 m",
+   "5 m"
+  ],
+  "answer": 2,
+  "solution": "Let radius r and arc l: 2r + l = 40, area = (1/2)rl = r(20-r), maximum at r = 10 m.",
+  "question_hi": "त्रिज्यखंड के आकार की एक फूल-क्यारी को 40 m लंबे तार से घेरा गया है। यदि क्यारी का क्षेत्रफल अधिकतम संभव है, तो त्रिज्यखंड की त्रिज्या क्या है?",
+  "options_hi": [
+   "25 m",
+   "20 m",
+   "10 m",
+   "5 m"
+  ],
+  "solution_hi": "त्रिज्या r और चाप l हो तो 2r + l = 40 और क्षेत्रफल = (1/2)rl = r(20-r) है, जो r = 10 m पर अधिकतम है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.94 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Applications of Derivatives",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the minimum value of [x(x - 1) + 1]^(1/3), where 0 <= x <= 1?",
+  "options": [
+   "(3/4)^(1/3)",
+   "1",
+   "1/2",
+   "(3/8)^(1/3)"
+  ],
+  "answer": 0,
+  "solution": "x^2 - x + 1 = (x-1/2)^2 + 3/4 has minimum 3/4 at x = 1/2 in [0,1]. Cube root gives (3/4)^(1/3).",
+  "question_hi": "[x(x - 1) + 1]^(1/3) का न्यूनतम मान क्या है, जहाँ 0 <= x <= 1 है?",
+  "options_hi": [
+   "(3/4)^(1/3)",
+   "1",
+   "1/2",
+   "(3/8)^(1/3)"
+  ],
+  "solution_hi": "x^2 - x + 1 = (x-1/2)^2 + 3/4 का न्यूनतम मान x = 1/2 पर 3/4 है। घनमूल लेने पर (3/4)^(1/3) मिलता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.95 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Differentiation",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If y = |sin x|^|x|, then what is the value of dy/dx at x = -pi/6?",
+  "options": [
+   "2^(-pi/6) (6 ln 2 - pi sqrt(3))/6",
+   "2^(pi/6) (6 ln 2 + pi sqrt(3))/6",
+   "2^(-pi/6) (6 ln 2 + pi sqrt(3))/6",
+   "2^(pi/6) (6 ln 2 - pi sqrt(3))/6"
+  ],
+  "answer": 0,
+  "solution": "Near x=-pi/6, y = (-sin x)^(-x), ln y = -x ln(-sin x). y'/y = -ln(-sin x) - x cot x; at -pi/6 this is ln 2 - pi sqrt(3)/6, and y = (1/2)^(pi/6). Hence dy/dx = 2^(-pi/6)(6 ln 2 - pi sqrt(3))/6.",
+  "question_hi": "यदि y = |sin x|^|x| है, तो x = -pi/6 पर dy/dx का मान क्या है?",
+  "options_hi": [
+   "2^(-pi/6) (6 ln 2 - pi sqrt(3))/6",
+   "2^(pi/6) (6 ln 2 + pi sqrt(3))/6",
+   "2^(-pi/6) (6 ln 2 + pi sqrt(3))/6",
+   "2^(pi/6) (6 ln 2 - pi sqrt(3))/6"
+  ],
+  "solution_hi": "x=-pi/6 के निकट y = (-sin x)^(-x) है। y'/y = -ln(-sin x) - x cot x; x=-pi/6 पर यह ln 2 - pi sqrt(3)/6 है और y = 2^(-pi/6) है। अतः dy/dx = 2^(-pi/6)(6 ln 2 - pi sqrt(3))/6 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.96 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Differentiation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is d/dx sqrt(1 - sin 2x) equal to, where pi/4 < x < pi/2?",
+  "options": [
+   "cos x + sin x",
+   "-(cos x + sin x)",
+   "+/-(cos x + sin x)",
+   "None of the above"
+  ],
+  "answer": 0,
+  "solution": "sqrt(1-sin 2x) = |sin x - cos x| = sin x - cos x for pi/4 < x < pi/2. Derivative is cos x + sin x.",
+  "question_hi": "d/dx sqrt(1 - sin 2x) किसके बराबर है, जहाँ pi/4 < x < pi/2 है?",
+  "options_hi": [
+   "cos x + sin x",
+   "-(cos x + sin x)",
+   "+/-(cos x + sin x)",
+   "उपर्युक्त में से कोई नहीं"
+  ],
+  "solution_hi": "sqrt(1-sin 2x) = |sin x - cos x| = sin x - cos x है जब pi/4 < x < pi/2 है। इसका अवकलज cos x + sin x है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.97 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Integration",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is integral dx/(a^2 sin^2 x + b^2 cos^2 x) equal to?",
+  "options": [
+   "c + (1/(ab)) tan^(-1)(a tan x / b)",
+   "c - (1/(ab)) tan^(-1)(b tan x / a)",
+   "c + (1/(ab)) tan^(-1)(b tan x / a)",
+   "None of the above"
+  ],
+  "answer": 0,
+  "solution": "Divide numerator and denominator by cos^2 x and put t = tan x: integral dt/(a^2 t^2 + b^2) = (1/(ab)) tan^(-1)(at/b) + c.",
+  "question_hi": "integral dx/(a^2 sin^2 x + b^2 cos^2 x) किसके बराबर है?",
+  "options_hi": [
+   "c + (1/(ab)) tan^(-1)(a tan x / b)",
+   "c - (1/(ab)) tan^(-1)(b tan x / a)",
+   "c + (1/(ab)) tan^(-1)(b tan x / a)",
+   "उपर्युक्त में से कोई नहीं"
+  ],
+  "solution_hi": "अंश और हर को cos^2 x से भाग देकर t = tan x रखने पर integral dt/(a^2 t^2 + b^2) = (1/(ab)) tan^(-1)(at/b) + c मिलता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.98 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Differentiation",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Let f(x + y) = f(x)f(y) and f(x) = 1 + x g(x) phi(x), where lim(x->0) g(x) = a and lim(x->0) phi(x) = b. Then what is f'(x) equal to?",
+  "options": [
+   "1 + ab f(x)",
+   "1 + ab",
+   "ab",
+   "ab f(x)"
+  ],
+  "answer": 3,
+  "solution": "f'(x) = lim(h->0) f(x)[f(h)-1]/h = f(x) lim(h->0) g(h)phi(h) = ab f(x).",
+  "question_hi": "मान लीजिए f(x + y) = f(x)f(y) और f(x) = 1 + x g(x) phi(x) है, जहाँ lim(x->0) g(x) = a और lim(x->0) phi(x) = b है। तब f'(x) किसके बराबर है?",
+  "options_hi": [
+   "1 + ab f(x)",
+   "1 + ab",
+   "ab",
+   "ab f(x)"
+  ],
+  "solution_hi": "f'(x) = lim(h->0) f(x)[f(h)-1]/h = f(x) lim(h->0) g(h)phi(h) = ab f(x) है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.100 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Limits",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is lim(x->pi/6) (2sin^2 x + sin x - 1)/(2sin^2 x - 3sin x + 1) equal to?",
+  "options": [
+   "-1/2",
+   "-1/3",
+   "-2",
+   "-3"
+  ],
+  "answer": 3,
+  "solution": "With s = sin x, ratio = (2s-1)(s+1)/[(2s-1)(s-1)] = (s+1)/(s-1). At s = 1/2 this is (3/2)/(-1/2) = -3.",
+  "question_hi": "lim(x->pi/6) (2sin^2 x + sin x - 1)/(2sin^2 x - 3sin x + 1) किसके बराबर है?",
+  "options_hi": [
+   "-1/2",
+   "-1/3",
+   "-2",
+   "-3"
+  ],
+  "solution_hi": "s = sin x रखने पर अनुपात (2s-1)(s+1)/[(2s-1)(s-1)] = (s+1)/(s-1) है। s = 1/2 पर यह -3 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.101 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If two dice are thrown and at least one of the dice shows 5, then the probability that the sum is 10 or more is",
+  "options": [
+   "1/6",
+   "4/11",
+   "3/11",
+   "2/11"
+  ],
+  "answer": 2,
+  "solution": "Outcomes with at least one 5: 11. Of these, sum >= 10 for (5,5),(5,6),(6,5): 3 outcomes. Probability = 3/11.",
+  "question_hi": "यदि दो पासे फेंके जाते हैं और कम से कम एक पासे पर 5 आता है, तो योग 10 या अधिक होने की प्रायिकता है",
+  "options_hi": [
+   "1/6",
+   "4/11",
+   "3/11",
+   "2/11"
+  ],
+  "solution_hi": "कम से कम एक 5 वाले परिणाम 11 हैं। इनमें योग >= 10 वाले (5,5),(5,6),(6,5) अर्थात 3 हैं। प्रायिकता = 3/11 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.102 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The correlation coefficient computed from a set of 30 observations is 0.8. Then, the percentage of variation not explained by linear regression is",
+  "options": [
+   "80%",
+   "20%",
+   "64%",
+   "36%"
+  ],
+  "answer": 3,
+  "solution": "Explained variation = r^2 = 0.64 = 64%. Not explained = 100% - 64% = 36%.",
+  "question_hi": "30 प्रेक्षणों के समुच्चय से परिकलित सहसंबंध गुणांक 0.8 है। तब रैखिक समाश्रयण द्वारा अस्पष्टीकृत विचरण का प्रतिशत है",
+  "options_hi": [
+   "80%",
+   "20%",
+   "64%",
+   "36%"
+  ],
+  "solution_hi": "स्पष्टीकृत विचरण = r^2 = 0.64 = 64% है। अस्पष्टीकृत = 100% - 64% = 36% है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.103 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The average age of a combined group of men and women is 25 years. If the average age of the group of men is 26 years and that of the group of women is 21 years, then the percentage of men and women in the group is respectively",
+  "options": [
+   "20, 80",
+   "40, 60",
+   "60, 40",
+   "80, 20"
+  ],
+  "answer": 3,
+  "solution": "With m men and w women, 26m + 21w = 25(m+w) gives m = 4w. So men = 80%, women = 20%.",
+  "question_hi": "पुरुषों और महिलाओं के संयुक्त समूह की औसत आयु 25 वर्ष है। यदि पुरुषों के समूह की औसत आयु 26 वर्ष और महिलाओं की 21 वर्ष है, तो समूह में पुरुषों और महिलाओं का प्रतिशत क्रमशः है",
+  "options_hi": [
+   "20, 80",
+   "40, 60",
+   "60, 40",
+   "80, 20"
+  ],
+  "solution_hi": "m पुरुष और w महिलाएँ हों तो 26m + 21w = 25(m+w) से m = 4w मिलता है। अतः पुरुष 80% और महिलाएँ 20% हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.104 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If sin(beta) is the harmonic mean of sin(alpha) and cos(alpha), and sin(theta) is the arithmetic mean of sin(alpha) and cos(alpha), then which of the following is/are correct? (1) sqrt(2) sin(alpha + pi/4) sin(beta) = sin(2alpha) (2) sqrt(2) sin(theta) = cos(alpha - pi/4). Select the correct answer using the code given below:",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "solution": "sin(beta) = 2 sin(alpha)cos(alpha)/(sin(alpha)+cos(alpha)) = sin(2alpha)/(sin(alpha)+cos(alpha)), and sin(alpha)+cos(alpha) = sqrt(2) sin(alpha+pi/4), so (1) holds. sin(theta) = (sin(alpha)+cos(alpha))/2, so sqrt(2) sin(theta) = (sin(alpha)+cos(alpha))/sqrt(2) = cos(alpha-pi/4), so (2) holds.",
+  "question_hi": "यदि sin(beta), sin(alpha) और cos(alpha) का हरात्मक माध्य है, और sin(theta) उनका समांतर माध्य है, तो निम्नलिखित में से कौन-सा/से सही है/हैं? (1) sqrt(2) sin(alpha + pi/4) sin(beta) = sin(2alpha) (2) sqrt(2) sin(theta) = cos(alpha - pi/4)। नीचे दिए गए कूट से सही उत्तर चुनिए:",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1 न 2"
+  ],
+  "solution_hi": "sin(beta) = sin(2alpha)/(sin(alpha)+cos(alpha)) और sin(alpha)+cos(alpha) = sqrt(2) sin(alpha+pi/4) है, अतः (1) सही है। sqrt(2) sin(theta) = (sin(alpha)+cos(alpha))/sqrt(2) = cos(alpha-pi/4) है, अतः (2) भी सही है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.105 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Let A, B and C be three mutually exclusive and exhaustive events associated with a random experiment. If P(B) = 1.5P(A) and P(C) = 0.5P(B), then P(A) is equal to",
+  "options": [
+   "3/4",
+   "4/13",
+   "2/3",
+   "1/2"
+  ],
+  "answer": 1,
+  "solution": "Let P(A)=p. Then P(B)=1.5p, P(C)=0.75p, sum = 3.25p = 1, so p = 4/13.",
+  "question_hi": "मान लीजिए A, B और C किसी यादृच्छिक प्रयोग से संबद्ध तीन परस्पर अपवर्जी और निःशेष घटनाएँ हैं। यदि P(B) = 1.5P(A) और P(C) = 0.5P(B) है, तो P(A) बराबर है",
+  "options_hi": [
+   "3/4",
+   "4/13",
+   "2/3",
+   "1/2"
+  ],
+  "solution_hi": "P(A)=p हो तो P(B)=1.5p, P(C)=0.75p और योग 3.25p = 1 है, अतः p = 4/13 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.106 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a bolt factory, machines X, Y, Z manufacture bolts that are respectively 25%, 35% and 40% of the factory's total output. The machines X, Y, Z respectively produce 2%, 4% and 5% defective bolts. A bolt is drawn at random from the product and is found to be defective. What is the probability that it was manufactured by machine X?",
+  "options": [
+   "5/39",
+   "14/39",
+   "20/39",
+   "34/39"
+  ],
+  "answer": 0,
+  "solution": "By Bayes' theorem, defective contributions are 0.25x0.02=0.005, 0.35x0.04=0.014, 0.40x0.05=0.020, total 0.039. P(X|defective)=0.005/0.039=5/39.",
+  "question_hi": "एक बोल्ट कारखाने में मशीनें X, Y, Z कुल उत्पादन के क्रमशः 25%, 35% और 40% बोल्ट बनाती हैं। मशीनें X, Y, Z क्रमशः 2%, 4% और 5% दोषपूर्ण बोल्ट बनाती हैं। यादृच्छिक रूप से चुना गया एक बोल्ट दोषपूर्ण पाया गया। उसके मशीन X द्वारा बनाए जाने की प्रायिकता क्या है?",
+  "options_hi": [
+   "5/39",
+   "14/39",
+   "20/39",
+   "34/39"
+  ],
+  "solution_hi": "बेज़ प्रमेय से दोषपूर्ण योगदान 0.005, 0.014 और 0.020 हैं, कुल 0.039। अतः P(X|दोषपूर्ण)=0.005/0.039=5/39 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.107 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "8 coins are tossed simultaneously. The probability of getting at least 6 heads is",
+  "options": [
+   "7/64",
+   "57/64",
+   "37/256",
+   "229/256"
+  ],
+  "answer": 2,
+  "solution": "Favourable = C(8,6)+C(8,7)+C(8,8) = 28+8+1 = 37 out of 2^8 = 256. Probability = 37/256.",
+  "question_hi": "8 सिक्के एक साथ उछाले जाते हैं। कम से कम 6 चित आने की प्रायिकता है",
+  "options_hi": [
+   "7/64",
+   "57/64",
+   "37/256",
+   "229/256"
+  ],
+  "solution_hi": "अनुकूल परिणाम = C(8,6)+C(8,7)+C(8,8) = 28+8+1 = 37 हैं, कुल 2^8 = 256। प्रायिकता = 37/256 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.108 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Three groups of children contain 3 girls and 1 boy; 2 girls and 2 boys; 1 girl and 3 boys. One child is selected at random from each group. The probability that the three selected consist of 1 girl and 2 boys is",
+  "options": [
+   "13/32",
+   "9/32",
+   "3/32",
+   "1/32"
+  ],
+  "answer": 0,
+  "solution": "Girl from group1 only: (3/4)(2/4)(3/4)=9/32; from group2 only: (1/4)(2/4)(3/4)=3/32; from group3 only: (1/4)(2/4)(1/4)=1/32. Total = 13/32.",
+  "question_hi": "बच्चों के तीन समूहों में 3 लड़कियाँ और 1 लड़का; 2 लड़कियाँ और 2 लड़के; 1 लड़की और 3 लड़के हैं। प्रत्येक समूह से यादृच्छिक रूप से एक बच्चा चुना जाता है। चुने गए तीनों में 1 लड़की और 2 लड़के होने की प्रायिकता है",
+  "options_hi": [
+   "13/32",
+   "9/32",
+   "3/32",
+   "1/32"
+  ],
+  "solution_hi": "लड़की केवल पहले समूह से: 9/32; केवल दूसरे से: 3/32; केवल तीसरे से: 1/32। कुल = 13/32 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.109 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the following statements: (1) If 10 is added to each entry on a list, then the average increases by 10. (2) If 10 is added to each entry on a list, then the standard deviation increases by 10. (3) If each entry on a list is doubled, then the average doubles. Which of the above statements are correct?",
+  "options": [
+   "1, 2 and 3",
+   "1 and 2 only",
+   "1 and 3 only",
+   "2 and 3 only"
+  ],
+  "answer": 2,
+  "solution": "Adding a constant shifts the mean by that constant but leaves standard deviation unchanged, so (1) is true and (2) false. Doubling each entry doubles the mean, so (3) is true.",
+  "question_hi": "निम्नलिखित कथनों पर विचार कीजिए: (1) यदि सूची की प्रत्येक प्रविष्टि में 10 जोड़ा जाए, तो औसत 10 बढ़ जाता है। (2) यदि सूची की प्रत्येक प्रविष्टि में 10 जोड़ा जाए, तो मानक विचलन 10 बढ़ जाता है। (3) यदि सूची की प्रत्येक प्रविष्टि दोगुनी की जाए, तो औसत दोगुना हो जाता है। उपर्युक्त कथनों में से कौन-से सही हैं?",
+  "options_hi": [
+   "1, 2 और 3",
+   "केवल 1 और 2",
+   "केवल 1 और 3",
+   "केवल 2 और 3"
+  ],
+  "solution_hi": "अचर जोड़ने से माध्य उतना ही बढ़ता है परंतु मानक विचलन अपरिवर्तित रहता है, अतः (1) सही और (2) गलत है। प्रत्येक प्रविष्टि दोगुनी करने से माध्य दोगुना होता है, अतः (3) सही है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.110 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The variance of 25 observations is 4. If 2 is added to each observation, then the new variance of the resulting observations is",
+  "options": [
+   "2",
+   "4",
+   "6",
+   "8"
+  ],
+  "answer": 1,
+  "solution": "Adding a constant to every observation does not change spread, so variance remains 4.",
+  "question_hi": "25 प्रेक्षणों का प्रसरण 4 है। यदि प्रत्येक प्रेक्षण में 2 जोड़ा जाए, तो प्राप्त प्रेक्षणों का नया प्रसरण है",
+  "options_hi": [
+   "2",
+   "4",
+   "6",
+   "8"
+  ],
+  "solution_hi": "प्रत्येक प्रेक्षण में अचर जोड़ने से फैलाव नहीं बदलता, अतः प्रसरण 4 ही रहता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.111 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If x_i > 0, y_i > 0 (i = 1, 2, 3, ..., n) are the values of two variables X and Y with geometric means P and Q respectively, then the geometric mean of X/Y is",
+  "options": [
+   "P/Q",
+   "antilog(P/Q)",
+   "n(log P - log Q)",
+   "n(log P + log Q)"
+  ],
+  "answer": 0,
+  "solution": "Geometric mean of ratios = (product of x_i/y_i)^(1/n) = (product x_i)^(1/n)/(product y_i)^(1/n) = P/Q.",
+  "question_hi": "यदि x_i > 0, y_i > 0 (i = 1, 2, 3, ..., n) दो चरों X और Y के मान हैं जिनके गुणोत्तर माध्य क्रमशः P और Q हैं, तो X/Y का गुणोत्तर माध्य है",
+  "options_hi": [
+   "P/Q",
+   "antilog(P/Q)",
+   "n(log P - log Q)",
+   "n(log P + log Q)"
+  ],
+  "solution_hi": "अनुपातों का गुणोत्तर माध्य = (x_i/y_i के गुणनफल)^(1/n) = P/Q है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.112 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If the probability of simultaneous occurrence of two events A and B is p and the probability that exactly one of A, B occurs is q, then which of the following is/are correct? (1) P(not A) + P(not B) = 2 - 2p - q (2) P(not A and not B) = 1 - p - q. Select the correct answer using the code given below:",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "solution": "P(A)+P(B) = q + 2p, so P(not A)+P(not B) = 2-2p-q, giving (1). P(A or B) = p+q, so P(neither) = 1-p-q, giving (2). Both correct.",
+  "question_hi": "यदि दो घटनाओं A और B के एक साथ घटने की प्रायिकता p है और A, B में से ठीक एक के घटने की प्रायिकता q है, तो निम्नलिखित में से कौन-सा/से सही है/हैं? (1) P(not A) + P(not B) = 2 - 2p - q (2) P(not A और not B) = 1 - p - q। नीचे दिए गए कूट से सही उत्तर चुनिए:",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1 न 2"
+  ],
+  "solution_hi": "P(A)+P(B) = q + 2p है, अतः P(not A)+P(not B) = 2-2p-q है। P(A या B) = p+q है, अतः कोई भी न घटने की प्रायिकता 1-p-q है। दोनों सही हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.113 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If the regression coefficient of Y on X is -6, and the correlation coefficient between X and Y is -1/2, then the regression coefficient of X on Y would be",
+  "options": [
+   "1/24",
+   "-1/24",
+   "-1/6",
+   "1/6"
+  ],
+  "answer": 1,
+  "solution": "Product of regression coefficients = r^2 = 1/4. So b_xy = (1/4)/(-6) = -1/24.",
+  "question_hi": "यदि X पर Y का समाश्रयण गुणांक -6 है और X तथा Y के बीच सहसंबंध गुणांक -1/2 है, तो Y पर X का समाश्रयण गुणांक होगा",
+  "options_hi": [
+   "1/24",
+   "-1/24",
+   "-1/6",
+   "1/6"
+  ],
+  "solution_hi": "समाश्रयण गुणांकों का गुणनफल = r^2 = 1/4 है। अतः b_xy = (1/4)/(-6) = -1/24 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.114 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The set of bivariate observations (x_1, y_1), (x_2, y_2), ..., (x_n, y_n) are such that all the values are distinct and all the observations fall on a straight line with non-zero slope. Then the possible values of the correlation coefficient between x and y are",
+  "options": [
+   "0 and 1 only",
+   "0 and -1 only",
+   "0, 1 and -1",
+   "-1 and 1 only"
+  ],
+  "answer": 3,
+  "solution": "Points exactly on a line of non-zero slope are perfectly correlated: r = 1 for positive slope, r = -1 for negative slope.",
+  "question_hi": "द्विचर प्रेक्षणों (x_1, y_1), (x_2, y_2), ..., (x_n, y_n) का समुच्चय ऐसा है कि सभी मान भिन्न हैं और सभी प्रेक्षण अशून्य प्रवणता वाली सरल रेखा पर पड़ते हैं। तब x और y के बीच सहसंबंध गुणांक के संभव मान हैं",
+  "options_hi": [
+   "केवल 0 और 1",
+   "केवल 0 और -1",
+   "0, 1 और -1",
+   "केवल -1 और 1"
+  ],
+  "solution_hi": "अशून्य प्रवणता वाली रेखा पर ठीक पड़ने वाले बिंदु पूर्णतः सहसंबद्ध होते हैं: धनात्मक प्रवणता पर r = 1 और ऋणात्मक पर r = -1 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.115 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Two integers x and y are chosen with replacement from set {0, 1, 2, ..., 10}. The probability that |x - y| > 5 is",
+  "options": [
+   "6/11",
+   "35/121",
+   "30/121",
+   "25/121"
+  ],
+  "answer": 2,
+  "solution": "Total ordered pairs = 121. For difference d = 6,...,10, counts are 2(5+4+3+2+1) = 30. Probability = 30/121.",
+  "question_hi": "दो पूर्णांक x और y समुच्चय {0, 1, 2, ..., 10} से प्रतिस्थापन सहित चुने जाते हैं। |x - y| > 5 होने की प्रायिकता है",
+  "options_hi": [
+   "6/11",
+   "35/121",
+   "30/121",
+   "25/121"
+  ],
+  "solution_hi": "कुल क्रमित युग्म 121 हैं। अंतर d = 6,...,10 के लिए संख्या 2(5+4+3+2+1) = 30 है। प्रायिकता = 30/121 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.116 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "An analysis of monthly wages paid to the workers in two firms A and B belonging to the same industry gives: Firm A: number of workers 500, average monthly wage 1860, variance of wages 81. Firm B: number of workers 600, average monthly wage 1750, variance of wages 100. The average monthly wage and variance of wages of all the workers in firms A and B taken together are",
+  "options": [
+   "Rs 1860, 100",
+   "Rs 1750, 100",
+   "Rs 1800, 81",
+   "None of the above"
+  ],
+  "answer": 3,
+  "solution": "Combined mean = (500x1860 + 600x1750)/1100 = 1800. Combined variance = [500(81+60^2) + 600(100+50^2)]/1100 = 3091.36 approx, not 81 or 100. Hence none of the listed pairs.",
+  "question_hi": "एक ही उद्योग की दो फर्मों A और B के श्रमिकों को दिए गए मासिक वेतन का विश्लेषण है: फर्म A: श्रमिक 500, औसत मासिक वेतन 1860, वेतन का प्रसरण 81। फर्म B: श्रमिक 600, औसत मासिक वेतन 1750, वेतन का प्रसरण 100। फर्मों A और B के सभी श्रमिकों को एक साथ लेने पर औसत मासिक वेतन और वेतन का प्रसरण है",
+  "options_hi": [
+   "Rs 1860, 100",
+   "Rs 1750, 100",
+   "Rs 1800, 81",
+   "उपर्युक्त में से कोई नहीं"
+  ],
+  "solution_hi": "संयुक्त माध्य = (500x1860 + 600x1750)/1100 = 1800 है। संयुक्त प्रसरण = [500(81+60^2) + 600(100+50^2)]/1100 लगभग 3091.36 है, जो 81 या 100 नहीं है। अतः कोई भी युग्म सही नहीं है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.117 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Three dice having digits 1, 2, 3, 4, 5 and 6 on their faces are marked I, II and III and rolled. Let x, y and z represent the number on die-I, die-II and die-III respectively. What is the number of possible outcomes such that x > y > z?",
+  "options": [
+   "14",
+   "16",
+   "18",
+   "20"
+  ],
+  "answer": 3,
+  "solution": "Choose any 3 distinct numbers from 1 to 6 in C(6,3) = 20 ways; each set has exactly one decreasing arrangement. So 20 outcomes.",
+  "question_hi": "फलकों पर अंक 1, 2, 3, 4, 5 और 6 वाले तीन पासों को I, II और III चिह्नित करके फेंका जाता है। x, y और z क्रमशः पासा-I, पासा-II और पासा-III पर आई संख्या हैं। x > y > z वाले संभव परिणामों की संख्या क्या है?",
+  "options_hi": [
+   "14",
+   "16",
+   "18",
+   "20"
+  ],
+  "solution_hi": "1 से 6 तक कोई 3 भिन्न संख्याएँ C(6,3) = 20 प्रकार से चुनी जा सकती हैं; प्रत्येक समुच्चय का ठीक एक घटता क्रम होता है। अतः 20 परिणाम हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.118 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following can be obtained from an ogive?",
+  "options": [
+   "Mean",
+   "Median",
+   "Geometric mean",
+   "Mode"
+  ],
+  "answer": 1,
+  "solution": "An ogive (cumulative frequency curve) gives the median at cumulative frequency N/2 (intersection of less-than and more-than ogives).",
+  "question_hi": "निम्नलिखित में से कौन-सा तोरण (ogive) से प्राप्त किया जा सकता है?",
+  "options_hi": [
+   "माध्य",
+   "माध्यिका",
+   "गुणोत्तर माध्य",
+   "बहुलक"
+  ],
+  "solution_hi": "तोरण (संचयी बारंबारता वक्र) से संचयी बारंबारता N/2 पर माध्यिका प्राप्त होती है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.119 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In any discrete series (when all values are not same), if x represents mean deviation about mean and y represents standard deviation, then which one of the following is correct?",
+  "options": [
+   "y >= x",
+   "y <= x",
+   "x = y",
+   "x < y"
+  ],
+  "answer": 0,
+  "solution": "Mean deviation about mean never exceeds standard deviation (by Cauchy-Schwarz / RMS-AM of absolute deviations), and equality can occur, e.g. values 1 and 3. Hence y >= x always, while x < y is not always true.",
+  "question_hi": "किसी असतत श्रेणी में (जब सभी मान समान न हों), यदि x माध्य के परितः माध्य विचलन और y मानक विचलन है, तो निम्नलिखित में से कौन-सा सही है?",
+  "options_hi": [
+   "y >= x",
+   "y <= x",
+   "x = y",
+   "x < y"
+  ],
+  "solution_hi": "माध्य के परितः माध्य विचलन मानक विचलन से कभी अधिक नहीं होता, और समानता संभव है, जैसे मान 1 और 3। अतः सदैव y >= x है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2018,
+  "source": "NDA & NA (II) 2018 Mathematics Q.120 (9 Sep 2018); paper+key: https://www.cavalier.in/nda-pyq/2018-ii-maths (solved source, answer independently recomputed; official UPSC key not public)",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In which one of the following cases would you expect to get a negative correlation?",
+  "options": [
+   "The ages of husbands and wives",
+   "Shoe size and intelligence",
+   "Insurance companies' profits and the number of claims they have to pay",
+   "Amount of rainfall and yield of crop"
+  ],
+  "answer": 2,
+  "solution": "More claims to pay reduce an insurance company's profit, so profit and number of claims move oppositely: negative correlation.",
+  "question_hi": "निम्नलिखित में से किस स्थिति में आप ऋणात्मक सहसंबंध की अपेक्षा करेंगे?",
+  "options_hi": [
+   "पतियों और पत्नियों की आयु",
+   "जूते का आकार और बुद्धिमत्ता",
+   "बीमा कंपनियों का लाभ और उन्हें भुगतान करने वाले दावों की संख्या",
+   "वर्षा की मात्रा और फसल की उपज"
+  ],
+  "solution_hi": "अधिक दावों का भुगतान बीमा कंपनी का लाभ घटाता है, अतः लाभ और दावों की संख्या विपरीत दिशा में बदलते हैं: ऋणात्मक सहसंबंध है।"
+ }
+]
