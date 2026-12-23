@@ -1,0 +1,3070 @@
+[
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q12; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the curves f(x) = x|x| - 1 and g(x) = 3x/2 for x > 0, g(x) = 2x for x <= 0. Where do the curves intersect?",
+  "options": [
+   "At (2, 3) only",
+   "At (-1, -2) only",
+   "At (2, 3) and (-1, -2)",
+   "Neither at (2, 3) nor at (-1, -2)"
+  ],
+  "answer": 2,
+  "solution": "For x>0, x^2-1=3x/2 gives x=2 (admissible), point (2,3). For x<=0, -x^2-1=2x gives (x+1)^2=0, x=-1, point (-1,-2).",
+  "question_hi": "वक्रों f(x) = x|x| - 1 और g(x) = 3x/2 (x > 0 के लिए), g(x) = 2x (x <= 0 के लिए) पर विचार कीजिए। वक्र कहाँ प्रतिच्छेद करते हैं?",
+  "options_hi": [
+   "केवल (2, 3) पर",
+   "केवल (-1, -2) पर",
+   "(2, 3) और (-1, -2) पर",
+   "न (2, 3) पर और न (-1, -2) पर"
+  ],
+  "solution_hi": "हल: x>0 के लिए x^2-1=3x/2 से x=2 मिलता है, बिंदु (2,3)। x<=0 के लिए -x^2-1=2x से (x+1)^2=0, x=-1, बिंदु (-1,-2)।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q13; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Integral Calculus",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the curves f(x) = x|x| - 1 and g(x) = 3x/2 for x > 0, g(x) = 2x for x <= 0. What is the area bounded by the curves?",
+  "options": [
+   "17/6 square units",
+   "8/3 square units",
+   "2 square units",
+   "1/3 square unit"
+  ],
+  "answer": 1,
+  "solution": "Intersections at x=-1,2. Area = integral_{-1}^{0}(x+1)^2 dx + integral_0^2(3x/2-x^2+1) dx = 1/3+7/3=8/3 square units.",
+  "question_hi": "वक्रों f(x) = x|x| - 1 और g(x) = 3x/2 (x > 0 के लिए), g(x) = 2x (x <= 0 के लिए) पर विचार कीजिए। वक्रों से घिरा क्षेत्रफल क्या है?",
+  "options_hi": [
+   "17/6 वर्ग इकाई",
+   "8/3 वर्ग इकाई",
+   "2 वर्ग इकाई",
+   "1/3 वर्ग इकाई"
+  ],
+  "solution_hi": "हल: प्रतिच्छेद x=-1,2 पर हैं। क्षेत्रफल = integral_{-1}^{0}(x+1)^2 dx + integral_0^2(3x/2-x^2+1) dx = 1/3+7/3=8/3 वर्ग इकाई।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q18; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Limits and Continuity",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the function f(x) = |x - 1| + x^2, where x is real. Which one of the following statements is correct?",
+  "options": [
+   "f(x) is continuous but not differentiable at x = 0",
+   "f(x) is continuous but not differentiable at x = 1",
+   "f(x) is differentiable at x = 1",
+   "f(x) is not differentiable at x = 0 and x = 1"
+  ],
+  "answer": 1,
+  "solution": "f(x)=x^2-x+1 for x<1 and x^2+x-1 for x>=1; both give 1 at x=1, so continuous, but left derivative -1 and right derivative 3 differ, so not differentiable at x=1.",
+  "question_hi": "फलन f(x) = |x - 1| + x^2 पर विचार कीजिए, जहाँ x वास्तविक है। निम्नलिखित में से कौन-सा कथन सही है?",
+  "options_hi": [
+   "f(x) x = 0 पर सतत है परंतु अवकलनीय नहीं है",
+   "f(x) x = 1 पर सतत है परंतु अवकलनीय नहीं है",
+   "f(x) x = 1 पर अवकलनीय है",
+   "f(x) x = 0 और x = 1 पर अवकलनीय नहीं है"
+  ],
+  "solution_hi": "हल: x<1 के लिए f(x)=x^2-x+1 और x>=1 के लिए x^2+x-1; x=1 पर दोनों 1 देते हैं, अतः सतत है, परंतु बायाँ अवकलज -1 और दायाँ अवकलज 3 भिन्न हैं, अतः x=1 पर अवकलनीय नहीं है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q19; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Differential Calculus",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the function f(x) = |x - 1| + x^2, where x is real. Which one of the following statements is correct?",
+  "options": [
+   "f(x) is increasing in (-infinity, 1/2) and decreasing in (1/2, infinity)",
+   "f(x) is decreasing in (-infinity, 1/2) and increasing in (1/2, infinity)",
+   "f(x) is increasing in (-infinity, 1) and decreasing in (1, infinity)",
+   "f(x) is decreasing in (-infinity, 1) and increasing in (1, infinity)"
+  ],
+  "answer": 1,
+  "solution": "For x<1, f'(x)=2x-1, negative before 1/2 and positive after; for x>1, f'(x)=2x+1>0. Hence decreasing till 1/2 and increasing after 1/2.",
+  "question_hi": "फलन f(x) = |x - 1| + x^2 पर विचार कीजिए, जहाँ x वास्तविक है। निम्नलिखित में से कौन-सा कथन सही है?",
+  "options_hi": [
+   "f(x) (-infinity, 1/2) में वर्धमान और (1/2, infinity) में ह्रासमान है",
+   "f(x) (-infinity, 1/2) में ह्रासमान और (1/2, infinity) में वर्धमान है",
+   "f(x) (-infinity, 1) में वर्धमान और (1, infinity) में ह्रासमान है",
+   "f(x) (-infinity, 1) में ह्रासमान और (1, infinity) में वर्धमान है"
+  ],
+  "solution_hi": "हल: x<1 के लिए f'(x)=2x-1, जो 1/2 से पहले ऋणात्मक और बाद में धनात्मक है; x>1 के लिए f'(x)=2x+1>0। अतः 1/2 तक ह्रासमान और 1/2 के बाद वर्धमान है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q20; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Differential Calculus",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the function f(x) = |x - 1| + x^2, where x is real. Which one of the following statements is correct?",
+  "options": [
+   "f(x) has local minima at more than one point in (-infinity, infinity)",
+   "f(x) has local maxima at more than one point in (-infinity, infinity)",
+   "f(x) has local minimum at one point only in (-infinity, infinity)",
+   "f(x) has neither maxima nor minima in (-infinity, infinity)"
+  ],
+  "answer": 2,
+  "solution": "f decreases up to x=1/2 and increases afterwards, so the only local (in fact global) minimum is at x=1/2.",
+  "question_hi": "फलन f(x) = |x - 1| + x^2 पर विचार कीजिए, जहाँ x वास्तविक है। निम्नलिखित में से कौन-सा कथन सही है?",
+  "options_hi": [
+   "f(x) के (-infinity, infinity) में एक से अधिक बिंदुओं पर स्थानीय निम्निष्ठ हैं",
+   "f(x) के (-infinity, infinity) में एक से अधिक बिंदुओं पर स्थानीय उच्चिष्ठ हैं",
+   "f(x) का (-infinity, infinity) में केवल एक बिंदु पर स्थानीय निम्निष्ठ है",
+   "f(x) का (-infinity, infinity) में न उच्चिष्ठ है न निम्निष्ठ"
+  ],
+  "solution_hi": "हल: f, x=1/2 तक घटता है और उसके बाद बढ़ता है, अतः एकमात्र स्थानीय (वास्तव में वैश्विक) निम्निष्ठ x=1/2 पर है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q21; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Integral Calculus",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the function f(x) = |x - 1| + x^2, where x is real. What is the area of the region bounded by x-axis, the curve y = f(x) and the two ordinates x = 1/2 and x = 1?",
+  "options": [
+   "5/12 square unit",
+   "5/6 square unit",
+   "7/6 square units",
+   "2 square units"
+  ],
+  "answer": 0,
+  "solution": "On [1/2,1], f(x)=x^2-x+1. Integral = [x^3/3-x^2/2+x]_{1/2}^{1}=5/6-5/12=5/12 square unit.",
+  "question_hi": "फलन f(x) = |x - 1| + x^2 पर विचार कीजिए, जहाँ x वास्तविक है। x-अक्ष, वक्र y = f(x) और दो कोटियों x = 1/2 तथा x = 1 से घिरे क्षेत्र का क्षेत्रफल क्या है?",
+  "options_hi": [
+   "5/12 वर्ग इकाई",
+   "5/6 वर्ग इकाई",
+   "7/6 वर्ग इकाई",
+   "2 वर्ग इकाई"
+  ],
+  "solution_hi": "हल: [1/2,1] पर f(x)=x^2-x+1। समाकल = [x^3/3-x^2/2+x]_{1/2}^{1}=5/6-5/12=5/12 वर्ग इकाई।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q22; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Integral Calculus",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the function f(x) = |x - 1| + x^2, where x is real. What is the area of the region bounded by x-axis, the curve y = f(x) and the two ordinates x = 1 and x = 3/2?",
+  "options": [
+   "5/12 square unit",
+   "7/12 square unit",
+   "2/3 square unit",
+   "11/12 square unit"
+  ],
+  "answer": 3,
+  "solution": "On [1,3/2], f(x)=x^2+x-1. Integral = [x^3/3+x^2/2-x]_{1}^{3/2}=3/4+1/6=11/12 square unit.",
+  "question_hi": "फलन f(x) = |x - 1| + x^2 पर विचार कीजिए, जहाँ x वास्तविक है। x-अक्ष, वक्र y = f(x) और दो कोटियों x = 1 तथा x = 3/2 से घिरे क्षेत्र का क्षेत्रफल क्या है?",
+  "options_hi": [
+   "5/12 वर्ग इकाई",
+   "7/12 वर्ग इकाई",
+   "2/3 वर्ग इकाई",
+   "11/12 वर्ग इकाई"
+  ],
+  "solution_hi": "हल: [1,3/2] पर f(x)=x^2+x-1। समाकल = [x^3/3+x^2/2-x]_{1}^{3/2}=3/4+1/6=11/12 वर्ग इकाई।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q26; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Differential Calculus",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the equation x + |y| = 2y. What is the derivative of y as a function of x with respect to x for x < 0?",
+  "options": [
+   "2",
+   "1",
+   "1/2",
+   "1/3"
+  ],
+  "answer": 3,
+  "solution": "If y>=0 then x=y>=0, contrary to x<0; so y<0 and x-y=2y, i.e. y=x/3. Hence dy/dx=1/3.",
+  "question_hi": "समीकरण x + |y| = 2y पर विचार कीजिए। x < 0 के लिए x के सापेक्ष, x के फलन के रूप में y का अवकलज क्या है?",
+  "options_hi": [
+   "2",
+   "1",
+   "1/2",
+   "1/3"
+  ],
+  "solution_hi": "हल: यदि y>=0 तो x=y>=0, जो x<0 के विरुद्ध है; अतः y<0 और x-y=2y, अर्थात y=x/3। अतः dy/dx=1/3।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q29; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Differential Calculus",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the function f(x) = (x - 1)^2 (x + 1) (x - 2)^3. What is the number of points of local minima of the function f(x)?",
+  "options": [
+   "None",
+   "One",
+   "Two",
+   "Three"
+  ],
+  "answer": 2,
+  "solution": "f'(x)=(x-1)(x-2)^2(6x^2-5x-5). Sign changes - to + at x=(5-sqrt145)/12 and x=(5+sqrt145)/12, giving two local minima; x=2 gives no sign change.",
+  "question_hi": "फलन f(x) = (x - 1)^2 (x + 1) (x - 2)^3 पर विचार कीजिए। फलन f(x) के स्थानीय निम्निष्ठ बिंदुओं की संख्या क्या है?",
+  "options_hi": [
+   "कोई नहीं",
+   "एक",
+   "दो",
+   "तीन"
+  ],
+  "solution_hi": "हल: f'(x)=(x-1)(x-2)^2(6x^2-5x-5)। x=(5-sqrt145)/12 और x=(5+sqrt145)/12 पर चिह्न - से + होता है, अतः दो स्थानीय निम्निष्ठ हैं; x=2 पर चिह्न नहीं बदलता।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q30; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Differential Calculus",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the function f(x) = (x - 1)^2 (x + 1) (x - 2)^3. What is the number of points of local maxima of the function f(x)?",
+  "options": [
+   "None",
+   "One",
+   "Two",
+   "Three"
+  ],
+  "answer": 1,
+  "solution": "f'(x)=(x-1)(x-2)^2(6x^2-5x-5) changes sign + to - only at x=1, so there is one local maximum.",
+  "question_hi": "फलन f(x) = (x - 1)^2 (x + 1) (x - 2)^3 पर विचार कीजिए। फलन f(x) के स्थानीय उच्चिष्ठ बिंदुओं की संख्या क्या है?",
+  "options_hi": [
+   "कोई नहीं",
+   "एक",
+   "दो",
+   "तीन"
+  ],
+  "solution_hi": "हल: f'(x)=(x-1)(x-2)^2(6x^2-5x-5) का चिह्न केवल x=1 पर + से - होता है, अतः एक स्थानीय उच्चिष्ठ है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q34; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Differential Calculus",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the function f(x) = determinant with rows (x^3, sin x, cos x), (6, -1, 0), (p, p^2, p^3), where p is a constant. What is the value of f'(0)?",
+  "options": [
+   "p^3",
+   "3p^3",
+   "6p^3",
+   "-6p^3"
+  ],
+  "answer": 3,
+  "solution": "Differentiating the first row, f'(0) is the determinant with rows (0,1,0),(6,-1,0),(p,p^2,p^3), which equals -6p^3.",
+  "question_hi": "फलन f(x) पर विचार कीजिए, जो पंक्तियों (x^3, sin x, cos x), (6, -1, 0), (p, p^2, p^3) वाला सारणिक है, जहाँ p अचर है। f'(0) का मान क्या है?",
+  "options_hi": [
+   "p^3",
+   "3p^3",
+   "6p^3",
+   "-6p^3"
+  ],
+  "solution_hi": "हल: पहली पंक्ति का अवकलन करने पर f'(0) पंक्तियों (0,1,0),(6,-1,0),(p,p^2,p^3) वाला सारणिक है, जिसका मान -6p^3 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q35; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Differential Calculus",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the function f(x) = determinant with rows (x^3, sin x, cos x), (6, -1, 0), (p, p^2, p^3), where p is a constant. What is the value of p for which f''(0) = 0?",
+  "options": [
+   "-1/6 or 0",
+   "-1 or 0",
+   "-1/6 or 1",
+   "-1 or 1"
+  ],
+  "answer": 0,
+  "solution": "f''(0) is the determinant with rows (0,0,-1),(6,-1,0),(p,p^2,p^3), equal to -p(6p+1). This is zero for p=0 or p=-1/6.",
+  "question_hi": "फलन f(x) पर विचार कीजिए, जो पंक्तियों (x^3, sin x, cos x), (6, -1, 0), (p, p^2, p^3) वाला सारणिक है, जहाँ p अचर है। p का वह मान क्या है जिसके लिए f''(0) = 0 है?",
+  "options_hi": [
+   "-1/6 या 0",
+   "-1 या 0",
+   "-1/6 या 1",
+   "-1 या 1"
+  ],
+  "solution_hi": "हल: f''(0) पंक्तियों (0,0,-1),(6,-1,0),(p,p^2,p^3) वाला सारणिक है, जो -p(6p+1) के बराबर है। यह p=0 या p=-1/6 पर शून्य है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q36; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider a triangle ABC in which cos A + cos B + cos C = sqrt(3) sin(pi/3). What is the value of sin(A/2) sin(B/2) sin(C/2)?",
+  "options": [
+   "1/2",
+   "1/4",
+   "1/8",
+   "1/16"
+  ],
+  "answer": 2,
+  "solution": "RHS = sqrt3 x sqrt3/2 = 3/2. Using cos A+cos B+cos C = 1+4 sin(A/2)sin(B/2)sin(C/2), we get 4 times the product = 1/2, so the product is 1/8.",
+  "question_hi": "त्रिभुज ABC पर विचार कीजिए जिसमें cos A + cos B + cos C = sqrt(3) sin(pi/3) है। sin(A/2) sin(B/2) sin(C/2) का मान क्या है?",
+  "options_hi": [
+   "1/2",
+   "1/4",
+   "1/8",
+   "1/16"
+  ],
+  "solution_hi": "हल: दायाँ पक्ष = sqrt3 x sqrt3/2 = 3/2। cos A+cos B+cos C = 1+4 sin(A/2)sin(B/2)sin(C/2) से गुणनफल का 4 गुना 1/2 है, अतः गुणनफल 1/8 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q37; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider a triangle ABC in which cos A + cos B + cos C = sqrt(3) sin(pi/3). What is the value of cos((A+B)/2) cos((B+C)/2) cos((C+A)/2)?",
+  "options": [
+   "1/4",
+   "1/2",
+   "1/16",
+   "None of the above"
+  ],
+  "answer": 3,
+  "solution": "cos((A+B)/2)=sin(C/2), etc., so the product equals sin(A/2)sin(B/2)sin(C/2)=1/8, which is not among the first three options.",
+  "question_hi": "त्रिभुज ABC पर विचार कीजिए जिसमें cos A + cos B + cos C = sqrt(3) sin(pi/3) है। cos((A+B)/2) cos((B+C)/2) cos((C+A)/2) का मान क्या है?",
+  "options_hi": [
+   "1/4",
+   "1/2",
+   "1/16",
+   "उपर्युक्त में से कोई नहीं"
+  ],
+  "solution_hi": "हल: cos((A+B)/2)=sin(C/2) आदि, अतः गुणनफल sin(A/2)sin(B/2)sin(C/2)=1/8 है, जो पहले तीन विकल्पों में नहीं है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q38; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Given that tan alpha and tan beta are the roots of the equation x^2 + bx + c = 0 with b != 0. What is tan(alpha + beta) equal to?",
+  "options": [
+   "b(c - 1)",
+   "c(b - 1)",
+   "c(b - 1)^(-1)",
+   "b(c - 1)^(-1)"
+  ],
+  "answer": 3,
+  "solution": "tan alpha+tan beta=-b and tan alpha tan beta=c, so tan(alpha+beta)=(-b)/(1-c)=b(c-1)^(-1).",
+  "question_hi": "दिया है कि tan alpha और tan beta समीकरण x^2 + bx + c = 0 के मूल हैं, जहाँ b != 0 है। tan(alpha + beta) किसके बराबर है?",
+  "options_hi": [
+   "b(c - 1)",
+   "c(b - 1)",
+   "c(b - 1)^(-1)",
+   "b(c - 1)^(-1)"
+  ],
+  "solution_hi": "हल: tan alpha+tan beta=-b और tan alpha tan beta=c, अतः tan(alpha+beta)=(-b)/(1-c)=b(c-1)^(-1)।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q39; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Given that tan alpha and tan beta are the roots of the equation x^2 + bx + c = 0 with b != 0. What is sin(alpha + beta) sec alpha sec beta equal to?",
+  "options": [
+   "b",
+   "-b",
+   "c",
+   "-c"
+  ],
+  "answer": 1,
+  "solution": "sin(alpha+beta) sec alpha sec beta = tan alpha+tan beta = -b.",
+  "question_hi": "दिया है कि tan alpha और tan beta समीकरण x^2 + bx + c = 0 के मूल हैं, जहाँ b != 0 है। sin(alpha + beta) sec alpha sec beta किसके बराबर है?",
+  "options_hi": [
+   "b",
+   "-b",
+   "c",
+   "-c"
+  ],
+  "solution_hi": "हल: sin(alpha+beta) sec alpha sec beta = tan alpha+tan beta = -b।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q46; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Limits and Continuity",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the function f(x) = (a^([x] + x) - 1)/([x] + x), where [.] denotes the greatest integer function. What is limit of f(x) as x tends to 0+ equal to?",
+  "options": [
+   "1",
+   "ln a",
+   "1 - a^(-1)",
+   "Limit does not exist"
+  ],
+  "answer": 1,
+  "solution": "For x->0+, [x]=0, so the limit is limit of (a^x-1)/x as x->0, which is ln a.",
+  "question_hi": "फलन f(x) = (a^([x] + x) - 1)/([x] + x) पर विचार कीजिए, जहाँ [.] महत्तम पूर्णांक फलन है। x के 0+ की ओर जाने पर f(x) की सीमा किसके बराबर है?",
+  "options_hi": [
+   "1",
+   "ln a",
+   "1 - a^(-1)",
+   "सीमा का अस्तित्व नहीं है"
+  ],
+  "solution_hi": "हल: x->0+ के लिए [x]=0, अतः सीमा x->0 पर (a^x-1)/x की सीमा है, जो ln a है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q47; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Limits and Continuity",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the function f(x) = (a^([x] + x) - 1)/([x] + x), where [.] denotes the greatest integer function. What is limit of f(x) as x tends to 0- equal to?",
+  "options": [
+   "0",
+   "ln a",
+   "1 - a^(-1)",
+   "Limit does not exist"
+  ],
+  "answer": 2,
+  "solution": "For x->0-, [x]=-1, so f(x)=(a^(x-1)-1)/(x-1) -> (a^(-1)-1)/(-1)=1-a^(-1).",
+  "question_hi": "फलन f(x) = (a^([x] + x) - 1)/([x] + x) पर विचार कीजिए, जहाँ [.] महत्तम पूर्णांक फलन है। x के 0- की ओर जाने पर f(x) की सीमा किसके बराबर है?",
+  "options_hi": [
+   "0",
+   "ln a",
+   "1 - a^(-1)",
+   "सीमा का अस्तित्व नहीं है"
+  ],
+  "solution_hi": "हल: x->0- के लिए [x]=-1, अतः f(x)=(a^(x-1)-1)/(x-1) -> (a^(-1)-1)/(-1)=1-a^(-1)।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q48; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Complex Numbers",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let z1, z2 and z3 be non-zero complex numbers satisfying z^2 = i times conjugate of z, where i = sqrt(-1). What is z1 + z2 + z3 equal to?",
+  "options": [
+   "i",
+   "-i",
+   "0",
+   "1"
+  ],
+  "answer": 2,
+  "solution": "Taking modulus gives |z|=1, so conjugate of z = 1/z and z^3=i. Thus z1,z2,z3 are roots of z^3-i=0, whose coefficient of z^2 is 0, so their sum is 0.",
+  "question_hi": "मान लीजिए z1, z2 और z3 अशून्य सम्मिश्र संख्याएँ हैं जो z^2 = i गुणा z का संयुग्मी को संतुष्ट करती हैं, जहाँ i = sqrt(-1) है। z1 + z2 + z3 किसके बराबर है?",
+  "options_hi": [
+   "i",
+   "-i",
+   "0",
+   "1"
+  ],
+  "solution_hi": "हल: मापांक लेने पर |z|=1, अतः z का संयुग्मी = 1/z और z^3=i। अतः z1,z2,z3 समीकरण z^3-i=0 के मूल हैं, जिसमें z^2 का गुणांक 0 है, अतः उनका योग 0 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q52; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Limits and Continuity",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A function f(x) is defined as follows: f(x) = x + pi for x in [-pi, 0), f(x) = pi cos x for x in [0, pi/2], f(x) = (x - pi/2)^2 for x in (pi/2, pi]. Consider the following statements: 1. The function f(x) is continuous at x = 0. 2. The function f(x) is continuous at x = pi/2. Which of the above statements is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "solution": "At 0, left limit pi, right limit and value pi. At pi/2, left limit 0, right limit 0 and value 0. Both statements are correct.",
+  "question_hi": "फलन f(x) इस प्रकार परिभाषित है: x in [-pi, 0) के लिए f(x) = x + pi, x in [0, pi/2] के लिए f(x) = pi cos x, x in (pi/2, pi] के लिए f(x) = (x - pi/2)^2। निम्नलिखित कथनों पर विचार कीजिए: 1. फलन f(x) x = 0 पर सतत है। 2. फलन f(x) x = pi/2 पर सतत है। उपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1 और न 2"
+  ],
+  "solution_hi": "हल: 0 पर बायीं सीमा pi, दायीं सीमा और मान pi है। pi/2 पर बायीं सीमा 0, दायीं सीमा 0 और मान 0 है। दोनों कथन सही हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q53; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Limits and Continuity",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A function f(x) is defined as follows: f(x) = x + pi for x in [-pi, 0), f(x) = pi cos x for x in [0, pi/2], f(x) = (x - pi/2)^2 for x in (pi/2, pi]. Consider the following statements: 1. The function f(x) is differentiable at x = 0. 2. The function f(x) is differentiable at x = pi/2. Which of the above statements is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 3,
+  "solution": "At 0, left derivative 1 and right derivative 0. At pi/2, left derivative -pi and right derivative 0. Neither statement is correct.",
+  "question_hi": "फलन f(x) इस प्रकार परिभाषित है: x in [-pi, 0) के लिए f(x) = x + pi, x in [0, pi/2] के लिए f(x) = pi cos x, x in (pi/2, pi] के लिए f(x) = (x - pi/2)^2। निम्नलिखित कथनों पर विचार कीजिए: 1. फलन f(x) x = 0 पर अवकलनीय है। 2. फलन f(x) x = pi/2 पर अवकलनीय है। उपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1 और न 2"
+  ],
+  "solution_hi": "हल: 0 पर बायाँ अवकलज 1 और दायाँ अवकलज 0 है। pi/2 पर बायाँ अवकलज -pi और दायाँ अवकलज 0 है। कोई भी कथन सही नहीं है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q54; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Quadratic Equations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Let alpha and beta (alpha < beta) be the roots of the equation x^2 + bx + c = 0, where b > 0 and c < 0. Consider the following: 1. beta < -alpha 2. beta < |alpha| Which of the above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "solution": "alpha+beta=-b<0 gives beta<-alpha. Also alpha beta=c<0 with alpha<beta gives alpha<0<beta, so |alpha|=-alpha and statement 2 is the same inequality. Both are correct.",
+  "question_hi": "मान लीजिए alpha और beta (alpha < beta) समीकरण x^2 + bx + c = 0 के मूल हैं, जहाँ b > 0 और c < 0 है। निम्नलिखित पर विचार कीजिए: 1. beta < -alpha 2. beta < |alpha| उपर्युक्त में से कौन-सा/से सही है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1 और न 2"
+  ],
+  "solution_hi": "हल: alpha+beta=-b<0 से beta<-alpha मिलता है। साथ ही alpha beta=c<0 और alpha<beta से alpha<0<beta, अतः |alpha|=-alpha और कथन 2 वही असमिका है। दोनों सही हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q55; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Quadratic Equations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Let alpha and beta (alpha < beta) be the roots of the equation x^2 + bx + c = 0, where b > 0 and c < 0. Consider the following: 1. alpha + beta + alpha beta > 0 2. alpha^2 beta + beta^2 alpha > 0 Which of the above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "solution": "alpha+beta=-b and alpha beta=c, so statement 1 gives c-b<0, false. Statement 2 is alpha beta(alpha+beta)=c(-b)=-bc>0, true.",
+  "question_hi": "मान लीजिए alpha और beta (alpha < beta) समीकरण x^2 + bx + c = 0 के मूल हैं, जहाँ b > 0 और c < 0 है। निम्नलिखित पर विचार कीजिए: 1. alpha + beta + alpha beta > 0 2. alpha^2 beta + beta^2 alpha > 0 उपर्युक्त में से कौन-सा/से सही है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1 और न 2"
+  ],
+  "solution_hi": "हल: alpha+beta=-b और alpha beta=c, अतः कथन 1 से c-b<0 मिलता है, जो असत्य है। कथन 2 alpha beta(alpha+beta)=c(-b)=-bc>0 है, जो सत्य है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q56; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Quadratic Equations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If x^2 - px + 4 > 0 for all real values of x, then which one of the following is correct?",
+  "options": [
+   "|p| < 4",
+   "|p| <= 4",
+   "|p| > 4",
+   "|p| >= 4"
+  ],
+  "answer": 0,
+  "solution": "The quadratic is always positive exactly when its discriminant p^2-16 is negative, i.e. |p|<4.",
+  "question_hi": "यदि x के सभी वास्तविक मानों के लिए x^2 - px + 4 > 0 है, तो निम्नलिखित में से कौन-सा सही है?",
+  "options_hi": [
+   "|p| < 4",
+   "|p| <= 4",
+   "|p| > 4",
+   "|p| >= 4"
+  ],
+  "solution_hi": "हल: द्विघात हमेशा धनात्मक तभी है जब उसका विविक्तकर p^2-16 ऋणात्मक हो, अर्थात |p|<4।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q57; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Quadratic Equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If one root of the equation (l - m)x^2 + lx + 1 = 0 is double the other and l is real, then what is the greatest value of m?",
+  "options": [
+   "-9/8",
+   "9/8",
+   "-8/9",
+   "8/9"
+  ],
+  "answer": 1,
+  "solution": "With roots alpha and 2alpha, 3alpha=-l/(l-m) and 2alpha^2=1/(l-m), giving 2l^2-9l+9m=0. Real l needs 81-72m>=0, so m<=9/8; greatest value is 9/8.",
+  "question_hi": "यदि समीकरण (l - m)x^2 + lx + 1 = 0 का एक मूल दूसरे का दोगुना है और l वास्तविक है, तो m का सबसे बड़ा मान क्या है?",
+  "options_hi": [
+   "-9/8",
+   "9/8",
+   "-8/9",
+   "8/9"
+  ],
+  "solution_hi": "हल: मूल alpha और 2alpha लेने पर 3alpha=-l/(l-m) और 2alpha^2=1/(l-m), जिससे 2l^2-9l+9m=0 मिलता है। वास्तविक l के लिए 81-72m>=0 चाहिए, अतः m<=9/8; सबसे बड़ा मान 9/8 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q61; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Differential Calculus",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let f: R -> R be a function such that f(x) = x^3 + x^2 f'(1) + x f''(2) + f'''(3) for x in R. What is f(1) equal to?",
+  "options": [
+   "-2",
+   "-1",
+   "0",
+   "4"
+  ],
+  "answer": 3,
+  "solution": "Differentiating gives f'(1)=-5, f''(2)=2 and f'''(3)=6, so f(x)=x^3-5x^2+2x+6 and f(1)=4.",
+  "question_hi": "मान लीजिए f: R -> R एक फलन है जिससे x in R के लिए f(x) = x^3 + x^2 f'(1) + x f''(2) + f'''(3) है। f(1) किसके बराबर है?",
+  "options_hi": [
+   "-2",
+   "-1",
+   "0",
+   "4"
+  ],
+  "solution_hi": "हल: अवकलन करने पर f'(1)=-5, f''(2)=2 और f'''(3)=6 मिलते हैं, अतः f(x)=x^3-5x^2+2x+6 और f(1)=4।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q62; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Differential Calculus",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let f: R -> R be a function such that f(x) = x^3 + x^2 f'(1) + x f''(2) + f'''(3) for x in R. What is f'(1) equal to?",
+  "options": [
+   "-6",
+   "-5",
+   "1",
+   "0"
+  ],
+  "answer": 1,
+  "solution": "f'(x)=3x^2+2x f'(1)+f''(2) and f''(2)=12+2f'(1). At x=1, f'(1)=15+4f'(1), so f'(1)=-5.",
+  "question_hi": "मान लीजिए f: R -> R एक फलन है जिससे x in R के लिए f(x) = x^3 + x^2 f'(1) + x f''(2) + f'''(3) है। f'(1) किसके बराबर है?",
+  "options_hi": [
+   "-6",
+   "-5",
+   "1",
+   "0"
+  ],
+  "solution_hi": "हल: f'(x)=3x^2+2x f'(1)+f''(2) और f''(2)=12+2f'(1)। x=1 पर f'(1)=15+4f'(1), अतः f'(1)=-5।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q63; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Differential Calculus",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Let f: R -> R be a function such that f(x) = x^3 + x^2 f'(1) + x f''(2) + f'''(3) for x in R. What is f'''(10) equal to?",
+  "options": [
+   "1",
+   "5",
+   "6",
+   "8"
+  ],
+  "answer": 2,
+  "solution": "f is a cubic with leading coefficient 1, so f'''(x)=6 for all x; hence f'''(10)=6.",
+  "question_hi": "मान लीजिए f: R -> R एक फलन है जिससे x in R के लिए f(x) = x^3 + x^2 f'(1) + x f''(2) + f'''(3) है। f'''(10) किसके बराबर है?",
+  "options_hi": [
+   "1",
+   "5",
+   "6",
+   "8"
+  ],
+  "solution_hi": "हल: f अग्रणी गुणांक 1 वाला त्रिघात है, अतः सभी x के लिए f'''(x)=6; इसलिए f'''(10)=6।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q64; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Differential Calculus",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let f: R -> R be a function such that f(x) = x^3 + x^2 f'(1) + x f''(2) + f'''(3) for x in R. Consider the following: 1. f(2) = f(1) - f(0) 2. f''(2) - 2f'(1) = 12 Which of the above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "solution": "f(x)=x^3-5x^2+2x+6, so f(2)=-2 and f(1)-f(0)=4-6=-2. Also f''(2)=2 and f'(1)=-5, so f''(2)-2f'(1)=12. Both are correct.",
+  "question_hi": "मान लीजिए f: R -> R एक फलन है जिससे x in R के लिए f(x) = x^3 + x^2 f'(1) + x f''(2) + f'''(3) है। निम्नलिखित पर विचार कीजिए: 1. f(2) = f(1) - f(0) 2. f''(2) - 2f'(1) = 12 उपर्युक्त में से कौन-सा/से सही है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1 और न 2"
+  ],
+  "solution_hi": "हल: f(x)=x^3-5x^2+2x+6, अतः f(2)=-2 और f(1)-f(0)=4-6=-2। साथ ही f''(2)=2 और f'(1)=-5, अतः f''(2)-2f'(1)=12। दोनों सही हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q68; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Differential Calculus",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the function f(x) = |x^2 - 5x + 6|. What is f'(4) equal to?",
+  "options": [
+   "-4",
+   "-3",
+   "3",
+   "2"
+  ],
+  "answer": 2,
+  "solution": "Near x=4, x^2-5x+6>0, so f(x)=x^2-5x+6 and f'(x)=2x-5; f'(4)=3.",
+  "question_hi": "फलन f(x) = |x^2 - 5x + 6| पर विचार कीजिए। f'(4) किसके बराबर है?",
+  "options_hi": [
+   "-4",
+   "-3",
+   "3",
+   "2"
+  ],
+  "solution_hi": "हल: x=4 के पास x^2-5x+6>0, अतः f(x)=x^2-5x+6 और f'(x)=2x-5; f'(4)=3।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q69; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Differential Calculus",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the function f(x) = |x^2 - 5x + 6|. What is f''(2.5) equal to?",
+  "options": [
+   "-3",
+   "-2",
+   "0",
+   "2"
+  ],
+  "answer": 1,
+  "solution": "Near x=2.5, x^2-5x+6<0, so f(x)=-(x^2-5x+6) and f''(x)=-2; hence f''(2.5)=-2.",
+  "question_hi": "फलन f(x) = |x^2 - 5x + 6| पर विचार कीजिए। f''(2.5) किसके बराबर है?",
+  "options_hi": [
+   "-3",
+   "-2",
+   "0",
+   "2"
+  ],
+  "solution_hi": "हल: x=2.5 के पास x^2-5x+6<0, अतः f(x)=-(x^2-5x+6) और f''(x)=-2; इसलिए f''(2.5)=-2।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q70; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Functions",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Let f(x) be the greatest integer function and g(x) be the modulus function. What is (g o f)(-5/3) - (f o g)(-5/3) equal to?",
+  "options": [
+   "-1",
+   "0",
+   "1",
+   "2"
+  ],
+  "answer": 2,
+  "solution": "f(-5/3)=-2, so (g o f)(-5/3)=2. g(-5/3)=5/3, so (f o g)(-5/3)=1. Difference = 1.",
+  "question_hi": "मान लीजिए f(x) महत्तम पूर्णांक फलन है और g(x) मापांक फलन है। (g o f)(-5/3) - (f o g)(-5/3) किसके बराबर है?",
+  "options_hi": [
+   "-1",
+   "0",
+   "1",
+   "2"
+  ],
+  "solution_hi": "हल: f(-5/3)=-2, अतः (g o f)(-5/3)=2। g(-5/3)=5/3, अतः (f o g)(-5/3)=1। अंतर = 1।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q71; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Functions",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Let f(x) be the greatest integer function and g(x) be the modulus function. What is (f o f)(-9/5) + (g o g)(-2) equal to?",
+  "options": [
+   "-1",
+   "0",
+   "1",
+   "2"
+  ],
+  "answer": 1,
+  "solution": "(f o f)(-9/5)=f(-2)=-2 and (g o g)(-2)=g(2)=2, so the sum is 0.",
+  "question_hi": "मान लीजिए f(x) महत्तम पूर्णांक फलन है और g(x) मापांक फलन है। (f o f)(-9/5) + (g o g)(-2) किसके बराबर है?",
+  "options_hi": [
+   "-1",
+   "0",
+   "1",
+   "2"
+  ],
+  "solution_hi": "हल: (f o f)(-9/5)=f(-2)=-2 और (g o g)(-2)=g(2)=2, अतः योग 0 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q74; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Inverse Trigonometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements: 1. There exists theta in (-pi/2, pi/2) for which tan^(-1)(tan theta) != theta. 2. sin^(-1)(1/3) - sin^(-1)(1/5) = sin^(-1)(2 sqrt(2) (sqrt(3) - 1)/15) Which of the above statements is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "solution": "tan^(-1)(tan theta)=theta on (-pi/2,pi/2), so statement 1 is false. The sine subtraction formula gives sin of the difference in statement 2 as (sqrt24-sqrt8)/15=2 sqrt2 (sqrt3-1)/15, so statement 2 is true.",
+  "question_hi": "निम्नलिखित कथनों पर विचार कीजिए: 1. (-pi/2, pi/2) में ऐसा theta है जिसके लिए tan^(-1)(tan theta) != theta है। 2. sin^(-1)(1/3) - sin^(-1)(1/5) = sin^(-1)(2 sqrt(2) (sqrt(3) - 1)/15) उपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1 और न 2"
+  ],
+  "solution_hi": "हल: (-pi/2,pi/2) पर tan^(-1)(tan theta)=theta, अतः कथन 1 असत्य है। ज्या घटाव सूत्र से कथन 2 के अंतर की ज्या (sqrt24-sqrt8)/15=2 sqrt2 (sqrt3-1)/15 है, अतः कथन 2 सत्य है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q75; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Inverse Trigonometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements: 1. tan^(-1) x + tan^(-1)(1/x) = pi 2. There exist x, y in [-1, 1], where x != y such that sin^(-1) x + cos^(-1) y = pi/2. Which of the above statements is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 3,
+  "solution": "The sum in statement 1 is pi/2 for x>0 and -pi/2 for x<0, never pi. Statement 2 gives sin^(-1)x=sin^(-1)y, hence x=y. Neither is correct.",
+  "question_hi": "निम्नलिखित कथनों पर विचार कीजिए: 1. tan^(-1) x + tan^(-1)(1/x) = pi 2. [-1, 1] में ऐसे x, y हैं, जहाँ x != y है, जिससे sin^(-1) x + cos^(-1) y = pi/2 है। उपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1 और न 2"
+  ],
+  "solution_hi": "हल: कथन 1 का योग x>0 के लिए pi/2 और x<0 के लिए -pi/2 है, कभी pi नहीं। कथन 2 से sin^(-1)x=sin^(-1)y मिलता है, अतः x=y। कोई भी सही नहीं है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q76; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What are the order and degree respectively of the differential equation whose solution is y = cx + c^2 - 3c^(3/2) + 2, where c is a parameter?",
+  "options": [
+   "1, 2",
+   "2, 2",
+   "1, 3",
+   "1, 4"
+  ],
+  "answer": 3,
+  "solution": "c=dy/dx, so y=x dy/dx+(dy/dx)^2-3(dy/dx)^(3/2)+2. Squaring to remove the fractional power gives degree 4; order is 1.",
+  "question_hi": "उस अवकल समीकरण के क्रम और घात क्रमशः क्या हैं जिसका हल y = cx + c^2 - 3c^(3/2) + 2 है, जहाँ c एक प्राचल है?",
+  "options_hi": [
+   "1, 2",
+   "2, 2",
+   "1, 3",
+   "1, 4"
+  ],
+  "solution_hi": "हल: c=dy/dx, अतः y=x dy/dx+(dy/dx)^2-3(dy/dx)^(3/2)+2। भिन्नात्मक घात हटाने के लिए वर्ग करने पर घात 4 मिलती है; क्रम 1 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q77; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Integral Calculus",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is integral from -2 to 2 of x dx - integral from -2 to 2 of [x] dx equal to, where [.] is the greatest integer function?",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "4"
+  ],
+  "answer": 2,
+  "solution": "The first integral is 0. The second is -2-1+0+1=-2 over the four unit intervals. Difference = 0-(-2)=2.",
+  "question_hi": "integral -2 से 2 तक x dx - integral -2 से 2 तक [x] dx किसके बराबर है, जहाँ [.] महत्तम पूर्णांक फलन है?",
+  "options_hi": [
+   "0",
+   "1",
+   "2",
+   "4"
+  ],
+  "solution_hi": "हल: पहला समाकल 0 है। दूसरा चार इकाई अंतरालों पर -2-1+0+1=-2 है। अंतर = 0-(-2)=2।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q78; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Vectors",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the area of the parallelogram having diagonals 3i + j - 2k and i - 3j + 4k?",
+  "options": [
+   "5 sqrt(5) square units",
+   "4 sqrt(5) square units",
+   "5 sqrt(3) square units",
+   "15 sqrt(2) square units"
+  ],
+  "answer": 2,
+  "solution": "Area = (1/2)|d1 x d2|. d1 x d2 = -2i-14j-10k, magnitude sqrt300=10 sqrt3, so area = 5 sqrt3 square units.",
+  "question_hi": "विकर्णों 3i + j - 2k और i - 3j + 4k वाले समांतर चतुर्भुज का क्षेत्रफल क्या है?",
+  "options_hi": [
+   "5 sqrt(5) वर्ग इकाई",
+   "4 sqrt(5) वर्ग इकाई",
+   "5 sqrt(3) वर्ग इकाई",
+   "15 sqrt(2) वर्ग इकाई"
+  ],
+  "solution_hi": "हल: क्षेत्रफल = (1/2)|d1 x d2|। d1 x d2 = -2i-14j-10k, परिमाण sqrt300=10 sqrt3, अतः क्षेत्रफल = 5 sqrt3 वर्ग इकाई।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q79; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Integral Calculus",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If integral from -2 to 5 of f(x) dx = 4 and integral from 0 to 5 of {1 + f(x)} dx = 7, then what is integral from -2 to 0 of f(x) dx equal to?",
+  "options": [
+   "-3",
+   "2",
+   "3",
+   "5"
+  ],
+  "answer": 1,
+  "solution": "Integral 0 to5 of f(x) dx = 7-5=2. Hence integral -2 to0 = 4-2=2.",
+  "question_hi": "यदि integral -2 से 5 तक f(x) dx = 4 है और integral 0 से 5 तक {1 + f(x)} dx = 7 है, तो integral -2 से 0 तक f(x) dx किसके बराबर है?",
+  "options_hi": [
+   "-3",
+   "2",
+   "3",
+   "5"
+  ],
+  "solution_hi": "हल: 0 से 5 तक f(x) dx का समाकल = 7-5=2। अतः -2 से 0 तक समाकल = 4-2=2।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q80; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Limits and Continuity",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If limit of phi(x) as x tends to 0 is a^2, where a != 0, then what is limit of phi(x/a) as x tends to 0 equal to?",
+  "options": [
+   "a^2",
+   "a^(-2)",
+   "-a^2",
+   "-a"
+  ],
+  "answer": 0,
+  "solution": "Put t=x/a; as x->0, t->0, so the limit is limit of phi(t) as t->0, which is a^2.",
+  "question_hi": "यदि x के 0 की ओर जाने पर phi(x) की सीमा a^2 है, जहाँ a != 0 है, तो x के 0 की ओर जाने पर phi(x/a) की सीमा किसके बराबर है?",
+  "options_hi": [
+   "a^2",
+   "a^(-2)",
+   "-a^2",
+   "-a"
+  ],
+  "solution_hi": "हल: t=x/a रखिए; x->0 पर t->0, अतः सीमा t->0 पर phi(t) की सीमा है, जो a^2 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q81; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Limits and Continuity",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is limit of e^(-1/x^2) as x tends to 0 equal to?",
+  "options": [
+   "0",
+   "1",
+   "-1",
+   "Limit does not exist"
+  ],
+  "answer": 0,
+  "solution": "As x->0 from either side, -1/x^2 -> -infinity, so e^(-1/x^2) -> 0.",
+  "question_hi": "x के 0 की ओर जाने पर e^(-1/x^2) की सीमा किसके बराबर है?",
+  "options_hi": [
+   "0",
+   "1",
+   "-1",
+   "सीमा का अस्तित्व नहीं है"
+  ],
+  "solution_hi": "हल: दोनों ओर से x->0 पर -1/x^2 -> -infinity, अतः e^(-1/x^2) -> 0।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q86; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Integral Calculus",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is integral from 0 to 4pi of |cos x| dx equal to?",
+  "options": [
+   "0",
+   "2",
+   "4",
+   "8"
+  ],
+  "answer": 3,
+  "solution": "|cos x| has period pi and integral over [0,pi] is 2; over [0,4pi] it is 4x2=8.",
+  "question_hi": "integral 0 से 4pi तक |cos x| dx किसके बराबर है?",
+  "options_hi": [
+   "0",
+   "2",
+   "4",
+   "8"
+  ],
+  "solution_hi": "हल: |cos x| का आवर्त pi है और [0,pi] पर समाकल 2 है; [0,4pi] पर यह 4x2=8 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q89; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements: 1. If ABC is an equilateral triangle, then 3 tan(A + B) tan C = 1. 2. If ABC is a triangle in which A = 78 degrees, B = 66 degrees, then tan(A/2 + C) < tan A. 3. If ABC is any triangle, then tan((A + B)/2) sin(C/2) < cos(C/2). Which of the above statements is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "1 and 2",
+   "2 and 3"
+  ],
+  "answer": 1,
+  "solution": "Statement 1: 3 tan120 tan60 = -9, false. Statement 2: C=36 degrees, A/2+C=75 degrees <78 degrees, true. Statement 3: LHS = cot(C/2) sin(C/2)=cos(C/2), so strict inequality is false.",
+  "question_hi": "निम्नलिखित कथनों पर विचार कीजिए: 1. यदि ABC समबाहु त्रिभुज है, तो 3 tan(A + B) tan C = 1 है। 2. यदि ABC ऐसा त्रिभुज है जिसमें A = 78 डिग्री, B = 66 डिग्री है, तो tan(A/2 + C) < tan A है। 3. यदि ABC कोई त्रिभुज है, तो tan((A + B)/2) sin(C/2) < cos(C/2) है। उपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2",
+   "2 और 3"
+  ],
+  "solution_hi": "हल: कथन 1: 3 tan120 tan60 = -9, असत्य। कथन 2: C=36 डिग्री, A/2+C=75 डिग्री <78 डिग्री, सत्य। कथन 3: बायाँ पक्ष = cot(C/2) sin(C/2)=cos(C/2), अतः कठोर असमिका असत्य है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q90; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If A = (cos 12 degrees - cos 36 degrees)(sin 96 degrees + sin 24 degrees) and B = (sin 60 degrees - sin 12 degrees)(cos 48 degrees - cos 72 degrees), then what is A/B equal to?",
+  "options": [
+   "-1",
+   "0",
+   "1",
+   "2"
+  ],
+  "answer": 2,
+  "solution": "Using sum-to-product, A = 4 sin24 sin12 sin60 cos36 (degrees) and B has the same value, so A/B=1.",
+  "question_hi": "यदि A = (cos 12 डिग्री - cos 36 डिग्री)(sin 96 डिग्री + sin 24 डिग्री) और B = (sin 60 डिग्री - sin 12 डिग्री)(cos 48 डिग्री - cos 72 डिग्री) है, तो A/B किसके बराबर है?",
+  "options_hi": [
+   "-1",
+   "0",
+   "1",
+   "2"
+  ],
+  "solution_hi": "हल: योग-से-गुणनफल सूत्रों से A = 4 sin24 sin12 sin60 cos36 (डिग्री) और B का भी वही मान है, अतः A/B=1।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q93; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Two independent events A and B have P(A) = 1/3 and P(B) = 3/4. What is the probability that exactly one of the two events A or B occurs?",
+  "options": [
+   "1/4",
+   "5/6",
+   "5/12",
+   "7/12"
+  ],
+  "answer": 3,
+  "solution": "P(exactly one)=P(A)+P(B)-2P(A)P(B)=1/3+3/4-1/2=7/12.",
+  "question_hi": "दो स्वतंत्र घटनाओं A और B के लिए P(A) = 1/3 और P(B) = 3/4 है। प्रायिकता क्या है कि A या B में से ठीक एक घटना घटे?",
+  "options_hi": [
+   "1/4",
+   "5/6",
+   "5/12",
+   "7/12"
+  ],
+  "solution_hi": "हल: P(ठीक एक)=P(A)+P(B)-2P(A)P(B)=1/3+3/4-1/2=7/12।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q94; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A coin is tossed three times. What is the probability of getting head and tail alternately?",
+  "options": [
+   "1/8",
+   "1/4",
+   "1/2",
+   "3/4"
+  ],
+  "answer": 1,
+  "solution": "Favourable outcomes are HTH and THT, 2 out of 8, so probability is 1/4.",
+  "question_hi": "एक सिक्का तीन बार उछाला जाता है। चित और पट एकांतर रूप से आने की प्रायिकता क्या है?",
+  "options_hi": [
+   "1/8",
+   "1/4",
+   "1/2",
+   "3/4"
+  ],
+  "solution_hi": "हल: अनुकूल परिणाम HTH और THT हैं, 8 में से 2, अतः प्रायिकता 1/4 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q95; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If the total number of observations is 20, sum x_i = 1000 and sum x_i^2 = 84000, then what is the variance of the distribution?",
+  "options": [
+   "1500",
+   "1600",
+   "1700",
+   "1800"
+  ],
+  "answer": 2,
+  "solution": "Variance = 84000/20 - (1000/20)^2 = 4200-2500=1700.",
+  "question_hi": "यदि प्रेक्षणों की कुल संख्या 20 है, sum x_i = 1000 और sum x_i^2 = 84000 है, तो बंटन का प्रसरण क्या है?",
+  "options_hi": [
+   "1500",
+   "1600",
+   "1700",
+   "1800"
+  ],
+  "solution_hi": "हल: प्रसरण = 84000/20 - (1000/20)^2 = 4200-2500=1700।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q99; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "For two mutually exclusive events A and B, P(A) = 0.2 and P(complement of A intersection B) = 0.3. What is P(A given A union B) equal to?",
+  "options": [
+   "1/2",
+   "2/5",
+   "2/7",
+   "2/3"
+  ],
+  "answer": 1,
+  "solution": "Mutual exclusivity gives P(B)=0.3 and P(A union B)=0.5. Hence P(A given A union B)=0.2/0.5=2/5.",
+  "question_hi": "दो परस्पर अपवर्जी घटनाओं A और B के लिए P(A) = 0.2 और P(A का पूरक सर्वनिष्ठ B) = 0.3 है। P(A, जबकि A संघ B दिया है) किसके बराबर है?",
+  "options_hi": [
+   "1/2",
+   "2/5",
+   "2/7",
+   "2/3"
+  ],
+  "solution_hi": "हल: परस्पर अपवर्जिता से P(B)=0.3 और P(A संघ B)=0.5 मिलता है। अतः P(A, जबकि A संघ B दिया है)=0.2/0.5=2/5।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q100; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the probability of 5 Sundays in the month of December?",
+  "options": [
+   "1/7",
+   "2/7",
+   "3/7",
+   "None of the above"
+  ],
+  "answer": 2,
+  "solution": "December has 31 days = 4 weeks + 3 days. Of the 7 possible triples of extra days, 3 contain Sunday, so probability is 3/7.",
+  "question_hi": "दिसंबर माह में 5 रविवार होने की प्रायिकता क्या है?",
+  "options_hi": [
+   "1/7",
+   "2/7",
+   "3/7",
+   "उपर्युक्त में से कोई नहीं"
+  ],
+  "solution_hi": "हल: दिसंबर में 31 दिन = 4 सप्ताह + 3 दिन होते हैं। अतिरिक्त दिनों के 7 संभावित त्रिकों में से 3 में रविवार है, अतः प्रायिकता 3/7 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q101; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Logarithms",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If m is the geometric mean of (y/z)^(log(yz)), (z/x)^(log(zx)) and (x/y)^(log(xy)), then what is the value of m?",
+  "options": [
+   "1",
+   "3",
+   "6",
+   "9"
+  ],
+  "answer": 0,
+  "solution": "Taking logs, 3 log m = log(y/z)log x + log(z/x)log y + log(x/y)log z = 0, so m=1.",
+  "question_hi": "यदि m, (y/z)^(log(yz)), (z/x)^(log(zx)) और (x/y)^(log(xy)) का गुणोत्तर माध्य है, तो m का मान क्या है?",
+  "options_hi": [
+   "1",
+   "3",
+   "6",
+   "9"
+  ],
+  "solution_hi": "हल: लॉग लेने पर 3 log m = log(y/z)log x + log(z/x)log y + log(x/y)log z = 0, अतः m=1।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q103; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If a circle of radius b units with centre at (0, b) touches the line y = x - sqrt(2), then what is the value of b?",
+  "options": [
+   "2 + sqrt(2)",
+   "2 - sqrt(2)",
+   "2 sqrt(2)",
+   "sqrt(2)"
+  ],
+  "answer": 0,
+  "solution": "Distance from (0,b) to x-y-sqrt2=0 equals b: (b+sqrt2)/sqrt2=b (b>0), giving b=2+sqrt2.",
+  "question_hi": "यदि केंद्र (0, b) और त्रिज्या b इकाई वाला वृत्त रेखा y = x - sqrt(2) को स्पर्श करता है, तो b का मान क्या है?",
+  "options_hi": [
+   "2 + sqrt(2)",
+   "2 - sqrt(2)",
+   "2 sqrt(2)",
+   "sqrt(2)"
+  ],
+  "solution_hi": "हल: (0,b) से x-y-sqrt2=0 की दूरी b के बराबर है: (b+sqrt2)/sqrt2=b (b>0), जिससे b=2+sqrt2 मिलता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q108; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The mean of the series x1, x2, ..., xn is X-bar. If x2 is replaced by lambda, then what is the new mean?",
+  "options": [
+   "X-bar - x2 + lambda",
+   "(X-bar - x2 - lambda)/n",
+   "(X-bar - x2 + lambda)/n",
+   "(n X-bar - x2 + lambda)/n"
+  ],
+  "answer": 3,
+  "solution": "Original sum is n X-bar. New sum is n X-bar - x2 + lambda, so new mean is (n X-bar - x2 + lambda)/n.",
+  "question_hi": "श्रेणी x1, x2, ..., xn का माध्य X-bar है। यदि x2 को lambda से बदल दिया जाए, तो नया माध्य क्या है?",
+  "options_hi": [
+   "X-bar - x2 + lambda",
+   "(X-bar - x2 - lambda)/n",
+   "(X-bar - x2 + lambda)/n",
+   "(n X-bar - x2 + lambda)/n"
+  ],
+  "solution_hi": "हल: मूल योग n X-bar है। नया योग n X-bar - x2 + lambda है, अतः नया माध्य (n X-bar - x2 + lambda)/n है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q110; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Matrices and Determinants",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the following in respect of the matrix A with rows (-1, 1) and (1, -1): 1. A^2 = -A 2. A^3 = 4A Which of the above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "solution": "A^2 has rows (2,-2),(-2,2), which is -2A, not -A. A^3=A^2 A has rows (-4,4),(4,-4)=4A. Only statement 2 is correct.",
+  "question_hi": "आव्यूह A, जिसकी पंक्तियाँ (-1, 1) और (1, -1) हैं, के संबंध में निम्नलिखित पर विचार कीजिए: 1. A^2 = -A 2. A^3 = 4A उपर्युक्त में से कौन-सा/से सही है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1 और न 2"
+  ],
+  "solution_hi": "हल: A^2 की पंक्तियाँ (2,-2),(-2,2) हैं, जो -2A है, -A नहीं। A^3=A^2 A की पंक्तियाँ (-4,4),(4,-4)=4A हैं। केवल कथन 2 सही है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q111; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Matrices and Determinants",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following determinants have value zero? 1. Determinant with rows (41, 1, 5), (79, 7, 9), (29, 5, 3) 2. Determinant with rows (1, a, b+c), (1, b, c+a), (1, c, a+b) 3. Determinant with rows (0, c, b), (-c, 0, a), (-b, -a, 0) Select the correct answer using the code given below.",
+  "options": [
+   "1 and 2 only",
+   "2 and 3 only",
+   "1 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 3,
+  "solution": "1: C1-8C3 makes two columns equal. 2: C3+C2 makes third column a+b+c times first. 3: expanding gives -abc+abc=0. All three are zero.",
+  "question_hi": "निम्नलिखित में से किन सारणिकों का मान शून्य है? 1. पंक्तियों (41, 1, 5), (79, 7, 9), (29, 5, 3) वाला सारणिक 2. पंक्तियों (1, a, b+c), (1, b, c+a), (1, c, a+b) वाला सारणिक 3. पंक्तियों (0, c, b), (-c, 0, a), (-b, -a, 0) वाला सारणिक नीचे दिए गए कूट का प्रयोग करके सही उत्तर चुनिए।",
+  "options_hi": [
+   "केवल 1 और 2",
+   "केवल 2 और 3",
+   "केवल 1 और 3",
+   "1, 2 और 3"
+  ],
+  "solution_hi": "हल: 1: C1-8C3 से दो स्तंभ बराबर हो जाते हैं। 2: C3+C2 से तीसरा स्तंभ पहले का a+b+c गुना हो जाता है। 3: विस्तार से -abc+abc=0 मिलता है। तीनों शून्य हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q112; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Matrices and Determinants",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The system of linear equations kx + y + z = 1, x + ky + z = 1 and x + y + kz = 1 has a unique solution under which one of the following conditions?",
+  "options": [
+   "k != 1 and k != -2",
+   "k != 1 and k != 2",
+   "k != -1 and k != -2",
+   "k != -1 and k != 2"
+  ],
+  "answer": 0,
+  "solution": "Coefficient determinant = (k-1)^2 (k+2). Unique solution needs it non-zero, i.e. k!=1 and k!=-2.",
+  "question_hi": "रैखिक समीकरणों kx + y + z = 1, x + ky + z = 1 और x + y + kz = 1 के निकाय का अद्वितीय हल निम्नलिखित में से किस शर्त पर है?",
+  "options_hi": [
+   "k != 1 और k != -2",
+   "k != 1 और k != 2",
+   "k != -1 और k != -2",
+   "k != -1 और k != 2"
+  ],
+  "solution_hi": "हल: गुणांक सारणिक = (k-1)^2 (k+2) है। अद्वितीय हल के लिए यह अशून्य चाहिए, अर्थात k!=1 और k!=-2।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q113; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Logarithms",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If log_a(ab) = x, then what is log_b(ab) equal to?",
+  "options": [
+   "1/x",
+   "x/(x + 1)",
+   "x/(1 - x)",
+   "x/(x - 1)"
+  ],
+  "answer": 3,
+  "solution": "log_a(ab)=1+log_a b=x, so log_a b=x-1 and log_b a=1/(x-1). Hence log_b(ab)=1+1/(x-1)=x/(x-1).",
+  "question_hi": "यदि log_a(ab) = x है, तो log_b(ab) किसके बराबर है?",
+  "options_hi": [
+   "1/x",
+   "x/(x + 1)",
+   "x/(1 - x)",
+   "x/(x - 1)"
+  ],
+  "solution_hi": "हल: log_a(ab)=1+log_a b=x, अतः log_a b=x-1 और log_b a=1/(x-1)। इसलिए log_b(ab)=1+1/(x-1)=x/(x-1)।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q114; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Complex Numbers",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If z = x + iy = (1/sqrt(2) - i/sqrt(2))^(-25), where i = sqrt(-1), then what is the fundamental amplitude of (z - sqrt(2))/(z - i sqrt(2))?",
+  "options": [
+   "pi",
+   "pi/2",
+   "pi/3",
+   "pi/4"
+  ],
+  "answer": 0,
+  "solution": "1/sqrt2-i/sqrt2=e^(-i pi/4), so z=e^(25 i pi/4)=e^(i pi/4)=(1+i)/sqrt2. Then (z-sqrt2)/(z-i sqrt2)=-1, whose fundamental amplitude is pi.",
+  "question_hi": "यदि z = x + iy = (1/sqrt(2) - i/sqrt(2))^(-25) है, जहाँ i = sqrt(-1) है, तो (z - sqrt(2))/(z - i sqrt(2)) का मुख्य कोणांक क्या है?",
+  "options_hi": [
+   "pi",
+   "pi/2",
+   "pi/3",
+   "pi/4"
+  ],
+  "solution_hi": "हल: 1/sqrt2-i/sqrt2=e^(-i pi/4), अतः z=e^(25 i pi/4)=e^(i pi/4)=(1+i)/sqrt2। तब (z-sqrt2)/(z-i sqrt2)=-1, जिसका मुख्य कोणांक pi है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q115; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Functions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If f(x1) - f(x2) = f((x1 - x2)/(1 - x1 x2)) for x1, x2 in (-1, 1), then what is f(x) equal to?",
+  "options": [
+   "ln((1 - x)/(1 + x))",
+   "ln((2 + x)/(1 - x))",
+   "tan^(-1)((1 - x)/(1 + x))",
+   "tan^(-1)((1 + x)/(1 - x))"
+  ],
+  "answer": 0,
+  "solution": "For f(x)=ln((1-x)/(1+x)), f(x1)-f(x2)=ln((1-x1)(1+x2)/((1-x2)(1+x1))), which equals f((x1-x2)/(1-x1x2)); the other options fail already at x1=x2.",
+  "question_hi": "यदि (-1, 1) में x1, x2 के लिए f(x1) - f(x2) = f((x1 - x2)/(1 - x1 x2)) है, तो f(x) किसके बराबर है?",
+  "options_hi": [
+   "ln((1 - x)/(1 + x))",
+   "ln((2 + x)/(1 - x))",
+   "tan^(-1)((1 - x)/(1 + x))",
+   "tan^(-1)((1 + x)/(1 - x))"
+  ],
+  "solution_hi": "हल: f(x)=ln((1-x)/(1+x)) के लिए f(x1)-f(x2)=ln((1-x1)(1+x2)/((1-x2)(1+x1))), जो f((x1-x2)/(1-x1x2)) के बराबर है; अन्य विकल्प x1=x2 पर ही असफल हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q116; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the acute angle between the lines represented by the equations y - sqrt(3)x - 5 = 0 and sqrt(3)y - x + 6 = 0?",
+  "options": [
+   "30 degrees",
+   "45 degrees",
+   "60 degrees",
+   "75 degrees"
+  ],
+  "answer": 0,
+  "solution": "Slopes are sqrt3 and 1/sqrt3, inclinations 60 degrees and 30 degrees, so the acute angle is 30 degrees.",
+  "question_hi": "समीकरणों y - sqrt(3)x - 5 = 0 और sqrt(3)y - x + 6 = 0 द्वारा निरूपित रेखाओं के बीच न्यून कोण क्या है?",
+  "options_hi": [
+   "30 डिग्री",
+   "45 डिग्री",
+   "60 डिग्री",
+   "75 डिग्री"
+  ],
+  "solution_hi": "हल: ढाल sqrt3 और 1/sqrt3 हैं, झुकाव 60 डिग्री और 30 डिग्री हैं, अतः न्यून कोण 30 डिग्री है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q118; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Complex Numbers",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Suppose omega is a cube root of unity with omega != 1. Suppose P and Q are the points on the complex plane defined by omega and omega^2. If O is the origin, then what is the angle between OP and OQ?",
+  "options": [
+   "60 degrees",
+   "90 degrees",
+   "120 degrees",
+   "150 degrees"
+  ],
+  "answer": 2,
+  "solution": "1, omega and omega^2 are vertices of an equilateral triangle on the unit circle, so angle POQ = 120 degrees.",
+  "question_hi": "मान लीजिए omega इकाई का घनमूल है और omega != 1 है। मान लीजिए P और Q सम्मिश्र तल पर omega और omega^2 द्वारा परिभाषित बिंदु हैं। यदि O मूलबिंदु है, तो OP और OQ के बीच कोण क्या है?",
+  "options_hi": [
+   "60 डिग्री",
+   "90 डिग्री",
+   "120 डिग्री",
+   "150 डिग्री"
+  ],
+  "solution_hi": "हल: 1, omega और omega^2 इकाई वृत्त पर समबाहु त्रिभुज के शीर्ष हैं, अतः कोण POQ = 120 डिग्री है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "UPSC NDA & NA (I) 2016 Mathematics (17 Apr 2016) Q119; answer independently recomputed, Jagran Josh Series A paper/key and ExamSIDE question page cross-checked; https://www.jagranjosh.com/articles/upsc-nda-and-na-i-2016-maths-question-paper-and-answer-key-1494424355-1 ; https://questions.examside.com/past-years/year-wise/defence/nda/nda-mathematics-17-april-2016",
+  "subject": "Mathematics",
+  "topic": "Differential Calculus",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If y = log_10 x + log_x 10 + log_x x + log_10 10, then what is (dy/dx) at x = 10 equal to?",
+  "options": [
+   "10",
+   "2",
+   "1",
+   "0"
+  ],
+  "answer": 3,
+  "solution": "log_x x=1 and log_10 10=1, so y=(log x)/(log 10)+(log 10)/(log x)+2. Differentiating and putting x=10, the two terms cancel, giving 0.",
+  "question_hi": "यदि y = log_10 x + log_x 10 + log_x x + log_10 10 है, तो x = 10 पर (dy/dx) किसके बराबर है?",
+  "options_hi": [
+   "10",
+   "2",
+   "1",
+   "0"
+  ],
+  "solution_hi": "हल: log_x x=1 और log_10 10=1, अतः y=(log x)/(log 10)+(log 10)/(log x)+2। अवकलन करके x=10 रखने पर दोनों पद निरस्त हो जाते हैं, अतः मान 0 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 Mathematics (18 Sep 2016) Q7 | https://mcqquestion.com/nda-na/nda-na-ii-2016-mathematics-full-question-paper/ | verified: recomputed matrix product",
+  "subject": "Mathematics",
+  "topic": "Matrices",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is [x y z] [[a,h,g],[h,b,f],[g,f,c]] equal to?",
+  "options": [
+   "[ax+hy+gz  h+b+f  g+f+c]",
+   "[[a,h,g],[hx,by,fz],[g,f,c]]",
+   "[ax+hy+gz, hx+by+fz, gx+fy+cz] (column)",
+   "[ax+hy+gz  hx+by+fz  gx+fy+cz]"
+  ],
+  "answer": 3,
+  "solution": "Row vector times matrix: each entry is the dot product of [x y z] with a column, giving [ax+hy+gz, hx+by+fz, gx+fy+cz] as a row.",
+  "question_hi": "[x y z] [[a,h,g],[h,b,f],[g,f,c]] किसके बराबर है?",
+  "options_hi": [
+   "[ax+hy+gz  h+b+f  g+f+c]",
+   "[[a,h,g],[hx,by,fz],[g,f,c]]",
+   "[ax+hy+gz, hx+by+fz, gx+fy+cz] (स्तंभ)",
+   "[ax+hy+gz  hx+by+fz  gx+fy+cz]"
+  ],
+  "solution_hi": "हल: पंक्ति सदिश को आव्यूह से गुणा करने पर प्रत्येक अवयव [x y z] का एक स्तंभ से अदिश गुणनफल है, अतः पंक्ति [ax+hy+gz, hx+by+fz, gx+fy+cz] मिलती है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 Mathematics (18 Sep 2016) Q16 | https://mcqquestion.com/nda-na/nda-na-ii-2016-mathematics-full-question-paper/ | verified: recomputed AP/HP means",
+  "subject": "Mathematics",
+  "topic": "Progressions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let a, x, y, z, b be in AP, where x+y+z=15. Let a, p, q, r, b be in HP, where 1/p+1/q+1/r=5/3. What is the value of ab?",
+  "options": [
+   "10",
+   "9",
+   "8",
+   "6"
+  ],
+  "answer": 1,
+  "solution": "In the AP, y is the middle term, so 3y=15, y=5 and a+b=2y=10. In the HP, 1/p,1/q,1/r are in AP with middle term 1/q=(1/a+1/b)/2=5/(ab); their sum is 15/(ab)=5/3, so ab=9.",
+  "question_hi": "माना a, x, y, z, b समांतर श्रेणी में हैं, जहाँ x+y+z=15 है। माना a, p, q, r, b हरात्मक श्रेणी में हैं, जहाँ 1/p+1/q+1/r=5/3 है। ab का मान क्या है?",
+  "options_hi": [
+   "10",
+   "9",
+   "8",
+   "6"
+  ],
+  "solution_hi": "हल: समांतर श्रेणी में y मध्य पद है, अतः 3y=15, y=5 और a+b=10। हरात्मक श्रेणी में 1/p,1/q,1/r समांतर श्रेणी में हैं, मध्य पद 1/q=5/(ab); योग 15/(ab)=5/3, अतः ab=9।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 Mathematics (18 Sep 2016) Q17 | https://mcqquestion.com/nda-na/nda-na-ii-2016-mathematics-full-question-paper/ | verified: recomputed from a+b,ab",
+  "subject": "Mathematics",
+  "topic": "Progressions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let a, x, y, z, b be in AP, where x+y+z=15. Let a, p, q, r, b be in HP, where 1/p+1/q+1/r=5/3. What is the value of xyz?",
+  "options": [
+   "120",
+   "105",
+   "90",
+   "Cannot be determined"
+  ],
+  "answer": 1,
+  "solution": "From Q16 data a+b=10 and ab=9, so {a,b}={1,9}. The AP is 1,3,5,7,9 (or reverse), so xyz=3x5x7=105.",
+  "question_hi": "माना a, x, y, z, b समांतर श्रेणी में हैं, जहाँ x+y+z=15 है। माना a, p, q, r, b हरात्मक श्रेणी में हैं, जहाँ 1/p+1/q+1/r=5/3 है। xyz का मान क्या है?",
+  "options_hi": [
+   "120",
+   "105",
+   "90",
+   "निर्धारित नहीं किया जा सकता"
+  ],
+  "solution_hi": "हल: a+b=10 और ab=9 से {a,b}={1,9}। समांतर श्रेणी 1,3,5,7,9 (या उलटी) है, अतः xyz=3x5x7=105।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 Mathematics (18 Sep 2016) Q18 | https://mcqquestion.com/nda-na/nda-na-ii-2016-mathematics-full-question-paper/ | verified: recomputed reciprocal AP",
+  "subject": "Mathematics",
+  "topic": "Progressions",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Let a, x, y, z, b be in AP, where x+y+z=15. Let a, p, q, r, b be in HP, where 1/p+1/q+1/r=5/3. What is the value of pqr?",
+  "options": [
+   "35/243",
+   "81/35",
+   "243/35",
+   "Cannot be determined"
+  ],
+  "answer": 2,
+  "solution": "{a,b}={1,9}. Reciprocals 1,1/p,1/q,1/r,1/9 are in AP with difference -2/9, giving p=9/7, q=9/5, r=3 (or reverse). Hence pqr=243/35.",
+  "question_hi": "माना a, x, y, z, b समांतर श्रेणी में हैं, जहाँ x+y+z=15 है। माना a, p, q, r, b हरात्मक श्रेणी में हैं, जहाँ 1/p+1/q+1/r=5/3 है। pqr का मान क्या है?",
+  "options_hi": [
+   "35/243",
+   "81/35",
+   "243/35",
+   "निर्धारित नहीं किया जा सकता"
+  ],
+  "solution_hi": "हल: {a,b}={1,9}। व्युत्क्रम 1,1/p,1/q,1/r,1/9 समांतर श्रेणी में हैं; p=9/7, q=9/5, r=3 (या उलटे क्रम में)। अतः pqr=243/35।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 Mathematics (18 Sep 2016) Q19 | https://mcqquestion.com/nda-na/nda-na-ii-2016-mathematics-full-question-paper/ | verified: recomputed derivative",
+  "subject": "Mathematics",
+  "topic": "Progressions",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The sixth term of an AP is 2 and its common difference d is greater than 1. What is d so that the product of the first, fourth and fifth terms is greatest?",
+  "options": [
+   "8/5",
+   "9/5",
+   "2",
+   "11/5"
+  ],
+  "answer": 0,
+  "solution": "First term a=2-5d. Product P=(2-5d)(2-2d)(2-d)=-2(d-2)(d-1)(5d-2). P'=0 gives d=2/3 or 8/5; for d>1 the maximum is at d=8/5.",
+  "question_hi": "किसी समांतर श्रेणी का छठा पद 2 है और सार्व अंतर d, 1 से बड़ा है। d क्या हो कि पहले, चौथे और पाँचवें पदों का गुणनफल अधिकतम हो?",
+  "options_hi": [
+   "8/5",
+   "9/5",
+   "2",
+   "11/5"
+  ],
+  "solution_hi": "हल: प्रथम पद a=2-5d। गुणनफल P=(2-5d)(2-2d)(2-d)। P'=0 से d=2/3 या 8/5; d>1 के लिए अधिकतम d=8/5 पर है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 Mathematics (18 Sep 2016) Q20 | https://mcqquestion.com/nda-na/nda-na-ii-2016-mathematics-full-question-paper/ | verified: recomputed a=2-5d",
+  "subject": "Mathematics",
+  "topic": "Progressions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The sixth term of an AP is 2 and its common difference is greater than 1. What is the first term of the AP so that the product of the first, fourth and fifth terms is greatest?",
+  "options": [
+   "-4",
+   "-6",
+   "-8",
+   "-10"
+  ],
+  "answer": 1,
+  "solution": "The maximising difference is d=8/5. Sixth term a+5d=2 gives a=2-5(8/5)=-6.",
+  "question_hi": "किसी समांतर श्रेणी का छठा पद 2 है और सार्व अंतर 1 से बड़ा है। समांतर श्रेणी का प्रथम पद क्या हो कि पहले, चौथे और पाँचवें पदों का गुणनफल अधिकतम हो?",
+  "options_hi": [
+   "-4",
+   "-6",
+   "-8",
+   "-10"
+  ],
+  "solution_hi": "हल: अधिकतम देने वाला अंतर d=8/5 है। छठा पद a+5d=2 से a=2-8=-6।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 Mathematics (18 Sep 2016) Q21 | https://mcqquestion.com/nda-na/nda-na-ii-2016-mathematics-full-question-paper/ | verified: recomputed determinant expansion (sympy)",
+  "subject": "Mathematics",
+  "topic": "Determinants",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Let ax^3+bx^2+cx+d be the determinant of the matrix [[x+1,2x,3x],[2x+3,x+1,x],[2-x,3x+4,5x-1]]. What is the value of c?",
+  "options": [
+   "-1",
+   "34",
+   "35",
+   "50"
+  ],
+  "answer": 2,
+  "solution": "Expanding the determinant gives x^3+28x^2+35x-1, so the coefficient of x is c=35.",
+  "question_hi": "माना ax^3+bx^2+cx+d, आव्यूह [[x+1,2x,3x],[2x+3,x+1,x],[2-x,3x+4,5x-1]] का सारणिक है। c का मान क्या है?",
+  "options_hi": [
+   "-1",
+   "34",
+   "35",
+   "50"
+  ],
+  "solution_hi": "हल: सारणिक का विस्तार x^3+28x^2+35x-1 है, अतः x का गुणांक c=35 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 Mathematics (18 Sep 2016) Q22 | https://mcqquestion.com/nda-na/nda-na-ii-2016-mathematics-full-question-paper/ | verified: recomputed determinant expansion",
+  "subject": "Mathematics",
+  "topic": "Determinants",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Let ax^3+bx^2+cx+d be the determinant of the matrix [[x+1,2x,3x],[2x+3,x+1,x],[2-x,3x+4,5x-1]]. What is the value of a+b+c+d?",
+  "options": [
+   "62",
+   "63",
+   "65",
+   "68"
+  ],
+  "answer": 1,
+  "solution": "The determinant expands to x^3+28x^2+35x-1, so a+b+c+d=1+28+35-1=63 (also the determinant at x=1).",
+  "question_hi": "माना ax^3+bx^2+cx+d, आव्यूह [[x+1,2x,3x],[2x+3,x+1,x],[2-x,3x+4,5x-1]] का सारणिक है। a+b+c+d का मान क्या है?",
+  "options_hi": [
+   "62",
+   "63",
+   "65",
+   "68"
+  ],
+  "solution_hi": "हल: सारणिक x^3+28x^2+35x-1 है, अतः a+b+c+d=1+28+35-1=63।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 Mathematics (18 Sep 2016) Q23 | https://mcqquestion.com/nda-na/nda-na-ii-2016-mathematics-full-question-paper/ | verified: recomputed angle sum",
+  "subject": "Mathematics",
+  "topic": "Progressions",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The interior angles of a polygon of n sides are in AP. The smallest angle is 120 degrees and the common difference is 5 degrees. How many possible values can n have?",
+  "options": [
+   "One",
+   "Two",
+   "Three",
+   "Infinitely many"
+  ],
+  "answer": 0,
+  "solution": "Angle sum: n/2[240+5(n-1)]=180(n-2), giving n=9 or 16. For n=16 the largest angle is 195 degrees, impossible for a (convex) polygon interior angle here, so only n=9: one value.",
+  "question_hi": "n भुजाओं वाले बहुभुज के अंतःकोण समांतर श्रेणी में हैं। सबसे छोटा कोण 120 डिग्री और सार्व अंतर 5 डिग्री है। n के कितने संभव मान हो सकते हैं?",
+  "options_hi": [
+   "एक",
+   "दो",
+   "तीन",
+   "अनंत"
+  ],
+  "solution_hi": "हल: कोणों का योग n/2[240+5(n-1)]=180(n-2) से n=9 या 16। n=16 पर सबसे बड़ा कोण 195 डिग्री होगा, जो संभव नहीं; अतः केवल n=9, एक मान।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 Mathematics (18 Sep 2016) Q24 | https://mcqquestion.com/nda-na/nda-na-ii-2016-mathematics-full-question-paper/ | verified: recomputed n and largest term",
+  "subject": "Mathematics",
+  "topic": "Progressions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The interior angles of a polygon of n sides are in AP. The smallest angle is 120 degrees and the common difference is 5 degrees. What is the largest interior angle of the polygon?",
+  "options": [
+   "160 degrees only",
+   "195 degrees only",
+   "Either 160 degrees or 195 degrees",
+   "Neither 160 degrees nor 195 degrees"
+  ],
+  "answer": 0,
+  "solution": "Only n=9 is valid (n=16 gives a 195 degree angle). Largest angle=120+8x5=160 degrees.",
+  "question_hi": "n भुजाओं वाले बहुभुज के अंतःकोण समांतर श्रेणी में हैं। सबसे छोटा कोण 120 डिग्री और सार्व अंतर 5 डिग्री है। बहुभुज का सबसे बड़ा अंतःकोण क्या है?",
+  "options_hi": [
+   "केवल 160 डिग्री",
+   "केवल 195 डिग्री",
+   "160 डिग्री या 195 डिग्री",
+   "न 160 डिग्री न 195 डिग्री"
+  ],
+  "solution_hi": "हल: केवल n=9 मान्य है। सबसे बड़ा कोण=120+8x5=160 डिग्री।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 Mathematics (18 Sep 2016) Q29 | https://mcqquestion.com/nda-na/nda-na-ii-2016-mathematics-full-question-paper/ | verified: recomputed taking logarithms; cross-checked Testbook",
+  "subject": "Mathematics",
+  "topic": "Logarithms",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If x^(ln(y/z)) . y^(ln(xz)^2) . z^(ln(x/y)) = y^(4 ln y) for any x>1, y>1 and z>1, then which one of the following is correct?",
+  "options": [
+   "ln y is the GM of ln x, ln x, ln x and ln z",
+   "ln y is the AM of ln x, ln x, ln x and ln z",
+   "ln y is the HM of ln x, ln x, ln x and ln z",
+   "ln y is the AM of ln x, ln x, ln z and ln z"
+  ],
+  "answer": 1,
+  "solution": "Taking ln of both sides and simplifying gives ln y (3 ln x+ln z)=4(ln y)^2, so 4 ln y=3 ln x+ln z; ln y is the AM of ln x,ln x,ln x,ln z.",
+  "question_hi": "यदि x>1, y>1 और z>1 के लिए x^(ln(y/z)) . y^(ln(xz)^2) . z^(ln(x/y)) = y^(4 ln y) हो, तो निम्नलिखित में से कौन-सा सही है?",
+  "options_hi": [
+   "ln y, ln x, ln x, ln x और ln z का गुणोत्तर माध्य है",
+   "ln y, ln x, ln x, ln x और ln z का समांतर माध्य है",
+   "ln y, ln x, ln x, ln x और ln z का हरात्मक माध्य है",
+   "ln y, ln x, ln x, ln z और ln z का समांतर माध्य है"
+  ],
+  "solution_hi": "हल: दोनों पक्षों का ln लेने पर 4 ln y=3 ln x+ln z मिलता है; अतः ln y, ln x,ln x,ln x,ln z का समांतर माध्य है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 Mathematics (18 Sep 2016) Q31 | https://mcqquestion.com/nda-na/nda-na-ii-2016-mathematics-full-question-paper/ | verified: recomputed discriminant",
+  "subject": "Mathematics",
+  "topic": "Quadratic Equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let alpha and beta be the roots of x^2-(1-2a^2)x+(1-2a^2)=0. Under what condition does the equation have real roots?",
+  "options": [
+   "a^2 < 1/2",
+   "a^2 > 1/2",
+   "a^2 <= 1/2",
+   "a^2 >= 1/2"
+  ],
+  "answer": 3,
+  "solution": "Put t=1-2a^2. Discriminant t^2-4t=t(t-4)>=0 requires t<=0 (t>=4 impossible), i.e. a^2>=1/2.",
+  "question_hi": "माना alpha और beta, x^2-(1-2a^2)x+(1-2a^2)=0 के मूल हैं। किस शर्त पर समीकरण के मूल वास्तविक होंगे?",
+  "options_hi": [
+   "a^2 < 1/2",
+   "a^2 > 1/2",
+   "a^2 <= 1/2",
+   "a^2 >= 1/2"
+  ],
+  "solution_hi": "हल: t=1-2a^2 रखें। विविक्तकर t^2-4t>=0 के लिए t<=0 चाहिए, अर्थात a^2>=1/2।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 Mathematics (18 Sep 2016) Q32 | https://mcqquestion.com/nda-na/nda-na-ii-2016-mathematics-full-question-paper/ | verified: recomputed sum/product of roots",
+  "subject": "Mathematics",
+  "topic": "Quadratic Equations",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Let alpha and beta be the roots of x^2-(1-2a^2)x+(1-2a^2)=0. Under what condition is 1/alpha^2+1/beta^2 < 1?",
+  "options": [
+   "a^2 < 1/2",
+   "a^2 > 1/2",
+   "a^2 > 1",
+   "a^2 in (1/3, 1/2) only"
+  ],
+  "answer": 0,
+  "solution": "With t=1-2a^2, alpha+beta=alpha beta=t, so 1/alpha^2+1/beta^2=(t^2-2t)/t^2=1-2/t. This is <1 iff t>0, i.e. a^2<1/2.",
+  "question_hi": "माना alpha और beta, x^2-(1-2a^2)x+(1-2a^2)=0 के मूल हैं। किस शर्त पर 1/alpha^2+1/beta^2 < 1 होगा?",
+  "options_hi": [
+   "a^2 < 1/2",
+   "a^2 > 1/2",
+   "a^2 > 1",
+   "केवल a^2 in (1/3, 1/2)"
+  ],
+  "solution_hi": "हल: t=1-2a^2 रखने पर योग और गुणनफल दोनों t हैं, अतः व्यंजक 1-2/t है। यह 1 से छोटा तभी है जब t>0, अर्थात a^2<1/2।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 Mathematics (18 Sep 2016) Q35 | https://mcqquestion.com/nda-na/nda-na-ii-2016-mathematics-full-question-paper/ | verified: recomputed consistency",
+  "subject": "Mathematics",
+  "topic": "Linear Equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For the system 2x+3y+5z=9, 7x+3y-2z=8 and 2x+3y+lambda z=mu, under what condition does it have infinitely many solutions?",
+  "options": [
+   "lambda=5 and mu != 9",
+   "lambda=5 and mu=9",
+   "lambda=9 and mu=5",
+   "lambda=9 and mu != 5"
+  ],
+  "answer": 1,
+  "solution": "The third equation must duplicate the first for infinitely many solutions (the first two are independent): lambda=5 and mu=9.",
+  "question_hi": "समीकरण निकाय 2x+3y+5z=9, 7x+3y-2z=8 और 2x+3y+lambda z=mu के अनंत हल किस शर्त पर होंगे?",
+  "options_hi": [
+   "lambda=5 और mu != 9",
+   "lambda=5 और mu=9",
+   "lambda=9 और mu=5",
+   "lambda=9 और mu != 5"
+  ],
+  "solution_hi": "हल: अनंत हलों के लिए तीसरा समीकरण पहले की पुनरावृत्ति होना चाहिए: lambda=5 और mu=9।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 Mathematics (18 Sep 2016) Q36 | https://mcqquestion.com/nda-na/nda-na-ii-2016-mathematics-full-question-paper/ | verified: recomputed elimination",
+  "subject": "Mathematics",
+  "topic": "Linear Equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For the system 2x+3y+5z=9, 7x+3y-2z=8 and 2x+3y+lambda z=mu, under what condition does it have a unique solution?",
+  "options": [
+   "lambda=5 and mu=9",
+   "lambda != 5 and mu=7 only",
+   "lambda != 5 and mu has any real value",
+   "lambda has any real value and mu != 9"
+  ],
+  "answer": 2,
+  "solution": "Subtracting the first equation from the third gives (lambda-5)z=mu-9. A unique solution needs lambda != 5; mu is then arbitrary.",
+  "question_hi": "समीकरण निकाय 2x+3y+5z=9, 7x+3y-2z=8 और 2x+3y+lambda z=mu का अद्वितीय हल किस शर्त पर होगा?",
+  "options_hi": [
+   "lambda=5 और mu=9",
+   "lambda != 5 और केवल mu=7",
+   "lambda != 5 और mu कोई भी वास्तविक मान",
+   "lambda कोई भी वास्तविक मान और mu != 9"
+  ],
+  "solution_hi": "हल: तीसरे में से पहला घटाने पर (lambda-5)z=mu-9 मिलता है। अद्वितीय हल के लिए lambda != 5 चाहिए; mu कोई भी हो सकता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 Mathematics (18 Sep 2016) Q39 | https://mcqquestion.com/nda-na/nda-na-ii-2016-mathematics-full-question-paper/ | verified: recomputed substitution",
+  "subject": "Mathematics",
+  "topic": "Quadratic Equations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "2x^2+3x-alpha=0 has roots -2 and beta, while x^2-3mx+2m^2=0 has both roots positive, where alpha>0 and beta>0. What is the value of alpha?",
+  "options": [
+   "1/2",
+   "1",
+   "2",
+   "4"
+  ],
+  "answer": 2,
+  "solution": "Substituting x=-2: 8-6-alpha=0, so alpha=2.",
+  "question_hi": "2x^2+3x-alpha=0 के मूल -2 और beta हैं, जबकि x^2-3mx+2m^2=0 के दोनों मूल धनात्मक हैं, जहाँ alpha>0 और beta>0 है। alpha का मान क्या है?",
+  "options_hi": [
+   "1/2",
+   "1",
+   "2",
+   "4"
+  ],
+  "solution_hi": "हल: x=-2 रखने पर 8-6-alpha=0, अतः alpha=2।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 Mathematics (18 Sep 2016) Q40 | https://mcqquestion.com/nda-na/nda-na-ii-2016-mathematics-full-question-paper/ | verified: recomputed roots and GP condition",
+  "subject": "Mathematics",
+  "topic": "Progressions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "2x^2+3x-alpha=0 has roots -2 and beta (alpha>0, beta>0). If beta, 2, 2m are in GP, then what is the value of beta x sqrt(m)?",
+  "options": [
+   "1",
+   "2",
+   "4",
+   "6"
+  ],
+  "answer": 0,
+  "solution": "alpha=2, so 2x^2+3x-2=(2x-1)(x+2) and beta=1/2. GP condition 4=beta x 2m=m, so m=4 and beta x sqrt(m)=(1/2)x2=1.",
+  "question_hi": "2x^2+3x-alpha=0 के मूल -2 और beta हैं (alpha>0, beta>0)। यदि beta, 2, 2m गुणोत्तर श्रेणी में हों, तो beta x sqrt(m) का मान क्या है?",
+  "options_hi": [
+   "1",
+   "2",
+   "4",
+   "6"
+  ],
+  "solution_hi": "हल: alpha=2 से beta=1/2। गुणोत्तर श्रेणी की शर्त 4=beta x 2m से m=4, अतः beta x sqrt(m)=1।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 Mathematics (18 Sep 2016) Q48 | https://mcqquestion.com/nda-na/nda-na-ii-2016-mathematics-full-question-paper/ | verified: recomputed numerically and half-angle",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If sin 18 degrees = (sqrt5-1)/4, then what is the value of sin 81 degrees?",
+  "options": [
+   "(sqrt(3+sqrt5)+sqrt(5-sqrt5))/4",
+   "(sqrt(3+sqrt5)+sqrt(5+sqrt5))/4",
+   "(sqrt(3-sqrt5)+sqrt(5-sqrt5))/4",
+   "(sqrt(3+sqrt5)-sqrt(5-sqrt5))/4"
+  ],
+  "answer": 0,
+  "solution": "sin81=cos9. From sin18, cos36 and half-angle values give cos9=(sqrt(3+sqrt5)+sqrt(5-sqrt5))/4, which equals 0.98769 numerically.",
+  "question_hi": "यदि sin 18 डिग्री = (sqrt5-1)/4 हो, तो sin 81 डिग्री का मान क्या है?",
+  "options_hi": [
+   "(sqrt(3+sqrt5)+sqrt(5-sqrt5))/4",
+   "(sqrt(3+sqrt5)+sqrt(5+sqrt5))/4",
+   "(sqrt(3-sqrt5)+sqrt(5-sqrt5))/4",
+   "(sqrt(3+sqrt5)-sqrt(5-sqrt5))/4"
+  ],
+  "solution_hi": "हल: sin81=cos9। sin18 से अर्ध-कोण मानों द्वारा cos9=(sqrt(3+sqrt5)+sqrt(5-sqrt5))/4 मिलता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 Mathematics (18 Sep 2016) Q50 | https://mcqquestion.com/nda-na/nda-na-ii-2016-mathematics-full-question-paper/ | verified: recomputed numerically",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "What is (1 - tan 2 degrees x cot 62 degrees)/(tan 152 degrees - cot 88 degrees) equal to?",
+  "options": [
+   "sqrt3",
+   "-sqrt3",
+   "sqrt2-1",
+   "1-sqrt2"
+  ],
+  "answer": 1,
+  "solution": "cot62=tan28, tan152=-tan28 and cot88=tan2. The expression simplifies (tan28-tan2 relations / compound angle) to -sqrt3; numeric check gives -1.732.",
+  "question_hi": "(1 - tan 2 डिग्री x cot 62 डिग्री)/(tan 152 डिग्री - cot 88 डिग्री) किसके बराबर है?",
+  "options_hi": [
+   "sqrt3",
+   "-sqrt3",
+   "sqrt2-1",
+   "1-sqrt2"
+  ],
+  "solution_hi": "हल: cot62=tan28, tan152=-tan28 और cot88=tan2 रखकर सरल करने पर -sqrt3 मिलता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 Mathematics (18 Sep 2016) Q92 | https://mcqquestion.com/nda-na/nda-na-ii-2016-mathematics-full-question-paper/ | verified: verified by differentiation",
+  "subject": "Mathematics",
+  "topic": "Integral Calculus",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "What is the integral of (x^4-1)/(x^2 sqrt(x^4+x^2+1)) dx equal to?",
+  "options": [
+   "sqrt((x^4+x^2+1)/x) + c",
+   "sqrt(x^4+2-1/x^2) + c",
+   "sqrt(x^2+1/x^2+1) + c",
+   "sqrt((x^4-x^2+1)/x) + c"
+  ],
+  "answer": 2,
+  "solution": "Differentiating sqrt(x^2+1+1/x^2) gives (x-1/x^3)/sqrt(x^2+1+1/x^2), which equals the integrand (for x>0; sign absorbed in general form).",
+  "question_hi": "(x^4-1)/(x^2 sqrt(x^4+x^2+1)) dx का समाकल किसके बराबर है?",
+  "options_hi": [
+   "sqrt((x^4+x^2+1)/x) + c",
+   "sqrt(x^4+2-1/x^2) + c",
+   "sqrt(x^2+1/x^2+1) + c",
+   "sqrt((x^4-x^2+1)/x) + c"
+  ],
+  "solution_hi": "हल: sqrt(x^2+1+1/x^2) का अवकलन करने पर दिया गया समाकल्य मिलता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 Mathematics (18 Sep 2016) Q93 | https://mcqquestion.com/nda-na/nda-na-ii-2016-mathematics-full-question-paper/ | verified: recomputed by differentiating; cross-checked Testbook",
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What are the degree and order respectively of the differential equation satisfying e^(y sqrt(1-x^2) + x sqrt(1-y^2)) = c e^x, where c>0, |x|<1, |y|<1?",
+  "options": [
+   "1, 1",
+   "1, 2",
+   "2, 1",
+   "2, 2"
+  ],
+  "answer": 0,
+  "solution": "Taking logs: y sqrt(1-x^2)+x sqrt(1-y^2)=ln c + x. Differentiating once eliminates c and gives an equation linear in dy/dx: order 1, degree 1.",
+  "question_hi": "e^(y sqrt(1-x^2) + x sqrt(1-y^2)) = c e^x (c>0, |x|<1, |y|<1) को संतुष्ट करने वाले अवकल समीकरण की घात और कोटि क्रमशः क्या हैं?",
+  "options_hi": [
+   "1, 1",
+   "1, 2",
+   "2, 1",
+   "2, 2"
+  ],
+  "solution_hi": "हल: log लेकर एक बार अवकलन करने से c समाप्त होता है और dy/dx में रैखिक समीकरण मिलता है: कोटि 1, घात 1।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 Mathematics (18 Sep 2016) Q109 | https://mcqquestion.com/nda-na/nda-na-ii-2016-mathematics-full-question-paper/ | verified: recomputed coefficients of variation",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a study of two groups: Group A sample size 20, mean 22, standard deviation 10; Group B sample size 25, mean 23, standard deviation 12. Which statement is correct?",
+  "options": [
+   "Group A is less variable than Group B because Group A's standard deviation is smaller.",
+   "Group A is less variable than Group B because Group A's sample size is smaller.",
+   "Group A is less variable than Group B because Group A's sample mean is smaller.",
+   "Group A is less variable than Group B because Group A's coefficient of variation is smaller."
+  ],
+  "answer": 3,
+  "solution": "Coefficient of variation: A=10/22=45.5%, B=12/23=52.2%. With different means, CV is the proper comparison, and A's CV is smaller.",
+  "question_hi": "दो समूहों के अध्ययन में: समूह A का आकार 20, माध्य 22, मानक विचलन 10; समूह B का आकार 25, माध्य 23, मानक विचलन 12 है। कौन-सा कथन सही है?",
+  "options_hi": [
+   "समूह A, B से कम परिवर्तनशील है क्योंकि A का मानक विचलन छोटा है।",
+   "समूह A, B से कम परिवर्तनशील है क्योंकि A का आकार छोटा है।",
+   "समूह A, B से कम परिवर्तनशील है क्योंकि A का माध्य छोटा है।",
+   "समूह A, B से कम परिवर्तनशील है क्योंकि A का विचरण गुणांक छोटा है।"
+  ],
+  "solution_hi": "हल: विचरण गुणांक: A=10/22=45.5%, B=12/23=52.2%। भिन्न माध्यों पर यही उचित तुलना है और A का गुणांक छोटा है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 Mathematics (18 Sep 2016) Q115 | https://mcqquestion.com/nda-na/nda-na-ii-2016-mathematics-full-question-paper/ | verified: recomputed covariance",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Two variates x and y are uncorrelated and have standard deviations sigma_x and sigma_y respectively. What is the correlation coefficient between x+y and x-y?",
+  "options": [
+   "sigma_x sigma_y/(sigma_x^2+sigma_y^2)",
+   "(sigma_x+sigma_y)/(2 sigma_x sigma_y)",
+   "(sigma_x^2-sigma_y^2)/(sigma_x^2+sigma_y^2)",
+   "(sigma_y-sigma_x)/(sigma_x sigma_y)"
+  ],
+  "answer": 2,
+  "solution": "Cov(x+y,x-y)=Var(x)-Var(y)=sigma_x^2-sigma_y^2. Both x+y and x-y have variance sigma_x^2+sigma_y^2, so r=(sigma_x^2-sigma_y^2)/(sigma_x^2+sigma_y^2).",
+  "question_hi": "दो चर x और y असहसंबंधित हैं और उनके मानक विचलन क्रमशः sigma_x और sigma_y हैं। x+y और x-y के बीच सहसंबंध गुणांक क्या है?",
+  "options_hi": [
+   "sigma_x sigma_y/(sigma_x^2+sigma_y^2)",
+   "(sigma_x+sigma_y)/(2 sigma_x sigma_y)",
+   "(sigma_x^2-sigma_y^2)/(sigma_x^2+sigma_y^2)",
+   "(sigma_y-sigma_x)/(sigma_x sigma_y)"
+  ],
+  "solution_hi": "हल: Cov(x+y,x-y)=sigma_x^2-sigma_y^2 और दोनों के प्रसरण sigma_x^2+sigma_y^2 हैं, अतः r=(sigma_x^2-sigma_y^2)/(sigma_x^2+sigma_y^2)।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 Mathematics (18 Sep 2016) Q116 | https://mcqquestion.com/nda-na/nda-na-ii-2016-mathematics-full-question-paper/ | verified: recomputed weighted mean",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A random sample of 20 people is classified by age: 15-25 (frequency 2), 25-35 (4), 35-45 (6), 45-55 (5), 55-65 (3). What is the mean age of this group?",
+  "options": [
+   "41.0",
+   "41.5",
+   "42.0",
+   "42.5"
+  ],
+  "answer": 1,
+  "solution": "Midpoints 20,30,40,50,60: weighted sum=40+120+240+250+180=830. Mean=830/20=41.5.",
+  "question_hi": "20 लोगों का यादृच्छिक प्रतिदर्श आयु अनुसार है: 15-25 (बारंबारता 2), 25-35 (4), 35-45 (6), 45-55 (5), 55-65 (3)। इस समूह की माध्य आयु क्या है?",
+  "options_hi": [
+   "41.0",
+   "41.5",
+   "42.0",
+   "42.5"
+  ],
+  "solution_hi": "हल: मध्य-बिंदु 20,30,40,50,60 से भारित योग 830 है। माध्य=830/20=41.5।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 Mathematics (18 Sep 2016) Q117 | https://mcqquestion.com/nda-na/nda-na-ii-2016-mathematics-full-question-paper/ | verified: recomputed r formula",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If the covariance between x and y is 30, variance of x is 25 and variance of y is 144, then what is the correlation coefficient?",
+  "options": [
+   "0.4",
+   "0.5",
+   "0.6",
+   "0.7"
+  ],
+  "answer": 1,
+  "solution": "r=Cov/(sigma_x sigma_y)=30/(5x12)=30/60=0.5.",
+  "question_hi": "यदि x और y के बीच सहप्रसरण 30, x का प्रसरण 25 और y का प्रसरण 144 हो, तो सहसंबंध गुणांक क्या है?",
+  "options_hi": [
+   "0.4",
+   "0.5",
+   "0.6",
+   "0.7"
+  ],
+  "solution_hi": "हल: r=30/(5x12)=0.5।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 Mathematics (18 Sep 2016) Q118 | https://mcqquestion.com/nda-na/nda-na-ii-2016-mathematics-full-question-paper/ | verified: checked by partition of sample space",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A coin is tossed three times. Events: A: no head appears; B: exactly one head appears; C: at least two heads appear. Which one of the following is correct?",
+  "options": [
+   "(A union B) intersect (A union C) = B union C",
+   "(A intersect B') union (A intersect C') = B' union C'",
+   "A intersect (B' union C') = A union B union C",
+   "A intersect (B' union C') = B' intersect C'"
+  ],
+  "answer": 3,
+  "solution": "A,B,C partition the sample space. B' intersect C'=A (neither exactly one nor at least two heads means no head), and A intersect (B' union C')=A. The other identities fail.",
+  "question_hi": "एक सिक्का तीन बार उछाला जाता है। घटनाएँ: A: कोई चित नहीं; B: ठीक एक चित; C: कम से कम दो चित। निम्नलिखित में से कौन-सा सही है?",
+  "options_hi": [
+   "(A union B) intersect (A union C) = B union C",
+   "(A intersect B') union (A intersect C') = B' union C'",
+   "A intersect (B' union C') = A union B union C",
+   "A intersect (B' union C') = B' intersect C'"
+  ],
+  "solution_hi": "हल: A,B,C प्रतिदर्श समष्टि का विभाजन हैं। B' intersect C'=A है और बायाँ पक्ष भी A है; अन्य सर्वसमिकाएँ असत्य हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 Mathematics (18 Sep 2016) Q119 | https://mcqquestion.com/nda-na/nda-na-ii-2016-mathematics-full-question-paper/ | verified: recomputed multinomial probability",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a series of 3 one-day cricket matches between teams A and B, the probabilities of team A winning or drawing a match are 1/3 and 1/6 respectively. A win, loss or draw gives 2, 0 or 1 point respectively. What is the probability that team A will score 5 points in the series?",
+  "options": [
+   "17/18",
+   "11/12",
+   "1/12",
+   "1/18"
+  ],
+  "answer": 3,
+  "solution": "5 points needs two wins and one draw: 3 arrangements x (1/3)^2 x (1/6)=3/54=1/18.",
+  "question_hi": "टीम A और B के बीच 3 एकदिवसीय मैचों की श्रृंखला में A के जीतने या मैच ड्रॉ होने की प्रायिकताएँ क्रमशः 1/3 और 1/6 हैं। जीत, हार या ड्रॉ पर क्रमशः 2, 0 या 1 अंक मिलता है। A के 5 अंक पाने की प्रायिकता क्या है?",
+  "options_hi": [
+   "17/18",
+   "11/12",
+   "1/12",
+   "1/18"
+  ],
+  "solution_hi": "हल: 5 अंकों के लिए दो जीत और एक ड्रॉ चाहिए: 3 x (1/3)^2 x (1/6)=1/18।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 Mathematics (18 Sep 2016) Q120 | https://mcqquestion.com/nda-na/nda-na-ii-2016-mathematics-full-question-paper/ | verified: recomputed binomial probabilities",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let the random variable X follow B(6,p). If 16 P(X=4) = P(X=2), then what is the value of p?",
+  "options": [
+   "1/3",
+   "1/4",
+   "1/5",
+   "1/6"
+  ],
+  "answer": 2,
+  "solution": "16 x 15 p^4 q^2 = 15 p^2 q^4 gives 16p^2=q^2, so 4p=q=1-p (p>0), hence p=1/5.",
+  "question_hi": "माना यादृच्छिक चर X, B(6,p) का अनुसरण करता है। यदि 16 P(X=4) = P(X=2) हो, तो p का मान क्या है?",
+  "options_hi": [
+   "1/3",
+   "1/4",
+   "1/5",
+   "1/6"
+  ],
+  "solution_hi": "हल: 16 x 15 p^4 q^2 = 15 p^2 q^4 से 4p=q=1-p, अतः p=1/5।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 General Ability Test (18 Sep 2016) Q1 | https://www.jagranjosh.com/articles/upsc-nda-na-ii-2016-general-ability-test-paper-answer-key-1494511251-1 ; https://www.defenceroger.com/nda/2016-ii/general-ability-test | verified: grammar checked independently",
+  "subject": "English",
+  "topic": "Spotting Errors",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Find the part with an error: My friend was habitual to drive a car at very high speed. No error.",
+  "options": [
+   "My friend was",
+   "habitual to drive a car",
+   "at very high speed.",
+   "No error."
+  ],
+  "answer": 1,
+  "solution": "'Habitual' does not take 'to + verb' this way; it should be 'accustomed to driving' or 'in the habit of driving'.",
+  "question_hi": "त्रुटि वाला भाग / सही क्रम चुनें: Find the part with an error: My friend was habitual to drive a car at very high speed. No error.",
+  "options_hi": [
+   "My friend was",
+   "habitual to drive a car",
+   "at very high speed.",
+   "No error."
+  ],
+  "solution_hi": "हल: 'habitual to drive' गलत प्रयोग है; 'accustomed to driving' या 'in the habit of driving' होना चाहिए।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 General Ability Test (18 Sep 2016) Q3 | https://www.jagranjosh.com/articles/upsc-nda-na-ii-2016-general-ability-test-paper-answer-key-1494511251-1 ; https://www.defenceroger.com/nda/2016-ii/general-ability-test | verified: grammar checked independently",
+  "subject": "English",
+  "topic": "Spotting Errors",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Find the part with an error: If you are wanting to watch the birds nesting you must not let them see you. No error.",
+  "options": [
+   "If you are wanting to watch",
+   "the birds nesting",
+   "you must not let them see you.",
+   "No error."
+  ],
+  "answer": 0,
+  "solution": "'Want' is a stative verb and is not used in the continuous form here; use 'If you want to watch'.",
+  "question_hi": "त्रुटि वाला भाग / सही क्रम चुनें: Find the part with an error: If you are wanting to watch the birds nesting you must not let them see you. No error.",
+  "options_hi": [
+   "If you are wanting to watch",
+   "the birds nesting",
+   "you must not let them see you.",
+   "No error."
+  ],
+  "solution_hi": "हल: 'want' अवस्था-सूचक क्रिया है; यहाँ 'are wanting' के स्थान पर 'want' होगा।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 General Ability Test (18 Sep 2016) Q4 | https://www.jagranjosh.com/articles/upsc-nda-na-ii-2016-general-ability-test-paper-answer-key-1494511251-1 ; https://www.defenceroger.com/nda/2016-ii/general-ability-test | verified: grammar checked independently",
+  "subject": "English",
+  "topic": "Spotting Errors",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Find the part with an error: He does not listen to what I say, although I am advising him for a long time. No error.",
+  "options": [
+   "He does not listen to",
+   "what I say,",
+   "although I am advising him for a long time.",
+   "No error."
+  ],
+  "answer": 2,
+  "solution": "Duration 'for a long time' needs present perfect continuous: 'I have been advising him for a long time'.",
+  "question_hi": "त्रुटि वाला भाग / सही क्रम चुनें: Find the part with an error: He does not listen to what I say, although I am advising him for a long time. No error.",
+  "options_hi": [
+   "He does not listen to",
+   "what I say,",
+   "although I am advising him for a long time.",
+   "No error."
+  ],
+  "solution_hi": "हल: 'for a long time' के साथ present perfect continuous चाहिए: 'I have been advising him'।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 General Ability Test (18 Sep 2016) Q7 | https://www.jagranjosh.com/articles/upsc-nda-na-ii-2016-general-ability-test-paper-answer-key-1494511251-1 ; https://www.defenceroger.com/nda/2016-ii/general-ability-test | verified: grammar checked independently",
+  "subject": "English",
+  "topic": "Spotting Errors",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Find the part with an error: The guards dare not to harm him. No error.",
+  "options": [
+   "The guards",
+   "dare not",
+   "to harm him.",
+   "No error."
+  ],
+  "answer": 2,
+  "solution": "After 'dare not' the bare infinitive is used: 'dare not harm him', without 'to'.",
+  "question_hi": "त्रुटि वाला भाग / सही क्रम चुनें: Find the part with an error: The guards dare not to harm him. No error.",
+  "options_hi": [
+   "The guards",
+   "dare not",
+   "to harm him.",
+   "No error."
+  ],
+  "solution_hi": "हल: 'dare not' के बाद बिना 'to' के मूल क्रिया आती है: 'dare not harm'।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 General Ability Test (18 Sep 2016) Q8 | https://www.jagranjosh.com/articles/upsc-nda-na-ii-2016-general-ability-test-paper-answer-key-1494511251-1 ; https://www.defenceroger.com/nda/2016-ii/general-ability-test | verified: grammar checked independently",
+  "subject": "English",
+  "topic": "Spotting Errors",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Find the part with an error: The Principal looks very worried because students are on strike for the last fifteen days as a protest against his disciplinary action against some miscreants. No error.",
+  "options": [
+   "The Principal looks very worried",
+   "because students are on strike for the last fifteen days as a protest against",
+   "his disciplinary action against some miscreants.",
+   "No error."
+  ],
+  "answer": 1,
+  "solution": "'For the last fifteen days' requires present perfect: 'students have been on strike for the last fifteen days'.",
+  "question_hi": "त्रुटि वाला भाग / सही क्रम चुनें: Find the part with an error: The Principal looks very worried because students are on strike for the last fifteen days as a protest against his disciplinary action against some miscreants. No error.",
+  "options_hi": [
+   "The Principal looks very worried",
+   "because students are on strike for the last fifteen days as a protest against",
+   "his disciplinary action against some miscreants.",
+   "No error."
+  ],
+  "solution_hi": "हल: 'for the last fifteen days' के साथ 'have been on strike' होना चाहिए।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 General Ability Test (18 Sep 2016) Q9 | https://www.jagranjosh.com/articles/upsc-nda-na-ii-2016-general-ability-test-paper-answer-key-1494511251-1 ; https://www.defenceroger.com/nda/2016-ii/general-ability-test | verified: grammar checked independently",
+  "subject": "English",
+  "topic": "Spotting Errors",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Find the part with an error: The king was embarrassed to find evidences against his own queen. No error.",
+  "options": [
+   "The king was embarrassed",
+   "to find evidences",
+   "against his own queen.",
+   "No error."
+  ],
+  "answer": 1,
+  "solution": "'Evidence' is uncountable and has no plural 'evidences' in this sense.",
+  "question_hi": "त्रुटि वाला भाग / सही क्रम चुनें: Find the part with an error: The king was embarrassed to find evidences against his own queen. No error.",
+  "options_hi": [
+   "The king was embarrassed",
+   "to find evidences",
+   "against his own queen.",
+   "No error."
+  ],
+  "solution_hi": "हल: 'evidence' अगणनीय है; 'evidences' गलत है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 General Ability Test (18 Sep 2016) Q10 | https://www.jagranjosh.com/articles/upsc-nda-na-ii-2016-general-ability-test-paper-answer-key-1494511251-1 ; https://www.defenceroger.com/nda/2016-ii/general-ability-test | verified: grammar checked independently",
+  "subject": "English",
+  "topic": "Spotting Errors",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Find the part with an error: As I prefer coffee than tea my friends always take the trouble to get me a cup of coffee whenever I visit them. No error.",
+  "options": [
+   "As I prefer coffee than tea",
+   "my friends always take the trouble",
+   "to get me a cup of coffee whenever I visit them.",
+   "No error."
+  ],
+  "answer": 0,
+  "solution": "'Prefer' is followed by 'to', not 'than': 'prefer coffee to tea'.",
+  "question_hi": "त्रुटि वाला भाग / सही क्रम चुनें: Find the part with an error: As I prefer coffee than tea my friends always take the trouble to get me a cup of coffee whenever I visit them. No error.",
+  "options_hi": [
+   "As I prefer coffee than tea",
+   "my friends always take the trouble",
+   "to get me a cup of coffee whenever I visit them.",
+   "No error."
+  ],
+  "solution_hi": "हल: 'prefer' के बाद 'than' नहीं, 'to' आता है: 'prefer coffee to tea'।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 General Ability Test (18 Sep 2016) Q31 | https://www.jagranjosh.com/articles/upsc-nda-na-ii-2016-general-ability-test-paper-answer-key-1494511251-1 ; https://www.defenceroger.com/nda/2016-ii/general-ability-test | verified: grammar checked independently",
+  "subject": "English",
+  "topic": "Ordering of Words",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The statement (P: therefore you must listen carefully; Q: what the speaker has said; R: in order to understand; S: will be made just once). The proper sequence should be",
+  "options": [
+   "S P R Q",
+   "S R Q P",
+   "R S P Q",
+   "S P Q R"
+  ],
+  "answer": 0,
+  "solution": "'The statement will be made just once, therefore you must listen carefully in order to understand what the speaker has said' = S P R Q.",
+  "question_hi": "त्रुटि वाला भाग / सही क्रम चुनें: The statement (P: therefore you must listen carefully; Q: what the speaker has said; R: in order to understand; S: will be made just once). The proper sequence should be",
+  "options_hi": [
+   "S P R Q",
+   "S R Q P",
+   "R S P Q",
+   "S P Q R"
+  ],
+  "solution_hi": "हल: सही वाक्य 'The statement will be made just once, therefore you must listen carefully in order to understand what the speaker has said' है, अर्थात S P R Q।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 General Ability Test (18 Sep 2016) Q33 | https://www.jagranjosh.com/articles/upsc-nda-na-ii-2016-general-ability-test-paper-answer-key-1494511251-1 ; https://www.defenceroger.com/nda/2016-ii/general-ability-test | verified: grammar checked independently",
+  "subject": "English",
+  "topic": "Ordering of Words",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "According to an engineer (P: might hit the market next year; Q: a newly developed air-cooler system; R: that employed in conventional room coolers; S: which is based on a principle radically different from), the proper sequence should be",
+  "options": [
+   "S Q R P",
+   "R S Q P",
+   "Q S R P",
+   "P Q R S"
+  ],
+  "answer": 2,
+  "solution": "'A newly developed air-cooler system which is based on a principle radically different from that employed in conventional room coolers might hit the market next year' = Q S R P.",
+  "question_hi": "त्रुटि वाला भाग / सही क्रम चुनें: According to an engineer (P: might hit the market next year; Q: a newly developed air-cooler system; R: that employed in conventional room coolers; S: which is based on a principle radically different from), the proper sequence should be",
+  "options_hi": [
+   "S Q R P",
+   "R S Q P",
+   "Q S R P",
+   "P Q R S"
+  ],
+  "solution_hi": "हल: सही क्रम Q S R P है: नया air-cooler system, जो परंपरागत coolers से बिल्कुल भिन्न सिद्धांत पर आधारित है, अगले वर्ष बाज़ार में आ सकता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 General Ability Test (18 Sep 2016) Q34 | https://www.jagranjosh.com/articles/upsc-nda-na-ii-2016-general-ability-test-paper-answer-key-1494511251-1 ; https://www.defenceroger.com/nda/2016-ii/general-ability-test | verified: grammar checked independently",
+  "subject": "English",
+  "topic": "Ordering of Words",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The clerk (P: on the desk; Q: left the money; R: in the safe; S: which he should have locked up), the proper sequence should be",
+  "options": [
+   "S R Q P",
+   "Q R S P",
+   "P Q R S",
+   "Q P S R"
+  ],
+  "answer": 3,
+  "solution": "'The clerk left the money on the desk which he should have locked up in the safe' = Q P S R.",
+  "question_hi": "त्रुटि वाला भाग / सही क्रम चुनें: The clerk (P: on the desk; Q: left the money; R: in the safe; S: which he should have locked up), the proper sequence should be",
+  "options_hi": [
+   "S R Q P",
+   "Q R S P",
+   "P Q R S",
+   "Q P S R"
+  ],
+  "solution_hi": "हल: सही वाक्य 'The clerk left the money on the desk which he should have locked up in the safe' है, अर्थात Q P S R।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 General Ability Test (18 Sep 2016) Q35 | https://www.jagranjosh.com/articles/upsc-nda-na-ii-2016-general-ability-test-paper-answer-key-1494511251-1 ; https://www.defenceroger.com/nda/2016-ii/general-ability-test | verified: grammar checked independently",
+  "subject": "English",
+  "topic": "Ordering of Words",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Hardly had my brother descended from the plane (P: when the people; Q: waved and cheered; R: who had come to receive him; S: from the lounge). The proper sequence should be",
+  "options": [
+   "P Q R S",
+   "R S P Q",
+   "R P Q S",
+   "P R S Q"
+  ],
+  "answer": 3,
+  "solution": "'...when the people who had come to receive him from the lounge waved and cheered' = P R S Q.",
+  "question_hi": "त्रुटि वाला भाग / सही क्रम चुनें: Hardly had my brother descended from the plane (P: when the people; Q: waved and cheered; R: who had come to receive him; S: from the lounge). The proper sequence should be",
+  "options_hi": [
+   "P Q R S",
+   "R S P Q",
+   "R P Q S",
+   "P R S Q"
+  ],
+  "solution_hi": "हल: सही क्रम P R S Q है: when the people who had come to receive him from the lounge waved and cheered।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 General Ability Test (18 Sep 2016) Q36 | https://www.jagranjosh.com/articles/upsc-nda-na-ii-2016-general-ability-test-paper-answer-key-1494511251-1 ; https://www.defenceroger.com/nda/2016-ii/general-ability-test | verified: grammar checked independently",
+  "subject": "English",
+  "topic": "Ordering of Words",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The essay (P: like that of the human face; Q: because its variety is infinite; R: is a literary form; S: which is not easy to define). The proper sequence should be",
+  "options": [
+   "P Q R S",
+   "P Q S R",
+   "R S Q P",
+   "R S P Q"
+  ],
+  "answer": 3,
+  "solution": "'The essay is a literary form which is not easy to define, like that of the human face, because its variety is infinite' = R S P Q.",
+  "question_hi": "त्रुटि वाला भाग / सही क्रम चुनें: The essay (P: like that of the human face; Q: because its variety is infinite; R: is a literary form; S: which is not easy to define). The proper sequence should be",
+  "options_hi": [
+   "P Q R S",
+   "P Q S R",
+   "R S Q P",
+   "R S P Q"
+  ],
+  "solution_hi": "हल: सही क्रम R S P Q है: essay एक साहित्यिक रूप है जिसे परिभाषित करना आसान नहीं, क्योंकि इसकी विविधता अनंत है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 General Ability Test (18 Sep 2016) Q37 | https://www.jagranjosh.com/articles/upsc-nda-na-ii-2016-general-ability-test-paper-answer-key-1494511251-1 ; https://www.defenceroger.com/nda/2016-ii/general-ability-test | verified: grammar checked independently",
+  "subject": "English",
+  "topic": "Ordering of Words",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The exhibition committee (P: attractive and useful; Q: to make exhibition; R: making efforts; S: has been). The proper sequence should be",
+  "options": [
+   "Q S R P",
+   "S R Q P",
+   "Q P S R",
+   "S P Q R"
+  ],
+  "answer": 1,
+  "solution": "'The exhibition committee has been making efforts to make exhibition attractive and useful' = S R Q P.",
+  "question_hi": "त्रुटि वाला भाग / सही क्रम चुनें: The exhibition committee (P: attractive and useful; Q: to make exhibition; R: making efforts; S: has been). The proper sequence should be",
+  "options_hi": [
+   "Q S R P",
+   "S R Q P",
+   "Q P S R",
+   "S P Q R"
+  ],
+  "solution_hi": "हल: सही क्रम S R Q P है: committee has been making efforts to make exhibition attractive and useful।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 General Ability Test (18 Sep 2016) Q92 | https://www.jagranjosh.com/articles/upsc-nda-na-ii-2016-general-ability-test-paper-answer-key-1494511251-1 ; https://www.defenceroger.com/nda/2016-ii/general-ability-test | verified: fact-checked forest area ranking; Jagran key corrected",
+  "subject": "Geography",
+  "topic": "Forest Cover",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Arrange the following states in decreasing order of their total area under forest cover: 1. Jharkhand 2. Chhattisgarh 3. Arunachal Pradesh 4. Madhya Pradesh",
+  "options": [
+   "4-3-2-1",
+   "4-2-3-1",
+   "3-4-1-2",
+   "2-1-3-4"
+  ],
+  "answer": 0,
+  "solution": "Forest Survey figures: Madhya Pradesh has the largest forest area, followed by Arunachal Pradesh, then Chhattisgarh, then Jharkhand: 4-3-2-1.",
+  "question_hi": "निम्नलिखित राज्यों को वन आवरण के कुल क्षेत्रफल के घटते क्रम में रखें: 1. झारखंड 2. छत्तीसगढ़ 3. अरुणाचल प्रदेश 4. मध्य प्रदेश",
+  "options_hi": [
+   "4-3-2-1",
+   "4-2-3-1",
+   "3-4-1-2",
+   "2-1-3-4"
+  ],
+  "solution_hi": "हल: वन क्षेत्रफल में मध्य प्रदेश सबसे आगे है, फिर अरुणाचल प्रदेश, छत्तीसगढ़ और झारखंड: 4-3-2-1।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 General Ability Test (18 Sep 2016) Q106 | https://www.jagranjosh.com/articles/upsc-nda-na-ii-2016-general-ability-test-paper-answer-key-1494511251-1 ; https://www.defenceroger.com/nda/2016-ii/general-ability-test | verified: recomputed SHM condition",
+  "subject": "Physics",
+  "topic": "Simple Harmonic Motion",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following four particles, whose displacement x and acceleration a_x are related as follows, is executing simple harmonic motion?",
+  "options": [
+   "a_x = +3x",
+   "a_x = +3x^2",
+   "a_x = -3x^2",
+   "a_x = -3x"
+  ],
+  "answer": 3,
+  "solution": "SHM requires acceleration proportional to displacement and directed opposite to it: a=-omega^2 x, here a_x=-3x.",
+  "question_hi": "निम्नलिखित चार कणों में से कौन-सा सरल आवर्त गति कर रहा है, जिनके विस्थापन x और त्वरण a_x का संबंध इस प्रकार है?",
+  "options_hi": [
+   "a_x = +3x",
+   "a_x = +3x^2",
+   "a_x = -3x^2",
+   "a_x = -3x"
+  ],
+  "solution_hi": "हल: सरल आवर्त गति में त्वरण विस्थापन के समानुपाती और विपरीत दिशा में होता है: a_x=-3x।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 General Ability Test (18 Sep 2016) Q108 | https://www.jagranjosh.com/articles/upsc-nda-na-ii-2016-general-ability-test-paper-answer-key-1494511251-1 ; https://www.defenceroger.com/nda/2016-ii/general-ability-test | verified: recomputed v=sqrt(E/rho)",
+  "subject": "Physics",
+  "topic": "Sound",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following statements is correct?",
+  "options": [
+   "The speed of sound waves in a medium depends upon the elastic property of the medium but not on inertia property",
+   "The speed of sound waves in a medium depends upon the inertia property of the medium but not on elastic property",
+   "The speed of sound waves in a medium depends neither on its elastic property nor on its inertia property",
+   "The speed of sound waves in a medium depends both on elastic and inertia properties of the medium"
+  ],
+  "answer": 3,
+  "solution": "Sound speed v=sqrt(elastic modulus/density): it depends on both the elastic property and inertia (density) of the medium.",
+  "question_hi": "निम्नलिखित में से कौन-सा कथन सही है?",
+  "options_hi": [
+   "ध्वनि तरंगों की चाल माध्यम के प्रत्यास्थ गुण पर निर्भर करती है, जड़त्व गुण पर नहीं",
+   "ध्वनि तरंगों की चाल माध्यम के जड़त्व गुण पर निर्भर करती है, प्रत्यास्थ गुण पर नहीं",
+   "ध्वनि तरंगों की चाल न प्रत्यास्थ गुण पर निर्भर करती है न जड़त्व गुण पर",
+   "ध्वनि तरंगों की चाल माध्यम के प्रत्यास्थ और जड़त्व दोनों गुणों पर निर्भर करती है"
+  ],
+  "solution_hi": "हल: ध्वनि की चाल v=sqrt(प्रत्यास्थ मापांक/घनत्व) है; यह दोनों गुणों पर निर्भर करती है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 General Ability Test (18 Sep 2016) Q109 | https://www.jagranjosh.com/articles/upsc-nda-na-ii-2016-general-ability-test-paper-answer-key-1494511251-1 ; https://www.defenceroger.com/nda/2016-ii/general-ability-test | verified: fact-checked pitch vs loudness",
+  "subject": "Physics",
+  "topic": "Sound",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following statements is not correct?",
+  "options": [
+   "Pitch of a sound is its characteristic by which we can generally differentiate between a male voice and a female voice",
+   "The loudness of sound is related to its frequency",
+   "A musical sound has certain well defined frequencies which are generally harmonics of a fundamental frequency",
+   "The timbre of a particular musical sound is related to the wave form of the sound wave"
+  ],
+  "answer": 1,
+  "solution": "Loudness is related to amplitude (intensity), not frequency; frequency determines pitch. So statement (b) is not correct.",
+  "question_hi": "निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+  "options_hi": [
+   "ध्वनि का तारत्व वह विशेषता है जिससे सामान्यतः पुरुष और महिला आवाज़ में अंतर किया जा सकता है",
+   "ध्वनि की प्रबलता उसकी आवृत्ति से संबंधित है",
+   "संगीतमय ध्वनि की निश्चित आवृत्तियाँ होती हैं जो सामान्यतः मूल आवृत्ति के हार्मोनिक होती हैं",
+   "किसी संगीतमय ध्वनि की गुणता (timbre) ध्वनि तरंग के तरंग-रूप से संबंधित है"
+  ],
+  "solution_hi": "हल: प्रबलता आयाम (तीव्रता) से संबंधित है, आवृत्ति से नहीं; आवृत्ति तारत्व तय करती है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 General Ability Test (18 Sep 2016) Q113 | https://www.jagranjosh.com/articles/upsc-nda-na-ii-2016-general-ability-test-paper-answer-key-1494511251-1 ; https://www.defenceroger.com/nda/2016-ii/general-ability-test | verified: recomputed resistor combination",
+  "subject": "Physics",
+  "topic": "Electricity",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "When three resistors, each having resistance r, are connected in parallel, their resultant resistance is x. If these three resistances are connected in series, the total resistance will be",
+  "options": [
+   "3x",
+   "3rx",
+   "9x",
+   "3/x"
+  ],
+  "answer": 2,
+  "solution": "Parallel: x=r/3, so r=3x. Series total=3r=9x.",
+  "question_hi": "जब r प्रतिरोध वाले तीन प्रतिरोधक समांतर क्रम में जोड़े जाते हैं, तो परिणामी प्रतिरोध x है। यदि ये तीनों श्रेणी क्रम में जोड़े जाएँ, तो कुल प्रतिरोध होगा",
+  "options_hi": [
+   "3x",
+   "3rx",
+   "9x",
+   "3/x"
+  ],
+  "solution_hi": "हल: समांतर में x=r/3, अतः r=3x। श्रेणी में कुल=3r=9x।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 General Ability Test (18 Sep 2016) Q114 | https://www.jagranjosh.com/articles/upsc-nda-na-ii-2016-general-ability-test-paper-answer-key-1494511251-1 ; https://www.defenceroger.com/nda/2016-ii/general-ability-test | verified: fact-checked NEP features",
+  "subject": "History",
+  "topic": "World History",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following was/were the feature(s) of Lenin's New Economic Policy (NEP) for the Soviet Union? 1. Private retail trading was strictly forbidden 2. Private enterprise was strictly forbidden 3. Peasants were not allowed to sell their surplus 4. To secure liquid capital, concessions were allowed to foreign capitalists, but the State retained the option of purchasing the products of such concerns",
+  "options": [
+   "1 only",
+   "2 and 3",
+   "1, 2 and 4",
+   "4 only"
+  ],
+  "answer": 3,
+  "solution": "The NEP (1921) allowed private retail trade, small private enterprise and peasants selling surplus after tax; foreign concessions were allowed with state purchase option. Only statement 4 is correct.",
+  "question_hi": "सोवियत संघ के लिए लेनिन की नई आर्थिक नीति (NEP) की विशेषता/विशेषताएँ कौन-सी थी/थीं? 1. निजी खुदरा व्यापार पूर्णतः वर्जित था 2. निजी उद्यम पूर्णतः वर्जित था 3. किसानों को अपना अधिशेष बेचने की अनुमति नहीं थी 4. तरल पूँजी के लिए विदेशी पूँजीपतियों को रियायतें दी गईं, पर राज्य के पास उत्पाद खरीदने का विकल्प रहा",
+  "options_hi": [
+   "केवल 1",
+   "2 और 3",
+   "1, 2 और 4",
+   "केवल 4"
+  ],
+  "solution_hi": "हल: NEP (1921) में निजी खुदरा व्यापार, छोटे निजी उद्यम और कर के बाद अधिशेष बेचना अनुमत था; विदेशी रियायतें राज्य-खरीद विकल्प के साथ थीं। केवल कथन 4 सही है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 General Ability Test (18 Sep 2016) Q115 | https://www.jagranjosh.com/articles/upsc-nda-na-ii-2016-general-ability-test-paper-answer-key-1494511251-1 ; https://www.defenceroger.com/nda/2016-ii/general-ability-test | verified: fact-checked causes",
+  "subject": "History",
+  "topic": "World History",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following was/were the reasons for the defeat of British during the American War of Independence? 1. The remoteness of the American Continent and the lack of good roads 2. The British authorities failed to rally the loyalist Americans 3. The Americans benefited from the extraordinary military leadership of George Washington 4. The Americans had access to superior arms and ammunition",
+  "options": [
+   "1, 2 and 4",
+   "3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 3,
+  "solution": "Distance/logistics, failure to mobilise loyalists and Washington's leadership are standard causes; Americans did not have superior arms. Hence 1, 2 and 3.",
+  "question_hi": "अमेरिकी स्वतंत्रता संग्राम में अंग्रेज़ों की हार के कारण कौन-से थे? 1. अमेरिकी महाद्वीप की दूरी और अच्छे मार्गों का अभाव 2. ब्रिटिश अधिकारी वफ़ादार अमेरिकियों को संगठित नहीं कर सके 3. अमेरिकियों को जॉर्ज वाशिंगटन के असाधारण सैन्य नेतृत्व का लाभ मिला 4. अमेरिकियों के पास श्रेष्ठ हथियार और गोला-बारूद था",
+  "options_hi": [
+   "1, 2 और 4",
+   "केवल 3",
+   "केवल 2 और 3",
+   "1, 2 और 3"
+  ],
+  "solution_hi": "हल: दूरी/रसद, वफ़ादारों को न जुटा पाना और वाशिंगटन का नेतृत्व मान्य कारण हैं; अमेरिकियों के हथियार श्रेष्ठ नहीं थे। अतः 1, 2 और 3।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 General Ability Test (18 Sep 2016) Q116 | https://www.jagranjosh.com/articles/upsc-nda-na-ii-2016-general-ability-test-paper-answer-key-1494511251-1 ; https://www.defenceroger.com/nda/2016-ii/general-ability-test | verified: fact-checked statements",
+  "subject": "History",
+  "topic": "World History",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The industrial revolution in England had a profound impact on the lives of people. Which of the following statements are correct about that? 1. Women were the main workers in the silk, lace-making and knitting industries 2. Factory managers were well aware of the health risks of industrial work on children 3. Children were often employed in textile factories 4. The novel 'Hard Times' by Charles Dickens was a severe critique of the horrors of industrialization",
+  "options": [
+   "1 and 3 only",
+   "1 and 2",
+   "1, 3 and 4",
+   "3 and 4 only"
+  ],
+  "answer": 2,
+  "solution": "Women dominated silk/lace/knitting, child labour in textile mills was common, and Hard Times (1854) attacked industrial conditions. Statement 2 is not accepted. Hence 1, 3 and 4.",
+  "question_hi": "इंग्लैंड में औद्योगिक क्रांति का लोगों के जीवन पर गहरा प्रभाव पड़ा। इसके बारे में कौन-से कथन सही हैं? 1. रेशम, लेस और बुनाई उद्योगों में महिलाएँ मुख्य श्रमिक थीं 2. कारखाना प्रबंधक बच्चों पर औद्योगिक कार्य के स्वास्थ्य जोखिमों से भली-भाँति परिचित थे 3. कपड़ा कारखानों में अक्सर बच्चे नियोजित होते थे 4. चार्ल्स डिकेंस का उपन्यास 'Hard Times' औद्योगीकरण की भयावहता की कठोर आलोचना था",
+  "options_hi": [
+   "केवल 1 और 3",
+   "1 और 2",
+   "1, 3 और 4",
+   "केवल 3 और 4"
+  ],
+  "solution_hi": "हल: रेशम/लेस/बुनाई में महिलाएँ प्रमुख थीं, कपड़ा मिलों में बाल श्रम आम था और Hard Times औद्योगिक दशाओं की आलोचना था। अतः 1, 3 और 4।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 General Ability Test (18 Sep 2016) Q117 | https://www.jagranjosh.com/articles/upsc-nda-na-ii-2016-general-ability-test-paper-answer-key-1494511251-1 ; https://www.defenceroger.com/nda/2016-ii/general-ability-test | verified: fact-checked both statements",
+  "subject": "History",
+  "topic": "World History",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the following statements: 1. British colonialism continued to grow steadily in the 18th and 19th centuries 2. Raw cotton for the textile industry in Britain during the industrial revolution needed to be imported. Which of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "solution": "British colonial expansion continued through the 18th-19th centuries, and Britain, growing no cotton, imported raw cotton for its mills. Both are correct.",
+  "question_hi": "निम्नलिखित कथनों पर विचार करें: 1. 18वीं और 19वीं शताब्दी में ब्रिटिश उपनिवेशवाद लगातार बढ़ता रहा 2. औद्योगिक क्रांति के दौरान ब्रिटेन के वस्त्र उद्योग के लिए कच्ची कपास आयात करनी पड़ती थी। उपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1 न 2"
+  ],
+  "solution_hi": "हल: ब्रिटिश उपनिवेशवाद 18वीं-19वीं शताब्दी में बढ़ता रहा और ब्रिटेन को कच्ची कपास आयात करनी पड़ती थी। दोनों सही हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 General Ability Test (18 Sep 2016) Q121 | https://www.jagranjosh.com/articles/upsc-nda-na-ii-2016-general-ability-test-paper-answer-key-1494511251-1 ; https://www.defenceroger.com/nda/2016-ii/general-ability-test | verified: fact-checked Meiji industrial labour",
+  "subject": "History",
+  "topic": "World History",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In the 19th century, the majority of the workers in Japan's modern industries were mainly",
+  "options": [
+   "Japanese men and children",
+   "Japanese women and Chinese men",
+   "women",
+   "Japanese and Chinese men"
+  ],
+  "answer": 2,
+  "solution": "Women (largely young women from rural families) formed the majority of Japan's early modern industrial workforce, especially in textiles.",
+  "question_hi": "19वीं शताब्दी में जापान के आधुनिक उद्योगों के अधिकांश श्रमिक मुख्यतः थे",
+  "options_hi": [
+   "जापानी पुरुष और बच्चे",
+   "जापानी महिलाएँ और चीनी पुरुष",
+   "महिलाएँ",
+   "जापानी और चीनी पुरुष"
+  ],
+  "solution_hi": "हल: जापान के प्रारंभिक आधुनिक उद्योगों, विशेषकर वस्त्र उद्योग, में महिलाएँ अधिकांश श्रमिक थीं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 General Ability Test (18 Sep 2016) Q126 | https://www.jagranjosh.com/articles/upsc-nda-na-ii-2016-general-ability-test-paper-answer-key-1494511251-1 ; https://www.defenceroger.com/nda/2016-ii/general-ability-test | verified: fact-checked project locations",
+  "subject": "Geography",
+  "topic": "Power Projects",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Match List I with List II: A. Sasan B. Mundra C. Tilaiya D. Krishnapatnam (ultra mega power projects) with States: 1. Gujarat 2. Madhya Pradesh 3. Andhra Pradesh 4. Jharkhand. Code A B C D:",
+  "options": [
+   "2 4 1 3",
+   "3 4 1 2",
+   "2 1 4 3",
+   "3 1 4 2"
+  ],
+  "answer": 2,
+  "solution": "Sasan-Madhya Pradesh (2), Mundra-Gujarat (1), Tilaiya-Jharkhand (4), Krishnapatnam-Andhra Pradesh (3): 2 1 4 3.",
+  "question_hi": "सूची I को सूची II से मिलाएँ: A. सासन B. मुंद्रा C. तिलैया D. कृष्णपटनम (अल्ट्रा मेगा विद्युत परियोजनाएँ) और राज्य: 1. गुजरात 2. मध्य प्रदेश 3. आंध्र प्रदेश 4. झारखंड। कूट A B C D:",
+  "options_hi": [
+   "2 4 1 3",
+   "3 4 1 2",
+   "2 1 4 3",
+   "3 1 4 2"
+  ],
+  "solution_hi": "हल: सासन-मध्य प्रदेश, मुंद्रा-गुजरात, तिलैया-झारखंड, कृष्णपटनम-आंध्र प्रदेश: 2 1 4 3।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 General Ability Test (18 Sep 2016) Q131 | https://www.jagranjosh.com/articles/upsc-nda-na-ii-2016-general-ability-test-paper-answer-key-1494511251-1 ; https://www.defenceroger.com/nda/2016-ii/general-ability-test | verified: fact-checked resistivity; Jagran key corrected",
+  "subject": "Physics",
+  "topic": "Units and Electricity",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following statements is not correct?",
+  "options": [
+   "The SI unit of charge is ampere-second",
+   "Debye is the unit of dipole moment",
+   "Resistivity of a wire of length l and area of cross-section a depends upon both l and a",
+   "The kinetic energy of an electron of mass m kg and charge e coulomb, when accelerated through a potential difference of V volt, is eV joule"
+  ],
+  "answer": 2,
+  "solution": "Resistivity depends on material (and temperature), not on length or area; resistance R=rho l/a does. Ampere-second=coulomb and Debye is a dipole-moment unit. So (c) is not correct.",
+  "question_hi": "निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+  "options_hi": [
+   "आवेश का SI मात्रक ऐंपियर-सेकंड है",
+   "डिबाई द्विध्रुव आघूर्ण का मात्रक है",
+   "लंबाई l और अनुप्रस्थ-काट क्षेत्रफल a वाले तार की प्रतिरोधकता l और a दोनों पर निर्भर करती है",
+   "m kg द्रव्यमान और e कूलॉम आवेश वाले इलेक्ट्रॉन की गतिज ऊर्जा, V वोल्ट विभवांतर से त्वरित होने पर, eV जूल होती है"
+  ],
+  "solution_hi": "हल: प्रतिरोधकता पदार्थ पर निर्भर करती है, लंबाई या क्षेत्रफल पर नहीं; प्रतिरोध R=rho l/a उन पर निर्भर करता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 General Ability Test (18 Sep 2016) Q132 | https://www.jagranjosh.com/articles/upsc-nda-na-ii-2016-general-ability-test-paper-answer-key-1494511251-1 ; https://www.defenceroger.com/nda/2016-ii/general-ability-test | verified: recomputed kinematics",
+  "subject": "Physics",
+  "topic": "Kinematics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Two balls A and B are thrown simultaneously, A vertically upward with a speed of 20 m/s from the ground and B vertically downward from a height of 40 m with the same speed and along the same line of motion. At what point do the two balls collide (g=9.8 m/s^2)?",
+  "options": [
+   "The balls will collide after 3 s at a height of 30.2 m from the ground",
+   "The balls will collide after 2 s at a height of 20.1 m from the ground",
+   "The balls will collide after 1 s at a height of 15.1 m from the ground",
+   "The balls will collide after 5 s at a height of 20 m from the ground"
+  ],
+  "answer": 2,
+  "solution": "Heights: A: 20t-4.9t^2; B: 40-20t-4.9t^2. Equating gives 40t=40, t=1 s, height=20-4.9=15.1 m.",
+  "question_hi": "दो गेंदें A और B एक साथ फेंकी जाती हैं: A भूमि से 20 m/s से ऊर्ध्वाधर ऊपर और B 40 m ऊँचाई से उसी चाल से ऊर्ध्वाधर नीचे, एक ही गति-रेखा पर। गेंदें कहाँ टकराएँगी (g=9.8 m/s^2)?",
+  "options_hi": [
+   "गेंदें 3 s बाद भूमि से 30.2 m ऊँचाई पर टकराएँगी",
+   "गेंदें 2 s बाद भूमि से 20.1 m ऊँचाई पर टकराएँगी",
+   "गेंदें 1 s बाद भूमि से 15.1 m ऊँचाई पर टकराएँगी",
+   "गेंदें 5 s बाद भूमि से 20 m ऊँचाई पर टकराएँगी"
+  ],
+  "solution_hi": "हल: ऊँचाइयाँ बराबर रखने पर 40t=40, t=1 s और ऊँचाई=20-4.9=15.1 m।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 General Ability Test (18 Sep 2016) Q137 | https://www.jagranjosh.com/articles/upsc-nda-na-ii-2016-general-ability-test-paper-answer-key-1494511251-1 ; https://www.defenceroger.com/nda/2016-ii/general-ability-test | verified: fact-checked per-capita arable land",
+  "subject": "Geography",
+  "topic": "Agriculture",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following is the correct descending order of countries in terms of per capita availability of arable land?",
+  "options": [
+   "India - China - Brazil",
+   "China - Brazil - India",
+   "Brazil - China - India",
+   "Brazil - India - China"
+  ],
+  "answer": 3,
+  "solution": "Per capita arable land is highest in Brazil (~0.8 ha), next India (~0.12 ha), then China (~0.08 ha): Brazil-India-China.",
+  "question_hi": "प्रति व्यक्ति कृषि-योग्य भूमि की उपलब्धता के आधार पर देशों का सही घटता क्रम कौन-सा है?",
+  "options_hi": [
+   "भारत - चीन - ब्राज़ील",
+   "चीन - ब्राज़ील - भारत",
+   "ब्राज़ील - चीन - भारत",
+   "ब्राज़ील - भारत - चीन"
+  ],
+  "solution_hi": "हल: प्रति व्यक्ति कृषि-योग्य भूमि ब्राज़ील में सबसे अधिक, फिर भारत और फिर चीन में है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 General Ability Test (18 Sep 2016) Q138 | https://www.jagranjosh.com/articles/upsc-nda-na-ii-2016-general-ability-test-paper-answer-key-1494511251-1 ; https://www.defenceroger.com/nda/2016-ii/general-ability-test | verified: fact-checked landforms; Jagran key corrected",
+  "subject": "Geography",
+  "topic": "Geomorphology",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Match List I (Geomorphic Agent) with List II (Feature): A. Ground water B. Running water C. Glacier D. Wind; 1. Plunge pool 2. Horns 3. Playas 4. Lapies. Code A B C D:",
+  "options": [
+   "4 1 2 3",
+   "3 2 1 4",
+   "3 1 2 4",
+   "4 2 1 3"
+  ],
+  "answer": 0,
+  "solution": "Ground water-lapies (4), running water-plunge pool (1), glacier-horns (2), wind-playas (3): 4 1 2 3.",
+  "question_hi": "सूची I (भू-आकृतिक कारक) को सूची II (विशेषता) से मिलाएँ: A. भूमिगत जल B. बहता जल C. हिमनद D. पवन; 1. प्लंज पूल 2. हॉर्न 3. प्लाया 4. लैपीज़। कूट A B C D:",
+  "options_hi": [
+   "4 1 2 3",
+   "3 2 1 4",
+   "3 1 2 4",
+   "4 2 1 3"
+  ],
+  "solution_hi": "हल: भूमिगत जल-लैपीज़, बहता जल-प्लंज पूल, हिमनद-हॉर्न, पवन-प्लाया: 4 1 2 3।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2016,
+  "source": "NDA & NA (II) 2016 General Ability Test (18 Sep 2016) Q140 | https://www.jagranjosh.com/articles/upsc-nda-na-ii-2016-general-ability-test-paper-answer-key-1494511251-1 ; https://www.defenceroger.com/nda/2016-ii/general-ability-test | verified: fact-checked natural regions",
+  "subject": "Geography",
+  "topic": "Natural Regions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following statement(s) concerning natural regions of the world is/are correct? 1. Equatorial climatic regions have less urbanization 2. Mediterranean climatic regions have high level of urbanization 3. Equatorial climatic regions have high concentration of human population 4. Mediterranean climatic regions practice plantation farming",
+  "options": [
+   "1 and 2 only",
+   "1, 2 and 3",
+   "2 and 4",
+   "1 only"
+  ],
+  "answer": 0,
+  "solution": "Equatorial regions have sparse population and low urbanization; Mediterranean regions are highly urbanized and practise intensive (not plantation) farming. Hence 1 and 2 only.",
+  "question_hi": "विश्व के प्राकृतिक प्रदेशों के बारे में कौन-सा/से कथन सही है/हैं? 1. विषुवतीय जलवायु प्रदेशों में नगरीकरण कम है 2. भूमध्यसागरीय जलवायु प्रदेशों में नगरीकरण का स्तर ऊँचा है 3. विषुवतीय जलवायु प्रदेशों में मानव जनसंख्या का संकेंद्रण अधिक है 4. भूमध्यसागरीय जलवायु प्रदेशों में बागान कृषि होती है",
+  "options_hi": [
+   "केवल 1 और 2",
+   "1, 2 और 3",
+   "2 और 4",
+   "केवल 1"
+  ],
+  "solution_hi": "हल: विषुवतीय प्रदेशों में जनसंख्या विरल और नगरीकरण कम है; भूमध्यसागरीय प्रदेश अत्यधिक नगरीकृत हैं और वहाँ गहन कृषि होती है, बागान कृषि नहीं।"
+ }
+]
