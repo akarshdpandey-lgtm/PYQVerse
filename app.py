@@ -1582,13 +1582,39 @@ def iter_seed_items():
                 yield it
 
 
-def init_db():
+def ensure_schema():
+    """Create/migrate tables only (fast). Runs synchronously at boot so a
+    fresh instance never serves routes against a DB missing new tables
+    (production: /api/updates 500'd with exam_updates missing while the
+    background seed thread was still starting). Bank seeding stays in
+    the background thread in init_db()."""
     db = DB()
+    # Some schema statements reference columns _migrate adds to existing
+    # tables (questions.chapter/session/shift/paper, users.google_sub).
+    # On production those tables predate the columns, so a plain run died
+    # on idx_questions_chapter (UndefinedColumn) and every later
+    # statement - exam_updates included - never ran, which also killed
+    # background seeding. Run what works, migrate, then retry the rest.
+    failed = []
     for stmt in _schema(db.postgres).split(";"):
-        if stmt.strip():
+        if not stmt.strip():
+            continue
+        try:
             db.execute(stmt)
-    db.commit()
+            db.commit()
+        except Exception:
+            db.rollback()
+            failed.append(stmt)
     _migrate(db)
+    for stmt in failed:
+        db.execute(stmt)
+    db.commit()
+    db.close()
+
+
+def init_db():
+    ensure_schema()
+    db = DB()
     # Pre-existing rows (production had ~14k): remember them so the same
     # streaming pass can backfill Hindi/subject/topic/metadata into them
     # without a second full-bank scan.
@@ -3216,7 +3242,36 @@ _FACET_EXCLUDE = {
 }
 
 
-def _question_where(user, exclude=None):
+_INT_FILTERS = {"exam", "subject", "topic", "year", "difficulty"}
+
+
+def _coerce_filter_values(db, key, vals):
+    """Integer-column filters must reach Postgres as ints, not strings:
+    production 500'd on /api/questions?exam=GATE-EC (InvalidTextRepresentation)
+    because query-string values were passed through raw. Exam codes resolve
+    to ids; difficulty words map via _difficulty; anything unresolvable
+    yields no values, which the caller turns into an empty result."""
+    if key not in _INT_FILTERS:
+        return vals
+    out = []
+    for v in vals:
+        if key == "difficulty" and not v.lstrip("-").isdigit():
+            out.append(_difficulty(v))
+            continue
+        try:
+            out.append(int(v))
+            continue
+        except ValueError:
+            pass
+        if key == "exam" and db is not None:
+            row = db.execute("SELECT id FROM exams WHERE code=?",
+                             (v.upper(),)).fetchone()
+            if row:
+                out.append(row["id"])
+    return out
+
+
+def _question_where(user, exclude=None, db=None):
     """(clauses, params) for the current request's filters.
     exclude drops one dimension (facet-count computation)."""
     excluded = _FACET_EXCLUDE.get(exclude, {exclude} if exclude else set())
@@ -3224,8 +3279,10 @@ def _question_where(user, exclude=None):
     for key, col in _FILTER_COLS.items():
         if key in excluded:
             continue
-        vals = _filter_values(key)
-        if vals:
+        vals = _coerce_filter_values(db, key, _filter_values(key))
+        if _filter_values(key) and not vals:
+            clauses.append("1=0")
+        elif vals:
             clauses.append("%s IN (%s)" % (col, ",".join("?" * len(vals))))
             params.extend(vals)
     if exclude != "status":
@@ -3264,7 +3321,7 @@ def questions_list():
     statuses = [v for v in _filter_values("status") if v in _STATUS_VALUES]
     if statuses and not user:
         return jsonify({"error": msg("login_required")}), 401
-    clauses, params = _question_where(user)
+    clauses, params = _question_where(user, db=db)
     where = _where_sql(clauses)
     total = db.execute("SELECT COUNT(*) AS n FROM questions q" + where,
                        params).fetchone()["n"]
@@ -3320,7 +3377,7 @@ def question_filters():
     user = current_user()
 
     def facet(dim, select, group, order, extra_where=""):
-        clauses, params = _question_where(user, exclude=dim)
+        clauses, params = _question_where(user, exclude=dim, db=db)
         if extra_where:
             clauses = clauses + [extra_where]
         sql = ("SELECT " + select + ", COUNT(*) AS n FROM questions q "
@@ -3331,7 +3388,7 @@ def question_filters():
                " ORDER BY " + order)
         return [dict(r) for r in db.execute(sql, params)]
 
-    clauses, params = _question_where(user)
+    clauses, params = _question_where(user, db=db)
     total = db.execute("SELECT COUNT(*) AS n FROM questions q" +
                        _where_sql(clauses), params).fetchone()["n"]
     out = {
@@ -3365,7 +3422,7 @@ def question_filters():
     }
     if user:
         for st in _STATUS_VALUES:
-            clauses, params = _question_where(user, exclude="status")
+            clauses, params = _question_where(user, exclude="status", db=db)
             clause, p = _status_clause(st, user["id"])
             clauses = clauses + [clause]
             n = db.execute("SELECT COUNT(*) AS n FROM questions q" +
@@ -6239,6 +6296,11 @@ def not_found(_err):
 if os.environ.get("PYQVERSE_SEED_SYNC") == "1":
     init_db()
 else:
+    try:
+        ensure_schema()
+    except Exception:
+        import traceback
+        traceback.print_exc()
     import threading
 
     def _seed_in_background():
