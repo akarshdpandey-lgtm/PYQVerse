@@ -1,0 +1,366 @@
+[
+ {
+  "exam": "CAT",
+  "year": 2000,
+  "source": "CAT 2000 Q65 https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2000-paper/",
+  "subject": "Quantitative Aptitude",
+  "topic": "Number System",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Let x, y and z be distinct integers that are odd and positive. Which one of the following statements cannot be true?",
+  "options": [
+   "xyz^2 is odd",
+   "(x - y)^2 z is even",
+   "(x + y - z)^2 (x + y) is even",
+   "(x - y)(y + z)(x + y - z) is odd"
+  ],
+  "answer": 3,
+  "solution": "x - y is even (difference of two odds), so (x - y)(y + z)(x + y - z) is even and cannot be odd. The other three statements hold.",
+  "question_hi": "मान लीजिए x, y और z भिन्न पूर्णांक हैं जो विषम और धनात्मक हैं। निम्नलिखित में से कौन-सा कथन सत्य नहीं हो सकता?",
+  "options_hi": [
+   "xyz^2 विषम है",
+   "(x - y)^2 z सम है",
+   "(x + y - z)^2 (x + y) सम है",
+   "(x - y)(y + z)(x + y - z) विषम है"
+  ],
+  "solution_hi": "x - y सम है (दो विषम संख्याओं का अंतर), इसलिए (x - y)(y + z)(x + y - z) सम है और विषम नहीं हो सकता। अन्य तीन कथन सत्य हैं।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2000,
+  "source": "CAT 2000 Q87 https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2000-paper/",
+  "subject": "Quantitative Aptitude",
+  "topic": "Functions",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "For a real number x, let f(x) = 1/(1 + x) if x is non-negative, and f(x) = 1 + x if x is negative. Let f_n(x) = f(f_{n-1}(x)) for n = 2, 3, ... What is the value of the product f(2) f_2(2) f_3(2) f_4(2) f_5(2)?",
+  "options": [
+   "1/3",
+   "3",
+   "1/18",
+   "None of these"
+  ],
+  "answer": 2,
+  "solution": "f(2)=1/3, f_2(2)=3/4, f_3(2)=4/7, f_4(2)=7/11, f_5(2)=11/18. Their product telescopes to 1/18.",
+  "question_hi": "वास्तविक संख्या x के लिए, यदि x ऋणात्मक नहीं है तो f(x) = 1/(1 + x), और यदि x ऋणात्मक है तो f(x) = 1 + x मानिए। n = 2, 3, ... के लिए f_n(x) = f(f_{n-1}(x)) हो। गुणनफल f(2) f_2(2) f_3(2) f_4(2) f_5(2) का मान क्या है?",
+  "options_hi": [
+   "1/3",
+   "3",
+   "1/18",
+   "इनमें से कोई नहीं"
+  ],
+  "solution_hi": "f(2)=1/3, f_2(2)=3/4, f_3(2)=4/7, f_4(2)=7/11, f_5(2)=11/18। इनका गुणनफल 1/18 बनता है।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2000,
+  "source": "CAT 2000 Q88 https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2000-paper/",
+  "subject": "Quantitative Aptitude",
+  "topic": "Functions",
+  "type": "MCQ",
+  "difficulty": 4,
+  "question": "For a real number x, let f(x) = 1/(1 + x) if x is non-negative, and f(x) = 1 + x if x is negative. Let f_n(x) = f(f_{n-1}(x)) for n = 2, 3, ... If r is an integer with r >= 2, then what is the value of f_{r-1}(-r) + f_r(-r) + f_{r+1}(-r)?",
+  "options": [
+   "-1",
+   "0",
+   "1",
+   "None of these"
+  ],
+  "answer": 1,
+  "solution": "Starting from -r, each application of f adds 1 while the value stays negative: f_{r-1}(-r) = -1, f_r(-r) = f(-1) = 0, f_{r+1}(-r) = f(0) = 1. The sum is 0.",
+  "question_hi": "वास्तविक संख्या x के लिए, यदि x ऋणात्मक नहीं है तो f(x) = 1/(1 + x), और यदि x ऋणात्मक है तो f(x) = 1 + x मानिए। n = 2, 3, ... के लिए f_n(x) = f(f_{n-1}(x)) हो। यदि r पूर्णांक है और r >= 2, तो f_{r-1}(-r) + f_r(-r) + f_{r+1}(-r) का मान क्या है?",
+  "options_hi": [
+   "-1",
+   "0",
+   "1",
+   "इनमें से कोई नहीं"
+  ],
+  "solution_hi": "-r से शुरू करके, जब तक मान ऋणात्मक रहता है, f का प्रत्येक प्रयोग 1 जोड़ता है: f_{r-1}(-r) = -1, f_r(-r) = f(-1) = 0, f_{r+1}(-r) = f(0) = 1। योग 0 है।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2000,
+  "source": "CAT 2000 Q95 https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2000-paper/",
+  "subject": "Quantitative Aptitude",
+  "topic": "Algebra",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If x^2 + y^2 = 0.1 and |x - y| = 0.2, then |x| + |y| is equal to",
+  "options": [
+   "0.3",
+   "0.4",
+   "0.2",
+   "0.6"
+  ],
+  "answer": 1,
+  "solution": "(x-y)^2 = 0.04 = x^2+y^2-2xy = 0.1-2xy, so xy = 0.03. Then (|x|+|y|)^2 = x^2+y^2+2|xy| = 0.1+0.06 = 0.16, giving |x|+|y| = 0.4.",
+  "question_hi": "यदि x^2 + y^2 = 0.1 और |x - y| = 0.2, तो |x| + |y| बराबर है",
+  "options_hi": [
+   "0.3",
+   "0.4",
+   "0.2",
+   "0.6"
+  ],
+  "solution_hi": "(x-y)^2 = 0.04 = x^2+y^2-2xy = 0.1-2xy, इसलिए xy = 0.03। तब (|x|+|y|)^2 = x^2+y^2+2|xy| = 0.16, इसलिए |x|+|y| = 0.4।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2000,
+  "source": "CAT 2000 Q100 https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2000-paper/",
+  "subject": "Quantitative Aptitude",
+  "topic": "Algebra - Cubic Equations",
+  "type": "MCQ",
+  "difficulty": 4,
+  "question": "If the equation x^3 - a x^2 + b x - a = 0 has three real roots, then it must be the case that",
+  "options": [
+   "b = 1",
+   "b ≠ 1",
+   "a = 1",
+   "a ≠ 1"
+  ],
+  "answer": 1,
+  "solution": "If b = 1, the equation becomes x^2(x-a) + (x-a) = (x-a)(x^2+1) = 0, which has only one real root. So three real roots require b ≠ 1.",
+  "question_hi": "यदि समीकरण x^3 - a x^2 + b x - a = 0 के तीन वास्तविक मूल हैं, तो अवश्य होगा कि",
+  "options_hi": [
+   "b = 1",
+   "b ≠ 1",
+   "a = 1",
+   "a ≠ 1"
+  ],
+  "solution_hi": "यदि b = 1, तो समीकरण x^2(x-a) + (x-a) = (x-a)(x^2+1) = 0 बनता है, जिसका केवल एक वास्तविक मूल है। इसलिए तीन वास्तविक मूलों के लिए b ≠ 1 आवश्यक है।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2000,
+  "source": "CAT 2000 Q105 https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2000-paper/",
+  "subject": "Quantitative Aptitude",
+  "topic": "Functions",
+  "type": "MCQ",
+  "difficulty": 4,
+  "question": "The set of all positive integers is the union of two disjoint subsets: {f(1), f(2), ..., f(n), ...} and {g(1), g(2), ..., g(n), ...}, where f(1) < f(2) < ... < f(n) < ..., g(1) < g(2) < ... < g(n) < ..., and g(n) = f(f(n)) + 1 for all n >= 1. What is the value of g(1)?",
+  "options": [
+   "0",
+   "2",
+   "1",
+   "Cannot be determined"
+  ],
+  "answer": 1,
+  "solution": "If f(1) >= 2 then 1 must be g(1), but g(1) = f(f(1))+1 > 1, impossible. Hence f(1) = 1 and g(1) = f(f(1))+1 = f(1)+1 = 2.",
+  "question_hi": "सभी धनात्मक पूर्णांकों का समुच्चय दो असंयुक्त उपसमुच्चयों का संघ है: {f(1), f(2), ..., f(n), ...} और {g(1), g(2), ..., g(n), ...}, जहाँ f(1) < f(2) < ... और g(1) < g(2) < ..., तथा सभी n >= 1 के लिए g(n) = f(f(n)) + 1। g(1) का मान क्या है?",
+  "options_hi": [
+   "0",
+   "2",
+   "1",
+   "निर्धारित नहीं किया जा सकता"
+  ],
+  "solution_hi": "यदि f(1) >= 2 तो 1 को g(1) होना चाहिए, परंतु g(1) = f(f(1))+1 > 1, असंभव है। अतः f(1) = 1 और g(1) = f(f(1))+1 = 2।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2000,
+  "source": "CAT 2000 Q111 https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2000-paper/",
+  "subject": "Reasoning",
+  "topic": "Critical Reasoning",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "In a recent report, the gross enrolment ratios at the primary level, that is, the number of children enrolled in classes one to five as a proportion of all children aged six to ten, were shown to be very high for most states; in many cases they were way above 100 per cent! These figures are not worth anything, since they are based on the official enrolment data compiled from school records. They might as well stand for 'gross exaggeration ratios'. Which one of the following options best supports the claim that the ratios are exaggerated?",
+  "options": [
+   "The definition of gross enrolment ratio does not exclude, in its numerator, children below six years or above ten years enrolled in classes one to five.",
+   "A school attendance study found that many children enrolled in the school records were not meeting a minimum attendance requirement of 80 per cent.",
+   "A study estimated that close to 22 per cent of children enrolled in the class one records were below six years of age and still to start going to school.",
+   "Demographic surveys show shifts in the population profile which indicate that the number of children in the age group six to ten years is declining."
+  ],
+  "answer": 2,
+  "solution": "Option (c) shows the records themselves inflate enrolment: about 22% of children in class-one records were below six and had not yet started school, directly supporting exaggeration.",
+  "question_hi": "निम्नलिखित लघु तर्क को पढ़िए और उसके बाद दिए गए प्रश्न का उत्तर दीजिए। (तर्क अंग्रेज़ी में ही दिया गया है।) In a recent report, the gross enrolment ratios at the primary level, that is, the number of children enrolled in classes one to five as a proportion of all children aged six to ten, were shown to be very high for most states; in many cases they were way above 100 per cent! These figures are not worth anything, since they are based on the official enrolment data compiled from school records. They might as well stand for 'gross exaggeration ratios'. Which one of the following options best supports the claim that the ratios are exaggerated?",
+  "options_hi": [
+   "The definition of gross enrolment ratio does not exclude, in its numerator, children below six years or above ten years enrolled in classes one to five.",
+   "A school attendance study found that many children enrolled in the school records were not meeting a minimum attendance requirement of 80 per cent.",
+   "A study estimated that close to 22 per cent of children enrolled in the class one records were below six years of age and still to start going to school.",
+   "Demographic surveys show shifts in the population profile which indicate that the number of children in the age group six to ten years is declining."
+  ],
+  "solution_hi": "विकल्प (c) दर्शाता है कि अभिलेख स्वयं नामांकन बढ़ा-चढ़ाकर दिखाते हैं: कक्षा एक के अभिलेखों में लगभग 22% बच्चे छह वर्ष से कम आयु के थे और अभी स्कूल जाना शुरू नहीं किया था, जो अतिशयोक्ति का सीधा समर्थन करता है।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2000,
+  "source": "CAT 2000 Q112 https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2000-paper/",
+  "subject": "Reasoning",
+  "topic": "Critical Reasoning",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Szymanski suggests that the problem of racism in football may be present even today. He begins by verifying an earlier hypothesis that clubs' wage bills explain 90 per cent of their performance. Thus, if players' salaries were to be only based on their abilities, clubs that spend more should finish higher. If there is pay discrimination against some group of players — fewer teams bidding for black players thus lowering the salaries for blacks with the same ability as whites — that neat relation may no longer hold. He concludes that certain clubs seem to have achieved much less than what they could have, by not recruiting black players. Which one of the following findings would best support Szymanski's conclusion?",
+  "options": [
+   "Certain clubs took advantage of the situation by hiring above-average shares of black players.",
+   "Clubs hired white players at relatively high wages and did not show proportionately good performance.",
+   "During the study period, clubs in towns with a history of discrimination against blacks under-performed relative to their wage bills.",
+   "Clubs in one region, which had higher proportions of black players, had significantly lower wage bills than their counterparts in another region which had predominantly white players."
+  ],
+  "answer": 2,
+  "solution": "Clubs in towns with a history of discrimination under-performing relative to their wage bills is exactly what the conclusion predicts: they achieved less by not recruiting black players.",
+  "question_hi": "निम्नलिखित लघु तर्क को पढ़िए और उसके बाद दिए गए प्रश्न का उत्तर दीजिए। (तर्क अंग्रेज़ी में ही दिया गया है।) Szymanski suggests that the problem of racism in football may be present even today. He begins by verifying an earlier hypothesis that clubs' wage bills explain 90 per cent of their performance. Thus, if players' salaries were to be only based on their abilities, clubs that spend more should finish higher. If there is pay discrimination against some group of players — fewer teams bidding for black players thus lowering the salaries for blacks with the same ability as whites — that neat relation may no longer hold. He concludes that certain clubs seem to have achieved much less than what they could have, by not recruiting black players. Which one of the following findings would best support Szymanski's conclusion?",
+  "options_hi": [
+   "Certain clubs took advantage of the situation by hiring above-average shares of black players.",
+   "Clubs hired white players at relatively high wages and did not show proportionately good performance.",
+   "During the study period, clubs in towns with a history of discrimination against blacks under-performed relative to their wage bills.",
+   "Clubs in one region, which had higher proportions of black players, had significantly lower wage bills than their counterparts in another region which had predominantly white players."
+  ],
+  "solution_hi": "भेदभाव के इतिहास वाले शहरों के क्लबों का अपने वेतन बिल के सापेक्ष खराब प्रदर्शन ठीक वही है जो निष्कर्ष की भविष्यवाणी है: काले खिलाड़ियों की भर्ती न करके उन्होंने कम प्राप्त किया।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2000,
+  "source": "CAT 2000 Q114 https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2000-paper/",
+  "subject": "Reasoning",
+  "topic": "Critical Reasoning",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The offer of the government to make iodised salt available at a low price of one rupee per kilogram is welcome, especially since the government seems to be so concerned about the ill effects of non-iodised salt. But it is doubtful whether the offer will actually be implemented. Way back in 1994, the government, in an earlier effort, had prepared reports outlining three new and simple but experimental methods for reducing the costs of iodisation to about five paise per kilogram. But these reports have remained just those — reports on paper. Which one of the following, if true, most weakens the author's contention that it is doubtful whether the offer will be actually implemented?",
+  "options": [
+   "The government proposes to save on costs by using the three methods it has already devised for iodisation.",
+   "The chain of fair-price distribution outlets now covers all the districts of the state.",
+   "Many small-scale and joint-sector units have completed trials to use the three iodisation methods for regular production.",
+   "The government which initiated the earlier effort is in place even today and has more information on the effects of non-iodised salt."
+  ],
+  "answer": 2,
+  "solution": "If many units have completed trials to use the methods for regular production, implementation is already moving beyond paper, weakening the doubt most.",
+  "question_hi": "निम्नलिखित लघु तर्क को पढ़िए और उसके बाद दिए गए प्रश्न का उत्तर दीजिए। (तर्क अंग्रेज़ी में ही दिया गया है।) The offer of the government to make iodised salt available at a low price of one rupee per kilogram is welcome, especially since the government seems to be so concerned about the ill effects of non-iodised salt. But it is doubtful whether the offer will actually be implemented. Way back in 1994, the government, in an earlier effort, had prepared reports outlining three new and simple but experimental methods for reducing the costs of iodisation to about five paise per kilogram. But these reports have remained just those — reports on paper. Which one of the following, if true, most weakens the author's contention that it is doubtful whether the offer will be actually implemented?",
+  "options_hi": [
+   "The government proposes to save on costs by using the three methods it has already devised for iodisation.",
+   "The chain of fair-price distribution outlets now covers all the districts of the state.",
+   "Many small-scale and joint-sector units have completed trials to use the three iodisation methods for regular production.",
+   "The government which initiated the earlier effort is in place even today and has more information on the effects of non-iodised salt."
+  ],
+  "solution_hi": "यदि कई इकाइयों ने नियमित उत्पादन के लिए विधियों का उपयोग करने के परीक्षण पूरे कर लिए हैं, तो कार्यान्वयन कागज़ से आगे बढ़ रहा है, जो संदेह को सबसे अधिक कमज़ोर करता है।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2000,
+  "source": "CAT 2000 Q115 https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2000-paper/",
+  "subject": "Reasoning",
+  "topic": "Critical Reasoning",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "About 96 per cent of Scandinavian moths have ears tuned to the ultrasonic pulses that bats, their predators, emit. But the remaining 4 per cent do not have ears and are deaf. However, they have a larger wingspan than the hearing moths, and also have higher wing-loadings — the ratio between a wing's area and its weight — meaning higher manoeuvrability. Which one of the following can be best inferred from the above passage?",
+  "options": [
+   "A higher proportion of deaf moths than hearing moths fall prey to bats.",
+   "Deaf moths may try to avoid bats by frequent changes in their flight direction.",
+   "Deaf moths are faster than hearing moths, and so are less prone to becoming a bat's dinner than hearing moths.",
+   "The large wingspan enables deaf moths to better receive and sense the pulses of their bat predators."
+  ],
+  "answer": 1,
+  "solution": "Higher manoeuvrability suggests deaf moths may evade bats by frequently changing flight direction; speed and sensing are not stated.",
+  "question_hi": "निम्नलिखित लघु तर्क को पढ़िए और उसके बाद दिए गए प्रश्न का उत्तर दीजिए। (तर्क अंग्रेज़ी में ही दिया गया है।) About 96 per cent of Scandinavian moths have ears tuned to the ultrasonic pulses that bats, their predators, emit. But the remaining 4 per cent do not have ears and are deaf. However, they have a larger wingspan than the hearing moths, and also have higher wing-loadings — the ratio between a wing's area and its weight — meaning higher manoeuvrability. Which one of the following can be best inferred from the above passage?",
+  "options_hi": [
+   "A higher proportion of deaf moths than hearing moths fall prey to bats.",
+   "Deaf moths may try to avoid bats by frequent changes in their flight direction.",
+   "Deaf moths are faster than hearing moths, and so are less prone to becoming a bat's dinner than hearing moths.",
+   "The large wingspan enables deaf moths to better receive and sense the pulses of their bat predators."
+  ],
+  "solution_hi": "अधिक गतिशीलता से पता चलता है कि बहरे पतंगे उड़ान की दिशा बार-बार बदलकर चमगादड़ों से बच सकते हैं; गति और संवेदन का उल्लेख नहीं है।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2000,
+  "source": "CAT 2000 Q116 https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2000-paper/",
+  "subject": "Reasoning",
+  "topic": "Critical Reasoning",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Argentina's beef cattle herd has dropped to under 50 million from 57 million ten years ago in 1990. The animals are worth less, too: prices fell by over a third last year, before recovering slightly. Most local meat packers and processors are in financial trouble, and recent years have seen a string of plant closures. The Beef Producers Association has now come up with a massive advertisement campaign calling upon Argentines to eat more beef — their 'juicy, healthy, rotund, plate-filling' steaks. Which one of the following, if true, would contribute most to a failure of the campaign?",
+  "options": [
+   "There has been a change in consumer preference towards eating leaner meats like chicken and fish.",
+   "Prices of imported beef have been increasing, thus making locally grown beef more competitive in terms of pricing.",
+   "The inability to cross-breed native cattle with improved varieties has not increased production to adequate levels.",
+   "Animal rights pressure groups have come up rapidly, demanding better and humane treatment of farmyard animals like beef cattle."
+  ],
+  "answer": 0,
+  "solution": "A shift in consumer preference towards leaner meats like chicken and fish directly works against a campaign to eat more beef.",
+  "question_hi": "निम्नलिखित लघु तर्क को पढ़िए और उसके बाद दिए गए प्रश्न का उत्तर दीजिए। (तर्क अंग्रेज़ी में ही दिया गया है।) Argentina's beef cattle herd has dropped to under 50 million from 57 million ten years ago in 1990. The animals are worth less, too: prices fell by over a third last year, before recovering slightly. Most local meat packers and processors are in financial trouble, and recent years have seen a string of plant closures. The Beef Producers Association has now come up with a massive advertisement campaign calling upon Argentines to eat more beef — their 'juicy, healthy, rotund, plate-filling' steaks. Which one of the following, if true, would contribute most to a failure of the campaign?",
+  "options_hi": [
+   "There has been a change in consumer preference towards eating leaner meats like chicken and fish.",
+   "Prices of imported beef have been increasing, thus making locally grown beef more competitive in terms of pricing.",
+   "The inability to cross-breed native cattle with improved varieties has not increased production to adequate levels.",
+   "Animal rights pressure groups have come up rapidly, demanding better and humane treatment of farmyard animals like beef cattle."
+  ],
+  "solution_hi": "मुर्गी और मछली जैसे हल्के मांस की ओर उपभोक्ता पसंद का बदलाव अधिक गोमांस खाने के अभियान के सीधे विरुद्ध कार्य करता है।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2000,
+  "source": "CAT 2000 Q117 https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2000-paper/",
+  "subject": "Reasoning",
+  "topic": "Critical Reasoning",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The problem of traffic congestion in Athens has been testing the ingenuity of politicians and town planners for years. But the measures adopted to date have not succeeded in decreasing the number of cars on the road in the city centre. In 1980, an odds and evens number-plate legislation was introduced, under which odd and even plates were banned in the city centre on alternate days, thereby expecting to halve the number of cars in the city centre. Then in 1993 it was decreed that all cars in use in the city centre must be fitted with catalytic converters; a regulation had just then been introduced, substantially reducing import taxes on cars with catalytic converters, the only condition being that the buyer of such a 'clean' car offered for destruction a car at least 15-year-old. Which one of the following options, if true, would best support the claim that the measures adopted to date have not succeeded?",
+  "options": [
+   "In the 1980s, many families purchased second cars with the requisite odd or even number plate.",
+   "In the mid-1990s, many families found it feasible to become first-time car owners by buying a car more than 15-year-old and turning it in for a new car with catalytic converters.",
+   "Post-1993, many families seized the opportunity to sell their more than 15-year-old cars and buy 'clean' cars from the open market, even if it meant forgoing the import tax subsidy.",
+   "All of the above"
+  ],
+  "answer": 3,
+  "solution": "Each option shows a way the measures were circumvented or added cars, so all of the above support the claim.",
+  "question_hi": "निम्नलिखित लघु तर्क को पढ़िए और उसके बाद दिए गए प्रश्न का उत्तर दीजिए। (तर्क अंग्रेज़ी में ही दिया गया है।) The problem of traffic congestion in Athens has been testing the ingenuity of politicians and town planners for years. But the measures adopted to date have not succeeded in decreasing the number of cars on the road in the city centre. In 1980, an odds and evens number-plate legislation was introduced, under which odd and even plates were banned in the city centre on alternate days, thereby expecting to halve the number of cars in the city centre. Then in 1993 it was decreed that all cars in use in the city centre must be fitted with catalytic converters; a regulation had just then been introduced, substantially reducing import taxes on cars with catalytic converters, the only condition being that the buyer of such a 'clean' car offered for destruction a car at least 15-year-old. Which one of the following options, if true, would best support the claim that the measures adopted to date have not succeeded?",
+  "options_hi": [
+   "In the 1980s, many families purchased second cars with the requisite odd or even number plate.",
+   "In the mid-1990s, many families found it feasible to become first-time car owners by buying a car more than 15-year-old and turning it in for a new car with catalytic converters.",
+   "Post-1993, many families seized the opportunity to sell their more than 15-year-old cars and buy 'clean' cars from the open market, even if it meant forgoing the import tax subsidy.",
+   "All of the above"
+  ],
+  "solution_hi": "प्रत्येक विकल्प दर्शाता है कि उपायों को कैसे दरकिनार किया गया या कारें बढ़ीं, इसलिए उपरोक्त सभी दावे का समर्थन करते हैं।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2000,
+  "source": "CAT 2000 Q118 https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2000-paper/",
+  "subject": "Reasoning",
+  "topic": "Critical Reasoning",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Although in the limited sense of freedom regarding appointments and internal working, the independence of the Central Bank is unequivocally ensured, the same cannot be said of its right to pursue monetary policy without coordination with the Central Government. The role of the Central Bank has turned out to be subordinate and advisory in nature. Which one of the following best supports the conclusion drawn in the passage?",
+  "options": [
+   "A decision of the chairman of the Central Bank to increase the bank rate by two percentage points sent shock-waves in industry, academic and government circles alike.",
+   "Government has repeatedly resorted to monetisation of the debt despite the reservations of the Central Bank.",
+   "The Central Bank does not need the Central Government's nod for replacing soiled currency notes.",
+   "The inability to remove coin shortage was a major shortcoming of this government."
+  ],
+  "answer": 1,
+  "solution": "Repeated monetisation of debt despite the Central Bank's reservations shows its monetary-policy role is subordinate and advisory.",
+  "question_hi": "निम्नलिखित लघु तर्क को पढ़िए और उसके बाद दिए गए प्रश्न का उत्तर दीजिए। (तर्क अंग्रेज़ी में ही दिया गया है।) Although in the limited sense of freedom regarding appointments and internal working, the independence of the Central Bank is unequivocally ensured, the same cannot be said of its right to pursue monetary policy without coordination with the Central Government. The role of the Central Bank has turned out to be subordinate and advisory in nature. Which one of the following best supports the conclusion drawn in the passage?",
+  "options_hi": [
+   "A decision of the chairman of the Central Bank to increase the bank rate by two percentage points sent shock-waves in industry, academic and government circles alike.",
+   "Government has repeatedly resorted to monetisation of the debt despite the reservations of the Central Bank.",
+   "The Central Bank does not need the Central Government's nod for replacing soiled currency notes.",
+   "The inability to remove coin shortage was a major shortcoming of this government."
+  ],
+  "solution_hi": "केंद्रीय बैंक की आपत्तियों के बावजूद ऋण का बार-बार मुद्रीकरण दर्शाता है कि उसकी मौद्रिक नीति भूमिका अधीनस्थ और सलाहकारी है।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2000,
+  "source": "CAT 2000 Q121 https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2000-paper/",
+  "subject": "Reasoning",
+  "topic": "Logical Reasoning - Arrangement",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Persons X, Y, Z and Q live in red, green, yellow or blue-coloured houses placed in a sequence on a street. Z lives in a yellow house. The green house is adjacent to the blue house. X does not live adjacent to Z. The yellow house is in between the green and red houses. The colour of the house X lives in is",
+  "options": [
+   "blue",
+   "green",
+   "red",
+   "Not possible to determine"
+  ],
+  "answer": 0,
+  "solution": "Yellow is between green and red, and blue is adjacent to green, giving Blue-Green-Yellow-Red or Red-Yellow-Green-Blue. In both, the only house not adjacent to Z's yellow house at an end position available to X is the blue house. So X lives in the blue house.",
+  "question_hi": "व्यक्ति X, Y, Z और Q एक सड़क पर क्रम में स्थित लाल, हरे, पीले या नीले रंग के घरों में रहते हैं। Z पीले घर में रहता है। हरा घर नीले घर के आसन्न है। X, Z के आसन्न नहीं रहता। पीला घर हरे और लाल घरों के बीच में है। X जिस घर में रहता है उसका रंग है",
+  "options_hi": [
+   "नीला",
+   "हरा",
+   "लाल",
+   "निर्धारित करना संभव नहीं है"
+  ],
+  "solution_hi": "पीला हरे और लाल के बीच है, और नीला हरे के आसन्न है, जिससे नीला-हरा-पीला-लाल या लाल-पीला-हरा-नीला क्रम बनता है। दोनों में, Z के पीले घर के आसन्न न होने वाला एकमात्र उपलब्ध घर नीला है। इसलिए X नीले घर में रहता है।"
+ }
+]
