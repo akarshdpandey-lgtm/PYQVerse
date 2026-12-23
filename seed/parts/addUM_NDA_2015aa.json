@@ -1,0 +1,1562 @@
+[
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q2; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Matrices and Determinants",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The matrix A = [[1,3,2],[1,x-1,1],[2,7,x-3]] will have inverse for every real number x except for",
+  "options": [
+   "x = (11 + sqrt(5))/2 and x = (11 - sqrt(5))/2",
+   "x = (9 + sqrt(5))/2 and x = (9 - sqrt(5))/2",
+   "x = (11 + sqrt(3))/2 and x = (11 - sqrt(3))/2",
+   "x = (9 + sqrt(3))/2 and x = (9 - sqrt(3))/2"
+  ],
+  "answer": 0,
+  "solution": "det(A) = (x-1)(x-3)-7 -3(x-5) +2(9-2x) = x^2-11x+29. Inverse fails when det(A)=0, i.e. x = (11 +/- sqrt(121-116))/2 = (11 +/- sqrt(5))/2.",
+  "question_hi": "आव्यूह A = [[1,3,2],[1,x-1,1],[2,7,x-3]] का व्युत्क्रम प्रत्येक वास्तविक x के लिए होगा, सिवाय",
+  "options_hi": [
+   "x = (11 + sqrt(5))/2 और x = (11 - sqrt(5))/2",
+   "x = (9 + sqrt(5))/2 और x = (9 - sqrt(5))/2",
+   "x = (11 + sqrt(3))/2 और x = (11 - sqrt(3))/2",
+   "x = (9 + sqrt(3))/2 और x = (9 - sqrt(3))/2"
+  ],
+  "solution_hi": "हल: det(A) = x^2-11x+29 है। व्युत्क्रम तभी नहीं होगा जब det(A)=0, अर्थात x = (11 +/- sqrt(5))/2।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q4; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Matrices and Determinants",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the determinant |cos^2(alpha/2)  sin^2(alpha/2); sin^2(beta/2)  cos^2(beta/2)|, where alpha and beta are complementary angles. 1. The value of the determinant is (1/sqrt(2))cos((alpha-beta)/2). 2. The maximum value of the determinant is 1/sqrt(2). Which of the above statements is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "solution": "With beta = pi/2-alpha, expanding and using half-angle identities gives determinant = (1/sqrt(2))cos((alpha-beta)/2). Its maximum, at alpha=beta, is 1/sqrt(2). Both statements are correct.",
+  "question_hi": "सारणिक |cos^2(alpha/2)  sin^2(alpha/2); sin^2(beta/2)  cos^2(beta/2)| पर विचार कीजिए, जहाँ alpha और beta पूरक कोण हैं। 1. सारणिक का मान (1/sqrt(2))cos((alpha-beta)/2) है। 2. सारणिक का अधिकतम मान 1/sqrt(2) है। उपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1, न 2"
+  ],
+  "solution_hi": "हल: beta = pi/2-alpha रखकर अर्ध-कोण सर्वसमिकाओं से सारणिक = (1/sqrt(2))cos((alpha-beta)/2) मिलता है, जिसका अधिकतम मान alpha=beta पर 1/sqrt(2) है। दोनों कथन सही हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q6; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Matrices and Determinants",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If A = [[1,0,-2],[2,-3,4]], then the matrix X for which 2X + 3A = 0 holds true is",
+  "options": [
+   "[[-3/2,0,-3],[-3,-9/2,-6]]",
+   "[[3/2,0,-3],[3,-9/2,-6]]",
+   "[[3/2,0,3],[3,9/2,6]]",
+   "[[-3/2,0,3],[-3,9/2,-6]]"
+  ],
+  "answer": 3,
+  "solution": "X = -(3/2)A = [[-3/2,0,3],[-3,9/2,-6]].",
+  "question_hi": "यदि A = [[1,0,-2],[2,-3,4]] है, तो वह आव्यूह X जिसके लिए 2X + 3A = 0 सत्य है, है",
+  "options_hi": [
+   "[[-3/2,0,-3],[-3,-9/2,-6]]",
+   "[[3/2,0,-3],[3,-9/2,-6]]",
+   "[[3/2,0,3],[3,9/2,6]]",
+   "[[-3/2,0,3],[-3,9/2,-6]]"
+  ],
+  "solution_hi": "हल: X = -(3/2)A = [[-3/2,0,3],[-3,9/2,-6]]।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q8; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Matrices and Determinants",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If A = [[1,1,-1],[2,-3,4],[3,-2,3]] and B = [[-1,-2,-1],[6,12,6],[5,10,5]], then which of the following is/are correct? 1. A and B commute. 2. AB is a null matrix. Select the correct answer using the code given below:",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "solution": "Multiplying, every entry of AB is 0, so AB is null. But the (1,1) entry of BA is -1-4-3 = -8, so BA is not AB; they do not commute. Only statement 2 is correct.",
+  "question_hi": "यदि A = [[1,1,-1],[2,-3,4],[3,-2,3]] और B = [[-1,-2,-1],[6,12,6],[5,10,5]] हैं, तो निम्नलिखित में से कौन-सा/से सही है/हैं? 1. A और B क्रमविनिमेय हैं। 2. AB शून्य आव्यूह है। नीचे दिए गए कूट से सही उत्तर चुनिए:",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1, न 2"
+  ],
+  "solution_hi": "हल: गुणा करने पर AB का प्रत्येक अवयव 0 आता है, अतः AB शून्य आव्यूह है। परंतु BA का (1,1) अवयव -8 है, इसलिए वे क्रमविनिमेय नहीं हैं। केवल कथन 2 सही है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q12; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Sets and Relations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A, B, C and D are four sets such that A intersection B = C intersection D = empty set. Consider the following: 1. A union C and B union D are always disjoint. 2. A intersection C and B intersection D are always disjoint. Which of the above statements is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "solution": "Statement 1 can fail, e.g. A=D={1}, B=C={2} gives both unions equal to {1,2}. Statement 2 holds because (A intersection C) intersection (B intersection D) is contained in A intersection B, which is empty. Only statement 2 is correct.",
+  "question_hi": "A, B, C और D चार समुच्चय हैं जिनके लिए A सर्वनिष्ठ B = C सर्वनिष्ठ D = रिक्त समुच्चय है। निम्नलिखित पर विचार कीजिए: 1. A सम्मिलन C और B सम्मिलन D सदैव असंयुक्त हैं। 2. A सर्वनिष्ठ C और B सर्वनिष्ठ D सदैव असंयुक्त हैं। उपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1, न 2"
+  ],
+  "solution_hi": "हल: कथन 1 असत्य हो सकता है, जैसे A=D={1}, B=C={2} पर दोनों सम्मिलन {1,2} हैं। कथन 2 सत्य है क्योंकि (A सर्वनिष्ठ C) सर्वनिष्ठ (B सर्वनिष्ठ D), A सर्वनिष्ठ B में निहित है जो रिक्त है। केवल कथन 2 सही है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q13; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Matrices and Determinants",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If A is an invertible matrix of order n and k is any positive real number, then the value of [det(kA)]^(-1) det(A) is",
+  "options": [
+   "k^(-n)",
+   "k^(-1)",
+   "k^n",
+   "nk"
+  ],
+  "answer": 0,
+  "solution": "det(kA) = k^n det(A), so [det(kA)]^(-1) det(A) = 1/k^n = k^(-n).",
+  "question_hi": "यदि A क्रम n का व्युत्क्रमणीय आव्यूह है और k कोई धनात्मक वास्तविक संख्या है, तो [det(kA)]^(-1) det(A) का मान है",
+  "options_hi": [
+   "k^(-n)",
+   "k^(-1)",
+   "k^n",
+   "nk"
+  ],
+  "solution_hi": "हल: det(kA) = k^n det(A) है, अतः [det(kA)]^(-1) det(A) = k^(-n)।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q14; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Sequence and Series",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The value of the infinite product 6^(1/2) x 6^(1/2) x 6^(3/8) x 6^(1/4) x ... is",
+  "options": [
+   "6",
+   "36",
+   "216",
+   "infinity"
+  ],
+  "answer": 1,
+  "solution": "The exponents are 1/2, 2/4, 3/8, 4/16, ..., i.e. n/2^n. Their sum S satisfies S - S/2 = 1/2+1/4+1/8+... = 1, so S=2 and the product is 6^2 = 36.",
+  "question_hi": "अनंत गुणनफल 6^(1/2) x 6^(1/2) x 6^(3/8) x 6^(1/4) x ... का मान है",
+  "options_hi": [
+   "6",
+   "36",
+   "216",
+   "अनंत"
+  ],
+  "solution_hi": "हल: घातांक 1/2, 2/4, 3/8, 4/16, ... अर्थात n/2^n हैं। इनका योग S, S - S/2 = 1 देता है, अतः S=2 और गुणनफल 6^2 = 36 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q18; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Binomial Theorem",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In the expansion of (sqrt(x) + 1/(3x^2))^10, the value of the constant term (independent of x) is",
+  "options": [
+   "5",
+   "8",
+   "45",
+   "90"
+  ],
+  "answer": 0,
+  "solution": "The general term is C(10,r) x^((10-r)/2) (1/3)^r x^(-2r). The power of x is 5-(5/2)r, zero for r=2. The term is C(10,2)/9 = 45/9 = 5.",
+  "question_hi": "(sqrt(x) + 1/(3x^2))^10 के प्रसार में अचर पद (x से स्वतंत्र) का मान है",
+  "options_hi": [
+   "5",
+   "8",
+   "45",
+   "90"
+  ],
+  "solution_hi": "हल: सामान्य पद C(10,r) x^((10-r)/2) (1/3)^r x^(-2r) है। x की घात 5-(5/2)r है, जो r=2 पर शून्य होती है। पद C(10,2)/9 = 5 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q19; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The value of sin^2 5 degrees + sin^2 10 degrees + sin^2 15 degrees + sin^2 20 degrees + ... + sin^2 90 degrees is",
+  "options": [
+   "7",
+   "8",
+   "9",
+   "19/2"
+  ],
+  "answer": 3,
+  "solution": "Pair sin^2(theta) with sin^2(90 degrees-theta)=cos^2(theta); there are 8 such pairs each summing to 1, plus sin^2 45 degrees = 1/2 and sin^2 90 degrees = 1. Total = 8+1/2+1 = 19/2.",
+  "question_hi": "sin^2 5 डिग्री + sin^2 10 डिग्री + sin^2 15 डिग्री + sin^2 20 डिग्री + ... + sin^2 90 डिग्री का मान है",
+  "options_hi": [
+   "7",
+   "8",
+   "9",
+   "19/2"
+  ],
+  "solution_hi": "हल: sin^2(theta) को sin^2(90 डिग्री-theta)=cos^2(theta) के साथ जोड़ने पर 8 युग्मों का योग 8 है; साथ में sin^2 45 डिग्री = 1/2 और sin^2 90 डिग्री = 1 है। कुल 19/2 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q20; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "On simplifying (sin^3 A + sin 3A)/sin A + (cos^3 A - cos 3A)/cos A, we get",
+  "options": [
+   "sin 3A",
+   "cos 3A",
+   "sin A + cos A",
+   "3"
+  ],
+  "answer": 3,
+  "solution": "sin 3A = 3 sin A - 4 sin^3 A gives the first part 3-3 sin^2 A; cos 3A = 4 cos^3 A - 3 cos A gives the second part 3-3 cos^2 A. Sum = 6-3 = 3.",
+  "question_hi": "(sin^3 A + sin 3A)/sin A + (cos^3 A - cos 3A)/cos A को सरल करने पर हमें मिलता है",
+  "options_hi": [
+   "sin 3A",
+   "cos 3A",
+   "sin A + cos A",
+   "3"
+  ],
+  "solution_hi": "हल: sin 3A = 3 sin A - 4 sin^3 A से पहला भाग 3-3 sin^2 A और cos 3A = 4 cos^3 A - 3 cos A से दूसरा भाग 3-3 cos^2 A मिलता है। योग 3 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q21; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Inverse Trigonometric Functions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The value of tan(2 tan^(-1)(1/5) - pi/4) is",
+  "options": [
+   "-7/17",
+   "5/16",
+   "5/4",
+   "7/17"
+  ],
+  "answer": 0,
+  "solution": "2 tan^(-1)(1/5) = tan^(-1)((2/5)/(1-1/25)) = tan^(-1)(5/12). Hence the value is (5/12-1)/(1+5/12) = -7/17.",
+  "question_hi": "tan(2 tan^(-1)(1/5) - pi/4) का मान है",
+  "options_hi": [
+   "-7/17",
+   "5/16",
+   "5/4",
+   "7/17"
+  ],
+  "solution_hi": "हल: 2 tan^(-1)(1/5) = tan^(-1)(5/12) है, अतः मान (5/12-1)/(1+5/12) = -7/17 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q24; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Inverse Trigonometric Functions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following: 1. sin^(-1)(4/5) + sin^(-1)(3/5) = pi/2. 2. tan^(-1)(sqrt(3)) + tan^(-1)(1) = -tan^(-1)(2+sqrt(3)). Which of the above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "solution": "sin^(-1)(3/5)=cos^(-1)(4/5), so statement 1 gives sin^(-1)(4/5)+cos^(-1)(4/5)=pi/2. Statement 2 has left side pi/3+pi/4=7pi/12, positive, while the right side is negative. Only statement 1 is correct.",
+  "question_hi": "निम्नलिखित पर विचार कीजिए: 1. sin^(-1)(4/5) + sin^(-1)(3/5) = pi/2। 2. tan^(-1)(sqrt(3)) + tan^(-1)(1) = -tan^(-1)(2+sqrt(3))। उपर्युक्त में से कौन-सा/से सही है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1, न 2"
+  ],
+  "solution_hi": "हल: sin^(-1)(3/5)=cos^(-1)(4/5) है, अतः कथन 1 से योग pi/2 मिलता है। कथन 2 का बायाँ पक्ष 7pi/12 धनात्मक है जबकि दायाँ पक्ष ऋणात्मक है। केवल कथन 1 सही है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q25; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Matrices and Determinants",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If A is an orthogonal matrix of order 3 and B = [[1,2,3],[-3,0,2],[2,5,0]], then which of the following is/are correct? 1. |AB| = +/-47. 2. AB = BA. Select the correct answer using the code given below:",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "solution": "det(B) = -10+8-45 = -47 and det(A)=+/-1 for orthogonal A, so det(AB)=+/-47. But AB=BA need not hold, e.g. for A=diag(1,-1,1) the (1,2) entries of AB and BA are 2 and -2. Only statement 1 is correct.",
+  "question_hi": "यदि A क्रम 3 का लंबकोणीय आव्यूह है और B = [[1,2,3],[-3,0,2],[2,5,0]] है, तो निम्नलिखित में से कौन-सा/से सही है/हैं? 1. |AB| = +/-47। 2. AB = BA। नीचे दिए गए कूट से सही उत्तर चुनिए:",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1, न 2"
+  ],
+  "solution_hi": "हल: det(B) = -47 है और लंबकोणीय A के लिए det(A)=+/-1 है, अतः det(AB)=+/-47 है। परंतु AB=BA आवश्यक नहीं है। केवल कथन 1 सही है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q28; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Complex Numbers",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If the point z1 = 1+i, where i = sqrt(-1), is the reflection of a point z2 = x+iy in the line i z2-bar - i z2 = 5 (z2-bar denotes the conjugate of z2), then the point z2 is",
+  "options": [
+   "1+4i",
+   "4+i",
+   "1-i",
+   "-1-i"
+  ],
+  "answer": 0,
+  "solution": "For z=x+iy, i z-bar - i z = 2y, so the line is y=5/2. Reflecting 1+i in y=5/2 gives 1+4i.",
+  "question_hi": "यदि बिंदु z1 = 1+i, जहाँ i = sqrt(-1) है, रेखा i z2-bar - i z2 = 5 (z2-bar, z2 का संयुग्मी है) में बिंदु z2 = x+iy का प्रतिबिंब है, तो बिंदु z2 है",
+  "options_hi": [
+   "1+4i",
+   "4+i",
+   "1-i",
+   "-1-i"
+  ],
+  "solution_hi": "हल: z=x+iy के लिए i z-bar - i z = 2y है, अतः रेखा y=5/2 है। 1+i का इसमें प्रतिबिंब 1+4i है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q36; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Sequence and Series",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If p, q, r are in one geometric progression and a, b, c are in another geometric progression, then ap, bq, cr are in",
+  "options": [
+   "Arithmetic progression",
+   "Geometric progression",
+   "Harmonic progression",
+   "None of the above"
+  ],
+  "answer": 1,
+  "solution": "(bq)^2 = (ac)(pr) = (ap)(cr), so ap, bq, cr are in geometric progression.",
+  "question_hi": "यदि p, q, r एक गुणोत्तर श्रेणी में हैं और a, b, c दूसरी गुणोत्तर श्रेणी में हैं, तो ap, bq, cr हैं",
+  "options_hi": [
+   "समांतर श्रेणी में",
+   "गुणोत्तर श्रेणी में",
+   "हरात्मक श्रेणी में",
+   "उपर्युक्त में से कोई नहीं"
+  ],
+  "solution_hi": "हल: (bq)^2 = (ac)(pr) = (ap)(cr) है, अतः ap, bq, cr गुणोत्तर श्रेणी में हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q37; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Properties of Triangles",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider a triangle ABC satisfying 2a sin^2(C/2) + 2c sin^2(A/2) = 2a + 2c - 3b. The sides of the triangle are in",
+  "options": [
+   "G.P.",
+   "A.P.",
+   "H.P.",
+   "Neither in G.P. nor in A.P. nor in H.P."
+  ],
+  "answer": 1,
+  "solution": "The left side is a(1-cos C)+c(1-cos A) = (a+c)-b by the projection formula. Hence (a+c)-b = 2a+2c-3b, giving a+c=2b; the sides are in A.P.",
+  "question_hi": "त्रिभुज ABC पर विचार कीजिए जो 2a sin^2(C/2) + 2c sin^2(A/2) = 2a + 2c - 3b को संतुष्ट करता है। त्रिभुज की भुजाएँ हैं",
+  "options_hi": [
+   "गुणोत्तर श्रेणी में",
+   "समांतर श्रेणी में",
+   "हरात्मक श्रेणी में",
+   "न गुणोत्तर, न समांतर, न हरात्मक श्रेणी में"
+  ],
+  "solution_hi": "हल: बायाँ पक्ष प्रक्षेप सूत्र से (a+c)-b है। अतः (a+c)-b = 2a+2c-3b से a+c=2b मिलता है; भुजाएँ समांतर श्रेणी में हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q38; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Properties of Triangles",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider a triangle ABC satisfying 2a sin^2(C/2) + 2c sin^2(A/2) = 2a + 2c - 3b. Then sin A, sin B, sin C are in",
+  "options": [
+   "G.P.",
+   "A.P.",
+   "H.P.",
+   "Neither in G.P. nor in A.P. nor in H.P."
+  ],
+  "answer": 1,
+  "solution": "As in the companion item, a+c=2b. By the sine rule sin A, sin B, sin C are proportional to a, b, c, so they are also in A.P.",
+  "question_hi": "त्रिभुज ABC पर विचार कीजिए जो 2a sin^2(C/2) + 2c sin^2(A/2) = 2a + 2c - 3b को संतुष्ट करता है। तब sin A, sin B, sin C हैं",
+  "options_hi": [
+   "गुणोत्तर श्रेणी में",
+   "समांतर श्रेणी में",
+   "हरात्मक श्रेणी में",
+   "न गुणोत्तर, न समांतर, न हरात्मक श्रेणी में"
+  ],
+  "solution_hi": "हल: a+c=2b है और ज्या नियम से sin A, sin B, sin C क्रमशः a, b, c के समानुपाती हैं, अतः वे भी समांतर श्रेणी में हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q39; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If p = tan(-11pi/6), q = tan(21pi/4) and r = cot(283pi/6), then which of the following is/are correct? 1. The value of p x r is 2. 2. p, q and r are in G.P. Select the correct answer using the code given below:",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "solution": "p = 1/sqrt(3), q = 1 and r = sqrt(3). So pr = 1, not 2, and q^2 = pr, so p, q, r are in G.P. Only statement 2 is correct.",
+  "question_hi": "यदि p = tan(-11pi/6), q = tan(21pi/4) और r = cot(283pi/6) हैं, तो निम्नलिखित में से कौन-सा/से सही है/हैं? 1. p x r का मान 2 है। 2. p, q और r गुणोत्तर श्रेणी में हैं। नीचे दिए गए कूट से सही उत्तर चुनिए:",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1, न 2"
+  ],
+  "solution_hi": "हल: p = 1/sqrt(3), q = 1 और r = sqrt(3) हैं। अतः pr = 1 है और q^2 = pr है, इसलिए p, q, r गुणोत्तर श्रेणी में हैं। केवल कथन 2 सही है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q41; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Sequence and Series",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the sum of n terms of the series sqrt(2) + sqrt(8) + sqrt(18) + sqrt(32) + ...?",
+  "options": [
+   "n(n-1)/sqrt(2)",
+   "sqrt(2) n(n+1)",
+   "n(n+1)/sqrt(2)",
+   "n(n-1)/2"
+  ],
+  "answer": 2,
+  "solution": "The series is sqrt(2)(1+2+3+...+n) = sqrt(2) n(n+1)/2 = n(n+1)/sqrt(2).",
+  "question_hi": "श्रेणी sqrt(2) + sqrt(8) + sqrt(18) + sqrt(32) + ... के n पदों का योग क्या है?",
+  "options_hi": [
+   "n(n-1)/sqrt(2)",
+   "sqrt(2) n(n+1)",
+   "n(n+1)/sqrt(2)",
+   "n(n-1)/2"
+  ],
+  "solution_hi": "हल: श्रेणी sqrt(2)(1+2+3+...+n) = n(n+1)/sqrt(2) है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q43; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Complex Numbers",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "z z-bar + (3-i)z + (3+i) z-bar + 1 = 0, where z-bar is the conjugate of z, represents a circle with",
+  "options": [
+   "centre (-3,-1) and radius 3",
+   "centre (-3,1) and radius 3",
+   "centre (-3,-1) and radius 4",
+   "centre (-3,1) and radius 4"
+  ],
+  "answer": 0,
+  "solution": "Putting z=x+iy gives x^2+y^2+6x+2y+1=0, i.e. (x+3)^2+(y+1)^2=9. Centre (-3,-1), radius 3.",
+  "question_hi": "z z-bar + (3-i)z + (3+i) z-bar + 1 = 0, जहाँ z-bar, z का संयुग्मी है, उस वृत्त को दर्शाता है जिसका",
+  "options_hi": [
+   "केंद्र (-3,-1) और त्रिज्या 3 है",
+   "केंद्र (-3,1) और त्रिज्या 3 है",
+   "केंद्र (-3,-1) और त्रिज्या 4 है",
+   "केंद्र (-3,1) और त्रिज्या 4 है"
+  ],
+  "solution_hi": "हल: z=x+iy रखने पर x^2+y^2+6x+2y+1=0, अर्थात (x+3)^2+(y+1)^2=9 मिलता है। केंद्र (-3,-1) और त्रिज्या 3 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q45; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Logarithms",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If log base 8 of m + log base 8 of (1/6) = 2/3, then m is equal to",
+  "options": [
+   "24",
+   "18",
+   "12",
+   "4"
+  ],
+  "answer": 0,
+  "solution": "log base 8 of (m/6) = 2/3 gives m/6 = 8^(2/3) = 4, so m = 24.",
+  "question_hi": "यदि log आधार 8 (m) + log आधार 8 (1/6) = 2/3 है, तो m बराबर है",
+  "options_hi": [
+   "24",
+   "18",
+   "12",
+   "4"
+  ],
+  "solution_hi": "हल: log आधार 8 (m/6) = 2/3 से m/6 = 4 मिलता है, अतः m = 24 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q50; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The three lines 4x + 4y = 1, 8x - 3y = 2, y = 0 are",
+  "options": [
+   "the sides of an isosceles triangle",
+   "concurrent",
+   "mutually perpendicular",
+   "the sides of an equilateral triangle"
+  ],
+  "answer": 1,
+  "solution": "On y=0, the first line gives x=1/4 and the second also gives x=1/4. All three pass through (1/4,0), so they are concurrent.",
+  "question_hi": "तीन रेखाएँ 4x + 4y = 1, 8x - 3y = 2, y = 0 हैं",
+  "options_hi": [
+   "समद्विबाहु त्रिभुज की भुजाएँ",
+   "संगामी",
+   "परस्पर लंबवत",
+   "समबाहु त्रिभुज की भुजाएँ"
+  ],
+  "solution_hi": "हल: y=0 पर पहली और दूसरी दोनों रेखाओं से x=1/4 मिलता है। तीनों (1/4,0) से गुजरती हैं, अतः संगामी हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q52; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Conic Sections",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The eccentricity of the hyperbola 16x^2 - 9y^2 = 1 is",
+  "options": [
+   "3/5",
+   "5/3",
+   "4/5",
+   "5/4"
+  ],
+  "answer": 1,
+  "solution": "In standard form x^2/(1/16) - y^2/(1/9) = 1, so e^2 = 1 + (1/9)/(1/16) = 25/9 and e = 5/3.",
+  "question_hi": "अतिपरवलय 16x^2 - 9y^2 = 1 की उत्केंद्रता है",
+  "options_hi": [
+   "3/5",
+   "5/3",
+   "4/5",
+   "5/4"
+  ],
+  "solution_hi": "हल: मानक रूप x^2/(1/16) - y^2/(1/9) = 1 है, अतः e^2 = 1 + 16/9 = 25/9 और e = 5/3 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q55; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Three Dimensional Geometry",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The lines 2x = 3y = -z and 6x = -y = -4z",
+  "options": [
+   "are perpendicular",
+   "are parallel",
+   "intersect at an angle 45 degrees",
+   "intersect at an angle 60 degrees"
+  ],
+  "answer": 0,
+  "solution": "Direction ratios are (3,2,-6) and (2,-12,-3). Their dot product is 6-24+18=0, so the lines are perpendicular.",
+  "question_hi": "रेखाएँ 2x = 3y = -z और 6x = -y = -4z",
+  "options_hi": [
+   "लंबवत हैं",
+   "समांतर हैं",
+   "45 डिग्री के कोण पर काटती हैं",
+   "60 डिग्री के कोण पर काटती हैं"
+  ],
+  "solution_hi": "हल: दिक् अनुपात (3,2,-6) और (2,-12,-3) हैं। इनका अदिश गुणनफल 6-24+18=0 है, अतः रेखाएँ लंबवत हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q60; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Three Dimensional Geometry",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The lengths of the intercepts on the coordinate axes made by the plane 5x + 2y + z - 13 = 0 are",
+  "options": [
+   "5, 2, 1 unit",
+   "13/5, 13/2, 13 unit",
+   "5/13, 2/13, 1/13 unit",
+   "1, 2, 5 unit"
+  ],
+  "answer": 1,
+  "solution": "Setting y=z=0 gives x=13/5; setting x=z=0 gives y=13/2; setting x=y=0 gives z=13.",
+  "question_hi": "समतल 5x + 2y + z - 13 = 0 द्वारा निर्देशांक अक्षों पर बनाए गए अंतःखंडों की लंबाइयाँ हैं",
+  "options_hi": [
+   "5, 2, 1 इकाई",
+   "13/5, 13/2, 13 इकाई",
+   "5/13, 2/13, 1/13 इकाई",
+   "1, 2, 5 इकाई"
+  ],
+  "solution_hi": "हल: y=z=0 पर x=13/5, x=z=0 पर y=13/2 और x=y=0 पर z=13 मिलता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q66; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Vector Algebra",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the following inequalities in respect of vectors a and b: 1. |a+b| <= |a|+|b|. 2. |a-b| >= |a|-|b|. Which of the above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "solution": "Statement 1 is the triangle inequality. Statement 2 is the reverse triangle inequality, |a| = |(a-b)+b| <= |a-b|+|b|. Both are correct.",
+  "question_hi": "सदिशों a और b के संबंध में निम्नलिखित असमिकाओं पर विचार कीजिए: 1. |a+b| <= |a|+|b|। 2. |a-b| >= |a|-|b|। उपर्युक्त में से कौन-सी सही है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1, न 2"
+  ],
+  "solution_hi": "हल: कथन 1 त्रिभुज असमिका है और कथन 2 उसकी विपरीत त्रिभुज असमिका है। दोनों सही हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q68; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Vector Algebra",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If the vectors alpha i + alpha j + gamma k, i + k and gamma i + gamma j + beta k lie on a plane, where alpha, beta and gamma are distinct non-negative numbers, then gamma is",
+  "options": [
+   "Arithmetic mean of alpha and beta",
+   "Geometric mean of alpha and beta",
+   "Harmonic mean of alpha and beta",
+   "None of the above"
+  ],
+  "answer": 1,
+  "solution": "Coplanarity makes the determinant |alpha alpha gamma; 1 0 1; gamma gamma beta| zero, which simplifies to gamma^2 = alpha beta. So gamma is the geometric mean of alpha and beta.",
+  "question_hi": "यदि सदिश alpha i + alpha j + gamma k, i + k और gamma i + gamma j + beta k एक समतल में स्थित हैं, जहाँ alpha, beta और gamma भिन्न अऋणात्मक संख्याएँ हैं, तो gamma है",
+  "options_hi": [
+   "alpha और beta का समांतर माध्य",
+   "alpha और beta का गुणोत्तर माध्य",
+   "alpha और beta का हरात्मक माध्य",
+   "उपर्युक्त में से कोई नहीं"
+  ],
+  "solution_hi": "हल: समतलीयता से सारणिक शून्य होता है, जिससे gamma^2 = alpha beta मिलता है। अतः gamma, alpha और beta का गुणोत्तर माध्य है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q71; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Limits and Derivatives",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If f(x) = sqrt(25-x^2), then what is limit as x tends to 1 of [f(x)-f(1)]/(x-1) equal to?",
+  "options": [
+   "1/5",
+   "1/24",
+   "sqrt(24)",
+   "-1/sqrt(24)"
+  ],
+  "answer": 3,
+  "solution": "The limit is f'(1). f'(x) = -x/sqrt(25-x^2), so f'(1) = -1/sqrt(24).",
+  "question_hi": "यदि f(x) = sqrt(25-x^2) है, तो x के 1 की ओर जाने पर [f(x)-f(1)]/(x-1) की सीमा किसके बराबर है?",
+  "options_hi": [
+   "1/5",
+   "1/24",
+   "sqrt(24)",
+   "-1/sqrt(24)"
+  ],
+  "solution_hi": "हल: यह सीमा f'(1) है। f'(x) = -x/sqrt(25-x^2) है, अतः f'(1) = -1/sqrt(24) है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q72; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Continuity and Differentiability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the function f(x) = ax-2 for -2 < x < -1, f(x) = -1 for -1 <= x <= 1, f(x) = a+2(x-1)^2 for 1 < x < 2. What is the value of a for which f(x) is continuous at x=-1 and x=1?",
+  "options": [
+   "-1",
+   "1",
+   "0",
+   "2"
+  ],
+  "answer": 0,
+  "solution": "Continuity at x=-1 needs -a-2 = -1, so a=-1. Continuity at x=1 needs a=-1 as well.",
+  "question_hi": "फलन f(x) = ax-2 (-2 < x < -1 के लिए), f(x) = -1 (-1 <= x <= 1 के लिए), f(x) = a+2(x-1)^2 (1 < x < 2 के लिए) पर विचार कीजिए। a का वह मान क्या है जिसके लिए f(x), x=-1 और x=1 पर संतत है?",
+  "options_hi": [
+   "-1",
+   "1",
+   "0",
+   "2"
+  ],
+  "solution_hi": "हल: x=-1 पर संततता से -a-2 = -1, अर्थात a=-1 मिलता है, और x=1 पर भी यही चाहिए।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q73; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Continuity and Differentiability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The function f(x) = (1 - sin x + cos x)/(1 + sin x + cos x) is not defined at x = pi. The value of f(pi) so that f(x) is continuous at x = pi is",
+  "options": [
+   "-1/2",
+   "1/2",
+   "-1",
+   "1"
+  ],
+  "answer": 2,
+  "solution": "By L'Hopital's rule the limit at pi is (-cos pi - sin pi)/(cos pi - sin pi) = 1/(-1) = -1, so f(pi) must be -1.",
+  "question_hi": "फलन f(x) = (1 - sin x + cos x)/(1 + sin x + cos x), x = pi पर परिभाषित नहीं है। f(pi) का वह मान जिससे f(x), x = pi पर संतत हो, है",
+  "options_hi": [
+   "-1/2",
+   "1/2",
+   "-1",
+   "1"
+  ],
+  "solution_hi": "हल: L'Hopital नियम से pi पर सीमा (-cos pi - sin pi)/(cos pi - sin pi) = -1 है, अतः f(pi) = -1 होना चाहिए।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q74; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Continuity and Differentiability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following functions: 1. f(x) = 1/x if x is not 0, f(x) = 0 if x = 0. 2. f(x) = 2x+5 if x > 0, f(x) = x^2+2x+5 if x <= 0. Which of the above functions is/are derivable at x=0?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "solution": "Function 1 is discontinuous at 0, so not derivable. Function 2 is continuous at 0 with left derivative 2 and right derivative 2, so it is derivable. Only function 2.",
+  "question_hi": "निम्नलिखित फलनों पर विचार कीजिए: 1. f(x) = 1/x यदि x शून्य नहीं है, f(x) = 0 यदि x = 0। 2. f(x) = 2x+5 यदि x > 0, f(x) = x^2+2x+5 यदि x <= 0। उपर्युक्त में से कौन-सा/से फलन x=0 पर अवकलनीय है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1, न 2"
+  ],
+  "solution_hi": "हल: फलन 1, x=0 पर असंतत है, अतः अवकलनीय नहीं है। फलन 2 संतत है और दोनों ओर से अवकलज 2 है। केवल फलन 2 अवकलनीय है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q75; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Functions",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The domain of the function f(x) = 1/sqrt(|x|-x) is",
+  "options": [
+   "[0, infinity)",
+   "(-infinity, 0)",
+   "[1, infinity)",
+   "(-infinity, 0]"
+  ],
+  "answer": 1,
+  "solution": "We need |x|-x > 0, i.e. |x| > x, which holds exactly for x < 0.",
+  "question_hi": "फलन f(x) = 1/sqrt(|x|-x) का प्रांत है",
+  "options_hi": [
+   "[0, अनंत)",
+   "(-अनंत, 0)",
+   "[1, अनंत)",
+   "(-अनंत, 0]"
+  ],
+  "solution_hi": "हल: |x|-x > 0 चाहिए, अर्थात |x| > x, जो ठीक x < 0 के लिए सत्य है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q78; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Differentiation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If y = cot^(-1)[(sqrt(1+sin x) + sqrt(1-sin x))/(sqrt(1+sin x) - sqrt(1-sin x))], where 0 < x < pi/2, then dy/dx is equal to",
+  "options": [
+   "1/2",
+   "2",
+   "sin x + cos x",
+   "sin x - cos x"
+  ],
+  "answer": 0,
+  "solution": "sqrt(1+sin x) = sin(x/2)+cos(x/2) and sqrt(1-sin x) = cos(x/2)-sin(x/2), so the bracket is cot(x/2) and y = x/2. Hence dy/dx = 1/2.",
+  "question_hi": "यदि y = cot^(-1)[(sqrt(1+sin x) + sqrt(1-sin x))/(sqrt(1+sin x) - sqrt(1-sin x))] है, जहाँ 0 < x < pi/2 है, तो dy/dx बराबर है",
+  "options_hi": [
+   "1/2",
+   "2",
+   "sin x + cos x",
+   "sin x - cos x"
+  ],
+  "solution_hi": "हल: sqrt(1+sin x) = sin(x/2)+cos(x/2) और sqrt(1-sin x) = cos(x/2)-sin(x/2) है, अतः कोष्ठक cot(x/2) है और y = x/2 है। इसलिए dy/dx = 1/2 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q79; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Application of Derivatives",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The function f(x) = x^2/e^x is monotonically increasing if",
+  "options": [
+   "x < 0 only",
+   "x > 2 only",
+   "0 < x < 2",
+   "x in (-infinity,0) union (2,infinity)"
+  ],
+  "answer": 2,
+  "solution": "f'(x) = e^(-x)(2x-x^2) = e^(-x) x(2-x), which is positive exactly when 0 < x < 2.",
+  "question_hi": "फलन f(x) = x^2/e^x एकदिष्ट वर्धमान है यदि",
+  "options_hi": [
+   "केवल x < 0",
+   "केवल x > 2",
+   "0 < x < 2",
+   "x, (-अनंत,0) सम्मिलन (2,अनंत) में है"
+  ],
+  "solution_hi": "हल: f'(x) = e^(-x) x(2-x) है, जो ठीक 0 < x < 2 पर धनात्मक है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q80; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Differentiation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If x^a y^b = (x-y)^(a+b), then the value of dy/dx - y/x is equal to",
+  "options": [
+   "a/b",
+   "b/a",
+   "1",
+   "0"
+  ],
+  "answer": 3,
+  "solution": "Taking logarithms and differentiating gives a/x + (b/y) dy/dx = (a+b)(1-dy/dx)/(x-y), which simplifies to dy/dx = y/x. Hence dy/dx - y/x = 0.",
+  "question_hi": "यदि x^a y^b = (x-y)^(a+b) है, तो dy/dx - y/x का मान बराबर है",
+  "options_hi": [
+   "a/b",
+   "b/a",
+   "1",
+   "0"
+  ],
+  "solution_hi": "हल: लघुगणक लेकर अवकलन करने से dy/dx = y/x मिलता है, अतः dy/dx - y/x = 0 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q82; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Definite Integration",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If 0 < a < b, then integral from a to b of |x|/x dx is equal to",
+  "options": [
+   "|b|-|a|",
+   "|a|-|b|",
+   "|b|/|a|",
+   "0"
+  ],
+  "answer": 0,
+  "solution": "On [a,b] with 0<a<b, |x|/x = 1, so the integral is b-a = |b|-|a|.",
+  "question_hi": "यदि 0 < a < b है, तो a से b तक |x|/x dx का समाकल बराबर है",
+  "options_hi": [
+   "|b|-|a|",
+   "|a|-|b|",
+   "|b|/|a|",
+   "0"
+  ],
+  "solution_hi": "हल: [a,b] पर |x|/x = 1 है, अतः समाकल b-a = |b|-|a| है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q83; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Definite Integration",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Integral from 0 to 2pi of sin^5(x/4) dx is equal to",
+  "options": [
+   "8/15",
+   "16/15",
+   "32/15",
+   "0"
+  ],
+  "answer": 2,
+  "solution": "Put t=x/4: the integral is 4 times integral from 0 to pi/2 of sin^5 t dt = 4 x (4/5)(2/3) = 32/15.",
+  "question_hi": "0 से 2pi तक sin^5(x/4) dx का समाकल बराबर है",
+  "options_hi": [
+   "8/15",
+   "16/15",
+   "32/15",
+   "0"
+  ],
+  "solution_hi": "हल: t=x/4 रखने पर समाकल 4 गुना (0 से pi/2 तक sin^5 t dt) = 4 x (4/5)(2/3) = 32/15 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q84; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Limits and Derivatives",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If f(x) = sin(e^(x-2)-1)/ln(x-1), then limit as x tends to 2 of f(x) is equal to",
+  "options": [
+   "-2",
+   "-1",
+   "0",
+   "1"
+  ],
+  "answer": 3,
+  "solution": "As x tends to 2, sin(e^(x-2)-1) behaves like x-2 and ln(x-1)=ln(1+(x-2)) also behaves like x-2, so the ratio tends to 1.",
+  "question_hi": "यदि f(x) = sin(e^(x-2)-1)/ln(x-1) है, तो x के 2 की ओर जाने पर f(x) की सीमा बराबर है",
+  "options_hi": [
+   "-2",
+   "-1",
+   "0",
+   "1"
+  ],
+  "solution_hi": "हल: x के 2 की ओर जाने पर अंश और हर दोनों x-2 जैसे व्यवहार करते हैं, अतः अनुपात की सीमा 1 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q89; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Definite Integration",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Integral from -1 to 1 of x|x| dx is equal to",
+  "options": [
+   "0",
+   "2/3",
+   "2",
+   "-2"
+  ],
+  "answer": 0,
+  "solution": "x|x| is an odd function, so its integral over the symmetric interval [-1,1] is 0.",
+  "question_hi": "-1 से 1 तक x|x| dx का समाकल बराबर है",
+  "options_hi": [
+   "0",
+   "2/3",
+   "2",
+   "-2"
+  ],
+  "solution_hi": "हल: x|x| विषम फलन है, अतः सममित अंतराल [-1,1] पर इसका समाकल 0 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q91; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Application of Derivatives",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the function f(x) = (1/x)^(2x^2), where x > 0. At what value of x does the function attain maximum value?",
+  "options": [
+   "e",
+   "sqrt(e)",
+   "1/sqrt(e)",
+   "1/e"
+  ],
+  "answer": 2,
+  "solution": "ln f(x) = -2x^2 ln x, whose derivative -4x ln x - 2x = -2x(2 ln x+1) vanishes at ln x = -1/2, i.e. x = 1/sqrt(e), changing from positive to negative there.",
+  "question_hi": "फलन f(x) = (1/x)^(2x^2) पर विचार कीजिए, जहाँ x > 0 है। x के किस मान पर फलन अधिकतम मान प्राप्त करता है?",
+  "options_hi": [
+   "e",
+   "sqrt(e)",
+   "1/sqrt(e)",
+   "1/e"
+  ],
+  "solution_hi": "हल: ln f(x) = -2x^2 ln x का अवकलज -2x(2 ln x+1) है, जो ln x = -1/2 अर्थात x = 1/sqrt(e) पर शून्य होता है और वहाँ चिह्न धनात्मक से ऋणात्मक होता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q92; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Application of Derivatives",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the function f(x) = (1/x)^(2x^2), where x > 0. The maximum value of the function is",
+  "options": [
+   "e",
+   "e^(2/e)",
+   "e^(1/e)",
+   "1/e"
+  ],
+  "answer": 2,
+  "solution": "The maximum is at x=1/sqrt(e), where f = (sqrt(e))^(2/e) = e^(1/e).",
+  "question_hi": "फलन f(x) = (1/x)^(2x^2) पर विचार कीजिए, जहाँ x > 0 है। फलन का अधिकतम मान है",
+  "options_hi": [
+   "e",
+   "e^(2/e)",
+   "e^(1/e)",
+   "1/e"
+  ],
+  "solution_hi": "हल: अधिकतम x=1/sqrt(e) पर है, जहाँ f = (sqrt(e))^(2/e) = e^(1/e) है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q93; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Differentiation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider f'(x) = x^2/2 - kx + 1 such that f(0)=0 and f(3)=15. The value of k is",
+  "options": [
+   "5/3",
+   "3/5",
+   "-5/3",
+   "-3/5"
+  ],
+  "answer": 2,
+  "solution": "Integrating, f(x) = x^3/6 - k x^2/2 + x (since f(0)=0). f(3)=15 gives 27/6 - 9k/2 + 3 = 15, so 9k = -15 and k = -5/3.",
+  "question_hi": "f'(x) = x^2/2 - kx + 1 पर विचार कीजिए, जहाँ f(0)=0 और f(3)=15 है। k का मान है",
+  "options_hi": [
+   "5/3",
+   "3/5",
+   "-5/3",
+   "-3/5"
+  ],
+  "solution_hi": "हल: समाकलन से f(x) = x^3/6 - k x^2/2 + x मिलता है। f(3)=15 से 9k = -15, अर्थात k = -5/3 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q99; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Continuity and Differentiability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the function f(x) = -2 sin x if x <= -pi/2, f(x) = A sin x + B if -pi/2 < x < pi/2, f(x) = cos x if x >= pi/2, which is continuous everywhere. The value of A is",
+  "options": [
+   "1",
+   "0",
+   "-1",
+   "-2"
+  ],
+  "answer": 2,
+  "solution": "Continuity at pi/2 gives A+B=0; continuity at -pi/2 gives -A+B = -2 sin(-pi/2) = 2. Solving, B=1 and A=-1.",
+  "question_hi": "फलन f(x) = -2 sin x (यदि x <= -pi/2), f(x) = A sin x + B (यदि -pi/2 < x < pi/2), f(x) = cos x (यदि x >= pi/2) पर विचार कीजिए, जो सर्वत्र संतत है। A का मान है",
+  "options_hi": [
+   "1",
+   "0",
+   "-1",
+   "-2"
+  ],
+  "solution_hi": "हल: pi/2 पर संततता से A+B=0 और -pi/2 पर संततता से -A+B=2 मिलता है। हल करने पर A=-1 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q100; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Continuity and Differentiability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the function f(x) = -2 sin x if x <= -pi/2, f(x) = A sin x + B if -pi/2 < x < pi/2, f(x) = cos x if x >= pi/2, which is continuous everywhere. The value of B is",
+  "options": [
+   "1",
+   "0",
+   "-1",
+   "-2"
+  ],
+  "answer": 0,
+  "solution": "Continuity at pi/2 gives A+B=0 and at -pi/2 gives -A+B=2; adding, 2B=2, so B=1.",
+  "question_hi": "फलन f(x) = -2 sin x (यदि x <= -pi/2), f(x) = A sin x + B (यदि -pi/2 < x < pi/2), f(x) = cos x (यदि x >= pi/2) पर विचार कीजिए, जो सर्वत्र संतत है। B का मान है",
+  "options_hi": [
+   "1",
+   "0",
+   "-1",
+   "-2"
+  ],
+  "solution_hi": "हल: pi/2 पर संततता से A+B=0 और -pi/2 पर -A+B=2 मिलता है; जोड़ने पर 2B=2, अर्थात B=1 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q101; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The degree of the differential equation dy/dx - x = (y - x dy/dx)^(-4) is",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 3,
+  "solution": "Clearing the negative power, (dy/dx - x)(y - x dy/dx)^4 = 1. The highest power of dy/dx is 5, so the degree is 5.",
+  "question_hi": "अवकल समीकरण dy/dx - x = (y - x dy/dx)^(-4) की घात है",
+  "options_hi": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "solution_hi": "हल: ऋणात्मक घात हटाने पर (dy/dx - x)(y - x dy/dx)^4 = 1 मिलता है, जिसमें dy/dx की उच्चतम घात 5 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q104; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The order and degree of the differential equation of parabolas having vertex at the origin and focus at (a,0), where a > 0, are respectively",
+  "options": [
+   "1, 1",
+   "2, 1",
+   "1, 2",
+   "2, 2"
+  ],
+  "answer": 0,
+  "solution": "The parabolas are y^2=4ax with one arbitrary constant a. Eliminating a gives 2x dy/dx - y = 0, of order 1 and degree 1.",
+  "question_hi": "मूलबिंदु पर शीर्ष और (a,0) पर नाभि (जहाँ a > 0) वाले परवलयों के अवकल समीकरण की कोटि और घात क्रमशः हैं",
+  "options_hi": [
+   "1, 1",
+   "2, 1",
+   "1, 2",
+   "2, 2"
+  ],
+  "solution_hi": "हल: परवलय y^2=4ax हैं। a को विलुप्त करने पर 2x dy/dx - y = 0 मिलता है, जिसकी कोटि 1 और घात 1 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q105; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Functions",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "f(xy) = f(x) + f(y) is true for all",
+  "options": [
+   "Polynomial functions f",
+   "Trigonometric functions f",
+   "Exponential functions f",
+   "Logarithmic functions f"
+  ],
+  "answer": 3,
+  "solution": "For a logarithmic function f(t)=log t, f(xy)=log(xy)=log x + log y = f(x)+f(y).",
+  "question_hi": "f(xy) = f(x) + f(y) सभी के लिए सत्य है",
+  "options_hi": [
+   "बहुपद फलनों f के लिए",
+   "त्रिकोणमितीय फलनों f के लिए",
+   "चरघातांकी फलनों f के लिए",
+   "लघुगणकीय फलनों f के लिए"
+  ],
+  "solution_hi": "हल: लघुगणकीय फलन f(t)=log t के लिए f(xy)=log(xy)=log x + log y = f(x)+f(y) है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (II) 2015 Mathematics (27 Sep 2015) Q106; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q5/Q22/Q77 stems; ExamSIDE 27 Sep 2015 cross-check, not the mislabelled 16 Dec 2015 listings); https://www.vedantu.com/content-files-downloadable/exams/nda-2-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Three digits are chosen at random from 1, 2, 3, 4, 5, 6, 7, 8 and 9 without repeating any digit. What is the probability that the product is odd?",
+  "options": [
+   "2/3",
+   "7/48",
+   "5/42",
+   "5/108"
+  ],
+  "answer": 2,
+  "solution": "The product is odd only if all three digits are odd. There are 5 odd digits, so probability = C(5,3)/C(9,3) = 10/84 = 5/42.",
+  "question_hi": "1, 2, 3, 4, 5, 6, 7, 8 और 9 में से बिना पुनरावृत्ति के यादृच्छिक रूप से तीन अंक चुने जाते हैं। गुणनफल के विषम होने की प्रायिकता क्या है?",
+  "options_hi": [
+   "2/3",
+   "7/48",
+   "5/42",
+   "5/108"
+  ],
+  "solution_hi": "हल: गुणनफल तभी विषम होगा जब तीनों अंक विषम हों। प्रायिकता = C(5,3)/C(9,3) = 5/42 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (I) 2015 Mathematics (19 Apr 2015) Q3; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q2/Q4 stems; ExamSIDE 19 Apr 2015 cross-check); https://www.vedantu.com/content-files-downloadable/exams/nda-1-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Quadratic Equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following statements in respect of the given equation (x^2+2)^2 + 8x^2 = 6x(x^2+2): 1. All the roots of the equation are complex. 2. The sum of all the roots of the equation is 6. Which of the above statements is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "solution": "With t=x^2+2 the equation is t^2-6xt+8x^2=0, i.e. x^2-2x+2=0 or x^2-4x+2=0. Roots are 1+/-i and 2+/-sqrt(2), not all complex, and their sum is 2+4=6. Only statement 2 is correct.",
+  "question_hi": "दिए गए समीकरण (x^2+2)^2 + 8x^2 = 6x(x^2+2) के संबंध में निम्नलिखित कथनों पर विचार कीजिए: 1. समीकरण के सभी मूल सम्मिश्र हैं। 2. समीकरण के सभी मूलों का योग 6 है। उपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+  "options_hi": [
+   "केवल 1",
+   "केवल 2",
+   "1 और 2 दोनों",
+   "न 1, न 2"
+  ],
+  "solution_hi": "हल: t=x^2+2 रखने पर x^2-2x+2=0 या x^2-4x+2=0 मिलता है। मूल 1+/-i और 2+/-sqrt(2) हैं, सभी सम्मिश्र नहीं हैं, और उनका योग 6 है। केवल कथन 2 सही है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (I) 2015 Mathematics (19 Apr 2015) Q15; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q2/Q4 stems; ExamSIDE 19 Apr 2015 cross-check); https://www.vedantu.com/content-files-downloadable/exams/nda-1-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Complex Numbers",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the square root of i, where i = sqrt(-1)?",
+  "options": [
+   "(1+i)/2",
+   "(1-i)/2",
+   "(1+i)/sqrt(2)",
+   "None of these"
+  ],
+  "answer": 2,
+  "solution": "((1+i)/sqrt(2))^2 = (1+2i+i^2)/2 = 2i/2 = i, so (1+i)/sqrt(2) is a square root of i.",
+  "question_hi": "i का वर्गमूल क्या है, जहाँ i = sqrt(-1) है?",
+  "options_hi": [
+   "(1+i)/2",
+   "(1-i)/2",
+   "(1+i)/sqrt(2)",
+   "इनमें से कोई नहीं"
+  ],
+  "solution_hi": "हल: ((1+i)/sqrt(2))^2 = i है, अतः (1+i)/sqrt(2), i का वर्गमूल है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (I) 2015 Mathematics (19 Apr 2015) Q16; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q2/Q4 stems; ExamSIDE 19 Apr 2015 cross-check); https://www.vedantu.com/content-files-downloadable/exams/nda-1-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Binary Number System",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The decimal number (127.25) base 10, when converted to binary number, takes the form",
+  "options": [
+   "(1111111.11) base 2",
+   "(1111110.01) base 2",
+   "(1110111.11) base 2",
+   "(1111111.01) base 2"
+  ],
+  "answer": 3,
+  "solution": "127 = 64+32+16+8+4+2+1 is 1111111 in binary, and 0.25 = 1/4 is 0.01 in binary. Hence 1111111.01 in base 2.",
+  "question_hi": "दशमलव संख्या (127.25) आधार 10 को द्विआधारी संख्या में बदलने पर रूप होता है",
+  "options_hi": [
+   "(1111111.11) आधार 2",
+   "(1111110.01) आधार 2",
+   "(1110111.11) आधार 2",
+   "(1111111.01) आधार 2"
+  ],
+  "solution_hi": "हल: 127 द्विआधारी में 1111111 है और 0.25 = 1/4 द्विआधारी में 0.01 है। अतः उत्तर 1111111.01 आधार 2 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (I) 2015 Mathematics (19 Apr 2015) Q22; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q2/Q4 stems; ExamSIDE 19 Apr 2015 cross-check); https://www.vedantu.com/content-files-downloadable/exams/nda-1-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Complex Numbers",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is [(sin(pi/6) + i(1-cos(pi/6)))/(sin(pi/6) - i(1-cos(pi/6)))]^3, where i = sqrt(-1), equal to?",
+  "options": [
+   "1",
+   "-1",
+   "i",
+   "-i"
+  ],
+  "answer": 2,
+  "solution": "The numerator has argument theta with tan theta = (1-cos(pi/6))/sin(pi/6) = tan(pi/12), so theta=pi/12. The ratio with its conjugate has argument pi/6, and cubing gives argument pi/2, i.e. i.",
+  "question_hi": "[(sin(pi/6) + i(1-cos(pi/6)))/(sin(pi/6) - i(1-cos(pi/6)))]^3, जहाँ i = sqrt(-1) है, किसके बराबर है?",
+  "options_hi": [
+   "1",
+   "-1",
+   "i",
+   "-i"
+  ],
+  "solution_hi": "हल: अंश का कोणांक pi/12 है, अतः संयुग्मी से अनुपात का कोणांक pi/6 है और घन करने पर कोणांक pi/2, अर्थात i मिलता है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (I) 2015 Mathematics (19 Apr 2015) Q26; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q2/Q4 stems; ExamSIDE 19 Apr 2015 cross-check); https://www.vedantu.com/content-files-downloadable/exams/nda-1-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Binary Number System",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If (11101011) base 2 is converted to decimal system, then the resulting number is",
+  "options": [
+   "235",
+   "175",
+   "160",
+   "126"
+  ],
+  "answer": 0,
+  "solution": "11101011 in binary = 128+64+32+0+8+0+2+1 = 235.",
+  "question_hi": "यदि (11101011) आधार 2 को दशमलव पद्धति में बदला जाए, तो प्राप्त संख्या है",
+  "options_hi": [
+   "235",
+   "175",
+   "160",
+   "126"
+  ],
+  "solution_hi": "हल: 11101011 द्विआधारी = 128+64+32+8+2+1 = 235 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (I) 2015 Mathematics (19 Apr 2015) Q37; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q2/Q4 stems; ExamSIDE 19 Apr 2015 cross-check); https://www.vedantu.com/content-files-downloadable/exams/nda-1-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Heights and Distances",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The angles of elevation of the top of a tower standing on a horizontal plane from two points on a line passing through the foot of the tower at distances 49 m and 36 m are 43 degrees and 47 degrees respectively. What is the height of the tower?",
+  "options": [
+   "40 m",
+   "42 m",
+   "45 m",
+   "47 m"
+  ],
+  "answer": 1,
+  "solution": "If h is the height, tan 43 degrees = h/49 and tan 47 degrees = h/36. Since 43+47=90 degrees, tan43 x tan47 = 1, so h^2 = 49 x 36 = 1764 and h = 42 m.",
+  "question_hi": "क्षैतिज समतल पर खड़ी मीनार के शीर्ष के उन्नयन कोण, मीनार के पाद से गुजरने वाली रेखा पर 49 m और 36 m दूरियों पर स्थित दो बिंदुओं से क्रमशः 43 डिग्री और 47 डिग्री हैं। मीनार की ऊँचाई क्या है?",
+  "options_hi": [
+   "40 m",
+   "42 m",
+   "45 m",
+   "47 m"
+  ],
+  "solution_hi": "हल: ऊँचाई h हो तो tan 43 डिग्री = h/49 और tan 47 डिग्री = h/36 है। 43+47=90 डिग्री होने से h^2 = 49 x 36 = 1764, अतः h = 42 m है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (I) 2015 Mathematics (19 Apr 2015) Q45; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q2/Q4 stems; ExamSIDE 19 Apr 2015 cross-check); https://www.vedantu.com/content-files-downloadable/exams/nda-1-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the triangle ABC with vertices A(-2,3), B(2,1) and C(1,2). What is the foot of the altitude from the vertex A of the triangle ABC?",
+  "options": [
+   "(1,4)",
+   "(-1,3)",
+   "(-2,4)",
+   "(-1,4)"
+  ],
+  "answer": 3,
+  "solution": "BC has slope (2-1)/(1-2) = -1, so the altitude from A has slope 1: y-3 = x+2. Line BC is y = -x+3. They meet at x=-1, y=4.",
+  "question_hi": "शीर्षों A(-2,3), B(2,1) और C(1,2) वाले त्रिभुज ABC पर विचार कीजिए। त्रिभुज ABC के शीर्ष A से खींचे गए शीर्षलंब का पाद क्या है?",
+  "options_hi": [
+   "(1,4)",
+   "(-1,3)",
+   "(-2,4)",
+   "(-1,4)"
+  ],
+  "solution_hi": "हल: BC की प्रवणता -1 है, अतः A से शीर्षलंब की प्रवणता 1 है: y-3 = x+2। रेखा BC, y = -x+3 है। वे (-1,4) पर मिलती हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (I) 2015 Mathematics (19 Apr 2015) Q50; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q2/Q4 stems; ExamSIDE 19 Apr 2015 cross-check); https://www.vedantu.com/content-files-downloadable/exams/nda-1-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The area of a triangle, whose vertices are (3,4), (5,2) and the point of intersection of the lines x=a and y=5, is 3 square units. What is the value of a?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 3,
+  "solution": "The third vertex is (a,5). Area = (1/2)|3(2-5)+5(5-4)+a(4-2)| = |a-2|. Setting this equal to 3 gives a=5 or a=-1; among the options a=5.",
+  "question_hi": "उस त्रिभुज का क्षेत्रफल 3 वर्ग इकाई है जिसके शीर्ष (3,4), (5,2) और रेखाओं x=a तथा y=5 का प्रतिच्छेद बिंदु हैं। a का मान क्या है?",
+  "options_hi": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "solution_hi": "हल: तीसरा शीर्ष (a,5) है। क्षेत्रफल = |a-2| है। इसे 3 के बराबर रखने पर a=5 या a=-1 मिलता है; विकल्पों में a=5 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (I) 2015 Mathematics (19 Apr 2015) Q51; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q2/Q4 stems; ExamSIDE 19 Apr 2015 cross-check); https://www.vedantu.com/content-files-downloadable/exams/nda-1-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Coordinate Geometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The length of perpendicular from the origin to a line is 5 units and the line makes an angle 120 degrees with the positive direction of x-axis. The equation of the line is",
+  "options": [
+   "x + sqrt(3) y = 5",
+   "sqrt(3) x + y = 10",
+   "sqrt(3) x - y = 10",
+   "None of the above"
+  ],
+  "answer": 1,
+  "solution": "The normal makes 30 degrees with the x-axis, so in normal form x cos 30 degrees + y sin 30 degrees = 5, i.e. sqrt(3) x + y = 10.",
+  "question_hi": "मूलबिंदु से किसी रेखा पर लंब की लंबाई 5 इकाई है और रेखा x-अक्ष की धनात्मक दिशा से 120 डिग्री का कोण बनाती है। रेखा का समीकरण है",
+  "options_hi": [
+   "x + sqrt(3) y = 5",
+   "sqrt(3) x + y = 10",
+   "sqrt(3) x - y = 10",
+   "उपर्युक्त में से कोई नहीं"
+  ],
+  "solution_hi": "हल: अभिलंब x-अक्ष से 30 डिग्री का कोण बनाता है, अतः अभिलंब रूप x cos 30 डिग्री + y sin 30 डिग्री = 5, अर्थात sqrt(3) x + y = 10 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (I) 2015 Mathematics (19 Apr 2015) Q54; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q2/Q4 stems; ExamSIDE 19 Apr 2015 cross-check); https://www.vedantu.com/content-files-downloadable/exams/nda-1-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Three Dimensional Geometry",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The projections of a directed line segment on the coordinate axes are 12, 4, 3 respectively. What are the direction cosines of the line segment?",
+  "options": [
+   "(12/13, 4/13, 3/13)",
+   "(12/13, -4/13, 3/13)",
+   "(12/13, -4/13, -3/13)",
+   "(-12/13, -4/13, 3/13)"
+  ],
+  "answer": 0,
+  "solution": "The length is sqrt(144+16+9)=13, so the direction cosines are the projections divided by 13: (12/13, 4/13, 3/13).",
+  "question_hi": "किसी दिष्ट रेखाखंड के निर्देशांक अक्षों पर प्रक्षेप क्रमशः 12, 4, 3 हैं। रेखाखंड की दिक् कोज्याएँ क्या हैं?",
+  "options_hi": [
+   "(12/13, 4/13, 3/13)",
+   "(12/13, -4/13, 3/13)",
+   "(12/13, -4/13, -3/13)",
+   "(-12/13, -4/13, 3/13)"
+  ],
+  "solution_hi": "हल: लंबाई sqrt(144+16+9)=13 है, अतः दिक् कोज्याएँ प्रक्षेपों को 13 से भाग देने पर (12/13, 4/13, 3/13) हैं।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (I) 2015 Mathematics (19 Apr 2015) Q58; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q2/Q4 stems; ExamSIDE 19 Apr 2015 cross-check); https://www.vedantu.com/content-files-downloadable/exams/nda-1-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Three Dimensional Geometry",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A triangular plane ABC with centroid (1,2,3) cuts the coordinate axes at A, B, C respectively. What is the equation of the plane ABC?",
+  "options": [
+   "x + 2y + 3z = 1",
+   "3x + 2y + z = 3",
+   "2x + 3y + 6z = 18",
+   "6x + 3y + 2z = 18"
+  ],
+  "answer": 3,
+  "solution": "If intercepts are a,b,c, the centroid is (a/3,b/3,c/3)=(1,2,3), so a=3,b=6,c=9. The plane is x/3+y/6+z/9=1, i.e. 6x+3y+2z=18.",
+  "question_hi": "केन्द्रक (1,2,3) वाला त्रिभुजाकार समतल ABC निर्देशांक अक्षों को क्रमशः A, B, C पर काटता है। समतल ABC का समीकरण क्या है?",
+  "options_hi": [
+   "x + 2y + 3z = 1",
+   "3x + 2y + z = 3",
+   "2x + 3y + 6z = 18",
+   "6x + 3y + 2z = 18"
+  ],
+  "solution_hi": "हल: अंतःखंड a,b,c हों तो केन्द्रक (a/3,b/3,c/3)=(1,2,3) है, अतः a=3,b=6,c=9 हैं। समतल x/3+y/6+z/9=1, अर्थात 6x+3y+2z=18 है।"
+ },
+ {
+  "exam": "NDA",
+  "year": 2015,
+  "source": "UPSC NDA & NA (I) 2015 Mathematics (19 Apr 2015) Q60; answer independently recomputed; paper transcription via Vedantu copy of official paper (numbering matches existing bank Q1/Q2/Q4 stems; ExamSIDE 19 Apr 2015 cross-check); https://www.vedantu.com/content-files-downloadable/exams/nda-1-maths-question-paper-2015.pdf",
+  "subject": "Mathematics",
+  "topic": "Three Dimensional Geometry",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A point P(1,2,3) is one vertex of a cuboid formed by the coordinate planes and the planes passing through P and parallel to the coordinate planes. What is the equation of the plane passing through P(1,2,3) and parallel to xy-plane?",
+  "options": [
+   "x + y = 3",
+   "x - y = -1",
+   "z = 3",
+   "x + 2y + 3z = 14"
+  ],
+  "answer": 2,
+  "solution": "A plane parallel to the xy-plane has equation z = constant; through P(1,2,3) it is z = 3.",
+  "question_hi": "बिंदु P(1,2,3) निर्देशांक समतलों और P से गुजरने वाले तथा निर्देशांक समतलों के समांतर समतलों से बने घनाभ का एक शीर्ष है। P(1,2,3) से गुजरने वाले और xy-समतल के समांतर समतल का समीकरण क्या है?",
+  "options_hi": [
+   "x + y = 3",
+   "x - y = -1",
+   "z = 3",
+   "x + 2y + 3z = 14"
+  ],
+  "solution_hi": "हल: xy-समतल के समांतर समतल का समीकरण z = अचर होता है; P(1,2,3) से गुजरने पर z = 3 है।"
+ }
+]
