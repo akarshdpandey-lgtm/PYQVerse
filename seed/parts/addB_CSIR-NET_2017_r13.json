@@ -1,0 +1,392 @@
+[
+ {
+  "exam": "CSIR-NET",
+  "year": 2017,
+  "source": "CSIR-NET Mathematical Sciences June 2017 Booklet A Part B https://pkalika.in/wp-content/uploads/2020/04/june-2017-que.-ans-key.pdf Q23",
+  "subject": "Mathematics",
+  "topic": "Real Analysis",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For a > 0, the series Σ (n=1 to ∞) a^{ln n} is convergent if and only if",
+  "options": [
+   "0 < a < e",
+   "0 < a ≤ e",
+   "0 < a < 1/e",
+   "0 < a ≤ 1/e"
+  ],
+  "answer": 2,
+  "solution": "a^{ln n} = n^{ln a}; this p-series converges iff ln a < -1, i.e. 0 < a < 1/e.",
+  "question_hi": "a > 0 के लिए, श्रेणी Σ (n=1 से ∞) a^{ln n} अभिसारी होती है यदि तथा मात्र यदि",
+  "options_hi": [
+   "0 < a < e",
+   "0 < a ≤ e",
+   "0 < a < 1/e",
+   "0 < a ≤ 1/e"
+  ],
+  "solution_hi": "a^{ln n} = n^{ln a}; यह p-श्रेणी तभी अभिसरित होती है जब ln a < -1, अर्थात 0 < a < 1/e।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2017,
+  "source": "CSIR-NET Mathematical Sciences June 2017 Booklet A Part B https://pkalika.in/wp-content/uploads/2020/04/june-2017-que.-ans-key.pdf Q25",
+  "subject": "Mathematics",
+  "topic": "Real Analysis",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let A = {n ∈ ℕ: n = 1 or the only prime factors of n are 2 or 3}, for example, 6 ∈ A, 10 ∉ A. Let S = Σ_{n∈A} 1/n. Then",
+  "options": [
+   "A is finite",
+   "S is a divergent series",
+   "S = 3",
+   "S = 6"
+  ],
+  "answer": 2,
+  "solution": "S = (Σ_{a≥0} 2^{-a})(Σ_{b≥0} 3^{-b}) = 2 x 3/2 = 3.",
+  "question_hi": "मान लें कि A = {n ∈ ℕ: n = 1 या n के मात्र अभाज्य गुणनखंड 2 या 3 हैं}, उदाहरणार्थ 6 ∈ A, 10 ∉ A। मान लें कि S = Σ_{n∈A} 1/n। तो",
+  "options_hi": [
+   "A परिमित है",
+   "S एक अपसारी श्रेणी है",
+   "S = 3",
+   "S = 6"
+  ],
+  "solution_hi": "S = (Σ_{a≥0} 2^{-a})(Σ_{b≥0} 3^{-b}) = 2 x 3/2 = 3।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2017,
+  "source": "CSIR-NET Mathematical Sciences June 2017 Booklet A Part B https://pkalika.in/wp-content/uploads/2020/04/june-2017-que.-ans-key.pdf Q27",
+  "subject": "Mathematics",
+  "topic": "Linear Algebra",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let A be a 4 x 4 matrix. Suppose that the null space N(A) of A is {(x, y, z, w) ∈ ℝ⁴: x + y + z = 0, x + y + w = 0}. Then",
+  "options": [
+   "dim(column space(A)) = 1",
+   "dim(column space(A)) = 2",
+   "rank(A) = 1",
+   "S = {(1, 1, 1, 0), (1, 1, 0, 1)} is a basis of N(A)"
+  ],
+  "answer": 1,
+  "solution": "The two independent equations give nullity 2, so rank = 4 - 2 = 2, equal to the column-space dimension.",
+  "question_hi": "मान लें कि A एक 4 x 4 आव्यूह है। मान लें कि A की शून्य समष्टि N(A) {(x, y, z, w) ∈ ℝ⁴: x + y + z = 0, x + y + w = 0} है। तो",
+  "options_hi": [
+   "विम(स्तंभ समष्टि(A)) = 1",
+   "विम(स्तंभ समष्टि(A)) = 2",
+   "कोटि(A) = 1",
+   "S = {(1, 1, 1, 0), (1, 1, 0, 1)} N(A) का एक आधार है"
+  ],
+  "solution_hi": "दो स्वतंत्र समीकरण शून्यता 2 देते हैं, अतः कोटि = 4 - 2 = 2, जो स्तंभ-समष्टि विमा के बराबर है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2017,
+  "source": "CSIR-NET Mathematical Sciences June 2017 Booklet A Part B https://pkalika.in/wp-content/uploads/2020/04/june-2017-que.-ans-key.pdf Q28",
+  "subject": "Mathematics",
+  "topic": "Linear Algebra",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let A and B be real invertible matrices such that AB = -BA. Then",
+  "options": [
+   "Trace(A) = Trace(B) = 0",
+   "Trace(A) = Trace(B) = 1",
+   "Trace(A) = 0, Trace(B) = 1",
+   "Trace(A) = 1, Trace(B) = 0"
+  ],
+  "answer": 0,
+  "solution": "AB = -BA gives A = -BAB^{-1}, so Trace(A) = -Trace(A), hence Trace(A) = 0; similarly Trace(B) = 0.",
+  "question_hi": "मान लें कि A तथा B वास्तविक व्युत्क्रमणीय आव्यूह हैं ताकि AB = -BA। तो",
+  "options_hi": [
+   "अनुरेख(A) = अनुरेख(B) = 0",
+   "अनुरेख(A) = अनुरेख(B) = 1",
+   "अनुरेख(A) = 0, अनुरेख(B) = 1",
+   "अनुरेख(A) = 1, अनुरेख(B) = 0"
+  ],
+  "solution_hi": "AB = -BA से A = -BAB^{-1} मिलता है, अतः अनुरेख(A) = -अनुरेख(A), इसलिए अनुरेख(A) = 0; इसी प्रकार अनुरेख(B) = 0।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2017,
+  "source": "CSIR-NET Mathematical Sciences June 2017 Booklet A Part B https://pkalika.in/wp-content/uploads/2020/04/june-2017-que.-ans-key.pdf Q37",
+  "subject": "Mathematics",
+  "topic": "Combinatorics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Let S be the set of all integers from 100 to 999 which are neither divisible by 3 nor divisible by 5. The number of elements in S is",
+  "options": [
+   "480",
+   "420",
+   "360",
+   "240"
+  ],
+  "answer": 0,
+  "solution": "900 numbers minus 300 divisible by 3 minus 180 divisible by 5 plus 60 divisible by 15 gives 480.",
+  "question_hi": "मान लें कि S 100 से 999 तक के सभी पूर्णांकों का समुच्चय है, जो न तो 3 से भाज्य हैं न तो 5 से भाज्य हैं। S के अवयवों की संख्या है",
+  "options_hi": [
+   "480",
+   "420",
+   "360",
+   "240"
+  ],
+  "solution_hi": "900 संख्याओं में से 3 से भाज्य 300 और 5 से भाज्य 180 घटाकर 15 से भाज्य 60 जोड़ने पर 480 मिलता है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2017,
+  "source": "CSIR-NET Mathematical Sciences June 2017 Booklet A Part B https://pkalika.in/wp-content/uploads/2020/04/june-2017-que.-ans-key.pdf Q38",
+  "subject": "Mathematics",
+  "topic": "Number Theory",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The remainder obtained when 16^{2016} is divided by 9 equals",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "7"
+  ],
+  "answer": 0,
+  "solution": "16 ≡ 7 (mod 9) and 7³ ≡ 1 (mod 9); 2016 is divisible by 3, so the remainder is 1.",
+  "question_hi": "जब 16^{2016} को 9 से भाजित किया जाता है तो पाया जाने वाला शेष है",
+  "options_hi": [
+   "1",
+   "2",
+   "3",
+   "7"
+  ],
+  "solution_hi": "16 ≡ 7 (mod 9) और 7³ ≡ 1 (mod 9); 2016, 3 से भाज्य है, अतः शेष 1 है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2017,
+  "source": "CSIR-NET Physical Sciences topic PYQ with answer key http://dphysics.in/wp-content/uploads/2026/06/CM-All-Topic-PYQs.pdf June 2017 Newtonian Mechanics Q18",
+  "subject": "Physics",
+  "topic": "Classical Mechanics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A ball weighing 100 gm, released from a height of 5 m, bounces perfectly elastically off a plate. The collision time between the ball and the plate is 0.5 s. The average force on the plate is approximately",
+  "options": [
+   "3 N",
+   "2 N",
+   "5 N",
+   "4 N"
+  ],
+  "answer": 2,
+  "solution": "Impact speed is about 10 m/s; momentum change 2 x 0.1 x 10 = 2 kg m/s over 0.5 s gives 4 N plus the 1 N weight, about 5 N.",
+  "question_hi": "100 gm वजन की एक गेंद, 5 m ऊंचाई से छोड़ी गई, एक प्लेट से पूर्णतः प्रत्यास्थ रूप से उछलती है। गेंद और प्लेट के बीच टक्कर का समय 0.5 s है। प्लेट पर औसत बल लगभग है",
+  "options_hi": [
+   "3 N",
+   "2 N",
+   "5 N",
+   "4 N"
+  ],
+  "solution_hi": "आघात चाल लगभग 10 m/s है; संवेग परिवर्तन 2 x 0.1 x 10 = 2 kg m/s, 0.5 s में 4 N देता है, साथ में 1 N भार, लगभग 5 N।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2017,
+  "source": "CSIR-NET Physical Sciences topic PYQ with answer key http://dphysics.in/wp-content/uploads/2026/06/CM-All-Topic-PYQs.pdf June 2017 Newtonian Mechanics Q19",
+  "subject": "Physics",
+  "topic": "Classical Mechanics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A solid vertical rod, of length L, and cross-sectional area A, is made of a material of Young's modulus Y. The rod is loaded with a mass M, and as a result, extends by a small amount ΔL in the equilibrium condition. The mass is then suddenly reduced to M/2. As a result the rod will undergo longitudinal oscillation with an angular frequency",
+  "options": [
+   "√(2YA/(ML))",
+   "√(YA/(ML))",
+   "√(2YA/(MΔL))",
+   "√(YA/(MΔL))"
+  ],
+  "answer": 0,
+  "solution": "Rod stiffness k = YA/L and oscillating mass M/2 give ω = √(k/(M/2)) = √(2YA/(ML)).",
+  "question_hi": "लंबाई L और अनुप्रस्थ-काट क्षेत्रफल A की एक ठोस ऊर्ध्वाधर छड़ Young मापांक Y के पदार्थ से बनी है। छड़ पर द्रव्यमान M लादा जाता है, और परिणामस्वरूप साम्य स्थिति में यह छोटी मात्रा ΔL तक फैलती है। फिर द्रव्यमान अचानक घटाकर M/2 कर दिया जाता है। परिणामस्वरूप छड़ कोणीय आवृत्ति के साथ अनुदैर्ध्य दोलन करेगी",
+  "options_hi": [
+   "√(2YA/(ML))",
+   "√(YA/(ML))",
+   "√(2YA/(MΔL))",
+   "√(YA/(MΔL))"
+  ],
+  "solution_hi": "छड़ की दृढ़ता k = YA/L और दोलनी द्रव्यमान M/2 से ω = √(k/(M/2)) = √(2YA/(ML)) मिलता है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2017,
+  "source": "CSIR-NET Physical Sciences topic PYQ with answer key http://dphysics.in/wp-content/uploads/2026/06/CM-All-Topic-PYQs.pdf June 2017 Lagrangian Q14",
+  "subject": "Physics",
+  "topic": "Classical Mechanics",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The Hamiltonian for a system described by the generalized coordinate x and generalized momentum p is H = αx²p + p²/[2(1 + 2βx)] + (1/2)ω²x² where α, β and ω are constant. The corresponding Lagrangian is",
+  "options": [
+   "(1/2)(ẋ - αx²)²(1 + 2βx) - (1/2)ω²x²",
+   "1/[2(1 + 2βx)] ẋ² - (1/2)ω²x² - αx²ẋ",
+   "(1/2)(ẋ² - α²x)²(1 + 2βx) - (1/2)ω²x²",
+   "1/[2(1 + 2βx)] ẋ² - (1/2)ω²x² + αx²ẋ"
+  ],
+  "answer": 0,
+  "solution": "ẋ = αx² + p/(1+2βx), so p = (ẋ-αx²)(1+2βx); Legendre transform gives L = (1/2)(ẋ-αx²)²(1+2βx) - (1/2)ω²x².",
+  "question_hi": "सामान्यीकृत निर्देशांक x और सामान्यीकृत संवेग p द्वारा वर्णित तंत्र के लिए Hamiltonian H = αx²p + p²/[2(1 + 2βx)] + (1/2)ω²x² है जहाँ α, β और ω अचर हैं। संगत Lagrangian है",
+  "options_hi": [
+   "(1/2)(ẋ - αx²)²(1 + 2βx) - (1/2)ω²x²",
+   "1/[2(1 + 2βx)] ẋ² - (1/2)ω²x² - αx²ẋ",
+   "(1/2)(ẋ² - α²x)²(1 + 2βx) - (1/2)ω²x²",
+   "1/[2(1 + 2βx)] ẋ² - (1/2)ω²x² + αx²ẋ"
+  ],
+  "solution_hi": "ẋ = αx² + p/(1+2βx), अतः p = (ẋ-αx²)(1+2βx); Legendre रूपांतरण L = (1/2)(ẋ-αx²)²(1+2βx) - (1/2)ω²x² देता है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2017,
+  "source": "CSIR-NET Earth Sciences June 2017 Booklet A Part B https://www.adda247.com/jobs/wp-content/uploads/sites/13/2021/12/11110556/earth_sciences_A_June_2017_adda247.pdf final key https://www.adda247.com/jobs/wp-content/uploads/sites/13/2021/12/11110546/earth_sciences_Answer_key_June_2017_adda247.pdf Q21",
+  "subject": "Earth Sciences",
+  "topic": "Geophysics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The rate of heat released in the Earth's interior from a radioisotope could depend on (A) its abundance (B) its half life (C) the energy emitted during decay. Which is correct?",
+  "options": [
+   "only A",
+   "only B",
+   "both A and B",
+   "A, B and C"
+  ],
+  "answer": 3,
+  "solution": "Heat production depends on how much isotope is present, how fast it decays (half-life) and the energy per decay.",
+  "question_hi": "पृथ्वी के अंदर से एक रेडियोसमस्थानिक से ऊष्मा मुक्तन की गति इसपर निर्भर हो सकती है (A) उसकी प्रचुरता (B) उसकी अर्धायु (C) क्षय के दौरान उत्सर्जित ऊर्जा। सही क्या है?",
+  "options_hi": [
+   "मात्र A",
+   "मात्र B",
+   "A तथा B, दोनों",
+   "A, B तथा C"
+  ],
+  "solution_hi": "ऊष्मा उत्पादन इसपर निर्भर करता है कि कितना समस्थानिक उपस्थित है, वह कितनी तेज़ी से क्षय होता है (अर्धायु) और प्रति क्षय ऊर्जा।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2017,
+  "source": "CSIR-NET Earth Sciences June 2017 Booklet A Part B https://www.adda247.com/jobs/wp-content/uploads/sites/13/2021/12/11110556/earth_sciences_A_June_2017_adda247.pdf final key https://www.adda247.com/jobs/wp-content/uploads/sites/13/2021/12/11110546/earth_sciences_Answer_key_June_2017_adda247.pdf Q24",
+  "subject": "Earth Sciences",
+  "topic": "Plate Tectonics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following tectonic features is a consequence of continent-continent collision?",
+  "options": [
+   "Mariana trench",
+   "Mid-Atlantic Ridge",
+   "Andes Mountains",
+   "Himalaya"
+  ],
+  "answer": 3,
+  "solution": "The Himalaya formed by India-Eurasia continent-continent collision.",
+  "question_hi": "निम्न विवर्तनिक आकृतियों में कौन-सा एक, महाद्वीप-महाद्वीप टक्कर का परिणाम है?",
+  "options_hi": [
+   "मरियाना खाई",
+   "मध्य-अटलांटिक कटक",
+   "ऐंडीज़ पर्वत",
+   "हिमालय"
+  ],
+  "solution_hi": "हिमालय भारत-यूरेशिया महाद्वीप-महाद्वीप टक्कर से बना।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2017,
+  "source": "CSIR-NET Earth Sciences June 2017 Booklet A Part B https://www.adda247.com/jobs/wp-content/uploads/sites/13/2021/12/11110556/earth_sciences_A_June_2017_adda247.pdf final key https://www.adda247.com/jobs/wp-content/uploads/sites/13/2021/12/11110546/earth_sciences_Answer_key_June_2017_adda247.pdf Q25",
+  "subject": "Earth Sciences",
+  "topic": "Geological Mapping",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A map is prepared on 1:50,000 scale. How many cm on the map represents 1.0 km on the ground?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 1,
+  "solution": "1 km = 100,000 cm; at 1:50,000 this is 100000/50000 = 2 cm on the map.",
+  "question_hi": "1:50,000 मापक्रम पर एक मानचित्र तैयार किया जाता है। भूमि पर 1.0 km का मानचित्र में कितने से.मी. प्रतिनिधित्व करते हैं?",
+  "options_hi": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "solution_hi": "1 km = 100,000 cm; 1:50,000 पर यह मानचित्र में 100000/50000 = 2 cm है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2017,
+  "source": "CSIR-NET Earth Sciences June 2017 Booklet A Part B https://www.adda247.com/jobs/wp-content/uploads/sites/13/2021/12/11110556/earth_sciences_A_June_2017_adda247.pdf final key https://www.adda247.com/jobs/wp-content/uploads/sites/13/2021/12/11110546/earth_sciences_Answer_key_June_2017_adda247.pdf Q26",
+  "subject": "Earth Sciences",
+  "topic": "Plate Tectonics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following sequences represents progressively advanced stages of rifting?",
+  "options": [
+   "East African Rift-Red Sea-Atlantic Ocean",
+   "Red Sea-East African Rift-Atlantic Ocean",
+   "Atlantic Ocean-Red Sea-East African Rift",
+   "Atlantic Ocean-East African Rift-Red Sea"
+  ],
+  "answer": 0,
+  "solution": "Rifting progresses from continental rift (East African Rift) to narrow ocean (Red Sea) to wide ocean (Atlantic).",
+  "question_hi": "निम्न अनुक्रमों में कौन-सा एक, अनुघाटन के उत्तरोत्तर अग्रवर्ती चरणों का प्रतिनिधित्व करता है?",
+  "options_hi": [
+   "पूर्वी अफ्रीकी अनुपाट-लाल सागर-अटलांटिक महासागर",
+   "लाल सागर-पूर्वी अफ्रीकी अनुपाट-अटलांटिक महासागर",
+   "अटलांटिक महासागर-लाल सागर-पूर्वी अफ्रीकी अनुपाट",
+   "अटलांटिक महासागर-पूर्वी अफ्रीकी अनुपाट-लाल सागर"
+  ],
+  "solution_hi": "अनुघाटन महाद्वीपीय अनुपाट (पूर्वी अफ्रीकी अनुपाट) से संकीर्ण महासागर (लाल सागर) से विस्तृत महासागर (अटलांटिक) की ओर बढ़ता है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2017,
+  "source": "CSIR-NET Earth Sciences June 2017 Booklet A Part B https://www.adda247.com/jobs/wp-content/uploads/sites/13/2021/12/11110556/earth_sciences_A_June_2017_adda247.pdf final key https://www.adda247.com/jobs/wp-content/uploads/sites/13/2021/12/11110546/earth_sciences_Answer_key_June_2017_adda247.pdf Q28",
+  "subject": "Earth Sciences",
+  "topic": "Geochronology",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Radiocarbon, used for dating sediments, is produced at the top of the Earth's atmosphere by the",
+  "options": [
+   "primary cosmic ray protons reacting with atmospheric carbon dioxide",
+   "primary cosmic ray protons reacting with atmospheric nitrogen",
+   "reaction of secondary neutrons with atmospheric oxygen",
+   "reaction of secondary neutrons with atmospheric nitrogen"
+  ],
+  "answer": 3,
+  "solution": "Carbon-14 is produced mainly by secondary cosmic-ray neutrons reacting with atmospheric nitrogen-14.",
+  "question_hi": "रेडियोकार्बन, जो अवसादों के कालनिर्धारण में उपयोगी है, पृथ्वी के वायुमंडल के ऊपर उत्पादित होता है",
+  "options_hi": [
+   "प्राथमिक कॉस्मिक विकिरण के प्रोटॉनों की वायुमंडलीय कार्बन डाइऑक्साइड के साथ अभिक्रिया के द्वारा",
+   "प्राथमिक कॉस्मिक विकिरण के प्रोटॉनों की वायुमंडलीय नाइट्रोजन के साथ अभिक्रिया के द्वारा",
+   "द्वितीयक न्यूट्रानों की वायुमंडलीय ऑक्सीजन के साथ अभिक्रिया के द्वारा",
+   "द्वितीयक न्यूट्रानों की वायुमंडलीय नाइट्रोजन के साथ अभिक्रिया के द्वारा"
+  ],
+  "solution_hi": "Carbon-14 मुख्यतः द्वितीयक कॉस्मिक-किरण न्यूट्रानों की वायुमंडलीय नाइट्रोजन-14 के साथ अभिक्रिया से उत्पादित होता है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2017,
+  "source": "CSIR-NET Earth Sciences June 2017 Booklet A Part B https://www.adda247.com/jobs/wp-content/uploads/sites/13/2021/12/11110556/earth_sciences_A_June_2017_adda247.pdf final key https://www.adda247.com/jobs/wp-content/uploads/sites/13/2021/12/11110546/earth_sciences_Answer_key_June_2017_adda247.pdf Q29",
+  "subject": "Earth Sciences",
+  "topic": "Palaeontology",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following geological time intervals witnessed the first appearance of skeletal organisms in the Earth's history?",
+  "options": [
+   "Triassic",
+   "Cambrian",
+   "Devonian",
+   "Cretaceous"
+  ],
+  "answer": 1,
+  "solution": "Mineralised skeletons first appear widely in the Cambrian.",
+  "question_hi": "पृथ्वी के इतिहास में निम्न भूवैज्ञानिक समय अंतरालों में किसमें कंकाल युक्त जीवों का प्रथम आविर्भाव हुआ था?",
+  "options_hi": [
+   "ट्रायासिक",
+   "कैंब्रियन",
+   "डेवोनियन",
+   "क्रेटेशियस"
+  ],
+  "solution_hi": "खनिजीकृत कंकाल पहली बार व्यापक रूप से कैंब्रियन में दिखाई देते हैं।"
+ }
+]

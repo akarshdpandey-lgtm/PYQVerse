@@ -1,0 +1,964 @@
+[
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET Physical Sciences Sept 2022 (16.09.2022 Shift-I) Part B/C, solved paper https://snboseplc.com/solutions-of-csir-net-sept-22/?amp=1 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q23",
+  "subject": "Physics",
+  "topic": "Complex Analysis",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If z = i^(i^(i^...)) (the exponent continues indefinitely), then a possible value of (1/z) ln z is",
+  "options": [
+   "2i ln i",
+   "ln i",
+   "i ln i",
+   "2 ln i"
+  ],
+  "answer": 1,
+  "solution": "The tower satisfies z = i^z, so ln z = z ln i and (1/z) ln z = ln i.",
+  "question_hi": "यदि z = i^(i^(i^...)) है (घात अनंत तक जारी है), तो (1/z) ln z का एक संभावित मान है",
+  "options_hi": [
+   "2i ln i",
+   "ln i",
+   "i ln i",
+   "2 ln i"
+  ],
+  "solution_hi": "टावर से z = i^z मिलता है, अतः ln z = z ln i और (1/z) ln z = ln i।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET Physical Sciences Sept 2022 (16.09.2022 Shift-I) Part B/C, solved paper https://snboseplc.com/solutions-of-csir-net-sept-22/?amp=1 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q24",
+  "subject": "Physics",
+  "topic": "Quantum Mechanics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If the expectation value of the momentum of a particle in one dimension is zero, then its (box-normalizable) wavefunction may be of the form",
+  "options": [
+   "sin(kx)",
+   "e^(ikx) sin(kx)",
+   "e^(ikx) cos(kx)",
+   "sin(kx) + e^(ikx) cos(kx)"
+  ],
+  "answer": 0,
+  "solution": "For a real wavefunction the integral in <p> = -iħ∫ψ*ψ' dx is real, so <p> can be real (zero) only if it vanishes; sin(kx) is the real option.",
+  "question_hi": "यदि एक विमा में कण के संवेग का प्रत्याशा मान शून्य है, तो उसका (बॉक्स-नॉर्मलाइज़ेबल) तरंग फलन किस रूप का हो सकता है",
+  "options_hi": [
+   "sin(kx)",
+   "e^(ikx) sin(kx)",
+   "e^(ikx) cos(kx)",
+   "sin(kx) + e^(ikx) cos(kx)"
+  ],
+  "solution_hi": "वास्तविक तरंग फलन के लिए <p> = -iħ∫ψ*ψ' dx का समाकल वास्तविक होता है, इसलिए <p> शून्य तभी हो सकता है जब वह लुप्त हो; sin(kx) वास्तविक विकल्प है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET Physical Sciences Sept 2022 (16.09.2022 Shift-I) Part B/C, solved paper https://snboseplc.com/solutions-of-csir-net-sept-22/?amp=1 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q28",
+  "subject": "Physics",
+  "topic": "Mathematical Physics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Two n×n invertible real matrices A and B satisfy (AB)^T = -(A⁻¹B)⁻¹. If B is orthogonal then A must be",
+  "options": [
+   "lower triangular",
+   "orthogonal",
+   "symmetric",
+   "antisymmetric"
+  ],
+  "answer": 3,
+  "solution": "B orthogonal gives B^T = B⁻¹. Then B^T A^T = -B⁻¹A implies A^T = -A, so A is antisymmetric.",
+  "question_hi": "दो n×n व्युत्क्रमणीय वास्तविक आव्यूह A और B, (AB)^T = -(A⁻¹B)⁻¹ को संतुष्ट करते हैं। यदि B लंबकोणीय है तो A अवश्य होगा",
+  "options_hi": [
+   "निम्न त्रिभुजीय",
+   "लंबकोणीय",
+   "सममित",
+   "प्रतिसममित"
+  ],
+  "solution_hi": "B लंबकोणीय होने से B^T = B⁻¹। तब B^T A^T = -B⁻¹A से A^T = -A मिलता है, अतः A प्रतिसममित है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET Physical Sciences Sept 2022 (16.09.2022 Shift-I) Part B/C, solved paper https://snboseplc.com/solutions-of-csir-net-sept-22/?amp=1 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q30",
+  "subject": "Physics",
+  "topic": "Mathematical Physics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The value of the integral ∫₀^∞ e^(-x^(2m)) dx, where m is a positive integer, is",
+  "options": [
+   "Γ((m+1)/2m)",
+   "Γ((m-1)/2m)",
+   "Γ((2m+1)/2m)",
+   "Γ((2m-1)/2m)"
+  ],
+  "answer": 2,
+  "solution": "Substituting t = x^(2m) gives (1/2m)Γ(1/2m) = Γ(1 + 1/2m) = Γ((2m+1)/2m).",
+  "question_hi": "समाकल ∫₀^∞ e^(-x^(2m)) dx का मान, जहाँ m एक धनात्मक पूर्णांक है, है",
+  "options_hi": [
+   "Γ((m+1)/2m)",
+   "Γ((m-1)/2m)",
+   "Γ((2m+1)/2m)",
+   "Γ((2m-1)/2m)"
+  ],
+  "solution_hi": "t = x^(2m) रखने पर (1/2m)Γ(1/2m) = Γ(1 + 1/2m) = Γ((2m+1)/2m) मिलता है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET Physical Sciences Sept 2022 (16.09.2022 Shift-I) Part B/C, solved paper https://snboseplc.com/solutions-of-csir-net-sept-22/?amp=1 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q31",
+  "subject": "Physics",
+  "topic": "Quantum Mechanics",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the Hamiltonian H = AI + Bσx + Cσy, where A, B and C are positive constants, I is the 2×2 identity matrix and σx, σy are Pauli matrices. If the normalized eigenvector corresponding to its largest energy eigenvalue is (1/√2)(1, y), then y is",
+  "options": [
+   "(B+iC)/√(B²+C²)",
+   "(A-iB)/√(A²+B²)",
+   "(A-iC)/√(A²+C²)",
+   "(B-iC)/√(B²+C²)"
+  ],
+  "answer": 0,
+  "solution": "The largest eigenvalue is A+√(B²+C²). The first row of the eigenvalue equation gives (B-iC)y = √(B²+C²), so y = (B+iC)/√(B²+C²).",
+  "question_hi": "हैमिल्टोनियन H = AI + Bσx + Cσy पर विचार करें, जहाँ A, B, C धनात्मक स्थिरांक हैं, I 2×2 तत्समक आव्यूह है और σx, σy पाउली आव्यूह हैं। यदि सबसे बड़े ऊर्जा आइगेनमान के संगत प्रसामान्यीकृत आइगेनसदिश (1/√2)(1, y) है, तो y है",
+  "options_hi": [
+   "(B+iC)/√(B²+C²)",
+   "(A-iB)/√(A²+B²)",
+   "(A-iC)/√(A²+C²)",
+   "(B-iC)/√(B²+C²)"
+  ],
+  "solution_hi": "सबसे बड़ा आइगेनमान A+√(B²+C²) है। आइगेनमान समीकरण की पहली पंक्ति से (B-iC)y = √(B²+C²), अतः y = (B+iC)/√(B²+C²)।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET Physical Sciences Sept 2022 (16.09.2022 Shift-I) Part B/C, solved paper https://snboseplc.com/solutions-of-csir-net-sept-22/?amp=1 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q32",
+  "subject": "Physics",
+  "topic": "Complex Analysis",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "At z = 0, the function 1/(z - sin z) of a complex variable z has",
+  "options": [
+   "no singularity",
+   "a simple pole",
+   "a pole of order 2",
+   "a pole of order 3"
+  ],
+  "answer": 3,
+  "solution": "z - sin z = z³/3! - z⁵/5! + ..., so the reciprocal behaves like 6/z³ near 0: a pole of order 3.",
+  "question_hi": "z = 0 पर, सम्मिश्र चर z के फलन 1/(z - sin z) में है",
+  "options_hi": [
+   "कोई विचित्रता नहीं",
+   "एक सरल ध्रुव",
+   "कोटि 2 का ध्रुव",
+   "कोटि 3 का ध्रुव"
+  ],
+  "solution_hi": "z - sin z = z³/3! - z⁵/5! + ..., अतः व्युत्क्रम 0 के पास 6/z³ जैसा व्यवहार करता है: कोटि 3 का ध्रुव।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET Physical Sciences Sept 2022 (16.09.2022 Shift-I) Part B/C, solved paper https://snboseplc.com/solutions-of-csir-net-sept-22/?amp=1 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q35",
+  "subject": "Physics",
+  "topic": "Condensed Matter Physics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In terms of a complete set of orthonormal basis kets |n⟩, n = 0, ±1, ±2, ..., the Hamiltonian is H = Σn [E|n⟩⟨n| + ε|n+1⟩⟨n| + ε|n⟩⟨n+1|], where E and ε are constants. The state |φ⟩ = Σn e^(inφ)|n⟩ is an eigenstate with energy",
+  "options": [
+   "E + ε cos φ",
+   "E - ε cos φ",
+   "E + 2ε cos φ",
+   "E - 2ε cos φ"
+  ],
+  "answer": 2,
+  "solution": "Hopping to neighbouring sites contributes ε(e^(iφ) + e^(-iφ)) = 2ε cos φ in addition to E.",
+  "question_hi": "लंबकोणीय आधार केट |n⟩, n = 0, ±1, ±2, ... के पदों में हैमिल्टोनियन H = Σn [E|n⟩⟨n| + ε|n+1⟩⟨n| + ε|n⟩⟨n+1|] है, जहाँ E और ε स्थिरांक हैं। अवस्था |φ⟩ = Σn e^(inφ)|n⟩ किस ऊर्जा वाली आइगेनअवस्था है",
+  "options_hi": [
+   "E + ε cos φ",
+   "E - ε cos φ",
+   "E + 2ε cos φ",
+   "E - 2ε cos φ"
+  ],
+  "solution_hi": "पड़ोसी स्थलों पर हॉपिंग से E के अतिरिक्त ε(e^(iφ) + e^(-iφ)) = 2ε cos φ योगदान मिलता है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET Physical Sciences Sept 2022 (16.09.2022 Shift-I) Part B/C, solved paper https://snboseplc.com/solutions-of-csir-net-sept-22/?amp=1 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q39",
+  "subject": "Physics",
+  "topic": "Electrodynamics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An electromagnetic wave is incident from vacuum normally on a planar surface of a non-magnetic medium. If the amplitude of the electric field of the incident wave is E0 and that of the transmitted wave is 2E0/3, then neglecting any loss, the refractive index of the medium is",
+  "options": [
+   "1.5",
+   "2.0",
+   "2.4",
+   "2.7"
+  ],
+  "answer": 1,
+  "solution": "Transmission amplitude ratio = 2/(1+n) = 2/3, giving n = 2.",
+  "question_hi": "एक विद्युतचुंबकीय तरंग निर्वात से किसी अचुंबकीय माध्यम की समतल सतह पर अभिलंबवत आपतित होती है। यदि आपतित तरंग के विद्युत क्षेत्र का आयाम E0 और पारगमित तरंग का 2E0/3 है, तो हानि नगण्य मानते हुए माध्यम का अपवर्तनांक है",
+  "options_hi": [
+   "1.5",
+   "2.0",
+   "2.4",
+   "2.7"
+  ],
+  "solution_hi": "पारगमन आयाम अनुपात = 2/(1+n) = 2/3, जिससे n = 2 मिलता है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET Physical Sciences Sept 2022 (16.09.2022 Shift-I) Part B/C, solved paper https://snboseplc.com/solutions-of-csir-net-sept-22/?amp=1 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q42",
+  "subject": "Physics",
+  "topic": "Relativity",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A particle of rest mass m is moving with velocity v k̂ with respect to frame S. The energy of the particle as measured by an observer S', who is moving with uniform velocity u î with respect to S (in terms of γu = 1/√(1-u²/c²) and γv = 1/√(1-v²/c²)), is",
+  "options": [
+   "γuγv m(c²-uv)",
+   "γuγv mc²",
+   "(1/2)(γu+γv)mc²",
+   "(1/2)(γu+γv)m(c²-uv)"
+  ],
+  "answer": 1,
+  "solution": "E' = γu(E - u px); here E = γv mc² and px = 0, so E' = γuγv mc².",
+  "question_hi": "विराम द्रव्यमान m का एक कण फ्रेम S के सापेक्ष वेग v k̂ से गति कर रहा है। प्रेक्षक S' द्वारा मापी गई कण की ऊर्जा, जो S के सापेक्ष एकसमान वेग u î से गति कर रहा है (γu = 1/√(1-u²/c²) और γv = 1/√(1-v²/c²) के पदों में), है",
+  "options_hi": [
+   "γuγv m(c²-uv)",
+   "γuγv mc²",
+   "(1/2)(γu+γv)mc²",
+   "(1/2)(γu+γv)m(c²-uv)"
+  ],
+  "solution_hi": "E' = γu(E - u px); यहाँ E = γv mc² और px = 0, अतः E' = γuγv mc²।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET Physical Sciences Sept 2022 (16.09.2022 Shift-I) Part B/C, solved paper https://snboseplc.com/solutions-of-csir-net-sept-22/?amp=1 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q45",
+  "subject": "Physics",
+  "topic": "Statistical Mechanics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If the average energy ⟨E⟩T of a quantum harmonic oscillator at temperature T is such that ⟨E⟩T = 2⟨E⟩(T→0), then T satisfies",
+  "options": [
+   "coth(ħω/kBT) = 2",
+   "coth(ħω/2kBT) = 2",
+   "coth(ħω/kBT) = 4",
+   "coth(ħω/2kBT) = 4"
+  ],
+  "answer": 1,
+  "solution": "⟨E⟩T = (ħω/2) coth(ħω/2kBT) and ⟨E⟩(T→0) = ħω/2, so the condition gives coth(ħω/2kBT) = 2.",
+  "question_hi": "यदि ताप T पर क्वांटम आवर्ती दोलक की औसत ऊर्जा ⟨E⟩T ऐसी है कि ⟨E⟩T = 2⟨E⟩(T→0), तो T संतुष्ट करता है",
+  "options_hi": [
+   "coth(ħω/kBT) = 2",
+   "coth(ħω/2kBT) = 2",
+   "coth(ħω/kBT) = 4",
+   "coth(ħω/2kBT) = 4"
+  ],
+  "solution_hi": "⟨E⟩T = (ħω/2) coth(ħω/2kBT) और ⟨E⟩(T→0) = ħω/2, अतः शर्त से coth(ħω/2kBT) = 2 मिलता है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET Physical Sciences Sept 2022 (16.09.2022 Shift-I) Part B/C, solved paper https://snboseplc.com/solutions-of-csir-net-sept-22/?amp=1 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q47",
+  "subject": "Physics",
+  "topic": "Mathematical Physics",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The Laplace transform L[f](y) of the function f(x) = 1 for 2n ≤ x ≤ 2n+1 and f(x) = 0 for 2n+1 ≤ x ≤ 2n+2, n = 0, 1, 2, ..., is",
+  "options": [
+   "e^(-y)(e^(-y)+1)/(y(e^(-2y)+1))",
+   "(e^y - e^(-y))/y",
+   "(e^y + e^(-y))/y",
+   "e^y(e^y-1)/(y(e^(2y)-1))"
+  ],
+  "answer": 3,
+  "solution": "Summing ∫ over [0,1], [2,3], [4,5], ... gives (1/y)(1-e^(-y))/(1-e^(-2y)), which equals e^y(e^y-1)/(y(e^(2y)-1)).",
+  "question_hi": "फलन f(x) = 1 (2n ≤ x ≤ 2n+1 के लिए) और f(x) = 0 (2n+1 ≤ x ≤ 2n+2 के लिए), n = 0, 1, 2, ..., का लाप्लास रूपांतरण L[f](y) है",
+  "options_hi": [
+   "e^(-y)(e^(-y)+1)/(y(e^(-2y)+1))",
+   "(e^y - e^(-y))/y",
+   "(e^y + e^(-y))/y",
+   "e^y(e^y-1)/(y(e^(2y)-1))"
+  ],
+  "solution_hi": "[0,1], [2,3], [4,5], ... पर समाकलों का योग (1/y)(1-e^(-y))/(1-e^(-2y)) देता है, जो e^y(e^y-1)/(y(e^(2y)-1)) के बराबर है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET Physical Sciences Sept 2022 (16.09.2022 Shift-I) Part B/C, solved paper https://snboseplc.com/solutions-of-csir-net-sept-22/?amp=1 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q50",
+  "subject": "Physics",
+  "topic": "Quantum Mechanics",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "To first order in perturbation theory, the energy of the ground state of the Hamiltonian H = p²/2m + (1/2)mω²x² + (ħω/√512) exp(-mωx²/ħ) is",
+  "options": [
+   "15ħω/32",
+   "17ħω/32",
+   "19ħω/32",
+   "21ħω/32"
+  ],
+  "answer": 1,
+  "solution": "First-order correction ⟨ψ0|H'|ψ0⟩ = ħω/32; adding the unperturbed ħω/2 gives 17ħω/32.",
+  "question_hi": "विक्षोभ सिद्धांत में प्रथम कोटि तक, हैमिल्टोनियन H = p²/2m + (1/2)mω²x² + (ħω/√512) exp(-mωx²/ħ) की मूल अवस्था की ऊर्जा है",
+  "options_hi": [
+   "15ħω/32",
+   "17ħω/32",
+   "19ħω/32",
+   "21ħω/32"
+  ],
+  "solution_hi": "प्रथम-कोटि संशोधन ⟨ψ0|H'|ψ0⟩ = ħω/32; अविक्षुब्ध ħω/2 जोड़ने पर 17ħω/32 मिलता है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET Physical Sciences Sept 2022 (16.09.2022 Shift-I) Part B/C, solved paper https://snboseplc.com/solutions-of-csir-net-sept-22/?amp=1 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q52",
+  "subject": "Physics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A bucket contains 6 red and 4 blue balls. A ball is taken out at random and two balls of the same colour are put back. This step is repeated once more. The probability that the numbers of red and blue balls are equal at the end is",
+  "options": [
+   "4/11",
+   "2/11",
+   "1/4",
+   "3/4"
+  ],
+  "answer": 1,
+  "solution": "Equality needs blue drawn both times: (4/10)×(5/11) = 2/11.",
+  "question_hi": "एक बाल्टी में 6 लाल और 4 नीली गेंदें हैं। एक गेंद यादृच्छिक रूप से निकाली जाती है और उसी रंग की दो गेंदें वापस डाल दी जाती हैं। यह चरण एक बार फिर दोहराया जाता है। अंत में लाल और नीली गेंदों की संख्या बराबर होने की प्रायिकता है",
+  "options_hi": [
+   "4/11",
+   "2/11",
+   "1/4",
+   "3/4"
+  ],
+  "solution_hi": "बराबरी के लिए दोनों बार नीली गेंद निकलनी चाहिए: (4/10)×(5/11) = 2/11।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET Physical Sciences Sept 2022 (16.09.2022 Shift-I) Part B/C, solved paper https://snboseplc.com/solutions-of-csir-net-sept-22/?amp=1 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q53",
+  "subject": "Physics",
+  "topic": "Atomic Physics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In the absorption spectrum of H-atom, the frequency of transition from the ground state to the first excited state is νH. The corresponding frequency for a bound state of a positively charged muon μ+ and an electron is νμ. Using mμ = 10^-28 kg, me = 10^-30 kg and mp >> me, mμ, the value of (νμ - νH)/νH is",
+  "options": [
+   "0.001",
+   "-0.001",
+   "-0.01",
+   "0.01"
+  ],
+  "answer": 2,
+  "solution": "Frequency is proportional to reduced mass. For μ+e- it is about 0.99 me versus about me for H, so the fractional change is about -0.01.",
+  "question_hi": "H-परमाणु के अवशोषण स्पेक्ट्रम में मूल अवस्था से प्रथम उत्तेजित अवस्था में संक्रमण की आवृत्ति νH है। धनात्मक आवेशित म्यूऑन μ+ और इलेक्ट्रॉन की बद्ध अवस्था के लिए संगत आवृत्ति νμ है। mμ = 10^-28 kg, me = 10^-30 kg और mp >> me, mμ का उपयोग करते हुए (νμ - νH)/νH का मान है",
+  "options_hi": [
+   "0.001",
+   "-0.001",
+   "-0.01",
+   "0.01"
+  ],
+  "solution_hi": "आवृत्ति समानीत द्रव्यमान के समानुपाती होती है। μ+e- के लिए यह लगभग 0.99 me है जबकि H के लिए लगभग me, अतः भिन्नात्मक परिवर्तन लगभग -0.01 है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET Earth Sciences Sept 2022 (16.09.2022 Shift-I Set 1) Part B https://docs.aglasem.com/view/b0496410-39b8-11ee-8aee-0a5e36bc6706 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q37",
+  "subject": "Earth Sciences",
+  "topic": "Mineralogy",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following is NOT an example of isomorphic mineral pairs?",
+  "options": [
+   "Pyrite and Marcasite",
+   "Rutile and Pyrolusite",
+   "Calcite and Siderite",
+   "Barite and Anhydrite"
+  ],
+  "answer": 0,
+  "solution": "Pyrite and marcasite are polymorphs (same composition FeS2, different structure), not an isomorphous pair.",
+  "question_hi": "निम्नलिखित में से कौन समरूपी खनिज युग्म का उदाहरण नहीं है?",
+  "options_hi": [
+   "पाइराइट और मार्कासाइट",
+   "रूटाइल और पायरोलुसाइट",
+   "कैल्साइट और सिडेराइट",
+   "बैराइट और एनहाइड्राइट"
+  ],
+  "solution_hi": "पाइराइट और मार्कासाइट बहुरूपी हैं (समान संघटन FeS2, भिन्न संरचना), समरूपी युग्म नहीं।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET Earth Sciences Sept 2022 (16.09.2022 Shift-I Set 1) Part B https://docs.aglasem.com/view/b0496410-39b8-11ee-8aee-0a5e36bc6706 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q38",
+  "subject": "Earth Sciences",
+  "topic": "Atmospheric Science",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which ONE of the following equations relates horizontal convergence with vertical motion?",
+  "options": [
+   "Navier-Stokes equation",
+   "Vorticity equation",
+   "Geostrophic balance equation",
+   "Continuity equation"
+  ],
+  "answer": 3,
+  "solution": "Mass continuity links horizontal divergence/convergence to vertical velocity.",
+  "question_hi": "निम्नलिखित में से कौन सा समीकरण क्षैतिज अभिसरण को ऊर्ध्वाधर गति से जोड़ता है?",
+  "options_hi": [
+   "नेवियर-स्टोक्स समीकरण",
+   "भ्रमिलता समीकरण",
+   "भूविक्षेपी संतुलन समीकरण",
+   "निरंतरता समीकरण"
+  ],
+  "solution_hi": "द्रव्यमान निरंतरता क्षैतिज अपसरण/अभिसरण को ऊर्ध्वाधर वेग से जोड़ती है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET Earth Sciences Sept 2022 (16.09.2022 Shift-I Set 1) Part B https://docs.aglasem.com/view/b0496410-39b8-11ee-8aee-0a5e36bc6706 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q40",
+  "subject": "Earth Sciences",
+  "topic": "Geology",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following places exposes 'flysch' type of sedimentary sequence?",
+  "options": [
+   "Hyderabad",
+   "Mumbai",
+   "Port Blair",
+   "Kolkata"
+  ],
+  "answer": 2,
+  "solution": "The Andaman flysch sequence is exposed around Port Blair.",
+  "question_hi": "निम्नलिखित में से कौन सा स्थान 'फ्लिश' प्रकार के अवसादी अनुक्रम को उजागर करता है?",
+  "options_hi": [
+   "हैदराबाद",
+   "मुंबई",
+   "पोर्ट ब्लेयर",
+   "कोलकाता"
+  ],
+  "solution_hi": "अंडमान फ्लिश अनुक्रम पोर्ट ब्लेयर के आसपास उजागर होता है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET Earth Sciences Sept 2022 (16.09.2022 Shift-I Set 1) Part B https://docs.aglasem.com/view/b0496410-39b8-11ee-8aee-0a5e36bc6706 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q41",
+  "subject": "Earth Sciences",
+  "topic": "Palaeontology",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following periods is known as the 'Age of fishes'?",
+  "options": [
+   "Cambrian",
+   "Ordovician",
+   "Devonian",
+   "Silurian"
+  ],
+  "answer": 2,
+  "solution": "Fishes diversified greatly in the Devonian, hence 'Age of fishes'.",
+  "question_hi": "निम्नलिखित में से किस काल को 'मछलियों की आयु' के रूप में जाना जाता है?",
+  "options_hi": [
+   "कैम्ब्रियन",
+   "ऑर्डोविशियन",
+   "डेवोनियन",
+   "सिलुरियन"
+  ],
+  "solution_hi": "डेवोनियन में मछलियों का बहुत विविधीकरण हुआ, इसलिए 'मछलियों की आयु'।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET Earth Sciences Sept 2022 (16.09.2022 Shift-I Set 1) Part B https://docs.aglasem.com/view/b0496410-39b8-11ee-8aee-0a5e36bc6706 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q42",
+  "subject": "Earth Sciences",
+  "topic": "Atmospheric Science",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The strengthening of westerlies with height above the Earth's surface is attributable to the",
+  "options": [
+   "weakening of easterlies with height",
+   "increasing north-south temperature gradient with height",
+   "decreasing atmospheric pressure with height",
+   "increasing height of the tropopause towards the equator"
+  ],
+  "answer": 1,
+  "solution": "By thermal wind balance, a stronger meridional temperature gradient aloft strengthens the westerlies with height.",
+  "question_hi": "पृथ्वी की सतह से ऊपर ऊंचाई के साथ पछुआ हवाओं के मजबूत होने का कारण है",
+  "options_hi": [
+   "ऊंचाई के साथ पुरवाइयों का कमजोर होना",
+   "ऊंचाई के साथ उत्तर-दक्षिण तापमान प्रवणता में वृद्धि",
+   "ऊंचाई के साथ वायुमंडलीय दाब में कमी",
+   "भूमध्य रेखा की ओर क्षोभमंडल की ऊंचाई में वृद्धि"
+  ],
+  "solution_hi": "तापीय पवन संतुलन के अनुसार, ऊपर अधिक मजबूत मध्याह्न तापमान प्रवणता ऊंचाई के साथ पछुआ हवाओं को मजबूत करती है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET Earth Sciences Sept 2022 (16.09.2022 Shift-I Set 1) Part B https://docs.aglasem.com/view/b0496410-39b8-11ee-8aee-0a5e36bc6706 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q43",
+  "subject": "Earth Sciences",
+  "topic": "Environmental Science",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In the context of ecosystem biodiversity evaluation, the species of organisms that are particularly sensitive to pollutants, human interferences, ecosystem instability or other such disturbances are referred to as",
+  "options": [
+   "vulnerable species",
+   "indicator species",
+   "sensitive species",
+   "keystone species"
+  ],
+  "answer": 1,
+  "solution": "Such pollution-sensitive species serve as indicators of ecosystem condition.",
+  "question_hi": "पारिस्थितिकी तंत्र जैव विविधता मूल्यांकन के संदर्भ में, जीवों की वे प्रजातियाँ जो प्रदूषकों, मानवीय हस्तक्षेप, पारिस्थितिकी तंत्र अस्थिरता या ऐसे अन्य विक्षोभों के प्रति विशेष रूप से संवेदनशील हैं, कहलाती हैं",
+  "options_hi": [
+   "सुभेद्य प्रजातियाँ",
+   "संकेतक प्रजातियाँ",
+   "संवेदनशील प्रजातियाँ",
+   "कीस्टोन प्रजातियाँ"
+  ],
+  "solution_hi": "ऐसी प्रदूषण-संवेदनशील प्रजातियाँ पारिस्थितिकी तंत्र की स्थिति के संकेतक का काम करती हैं।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET Earth Sciences Sept 2022 (16.09.2022 Shift-I Set 1) Part B https://docs.aglasem.com/view/b0496410-39b8-11ee-8aee-0a5e36bc6706 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q44",
+  "subject": "Earth Sciences",
+  "topic": "Geophysics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A freely suspended magnetic needle will be vertical at",
+  "options": [
+   "Geographic Equator",
+   "Geomagnetic Equator",
+   "Geographic poles",
+   "Geomagnetic poles"
+  ],
+  "answer": 3,
+  "solution": "At the geomagnetic poles the field is vertical, so a freely suspended needle stands vertical.",
+  "question_hi": "एक स्वतंत्र रूप से निलंबित चुंबकीय सुई ऊर्ध्वाधर होगी",
+  "options_hi": [
+   "भौगोलिक भूमध्य रेखा पर",
+   "भूचुंबकीय भूमध्य रेखा पर",
+   "भौगोलिक ध्रुवों पर",
+   "भूचुंबकीय ध्रुवों पर"
+  ],
+  "solution_hi": "भूचुंबकीय ध्रुवों पर क्षेत्र ऊर्ध्वाधर होता है, इसलिए स्वतंत्र रूप से निलंबित सुई ऊर्ध्वाधर खड़ी होती है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET Earth Sciences Sept 2022 (16.09.2022 Shift-I Set 1) Part B https://docs.aglasem.com/view/b0496410-39b8-11ee-8aee-0a5e36bc6706 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q45",
+  "subject": "Earth Sciences",
+  "topic": "Atmospheric Science",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The stability of the boundary layer can be considered neutral when the vertical gradient of the potential temperature is _____.",
+  "options": [
+   "Equal to the Dry Adiabatic Lapse Rate",
+   "Equal to the Moist Adiabatic Lapse Rate",
+   "Zero",
+   "Negative"
+  ],
+  "answer": 2,
+  "solution": "Neutral stratification means potential temperature is constant with height, i.e. its vertical gradient is zero.",
+  "question_hi": "सीमा परत की स्थिरता को तटस्थ माना जा सकता है जब विभव तापमान की ऊर्ध्वाधर प्रवणता _____ होती है।",
+  "options_hi": [
+   "शुष्क रुद्धोष्म ह्रास दर के बराबर",
+   "नम रुद्धोष्म ह्रास दर के बराबर",
+   "शून्य",
+   "ऋणात्मक"
+  ],
+  "solution_hi": "तटस्थ स्तरीकरण का अर्थ है विभव तापमान ऊंचाई के साथ स्थिर रहता है, अर्थात उसकी ऊर्ध्वाधर प्रवणता शून्य है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET Earth Sciences Sept 2022 (16.09.2022 Shift-I Set 1) Part B https://docs.aglasem.com/view/b0496410-39b8-11ee-8aee-0a5e36bc6706 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q46",
+  "subject": "Earth Sciences",
+  "topic": "Planetary Science",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which planet has the highest orbital angular momentum?",
+  "options": [
+   "Jupiter",
+   "Saturn",
+   "Mars",
+   "Earth"
+  ],
+  "answer": 0,
+  "solution": "Jupiter's huge mass gives it the largest orbital angular momentum of the planets.",
+  "question_hi": "किस ग्रह का कक्षीय कोणीय संवेग उच्चतम होता है?",
+  "options_hi": [
+   "बृहस्पति",
+   "शनि",
+   "मंगल",
+   "पृथ्वी"
+  ],
+  "solution_hi": "बृहस्पति के विशाल द्रव्यमान के कारण उसका कक्षीय कोणीय संवेग ग्रहों में सबसे अधिक है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET Earth Sciences Sept 2022 (16.09.2022 Shift-I Set 1) Part B https://docs.aglasem.com/view/b0496410-39b8-11ee-8aee-0a5e36bc6706 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q47",
+  "subject": "Earth Sciences",
+  "topic": "Geomorphology",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In areas modified by glaciers, kames represent:",
+  "options": [
+   "A detached block of glacial ice.",
+   "Remnants of disjointed lateral moraines.",
+   "Mounds of stratified sands and gravels.",
+   "Terraces formed in valley sidewalls due to change in glacial mass balance."
+  ],
+  "answer": 2,
+  "solution": "Kames are mounds of stratified sand and gravel deposited by glacial meltwater.",
+  "question_hi": "हिमनदों द्वारा संशोधित क्षेत्रों में, केम प्रतिनिधित्व करते हैं:",
+  "options_hi": [
+   "हिमनद बर्फ का एक अलग ब्लॉक।",
+   "असंबद्ध पार्श्व हिमोढ़ के अवशेष।",
+   "स्तरीकृत रेत और बजरी के टीले।",
+   "हिमनद द्रव्यमान संतुलन में परिवर्तन के कारण घाटी की पार्श्व दीवारों में बनी वेदिकाएँ।"
+  ],
+  "solution_hi": "केम हिमनद पिघले पानी द्वारा जमा स्तरीकृत रेत और बजरी के टीले होते हैं।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET Earth Sciences Sept 2022 (16.09.2022 Shift-I Set 1) Part B https://docs.aglasem.com/view/b0496410-39b8-11ee-8aee-0a5e36bc6706 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q48",
+  "subject": "Earth Sciences",
+  "topic": "Soil Science",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following is NOT a zonal soil?",
+  "options": [
+   "Podsol",
+   "Chernozem",
+   "Saline and alkaline",
+   "Pedalfer"
+  ],
+  "answer": 2,
+  "solution": "Saline and alkaline soils are intrazonal, controlled by local conditions rather than climate zones.",
+  "question_hi": "निम्नलिखित में से कौन-सी एक क्षेत्रीय मृदा नहीं है?",
+  "options_hi": [
+   "पॉडसोल",
+   "चेर्नोज़ेम",
+   "खारी और क्षारीय",
+   "पेडलफर"
+  ],
+  "solution_hi": "खारी और क्षारीय मृदाएँ अंतःक्षेत्रीय होती हैं, जो जलवायु क्षेत्रों के बजाय स्थानीय परिस्थितियों द्वारा नियंत्रित होती हैं।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET Earth Sciences Sept 2022 (16.09.2022 Shift-I Set 1) Part B https://docs.aglasem.com/view/b0496410-39b8-11ee-8aee-0a5e36bc6706 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q49",
+  "subject": "Earth Sciences",
+  "topic": "Remote Sensing",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In standard FCCs, red stands for vegetation because:",
+  "options": [
+   "For strategic purpose, true colours are not disclosed.",
+   "Green band of the sensor is shown in red.",
+   "NIR band of the sensor is represented in red.",
+   "Reflectance of chlorophylls is processed as red by the satellite sensor"
+  ],
+  "answer": 2,
+  "solution": "In a standard false colour composite the near-infrared band, strongly reflected by vegetation, is displayed in red.",
+  "question_hi": "मानक FCC में, लाल रंग वनस्पति के लिए दिया जाता है क्योंकि:",
+  "options_hi": [
+   "रणनीतिक उद्देश्य के लिए असली रंग नहीं बताए जाते।",
+   "संवेदक का हरा बैंड लाल रंग में दिखाया गया है।",
+   "संवेदक का NIR बैंड लाल रंग में दर्शाया गया है।",
+   "क्लोरोफिल का परावर्तनांक उपग्रह संवेदक द्वारा लाल के रूप में संसाधित होता है"
+  ],
+  "solution_hi": "मानक मिथ्या रंग संयोजन में निकट-अवरक्त बैंड, जो वनस्पति द्वारा दृढ़ता से परावर्तित होता है, लाल रंग में प्रदर्शित होता है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET Earth Sciences Sept 2022 (16.09.2022 Shift-I Set 1) Part B https://docs.aglasem.com/view/b0496410-39b8-11ee-8aee-0a5e36bc6706 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q50",
+  "subject": "Earth Sciences",
+  "topic": "Oceanography",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Development of the Earth's tidal bulge on the opposite direction of the moon is best explained by:",
+  "options": [
+   "Centripetal Force",
+   "Gravitational force",
+   "Centrifugal force",
+   "Coriolis force"
+  ],
+  "answer": 2,
+  "solution": "The far-side bulge is attributed to the centrifugal effect in the Earth-Moon system.",
+  "question_hi": "चंद्रमा की विपरीत दिशा में पृथ्वी के ज्वारीय उभार का विकास सबसे अच्छी तरह समझाया गया है:",
+  "options_hi": [
+   "अभिकेन्द्रीय बल द्वारा",
+   "गुरुत्वाकर्षण बल द्वारा",
+   "अपकेन्द्रीय बल द्वारा",
+   "कोरिओलिस बल द्वारा"
+  ],
+  "solution_hi": "दूर-पक्ष उभार का कारण पृथ्वी-चंद्रमा तंत्र में अपकेन्द्रीय प्रभाव माना जाता है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET Earth Sciences Sept 2022 (16.09.2022 Shift-I Set 1) Part B https://docs.aglasem.com/view/b0496410-39b8-11ee-8aee-0a5e36bc6706 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q54",
+  "subject": "Earth Sciences",
+  "topic": "Geophysics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If the density of a compact rock of sandstone is 2.5 gm/cc, then what will be its density (in gm/cc), if it is 10% porous and water saturated?",
+  "options": [
+   "2.25",
+   "2.3",
+   "2.35",
+   "2.4"
+  ],
+  "answer": 2,
+  "solution": "Bulk density = 0.9×2.5 + 0.1×1.0 = 2.35 gm/cc.",
+  "question_hi": "यदि बलुआ पत्थर की एक सघन शैल का घनत्व 2.5 gm/cc है, तो इसका घनत्व (gm/cc में) क्या होगा, यदि यह 10% सरंध्र और जल संतृप्त है?",
+  "options_hi": [
+   "2.25",
+   "2.3",
+   "2.35",
+   "2.4"
+  ],
+  "solution_hi": "स्थूल घनत्व = 0.9×2.5 + 0.1×1.0 = 2.35 gm/cc।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET General Aptitude (Part A, Earth/Physical Set 1) Sept 2022 https://docs.aglasem.com/view/b0496410-39b8-11ee-8aee-0a5e36bc6706 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q11",
+  "subject": "General Aptitude",
+  "topic": "Percentage",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A plant grows by 10% of its height every three months. If the plant's height today is 1 m, its height after one year is the closest to",
+  "options": [
+   "1.10 m",
+   "1.21 m",
+   "1.33 m",
+   "1.46 m"
+  ],
+  "answer": 3,
+  "solution": "Four quarterly growths: 1×(1.10)^4 ≈ 1.46 m.",
+  "question_hi": "एक पौधा हर तीन महीने में अपनी ऊंचाई का 10% बढ़ जाता है। यदि पौधे की ऊंचाई आज 1 m है, तो एक वर्ष बाद इसकी ऊंचाई निकटतम होगी",
+  "options_hi": [
+   "1.10 m",
+   "1.21 m",
+   "1.33 m",
+   "1.46 m"
+  ],
+  "solution_hi": "चार त्रैमासिक वृद्धियाँ: 1×(1.10)^4 ≈ 1.46 m।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET General Aptitude (Part A, Earth/Physical Set 1) Sept 2022 https://docs.aglasem.com/view/b0496410-39b8-11ee-8aee-0a5e36bc6706 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q17",
+  "subject": "General Aptitude",
+  "topic": "Logical Reasoning",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A boy has kites of which all but 9 are red, all but 9 are yellow, all but 9 are green, and all but 9 are blue. How many kites does he have?",
+  "options": [
+   "12",
+   "15",
+   "9",
+   "18"
+  ],
+  "answer": 0,
+  "solution": "If total is n, each colour count is n-9; four colours give 4(n-9)=n, so n=12.",
+  "question_hi": "एक लड़के के पास पतंगें हैं जिनमें से 9 को छोड़कर शेष सभी लाल हैं, 9 को छोड़कर शेष सभी पीली हैं, 9 को छोड़कर शेष सभी हरी हैं, और 9 को छोड़कर शेष सभी नीली हैं। लड़के के पास कितनी पतंगें हैं?",
+  "options_hi": [
+   "12",
+   "15",
+   "9",
+   "18"
+  ],
+  "solution_hi": "यदि कुल n है, तो प्रत्येक रंग की संख्या n-9 है; चार रंगों से 4(n-9)=n, अतः n=12।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET General Aptitude (Part A, Earth/Physical Set 1) Sept 2022 https://docs.aglasem.com/view/b0496410-39b8-11ee-8aee-0a5e36bc6706 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q18",
+  "subject": "General Aptitude",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Tokens numbered from 1 to 25 are mixed and one token is drawn randomly. What is the probability that the number on the token drawn is divisible either by 4 or by 6?",
+  "options": [
+   "8/25",
+   "10/25",
+   "9/25",
+   "12/25"
+  ],
+  "answer": 0,
+  "solution": "Multiples of 4: 6, of 6: 4, of both (12): 2; favourable = 6+4-2 = 8, probability 8/25.",
+  "question_hi": "1 से 25 तक संख्यांकित टोकन मिलाए जाते हैं और एक टोकन यादृच्छिक रूप से निकाला जाता है। निकाले गए टोकन पर संख्या 4 या 6 से विभाज्य होने की प्रायिकता क्या है?",
+  "options_hi": [
+   "8/25",
+   "10/25",
+   "9/25",
+   "12/25"
+  ],
+  "solution_hi": "4 के गुणज: 6, 6 के: 4, दोनों (12) के: 2; अनुकूल = 6+4-2 = 8, प्रायिकता 8/25।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET General Aptitude (Part A, Earth/Physical Set 1) Sept 2022 https://docs.aglasem.com/view/b0496410-39b8-11ee-8aee-0a5e36bc6706 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q19",
+  "subject": "General Aptitude",
+  "topic": "Geometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A beam of square cross-section is to be cut out of a wooden log. Assuming that the log is cylindrical, what approximately is the largest fraction of the wood by volume that can be fruitfully utilised as the beam?",
+  "options": [
+   "49%",
+   "64%",
+   "71%",
+   "81%"
+  ],
+  "answer": 1,
+  "solution": "Largest square in a circle of diameter d has side d/√2 and area d²/2; circle area is πd²/4, ratio = 2/π ≈ 64%.",
+  "question_hi": "लकड़ी के एक लट्ठे से वर्गाकार अनुप्रस्थ-काट का बीम काटा जाना है। लट्ठे को बेलनाकार मानते हुए, आयतन के हिसाब से लकड़ी का लगभग कितना अधिकतम अंश लाभदायक बीम के रूप में उपयोग किया जा सकता है?",
+  "options_hi": [
+   "49%",
+   "64%",
+   "71%",
+   "81%"
+  ],
+  "solution_hi": "व्यास d के वृत्त में सबसे बड़े वर्ग की भुजा d/√2 और क्षेत्रफल d²/2 है; वृत्त का क्षेत्रफल πd²/4 है, अनुपात = 2/π ≈ 64%।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET General Aptitude (Part A, Mathematical Sciences Set 1) Sept 2022 (16.09.2022 Shift-II) https://docs.aglasem.com/view/b1165664-39b8-11ee-a7eb-0a5e36bc6706 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q4",
+  "subject": "General Aptitude",
+  "topic": "Percentage",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A 360 ml aqueous solution contains 40% alcohol. How much will be the approximate percentage of alcohol if 3600 ml of water is added to the solution?",
+  "options": [
+   "2.6",
+   "3.6",
+   "4.0",
+   "1.0"
+  ],
+  "answer": 1,
+  "solution": "Alcohol = 144 ml in total 3960 ml, i.e. about 3.6%.",
+  "question_hi": "एक 360 ml जलीय घोल में 40% अल्कोहल है। यदि घोल में 3600 ml पानी मिलाया जाए तो अल्कोहल का लगभग कितना प्रतिशत होगा?",
+  "options_hi": [
+   "2.6",
+   "3.6",
+   "4.0",
+   "1.0"
+  ],
+  "solution_hi": "अल्कोहल = कुल 3960 ml में 144 ml, अर्थात लगभग 3.6%।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET General Aptitude (Part A, Mathematical Sciences Set 1) Sept 2022 (16.09.2022 Shift-II) https://docs.aglasem.com/view/b1165664-39b8-11ee-a7eb-0a5e36bc6706 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q6",
+  "subject": "General Aptitude",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If 90 people are to be seated randomly in 15 rows of 6 seats each, what is the probability that a person gets a seat at either end of a row?",
+  "options": [
+   "1/2",
+   "1/4",
+   "1/3",
+   "1/15"
+  ],
+  "answer": 2,
+  "solution": "Each row has 2 end seats out of 6, so probability = 2/6 = 1/3.",
+  "question_hi": "यदि 90 लोगों को यादृच्छिक रूप से 15 पंक्तियों में, प्रत्येक में 6 सीटों पर, बैठाया जाए तो किसी व्यक्ति को पंक्ति के किसी एक छोर पर सीट मिलने की प्रायिकता क्या है?",
+  "options_hi": [
+   "1/2",
+   "1/4",
+   "1/3",
+   "1/15"
+  ],
+  "solution_hi": "प्रत्येक पंक्ति में 6 में से 2 छोर वाली सीटें हैं, अतः प्रायिकता = 2/6 = 1/3।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET General Aptitude (Part A, Mathematical Sciences Set 1) Sept 2022 (16.09.2022 Shift-II) https://docs.aglasem.com/view/b1165664-39b8-11ee-a7eb-0a5e36bc6706 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q10",
+  "subject": "General Aptitude",
+  "topic": "Arithmetic Mean",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The arithmetic mean of five numbers is zero. The numbers may not be distinct. Which of the following must be true?",
+  "options": [
+   "The product of the numbers is zero",
+   "At most two of these numbers are positive",
+   "There cannot be exactly one zero",
+   "There cannot be exactly one non-zero number"
+  ],
+  "answer": 3,
+  "solution": "If exactly one number were non-zero, the sum could not be zero.",
+  "question_hi": "पाँच संख्याओं का अंकगणितीय माध्य शून्य है। संख्याएँ भिन्न नहीं भी हो सकती हैं। निम्नलिखित में से कौन सा सत्य होना आवश्यक है?",
+  "options_hi": [
+   "संख्याओं का गुणनफल शून्य है",
+   "इन संख्याओं में से अधिकतम दो धनात्मक हैं",
+   "ठीक एक संख्या शून्य नहीं हो सकती",
+   "ठीक एक संख्या शून्येतर नहीं हो सकती"
+  ],
+  "solution_hi": "यदि ठीक एक संख्या शून्येतर होती, तो योग शून्य नहीं हो सकता था।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET General Aptitude (Part A, Mathematical Sciences Set 1) Sept 2022 (16.09.2022 Shift-II) https://docs.aglasem.com/view/b1165664-39b8-11ee-a7eb-0a5e36bc6706 ; NTA final key https://NTA.AC.IN/Download/Notice/Notice_20221102141337.pdf Q20",
+  "subject": "General Aptitude",
+  "topic": "Percentage",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 5 kg watermelon contains 99% water by weight. Some of the water evaporates and the melon now contains 98% water by weight. What is the weight (in kg) of watermelon now?",
+  "options": [
+   "4.5",
+   "2.5",
+   "4.8",
+   "4.9"
+  ],
+  "answer": 1,
+  "solution": "Dry matter is 1% of 5 kg = 0.05 kg, now 2% of total, so total = 0.05/0.02 = 2.5 kg.",
+  "question_hi": "एक 5 kg तरबूज़ में भार का 99% पानी है। कुछ पानी वाष्पित हो जाता है और तरबूज़ में अब भार का 98% पानी है। तरबूज़ का भार (kg में) अब कितना है?",
+  "options_hi": [
+   "4.5",
+   "2.5",
+   "4.8",
+   "4.9"
+  ],
+  "solution_hi": "शुष्क पदार्थ 5 kg का 1% = 0.05 kg है, अब कुल का 2%, अतः कुल = 0.05/0.02 = 2.5 kg।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2022,
+  "source": "CSIR-NET Mathematical Sciences 16 Sept 2022 Shift-II Part B, solved https://testbook.com/question-answer/let-an-n-n-1-which-of-the-following-is-t--6574480ca4619775190c3c4d",
+  "subject": "Mathematics",
+  "topic": "Real Analysis",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Let a_n = n + 1/n. Which of the following is true for the series Σ_{n=1}^∞ (-1)^(n+1) a_(n+1)/n! ?",
+  "options": [
+   "It does not converge.",
+   "It converges to e^(-1) - 1.",
+   "It converges to e^(-1).",
+   "It converges to e^(-1) + 1."
+  ],
+  "answer": 3,
+  "solution": "Splitting a_(n+1) = (n+1) + 1/(n+1) and using the series for e^(-1) gives the sum e^(-1) + 1.",
+  "question_hi": "मान लीजिए a_n = n + 1/n। श्रेणी Σ_{n=1}^∞ (-1)^(n+1) a_(n+1)/n! के लिए निम्नलिखित में से कौन सा सत्य है?",
+  "options_hi": [
+   "यह अभिसरित नहीं होती।",
+   "यह e^(-1) - 1 पर अभिसरित होती है।",
+   "यह e^(-1) पर अभिसरित होती है।",
+   "यह e^(-1) + 1 पर अभिसरित होती है।"
+  ],
+  "solution_hi": "a_(n+1) = (n+1) + 1/(n+1) विभाजित करके और e^(-1) की श्रेणी का उपयोग करके योग e^(-1) + 1 मिलता है।"
+ }
+]

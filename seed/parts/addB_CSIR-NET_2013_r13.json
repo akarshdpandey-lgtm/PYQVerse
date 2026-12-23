@@ -1,0 +1,496 @@
+[
+ {
+  "exam": "CSIR-NET",
+  "year": 2013,
+  "source": "CSIR-NET Mathematical Sciences June 2013 Booklet A Part B https://pkalika.in/wp-content/uploads/2020/11/june-2013-que.-ans-key.pdf Q25",
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the equation of an ideal planar pendulum given by d²x/dt² = -sin x where x denotes the angle of displacement. For sufficiently small angles of displacement, the solution is given by (where a, b are constant)",
+  "options": [
+   "x(t) = a cosh t + b sinh t",
+   "x(t) = a + bt",
+   "x(t) = a e^t + b e^{2t}",
+   "x(t) = a cos t + b sin t"
+  ],
+  "answer": 3,
+  "solution": "For small x, sin x ≈ x, so x'' + x = 0, whose solution is a cos t + b sin t.",
+  "question_hi": "एक आदर्श समतलीय लोलक के समीकरण d²x/dt² = -sin x पर विचार करें जहाँ x विस्थापन का कोण है। पर्याप्त छोटे विस्थापन कोणों के लिए, हल दिया जाता है (जहाँ a, b अचर हैं)",
+  "options_hi": [
+   "x(t) = a cosh t + b sinh t",
+   "x(t) = a + bt",
+   "x(t) = a e^t + b e^{2t}",
+   "x(t) = a cos t + b sin t"
+  ],
+  "solution_hi": "छोटे x के लिए sin x ≈ x, अतः x'' + x = 0, जिसका हल a cos t + b sin t है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2013,
+  "source": "CSIR-NET Mathematical Sciences June 2013 Booklet A Part B https://pkalika.in/wp-content/uploads/2020/11/june-2013-que.-ans-key.pdf Q26",
+  "subject": "Mathematics",
+  "topic": "Numerical Analysis",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If the points x1, x2, ..., xn are distinct, then for arbitrary real values y1, y2, ..., yn the degree of the unique interpolating polynomial p(x) such that p(xi) = yi (1 ≤ i ≤ n) is",
+  "options": [
+   "n",
+   "n - 1",
+   "≤ n - 1",
+   "≤ n"
+  ],
+  "answer": 2,
+  "solution": "The unique interpolating polynomial through n distinct points has degree at most n - 1.",
+  "question_hi": "यदि बिंदु x1, x2, ..., xn पृथक हैं, तो y1, y2, ..., yn के स्वेच्छ वास्तविक मानों के लिए, अद्वितीय अंतर्वेशी बहुपद p(x) का घात, ताकि p(xi) = yi (1 ≤ i ≤ n) हों, है",
+  "options_hi": [
+   "n",
+   "n - 1",
+   "≤ n - 1",
+   "≤ n"
+  ],
+  "solution_hi": "n पृथक बिंदुओं से जाने वाले अद्वितीय अंतर्वेशी बहुपद का घात अधिकतम n - 1 होता है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2013,
+  "source": "CSIR-NET Mathematical Sciences June 2013 Booklet A Part B https://pkalika.in/wp-content/uploads/2020/11/june-2013-que.-ans-key.pdf Q27",
+  "subject": "Mathematics",
+  "topic": "Number Theory",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the smallest positive integer in the set {24x + 60y + 2000z | x, y, z ∈ ℤ}?",
+  "options": [
+   "2",
+   "4",
+   "6",
+   "24"
+  ],
+  "answer": 1,
+  "solution": "The set is the multiples of gcd(24, 60, 2000) = 4, so the smallest positive integer is 4.",
+  "question_hi": "समुच्चय {24x + 60y + 2000z | x, y, z ∈ ℤ} का लघुतम धनात्मक पूर्णांक क्या है?",
+  "options_hi": [
+   "2",
+   "4",
+   "6",
+   "24"
+  ],
+  "solution_hi": "यह समुच्चय gcd(24, 60, 2000) = 4 के गुणजों का है, अतः लघुतम धनात्मक पूर्णांक 4 है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2013,
+  "source": "CSIR-NET Mathematical Sciences June 2013 Booklet A Part B https://pkalika.in/wp-content/uploads/2020/11/june-2013-que.-ans-key.pdf Q30",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In a hypothesis-testing problem, which of the following is NOT required in order to compute the p-value?",
+  "options": [
+   "Value of the test statistic",
+   "Distribution of the test statistic under the null hypothesis",
+   "The level of significance",
+   "Whether the test is one-sided or two-sided"
+  ],
+  "answer": 2,
+  "solution": "The p-value is computed from the test statistic, its null distribution and the sidedness; the level of significance is only used afterwards to decide.",
+  "question_hi": "किसी परिकल्पना-परीक्षण समस्या में p-मान के अभिकलन हेतु निम्न में से किसकी आवश्यकता नहीं है?",
+  "options_hi": [
+   "परीक्षण प्रतिदर्शज का मान",
+   "निराकरणीय परिकल्पना के अधीन परीक्षण प्रतिदर्शज का बंटन",
+   "सार्थकता का स्तर",
+   "परीक्षण एकपुच्छ है या द्विपुच्छ"
+  ],
+  "solution_hi": "p-मान परीक्षण प्रतिदर्शज, उसके निराकरणीय बंटन और पक्षता से निकाला जाता है; सार्थकता स्तर का उपयोग बाद में निर्णय के लिए होता है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2013,
+  "source": "CSIR-NET Mathematical Sciences June 2013 Booklet A Part B https://pkalika.in/wp-content/uploads/2020/11/june-2013-que.-ans-key.pdf Q31",
+  "subject": "Mathematics",
+  "topic": "Real Analysis",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following series is convergent?",
+  "options": [
+   "Σ (n=1 to ∞) 1/(√(n+1) - √n)",
+   "Σ (n=1 to ∞) (sin n)/n²",
+   "Σ (n=1 to ∞) (-1)^n log n",
+   "Σ (n=1 to ∞) (log n)/n"
+  ],
+  "answer": 1,
+  "solution": "|(sin n)/n²| ≤ 1/n², which is summable, so the series converges absolutely.",
+  "question_hi": "निम्न श्रेणियों में से कौन-सी अभिसारी है?",
+  "options_hi": [
+   "Σ (n=1 से ∞) 1/(√(n+1) - √n)",
+   "Σ (n=1 से ∞) (sin n)/n²",
+   "Σ (n=1 से ∞) (-1)^n log n",
+   "Σ (n=1 से ∞) (log n)/n"
+  ],
+  "solution_hi": "|(sin n)/n²| ≤ 1/n², जो संकलनीय है, अतः श्रेणी निरपेक्षतः अभिसरित होती है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2013,
+  "source": "CSIR-NET Mathematical Sciences June 2013 Booklet A Part B https://pkalika.in/wp-content/uploads/2020/11/june-2013-que.-ans-key.pdf Q33",
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the initial value problem (IVP) dy/dx = y², y(0) = 1, (x, y) ∈ ℝ x ℝ. Then there exists a unique solution of the IVP on",
+  "options": [
+   "(-∞, ∞)",
+   "(-∞, 1)",
+   "(-2, 2)",
+   "(-1, ∞)"
+  ],
+  "answer": 1,
+  "solution": "Separating variables gives y = 1/(1 - x), which exists uniquely on (-∞, 1) containing 0.",
+  "question_hi": "प्रारंभिक मान समस्या (प्रामास) dy/dx = y², y(0) = 1, (x, y) ∈ ℝ x ℝ पर विचार करें। तो प्रामास का अद्वितीय हल का अस्तित्व इस पर है",
+  "options_hi": [
+   "(-∞, ∞)",
+   "(-∞, 1)",
+   "(-2, 2)",
+   "(-1, ∞)"
+  ],
+  "solution_hi": "चर पृथक करने पर y = 1/(1 - x) मिलता है, जो 0 को समाहित करने वाले (-∞, 1) पर अद्वितीय रूप से विद्यमान है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2013,
+  "source": "CSIR-NET Mathematical Sciences June 2013 Booklet A Part B https://pkalika.in/wp-content/uploads/2020/11/june-2013-que.-ans-key.pdf Q34",
+  "subject": "Mathematics",
+  "topic": "Real Analysis",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The power series Σ (n=0 to ∞) [2 + (-1)^n]^n x^n / 3^n converges",
+  "options": [
+   "only for x = 0",
+   "for all x ∈ ℝ",
+   "only for -1 < x < 1",
+   "only for -1 < x ≤ 1"
+  ],
+  "answer": 2,
+  "solution": "For even n the coefficient is 1, so the radius is 1 and the terms do not tend to zero at x = ±1; hence -1 < x < 1.",
+  "question_hi": "घात श्रेणी Σ (n=0 से ∞) [2 + (-1)^n]^n x^n / 3^n अभिसरित होती है",
+  "options_hi": [
+   "केवल x = 0 के लिए",
+   "सभी x ∈ ℝ के लिए",
+   "केवल -1 < x < 1 के लिए",
+   "केवल -1 < x ≤ 1 के लिए"
+  ],
+  "solution_hi": "सम n के लिए गुणांक 1 है, अतः त्रिज्या 1 है और x = ±1 पर पद शून्य की ओर नहीं जाते; इसलिए -1 < x < 1।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2013,
+  "source": "CSIR-NET Physical Sciences topic PYQ with answer key http://dphysics.in/wp-content/uploads/2026/06/CM-All-Topic-PYQs.pdf June 2013 Newtonian Mechanics Q5",
+  "subject": "Physics",
+  "topic": "Classical Mechanics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A uniform cylinder of radius r and length l, and a uniform sphere of radius R are released on an inclined plane when their centres of mass are at the same height. If they roll down without slipping, and if the sphere reaches the bottom of the plane with a speed V, then the speed of the cylinder when it reaches the bottom is:",
+  "options": [
+   "V √(14rl/(15R²))",
+   "4V √(r/(15R))",
+   "4V/√15",
+   "V √(14/15)"
+  ],
+  "answer": 3,
+  "solution": "Rolling speed satisfies v² ∝ 1/(1 + I/(mR²)): sphere factor 7/5, cylinder 3/2, so v_cyl = V √((7/5)/(3/2)) = V √(14/15).",
+  "question_hi": "त्रिज्या r और लंबाई l का एक समान बेलन, और त्रिज्या R का एक समान गोला, एक आनत तल पर तब छोड़े जाते हैं जब उनके द्रव्यमान केंद्र समान ऊंचाई पर हैं। यदि वे बिना फिसले लुढ़कते हैं, और यदि गोला तल के निचले भाग में V चाल से पहुंचता है, तो बेलन की चाल जब वह निचले भाग में पहुंचता है, है:",
+  "options_hi": [
+   "V √(14rl/(15R²))",
+   "4V √(r/(15R))",
+   "4V/√15",
+   "V √(14/15)"
+  ],
+  "solution_hi": "लुढ़कने की चाल v² ∝ 1/(1 + I/(mR²)) संतुष्ट करती है: गोले का गुणक 7/5, बेलन का 3/2, अतः v_cyl = V √((7/5)/(3/2)) = V √(14/15)।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2013,
+  "source": "CSIR-NET Physical Sciences topic PYQ with answer key http://dphysics.in/wp-content/uploads/2026/06/CM-All-Topic-PYQs.pdf June 2013 Newtonian Mechanics Q6",
+  "subject": "Physics",
+  "topic": "Classical Mechanics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The number of degrees of freedom of a rigid body in d space-dimensions is",
+  "options": [
+   "2d",
+   "6",
+   "d(d + 1)/2",
+   "d!"
+  ],
+  "answer": 2,
+  "solution": "d translations plus d(d-1)/2 rotations give d(d+1)/2 degrees of freedom.",
+  "question_hi": "d स्थान-विमाओं में एक दृढ़ पिंड की स्वतंत्रता की कोटियों की संख्या है",
+  "options_hi": [
+   "2d",
+   "6",
+   "d(d + 1)/2",
+   "d!"
+  ],
+  "solution_hi": "d स्थानांतरण और d(d-1)/2 घूर्णन मिलकर d(d+1)/2 स्वतंत्रता कोटियाँ देते हैं।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2013,
+  "source": "CSIR-NET Physical Sciences topic PYQ with answer key http://dphysics.in/wp-content/uploads/2026/06/CM-All-Topic-PYQs.pdf June 2013 Newtonian Mechanics Q7",
+  "subject": "Physics",
+  "topic": "Classical Mechanics",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A particle of mass m is at the stable equilibrium position of its potential energy V(x) = ax - bx³ where a, b are positive constants. The minimum velocity that has to be imparted to the particle to render its motion unstable is",
+  "options": [
+   "(64a³/9m²b)^{1/4}",
+   "(64a³/27m²b)^{1/4}",
+   "(16a³/27m²b)^{1/4}",
+   "(3a³/64m²b)^{1/4}"
+  ],
+  "answer": 1,
+  "solution": "Equilibria at x = ±√(a/3b); the barrier height is 4a/3 √(a/3b), and (1/2)mv² equal to it gives v = (64a³/27m²b)^{1/4}.",
+  "question_hi": "द्रव्यमान m का एक कण अपनी स्थितिज ऊर्जा V(x) = ax - bx³ की स्थायी साम्य स्थिति पर है जहाँ a, b धनात्मक अचर हैं। कण की गति को अस्थायी बनाने के लिए उसे दी जाने वाली न्यूनतम चाल है",
+  "options_hi": [
+   "(64a³/9m²b)^{1/4}",
+   "(64a³/27m²b)^{1/4}",
+   "(16a³/27m²b)^{1/4}",
+   "(3a³/64m²b)^{1/4}"
+  ],
+  "solution_hi": "साम्य x = ±√(a/3b) पर हैं; अवरोध ऊंचाई 4a/3 √(a/3b) है, और (1/2)mv² को इसके बराबर रखने पर v = (64a³/27m²b)^{1/4} मिलता है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2013,
+  "source": "CSIR-NET Physical Sciences topic PYQ with answer key http://dphysics.in/wp-content/uploads/2026/06/CM-All-Topic-PYQs.pdf June 2013 Lagrangian Q5",
+  "subject": "Physics",
+  "topic": "Classical Mechanics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The Lagrangian of a particle of mass m moving in one dimension is given by L = (1/2)m ẋ² - bx where b is a positive constant. The coordinate of the particle x(t) at time t is given by: (in the following c1 and c2 are constants)",
+  "options": [
+   "-(b/2m)t² + c1 t + c2",
+   "c1 t + c2",
+   "c1 cos(bt/m) + c2 sin(bt/m)",
+   "c1 cosh(bt/m) + c2 sinh(bt/m)"
+  ],
+  "answer": 0,
+  "solution": "Euler-Lagrange gives m ẍ + b = 0, so x(t) = -(b/2m)t² + c1 t + c2.",
+  "question_hi": "एक विमा में गतिमान द्रव्यमान m के कण का Lagrangian L = (1/2)m ẋ² - bx द्वारा दिया गया है जहाँ b धनात्मक अचर है। समय t पर कण का निर्देशांक x(t) दिया जाता है: (निम्न में c1 और c2 अचर हैं)",
+  "options_hi": [
+   "-(b/2m)t² + c1 t + c2",
+   "c1 t + c2",
+   "c1 cos(bt/m) + c2 sin(bt/m)",
+   "c1 cosh(bt/m) + c2 sinh(bt/m)"
+  ],
+  "solution_hi": "Euler-Lagrange से m ẍ + b = 0 मिलता है, अतः x(t) = -(b/2m)t² + c1 t + c2।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2013,
+  "source": "CSIR-NET Physical Sciences topic PYQ with answer key http://dphysics.in/wp-content/uploads/2026/06/CM-All-Topic-PYQs.pdf December 2013 Newtonian Mechanics Q10",
+  "subject": "Physics",
+  "topic": "Classical Mechanics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Spherical particles of a given material of density ρ are released from rest inside a liquid medium of lower density. The viscous drag force may be approximated by the Stoke's law, i.e, F = 6πηRv, where η is the viscosity of the medium, R the radius of a particle and v its instantaneous velocity. If τ(m) is the time taken by a particle of mass m to reach half its terminal velocity, then the ratio τ(8m)/τ(m) is",
+  "options": [
+   "8",
+   "1/8",
+   "4",
+   "1/4"
+  ],
+  "answer": 2,
+  "solution": "The time constant is m/(6πηR) ∝ R² ∝ m^{2/3}; for 8m it is 8^{2/3} = 4 times larger.",
+  "question_hi": "घनत्व ρ के दिए गए पदार्थ के गोलाकार कण कम घनत्व वाले द्रव माध्यम के अंदर विराम से छोड़े जाते हैं। श्यान कर्षण बल का सन्निकटन Stoke के नियम से किया जा सकता है, अर्थात F = 6πηRv, जहाँ η माध्यम की श्यानता है, R कण की त्रिज्या है और v उसका तात्कालिक वेग है। यदि τ(m) द्रव्यमान m के कण द्वारा अपने अंतिम वेग के आधे तक पहुंचने में लिया गया समय है, तो अनुपात τ(8m)/τ(m) है",
+  "options_hi": [
+   "8",
+   "1/8",
+   "4",
+   "1/4"
+  ],
+  "solution_hi": "समय अचर m/(6πηR) ∝ R² ∝ m^{2/3} है; 8m के लिए यह 8^{2/3} = 4 गुना बड़ा है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2013,
+  "source": "CSIR-NET Physical Sciences December 2013 solved paper https://f.openpdfs.org/jb5qOwbzgxQ.pdf Q60",
+  "subject": "Physics",
+  "topic": "Mathematical Methods",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The Fourier transform of the derivative of the Dirac delta function, namely δ'(x), is proportional to",
+  "options": [
+   "0",
+   "1",
+   "sin k",
+   "ik"
+  ],
+  "answer": 3,
+  "solution": "Differentiation in x-space multiplies the Fourier transform by ik (up to convention), and the transform of δ(x) is constant.",
+  "question_hi": "Dirac delta फलन के अवकलज, अर्थात δ'(x), का Fourier रूपांतरण समानुपाती है",
+  "options_hi": [
+   "0",
+   "1",
+   "sin k",
+   "ik"
+  ],
+  "solution_hi": "x-समष्टि में अवकलन Fourier रूपांतरण को ik से गुणा करता है (परिपाटी तक), और δ(x) का रूपांतरण अचर है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2013,
+  "source": "CSIR-NET Physical Sciences topic PYQ with answer key http://dphysics.in/wp-content/uploads/2026/06/CM-All-Topic-PYQs.pdf December 2013 Lagrangian Q7",
+  "subject": "Physics",
+  "topic": "Classical Mechanics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The Hamiltonian of a relativistic particle of rest mass m and momentum p is given by H = √(p² + m²) + V(x), in units in which the speed of light c = 1. The corresponding Lagrangian is",
+  "options": [
+   "L = m√(1 + ẋ²) - V(x)",
+   "L = -m√(1 - ẋ²) - V(x)",
+   "L = √(1 + m ẋ²) - V(x)",
+   "L = (1/2)m ẋ² - V(x)"
+  ],
+  "answer": 1,
+  "solution": "Legendre transforming H = √(p²+m²) + V(x) with ẋ = p/√(p²+m²) gives L = -m√(1-ẋ²) - V(x).",
+  "question_hi": "विराम द्रव्यमान m और संवेग p के आपेक्षिकीय कण का Hamiltonian H = √(p² + m²) + V(x) द्वारा दिया गया है, उन मात्रकों में जिनमें प्रकाश की चाल c = 1 है। संगत Lagrangian है",
+  "options_hi": [
+   "L = m√(1 + ẋ²) - V(x)",
+   "L = -m√(1 - ẋ²) - V(x)",
+   "L = √(1 + m ẋ²) - V(x)",
+   "L = (1/2)m ẋ² - V(x)"
+  ],
+  "solution_hi": "ẋ = p/√(p²+m²) के साथ H = √(p²+m²) + V(x) का Legendre रूपांतरण L = -m√(1-ẋ²) - V(x) देता है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2013,
+  "source": "CSIR-NET Chemical Sciences topic PYQ with verified answer https://abcchemistry.in/pyq/csir-net/chemical-kinetics/ Dec 2013",
+  "subject": "Chemistry",
+  "topic": "Chemical Kinetics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A first order gaseous reaction is 25% complete in 30 minutes at 227°C and in 10 minutes at 237°C. The activation energy of the reaction is closest to (R = 2 cal K^-1 mol^-1)",
+  "options": [
+   "27 kcal mol^-1",
+   "110 kcal mol^-1",
+   "55 kcal mol^-1",
+   "5.5 kcal mol^-1"
+  ],
+  "answer": 2,
+  "solution": "Rate constants are in ratio 3; Arrhenius: Ea = R ln 3 / (1/500 - 1/510) ≈ 55 kcal mol^-1.",
+  "question_hi": "एक प्रथम कोटि की गैसीय अभिक्रिया 227°C पर 30 मिनट में और 237°C पर 10 मिनट में 25% पूर्ण होती है। अभिक्रिया की सक्रियण ऊर्जा निकटतम है (R = 2 cal K^-1 mol^-1)",
+  "options_hi": [
+   "27 kcal mol^-1",
+   "110 kcal mol^-1",
+   "55 kcal mol^-1",
+   "5.5 kcal mol^-1"
+  ],
+  "solution_hi": "दर स्थिरांकों का अनुपात 3 है; Arrhenius: Ea = R ln 3 / (1/500 - 1/510) ≈ 55 kcal mol^-1।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2013,
+  "source": "CSIR-NET Chemical Sciences topic PYQ with verified answer https://abcchemistry.in/pyq/csir-net/chemical-kinetics/ Dec 2013 (first order plot)",
+  "subject": "Chemistry",
+  "topic": "Chemical Kinetics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "For a first order reaction A → products, the plot of ln([A]t/[A]0) vs time, where [A]0 and [A]t are concentrations at time t = 0 and t respectively, is",
+  "options": [
+   "a straight line with a positive slope passing through origin",
+   "a straight line with a negative slope passing through origin",
+   "an exponential curve asymptotic to the time axis",
+   "a curve asymptotic to the ln([A]t/[A]0) axis"
+  ],
+  "answer": 1,
+  "solution": "For first order kinetics ln([A]t/[A]0) = -kt, a straight line through the origin with negative slope.",
+  "question_hi": "प्रथम कोटि अभिक्रिया A → उत्पादों के लिए, ln([A]t/[A]0) बनाम समय का आलेख, जहाँ [A]0 और [A]t क्रमशः समय t = 0 और t पर सांद्रताएँ हैं, है",
+  "options_hi": [
+   "मूलबिंदु से जाने वाली धनात्मक ढाल वाली सरल रेखा",
+   "मूलबिंदु से जाने वाली ऋणात्मक ढाल वाली सरल रेखा",
+   "समय अक्ष के अनंतस्पर्शी घातांकीय वक्र",
+   "ln([A]t/[A]0) अक्ष के अनंतस्पर्शी वक्र"
+  ],
+  "solution_hi": "प्रथम कोटि गतिकी के लिए ln([A]t/[A]0) = -kt, मूलबिंदु से जाने वाली ऋणात्मक ढाल वाली सरल रेखा है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2013,
+  "source": "CSIR-NET Chemical Sciences topic PYQ with verified answer https://abcchemistry.in/pyq/csir-net/surface-chemistry/ Dec 2013",
+  "subject": "Chemistry",
+  "topic": "Surface Chemistry",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The molecule that has the smallest diffusion coefficient in water is",
+  "options": [
+   "glucose",
+   "fructose",
+   "ribose",
+   "sucrose"
+  ],
+  "answer": 3,
+  "solution": "Sucrose is the largest of these sugars, so by Stokes-Einstein it diffuses slowest in water.",
+  "question_hi": "जल में सबसे छोटा विसरण गुणांक वाला अणु है",
+  "options_hi": [
+   "ग्लूकोज़",
+   "फ्रुक्टोज़",
+   "राइबोज़",
+   "सुक्रोज़"
+  ],
+  "solution_hi": "सुक्रोज़ इन शर्कराओं में सबसे बड़ा है, अतः Stokes-Einstein से यह जल में सबसे धीरे विसरित होता है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2013,
+  "source": "CSIR-NET Physical Sciences topic PYQ with answer key http://dphysics.in/wp-content/uploads/2026/06/CM-All-Topic-PYQs.pdf December 2013 Newtonian Mechanics Q9",
+  "subject": "Physics",
+  "topic": "Classical Mechanics",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A pendulum consists of a ring of mass M and radius R suspended by a massless rigid rod of length l attached to its rim. When the pendulum oscillates in the plane of the ring, the time period of oscillation is",
+  "options": [
+   "2π√((l + R)/g)",
+   "(2π/√g)(l² + R²)^{1/4}",
+   "2π√((2R² + 2Rl + l²)/(g(R + l)))",
+   "(2π/√g)(2R² + 2Rl + l²)^{1/4}"
+  ],
+  "answer": 2,
+  "solution": "Moment of inertia about the pivot is MR² + M(R+l)² = M(2R²+2Rl+l²); physical pendulum period 2π√(I/(Mg(R+l))) gives the stated result.",
+  "question_hi": "एक लोलक द्रव्यमान M और त्रिज्या R की एक वलय से बना है जो उसके किनारे से जुड़ी लंबाई l की द्रव्यमानहीन दृढ़ छड़ द्वारा लटकाई गई है। जब लोलक वलय के तल में दोलन करता है, तो दोलन का आवर्तकाल है",
+  "options_hi": [
+   "2π√((l + R)/g)",
+   "(2π/√g)(l² + R²)^{1/4}",
+   "2π√((2R² + 2Rl + l²)/(g(R + l)))",
+   "(2π/√g)(2R² + 2Rl + l²)^{1/4}"
+  ],
+  "solution_hi": "धुरी के परितः जड़त्व आघूर्ण MR² + M(R+l)² = M(2R²+2Rl+l²) है; भौतिक लोलक आवर्तकाल 2π√(I/(Mg(R+l))) कथित परिणाम देता है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2013,
+  "source": "CSIR-NET Physical Sciences December 2013 solved paper https://f.openpdfs.org/jb5qOwbzgxQ.pdf Q61",
+  "subject": "Physics",
+  "topic": "Mathematical Methods",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If A = îyz + ĵxz + k̂xy, then the integral ∮_C A·dl (where C is along the perimeter of a rectangular area bounded by x = 0, x = a and y = 0, y = b) is",
+  "options": [
+   "(1/2)a³b³",
+   "ab² + a²b",
+   "a³b³",
+   "0"
+  ],
+  "answer": 3,
+  "solution": "curl A = 0, so by Stokes' theorem the line integral around the closed perimeter is 0.",
+  "question_hi": "यदि A = îyz + ĵxz + k̂xy है, तो समाकल ∮_C A·dl (जहाँ C, x = 0, x = a और y = 0, y = b से परिबद्ध आयताकार क्षेत्र की परिधि के अनुदिश है) है",
+  "options_hi": [
+   "(1/2)a³b³",
+   "ab² + a²b",
+   "a³b³",
+   "0"
+  ],
+  "solution_hi": "curl A = 0 है, अतः Stokes प्रमेय से बंद परिधि के परितः रेखा समाकल 0 है।"
+ }
+]
