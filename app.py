@@ -6229,7 +6229,27 @@ def not_found(_err):
     return _index_response()
 
 
-init_db()
+# Seed in a background thread: init_db() streams the whole question bank
+# (250k+ questions) into the DB, which takes far longer than Render's
+# port-scan window. Running it at import time meant gunicorn never bound
+# the port, every deploy timed out, and the old instance kept serving the
+# old bank. The existing DB rows serve traffic while seeding tops up;
+# /health answers immediately. Set PYQVERSE_SEED_SYNC=1 to force the old
+# blocking behaviour (tests / local first run).
+if os.environ.get("PYQVERSE_SEED_SYNC") == "1":
+    init_db()
+else:
+    import threading
+
+    def _seed_in_background():
+        try:
+            init_db()
+        except Exception:
+            import traceback
+            traceback.print_exc()
+
+    threading.Thread(target=_seed_in_background, daemon=True,
+                     name="pyqverse-seed").start()
 
 if __name__ == "__main__":
     app.run(host=os.environ.get("HOST", "127.0.0.1"), port=PORT)
