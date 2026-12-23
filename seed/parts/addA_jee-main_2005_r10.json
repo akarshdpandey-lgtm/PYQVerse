@@ -1,0 +1,522 @@
+[
+ {
+  "exam": "JEE-MAIN",
+  "year": 2005,
+  "source": "AIEEE 2005 Offline Mathematics https://jee.aktira.app/papers/2005/off/maths",
+  "subject": "Mathematics",
+  "topic": "Binomial Theorem",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If the coefficient of x^7 in [ax^2 + (1/(bx))]^11 equals the coefficient of x^(-7) in [ax - (1/(bx^2))]^11, then a and b satisfy the relation",
+  "options": [
+   "a - b = 1",
+   "a + b = 1",
+   "a/b = 1",
+   "ab = 1"
+  ],
+  "answer": 3,
+  "solution": "First coefficient (r = 5) is 11C5 a^6/b^5; second (r = 6) is 11C6 a^5/b^6. Since 11C5 = 11C6, equality gives ab = 1.",
+  "question_hi": "यदि [ax^2 + (1/(bx))]^11 में x^7 का गुणांक [ax - (1/(bx^2))]^11 में x^(-7) के गुणांक के बराबर है, तो a और b संबंध संतुष्ट करते हैं",
+  "options_hi": [
+   "a - b = 1",
+   "a + b = 1",
+   "a/b = 1",
+   "ab = 1"
+  ],
+  "solution_hi": "पहला गुणांक (r = 5) 11C5 a^6/b^5 है; दूसरा (r = 6) 11C6 a^5/b^6 है। 11C5 = 11C6 होने से समानता ab = 1 देती है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2005,
+  "source": "AIEEE 2005 Offline Mathematics https://jee.aktira.app/papers/2005/off/maths",
+  "subject": "Mathematics",
+  "topic": "Circles",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If the circles x^2 + y^2 + 2ax + cy + a = 0 and x^2 + y^2 - 3ax + dy - 1 = 0 intersect in two distinct points P and Q then the line 5x + by - a = 0 passes through P and Q for",
+  "options": [
+   "exactly one value of a",
+   "no value of a",
+   "infinitely many values of a",
+   "exactly two values of a"
+  ],
+  "answer": 1,
+  "solution": "Common chord PQ is 5ax + (c-d)y + a + 1 = 0. Matching with 5x + by - a = 0 gives a = -(a+1)/a, i.e. a^2 + a + 1 = 0, which has no real root.",
+  "question_hi": "यदि वृत्त x^2 + y^2 + 2ax + cy + a = 0 और x^2 + y^2 - 3ax + dy - 1 = 0 दो भिन्न बिंदुओं P और Q पर काटते हैं, तो रेखा 5x + by - a = 0, P और Q से जाती है",
+  "options_hi": [
+   "a के ठीक एक मान के लिए",
+   "a के किसी मान के लिए नहीं",
+   "a के अनंत मानों के लिए",
+   "a के ठीक दो मानों के लिए"
+  ],
+  "solution_hi": "उभयनिष्ठ जीवा PQ का समीकरण 5ax + (c-d)y + a + 1 = 0 है। 5x + by - a = 0 से मिलान पर a = -(a+1)/a, अर्थात a^2 + a + 1 = 0, जिसका कोई वास्तविक मूल नहीं है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2005,
+  "source": "AIEEE 2005 Offline Mathematics https://jee.aktira.app/papers/2005/off/maths",
+  "subject": "Mathematics",
+  "topic": "Hyperbola",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The locus of a point P(alpha, beta) moving under the condition that the line y = alpha x + beta is a tangent to the hyperbola x^2/a^2 - y^2/b^2 = 1 is",
+  "options": [
+   "an ellipse",
+   "a circle",
+   "a parabola",
+   "a hyperbola"
+  ],
+  "answer": 3,
+  "solution": "Tangency condition is beta^2 = a^2 alpha^2 - b^2. So locus (x,y) satisfies y^2 = a^2 x^2 - b^2, a hyperbola.",
+  "question_hi": "बिंदु P(alpha, beta) का बिंदुपथ, जो इस शर्त के साथ गति करता है कि रेखा y = alpha x + beta अतिपरवलय x^2/a^2 - y^2/b^2 = 1 की स्पर्श रेखा है",
+  "options_hi": [
+   "एक दीर्घवृत्त",
+   "एक वृत्त",
+   "एक परवलय",
+   "एक अतिपरवलय"
+  ],
+  "solution_hi": "स्पर्श की शर्त beta^2 = a^2 alpha^2 - b^2 है। अतः बिंदुपथ (x,y) समीकरण y^2 = a^2 x^2 - b^2 संतुष्ट करता है, जो अतिपरवलय है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2005,
+  "source": "AIEEE 2005 Offline Mathematics https://jee.aktira.app/papers/2005/off/maths",
+  "subject": "Mathematics",
+  "topic": "Limits",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let alpha and beta be the distinct roots of ax^2 + bx + c = 0, then lim (x -> alpha) [1 - cos(ax^2 + bx + c)]/(x - alpha)^2 is equal to",
+  "options": [
+   "(a^2/2)(alpha - beta)^2",
+   "0",
+   "-(a^2/2)(alpha - beta)^2",
+   "(1/2)(alpha - beta)^2"
+  ],
+  "answer": 0,
+  "solution": "ax^2+bx+c = a(x-alpha)(x-beta) and 1 - cos u is approximately u^2/2 for small u. Limit = a^2(alpha-beta)^2/2.",
+  "question_hi": "मान लीजिए alpha और beta, ax^2 + bx + c = 0 के भिन्न मूल हैं, तो lim (x -> alpha) [1 - cos(ax^2 + bx + c)]/(x - alpha)^2 बराबर है",
+  "options_hi": [
+   "(a^2/2)(alpha - beta)^2",
+   "0",
+   "-(a^2/2)(alpha - beta)^2",
+   "(1/2)(alpha - beta)^2"
+  ],
+  "solution_hi": "ax^2+bx+c = a(x-alpha)(x-beta) और छोटे u के लिए 1 - cos u लगभग u^2/2 है। सीमा = a^2(alpha-beta)^2/2।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2005,
+  "source": "AIEEE 2005 Offline Mathematics https://jee.aktira.app/papers/2005/off/maths",
+  "subject": "Mathematics",
+  "topic": "Statics",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "ABC is a triangle. Forces P, Q, R acting along IA, IB and IC respectively are in equilibrium, where I is the incentre of triangle ABC. Then P : Q : R is",
+  "options": [
+   "sin A : sin B : sin C",
+   "sin(A/2) : sin(B/2) : sin(C/2)",
+   "cos(A/2) : cos(B/2) : cos(C/2)",
+   "cos A : cos B : cos C"
+  ],
+  "answer": 2,
+  "solution": "By Lami's theorem P/sin(angle BIC) = Q/sin(angle CIA) = R/sin(angle AIB). Angle BIC = 90 degrees + A/2, whose sine is cos(A/2), etc. So P:Q:R = cos(A/2):cos(B/2):cos(C/2).",
+  "question_hi": "ABC एक त्रिभुज है। क्रमशः IA, IB और IC के अनुदिश लगने वाले बल P, Q, R संतुलन में हैं, जहाँ I त्रिभुज ABC का अंतःकेंद्र है। तब P : Q : R है",
+  "options_hi": [
+   "sin A : sin B : sin C",
+   "sin(A/2) : sin(B/2) : sin(C/2)",
+   "cos(A/2) : cos(B/2) : cos(C/2)",
+   "cos A : cos B : cos C"
+  ],
+  "solution_hi": "लामी प्रमेय से P/sin(कोण BIC) = Q/sin(कोण CIA) = R/sin(कोण AIB)। कोण BIC = 90 डिग्री + A/2, जिसका sin cos(A/2) है, इत्यादि। अतः P:Q:R = cos(A/2):cos(B/2):cos(C/2)।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2005,
+  "source": "AIEEE 2005 Offline Mathematics https://jee.aktira.app/papers/2005/off/maths",
+  "subject": "Mathematics",
+  "topic": "Trigonometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a triangle PQR, angle R = pi/2. If tan(P/2) and tan(Q/2) are the roots of ax^2 + bx + c = 0, a is not 0, then",
+  "options": [
+   "a = b + c",
+   "c = a + b",
+   "b = c",
+   "b = a + c"
+  ],
+  "answer": 1,
+  "solution": "P/2 + Q/2 = pi/4, so (tan(P/2)+tan(Q/2))/(1 - tan(P/2)tan(Q/2)) = 1. With sum -b/a and product c/a: -b/a = 1 - c/a, i.e. c = a + b.",
+  "question_hi": "त्रिभुज PQR में कोण R = pi/2। यदि tan(P/2) और tan(Q/2), ax^2 + bx + c = 0 के मूल हैं, a शून्य नहीं है, तो",
+  "options_hi": [
+   "a = b + c",
+   "c = a + b",
+   "b = c",
+   "b = a + c"
+  ],
+  "solution_hi": "P/2 + Q/2 = pi/4, अतः (tan(P/2)+tan(Q/2))/(1 - tan(P/2)tan(Q/2)) = 1। योग -b/a और गुणनफल c/a रखने पर -b/a = 1 - c/a, अर्थात c = a + b।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2005,
+  "source": "AIEEE 2005 Offline Mathematics https://jee.aktira.app/papers/2005/off/maths",
+  "subject": "Mathematics",
+  "topic": "Determinants",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If a^2 + b^2 + c^2 = -2 and f(x) = determinant of [[1 + a^2 x, (1 + b^2)x, (1 + c^2)x], [(1 + a^2)x, 1 + b^2 x, (1 + c^2)x], [(1 + a^2)x, (1 + b^2)x, 1 + c^2 x]] then f(x) is a polynomial of degree",
+  "options": [
+   "1",
+   "0",
+   "3",
+   "2"
+  ],
+  "answer": 3,
+  "solution": "Expanding the determinant and using a^2 + b^2 + c^2 = -2 gives f(x) = (1 - x)^2, a polynomial of degree 2.",
+  "question_hi": "यदि a^2 + b^2 + c^2 = -2 और f(x) = [[1 + a^2 x, (1 + b^2)x, (1 + c^2)x], [(1 + a^2)x, 1 + b^2 x, (1 + c^2)x], [(1 + a^2)x, (1 + b^2)x, 1 + c^2 x]] का सारणिक है, तो f(x) किस घात का बहुपद है",
+  "options_hi": [
+   "1",
+   "0",
+   "3",
+   "2"
+  ],
+  "solution_hi": "सारणिक का प्रसार करके a^2 + b^2 + c^2 = -2 का प्रयोग करने पर f(x) = (1 - x)^2 मिलता है, जो घात 2 का बहुपद है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2005,
+  "source": "AIEEE 2005 Offline Mathematics https://jee.aktira.app/papers/2005/off/maths",
+  "subject": "Mathematics",
+  "topic": "Inverse Trigonometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let f : (-1, 1) -> B be a function defined by f(x) = tan^-1(2x/(1 - x^2)), then f is both one-one and onto when B is the interval",
+  "options": [
+   "(0, pi/2)",
+   "[0, pi/2)",
+   "[-pi/2, pi/2]",
+   "(-pi/2, pi/2)"
+  ],
+  "answer": 3,
+  "solution": "For x in (-1,1), f(x) = 2 tan^-1 x, whose range is (-pi/2, pi/2). So B = (-pi/2, pi/2) makes f one-one and onto.",
+  "question_hi": "मान लीजिए f : (-1, 1) -> B, f(x) = tan^-1(2x/(1 - x^2)) द्वारा परिभाषित फलन है, तो f एकैकी और आच्छादक दोनों है जब B अंतराल है",
+  "options_hi": [
+   "(0, pi/2)",
+   "[0, pi/2)",
+   "[-pi/2, pi/2]",
+   "(-pi/2, pi/2)"
+  ],
+  "solution_hi": "x in (-1,1) के लिए f(x) = 2 tan^-1 x, जिसका परिसर (-pi/2, pi/2) है। अतः B = (-pi/2, pi/2) पर f एकैकी और आच्छादक है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2005,
+  "source": "AIEEE 2005 Offline Mathematics https://jee.aktira.app/papers/2005/off/maths",
+  "subject": "Mathematics",
+  "topic": "Functions",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A real valued function f(x) satisfies the functional equation f(x - y) = f(x)f(y) - f(a - x) f(a + y) where a is a given constant and f(0) = 1, f(2a - x) is equal to",
+  "options": [
+   "-f(x)",
+   "f(x)",
+   "f(a) + f(a - x)",
+   "f(-x)"
+  ],
+  "answer": 0,
+  "solution": "x = y = 0 gives 1 = 1 - f(a)^2, so f(a) = 0. Putting x replaced by a and y by x - a gives f(2a - x) = f(a)f(x-a) - f(0)f(x) = -f(x).",
+  "question_hi": "वास्तविक मान फलन f(x) फलनिक समीकरण f(x - y) = f(x)f(y) - f(a - x) f(a + y) संतुष्ट करता है, जहाँ a दिया गया अचर है और f(0) = 1, तो f(2a - x) बराबर है",
+  "options_hi": [
+   "-f(x)",
+   "f(x)",
+   "f(a) + f(a - x)",
+   "f(-x)"
+  ],
+  "solution_hi": "x = y = 0 रखने पर 1 = 1 - f(a)^2, अतः f(a) = 0। x के स्थान पर a और y के स्थान पर x - a रखने पर f(2a - x) = f(a)f(x-a) - f(0)f(x) = -f(x)।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2005,
+  "source": "AIEEE 2005 Offline Physics Q6 https://jee.aktira.app/papers/2005/off",
+  "subject": "Physics",
+  "topic": "Motion in a straight line",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Two points A and B move from rest along a straight line with constant accelerations f and f' respectively. If A takes m seconds more than B and describes n units more than B in acquiring the same speed, then",
+  "options": [
+   "(f - f') m^2 = f f' n",
+   "(f + f') m^2 = f f' n",
+   "(1/2)(f + f') m = f f' n^2",
+   "(f' - f) n = (1/2) f f' m^2"
+  ],
+  "answer": 3,
+  "solution": "For the same final speed, m = v(1/f - 1/f') and n = (v/2)m, which combine to (f' - f)n = (1/2)ff'm^2.",
+  "question_hi": "दो बिंदु A और B विराम से सरल रेखा के अनुदिश क्रमशः नियत त्वरणों f और f' से चलते हैं। यदि A, B से m सेकंड अधिक लेता है और समान चाल प्राप्त करने में B से n इकाई अधिक चलता है, तो",
+  "options_hi": [
+   "(f - f') m^2 = f f' n",
+   "(f + f') m^2 = f f' n",
+   "(1/2)(f + f') m = f f' n^2",
+   "(f' - f) n = (1/2) f f' m^2"
+  ],
+  "solution_hi": "समान अंतिम चाल के लिए m = v(1/f - 1/f') और n = (v/2)m है, जिन्हें मिलाने पर (f' - f)n = (1/2)ff'm^2 मिलता है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2005,
+  "source": "AIEEE 2005 Offline Physics Q7 https://jee.aktira.app/papers/2005/off",
+  "subject": "Physics",
+  "topic": "Statics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A and B are two like parallel forces. A couple of moment H lies in the plane of A and B and is combined with them. The resultant of A and B after combining is displaced through a distance",
+  "options": [
+   "2H/(A - B)",
+   "H/(A + B)",
+   "H/[2(A + B)]",
+   "H/(A - B)"
+  ],
+  "answer": 1,
+  "solution": "A couple H shifts a resultant force (A+B) by H/(A+B).",
+  "question_hi": "A और B दो समान दिशा के समांतर बल हैं। आघूर्ण H वाला बलयुग्म A और B के तल में है और उनके साथ संयुक्त किया जाता है। संयुक्त करने के बाद A और B का परिणामी विस्थापित होता है, दूरी",
+  "options_hi": [
+   "2H/(A - B)",
+   "H/(A + B)",
+   "H/[2(A + B)]",
+   "H/(A - B)"
+  ],
+  "solution_hi": "बलयुग्म H परिणामी बल (A+B) को H/(A+B) से विस्थापित करता है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2005,
+  "source": "AIEEE 2005 Offline Physics Q35 https://jee.aktira.app/papers/2005/off",
+  "subject": "Physics",
+  "topic": "SHM",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Two simple harmonic motions are represented by the equations y1 = 0.1 sin(100 pi t + pi/3) and y2 = 0.1 cos 100 pi t. The phase difference of the velocity of particle 1 with respect to the velocity of particle 2 is",
+  "options": [
+   "-pi/6",
+   "pi/3",
+   "-pi/3",
+   "pi/6"
+  ],
+  "answer": 1,
+  "solution": "Velocity phases are 5pi/6 and pi/2, whose difference is pi/3.",
+  "question_hi": "दो सरल आवर्त गतियाँ समीकरणों y1 = 0.1 sin(100 pi t + pi/3) और y2 = 0.1 cos 100 pi t से दर्शाई गई हैं। कण 2 के वेग के सापेक्ष कण 1 के वेग का कला अंतर है",
+  "options_hi": [
+   "-pi/6",
+   "pi/3",
+   "-pi/3",
+   "pi/6"
+  ],
+  "solution_hi": "वेगों की कलाएँ 5pi/6 और pi/2 हैं, जिनका अंतर pi/3 है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2005,
+  "source": "AIEEE 2005 Offline Physics Q36 https://jee.aktira.app/papers/2005/off",
+  "subject": "Physics",
+  "topic": "SHM",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If a simple harmonic motion is represented by d^2x/dt^2 + alpha x = 0, its time period is",
+  "options": [
+   "2 pi/alpha",
+   "2 pi/sqrt(alpha)",
+   "2 pi alpha",
+   "2 pi sqrt(alpha)"
+  ],
+  "answer": 1,
+  "solution": "Here omega^2 = alpha, so period = 2 pi/omega = 2 pi/sqrt(alpha).",
+  "question_hi": "यदि सरल आवर्त गति d^2x/dt^2 + alpha x = 0 से दर्शाई गई है, तो उसका आवर्तकाल है",
+  "options_hi": [
+   "2 pi/alpha",
+   "2 pi/sqrt(alpha)",
+   "2 pi alpha",
+   "2 pi sqrt(alpha)"
+  ],
+  "solution_hi": "यहाँ omega^2 = alpha है, अतः आवर्तकाल = 2 pi/omega = 2 pi/sqrt(alpha) है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2005,
+  "source": "AIEEE 2005 Offline Physics Q42 https://jee.aktira.app/papers/2005/off",
+  "subject": "Physics",
+  "topic": "Electric potential",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Two thin wire rings each having radius R are placed at a distance d apart with their axes coinciding. The charges on the two rings are +q and -q. The potential difference between the centres of the two rings is",
+  "options": [
+   "qR/(4 pi epsilon0 d^2)",
+   "(q/(2 pi epsilon0)) [1/R - 1/sqrt(R^2 + d^2)]",
+   "zero",
+   "(q/(4 pi epsilon0)) [1/R - 1/sqrt(R^2 + d^2)]"
+  ],
+  "answer": 1,
+  "solution": "Each centre potential has own-ring and other-ring terms; subtracting doubles the bracket with factor q/(2 pi epsilon0).",
+  "question_hi": "त्रिज्या R वाले दो पतले तार वलय अपने अक्ष संपाती रखते हुए d दूरी पर रखे हैं। दोनों वलयों पर आवेश +q और -q हैं। दोनों वलयों के केंद्रों के बीच विभवांतर है",
+  "options_hi": [
+   "qR/(4 pi epsilon0 d^2)",
+   "(q/(2 pi epsilon0)) [1/R - 1/sqrt(R^2 + d^2)]",
+   "शून्य",
+   "(q/(4 pi epsilon0)) [1/R - 1/sqrt(R^2 + d^2)]"
+  ],
+  "solution_hi": "प्रत्येक केंद्र विभव में अपने वलय और दूसरे वलय के पद हैं; घटाने पर q/(2 pi epsilon0) गुणांक के साथ कोष्ठक दोगुना हो जाता है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2005,
+  "source": "AIEEE 2005 Offline Physics Q43 https://jee.aktira.app/papers/2005/off",
+  "subject": "Physics",
+  "topic": "Capacitance",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A fully charged capacitor has capacitance C. It is discharged through a small coil of resistance wire embedded in a thermally insulated block of specific heat capacity s and mass m. If the temperature of the block is raised by Delta T, the potential difference V across the capacitance is",
+  "options": [
+   "sqrt(2mC Delta T/s)",
+   "mC Delta T/s",
+   "ms Delta T/C",
+   "sqrt(2ms Delta T/C)"
+  ],
+  "answer": 3,
+  "solution": "Stored energy (1/2)CV^2 equals heat ms Delta T, so V = sqrt(2ms Delta T/C).",
+  "question_hi": "पूरी तरह आवेशित संधारित्र की धारिता C है। इसे विशिष्ट ऊष्मा धारिता s और द्रव्यमान m वाले ऊष्मारोधी ब्लॉक में लगी प्रतिरोध तार की छोटी कुंडली से निरावेशित किया जाता है। यदि ब्लॉक का तापमान Delta T बढ़ता है, तो धारिता के सिरों पर विभवांतर V है",
+  "options_hi": [
+   "sqrt(2mC Delta T/s)",
+   "mC Delta T/s",
+   "ms Delta T/C",
+   "sqrt(2ms Delta T/C)"
+  ],
+  "solution_hi": "संचित ऊर्जा (1/2)CV^2 ऊष्मा ms Delta T के बराबर है, अतः V = sqrt(2ms Delta T/C) है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2005,
+  "source": "AIEEE 2005 Offline Physics Q45 https://jee.aktira.app/papers/2005/off",
+  "subject": "Physics",
+  "topic": "Galvanometer",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A moving coil galvanometer has 150 equal divisions. Its current sensitivity is 10 divisions per milliampere and voltage sensitivity is 2 divisions per millivolt. In order that each division reads 1 volt, the resistance in ohms needed to be connected in series with the coil will be",
+  "options": [
+   "10^3",
+   "10^5",
+   "99995",
+   "9995"
+  ],
+  "answer": 3,
+  "solution": "One division needs 0.1 mA, so total resistance for 1 V per division is 10000 ohm; coil resistance is 5 ohm, leaving 9995 ohm in series.",
+  "question_hi": "चल कुंडली गैल्वेनोमीटर में 150 समान भाग हैं। उसकी धारा सुग्राहिता 10 भाग प्रति मिलीऐम्पियर और वोल्टता सुग्राहिता 2 भाग प्रति मिलीवोल्ट है। प्रत्येक भाग 1 volt पढ़े, इसके लिए कुंडली के श्रेणी में जोड़ने के लिए आवश्यक प्रतिरोध ohm में होगा",
+  "options_hi": [
+   "10^3",
+   "10^5",
+   "99995",
+   "9995"
+  ],
+  "solution_hi": "एक भाग के लिए 0.1 mA चाहिए, अतः प्रति भाग 1 V के लिए कुल प्रतिरोध 10000 ohm है; कुंडली प्रतिरोध 5 ohm है, श्रेणी में 9995 ohm बचता है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2005,
+  "source": "AIEEE 2005 Offline Physics Q46 https://jee.aktira.app/papers/2005/off",
+  "subject": "Physics",
+  "topic": "Electrolysis",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Two voltameters, one of copper and another of silver, are joined in parallel. When a total charge q flows through the voltameters, equal amounts of metals are deposited. If the electrochemical equivalents of copper and silver are z1 and z2 respectively, the charge which flows through the silver voltameter is",
+  "options": [
+   "q/(1 + z1/z2)",
+   "q/(1 + z2/z1)",
+   "q z1/z2",
+   "q z2/z1"
+  ],
+  "answer": 1,
+  "solution": "Equal deposited masses give z1 q1 = z2 q2 with q1 + q2 = q, so q2 = q/(1 + z2/z1).",
+  "question_hi": "दो वोल्टामीटर, एक ताँबे का और दूसरा चाँदी का, समांतर में जुड़े हैं। जब कुल आवेश q वोल्टामीटरों से बहता है, धातुओं की समान मात्राएँ जमा होती हैं। यदि ताँबे और चाँदी के विद्युतरासायनिक तुल्यांक क्रमशः z1 और z2 हैं, तो चाँदी के वोल्टामीटर से बहने वाला आवेश है",
+  "options_hi": [
+   "q/(1 + z1/z2)",
+   "q/(1 + z2/z1)",
+   "q z1/z2",
+   "q z2/z1"
+  ],
+  "solution_hi": "जमा द्रव्यमान बराबर होने से z1 q1 = z2 q2 और q1 + q2 = q है, अतः q2 = q/(1 + z2/z1) है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2005,
+  "source": "AIEEE 2005 Offline Physics Q48 https://jee.aktira.app/papers/2005/off",
+  "subject": "Physics",
+  "topic": "Electric cells",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Two sources of equal e.m.f. are connected to an external resistance R. The internal resistances of the two sources are R1 and R2 (R2 > R1). If the potential difference across the source having internal resistance R2 is zero, then",
+  "options": [
+   "R = R2 (R1 + R2)/(R2 - R1)",
+   "R = R2 - R1",
+   "R = R1 R2/(R1 + R2)",
+   "R = R1 R2/(R2 - R1)"
+  ],
+  "answer": 1,
+  "solution": "Zero terminal voltage gives E = I R2 with I = 2E/(R+R1+R2), hence R = R2 - R1.",
+  "question_hi": "समान e.m.f. के दो स्रोत बाह्य प्रतिरोध R से जुड़े हैं। दोनों स्रोतों के आंतरिक प्रतिरोध R1 और R2 हैं (R2 > R1)। यदि आंतरिक प्रतिरोध R2 वाले स्रोत के सिरों पर विभवांतर शून्य है, तो",
+  "options_hi": [
+   "R = R2 (R1 + R2)/(R2 - R1)",
+   "R = R2 - R1",
+   "R = R1 R2/(R1 + R2)",
+   "R = R1 R2/(R2 - R1)"
+  ],
+  "solution_hi": "शून्य टर्मिनल वोल्टता से E = I R2 और I = 2E/(R+R1+R2) मिलता है, अतः R = R2 - R1 है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2005,
+  "source": "AIEEE 2005 Offline Physics Q52 https://jee.aktira.app/papers/2005/off",
+  "subject": "Physics",
+  "topic": "Resistance and temperature",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The resistance of a hot tungsten filament is about 10 times the cold resistance. What will be the resistance of a 100 W and 200 V lamp when not in use?",
+  "options": [
+   "40 ohm",
+   "20 ohm",
+   "400 ohm",
+   "200 ohm"
+  ],
+  "answer": 0,
+  "solution": "Hot resistance is V^2/P = 200^2/100 = 400 ohm, so cold resistance is 40 ohm.",
+  "question_hi": "गर्म टंगस्टन तंतु का प्रतिरोध ठंडे प्रतिरोध का लगभग 10 गुना होता है। उपयोग में न होने पर 100 W और 200 V लैंप का प्रतिरोध क्या होगा?",
+  "options_hi": [
+   "40 ohm",
+   "20 ohm",
+   "400 ohm",
+   "200 ohm"
+  ],
+  "solution_hi": "गर्म प्रतिरोध V^2/P = 200^2/100 = 400 ohm है, अतः ठंडा प्रतिरोध 40 ohm है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2005,
+  "source": "AIEEE 2005 Offline Physics Q54 https://jee.aktira.app/papers/2005/off",
+  "subject": "Physics",
+  "topic": "Magnetic force between wires",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Two thin, long parallel wires separated by a distance d carry a current of i A in the same direction. They will",
+  "options": [
+   "attract each other with a force of mu0 i^2/(2 pi d) per unit length",
+   "repel each other with a force of mu0 i^2/(2 pi d) per unit length",
+   "attract each other with a force of mu0 i^2/(2 pi d^2) per unit length",
+   "repel each other with a force of mu0 i^2/(2 pi d^2) per unit length"
+  ],
+  "answer": 0,
+  "solution": "Parallel currents in the same direction attract with force per unit length mu0 i^2/(2 pi d).",
+  "question_hi": "d दूरी पर स्थित दो पतले, लंबे समांतर तार समान दिशा में i A धारा ले जाते हैं। वे",
+  "options_hi": [
+   "mu0 i^2/(2 pi d) प्रति इकाई लंबाई बल से एक-दूसरे को आकर्षित करेंगे",
+   "mu0 i^2/(2 pi d) प्रति इकाई लंबाई बल से एक-दूसरे को प्रतिकर्षित करेंगे",
+   "mu0 i^2/(2 pi d^2) प्रति इकाई लंबाई बल से एक-दूसरे को आकर्षित करेंगे",
+   "mu0 i^2/(2 pi d^2) प्रति इकाई लंबाई बल से एक-दूसरे को प्रतिकर्षित करेंगे"
+  ],
+  "solution_hi": "समान दिशा की समांतर धाराएँ mu0 i^2/(2 pi d) प्रति इकाई लंबाई बल से आकर्षित होती हैं।"
+ }
+]

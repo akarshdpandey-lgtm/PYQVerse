@@ -1,0 +1,548 @@
+[
+ {
+  "exam": "ESE-EC",
+  "year": 2023,
+  "source": "UPSC ESE 2023 Electronics & Telecommunication Prelims Paper-II — https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/communication-systems/analog-communication-systems/4/ ; key: independently solved; no official UPSC key found",
+  "subject": "Communications",
+  "topic": "Instantaneous frequency",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "An angle modulated signal is given as x_c(t) = 20 cos[200πt + π/4]. What is the instantaneous frequency?",
+  "options": [
+   "50 Hz",
+   "100 Hz",
+   "200 Hz",
+   "400 Hz"
+  ],
+  "answer": 1,
+  "solution": "Phase θ = 200πt + π/4, so f = (1/2π)dθ/dt = 200π/2π = 100 Hz.",
+  "question_hi": "एक कोण-मॉडुलित संकेत x_c(t) = 20 cos[200πt + π/4] दिया गया है। तात्क्षणिक आवृत्ति क्या है?",
+  "options_hi": [
+   "50 Hz",
+   "100 Hz",
+   "200 Hz",
+   "400 Hz"
+  ],
+  "solution_hi": "कला θ = 200πt + π/4 है, अतः f = (1/2π)dθ/dt = 100 Hz।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2023,
+  "source": "UPSC ESE 2023 Electronics & Telecommunication Prelims Paper-II — https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/communication-systems/analog-communication-systems/5/ ; key: independently solved; no official UPSC key found",
+  "subject": "Communications",
+  "topic": "AM power with two modulating tones",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A certain AM transmitter is radiating 125 kW when a certain audio sine wave is modulating it to a depth of 70% and 144.5 kW when a second sinusoidal audio wave also modulates it simultaneously. What is the depth of the modulation for the second audio wave?",
+  "options": [
+   "√0.4",
+   "√0.3",
+   "√0.2",
+   "√0.1"
+  ],
+  "answer": 0,
+  "solution": "P_t = P_c[1+(m1²+m2²)/2]. From 125 kW, P_c = 125/1.245 ≈ 100.4 kW. Then 144.5/100.4 = 1+(0.49+m2²)/2 gives m2² ≈ 0.39 ≈ 0.4, so m2 = √0.4.",
+  "question_hi": "एक AM प्रेषित्र 125 kW विकिरित करता है जब एक श्रव्य ज्या तरंग उसे 70% गहराई तक मॉडुलित करती है, तथा 144.5 kW जब दूसरी ज्या श्रव्य तरंग भी साथ-साथ मॉडुलित करती है। दूसरी श्रव्य तरंग की मॉडुलन गहराई क्या है?",
+  "options_hi": [
+   "√0.4",
+   "√0.3",
+   "√0.2",
+   "√0.1"
+  ],
+  "solution_hi": "P_t = P_c[1+(m1²+m2²)/2] से P_c ≈ 100.4 kW मिलता है और फिर m2² ≈ 0.4, अतः m2 = √0.4।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2023,
+  "source": "UPSC ESE 2023 Electronics & Telecommunication Prelims Paper-II — https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/digital-circuits/combinational-circuits/2/ ; key: independently solved; no official UPSC key found",
+  "subject": "Digital Circuits",
+  "topic": "Priority encoder",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is a four-line to two-line priority encoder with active HIGH inputs and outputs, with priority assigned to the higher-order data input line?",
+  "options": [
+   "X = D2 + D3 and Y = D1·(not D2) + D3",
+   "X = D1 + D3 and Y = D1·(not D2) + D3",
+   "X = D2 + (not D3) and Y = D1·(not D2) + (not D3)",
+   "X = (not D2) + D3 and Y = (not D1)(not D2) + D3"
+  ],
+  "answer": 0,
+  "solution": "With D3 highest priority, output XY is 11,10,01,00 for D3,D2,D1,D0 respectively. Hence X = D2+D3 and Y = D3 + D1·(not D2).",
+  "question_hi": "सक्रिय HIGH निवेशों और निर्गमों वाला, उच्च-क्रम आँकड़ा निवेश रेखा को प्राथमिकता देने वाला चार-रेखा से दो-रेखा प्राथमिकता एनकोडर क्या है?",
+  "options_hi": [
+   "X = D2 + D3 और Y = D1·(not D2) + D3",
+   "X = D1 + D3 और Y = D1·(not D2) + D3",
+   "X = D2 + (not D3) और Y = D1·(not D2) + (not D3)",
+   "X = (not D2) + D3 और Y = (not D1)(not D2) + D3"
+  ],
+  "solution_hi": "D3 को सर्वोच्च प्राथमिकता देने पर X = D2+D3 तथा Y = D3 + D1·(not D2) प्राप्त होता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2023,
+  "source": "UPSC ESE 2023 Electronics & Telecommunication Prelims Paper-II — https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/digital-circuits/combinational-circuits/2/ ; key: independently solved; no official UPSC key found",
+  "subject": "Digital Circuits",
+  "topic": "Half subtractor",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "For a binary half subtractor having two inputs A and B, the correct set of logical expressions for the outputs D (difference) and X (borrow) is",
+  "options": [
+   "D = AB + A(not B), X = A(not B)",
+   "D = A(not B) + (not A)B + A(not B), X = A(not B)",
+   "D = (not A)B + A(not B), X = (not A)B",
+   "D = AB + (not A)B, X = A(not B)"
+  ],
+  "answer": 2,
+  "solution": "Difference is A XOR B = A(not B)+(not A)B, and borrow occurs only for A=0, B=1, i.e. X = (not A)B.",
+  "question_hi": "दो निवेशों A और B वाले द्विआधारी अर्ध व्यवकलक के लिए निर्गमों D (अंतर) और X (उधार) के सही तर्क व्यंजक हैं",
+  "options_hi": [
+   "D = AB + A(not B), X = A(not B)",
+   "D = A(not B) + (not A)B + A(not B), X = A(not B)",
+   "D = (not A)B + A(not B), X = (not A)B",
+   "D = AB + (not A)B, X = A(not B)"
+  ],
+  "solution_hi": "अंतर A XOR B होता है तथा उधार केवल A=0, B=1 पर मिलता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2023,
+  "source": "UPSC ESE 2023 Electronics & Telecommunication Prelims Paper-II — https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/computer-organization-and-architecture/operating-systems-and-programming/5/ ; key: independently solved; no official UPSC key found",
+  "subject": "Computer Organization",
+  "topic": "Loader",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following is a program that takes an object file generated and generates a file in a binary code called COM file or EXE file?",
+  "options": [
+   "Editor",
+   "Assembler",
+   "Loader",
+   "Debugger"
+  ],
+  "answer": 2,
+  "solution": "Among the given choices, the loader is the system program that prepares the object/binary file (COM/EXE) for execution; an editor, assembler or debugger does not do this.",
+  "question_hi": "निम्नलिखित में से कौन-सा प्रोग्राम उत्पन्न ऑब्जेक्ट फ़ाइल लेकर COM फ़ाइल या EXE फ़ाइल नामक द्विआधारी कोड फ़ाइल बनाता है?",
+  "options_hi": [
+   "एडिटर",
+   "असेंबलर",
+   "लोडर",
+   "डीबगर"
+  ],
+  "solution_hi": "दिए गए विकल्पों में लोडर ही ऑब्जेक्ट/द्विआधारी फ़ाइल को निष्पादन हेतु तैयार करता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2023,
+  "source": "UPSC ESE 2023 Electronics & Telecommunication Prelims Paper-II — https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/computer-organization-and-architecture/computer-organization-and-architecture/4/ ; key: independently solved; no official UPSC key found",
+  "subject": "Computer Organization",
+  "topic": "Pipelining",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Statement I: Pipeline processing cycle overlaps computer instruction cycle in execution for the performance improvement. Statement II: Pipelining is a technique of decomposing a sequential process into sub-operations, with each sub-process being executed in a special dedicated segment that operates concurrently with all other segments.",
+  "options": [
+   "Both Statement I and Statement II are individually true and Statement II is the correct explanation of Statement I",
+   "Both Statement I and Statement II are individually true but Statement II is not the correct explanation of Statement I",
+   "Statement I is true but Statement II is false",
+   "Statement I is false but Statement II is true"
+  ],
+  "answer": 0,
+  "solution": "Both statements are true, and decomposition into concurrently operating segments is exactly why instruction cycles overlap, so II explains I.",
+  "question_hi": "कथन I: पाइपलाइन प्रसंस्करण चक्र कार्य-निष्पादन सुधार हेतु कंप्यूटर निर्देश चक्रों को अतिव्यापित करता है। कथन II: पाइपलाइनिंग अनुक्रमिक प्रक्रिया को उप-क्रियाओं में विभाजित करने की तकनीक है, जिसमें प्रत्येक उप-प्रक्रिया विशेष समर्पित खंड में अन्य सभी खंडों के साथ-साथ चलती है।",
+  "options_hi": [
+   "कथन I और कथन II दोनों अलग-अलग सत्य हैं और कथन II, कथन I की सही व्याख्या है",
+   "कथन I और कथन II दोनों अलग-अलग सत्य हैं परंतु कथन II, कथन I की सही व्याख्या नहीं है",
+   "कथन I सत्य है परंतु कथन II असत्य है",
+   "कथन I असत्य है परंतु कथन II सत्य है"
+  ],
+  "solution_hi": "दोनों कथन सत्य हैं और साथ-साथ चलने वाले खंडों में विभाजन ही अतिव्यापन का कारण है, अतः II, I की व्याख्या करता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2023,
+  "source": "UPSC ESE 2023 Electronics & Telecommunication Prelims Paper-II — https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/electromagnetics/electrostatics-magnetostatics-and-electromagnetics/3/ ; key: independently solved; no official UPSC key found",
+  "subject": "Electromagnetics",
+  "topic": "Displacement current",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A parallel-plate air-filled capacitor has plate area of 10^-4 m² and plate separation of 10^-3 m. It is connected to a 0.5 V, 4.5 GHz source. The magnitude of the displacement current is (take ε0 = 1/(36π × 10^9) F/m)",
+  "options": [
+   "10 mA",
+   "10 A",
+   "12.5 mA",
+   "50 A"
+  ],
+  "answer": 2,
+  "solution": "C = ε0A/d ≈ 8.85×10^-13 F. I_d = ωCV = 2π(4.5×10^9)(8.85×10^-13)(0.5) ≈ 12.5 mA.",
+  "question_hi": "वायु-भरे समांतर-प्लेट संधारित्र का प्लेट क्षेत्रफल 10^-4 m² और प्लेट पृथक्करण 10^-3 m है। यह 0.5 V, 4.5 GHz स्रोत से जुड़ा है। विस्थापन धारा का परिमाण है (ε0 = 1/(36π × 10^9) F/m लें)",
+  "options_hi": [
+   "10 mA",
+   "10 A",
+   "12.5 mA",
+   "50 A"
+  ],
+  "solution_hi": "C = ε0A/d ≈ 8.85×10^-13 F तथा I_d = ωCV ≈ 12.5 mA।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2023,
+  "source": "UPSC ESE 2023 Electronics & Telecommunication Prelims Paper-II — https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/electromagnetics/electrostatics-magnetostatics-and-electromagnetics/3/ ; key: independently solved; no official UPSC key found",
+  "subject": "Electromagnetics",
+  "topic": "Flux from vector potential",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If the magnetic vector potential A = -(ρ²/4) a_z Wb/m, what is the total magnetic flux crossing the surface φ = π/2, 1 ≤ ρ ≤ 2 m, 0 ≤ z ≤ 5 m?",
+  "options": [
+   "3.25 Wb",
+   "3.50 Wb",
+   "3.75 Wb",
+   "4.00 Wb"
+  ],
+  "answer": 2,
+  "solution": "B = ∇×A gives B_φ = -∂A_z/∂ρ = ρ/2. Flux = ∫(ρ/2)dρdz over ρ=1..2, z=0..5 = 5×(4-1)/4 = 3.75 Wb.",
+  "question_hi": "यदि चुंबकीय सदिश विभव A = -(ρ²/4) a_z Wb/m है, तो पृष्ठ φ = π/2, 1 ≤ ρ ≤ 2 m, 0 ≤ z ≤ 5 m को पार करने वाला कुल चुंबकीय फ्लक्स क्या है?",
+  "options_hi": [
+   "3.25 Wb",
+   "3.50 Wb",
+   "3.75 Wb",
+   "4.00 Wb"
+  ],
+  "solution_hi": "B = ∇×A से B_φ = ρ/2 मिलता है; समाकलन से फ्लक्स 3.75 Wb है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2023,
+  "source": "UPSC ESE 2023 Electronics & Telecommunication Prelims Paper-II — https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/electronic-devices/pn-junction-diodes-and-special-diodes/2/ ; key: independently solved; no official UPSC key found",
+  "subject": "Electronic Devices",
+  "topic": "Built-in potential",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In an open-circuited step-graded junction, the left-half of the bar is p-type with a constant concentration N_A, whereas the right-half is n-type with a uniform density N_D. In this type of doping, the density changes abruptly from p-type to n-type. What is the contact difference of potential V_0?",
+  "options": [
+   "1.6021 × 10^-19 J",
+   "V_n0 - V_i0 = V_ni",
+   "V_21 = V_0 = ln(p_p0/p_n0)",
+   "V_0 = V_T ln(N_A N_D / n_i²)"
+  ],
+  "answer": 3,
+  "solution": "The built-in (contact) potential of an abrupt p-n junction is V_0 = V_T ln(N_A N_D/n_i²).",
+  "question_hi": "खुले-परिपथ सोपान-श्रेणीबद्ध संधि में छड़ का बायाँ आधा भाग स्थिर सांद्रता N_A वाला p-प्रकार है, जबकि दायाँ आधा भाग एकसमान घनत्व N_D वाला n-प्रकार है। इस प्रकार के अपमिश्रण में घनत्व p-प्रकार से n-प्रकार में अकस्मात बदलता है। संपर्क विभवांतर V_0 क्या है?",
+  "options_hi": [
+   "1.6021 × 10^-19 J",
+   "V_n0 - V_i0 = V_ni",
+   "V_21 = V_0 = ln(p_p0/p_n0)",
+   "V_0 = V_T ln(N_A N_D / n_i²)"
+  ],
+  "solution_hi": "अकस्मात p-n संधि का अंतर्निहित विभव V_0 = V_T ln(N_A N_D/n_i²) होता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2023,
+  "source": "UPSC ESE 2023 Electronics & Telecommunication Prelims Paper-II — https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/analog-circuits/feedback-amplifiers/2/ ; key: independently solved; no official UPSC key found",
+  "subject": "Analog Circuits",
+  "topic": "Feedback noise and distortion",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In reduction in noise and nonlinear distortion, additional stages are used to bring the overall gain up to the level",
+  "options": [
+   "without feedback, and introduce as much noise back into the system as that reduced by the feedback amplifier",
+   "with feedback, and introduce as low noise back into the system as that reduced by the feedback amplifier",
+   "without feedback, and introduce as low noise back into the system as that reduced by the feedback amplifier",
+   "with feedback, and introduce as much noise back into the system as that reduced by the feedback amplifier"
+  ],
+  "answer": 2,
+  "solution": "Feedback lowers gain along with noise/distortion; extra stages restore gain to the no-feedback level and must add back as little noise as possible.",
+  "question_hi": "शोर और अरैखिक विकृति में कमी में, अतिरिक्त चरण समग्र लाभ को किस स्तर तक लाने हेतु प्रयुक्त होते हैं?",
+  "options_hi": [
+   "प्रतिपुष्टि के बिना स्तर तक, और तंत्र में उतना ही शोर वापस लाते हैं जितना प्रतिपुष्टि प्रवर्धक ने घटाया",
+   "प्रतिपुष्टि सहित स्तर तक, और तंत्र में उतना कम शोर वापस लाते हैं जितना प्रतिपुष्टि प्रवर्धक ने घटाया",
+   "प्रतिपुष्टि के बिना स्तर तक, और तंत्र में उतना कम शोर वापस लाते हैं जितना प्रतिपुष्टि प्रवर्धक ने घटाया",
+   "प्रतिपुष्टि सहित स्तर तक, और तंत्र में उतना ही शोर वापस लाते हैं जितना प्रतिपुष्टि प्रवर्धक ने घटाया"
+  ],
+  "solution_hi": "प्रतिपुष्टि लाभ घटाती है; अतिरिक्त चरण लाभ को बिना-प्रतिपुष्टि स्तर तक लाते हैं और न्यूनतम शोर जोड़ना चाहिए।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2023,
+  "source": "UPSC ESE 2023 Electronics & Telecommunication Prelims Paper-II — https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/advanced-electronics-topics/vlsi-technology-and-design/2/ ; key: independently solved; no official UPSC key found",
+  "subject": "Electronic Devices",
+  "topic": "MOS constant-field scaling",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The power dissipation under constant field after scaling on MOS device characteristics is",
+  "options": [
+   "P/S",
+   "2P/S²",
+   "P/S²",
+   "P/(2S²)"
+  ],
+  "answer": 2,
+  "solution": "Under constant-field scaling by S, voltage and current each scale as 1/S, so power VI scales as 1/S².",
+  "question_hi": "MOS युक्ति अभिलक्षणों पर नियत-क्षेत्र स्केलिंग के बाद शक्ति क्षय है",
+  "options_hi": [
+   "P/S",
+   "2P/S²",
+   "P/S²",
+   "P/(2S²)"
+  ],
+  "solution_hi": "नियत-क्षेत्र स्केलिंग में वोल्टेज और धारा प्रत्येक 1/S से घटते हैं, अतः शक्ति 1/S² से घटती है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2023,
+  "source": "UPSC ESE 2023 Electronics & Telecommunication Prelims Paper-II — https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/advanced-electronics-topics/vlsi-technology-and-design/2/ ; key: independently solved; no official UPSC key found",
+  "subject": "Electronics",
+  "topic": "Coupling capacitance load bound",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "By considering standard notations, in a worst-case scenario, the total load capacitance C_L of gate Y depends upon the data activities on the neighboring signals and varies between which one of the following bounds?",
+  "options": [
+   "C_GND ≤ C_L ≤ C_GND + 4C_C",
+   "C_GND ≤ C_L ≤ C_GND + 2C_C",
+   "C_GND ≤ C_L ≤ C_GND + C_C",
+   "C_GND ≤ C_L ≤ 2C_GND + C_C"
+  ],
+  "answer": 0,
+  "solution": "With two neighbouring coupling capacitances, opposite switching gives a Miller factor of 2 on each, so worst-case C_L = C_GND + 4C_C; quiet neighbours give C_GND.",
+  "question_hi": "मानक संकेतों पर विचार करते हुए, सबसे खराब स्थिति में गेट Y की कुल भार धारिता C_L पड़ोसी संकेतों की आँकड़ा गतिविधियों पर निर्भर करती है और निम्नलिखित में से किस सीमा के बीच बदलती है?",
+  "options_hi": [
+   "C_GND ≤ C_L ≤ C_GND + 4C_C",
+   "C_GND ≤ C_L ≤ C_GND + 2C_C",
+   "C_GND ≤ C_L ≤ C_GND + C_C",
+   "C_GND ≤ C_L ≤ 2C_GND + C_C"
+  ],
+  "solution_hi": "दो पड़ोसी युग्मन धारिताओं में विपरीत स्विचन पर प्रत्येक का मिलर गुणक 2 होता है, अतः अधिकतम C_L = C_GND + 4C_C।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2023,
+  "source": "UPSC ESE 2023 Electronics & Telecommunication Prelims Paper-II — https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/advanced-electronics-topics/vlsi-technology-and-design/ ; key: independently solved; no official UPSC key found",
+  "subject": "Electronics",
+  "topic": "Latch-up tub ties",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The switching point of the SCR is controlled by the values of the two power supply resistances R_s and R_w. Adding more tub ties",
+  "options": [
+   "equates the values of R_s and R_w",
+   "reduces the values of R_s and R_w",
+   "reduces the values of R_s and R_w/2",
+   "equates the values of R_s and R_w/4"
+  ],
+  "answer": 1,
+  "solution": "More tub/substrate ties provide lower-resistance paths to the supplies, reducing both R_s and R_w and improving latch-up immunity.",
+  "question_hi": "SCR का स्विचन बिंदु दो विद्युत आपूर्ति प्रतिरोधों R_s और R_w के मानों द्वारा नियंत्रित होता है। अधिक टब टाई जोड़ने से",
+  "options_hi": [
+   "R_s और R_w के मान बराबर हो जाते हैं",
+   "R_s और R_w के मान घट जाते हैं",
+   "R_s और R_w/2 के मान घट जाते हैं",
+   "R_s और R_w/4 के मान बराबर हो जाते हैं"
+  ],
+  "solution_hi": "अधिक टब टाई आपूर्ति तक निम्न-प्रतिरोध पथ देते हैं, जिससे R_s और R_w दोनों घटते हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2023,
+  "source": "UPSC ESE 2023 Electronics & Telecommunication Prelims Paper-II — https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/network-theory/two-port-networks/2/ ; key: independently solved; no official UPSC key found",
+  "subject": "Electric Circuits",
+  "topic": "Z to h parameters",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The Z-parameters of a two-port network are Z11 = 2 Ω, Z12 = 1 Ω, Z21 = 10 Ω and Z22 = 11 Ω. The corresponding values of hybrid parameters are",
+  "options": [
+   "[h11 h12; h21 h22] = [12/11 1/11; -10/11 1/11]",
+   "[h11 h12; h21 h22] = [1/11 1/11; -10/11 12/11]",
+   "[h11 h12; h21 h22] = [12/11 10/11; -10/11 1/11]",
+   "[h11 h12; h21 h22] = [12/11 1/11; -10/11 12/11]"
+  ],
+  "answer": 0,
+  "solution": "h11 = Δz/Z22 = (2×11-1×10)/11 = 12/11, h12 = Z12/Z22 = 1/11, h21 = -Z21/Z22 = -10/11, h22 = 1/Z22 = 1/11.",
+  "question_hi": "द्वि-पोर्ट नेटवर्क के Z-प्राचल Z11 = 2 Ω, Z12 = 1 Ω, Z21 = 10 Ω और Z22 = 11 Ω हैं। संकर प्राचलों के संगत मान हैं",
+  "options_hi": [
+   "[h11 h12; h21 h22] = [12/11 1/11; -10/11 1/11]",
+   "[h11 h12; h21 h22] = [1/11 1/11; -10/11 12/11]",
+   "[h11 h12; h21 h22] = [12/11 10/11; -10/11 1/11]",
+   "[h11 h12; h21 h22] = [12/11 1/11; -10/11 12/11]"
+  ],
+  "solution_hi": "h11 = Δz/Z22 = 12/11, h12 = 1/11, h21 = -10/11, h22 = 1/11।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2023,
+  "source": "UPSC ESE 2023 Electronics & Telecommunication Prelims Paper-II — https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/network-theory/transient-analysis/ ; key: independently solved; no official UPSC key found",
+  "subject": "Electric Circuits",
+  "topic": "Series RLC damping",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "An R-L-C series circuit has R = 4 Ω, L = 2 H and C = 2 F. What type of transient current response is offered by the circuit for step function voltage input?",
+  "options": [
+   "Underdamped",
+   "Not possible to know the response",
+   "Critically damped",
+   "Overdamped"
+  ],
+  "answer": 3,
+  "solution": "α = R/2L = 1 and ω0 = 1/√(LC) = 0.5. Since α > ω0, the response is overdamped.",
+  "question_hi": "R-L-C श्रेणी परिपथ में R = 4 Ω, L = 2 H और C = 2 F है। सोपान फलन वोल्टेज निवेश हेतु परिपथ किस प्रकार की क्षणिक धारा अनुक्रिया देता है?",
+  "options_hi": [
+   "अल्प-अवमंदित",
+   "अनुक्रिया जानना संभव नहीं",
+   "क्रांतिक रूप से अवमंदित",
+   "अति-अवमंदित"
+  ],
+  "solution_hi": "α = R/2L = 1 तथा ω0 = 0.5 है; α > ω0 होने से अनुक्रिया अति-अवमंदित है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2023,
+  "source": "UPSC ESE 2023 Electronics & Telecommunication Prelims Paper-II — https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/control-systems/frequency-response-analysis/3/ ; key: independently solved; no official UPSC key found",
+  "subject": "Control Systems",
+  "topic": "Phase margin",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The phase margin of a system with the open-loop transfer function G(s)H(s) = (1 - s)/((s + 1)(s + 2)) is",
+  "options": [
+   "0°",
+   "63.4°",
+   "90°",
+   "∞°"
+  ],
+  "answer": 3,
+  "solution": "|G(jω)H(jω)| = 1/√(4+ω²) ≤ 0.5 < 1 for all ω, so there is no gain-crossover frequency and the phase margin is infinite.",
+  "question_hi": "खुले-लूप अंतरण फलन G(s)H(s) = (1 - s)/((s + 1)(s + 2)) वाले तंत्र का कला मार्जिन है",
+  "options_hi": [
+   "0°",
+   "63.4°",
+   "90°",
+   "∞°"
+  ],
+  "solution_hi": "|G(jω)H(jω)| = 1/√(4+ω²) ≤ 0.5 < 1 है, अतः लाभ-पारगमन आवृत्ति नहीं है और कला मार्जिन अनंत है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2023,
+  "source": "UPSC ESE 2023 Electronics & Telecommunication Prelims Paper-II — https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/advanced-communication-topics/optical-fibre-communication/3/ ; key: independently solved; no official UPSC key found",
+  "subject": "Communications",
+  "topic": "Spontaneous emission linewidth",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "By considering standard notations, the line width of the spontaneous emission is approximately",
+  "options": [
+   "Δλ = 2 λ_peak^(3/2) · kT",
+   "Δλ = 1.45 λ_peak^3 · kT",
+   "Δλ = 2 λ_peak^(1/4) · kT",
+   "Δλ = 1.45 λ_peak^2 · kT"
+  ],
+  "answer": 3,
+  "solution": "For an LED, the spontaneous-emission spectral width is approximately Δλ ≈ 1.45 λ_peak² kT in standard notation.",
+  "question_hi": "मानक संकेतों पर विचार करते हुए, स्वतः उत्सर्जन की रेखा चौड़ाई लगभग है",
+  "options_hi": [
+   "Δλ = 2 λ_peak^(3/2) · kT",
+   "Δλ = 1.45 λ_peak^3 · kT",
+   "Δλ = 2 λ_peak^(1/4) · kT",
+   "Δλ = 1.45 λ_peak^2 · kT"
+  ],
+  "solution_hi": "LED हेतु स्वतः उत्सर्जन वर्णक्रमीय चौड़ाई लगभग Δλ ≈ 1.45 λ_peak² kT होती है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2023,
+  "source": "UPSC ESE 2023 Electronics & Telecommunication Prelims Paper-II — https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/electronic-measurements-and-instrumentation/electronic-instruments/ ; key: independently solved; no official UPSC key found",
+  "subject": "Measurements",
+  "topic": "Spectrum analyser MDS",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The relation among minimum detectable signal (MDS), IF bandwidth (BW) and noise figure (NF) of a spectrum analyzer is",
+  "options": [
+   "MDS = -125 dBm + 10 log (BW/4 MHz) + NF",
+   "MDS = -100 dBm + 10 log (BW/2 MHz) + NF",
+   "MDS = -114 dBm + 10 log (BW/1 MHz) + NF",
+   "MDS = -110 dBm + 10 log (BW/3 MHz) + NF"
+  ],
+  "answer": 2,
+  "solution": "Thermal noise floor is -174 dBm/Hz; for 1 MHz bandwidth this is -174+60 = -114 dBm, plus NF, scaled by 10log(BW/1MHz).",
+  "question_hi": "स्पेक्ट्रम विश्लेषक के न्यूनतम संसूचनीय संकेत (MDS), IF बैंडचौड़ाई (BW) और शोर गुणांक (NF) के बीच संबंध है",
+  "options_hi": [
+   "MDS = -125 dBm + 10 log (BW/4 MHz) + NF",
+   "MDS = -100 dBm + 10 log (BW/2 MHz) + NF",
+   "MDS = -114 dBm + 10 log (BW/1 MHz) + NF",
+   "MDS = -110 dBm + 10 log (BW/3 MHz) + NF"
+  ],
+  "solution_hi": "तापीय शोर तल -174 dBm/Hz है; 1 MHz हेतु यह -114 dBm होता है, जिसमें NF जुड़ता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2023,
+  "source": "UPSC ESE 2023 Electronics & Telecommunication Prelims Paper-II — https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/advanced-communication-topics/satellite-communication/2/ ; key: Testbook/Skill-Lync solved key, independently verified; no official UPSC key found",
+  "subject": "Communications",
+  "topic": "Broadcast satellite service band",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The frequency range for the broadcast satellite service is",
+  "options": [
+   "2 GHz to 4 GHz",
+   "4 GHz to 8 GHz",
+   "8 GHz to 12.5 GHz",
+   "12.5 GHz to 26.5 GHz"
+  ],
+  "answer": 3,
+  "solution": "Broadcast satellite service operates in the Ku/K range; among the given ranges it is 12.5 GHz to 26.5 GHz.",
+  "question_hi": "प्रसारण उपग्रह सेवा हेतु आवृत्ति परास है",
+  "options_hi": [
+   "2 GHz से 4 GHz",
+   "4 GHz से 8 GHz",
+   "8 GHz से 12.5 GHz",
+   "12.5 GHz से 26.5 GHz"
+  ],
+  "solution_hi": "प्रसारण उपग्रह सेवा Ku/K परास में चलती है; दिए गए परासों में यह 12.5 GHz से 26.5 GHz है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2023,
+  "source": "UPSC ESE 2023 Electronics & Telecommunication Prelims Paper-II — https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/electromagnetics/uniform-plane-waves/2/ ; key: independently solved; no official UPSC key found",
+  "subject": "Electromagnetics",
+  "topic": "Skin depth",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following can wave propagate in a conducting medium before its amplitude becomes insignificant?",
+  "options": [
+   "Characteristic impedance",
+   "Skip distance",
+   "Line of sight",
+   "Skin depth"
+  ],
+  "answer": 3,
+  "solution": "Skin depth is the distance over which a wave in a conducting medium attenuates to 1/e of its surface amplitude.",
+  "question_hi": "निम्नलिखित में से किसमें तरंग चालक माध्यम में आयाम नगण्य होने से पहले संचरित हो सकती है?",
+  "options_hi": [
+   "अभिलाक्षणिक प्रतिबाधा",
+   "स्किप दूरी",
+   "दृष्टि रेखा",
+   "त्वचा गहराई"
+  ],
+  "solution_hi": "त्वचा गहराई वह दूरी है जिस पर चालक माध्यम में तरंग का आयाम 1/e रह जाता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2023,
+  "source": "UPSC ESE 2023 Electronics & Telecommunication Prelims Paper-II — https://www.qualifygate.com/ese-ies-question-paper-solution-answer-key/ec/electromagnetics/antenna-and-wave-propagation/3/ ; key: independently solved; no official UPSC key found",
+  "subject": "Electromagnetics",
+  "topic": "Directive gain",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The directive gain Gd(θ, φ) depends on antenna pattern. For the Hertzian dipole, P_avg is maximum at θ = π/2 and minimum at θ = 0 or π. For an isotropic antenna, Gd(θ, φ) = 1. The directive gain Gd(θ, φ) can be defined as",
+  "options": [
+   "the measure of the concentration of the radiated power in a particular direction",
+   "the total radiated power divided by 4π",
+   "the ratio of the maximum radiation intensity to the average radiation intensity",
+   "the ratio of total power divided by array factor"
+  ],
+  "answer": 0,
+  "solution": "Directive gain in a direction measures how concentrated the radiated power is in that direction relative to an isotropic radiator (Gd = 1).",
+  "question_hi": "निर्देशात्मक लाभ Gd(θ, φ) एंटीना पैटर्न पर निर्भर करता है। हर्ट्ज़ियन द्विध्रुव हेतु P_avg, θ = π/2 पर अधिकतम और θ = 0 या π पर न्यूनतम है। समदैशिक एंटीना हेतु Gd(θ, φ) = 1 है। निर्देशात्मक लाभ Gd(θ, φ) को परिभाषित किया जा सकता है",
+  "options_hi": [
+   "किसी विशेष दिशा में विकिरित शक्ति की सांद्रता का माप",
+   "कुल विकिरित शक्ति भाग 4π",
+   "अधिकतम विकिरण तीव्रता और औसत विकिरण तीव्रता का अनुपात",
+   "कुल शक्ति भाग ऐरे गुणक का अनुपात"
+  ],
+  "solution_hi": "किसी दिशा में निर्देशात्मक लाभ उस दिशा में विकिरित शक्ति की सांद्रता का माप है।"
+ }
+]

@@ -1,0 +1,262 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2016,
+  "source": "GATE CS 2016 Set 2, Q8 — https://www.iaeacademy.in/study/papers/cs-2016-2",
+  "subject": "Digital Circuits",
+  "topic": "Boolean algebra",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let x1 XOR x2 XOR x3 XOR x4 = 0 where x1, x2, x3, x4 are Boolean variables, and XOR is the XOR operator. Which one of the following must always be TRUE?",
+  "options": [
+   "x1x2x3x4 = 0",
+   "x1x3 + x2 = 0",
+   "(not x1) XOR (not x3) = (not x2) XOR (not x4)",
+   "x1 + x2 + x3 + x4 = 0"
+  ],
+  "answer": 2,
+  "solution": "x1 XOR x3 = x2 XOR x4 follows from the given equation, and complementing both sides of each pair preserves it.",
+  "question_hi": "x1 XOR x2 XOR x3 XOR x4 = 0 है, जहाँ सभी Boolean variables हैं। कौन-सा कथन हमेशा सत्य होगा?",
+  "options_hi": [
+   "x1x2x3x4 = 0",
+   "x1x3 + x2 = 0",
+   "(not x1) XOR (not x3) = (not x2) XOR (not x4)",
+   "x1 + x2 + x3 + x4 = 0"
+  ],
+  "solution_hi": "दिए समीकरण से x1 XOR x3 = x2 XOR x4 मिलता है और complements लेने पर भी यह बना रहता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2016,
+  "source": "GATE CS 2016 Set 2, Q13 — https://www.iaeacademy.in/study/papers/cs-2016-2",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Sorting complexity",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Assume that the algorithms considered here sort the input sequences in ascending order. If the input is already in ascending order, which of the following are TRUE? I. Quicksort runs in Theta(n^2) time II. Bubblesort runs in Theta(n^2) time III. Mergesort runs in Theta(n) time IV. Insertion sort runs in Theta(n) time",
+  "options": [
+   "I and II only",
+   "I and III only",
+   "II and IV only",
+   "I and IV only"
+  ],
+  "answer": 3,
+  "solution": "Quicksort degrades to Theta(n^2) and insertion sort is Theta(n) on sorted input; bubblesort stops in Theta(n) and mergesort is Theta(n log n).",
+  "question_hi": "Sorting algorithms ascending order में sort करते हैं और input पहले से ascending है। I. Quicksort Theta(n^2) II. Bubblesort Theta(n^2) III. Mergesort Theta(n) IV. Insertion sort Theta(n)। सही कौन-से हैं?",
+  "options_hi": [
+   "I and II only",
+   "I and III only",
+   "II and IV only",
+   "I and IV only"
+  ],
+  "solution_hi": "Quicksort Theta(n^2) और insertion sort Theta(n) है; bubblesort Theta(n) में रुकता है और mergesort Theta(n log n) है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2016,
+  "source": "GATE CS 2016 Set 2, Q18 — https://www.iaeacademy.in/study/papers/cs-2016-2",
+  "subject": "Theory of Computation",
+  "topic": "Language classes",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following types of languages: L1: Regular, L2: Context-free, L3: Recursive, L4: Recursively enumerable. Which of the following is/are TRUE? I. (complement of L3) union L4 is recursively enumerable II. (complement of L2) union L3 is recursive III. L1* intersect L2 is context-free IV. L1 union (complement of L2) is context-free",
+  "options": [
+   "I only",
+   "I and III only",
+   "I and IV only",
+   "I, II and III only"
+  ],
+  "answer": 3,
+  "solution": "Complement of a recursive language is recursive; CFLs are recursive and closed under intersection with regular languages, but not under complement.",
+  "question_hi": "L1: Regular, L2: Context-free, L3: Recursive, L4: Recursively enumerable है। I. (L3 का complement) union L4 RE है II. (L2 का complement) union L3 recursive है III. L1* intersect L2 context-free है IV. L1 union (L2 का complement) context-free है। सही कौन-से हैं?",
+  "options_hi": [
+   "I only",
+   "I and III only",
+   "I and IV only",
+   "I, II and III only"
+  ],
+  "solution_hi": "Recursive का complement recursive होता है; CFL recursive होते हैं और regular से intersection में बंद हैं, पर complement में नहीं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2016,
+  "source": "GATE CS 2016 Set 2, Q28 — https://www.iaeacademy.in/study/papers/cs-2016-2",
+  "subject": "Discrete Mathematics",
+  "topic": "Graph theory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider a set U of 23 different compounds in a Chemistry lab. There is a subset S of U of 9 compounds, each of which reacts with exactly 3 compounds of U. Consider the following statements: I. Each compound in U\\S reacts with an odd number of compounds. II. At least one compound in U\\S reacts with an odd number of compounds. III. Each compound in U\\S reacts with an even number of compounds. Which one of the above statements is ALWAYS TRUE?",
+  "options": [
+   "Only I",
+   "Only II",
+   "Only III",
+   "None"
+  ],
+  "answer": 1,
+  "solution": "By the handshaking lemma the degree sum is even; S contributes 27 (odd), so U\\S must contain an odd-degree compound, but not necessarily all odd or all even.",
+  "question_hi": "U में 23 compounds हैं, subset S के 9 compounds में से प्रत्येक ठीक 3 compounds से react करता है। I. U\\S का प्रत्येक compound विषम संख्या से react करता है। II. U\\S का कम से कम एक compound विषम संख्या से react करता है। III. U\\S का प्रत्येक compound सम संख्या से react करता है। हमेशा सत्य कौन-सा है?",
+  "options_hi": [
+   "Only I",
+   "Only II",
+   "Only III",
+   "None"
+  ],
+  "solution_hi": "Handshaking lemma से degree योग सम होता है; S का योग 27 विषम है, इसलिए U\\S में कम से कम एक विषम-degree compound होगा।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2016,
+  "source": "GATE CS 2016 Set 2, Q35 — https://www.iaeacademy.in/study/papers/cs-2016-2",
+  "subject": "Programming",
+  "topic": "Loop invariant",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The following function computes X^Y for positive integers X and Y. int exp(int X, int Y) { int res = 1, a = X, b = Y; while (b != 0) { if (b%2 == 0) { a = a*a; b = b/2; } else { res = res*a; b = b-1; } } return res; } Which one of the following conditions is TRUE before every iteration of the loop?",
+  "options": [
+   "X^Y = a^b",
+   "(res * a)^Y = (res * X)^b",
+   "X^Y = res * a^b",
+   "X^Y = (res * a)^b"
+  ],
+  "answer": 2,
+  "solution": "Both branches preserve res * a^b: squaring a while halving b, or moving one factor a into res.",
+  "question_hi": "Function X^Y निकालता है: res=1, a=X, b=Y; while(b!=0){ if(b%2==0){a=a*a;b=b/2;} else {res=res*a;b=b-1;} } Loop की हर iteration से पहले कौन-सी शर्त सत्य है?",
+  "options_hi": [
+   "X^Y = a^b",
+   "(res * a)^Y = (res * X)^b",
+   "X^Y = res * a^b",
+   "X^Y = (res * a)^b"
+  ],
+  "solution_hi": "दोनों branches res * a^b को बनाए रखती हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2016,
+  "source": "GATE CS 2016 Set 2, Q36 — https://www.iaeacademy.in/study/papers/cs-2016-2",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Tree traversal",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following New-order strategy for traversing a binary tree: Visit the root; Visit the right subtree using New-order; Visit the left subtree using New-order. The New-order traversal of the expression tree corresponding to the reverse polish expression 3 4 * 5 - 2 ^ 6 7 * 1 + - is given by:",
+  "options": [
+   "+ - 1 6 7 * 2 ^ 5 - 3 4 *",
+   "- + 1 * 6 7 ^ 2 - 5 * 3 4",
+   "- + 1 * 7 6 ^ 2 - 5 * 4 3",
+   "1 7 6 * + 2 5 4 3 * - ^ -"
+  ],
+  "answer": 2,
+  "solution": "Building the expression tree and visiting root, then right, then left subtree recursively gives - + 1 * 7 6 ^ 2 - 5 * 4 3.",
+  "question_hi": "New-order traversal: root, फिर right subtree, फिर left subtree। Reverse polish expression 3 4 * 5 - 2 ^ 6 7 * 1 + - के expression tree का New-order traversal क्या है?",
+  "options_hi": [
+   "+ - 1 6 7 * 2 ^ 5 - 3 4 *",
+   "- + 1 * 6 7 ^ 2 - 5 * 3 4",
+   "- + 1 * 7 6 ^ 2 - 5 * 4 3",
+   "1 7 6 * + 2 5 4 3 * - ^ -"
+  ],
+  "solution_hi": "Expression tree बनाकर root-right-left क्रम से - + 1 * 7 6 ^ 2 - 5 * 4 3 मिलता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2016,
+  "source": "GATE CS 2016 Set 2, Q42 — https://www.iaeacademy.in/study/papers/cs-2016-2",
+  "subject": "Theory of Computation",
+  "topic": "NFA and regular languages",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following two statements: I. If all states of an NFA are accepting states then the language accepted by the NFA is Sigma*. II. There exists a regular language A such that for all languages B, A intersect B is regular. Which one of the following is CORRECT?",
+  "options": [
+   "Only I is true",
+   "Only II is true",
+   "Both I and II are true",
+   "Both I and II are false"
+  ],
+  "answer": 1,
+  "solution": "I is false because missing transitions can reject strings; II is true with A = empty language.",
+  "question_hi": "कथन I: NFA के सभी states accepting हों तो उसकी language Sigma* है। II: कोई regular language A है जिससे हर B के लिए A intersect B regular है। सही कौन-सा है?",
+  "options_hi": [
+   "Only I is true",
+   "Only II is true",
+   "Both I and II are true",
+   "Both I and II are false"
+  ],
+  "solution_hi": "I असत्य है क्योंकि missing transitions string को reject कर सकते हैं; II, A = empty language लेने से सत्य है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2016,
+  "source": "GATE CS 2016 Set 2, Q15 — https://www.iaeacademy.in/study/papers/cs-2016-2",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Linked list complexity",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "N items are stored in a sorted doubly linked list. For a delete operation, a pointer is provided to the record to be deleted. For a decrease-key operation, a pointer is provided to the record on which the operation is to be performed. An algorithm performs the following operations on the list in this order: Theta(N) delete, O(log N) insert, O(log N) find, and Theta(N) decrease-key. What is the time complexity of all these operations put together?",
+  "options": [
+   "O(log^2 N)",
+   "O(N)",
+   "O(N^2)",
+   "Theta(N^2 log N)"
+  ],
+  "answer": 2,
+  "solution": "Delete with pointer is O(1), insert and find need O(N) scan, and decrease-key may move a node O(N) places; Theta(N) decrease-keys dominate at O(N^2).",
+  "question_hi": "Sorted doubly linked list में N items हैं। Delete और decrease-key के लिए pointer दिया है। क्रम से Theta(N) delete, O(log N) insert, O(log N) find और Theta(N) decrease-key किए जाते हैं। कुल time complexity क्या है?",
+  "options_hi": [
+   "O(log^2 N)",
+   "O(N)",
+   "O(N^2)",
+   "Theta(N^2 log N)"
+  ],
+  "solution_hi": "Delete O(1), insert/find O(N) scan और decrease-key O(N) स्थानांतरण है; Theta(N) decrease-key से O(N^2) प्रमुख है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2016,
+  "source": "GATE CS 2016 Set 2, Q43 — https://www.iaeacademy.in/study/papers/cs-2016-2",
+  "subject": "Theory of Computation",
+  "topic": "Context-free languages",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following languages: L1 = {a^n b^m c^(n+m) : m, n >= 1}, L2 = {a^n b^n c^(2n) : n >= 1}. Which one of the following is TRUE?",
+  "options": [
+   "Both L1 and L2 are context-free.",
+   "L1 is context-free while L2 is not context-free.",
+   "L2 is context-free while L1 is not context-free.",
+   "Neither L1 nor L2 is context-free."
+  ],
+  "answer": 1,
+  "solution": "A PDA can push for a's and b's and pop for c's for L1; L2 needs two independent comparisons, so it is not context-free.",
+  "question_hi": "L1 = {a^n b^m c^(n+m) : m, n >= 1}, L2 = {a^n b^n c^(2n) : n >= 1} है। सही कथन कौन-सा है?",
+  "options_hi": [
+   "Both L1 and L2 are context-free.",
+   "L1 is context-free while L2 is not context-free.",
+   "L2 is context-free while L1 is not context-free.",
+   "Neither L1 nor L2 is context-free."
+  ],
+  "solution_hi": "L1 के लिए PDA a और b पर push तथा c पर pop कर सकता है; L2 में दो स्वतंत्र तुलनाएँ चाहिए, इसलिए वह context-free नहीं है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2016,
+  "source": "GATE CS 2016 Set 2, Q45 — https://www.iaeacademy.in/study/papers/cs-2016-2",
+  "subject": "Compiler Design",
+  "topic": "Left recursion",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following grammars is free from left recursion?",
+  "options": [
+   "S -> AB; A -> Aa | b; B -> c",
+   "S -> Ab | Bb | c; A -> Bd | epsilon; B -> e",
+   "S -> Aa | B; A -> Bb | Sc | epsilon; B -> d",
+   "S -> Aa | Bb | c; A -> Bd | epsilon; B -> Ae | epsilon"
+  ],
+  "answer": 1,
+  "solution": "Only the second grammar has no direct or indirect derivation of a non-terminal starting with itself.",
+  "question_hi": "कौन-सी grammar left recursion से मुक्त है?",
+  "options_hi": [
+   "S -> AB; A -> Aa | b; B -> c",
+   "S -> Ab | Bb | c; A -> Bd | epsilon; B -> e",
+   "S -> Aa | B; A -> Bb | Sc | epsilon; B -> d",
+   "S -> Aa | Bb | c; A -> Bd | epsilon; B -> Ae | epsilon"
+  ],
+  "solution_hi": "केवल दूसरी grammar में कोई non-terminal स्वयं से शुरू होने वाला रूप नहीं बना सकता।"
+ }
+]

@@ -1,0 +1,262 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2017,
+  "source": "GATE CS 2017 Set 2, Q4 — https://www.iaeacademy.in/study/papers/cs-2017-2",
+  "subject": "Theory of Computation",
+  "topic": "Context-free languages",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let L1, L2 be any two context-free languages and R be any regular language. Then which of the following is/are CORRECT? I. L1 union L2 is context-free. II. Complement of L1 is context-free. III. L1 - R is context-free. IV. L1 intersect L2 is context-free.",
+  "options": [
+   "I, II and IV only",
+   "I and III only",
+   "II and IV only",
+   "I only"
+  ],
+  "answer": 1,
+  "solution": "CFLs are closed under union and under difference with a regular language, but not under complement or intersection.",
+  "question_hi": "L1, L2 context-free और R regular है। I. L1 union L2 context-free है। II. L1 का complement context-free है। III. L1 - R context-free है। IV. L1 intersect L2 context-free है। सही कौन-से हैं?",
+  "options_hi": [
+   "I, II and IV only",
+   "I and III only",
+   "II and IV only",
+   "I only"
+  ],
+  "solution_hi": "CFL union और regular से difference में बंद हैं, पर complement और intersection में नहीं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2017,
+  "source": "GATE CS 2017 Set 2, Q9 — https://www.iaeacademy.in/study/papers/cs-2017-2",
+  "subject": "Computer Networks",
+  "topic": "Routing protocols",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider the following statements about the routing protocols, Routing Information Protocol (RIP) and Open Shortest Path First (OSPF) in an IPv4 network. I: RIP uses distance vector routing II: RIP packets are sent using UDP III: OSPF packets are sent using TCP IV: OSPF operation is based on link-state routing. Which of the statements above are CORRECT?",
+  "options": [
+   "I and IV only",
+   "I, II and III only",
+   "I, II and IV only",
+   "II, III and IV only"
+  ],
+  "answer": 2,
+  "solution": "RIP is distance-vector over UDP; OSPF is link-state but runs directly over IP, not TCP.",
+  "question_hi": "RIP और OSPF पर कथन: I: RIP distance vector है II: RIP packets UDP से जाते हैं III: OSPF packets TCP से जाते हैं IV: OSPF link-state है। सही कौन-से हैं?",
+  "options_hi": [
+   "I and IV only",
+   "I, II and III only",
+   "I, II and IV only",
+   "II, III and IV only"
+  ],
+  "solution_hi": "RIP UDP पर distance-vector है; OSPF link-state है पर TCP पर नहीं, सीधे IP पर चलता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2017,
+  "source": "GATE CS 2017 Set 2, Q30 — https://www.iaeacademy.in/study/papers/cs-2017-2",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Recurrence relations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the recurrence function T(n) = 2T(sqrt(n)) + 1 for n > 2, and T(n) = 2 for 0 < n <= 2. Then T(n) in terms of Theta notation is",
+  "options": [
+   "Theta(log log n)",
+   "Theta(log n)",
+   "Theta(sqrt(n))",
+   "Theta(n)"
+  ],
+  "answer": 1,
+  "solution": "With m = log2 n, the recurrence becomes S(m) = 2S(m/2) + 1, whose solution is Theta(m) = Theta(log n).",
+  "question_hi": "Recurrence T(n) = 2T(sqrt(n)) + 1 (n > 2), T(n) = 2 (0 < n <= 2) है। Theta notation में T(n) क्या है?",
+  "options_hi": [
+   "Theta(log log n)",
+   "Theta(log n)",
+   "Theta(sqrt(n))",
+   "Theta(n)"
+  ],
+  "solution_hi": "m = log2 n रखने पर S(m) = 2S(m/2) + 1 मिलता है, जिसका हल Theta(log n) है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2017,
+  "source": "GATE CS 2017 Set 2, Q32 — https://www.iaeacademy.in/study/papers/cs-2017-2",
+  "subject": "Compiler Design",
+  "topic": "Left recursion",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following expression grammar G: E -> E - T | T; T -> T + F | F; F -> (E) | id. Which of the following grammars is not left recursive, but is equivalent to G?",
+  "options": [
+   "E -> E - T | T; T -> T + F | F; F -> (E) | id",
+   "E -> T E'; E' -> -T E' | epsilon; T -> T + F | F; F -> (E) | id",
+   "E -> T X; X -> -T X | epsilon; T -> F Y; Y -> +F Y | epsilon; F -> (E) | id",
+   "E -> T X | (T X); X -> -T X | +T X | epsilon; T -> id"
+  ],
+  "answer": 2,
+  "solution": "Eliminating left recursion from both E and T gives the third grammar, which generates the same language.",
+  "question_hi": "Grammar G: E -> E - T | T; T -> T + F | F; F -> (E) | id है। कौन-सी grammar left recursive नहीं है पर G के समतुल्य है?",
+  "options_hi": [
+   "E -> E - T | T; T -> T + F | F; F -> (E) | id",
+   "E -> T E'; E' -> -T E' | epsilon; T -> T + F | F; F -> (E) | id",
+   "E -> T X; X -> -T X | epsilon; T -> F Y; Y -> +F Y | epsilon; F -> (E) | id",
+   "E -> T X | (T X); X -> -T X | +T X | epsilon; T -> id"
+  ],
+  "solution_hi": "E और T दोनों से left recursion हटाने पर तीसरी grammar मिलती है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2017,
+  "source": "GATE CS 2017 Set 2, Q33 — https://www.iaeacademy.in/study/papers/cs-2017-2",
+  "subject": "Operating Systems",
+  "topic": "Deadlock and safe state",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A system shares 9 tape drives. The current allocation and maximum requirement are: P1 allocated 3, maximum 7; P2 allocated 1, maximum 6; P3 allocated 3, maximum 5. Which of the following best describes current state of the system?",
+  "options": [
+   "Safe, Deadlocked",
+   "Safe, Not Deadlocked",
+   "Not Safe, Deadlocked",
+   "Not Safe, Not Deadlocked"
+  ],
+  "answer": 1,
+  "solution": "Free drives = 2. P3 needs 2 more and can finish, freeing drives for P1 and P2, so the state is safe and not deadlocked.",
+  "question_hi": "9 tape drives हैं: P1 allocation 3, maximum 7; P2 allocation 1, maximum 6; P3 allocation 3, maximum 5। System की वर्तमान स्थिति क्या है?",
+  "options_hi": [
+   "Safe, Deadlocked",
+   "Safe, Not Deadlocked",
+   "Not Safe, Deadlocked",
+   "Not Safe, Not Deadlocked"
+  ],
+  "solution_hi": "2 drives खाली हैं; P3 को 2 और चाहिए, वह समाप्त होकर drives छोड़ेगा, इसलिए state safe है और deadlock नहीं है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2017,
+  "source": "GATE CS 2017 Set 2, Q34 — https://www.iaeacademy.in/study/papers/cs-2017-2",
+  "subject": "Computer Networks",
+  "topic": "Hamming distance",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider a binary code that consists of only four valid codewords as given below: 00000, 01011, 10101, 11110. Let the minimum Hamming distance of the code be p and the maximum number of erroneous bits that can be corrected by the code be q. Then the values of p and q are",
+  "options": [
+   "p = 3 and q = 1",
+   "p = 3 and q = 2",
+   "p = 4 and q = 1",
+   "p = 4 and q = 2"
+  ],
+  "answer": 0,
+  "solution": "The smallest distance between any two codewords is 3, so q = floor((3-1)/2) = 1 bit can be corrected.",
+  "question_hi": "Binary code के codewords 00000, 01011, 10101, 11110 हैं। Minimum Hamming distance p और correct किए जा सकने वाले erroneous bits q के मान क्या हैं?",
+  "options_hi": [
+   "p = 3 and q = 1",
+   "p = 3 and q = 2",
+   "p = 4 and q = 1",
+   "p = 4 and q = 2"
+  ],
+  "solution_hi": "न्यूनतम दूरी 3 है, इसलिए q = 1 bit correct किया जा सकता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2017,
+  "source": "GATE CS 2017 Set 2, Q38 — https://www.iaeacademy.in/study/papers/cs-2017-2",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Time complexity",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following C function. int fun(int n) { int i, j; for(i = 1; i <= n; i++) { for(j = 1; j < n; j += i) { printf(\" %d %d\", i, j); } } } Time complexity of fun in terms of Theta notation is",
+  "options": [
+   "Theta(n sqrt(n))",
+   "Theta(n^2)",
+   "Theta(n log n)",
+   "Theta(n^2 log n)"
+  ],
+  "answer": 2,
+  "solution": "For each i the inner loop runs about n/i times; summing gives n times the harmonic series, Theta(n log n).",
+  "question_hi": "C function int fun(int n) { int i, j; for(i = 1; i <= n; i++) for(j = 1; j < n; j += i) printf(\" %d %d\", i, j); } की Theta time complexity क्या है?",
+  "options_hi": [
+   "Theta(n sqrt(n))",
+   "Theta(n^2)",
+   "Theta(n log n)",
+   "Theta(n^2 log n)"
+  ],
+  "solution_hi": "हर i के लिए inner loop लगभग n/i बार चलता है; योग n गुणा harmonic series, अर्थात Theta(n log n) है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2017,
+  "source": "GATE CS 2017 Set 2, Q40 — https://www.iaeacademy.in/study/papers/cs-2017-2",
+  "subject": "Theory of Computation",
+  "topic": "Language classes",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the following languages: L1 = {a^p | p is a prime number}, L2 = {a^n b^m c^(2m) | n >= 0, m >= 0}, L3 = {a^n b^n c^(2n) | n >= 0}, L4 = {a^n b^n | n >= 1}. Which of the following are CORRECT? I. L1 is context-free but not regular. II. L2 is not context-free. III. L3 is not context-free but recursive. IV. L4 is deterministic context-free.",
+  "options": [
+   "I, II and IV only",
+   "II and III only",
+   "I and IV only",
+   "III and IV only"
+  ],
+  "answer": 3,
+  "solution": "L1 is not context-free, L2 is context-free, L3 needs two comparisons so is not context-free but is recursive, and L4 is deterministic context-free.",
+  "question_hi": "L1 = {a^p | p prime}, L2 = {a^n b^m c^(2m)}, L3 = {a^n b^n c^(2n)}, L4 = {a^n b^n | n >= 1} है। I. L1 context-free पर regular नहीं II. L2 context-free नहीं III. L3 context-free नहीं पर recursive IV. L4 deterministic context-free। सही कौन-से हैं?",
+  "options_hi": [
+   "I, II and IV only",
+   "II and III only",
+   "I and IV only",
+   "III and IV only"
+  ],
+  "solution_hi": "L1 context-free नहीं, L2 context-free है, L3 context-free नहीं पर recursive है और L4 deterministic context-free है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2017,
+  "source": "GATE CS 2017 Set 2, Q28 — https://www.iaeacademy.in/study/papers/cs-2017-2",
+  "subject": "Digital Circuits",
+  "topic": "Karnaugh map",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Given f(w, x, y, z) = sum m(0,1,2,3,7,8,10) + sum d(5,6,11,15), where d represents the don't-care condition in Karnaugh maps. Which of the following is a minimum product-of-sums (POS) form of f(w,x,y,z)?",
+  "options": [
+   "f = (w' + z')(x' + z)",
+   "f = (w' + z)(x + z)",
+   "f = (w + z)(x' + z)",
+   "f = (w + z')(x' + z)"
+  ],
+  "answer": 0,
+  "solution": "Grouping the zeros with don't-cares in the K-map gives the minimum POS (w' + z')(x' + z).",
+  "question_hi": "f(w, x, y, z) = sum m(0,1,2,3,7,8,10) + sum d(5,6,11,15) है, जहाँ d don't-care है। Minimum product-of-sums (POS) रूप कौन-सा है?",
+  "options_hi": [
+   "f = (w' + z')(x' + z)",
+   "f = (w' + z)(x + z)",
+   "f = (w + z)(x' + z)",
+   "f = (w + z')(x' + z)"
+  ],
+  "solution_hi": "K-map में zeros को don't-cares के साथ group करने पर (w' + z')(x' + z) मिलता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2017,
+  "source": "GATE CS 2017 Set 2, Q41 — https://www.iaeacademy.in/study/papers/cs-2017-2",
+  "subject": "Theory of Computation",
+  "topic": "Decidability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let L(R) be the language represented by regular expression R. Let L(G) be the language generated by a context free grammar G. Let L(M) be the language accepted by a Turing machine M. Which of the following decision problems are undecidable? I. Given a regular expression R and a string w, is w in L(R)? II. Given a context-free grammar G, is L(G) = empty set? III. Given a context-free grammar G, is L(G) = Sigma* for some alphabet Sigma? IV. Given a Turing machine M and a string w, is w in L(M)?",
+  "options": [
+   "I and IV only",
+   "II and III only",
+   "II, III and IV only",
+   "III and IV only"
+  ],
+  "answer": 3,
+  "solution": "Regular membership and CFG emptiness are decidable; CFG universality and Turing machine acceptance are undecidable.",
+  "question_hi": "L(R) regular expression R की, L(G) context free grammar G की और L(M) Turing machine M की language है। I. w in L(R)? II. L(G) = empty set? III. L(G) = Sigma*? IV. w in L(M)? कौन-सी decision problems undecidable हैं?",
+  "options_hi": [
+   "I and IV only",
+   "II and III only",
+   "II, III and IV only",
+   "III and IV only"
+  ],
+  "solution_hi": "Regular membership और CFG emptiness decidable हैं; CFG universality और Turing machine acceptance undecidable हैं।"
+ }
+]

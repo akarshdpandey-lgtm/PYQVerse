@@ -1,0 +1,236 @@
+[
+  {
+    "exam": "CSIR-NET",
+    "year": 2020,
+    "source": "CSIR-UGC NET Mathematical Sciences, 30 Nov 2020 Part B | https://cdn-images.prepp.in/public/image/CSIR_UGC_NET_Mathematical_Sci_Question_Paper_November_30_2020__102056f234e048efa3c03b8c7b64bc90.pdf",
+    "subject": "Mathematics",
+    "topic": "Topology",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "question": "Let A and B be non-empty subsets of R and C=A∩B. Which condition implies that C is empty?",
+    "options": [
+      "A and B are open and C is compact",
+      "A and B are open and C is closed",
+      "A and B are both dense in R",
+      "A is open and B is compact"
+    ],
+    "answer": 0,
+    "solution": "C is open as an intersection of open sets. A compact open subset of R must be empty, since a non-empty open set contains an interval and cannot be compact.",
+    "question_hi": "मान लें A और B, R के अरिक्त उपसमुच्चय हैं और C=A∩B है। कौन-सी शर्त C के रिक्त होने का निष्कर्ष देती है?",
+    "options_hi": [
+      "A और B खुले हैं और C संहत है",
+      "A और B खुले हैं और C बंद है",
+      "A और B दोनों R में सघन हैं",
+      "A खुला है और B संहत है"
+    ],
+    "solution_hi": "C खुले समुच्चयों का प्रतिच्छेदन होने से खुला है। R का संहत खुला उपसमुच्चय रिक्त ही हो सकता है, क्योंकि अरिक्त खुला समुच्चय अंतराल रखता है और संहत नहीं हो सकता।"
+  },
+  {
+    "exam": "CSIR-NET",
+    "year": 2020,
+    "source": "CSIR-UGC NET Mathematical Sciences, 30 Nov 2020 Part B | https://cdn-images.prepp.in/public/image/CSIR_UGC_NET_Mathematical_Sci_Question_Paper_November_30_2020__102056f234e048efa3c03b8c7b64bc90.pdf",
+    "subject": "Mathematics",
+    "topic": "Complex Analysis",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "question": "A function f:C→C is said to be analytic at ∞ if g(w)=f(1/w) is analytic at 0 with an appropriate value given for g(0). Which statement is true?",
+    "options": [
+      "Any non-constant polynomial is analytic at ∞",
+      "If f is analytic at ∞ then f is bounded",
+      "For any z0 in C, f(z)=e^{1/(z-z0)} is analytic at ∞",
+      "Any entire function can be extended to an analytic function at ∞"
+    ],
+    "answer": 2,
+    "solution": "For f(z)=e^{1/(z-z0)}, g(w)=e^{w/(1-z0 w)}, which is analytic at w=0. The other statements fail, for example with f(z)=z or f(z)=1/z.",
+    "question_hi": "फलन f:C→C को ∞ पर विश्लेषिक कहा जाता है यदि g(w)=f(1/w), g(0) के उपयुक्त मान सहित, 0 पर विश्लेषिक हो। कौन-सा कथन सत्य है?",
+    "options_hi": [
+      "कोई भी अचर-भिन्न बहुपद ∞ पर विश्लेषिक है",
+      "यदि f, ∞ पर विश्लेषिक है तो f परिबद्ध है",
+      "C में किसी भी z0 के लिए f(z)=e^{1/(z-z0)} ∞ पर विश्लेषिक है",
+      "किसी भी संपूर्ण फलन को ∞ पर विश्लेषिक फलन तक बढ़ाया जा सकता है"
+    ],
+    "solution_hi": "f(z)=e^{1/(z-z0)} के लिए g(w)=e^{w/(1-z0 w)} है, जो w=0 पर विश्लेषिक है। अन्य कथन f(z)=z या f(z)=1/z जैसे उदाहरणों से असफल होते हैं।"
+  },
+  {
+    "exam": "CSIR-NET",
+    "year": 2020,
+    "source": "CSIR-UGC NET Mathematical Sciences, 30 Nov 2020 Part B | https://cdn-images.prepp.in/public/image/CSIR_UGC_NET_Mathematical_Sci_Question_Paper_November_30_2020__102056f234e048efa3c03b8c7b64bc90.pdf",
+    "subject": "Mathematics",
+    "topic": "Complex Analysis",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "question": "Let f and g be entire functions such that lim_{|z|→∞} f(z)/z^n = lim_{|z|→∞} g(z)/z^n = 1 for a fixed positive integer n. Which statement is true?",
+    "options": [
+      "f=g",
+      "f-g is necessarily a polynomial of degree at most n-1",
+      "There exist such f and g with f-g a polynomial of degree n",
+      "There exist such f and g with f-g not a polynomial"
+    ],
+    "answer": 1,
+    "solution": "The difference h=f-g is entire and h(z)/z^n→0, so Cauchy estimates force all Taylor coefficients of degree at least n to vanish.",
+    "question_hi": "मान लें f और g संपूर्ण फलन हैं तथा किसी निश्चित धनात्मक पूर्णांक n के लिए lim_{|z|→∞} f(z)/z^n = lim_{|z|→∞} g(z)/z^n = 1 है। कौन-सा कथन सत्य है?",
+    "options_hi": [
+      "विकल्प: f=g",
+      "f-g आवश्यक रूप से अधिकतम n-1 घात का बहुपद है",
+      "ऐसे f और g हैं जिनके लिए f-g, n घात का बहुपद है",
+      "ऐसे f और g हैं जिनके लिए f-g बहुपद नहीं है"
+    ],
+    "solution_hi": "अंतर h=f-g संपूर्ण है और h(z)/z^n→0 है, इसलिए कौशी आकलन n या अधिक घात के सभी टेलर गुणांक शून्य कर देते हैं।"
+  },
+  {
+    "exam": "CSIR-NET",
+    "year": 2020,
+    "source": "CSIR-UGC NET Mathematical Sciences, 30 Nov 2020 Part B | https://cdn-images.prepp.in/public/image/CSIR_UGC_NET_Mathematical_Sci_Question_Paper_November_30_2020__102056f234e048efa3c03b8c7b64bc90.pdf",
+    "subject": "Mathematics",
+    "topic": "Topology",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "question": "Let f:[0,1]×[0,1]→(0,1)×(0,1) be continuous and non-constant. Which statement is NOT necessarily true?",
+    "options": [
+      "The image of f is uncountable",
+      "The image of f is path-connected",
+      "The image of f is compact",
+      "The image of f has non-empty interior"
+    ],
+    "answer": 3,
+    "solution": "The image can be a non-trivial curve segment inside the open square, which has empty interior; the other properties follow from connectedness, path-connectedness and compactness.",
+    "question_hi": "मान लें f:[0,1]×[0,1]→(0,1)×(0,1) सतत और अचर-भिन्न है। कौन-सा कथन आवश्यक रूप से सत्य नहीं है?",
+    "options_hi": [
+      "f का प्रतिबिंब अगणनीय है",
+      "f का प्रतिबिंब पथ-संबद्ध है",
+      "f का प्रतिबिंब संहत है",
+      "f के प्रतिबिंब का आंतरिक भाग अरिक्त है"
+    ],
+    "solution_hi": "प्रतिबिंब खुले वर्ग के भीतर एक वक्र-खंड हो सकता है जिसका आंतरिक भाग रिक्त हो; अन्य गुण संबद्धता, पथ-संबद्धता और संहतता से मिलते हैं।"
+  },
+  {
+    "exam": "CSIR-NET",
+    "year": 2020,
+    "source": "CSIR-UGC NET Mathematical Sciences, 30 Nov 2020 Part B | https://cdn-images.prepp.in/public/image/CSIR_UGC_NET_Mathematical_Sci_Question_Paper_November_30_2020__102056f234e048efa3c03b8c7b64bc90.pdf",
+    "subject": "Mathematics",
+    "topic": "Differential Equations",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "question": "Consider x^2 y'' - 2x(x+1)y' + 2(x+1)y = 0. If y is a polynomial solution, what is its degree?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 0,
+    "solution": "If y has degree d with leading coefficient a, the x^{d+1} terms are -2da x^{d+1} from -2x(x+1)y' and +2a x^{d+1} from 2(x+1)y. Hence 2(1-d)a=0, so d=1.",
+    "question_hi": "समीकरण x^2 y'' - 2x(x+1)y' + 2(x+1)y = 0 पर विचार करें। यदि y बहुपद हल है, तो उसकी घात क्या है?",
+    "options_hi": [
+      "विकल्प: 1",
+      "विकल्प: 2",
+      "विकल्प: 3",
+      "विकल्प: 4"
+    ],
+    "solution_hi": "यदि y की घात d और अग्रणी गुणांक a है, तो x^{d+1} पद -2x(x+1)y' से -2da x^{d+1} और 2(x+1)y से +2a x^{d+1} मिलते हैं। इसलिए 2(1-d)a=0, अतः d=1 है।"
+  },
+  {
+    "exam": "CSIR-NET",
+    "year": 2020,
+    "source": "CSIR-UGC NET Mathematical Sciences, 30 Nov 2020 Part B | https://cdn-images.prepp.in/public/image/CSIR_UGC_NET_Mathematical_Sci_Question_Paper_November_30_2020__102056f234e048efa3c03b8c7b64bc90.pdf",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "question": "Consider y_i=α+βx_i+ε_i based on data {(x_i,y_i): i=1,...,50}, where not all x_i are the same. Which is an admissible value of the leverage of the 11th observation?",
+    "options": [
+      "0",
+      "0.01",
+      "0.1",
+      "1.1"
+    ],
+    "answer": 2,
+    "solution": "With an intercept, leverage h_i=1/50+(x_i-x̄)^2/Σ(x_j-x̄)^2, so 0.02≤h_i≤1; only 0.1 lies in this range.",
+    "question_hi": "आँकड़ों {(x_i,y_i): i=1,...,50} पर y_i=α+βx_i+ε_i लें, जहाँ सभी x_i समान नहीं हैं। 11वें प्रेक्षण के लीवरेज का स्वीकार्य मान कौन-सा है?",
+    "options_hi": [
+      "विकल्प: 0",
+      "विकल्प: 0.01",
+      "विकल्प: 0.1",
+      "विकल्प: 1.1"
+    ],
+    "solution_hi": "अंतःखंड सहित लीवरेज h_i=1/50+(x_i-x̄)^2/Σ(x_j-x̄)^2 है, इसलिए 0.02≤h_i≤1; केवल 0.1 इस परिसर में है।"
+  },
+  {
+    "exam": "CSIR-NET",
+    "year": 2020,
+    "source": "CSIR-UGC NET Mathematical Sciences, 30 Nov 2020 Part B | https://cdn-images.prepp.in/public/image/CSIR_UGC_NET_Mathematical_Sci_Question_Paper_November_30_2020__102056f234e048efa3c03b8c7b64bc90.pdf",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "question": "Suppose (X1,Y1),...,(Xn,Yn) are independent with common distribution uniform on the triangle with vertices (0,0), (θ,0) and (0,θ), θ>0. A sufficient statistic for θ is",
+    "options": [
+      "max_{1≤i≤n} X_i + max_{1≤i≤n} Y_i",
+      "max_{1≤i≤n} (X_i+Y_i)",
+      "max_{1≤i≤n} |X_i+Y_i|",
+      "max{max_{1≤i≤n} X_i + max_{1≤i≤n} Y_i}"
+    ],
+    "answer": 1,
+    "solution": "The likelihood is proportional to θ^{-2n} times the indicator that every X_i+Y_i≤θ, equivalently max_i(X_i+Y_i)≤θ; factorisation gives sufficiency.",
+    "question_hi": "मान लें (X1,Y1),...,(Xn,Yn) स्वतंत्र हैं और उनका उभयनिष्ठ वितरण शीर्षों (0,0), (θ,0), (0,θ), θ>0 वाले त्रिभुज पर एकसमान है। θ के लिए पर्याप्त सांख्यिकी कौन-सी है?",
+    "options_hi": [
+      "विकल्प: max_{1≤i≤n} X_i + max_{1≤i≤n} Y_i",
+      "विकल्प: max_{1≤i≤n} (X_i+Y_i)",
+      "विकल्प: max_{1≤i≤n} |X_i+Y_i|",
+      "विकल्प: max{max_{1≤i≤n} X_i + max_{1≤i≤n} Y_i}"
+    ],
+    "solution_hi": "संभावना θ^{-2n} गुणा इस सूचक के समानुपाती है कि हर X_i+Y_i≤θ, अर्थात max_i(X_i+Y_i)≤θ; गुणनखंडन से पर्याप्तता मिलती है।"
+  },
+  {
+    "exam": "CSIR-NET",
+    "year": 2020,
+    "source": "CSIR-UGC NET Mathematical Sciences, 30 Nov 2020 Part B | https://cdn-images.prepp.in/public/image/CSIR_UGC_NET_Mathematical_Sci_Question_Paper_November_30_2020__102056f234e048efa3c03b8c7b64bc90.pdf",
+    "subject": "Mathematics",
+    "topic": "Sampling Theory",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "question": "A sample of size n is drawn from a population of N households, 0<n<N. Sample I uses simple random sampling without replacement and Sample II uses simple random sampling with replacement. If p1,p2 are the sample proportions and σ_i^2=Var(p_i), which statement is true?",
+    "options": [
+      "p1 is unbiased but p2 is not",
+      "p2 is unbiased but p1 is not",
+      "σ1^2 < σ2^2",
+      "σ2^2 < σ1^2"
+    ],
+    "answer": 2,
+    "solution": "Both proportions are unbiased. Sampling without replacement has the finite-population correction factor (N-n)/(N-1)<1, so its variance is smaller.",
+    "question_hi": "N परिवारों की जनसंख्या से n आकार का नमूना लिया जाता है, 0<n<N। नमूना I बिना प्रतिस्थापन सरल यादृच्छिक नमूनाकरण और नमूना II प्रतिस्थापन सहित सरल यादृच्छिक नमूनाकरण उपयोग करता है। यदि p1,p2 नमूना अनुपात और σ_i^2=Var(p_i) हों, तो कौन-सा कथन सत्य है?",
+    "options_hi": [
+      "p1 अनभिनत है पर p2 नहीं",
+      "p2 अनभिनत है पर p1 नहीं",
+      "विकल्प: σ1^2 < σ2^2",
+      "विकल्प: σ2^2 < σ1^2"
+    ],
+    "solution_hi": "दोनों अनुपात अनभिनत हैं। बिना प्रतिस्थापन नमूनाकरण में परिमित-जनसंख्या संशोधन गुणक (N-n)/(N-1)<1 होता है, इसलिए उसका प्रसरण छोटा है।"
+  },
+  {
+    "exam": "CSIR-NET",
+    "year": 2020,
+    "source": "CSIR-UGC NET Mathematical Sciences, 30 Nov 2020 Part B | https://cdn-images.prepp.in/public/image/CSIR_UGC_NET_Mathematical_Sci_Question_Paper_November_30_2020__102056f234e048efa3c03b8c7b64bc90.pdf",
+    "subject": "Mathematics",
+    "topic": "Linear Programming",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "question": "Maximise 4x+5y subject to 2x+3y≤14, x+2y≤9, x+y≤6, x≥0, y≥0. What is the optimal value?",
+    "options": [
+      "24",
+      "26",
+      "27",
+      "25"
+    ],
+    "answer": 1,
+    "solution": "The optimum occurs at the vertex (4,2), giving 4×4+5×2=26.",
+    "question_hi": "2x+3y≤14, x+2y≤9, x+y≤6, x≥0, y≥0 के अधीन 4x+5y का अधिकतमीकरण करें। इष्टतम मान क्या है?",
+    "options_hi": [
+      "विकल्प: 24",
+      "विकल्प: 26",
+      "विकल्प: 27",
+      "विकल्प: 25"
+    ],
+    "solution_hi": "इष्टतम शीर्ष (4,2) पर मिलता है, जिससे 4×4+5×2=26 प्राप्त होता है।"
+  }
+]

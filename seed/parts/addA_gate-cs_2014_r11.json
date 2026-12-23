@@ -1,0 +1,288 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2014,
+  "source": "GATE CS 2014 Set 2, GA Q5 — https://www.iaeacademy.in/study/papers/cs-2014-2",
+  "subject": "General Aptitude",
+  "topic": "Nested radicals",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The value of sqrt(12 + sqrt(12 + sqrt(12 + ...))) is",
+  "options": [
+   "3.464",
+   "3.932",
+   "4.000",
+   "4.444"
+  ],
+  "answer": 2,
+  "solution": "Let x be the value; x^2=12+x, so x^2-x-12=0, giving x=4 (positive root).",
+  "question_hi": "sqrt(12 + sqrt(12 + sqrt(12 + ...))) का मान क्या है?",
+  "options_hi": [
+   "3.464",
+   "3.932",
+   "4.000",
+   "4.444"
+  ],
+  "solution_hi": "x मानने पर x^2=12+x, अतः धनात्मक मूल x=4 है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2014,
+  "source": "GATE CS 2014 Set 2, Q6 — https://www.iaeacademy.in/study/papers/cs-2014-2",
+  "subject": "Digital Circuits",
+  "topic": "Self-dual functions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The dual of a Boolean function F(x1, x2, ..., xn, +, ., '), written as F^D, is the same expression as that of F with + and . swapped. F is said to be self-dual if F = F^D. The number of self-dual functions with n Boolean variables is",
+  "options": [
+   "2^n",
+   "2^(n-1)",
+   "2^(2^n)",
+   "2^(2^(n-1))"
+  ],
+  "answer": 3,
+  "solution": "Self-duality forces opposite outputs on complementary input pairs; there are 2^(n-1) pairs, each with a free choice.",
+  "question_hi": "Boolean function F का dual F^D, + और . को बदलकर मिलता है। F self-dual है यदि F = F^D। n Boolean variables वाले self-dual functions कितने हैं?",
+  "options_hi": [
+   "2^n",
+   "2^(n-1)",
+   "2^(2^n)",
+   "2^(2^(n-1))"
+  ],
+  "solution_hi": "पूरक input जोड़ों पर output विपरीत होना चाहिए; 2^(n-1) जोड़े हैं और हर जोड़े में एक स्वतंत्र चुनाव है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2014,
+  "source": "GATE CS 2014 Set 2, Q15 — https://www.iaeacademy.in/study/papers/cs-2014-2",
+  "subject": "Theory of Computation",
+  "topic": "Regular languages",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If L1 = {a^n | n >= 0} and L2 = {b^n | n >= 0}, consider (I) L1 . L2 is a regular language (II) L1 . L2 = {a^n b^n | n >= 0}. Which one of the following is CORRECT?",
+  "options": [
+   "Only (I)",
+   "Only (II)",
+   "Both (I) and (II)",
+   "Neither (I) nor (II)"
+  ],
+  "answer": 0,
+  "solution": "L1.L2 = a*b* = {a^m b^n}, which is regular; the numbers of a's and b's are independent, so (II) is false.",
+  "question_hi": "यदि L1 = {a^n | n >= 0} और L2 = {b^n | n >= 0} है, तो (I) L1 . L2 regular है (II) L1 . L2 = {a^n b^n | n >= 0}। सही कौन-सा है?",
+  "options_hi": [
+   "Only (I)",
+   "Only (II)",
+   "Both (I) and (II)",
+   "Neither (I) nor (II)"
+  ],
+  "solution_hi": "L1.L2 = a*b* है, जो regular है; a और b की संख्याएँ स्वतंत्र हैं, इसलिए (II) असत्य है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2014,
+  "source": "GATE CS 2014 Set 2, Q31 — https://www.iaeacademy.in/study/papers/cs-2014-2",
+  "subject": "Operating Systems",
+  "topic": "Producer-consumer semaphores",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the procedure for the Producer-Consumer problem which uses semaphores n = 0 and s = 1. Producer: while(true) { produce(); semWait(s); addToBuffer(); semSignal(s); semSignal(n); } Consumer: while(true) { semWait(s); semWait(n); removeFromBuffer(); semSignal(s); consume(); } Which one of the following is TRUE?",
+  "options": [
+   "The producer will be able to add an item to the buffer, but the consumer can never consume it.",
+   "The consumer will remove no more than one item from the buffer.",
+   "Deadlock occurs if the consumer succeeds in acquiring semaphore s when the buffer is empty.",
+   "The starting value for the semaphore n must be 1 and not 0 for deadlock-free operation."
+  ],
+  "answer": 2,
+  "solution": "If the consumer takes s first with an empty buffer, it blocks on n while holding s, so the producer can never add an item: deadlock.",
+  "question_hi": "Producer-Consumer में semaphore n = 0, s = 1 हैं। Producer: produce(); semWait(s); addToBuffer(); semSignal(s); semSignal(n); Consumer: semWait(s); semWait(n); removeFromBuffer(); semSignal(s); consume(); सही कथन कौन-सा है?",
+  "options_hi": [
+   "The producer will be able to add an item to the buffer, but the consumer can never consume it.",
+   "The consumer will remove no more than one item from the buffer.",
+   "Deadlock occurs if the consumer succeeds in acquiring semaphore s when the buffer is empty.",
+   "The starting value for the semaphore n must be 1 and not 0 for deadlock-free operation."
+  ],
+  "solution_hi": "खाली buffer में consumer पहले s लेकर n पर रुक जाए तो producer item जोड़ ही नहीं पाएगा; deadlock होगा।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2014,
+  "source": "GATE CS 2014 Set 2, Q35 — https://www.iaeacademy.in/study/papers/cs-2014-2",
+  "subject": "Theory of Computation",
+  "topic": "Decidability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let <M> be the encoding of a Turing machine as a string over Sigma = {0, 1}. Let L = {<M> | M is a Turing machine that accepts a string of length 2014}. Then, L is",
+  "options": [
+   "decidable and recursively enumerable",
+   "undecidable but recursively enumerable",
+   "undecidable and not recursively enumerable",
+   "decidable but not recursively enumerable"
+  ],
+  "answer": 1,
+  "solution": "By Rice's theorem the non-trivial semantic property is undecidable; dovetailing M on all strings of length 2014 shows L is recursively enumerable.",
+  "question_hi": "<M> किसी Turing machine का Sigma = {0, 1} पर encoding है। L = {<M> | M लंबाई 2014 की कोई string स्वीकार करती है}। L कैसी है?",
+  "options_hi": [
+   "decidable and recursively enumerable",
+   "undecidable but recursively enumerable",
+   "undecidable and not recursively enumerable",
+   "decidable but not recursively enumerable"
+  ],
+  "solution_hi": "Rice के प्रमेय से यह undecidable है; लंबाई 2014 की सभी strings पर dovetailing से recursively enumerable है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2014,
+  "source": "GATE CS 2014 Set 2, Q36 — https://www.iaeacademy.in/study/papers/cs-2014-2",
+  "subject": "Theory of Computation",
+  "topic": "Regular languages",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Let L1 = {w in {0,1}* | w has at least as many occurrences of (110)'s as (011)'s}. Let L2 = {w in {0,1}* | w has at least as many occurrences of (000)'s as (111)'s}. Which one of the following is TRUE?",
+  "options": [
+   "L1 is regular but not L2",
+   "L2 is regular but not L1",
+   "Both L1 and L2 are regular",
+   "Neither L1 nor L2 are regular"
+  ],
+  "answer": 0,
+  "solution": "Occurrences of 110 and 011 differ by at most one, so L1 is regular; counts of 000 and 111 are independent and unbounded, so L2 is not regular.",
+  "question_hi": "L1 = {w in {0,1}* | w में (110) की occurrences (011) से कम नहीं हैं}। L2 = {w in {0,1}* | w में (000) की occurrences (111) से कम नहीं हैं}। सही कथन कौन-सा है?",
+  "options_hi": [
+   "L1 is regular but not L2",
+   "L2 is regular but not L1",
+   "Both L1 and L2 are regular",
+   "Neither L1 nor L2 are regular"
+  ],
+  "solution_hi": "110 और 011 की संख्याओं का अंतर अधिकतम एक होता है, इसलिए L1 regular है; 000 और 111 की गिनती स्वतंत्र व असीमित है, इसलिए L2 regular नहीं है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2014,
+  "source": "GATE CS 2014 Set 2, Q45 — https://www.iaeacademy.in/study/papers/cs-2014-2",
+  "subject": "Computer Organization",
+  "topic": "IEEE-754 floating point",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The value of a float type variable is represented using the single-precision 32-bit floating point format of IEEE-754 standard that uses 1 bit for sign, 8 bits for biased exponent and 23 bits for mantissa. A float type variable X is assigned the decimal value of -14.25. The representation of X in hexadecimal notation is",
+  "options": [
+   "C1640000H",
+   "416C0000H",
+   "41640000H",
+   "C16C0000H"
+  ],
+  "answer": 0,
+  "solution": "-14.25 = -1.78125 x 2^3; sign 1, biased exponent 130, mantissa 11001 followed by zeros gives C1640000H.",
+  "question_hi": "IEEE-754 single-precision (1 sign bit, 8 exponent bits, 23 mantissa bits) में float X = -14.25 का hexadecimal निरूपण क्या है?",
+  "options_hi": [
+   "C1640000H",
+   "416C0000H",
+   "41640000H",
+   "C16C0000H"
+  ],
+  "solution_hi": "-14.25 = -1.78125 x 2^3; sign 1, biased exponent 130 और mantissa 11001... से C1640000H मिलता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2014,
+  "source": "GATE CS 2014 Set 2, Q53 — https://www.iaeacademy.in/study/papers/cs-2014-2",
+  "subject": "Discrete Mathematics",
+  "topic": "Tautology",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which one of the following Boolean expressions is NOT a tautology?",
+  "options": [
+   "((a -> b) AND (b -> c)) -> (a -> c)",
+   "(a <-> c) -> (~b -> (a AND c))",
+   "(a AND b AND c) -> (c OR a)",
+   "a -> (b -> a)"
+  ],
+  "answer": 1,
+  "solution": "For a=b=c=0, the second expression becomes 1 -> (1 -> 0) = 0, so it is not a tautology; the others always hold.",
+  "question_hi": "निम्न Boolean expressions में से कौन-सा tautology नहीं है?",
+  "options_hi": [
+   "((a -> b) AND (b -> c)) -> (a -> c)",
+   "(a <-> c) -> (~b -> (a AND c))",
+   "(a AND b AND c) -> (c OR a)",
+   "a -> (b -> a)"
+  ],
+  "solution_hi": "a=b=c=0 पर दूसरा expression 0 हो जाता है, इसलिए वह tautology नहीं है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2014,
+  "source": "GATE CS 2014 Set 2, Q54 — https://www.iaeacademy.in/study/papers/cs-2014-2",
+  "subject": "DBMS",
+  "topic": "SQL duplicates",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "SQL allows duplicate tuples in relations, and correspondingly defines the multiplicity of tuples in the result of joins. Which one of the following queries always gives the same answer as the nested query: select * from R where a in (select S.a from S)?",
+  "options": [
+   "select R.* from R, S where R.a = S.a",
+   "select distinct R.* from R, S where R.a = S.a",
+   "select R.* from R, (select distinct a from S) as S1 where R.a = S1.a",
+   "select R.* from R, S where R.a = S.a and is unique R"
+  ],
+  "answer": 2,
+  "solution": "The IN query keeps each R tuple once per its multiplicity in R; joining with distinct S.a values preserves exactly that multiplicity.",
+  "question_hi": "SQL में duplicate tuples रहते हैं। कौन-सी query हमेशा select * from R where a in (select S.a from S) के समान उत्तर देगी?",
+  "options_hi": [
+   "select R.* from R, S where R.a = S.a",
+   "select distinct R.* from R, S where R.a = S.a",
+   "select R.* from R, (select distinct a from S) as S1 where R.a = S1.a",
+   "select R.* from R, S where R.a = S.a and is unique R"
+  ],
+  "solution_hi": "IN query R के tuple को उसकी multiplicity के अनुसार रखती है; distinct S.a से join वही multiplicity बनाए रखता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2014,
+  "source": "GATE CS 2014 Set 2, Q5 — https://www.iaeacademy.in/study/papers/cs-2014-2",
+  "subject": "Engineering Mathematics",
+  "topic": "Polynomials",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A non-zero polynomial f(x) of degree 3 has roots at x = 1, x = 2 and x = 3. Which one of the following must be TRUE?",
+  "options": [
+   "f(0) f(4) < 0",
+   "f(0) f(4) > 0",
+   "f(0) + f(4) > 0",
+   "f(0) + f(4) < 0"
+  ],
+  "answer": 0,
+  "solution": "f(x)=c(x-1)(x-2)(x-3), so f(0)=-6c and f(4)=6c; their product is -36c^2 < 0.",
+  "question_hi": "घात 3 के अशून्य polynomial f(x) के मूल x = 1, x = 2 और x = 3 हैं। कौन-सा कथन अवश्य सत्य है?",
+  "options_hi": [
+   "f(0) f(4) < 0",
+   "f(0) f(4) > 0",
+   "f(0) + f(4) > 0",
+   "f(0) + f(4) < 0"
+  ],
+  "solution_hi": "f(0)=-6c और f(4)=6c है, इसलिए गुणनफल -36c^2 < 0 है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2014,
+  "source": "GATE CS 2014 Set 2, Q13 — https://www.iaeacademy.in/study/papers/cs-2014-2",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Recurrence relations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which one of the following correctly determines the solution of the recurrence relation T(n) = 2T(n/2) + log n with T(1) = 1?",
+  "options": [
+   "Theta(n)",
+   "Theta(n log n)",
+   "Theta(n^2)",
+   "Theta(log n)"
+  ],
+  "answer": 0,
+  "solution": "By the master theorem, n^(log2 2)=n dominates log n, so T(n)=Theta(n).",
+  "question_hi": "Recurrence T(n) = 2T(n/2) + log n, T(1) = 1 का सही हल कौन-सा है?",
+  "options_hi": [
+   "Theta(n)",
+   "Theta(n log n)",
+   "Theta(n^2)",
+   "Theta(log n)"
+  ],
+  "solution_hi": "Master theorem से n, log n पर प्रभावी है, इसलिए T(n)=Theta(n) है।"
+ }
+]

@@ -1,0 +1,938 @@
+[
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Mathematical Induction",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If a_n = sqrt(7 + sqrt(7 + sqrt(7 + ...))) having n radical signs, then by mathematical induction which is true?",
+  "options": [
+   "a_n > 7 for all n >= 1",
+   "a_n > 7 for all n >= 1",
+   "a_n < 4 for all n >= 1",
+   "a_n < 3 for all n >= 1"
+  ],
+  "answer": 2,
+  "solution": "a_1 = sqrt(7) < 4. If a_n < 4 then a_{n+1} = sqrt(7 + a_n) < sqrt(11) < 4, so a_n < 4 for all n >= 1.",
+  "question_hi": "यदि a_n = sqrt(7 + sqrt(7 + sqrt(7 + ...))) में n करणी चिह्न हैं, तो गणितीय आगमन से कौन-सा सत्य है?",
+  "options_hi": [
+   "सभी n >= 1 के लिए a_n > 7",
+   "सभी n >= 1 के लिए a_n > 7",
+   "सभी n >= 1 के लिए a_n < 4",
+   "सभी n >= 1 के लिए a_n < 3"
+  ],
+  "solution_hi": "a_1 = sqrt(7) < 4 है। यदि a_n < 4 हो तो a_{n+1} = sqrt(7 + a_n) < sqrt(11) < 4, अतः सभी n >= 1 के लिए a_n < 4 है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Pair of Straight Lines",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If the pair of lines ax^2 + 2hxy + by^2 + 2gx + 2fy + c = 0 intersect on the y-axis, then",
+  "options": [
+   "2fgh = bg^2 + ch^2",
+   "bg^2 != ch^2",
+   "abc = 2fgh",
+   "none of these"
+  ],
+  "answer": 3,
+  "solution": "On the y-axis x = 0, giving by^2 + 2fy + c = 0. The two lines meeting at one point on the y-axis means this quadratic has equal roots, i.e. f^2 = bc, which is not among the first three options.",
+  "question_hi": "यदि रेखा-युग्म ax^2 + 2hxy + by^2 + 2gx + 2fy + c = 0 y-अक्ष पर प्रतिच्छेद करता है, तो",
+  "options_hi": [
+   "2fgh = bg^2 + ch^2",
+   "bg^2 != ch^2",
+   "abc = 2fgh",
+   "इनमें से कोई नहीं"
+  ],
+  "solution_hi": "y-अक्ष पर x = 0 रखने से by^2 + 2fy + c = 0 मिलता है। दोनों रेखाओं का y-अक्ष पर एक ही बिंदु पर मिलना अर्थात इस द्विघात के मूल बराबर हैं, अर्थात f^2 = bc, जो पहले तीन विकल्पों में नहीं है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Pair of Straight Lines",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The pair of lines represented by 3ax^2 + 5xy + (a^2 - 2)y^2 = 0 are perpendicular to each other for",
+  "options": [
+   "two values of a",
+   "all values of a",
+   "one value of a",
+   "no values of a"
+  ],
+  "answer": 0,
+  "solution": "For perpendicular lines, coefficient of x^2 plus coefficient of y^2 is zero: 3a + a^2 - 2 = 0, a quadratic with two real values of a.",
+  "question_hi": "रेखा-युग्म 3ax^2 + 5xy + (a^2 - 2)y^2 = 0 परस्पर लंबवत हैं,",
+  "options_hi": [
+   "a के दो मानों के लिए",
+   "a के सभी मानों के लिए",
+   "a के एक मान के लिए",
+   "a के किसी मान के लिए नहीं"
+  ],
+  "solution_hi": "लंबवत रेखाओं के लिए x^2 का गुणांक + y^2 का गुणांक = 0 होता है: 3a + a^2 - 2 = 0, जिससे a के दो वास्तविक मान मिलते हैं।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Circle",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If the chord y = mx + 1 of the circle x^2 + y^2 = 1 subtends an angle of 45 degrees at the major segment of the circle, then the value of m is",
+  "options": [
+   "2 +- sqrt(2)",
+   "-2 +- sqrt(2)",
+   "-1 +- sqrt(2)",
+   "none of these"
+  ],
+  "answer": 3,
+  "solution": "An angle of 45 degrees in the major segment means 90 degrees at the centre, so the distance of the chord from the centre is 1/sqrt(2). Thus 1/sqrt(1 + m^2) = 1/sqrt(2), giving m = +-1, which is not listed.",
+  "question_hi": "यदि वृत्त x^2 + y^2 = 1 की जीवा y = mx + 1 वृत्त के दीर्घ खंड पर 45 डिग्री का कोण बनाती है, तो m का मान है",
+  "options_hi": [
+   "2 +- sqrt(2)",
+   "-2 +- sqrt(2)",
+   "-1 +- sqrt(2)",
+   "इनमें से कोई नहीं"
+  ],
+  "solution_hi": "दीर्घ खंड में 45 डिग्री का कोण अर्थात केंद्र पर 90 डिग्री, इसलिए केंद्र से जीवा की दूरी 1/sqrt(2) है। अतः 1/sqrt(1 + m^2) = 1/sqrt(2), जिससे m = +-1 मिलता है, जो विकल्पों में नहीं है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Circle",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The centre of the circle passing through (0, 0) and (1, 0) and touching the circle x^2 + y^2 = 9 is",
+  "options": [
+   "(1/2, 1/2)",
+   "(1/2, -sqrt(2))",
+   "(3/2, 1/2)",
+   "(1/2, 3/2)"
+  ],
+  "answer": 1,
+  "solution": "The centre is (1/2, k) and the radius is sqrt(1/4 + k^2). Touching x^2 + y^2 = 9 internally gives sqrt(1/4 + k^2) = 3 - sqrt(1/4 + k^2), so the radius is 3/2 and k = +-sqrt(2); of the options only (1/2, -sqrt(2)) fits.",
+  "question_hi": "(0, 0) और (1, 0) से गुजरने वाले तथा वृत्त x^2 + y^2 = 9 को स्पर्श करने वाले वृत्त का केंद्र है",
+  "options_hi": [
+   "(1/2, 1/2)",
+   "(1/2, -sqrt(2))",
+   "(3/2, 1/2)",
+   "(1/2, 3/2)"
+  ],
+  "solution_hi": "केंद्र (1/2, k) है और त्रिज्या sqrt(1/4 + k^2) है। वृत्त x^2 + y^2 = 9 को अंतः स्पर्श करने से sqrt(1/4 + k^2) = 3 - sqrt(1/4 + k^2), अतः त्रिज्या 3/2 और k = +-sqrt(2) है; विकल्पों में केवल (1/2, -sqrt(2)) सही है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Conic Sections",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Two common tangents to the circle x^2 + y^2 = 2a^2 and parabola y^2 = 8ax are",
+  "options": [
+   "x = +-(y + 2a)",
+   "y = +-(x + 2a)",
+   "x = +-(y + a)",
+   "y = +-(x + a)"
+  ],
+  "answer": 1,
+  "solution": "A tangent to y^2 = 8ax is y = mx + 2a/m. Its distance from the origin equals sqrt(2)|a|, giving m^2(m^2 + 1) = 2, so m = +-1 and the tangents are y = x + 2a and y = -x - 2a, i.e. y = +-(x + 2a).",
+  "question_hi": "वृत्त x^2 + y^2 = 2a^2 और परवलय y^2 = 8ax की दो उभयनिष्ठ स्पर्श रेखाएँ हैं",
+  "options_hi": [
+   "x = +-(y + 2a)",
+   "y = +-(x + 2a)",
+   "x = +-(y + a)",
+   "y = +-(x + a)"
+  ],
+  "solution_hi": "परवलय y^2 = 8ax की स्पर्श रेखा y = mx + 2a/m है। मूलबिंदु से इसकी दूरी sqrt(2)|a| के बराबर रखने पर m^2(m^2 + 1) = 2 मिलता है, अतः m = +-1 और स्पर्श रेखाएँ y = x + 2a तथा y = -x - 2a अर्थात y = +-(x + 2a) हैं।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Limits",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "lim (x -> 0) sqrt(1 - cos 2x)/(sqrt(2) x) is",
+  "options": [
+   "1",
+   "-1",
+   "zero",
+   "does not exist"
+  ],
+  "answer": 3,
+  "solution": "sqrt(1 - cos 2x) = sqrt(2)|sin x|, so the quotient is |sin x|/x, whose right-hand limit is 1 and left-hand limit is -1; hence the limit does not exist.",
+  "question_hi": "lim (x -> 0) sqrt(1 - cos 2x)/(sqrt(2) x) है",
+  "options_hi": [
+   "1",
+   "-1",
+   "शून्य",
+   "अस्तित्व में नहीं है"
+  ],
+  "solution_hi": "sqrt(1 - cos 2x) = sqrt(2)|sin x| है, इसलिए भागफल |sin x|/x है, जिसकी दाईं सीमा 1 और बाईं सीमा -1 है; अतः सीमा अस्तित्व में नहीं है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Limits",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "lim (n -> infinity) (1^p + 2^p + 3^p + ... + n^p)/n^(p+1) is",
+  "options": [
+   "1/(p + 1)",
+   "1/(1 - p)",
+   "1/p - 1/(p - 1)",
+   "1/(p + 2)"
+  ],
+  "answer": 0,
+  "solution": "Dividing numerator and denominator by n^(p+1) gives (1/n) sum (r/n)^p, which tends to the integral of x^p from 0 to 1, i.e. 1/(p + 1).",
+  "question_hi": "lim (n -> infinity) (1^p + 2^p + 3^p + ... + n^p)/n^(p+1) है",
+  "options_hi": [
+   "1/(p + 1)",
+   "1/(1 - p)",
+   "1/p - 1/(p - 1)",
+   "1/(p + 2)"
+  ],
+  "solution_hi": "अंश और हर को n^(p+1) से भाग देने पर (1/n) sum (r/n)^p मिलता है, जो 0 से 1 तक x^p के समाकल अर्थात 1/(p + 1) की ओर जाता है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Limits",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "lim (x -> 0) (log x^n - [x])/[x], n in N ([x] denotes the greatest integer less than or equal to x)",
+  "options": [
+   "has value -1",
+   "has value 0",
+   "has value 1",
+   "does not exist"
+  ],
+  "answer": 3,
+  "solution": "For 0 < x < 1, [x] = 0, so the expression is undefined on the right of 0; hence the limit does not exist.",
+  "question_hi": "lim (x -> 0) (log x^n - [x])/[x], n in N ([x] का अर्थ x से छोटा या बराबर सबसे बड़ा पूर्णांक है)",
+  "options_hi": [
+   "का मान -1 है",
+   "का मान 0 है",
+   "का मान 1 है",
+   "अस्तित्व में नहीं है"
+  ],
+  "solution_hi": "0 < x < 1 के लिए [x] = 0 है, इसलिए व्यंजक 0 के दाईं ओर अपरिभाषित है; अतः सीमा अस्तित्व में नहीं है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Limits",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If f(1) = 1, f'(1) = 2, then lim (x -> 1) (sqrt(f(x)) - 1)/(sqrt(x) - 1) is",
+  "options": [
+   "2",
+   "4",
+   "1",
+   "1/2"
+  ],
+  "answer": 0,
+  "solution": "By L'Hopital's rule the limit is [f'(1)/(2 sqrt(f(1)))] / [1/(2 sqrt(1))] = (2/2)/(1/2) = 2.",
+  "question_hi": "यदि f(1) = 1, f'(1) = 2 हो, तो lim (x -> 1) (sqrt(f(x)) - 1)/(sqrt(x) - 1) है",
+  "options_hi": [
+   "2",
+   "4",
+   "1",
+   "1/2"
+  ],
+  "solution_hi": "L'Hopital नियम से सीमा [f'(1)/(2 sqrt(f(1)))] / [1/(2 sqrt(1))] = (2/2)/(1/2) = 2 है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Properties of Triangles",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a triangle with sides a, b, c, if r1 > r2 > r3 (which are the ex-radii), then",
+  "options": [
+   "a > b > c",
+   "a < b < c",
+   "a > b and b < c",
+   "a < b and b > c"
+  ],
+  "answer": 0,
+  "solution": "r1 = Delta/(s - a), r2 = Delta/(s - b), r3 = Delta/(s - c). r1 > r2 > r3 gives s - a < s - b < s - c, hence a > b > c.",
+  "question_hi": "भुजाओं a, b, c वाले त्रिभुज में यदि r1 > r2 > r3 हों (जो बहिर्वृत्त त्रिज्याएँ हैं), तो",
+  "options_hi": [
+   "a > b > c",
+   "a < b < c",
+   "a > b और b < c",
+   "a < b और b > c"
+  ],
+  "solution_hi": "r1 = Delta/(s - a), r2 = Delta/(s - b), r3 = Delta/(s - c) है। r1 > r2 > r3 से s - a < s - b < s - c मिलता है, अतः a > b > c है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Determinants",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "l, m, n are the p-th, q-th and r-th terms of a G.P., all positive, then the determinant |log l  p  1; log m  q  1; log n  r  1| equals",
+  "options": [
+   "-1",
+   "2",
+   "1",
+   "0"
+  ],
+  "answer": 3,
+  "solution": "For a G.P., log of the k-th term is linear in k, so the first column is a linear combination of the other two columns and the determinant is 0.",
+  "question_hi": "l, m, n किसी G.P. के p-वें, q-वें और r-वें पद हैं, सभी धनात्मक, तो सारणिक |log l  p  1; log m  q  1; log n  r  1| बराबर है",
+  "options_hi": [
+   "-1",
+   "2",
+   "1",
+   "0"
+  ],
+  "solution_hi": "G.P. में k-वें पद का log, k में रैखिक होता है, इसलिए पहला स्तंभ अन्य दो स्तंभों का रैखिक संयोजन है और सारणिक 0 है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Determinants",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If a > 0 and the discriminant of ax^2 + 2bx + c is negative, then the determinant |a  b  ax + b; b  c  bx + c; ax + b  bx + c  0| is",
+  "options": [
+   "positive",
+   "(ac - b^2)(ax^2 + 2bx + c)",
+   "negative",
+   "0"
+  ],
+  "answer": 2,
+  "solution": "Expanding, the determinant equals -(ac - b^2)(ax^2 + 2bx + c). Negative discriminant with a > 0 makes both factors positive, so the determinant is negative.",
+  "question_hi": "यदि a > 0 हो और ax^2 + 2bx + c का विविक्तकर ऋणात्मक हो, तो सारणिक |a  b  ax + b; b  c  bx + c; ax + b  bx + c  0| है",
+  "options_hi": [
+   "धनात्मक",
+   "(ac - b^2)(ax^2 + 2bx + c)",
+   "ऋणात्मक",
+   "0"
+  ],
+  "solution_hi": "विस्तार करने पर सारणिक -(ac - b^2)(ax^2 + 2bx + c) के बराबर है। a > 0 के साथ ऋणात्मक विविक्तकर से दोनों गुणनखंड धनात्मक हैं, इसलिए सारणिक ऋणात्मक है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Inverse Trigonometric Functions",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "cot^-1(sqrt(cos alpha)) - tan^-1(sqrt(cos alpha)) = x, then sin x =",
+  "options": [
+   "tan^2(alpha/2)",
+   "cot^2(alpha/2)",
+   "tan alpha",
+   "cot(alpha/2)"
+  ],
+  "answer": 0,
+  "solution": "Put tan^-1(sqrt(cos alpha)) = theta; then x = pi/2 - 2theta, so sin x = cos 2theta = (1 - tan^2 theta)/(1 + tan^2 theta) = (1 - cos alpha)/(1 + cos alpha) = tan^2(alpha/2).",
+  "question_hi": "cot^-1(sqrt(cos alpha)) - tan^-1(sqrt(cos alpha)) = x हो, तो sin x =",
+  "options_hi": [
+   "tan^2(alpha/2)",
+   "cot^2(alpha/2)",
+   "tan alpha",
+   "cot(alpha/2)"
+  ],
+  "solution_hi": "tan^-1(sqrt(cos alpha)) = theta रखें; तब x = pi/2 - 2theta है, इसलिए sin x = cos 2theta = (1 - tan^2 theta)/(1 + tan^2 theta) = (1 - cos alpha)/(1 + cos alpha) = tan^2(alpha/2) है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Inverse Trigonometric Functions",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The domain of sin^-1[log_3(x/3)] is",
+  "options": [
+   "[1, 9]",
+   "[-1, 9]",
+   "[-9, 1]",
+   "[-9, -1]"
+  ],
+  "answer": 0,
+  "solution": "We need -1 <= log_3(x/3) <= 1, i.e. 1/3 <= x/3 <= 3, giving 1 <= x <= 9.",
+  "question_hi": "sin^-1[log_3(x/3)] का प्रांत है",
+  "options_hi": [
+   "[1, 9]",
+   "[-1, 9]",
+   "[-9, 1]",
+   "[-9, -1]"
+  ],
+  "solution_hi": "हमें -1 <= log_3(x/3) <= 1 चाहिए, अर्थात 1/3 <= x/3 <= 3, जिससे 1 <= x <= 9 मिलता है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Differentiability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If f(x + y) = f(x) f(y) for all x, y and f(5) = 2, f'(0) = 3, then f'(5) is",
+  "options": [
+   "0",
+   "1",
+   "6",
+   "2"
+  ],
+  "answer": 2,
+  "solution": "f'(5) = lim (h -> 0) [f(5 + h) - f(5)]/h = f(5) lim [f(h) - 1]/h = f(5) f'(0) = 2 x 3 = 6.",
+  "question_hi": "यदि सभी x, y के लिए f(x + y) = f(x) f(y) हो और f(5) = 2, f'(0) = 3 हो, तो f'(5) है",
+  "options_hi": [
+   "0",
+   "1",
+   "6",
+   "2"
+  ],
+  "solution_hi": "f'(5) = lim (h -> 0) [f(5 + h) - f(5)]/h = f(5) lim [f(h) - 1]/h = f(5) f'(0) = 2 x 3 = 6 है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Continuity",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "f is defined in [-5, 5] as f(x) = x if x is rational and f(x) = -x if x is irrational. Then",
+  "options": [
+   "f(x) is continuous at every x, except x = 0",
+   "f(x) is discontinuous at every x, except x = 0",
+   "f(x) is continuous everywhere",
+   "f(x) is discontinuous everywhere"
+  ],
+  "answer": 1,
+  "solution": "Near any x0 != 0, rational and irrational points give values near x0 and -x0 respectively, so f is discontinuous; at 0, |f(x)| = |x| -> 0, so f is continuous only at 0.",
+  "question_hi": "f, [-5, 5] में इस प्रकार परिभाषित है: यदि x परिमेय हो तो f(x) = x और यदि x अपरिमेय हो तो f(x) = -x। तब",
+  "options_hi": [
+   "f(x) प्रत्येक x पर सतत है, x = 0 को छोड़कर",
+   "f(x) प्रत्येक x पर असतत है, x = 0 को छोड़कर",
+   "f(x) सर्वत्र सतत है",
+   "f(x) सर्वत्र असतत है"
+  ],
+  "solution_hi": "किसी x0 != 0 के निकट परिमेय और अपरिमेय बिंदुओं पर मान क्रमशः x0 और -x0 के निकट होते हैं, इसलिए f असतत है; 0 पर |f(x)| = |x| -> 0 है, इसलिए f केवल 0 पर सतत है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Differentiation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If y = (x + sqrt(1 + x^2))^n, then (1 + x^2) d^2y/dx^2 + x dy/dx is",
+  "options": [
+   "n^2 y",
+   "-n^2 y",
+   "-y",
+   "2x^2 y"
+  ],
+  "answer": 0,
+  "solution": "dy/dx = n y/sqrt(1 + x^2), so sqrt(1 + x^2) dy/dx = n y. Differentiating again gives (1 + x^2) d^2y/dx^2 + x dy/dx = n^2 y.",
+  "question_hi": "यदि y = (x + sqrt(1 + x^2))^n हो, तो (1 + x^2) d^2y/dx^2 + x dy/dx है",
+  "options_hi": [
+   "n^2 y",
+   "-n^2 y",
+   "-y",
+   "2x^2 y"
+  ],
+  "solution_hi": "dy/dx = n y/sqrt(1 + x^2) है, इसलिए sqrt(1 + x^2) dy/dx = n y है। पुनः अवकलन करने पर (1 + x^2) d^2y/dx^2 + x dy/dx = n^2 y मिलता है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Application of Derivatives",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The maximum distance from the origin of a point on the curve x = a sin t - b sin(at/b), y = a cos t - b cos(at/b), both a, b > 0, is",
+  "options": [
+   "a - b",
+   "a + b",
+   "sqrt(a^2 + b^2)",
+   "sqrt(a^2 - b^2)"
+  ],
+  "answer": 1,
+  "solution": "x^2 + y^2 = a^2 + b^2 - 2ab cos(t - at/b), whose maximum is (a + b)^2, so the maximum distance is a + b.",
+  "question_hi": "वक्र x = a sin t - b sin(at/b), y = a cos t - b cos(at/b), जहाँ a, b > 0 हैं, के किसी बिंदु की मूलबिंदु से अधिकतम दूरी है",
+  "options_hi": [
+   "a - b",
+   "a + b",
+   "sqrt(a^2 + b^2)",
+   "sqrt(a^2 - b^2)"
+  ],
+  "solution_hi": "x^2 + y^2 = a^2 + b^2 - 2ab cos(t - at/b) है, जिसका अधिकतम मान (a + b)^2 है, इसलिए अधिकतम दूरी a + b है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Definite Integration",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "integral from 0 to 10pi of |sin x| dx is",
+  "options": [
+   "20",
+   "8",
+   "10",
+   "18"
+  ],
+  "answer": 0,
+  "solution": "Each arch of |sin x| over an interval of length pi has area 2, and there are 10 such arches, so the integral is 20.",
+  "question_hi": "0 से 10pi तक |sin x| dx का समाकल है",
+  "options_hi": [
+   "20",
+   "8",
+   "10",
+   "18"
+  ],
+  "solution_hi": "pi लंबाई के अंतराल पर |sin x| के प्रत्येक चाप का क्षेत्रफल 2 है और ऐसे 10 चाप हैं, इसलिए समाकल 20 है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Definite Integration",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If I_n = integral from 0 to pi/4 of tan^n x dx, then lim (n -> infinity) n[I_n + I_{n-2}] equals",
+  "options": [
+   "1/2",
+   "1",
+   "infinity",
+   "zero"
+  ],
+  "answer": 1,
+  "solution": "I_n + I_{n-2} = integral from 0 to pi/4 of tan^(n-2) x sec^2 x dx = 1/(n - 1), so n[I_n + I_{n-2}] -> 1.",
+  "question_hi": "यदि I_n = 0 से pi/4 तक tan^n x dx का समाकल हो, तो lim (n -> infinity) n[I_n + I_{n-2}] बराबर है",
+  "options_hi": [
+   "1/2",
+   "1",
+   "अनंत",
+   "शून्य"
+  ],
+  "solution_hi": "I_n + I_{n-2} = 0 से pi/4 तक tan^(n-2) x sec^2 x dx का समाकल = 1/(n - 1) है, इसलिए n[I_n + I_{n-2}] -> 1 है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Definite Integration",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "integral from -pi to pi of 2x(1 + sin x)/(1 + cos^2 x) dx is",
+  "options": [
+   "pi^2/4",
+   "pi^2",
+   "zero",
+   "pi/2"
+  ],
+  "answer": 1,
+  "solution": "The part 2x/(1 + cos^2 x) is odd and integrates to zero. For the even part, symmetry x -> pi - x on [0, pi] gives integral 0 to pi of 2x sin x/(1 + cos^2 x) dx = pi^2/2, so over [-pi, pi] the value is pi^2.",
+  "question_hi": "-pi से pi तक 2x(1 + sin x)/(1 + cos^2 x) dx का समाकल है",
+  "options_hi": [
+   "pi^2/4",
+   "pi^2",
+   "शून्य",
+   "pi/2"
+  ],
+  "solution_hi": "भाग 2x/(1 + cos^2 x) विषम है और इसका समाकल शून्य है। सम भाग के लिए [0, pi] पर x -> pi - x सममिति से 0 से pi तक 2x sin x/(1 + cos^2 x) dx का समाकल pi^2/2 मिलता है, इसलिए [-pi, pi] पर मान pi^2 है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Definite Integration",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If y = f(x) makes positive intercepts of 2 and 0 units on the x and y axes respectively and encloses an area of 3/4 square unit with the axes, then integral from 0 to 2 of x f'(x) dx is",
+  "options": [
+   "3/2",
+   "1",
+   "5/4",
+   "-3/4"
+  ],
+  "answer": 3,
+  "solution": "Integration by parts: integral 0 to 2 of x f'(x) dx = [x f(x)] from 0 to 2 - integral 0 to 2 of f(x) dx = 0 - 3/4 = -3/4, since f(2) = 0 and the enclosed area is 3/4.",
+  "question_hi": "यदि y = f(x) x और y अक्षों पर क्रमशः 2 और 0 इकाई के धनात्मक अंतःखंड बनाता है और अक्षों के साथ 3/4 वर्ग इकाई क्षेत्रफल घेरता है, तो 0 से 2 तक x f'(x) dx का समाकल है",
+  "options_hi": [
+   "3/2",
+   "1",
+   "5/4",
+   "-3/4"
+  ],
+  "solution_hi": "खंडशः समाकलन से 0 से 2 तक x f'(x) dx का समाकल = [x f(x)] (0 से 2) - 0 से 2 तक f(x) dx का समाकल = 0 - 3/4 = -3/4 है, क्योंकि f(2) = 0 है और घिरा क्षेत्रफल 3/4 है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The order and degree of the differential equation (1 + 3 dy/dx)^(2/3) = 4 d^3y/dx^3 are",
+  "options": [
+   "(1, 2/3)",
+   "(3, 1)",
+   "(3, 3)",
+   "(1, 2)"
+  ],
+  "answer": 2,
+  "solution": "Cubing both sides gives (1 + 3 dy/dx)^2 = 64 (d^3y/dx^3)^3, so the order is 3 and the degree is 3.",
+  "question_hi": "अवकल समीकरण (1 + 3 dy/dx)^(2/3) = 4 d^3y/dx^3 की कोटि और घात हैं",
+  "options_hi": [
+   "(1, 2/3)",
+   "(3, 1)",
+   "(3, 3)",
+   "(1, 2)"
+  ],
+  "solution_hi": "दोनों पक्षों का घन करने पर (1 + 3 dy/dx)^2 = 64 (d^3y/dx^3)^3 मिलता है, इसलिए कोटि 3 और घात 3 है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The solution of the equation d^2y/dx^2 = e^(-2x) is",
+  "options": [
+   "e^(-2x)/4",
+   "e^(-2x)/4 + cx + d",
+   "(1/4)e^(-2x) + cx^2 + d",
+   "(1/4)e^(-4x) + cx + d"
+  ],
+  "answer": 1,
+  "solution": "Integrating twice: dy/dx = -e^(-2x)/2 + c and y = e^(-2x)/4 + cx + d.",
+  "question_hi": "समीकरण d^2y/dx^2 = e^(-2x) का हल है",
+  "options_hi": [
+   "e^(-2x)/4",
+   "e^(-2x)/4 + cx + d",
+   "(1/4)e^(-2x) + cx^2 + d",
+   "(1/4)e^(-4x) + cx + d"
+  ],
+  "solution_hi": "दो बार समाकलन करने पर dy/dx = -e^(-2x)/2 + c और y = e^(-2x)/4 + cx + d मिलता है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Differentiation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "f(x) and g(x) are two differentiable functions on [0, 2] such that f''(x) - g''(x) = 0, f'(1) = 2g'(1) = 4, f(2) = 3g(2) = 9. Then f(x) - g(x) at x = 3/2 is",
+  "options": [
+   "0",
+   "2",
+   "10",
+   "5"
+  ],
+  "answer": 3,
+  "solution": "Let h = f - g. Then h'' = 0, h'(1) = 4 - 2 = 2 and h(2) = 9 - 3 = 6, so h(x) = 2x + 2 and h(3/2) = 5.",
+  "question_hi": "f(x) और g(x) [0, 2] पर दो अवकलनीय फलन हैं जिनके लिए f''(x) - g''(x) = 0, f'(1) = 2g'(1) = 4, f(2) = 3g(2) = 9 है। तब x = 3/2 पर f(x) - g(x) है",
+  "options_hi": [
+   "0",
+   "2",
+   "10",
+   "5"
+  ],
+  "solution_hi": "h = f - g रखें। तब h'' = 0, h'(1) = 4 - 2 = 2 और h(2) = 9 - 3 = 6 है, इसलिए h(x) = 2x + 2 और h(3/2) = 5 है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Vectors",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If |a| = 4, |b| = 2 and the angle between vectors a and b is pi/6, then (a x b)^2 is equal to",
+  "options": [
+   "48",
+   "16",
+   "vector a",
+   "none of these"
+  ],
+  "answer": 1,
+  "solution": "|a x b| = 4 x 2 x sin(pi/6) = 4, so (a x b)^2 = |a x b|^2 = 16.",
+  "question_hi": "यदि |a| = 4, |b| = 2 हो और सदिशों a और b के बीच कोण pi/6 हो, तो (a x b)^2 बराबर है",
+  "options_hi": [
+   "48",
+   "16",
+   "सदिश a",
+   "इनमें से कोई नहीं"
+  ],
+  "solution_hi": "|a x b| = 4 x 2 x sin(pi/6) = 4 है, इसलिए (a x b)^2 = |a x b|^2 = 16 है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Vectors",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If a, b, c are vectors such that the scalar triple product [a b c] = 4, then [a x b, b x c, c x a] =",
+  "options": [
+   "16",
+   "64",
+   "4",
+   "8"
+  ],
+  "answer": 0,
+  "solution": "[a x b, b x c, c x a] = [a b c]^2 = 4^2 = 16.",
+  "question_hi": "यदि सदिशों a, b, c के लिए अदिश त्रिगुणनफल [a b c] = 4 हो, तो [a x b, b x c, c x a] =",
+  "options_hi": [
+   "16",
+   "64",
+   "4",
+   "8"
+  ],
+  "solution_hi": "[a x b, b x c, c x a] = [a b c]^2 = 4^2 = 16 है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Vectors",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If a, b, c are vectors such that a + b + c = 0 and |a| = 7, |b| = 5, |c| = 3, then the angle between vectors b and c is",
+  "options": [
+   "60 degrees",
+   "30 degrees",
+   "45 degrees",
+   "90 degrees"
+  ],
+  "answer": 0,
+  "solution": "a = -(b + c), so 49 = 25 + 9 + 2(5)(3)cos(theta), giving cos(theta) = 1/2 and theta = 60 degrees.",
+  "question_hi": "यदि सदिशों a, b, c के लिए a + b + c = 0 और |a| = 7, |b| = 5, |c| = 3 हो, तो सदिशों b और c के बीच कोण है",
+  "options_hi": [
+   "60 डिग्री",
+   "30 डिग्री",
+   "45 डिग्री",
+   "90 डिग्री"
+  ],
+  "solution_hi": "a = -(b + c) है, इसलिए 49 = 25 + 9 + 2(5)(3)cos(theta), जिससे cos(theta) = 1/2 और theta = 60 डिग्री मिलता है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Vectors",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If |a| = 5, |b| = 4, |c| = 3 and a + b + c = 0, what is the value of |a.b + b.c + c.a|?",
+  "options": [
+   "25",
+   "50",
+   "-25",
+   "-50"
+  ],
+  "answer": 0,
+  "solution": "0 = |a + b + c|^2 = 25 + 16 + 9 + 2(a.b + b.c + c.a), so a.b + b.c + c.a = -25 and its absolute value is 25.",
+  "question_hi": "यदि |a| = 5, |b| = 4, |c| = 3 और a + b + c = 0 हो, तो |a.b + b.c + c.a| का मान क्या है?",
+  "options_hi": [
+   "25",
+   "50",
+   "-25",
+   "-50"
+  ],
+  "solution_hi": "0 = |a + b + c|^2 = 25 + 16 + 9 + 2(a.b + b.c + c.a) है, इसलिए a.b + b.c + c.a = -25 और इसका निरपेक्ष मान 25 है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Vectors",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "a = 3i - 5j and b = 6i + 3j are two vectors and c is a vector such that c = a x b, then |a| : |b| : |c| is",
+  "options": [
+   "sqrt(34) : sqrt(45) : sqrt(39)",
+   "sqrt(34) : sqrt(45) : 39",
+   "34 : 39 : 45",
+   "39 : 35 : 34"
+  ],
+  "answer": 1,
+  "solution": "|a| = sqrt(9 + 25) = sqrt(34), |b| = sqrt(36 + 9) = sqrt(45), and |c| = |3 x 3 - (-5) x 6| = 39.",
+  "question_hi": "a = 3i - 5j और b = 6i + 3j दो सदिश हैं और c एक सदिश है जिसके लिए c = a x b है, तो |a| : |b| : |c| है",
+  "options_hi": [
+   "sqrt(34) : sqrt(45) : sqrt(39)",
+   "sqrt(34) : sqrt(45) : 39",
+   "34 : 39 : 45",
+   "39 : 35 : 34"
+  ],
+  "solution_hi": "|a| = sqrt(9 + 25) = sqrt(34), |b| = sqrt(36 + 9) = sqrt(45) और |c| = |3 x 3 - (-5) x 6| = 39 है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Statics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The sum of two forces is 18 N and the resultant, whose direction is at right angles to the smaller force, is 12 N. The magnitudes of the two forces are",
+  "options": [
+   "13, 5",
+   "12, 6",
+   "14, 4",
+   "11, 7"
+  ],
+  "answer": 0,
+  "solution": "Let the smaller force be P; the other is 18 - P. Since the resultant 12 is perpendicular to P, (18 - P)^2 = 12^2 + P^2, giving P = 5 and the other force 13.",
+  "question_hi": "दो बलों का योग 18 N है और परिणामी बल, जिसकी दिशा छोटे बल के लंबवत है, 12 N है। दोनों बलों के परिमाण हैं",
+  "options_hi": [
+   "13, 5",
+   "12, 6",
+   "14, 4",
+   "11, 7"
+  ],
+  "solution_hi": "छोटा बल P मानें; दूसरा बल 18 - P है। परिणामी 12, P के लंबवत है, इसलिए (18 - P)^2 = 12^2 + P^2, जिससे P = 5 और दूसरा बल 13 मिलता है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Three Dimensional Geometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A plane which passes through the point (3, 2, 0) and the line (x - 4)/1 = (y - 7)/5 = (z - 4)/4 is",
+  "options": [
+   "x - y + z = 1",
+   "x + y + z = 5",
+   "x + 2y - z = 1",
+   "2x - y + z = 5"
+  ],
+  "answer": 0,
+  "solution": "x - y + z = 1 passes through (3, 2, 0) and (4, 7, 4), and its normal (1, -1, 1) is perpendicular to the line direction (1, 5, 4), so it contains the line.",
+  "question_hi": "बिंदु (3, 2, 0) और रेखा (x - 4)/1 = (y - 7)/5 = (z - 4)/4 से गुजरने वाला तल है",
+  "options_hi": [
+   "x - y + z = 1",
+   "x + y + z = 5",
+   "x + 2y - z = 1",
+   "2x - y + z = 5"
+  ],
+  "solution_hi": "x - y + z = 1 बिंदुओं (3, 2, 0) और (4, 7, 4) से गुजरता है और इसका अभिलंब (1, -1, 1) रेखा की दिशा (1, 5, 4) के लंबवत है, इसलिए इसमें रेखा स्थित है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Three Dimensional Geometry",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The direction ratios of the normal to the plane through (1, 0, 0), (0, 1, 0) which makes an angle pi/4 with the plane x + y = 3 are",
+  "options": [
+   "1, sqrt(2), 1",
+   "1, 1, sqrt(2)",
+   "1, 1, 2",
+   "sqrt(2), 1, 1"
+  ],
+  "answer": 1,
+  "solution": "Let the normal be (a, b, c). Passing through both points gives a = b. The angle with plane x + y = 3 gives cos(pi/4) = 2a/(sqrt(2) sqrt(2a^2 + c^2)), so c^2 = 2a^2 and the direction ratios are 1, 1, sqrt(2).",
+  "question_hi": "(1, 0, 0), (0, 1, 0) से गुजरने वाले और तल x + y = 3 से pi/4 कोण बनाने वाले तल के अभिलंब के दिक्-अनुपात हैं",
+  "options_hi": [
+   "1, sqrt(2), 1",
+   "1, 1, sqrt(2)",
+   "1, 1, 2",
+   "sqrt(2), 1, 1"
+  ],
+  "solution_hi": "अभिलंब (a, b, c) मानें। दोनों बिंदुओं से गुजरने से a = b मिलता है। तल x + y = 3 से कोण से cos(pi/4) = 2a/(sqrt(2) sqrt(2a^2 + c^2)) मिलता है, इसलिए c^2 = 2a^2 और दिक्-अनुपात 1, 1, sqrt(2) हैं।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A problem in mathematics is given to three students A, B, C and their respective probabilities of solving the problem are 1/2, 1/3 and 1/4. The probability that the problem is solved is",
+  "options": [
+   "3/4",
+   "1/2",
+   "2/3",
+   "1/3"
+  ],
+  "answer": 0,
+  "solution": "P(solved) = 1 - (1 - 1/2)(1 - 1/3)(1 - 1/4) = 1 - (1/2)(2/3)(3/4) = 3/4.",
+  "question_hi": "गणित की एक समस्या तीन छात्रों A, B, C को दी जाती है और उनके समस्या हल करने की प्रायिकताएँ क्रमशः 1/2, 1/3 और 1/4 हैं। समस्या हल होने की प्रायिकता है",
+  "options_hi": [
+   "3/4",
+   "1/2",
+   "2/3",
+   "1/3"
+  ],
+  "solution_hi": "P(हल) = 1 - (1 - 1/2)(1 - 1/3)(1 - 1/4) = 1 - (1/2)(2/3)(3/4) = 3/4 है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2002,
+  "source": "AIEEE 2002 Mathematics https://jee.aktira.app/papers/2002/off/maths",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A and B are events such that P(A union B) = 3/4, P(A intersection B) = 1/4, P(not A) = 2/3, then P(not A intersection B) is",
+  "options": [
+   "5/12",
+   "3/8",
+   "5/8",
+   "1/4"
+  ],
+  "answer": 0,
+  "solution": "P(A) = 1/3, so P(B) = P(A union B) - P(A) + P(A intersection B) = 3/4 - 1/3 + 1/4 = 2/3. Hence P(not A intersection B) = P(B) - P(A intersection B) = 2/3 - 1/4 = 5/12.",
+  "question_hi": "A और B ऐसी घटनाएँ हैं कि P(A union B) = 3/4, P(A intersection B) = 1/4, P(not A) = 2/3 है, तो P(not A intersection B) है",
+  "options_hi": [
+   "5/12",
+   "3/8",
+   "5/8",
+   "1/4"
+  ],
+  "solution_hi": "P(A) = 1/3 है, इसलिए P(B) = P(A union B) - P(A) + P(A intersection B) = 3/4 - 1/3 + 1/4 = 2/3 है। अतः P(not A intersection B) = P(B) - P(A intersection B) = 2/3 - 1/4 = 5/12 है।"
+ }
+]

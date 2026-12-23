@@ -1,0 +1,158 @@
+[
+  {
+    "exam": "GATE-EE",
+    "year": 2018,
+    "source": "GATE EE 2018 paper, ExamSIDE https://questions.examside.com/past-years/gate/question/let-f-be-a-real-valued-function-of-a-real-variable-defined-a-gate-ee-engineering-mathematics-ocusmyfjn3z56igj ; independently solved",
+    "subject": "Engineering Mathematics",
+    "topic": "Differentiability",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "question": "Let f be a real-valued function of a real variable defined as f(x)=x² for x ≥ 0, and f(x)=−x² for x < 0. Which one of the following statements is true?",
+    "options": [
+      "f(x) is discontinuous at x=0",
+      "f(x) is continuous but not differentiable at x=0",
+      "f(x) is differentiable but its first derivative is not continuous at x=0",
+      "f(x) is differentiable but its first derivative is not differentiable at x=0"
+    ],
+    "answer": 3,
+    "solution": "f(x)=x|x| and f′(x)=2|x|, so f is differentiable and f′ is continuous, but f′ has a corner at 0 and is not differentiable there. Hence option D.",
+    "question_hi": "माना f वास्तविक चर का वास्तविक-मान फलन है, जहाँ x ≥ 0 के लिए f(x)=x² और x < 0 के लिए f(x)=−x² है। निम्नलिखित में से कौन-सा कथन सत्य है?",
+    "options_hi": [
+      "f(x), x=0 पर असंतत है",
+      "f(x) संतत है परंतु x=0 पर अवकलनीय नहीं है",
+      "f(x) अवकलनीय है परंतु उसका पहला अवकलज x=0 पर संतत नहीं है",
+      "f(x) अवकलनीय है परंतु उसका पहला अवकलज x=0 पर अवकलनीय नहीं है"
+    ],
+    "solution_hi": "f(x)=x|x| और f′(x)=2|x| है, इसलिए f अवकलनीय है और f′ संतत है, परंतु f′ में 0 पर कोण है और वह वहाँ अवकलनीय नहीं है। अतः विकल्प D सही है।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 2018,
+    "source": "GATE EE 2018 paper, QualifyGate https://www.qualifygate.com/gate-previous-years-papers/ee/2018/ ; independently solved",
+    "subject": "Power Systems",
+    "topic": "Fault analysis",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "question": "The positive, negative and zero sequence impedances of a three phase generator are Z₁, Z₂ and Z₀ respectively. For a line-to-line fault with fault impedance Z_f, the fault current is I_f1 = kI_f, where I_f is the fault current with zero fault impedance. The relation between Z_f and k is",
+    "options": [
+      "Z_f = (Z₁+Z₂)(1−k)/k",
+      "Z_f = (Z₁+Z₂)(1+k)/k",
+      "Z_f = (Z₁+Z₂)k/(1−k)",
+      "Z_f = (Z₁+Z₂)k/(1+k)"
+    ],
+    "answer": 0,
+    "solution": "Line-to-line fault current is proportional to 1/(Z₁+Z₂+Z_f), while with Z_f=0 it is proportional to 1/(Z₁+Z₂). Hence k=(Z₁+Z₂)/(Z₁+Z₂+Z_f), giving Z_f=(Z₁+Z₂)(1−k)/k. Option A.",
+    "question_hi": "त्रि-फेज़ जनित्र की धनात्मक, ऋणात्मक और शून्य अनुक्रम प्रतिबाधाएँ क्रमशः Z₁, Z₂ और Z₀ हैं। दोष प्रतिबाधा Z_f वाले लाइन-से-लाइन दोष के लिए दोष धारा I_f1 = kI_f है, जहाँ I_f शून्य दोष प्रतिबाधा पर दोष धारा है। Z_f और k के बीच संबंध है",
+    "options_hi": [
+      "Z_f = (Z₁+Z₂)(1−k)/k",
+      "Z_f = (Z₁+Z₂)(1+k)/k",
+      "Z_f = (Z₁+Z₂)k/(1−k)",
+      "Z_f = (Z₁+Z₂)k/(1+k)"
+    ],
+    "solution_hi": "लाइन-से-लाइन दोष धारा 1/(Z₁+Z₂+Z_f) के समानुपाती है, जबकि Z_f=0 पर 1/(Z₁+Z₂) के समानुपाती है। इसलिए k=(Z₁+Z₂)/(Z₁+Z₂+Z_f), जिससे Z_f=(Z₁+Z₂)(1−k)/k मिलता है। विकल्प A सही है।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 2018,
+    "source": "GATE EE 2018 paper, QualifyGate https://www.qualifygate.com/gate-previous-years-papers/ee/2018/ ; independently solved",
+    "subject": "Power Systems",
+    "topic": "Newton-Raphson load flow",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "question": "The per-unit power output of a salient-pole generator which is connected to an infinite bus, is given by the expression, P = 1.4 sinδ + 0.15 sin2δ, where δ is the load angle. Newton-Raphson method is used to calculate the value of δ for P = 0.8 pu. If the initial guess is 30°, then its value (in degree) at the end of the first iteration is",
+    "options": [
+      "15°",
+      "28.48°",
+      "28.74°",
+      "31.20°"
+    ],
+    "answer": 2,
+    "solution": "f(δ)=1.4sinδ+0.15sin2δ−0.8. At 30°, f≈0.0299 and f′=1.4cosδ+0.3cos2δ≈1.3624 per radian. Correction −f/f′≈−0.02195 rad≈−1.26°, so δ≈28.74°. Hence option C.",
+    "question_hi": "अनंत बस से जुड़े प्रमुख-ध्रुव जनित्र का प्रति-इकाई शक्ति निर्गम P = 1.4 sinδ + 0.15 sin2δ है, जहाँ δ भार कोण है। P = 0.8 pu के लिए δ का मान न्यूटन-रैफ्सन विधि से निकाला जाता है। यदि प्रारंभिक अनुमान 30° हो, तो पहले पुनरावर्तन के अंत में उसका मान (डिग्री में) है",
+    "options_hi": [
+      "15°",
+      "28.48°",
+      "28.74°",
+      "31.20°"
+    ],
+    "solution_hi": "f(δ)=1.4sinδ+0.15sin2δ−0.8 है। 30° पर f≈0.0299 और f′≈1.3624 प्रति रेडियन है। संशोधन −f/f′≈−1.26° है, इसलिए δ≈28.74° मिलता है। अतः विकल्प C सही है।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 2018,
+    "source": "GATE EE 2018 paper, QualifyGate https://www.qualifygate.com/gate-previous-years-papers/ee/2018/ ; independently solved",
+    "subject": "Control Systems",
+    "topic": "State equations",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "question": "Consider a system governed by the following equations dx₁(t)/dt = x₂(t) − x₁(t), dx₂(t)/dt = x₁(t) − x₂(t). The initial conditions are such that x₁(0) < x₂(0) < ∞. Let x₁f = lim(t→∞) x₁(t) and x₂f = lim(t→∞) x₂(t). Which one of the following is true?",
+    "options": [
+      "x₁f < x₂f < ∞",
+      "x₂f < x₁f < ∞",
+      "x₁f = x₂f < ∞",
+      "x₁f = x₂f = ∞"
+    ],
+    "answer": 2,
+    "solution": "Adding equations, x₁+x₂ is constant. Subtracting, difference d=x₂−x₁ satisfies dd/dt=−2d, so d→0. Hence both tend to the same finite limit, half the initial sum. Option C.",
+    "question_hi": "निम्नलिखित समीकरणों से नियंत्रित तंत्र पर विचार कीजिए: dx₁(t)/dt = x₂(t) − x₁(t), dx₂(t)/dt = x₁(t) − x₂(t)। प्रारंभिक शर्तें ऐसी हैं कि x₁(0) < x₂(0) < ∞ है। माना x₁f = lim(t→∞) x₁(t) और x₂f = lim(t→∞) x₂(t) है। निम्नलिखित में से कौन-सा सत्य है?",
+    "options_hi": [
+      "x₁f < x₂f < ∞",
+      "x₂f < x₁f < ∞",
+      "x₁f = x₂f < ∞",
+      "x₁f = x₂f = ∞"
+    ],
+    "solution_hi": "समीकरण जोड़ने पर x₁+x₂ अचर रहता है। अंतर d=x₂−x₁ के लिए dd/dt=−2d है, इसलिए d→0 होता है। अतः दोनों समान परिमित सीमा की ओर जाते हैं। विकल्प C सही है।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 2018,
+    "source": "GATE EE 2018 paper, QualifyGate https://www.qualifygate.com/gate-previous-years-papers/ee/2018/ ; independently solved",
+    "subject": "Signals and Systems",
+    "topic": "Sampling and energy",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "question": "Consider the two continuous-time signals defined below: x₁(t) = |t| for −1 ≤ t ≤ 1, 0 otherwise; x₂(t) = 1−|t| for −1 ≤ t ≤ 1, 0 otherwise. These signals are sampled with a sampling period of T=0.25 seconds to obtain discrete-time signals x₁[n] and x₂[n], respectively. Which one of the following statements is true?",
+    "options": [
+      "The energy of x₁[n] is greater than the energy of x₂[n]",
+      "The energy of x₂[n] is greater than the energy of x₁[n]",
+      "x₁[n] and x₂[n] have equal energies",
+      "Neither x₁[n] nor x₂[n] is a finite-energy signal"
+    ],
+    "answer": 0,
+    "solution": "Samples of x₁ are 1,0.75,0.5,0.25,0,0.25,0.5,0.75,1 with energy 3.75. Samples of x₂ are 0,0.25,0.5,0.75,1,0.75,0.5,0.25,0 with energy 2.75. Hence x₁[n] energy is greater. Option A.",
+    "question_hi": "दो सतत-समय संकेतों पर विचार कीजिए: −1 ≤ t ≤ 1 के लिए x₁(t) = |t|, अन्यथा 0; −1 ≤ t ≤ 1 के लिए x₂(t) = 1−|t|, अन्यथा 0। इन संकेतों को T=0.25 सेकंड प्रतिचयन अवधि से प्रतिचयित करके क्रमशः x₁[n] और x₂[n] प्राप्त किए जाते हैं। निम्नलिखित में से कौन-सा कथन सत्य है?",
+    "options_hi": [
+      "x₁[n] की ऊर्जा x₂[n] की ऊर्जा से अधिक है",
+      "x₂[n] की ऊर्जा x₁[n] की ऊर्जा से अधिक है",
+      "x₁[n] और x₂[n] की ऊर्जाएँ बराबर हैं",
+      "न x₁[n] और न x₂[n] परिमित-ऊर्जा संकेत है"
+    ],
+    "solution_hi": "x₁ के प्रतिदर्शों की ऊर्जा 3.75 है और x₂ के प्रतिदर्शों की ऊर्जा 2.75 है। इसलिए x₁[n] की ऊर्जा अधिक है। विकल्प A सही है।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 2018,
+    "source": "GATE EE 2018 paper, QualifyGate https://www.qualifygate.com/gate-previous-years-papers/ee/2018/ ; independently solved",
+    "subject": "Engineering Mathematics",
+    "topic": "Directional derivative",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "question": "The value of the directional derivative of the function φ(x,y,z)=xy²+yz²+zx² at the point (2,−1,1) in the direction of the vector p=i+2j+2k is",
+    "options": [
+      "1",
+      "0.95",
+      "0.93",
+      "0.9"
+    ],
+    "answer": 0,
+    "solution": "∇φ=(y²+2zx, 2xy+z², 2yz+x²). At (2,−1,1), ∇φ=(5,−3,2). Unit vector along p is (1,2,2)/3. Directional derivative=(5−6+4)/3=1. Hence option A.",
+    "question_hi": "बिंदु (2,−1,1) पर सदिश p=i+2j+2k की दिशा में फलन φ(x,y,z)=xy²+yz²+zx² के दिशात्मक अवकलज का मान है",
+    "options_hi": [
+      "1",
+      "0.95",
+      "0.93",
+      "0.9"
+    ],
+    "solution_hi": "∇φ=(y²+2zx, 2xy+z², 2yz+x²) है। (2,−1,1) पर ∇φ=(5,−3,2) है। p की दिशा में इकाई सदिश (1,2,2)/3 है। दिशात्मक अवकलज=(5−6+4)/3=1 है। अतः विकल्प A सही है।"
+  }
+]

@@ -1,0 +1,184 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2017,
+  "source": "GATE EC 2017 Set 2, GA Q7 — https://gateforumonline.com/wp-content/uploads/2021/09/EC-GATE-2017-Set-2.pdf",
+  "subject": "General Aptitude",
+  "topic": "Counting",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Number of 3-digit numbers such that digit 1 is never immediate right of 2 is",
+  "options": [
+   "781",
+   "791",
+   "881",
+   "891"
+  ],
+  "answer": 2,
+  "solution": "900 total; '21' first places 10, last places 9, no overlap; 900-19=881.",
+  "question_hi": "ऐसी 3-अंकीय संख्याओं की संख्या जिनमें 1 कभी 2 के ठीक दाईं ओर न हो, है",
+  "options_hi": [
+   "781",
+   "791",
+   "881",
+   "891"
+  ],
+  "solution_hi": "कुल 900; '21' से 19 संख्याएँ हटती हैं, अतः 881।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2017,
+  "source": "GATE EC 2017 Set 2, EC Q26 — https://gateforumonline.com/wp-content/uploads/2021/09/EC-GATE-2017-Set-2.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Vector Calculus",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If F = a_x(3y - k1 z) + a_y(k2 x - 2z) - a_z(k3 y + z) is irrotational, k1,k2,k3 respectively are",
+  "options": [
+   "0.3, -2.5, 0.5",
+   "0.0, 3.0, 2.0",
+   "0.3, 0.33, 0.5",
+   "4.0, 3.0, 2.0"
+  ],
+  "answer": 1,
+  "solution": "curl F=(2-k3,-k1,k2-3)=0 gives k1=0,k2=3,k3=2.",
+  "question_hi": "यदि F = a_x(3y - k1 z) + a_y(k2 x - 2z) - a_z(k3 y + z) अघूर्णी है, तो k1,k2,k3 क्रमशः हैं",
+  "options_hi": [
+   "0.3, -2.5, 0.5",
+   "0.0, 3.0, 2.0",
+   "0.3, 0.33, 0.5",
+   "4.0, 3.0, 2.0"
+  ],
+  "solution_hi": "curl F=(2-k3,-k1,k2-3)=0 से k1=0,k2=3,k3=2।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2017,
+  "source": "GATE EC 2017 Set 2, EC Q31 — https://gateforumonline.com/wp-content/uploads/2021/09/EC-GATE-2017-Set-2.pdf",
+  "subject": "Engineering Mathematics",
+  "topic": "Double Integrals",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Values of ∫_0^1∫_0^1 (x-y)/(x+y)^3 dy dx and ∫_0^1∫_0^1 (x-y)/(x+y)^3 dx dy are",
+  "options": [
+   "same and equal to 0.5",
+   "same and equal to -0.5",
+   "0.5 and -0.5, respectively",
+   "-0.5 and 0.5, respectively"
+  ],
+  "answer": 2,
+  "solution": "Inner y integral 1/(x+1)^2 integrates to 1/2; swapping x,y flips sign.",
+  "question_hi": "∫_0^1∫_0^1 (x-y)/(x+y)^3 dy dx और ∫_0^1∫_0^1 (x-y)/(x+y)^3 dx dy के मान हैं",
+  "options_hi": [
+   "समान, 0.5",
+   "समान, -0.5",
+   "क्रमशः 0.5 और -0.5",
+   "क्रमशः -0.5 और 0.5"
+  ],
+  "solution_hi": "पहला समाकल 1/2 है; x,y बदलने से चिह्न बदलता है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2017,
+  "source": "GATE EC 2017 Set 2, EC Q52 — https://gateforumonline.com/wp-content/uploads/2021/09/EC-GATE-2017-Set-2.pdf",
+  "subject": "Electromagnetics",
+  "topic": "Waveguides",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Standard air-filled rectangular waveguides of dimensions a = 2.29 cm and b = 1.02 cm are designed for radar applications. It is desired that these waveguides operate only in the dominant TE10 mode with the operating frequency at least 25% above the cut-off frequency of the TE10 mode but not higher than 95% of the next higher cutoff frequency. The range of the allowable operating frequency f is",
+  "options": [
+   "8.19 GHz ≤ f ≤ 13.1 GHz",
+   "8.19 GHz ≤ f ≤ 12.45 GHz",
+   "6.55 GHz ≤ f ≤ 13.1 GHz",
+   "1.64 GHz ≤ f ≤ 10.24 GHz"
+  ],
+  "answer": 1,
+  "solution": "TE10 cut-off c/2a=6.55 GHz lower 8.19; next TE20 13.1 GHz upper 0.95×13.1=12.45.",
+  "question_hi": "a = 2.29 cm और b = 1.02 cm विमाओं वाले मानक वायु-भरे आयताकार waveguides radar अनुप्रयोगों के लिए बनाए गए हैं। इच्छा है कि ये waveguides केवल dominant TE10 mode में कार्य करें, operating frequency TE10 mode की cut-off frequency से कम-से-कम 25% अधिक हो लेकिन अगले उच्चतर cutoff frequency के 95% से अधिक न हो। अनुमेय operating frequency f का परिसर है",
+  "options_hi": [
+   "8.19 GHz ≤ f ≤ 13.1 GHz",
+   "8.19 GHz ≤ f ≤ 12.45 GHz",
+   "6.55 GHz ≤ f ≤ 13.1 GHz",
+   "1.64 GHz ≤ f ≤ 10.24 GHz"
+  ],
+  "solution_hi": "TE10 कट-ऑफ 6.55 GHz, निचली सीमा 8.19; अगली TE20 13.1 GHz, ऊपरी सीमा 12.45 GHz।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2017,
+  "source": "GATE EC 2017 Set 2, Q43 — https://questions.examside.com/past-years/gate/question/the-general-solution-of-the-differential-equation-d2y-over-d-gate-ece-2017-set-2-marks-1-r13guldhkmdkoctz.htm",
+  "subject": "Engineering Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The general solution of the differential equation d²y/dx² + 2dy/dx - 5y = 0 in terms of arbitrary constants K1 and K2 is",
+  "options": [
+   "K1e^{(-1+√6)x} + K2e^{(-1-√6)x}",
+   "K1e^{(-1+√8)x} + K2e^{(-1-√8)x}",
+   "K1e^{(-2+√6)x} + K2e^{(-2-√6)x}",
+   "K1e^{(-2+√8)x} + K2e^{(-2-√8)x}"
+  ],
+  "answer": 0,
+  "solution": "Auxiliary equation m²+2m-5=0 gives m=(-2±√24)/2=-1±√6, so y=K1e^{(-1+√6)x}+K2e^{(-1-√6)x}.",
+  "question_hi": "स्वेच्छ अचर K1 और K2 के पदों में अवकल समीकरण d²y/dx² + 2dy/dx - 5y = 0 का व्यापक हल है",
+  "options_hi": [
+   "K1e^{(-1+√6)x} + K2e^{(-1-√6)x}",
+   "K1e^{(-1+√8)x} + K2e^{(-1-√8)x}",
+   "K1e^{(-2+√6)x} + K2e^{(-2-√6)x}",
+   "K1e^{(-2+√8)x} + K2e^{(-2-√8)x}"
+  ],
+  "solution_hi": "सहायक समीकरण m²+2m-5=0 से m=(-2±√24)/2=-1±√6 मिलता है, अतः y=K1e^{(-1+√6)x}+K2e^{(-1-√6)x}।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2017,
+  "source": "GATE EC 2017 Set 2, Q44 — https://questions.examside.com/past-years/gate/question/the-residues-of-a-function-fleft-z-right-1-over-left-z-4-rig-gate-ece-2017-set-2-marks-1-iecrsaa0pndbpysc.htm",
+  "subject": "Engineering Mathematics",
+  "topic": "Complex Variables - Residues",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The residues of a function f(z) = 1/((z-4)(z+1)^3) are",
+  "options": [
+   "-1/27 and -1/125",
+   "1/125 and -1/125",
+   "-1/27 and 1/5",
+   "1/125 and -1/5"
+  ],
+  "answer": 1,
+  "solution": "At simple pole z=4, residue=1/(5^3)=1/125. At triple pole z=-1, residue=(1/2!)·d²/dz²[1/(z-4)] at z=-1 = 1/(-5)^3=-1/125.",
+  "question_hi": "फलन f(z) = 1/((z-4)(z+1)^3) के residues हैं",
+  "options_hi": [
+   "-1/27 और -1/125",
+   "1/125 और -1/125",
+   "-1/27 और 1/5",
+   "1/125 और -1/5"
+  ],
+  "solution_hi": "सरल pole z=4 पर residue=1/(5^3)=1/125 है। त्रिक pole z=-1 पर residue=(1/2!)·d²/dz²[1/(z-4)], z=-1 पर, =1/(-5)^3=-1/125 है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2017,
+  "source": "GATE EC 2017 Set 2, Q45 — https://questions.examside.com/past-years/gate/question/an-integral-rm-i-over-a-counter-clock-wise-circle-c-is-given-gate-ece-2017-set-2-marks-2-g7ke1h8inw8yo4ly.htm",
+  "subject": "Engineering Mathematics",
+  "topic": "Complex Variables - Contour Integral",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An integral I over a counter clockwise circle C is given by I = ∮_C ((z²-1)/(z²+1))e^z dz. If C is defined as |z| = 3, then the value of I is",
+  "options": [
+   "-πi sin(1)",
+   "-2πi sin(1)",
+   "-3πi sin(1)",
+   "-4πi sin(1)"
+  ],
+  "answer": 3,
+  "solution": "Poles z=±i lie inside |z|=3. Residues are ie^i at z=i and -ie^{-i} at z=-i, summing to -2sin(1). Hence I=2πi(-2sin1)=-4πi sin(1).",
+  "question_hi": "वामावर्त वृत्त C पर समाकल I = ∮_C ((z²-1)/(z²+1))e^z dz दिया गया है। यदि C, |z| = 3 द्वारा परिभाषित है, तो I का मान है",
+  "options_hi": [
+   "-πi sin(1)",
+   "-2πi sin(1)",
+   "-3πi sin(1)",
+   "-4πi sin(1)"
+  ],
+  "solution_hi": "Pole z=±i, |z|=3 के अंदर हैं। Residues z=i पर ie^i और z=-i पर -ie^{-i} हैं, जिनका योग -2sin(1) है। अतः I=2πi(-2sin1)=-4πi sin(1)।"
+ }
+]

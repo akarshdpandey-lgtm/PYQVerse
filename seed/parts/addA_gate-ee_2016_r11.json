@@ -1,0 +1,184 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 2016,
+  "source": "GATE EE 2016 Set 2 Q43 | https://www.qualifygate.com/gate-previous-years-papers/ee/2016-2/",
+  "subject": "Engineering Mathematics",
+  "topic": "Random Variables and Distributions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let the probability density function of a random variable X be f_X(x) = (3/2)e^(-3x)u(x) + a e^(4x)u(-x), where u(x) is the unit step function. Then the value of 'a' and Prob{X ≤ 0}, respectively, are",
+  "options": [
+   "2, 1/2",
+   "4, 1/2",
+   "2, 1/4",
+   "4, 1/4"
+  ],
+  "answer": 0,
+  "solution": "The integral over x>0 is (3/2)(1/3)=1/2, so the integral over x<0 must also be 1/2: a/4=1/2, giving a=2 and Prob{X≤0}=1/2.",
+  "question_hi": "मान लीजिए यादृच्छिक चर X का प्रायिकता घनत्व फलन f_X(x) = (3/2)e^(-3x)u(x) + a e^(4x)u(-x) है, जहाँ u(x) इकाई सोपान फलन है। तब 'a' का मान और Prob{X ≤ 0} क्रमशः हैं",
+  "options_hi": [
+   "2, 1/2",
+   "4, 1/2",
+   "2, 1/4",
+   "4, 1/4"
+  ],
+  "solution_hi": "x>0 पर समाकल (3/2)(1/3)=1/2 है, अतः x<0 पर समाकल भी 1/2 होना चाहिए: a/4=1/2, जिससे a=2 और Prob{X≤0}=1/2 मिलता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2016,
+  "source": "GATE EE 2016 Set 2 Q49 | https://www.qualifygate.com/gate-previous-years-papers/ee/2016-2/",
+  "subject": "Control Systems",
+  "topic": "Concepts of Stability",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The open loop transfer function of a unity feedback control system is G(s) = K(s+1)/(s(1+Ts)(1+2s)), K>0, T>0. The closed loop system will be stable if",
+  "options": [
+   "0 < T < 4(K+1)/(K-1)",
+   "0 < K < 4(T+2)/(T-2)",
+   "0 < K < (T+2)/(T-2)",
+   "0 < T < 8(K+1)/(K-1)"
+  ],
+  "answer": 2,
+  "solution": "The characteristic equation is 2Ts³+(T+2)s²+(K+1)s+K=0. Routh's condition (T+2)(K+1)>2TK reduces to K(T-2)<T+2, i.e. for T>2, 0<K<(T+2)/(T-2).",
+  "question_hi": "इकाई फीडबैक नियंत्रण तंत्र का खुला-लूप स्थानांतरण फलन G(s) = K(s+1)/(s(1+Ts)(1+2s)) है, K>0, T>0। बंद-लूप तंत्र स्थिर होगा यदि",
+  "options_hi": [
+   "0 < T < 4(K+1)/(K-1)",
+   "0 < K < 4(T+2)/(T-2)",
+   "0 < K < (T+2)/(T-2)",
+   "0 < T < 8(K+1)/(K-1)"
+  ],
+  "solution_hi": "अभिलक्षणिक समीकरण 2Ts³+(T+2)s²+(K+1)s+K=0 है। राउथ की शर्त (T+2)(K+1)>2TK सरल होकर K(T-2)<T+2 देती है, अर्थात T>2 के लिए 0<K<(T+2)/(T-2)।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2016,
+  "source": "GATE EE 2016 Set 2 Q59 | https://www.qualifygate.com/gate-previous-years-papers/ee/2016-2/",
+  "subject": "Control Systems",
+  "topic": "State Variable Analysis",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Consider a linear time invariant system dx/dt = Ax, with initial condition x(0) at t=0. Suppose α and β are eigenvectors of the (2×2) matrix A corresponding to distinct eigenvalues λ1 and λ2 respectively. Then the response x(t) of the system due to initial condition x(0)=α is",
+  "options": [
+   "e^(λ1 t) α",
+   "e^(λ2 t) β",
+   "e^(λ2 t) α",
+   "e^(λ1 t) α + e^(λ2 t) β"
+  ],
+  "answer": 0,
+  "solution": "Since Aα=λ1α, x(t)=e^(λ1 t)α satisfies dx/dt=Ax and x(0)=α. By uniqueness this is the response.",
+  "question_hi": "रैखिक समय-अपरिवर्ती तंत्र dx/dt = Ax पर विचार कीजिए, जिसका t=0 पर प्रारंभिक प्रतिबंध x(0) है। मान लीजिए α और β, (2×2) आव्यूह A के क्रमशः भिन्न अभिलक्षणिक मानों λ1 और λ2 के संगत अभिलक्षणिक सदिश हैं। तब प्रारंभिक प्रतिबंध x(0)=α के कारण तंत्र की अनुक्रिया x(t) है",
+  "options_hi": [
+   "e^(λ1 t) α",
+   "e^(λ2 t) β",
+   "e^(λ2 t) α",
+   "e^(λ1 t) α + e^(λ2 t) β"
+  ],
+  "solution_hi": "चूँकि Aα=λ1α है, x(t)=e^(λ1 t)α, dx/dt=Ax और x(0)=α दोनों को संतुष्ट करता है। अद्वितीयता से यही अनुक्रिया है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2016,
+  "source": "GATE EE 2016 Set 2 Q60 | https://www.qualifygate.com/gate-previous-years-papers/ee/2016-2/",
+  "subject": "Control Systems",
+  "topic": "Time Response Analysis",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A second-order real system has the following properties: (a) the damping ratio ξ = 0.5 and undamped natural frequency ωn = 10 rad/s, (b) the steady state value of the output, to a unit step input, is 1.02. The transfer function of the system is",
+  "options": [
+   "1.02/(s² + 5s + 100)",
+   "102/(s² + 10s + 100)",
+   "100/(s² + 10s + 100)",
+   "102/(s² + 5s + 100)"
+  ],
+  "answer": 1,
+  "solution": "The denominator is s²+2ξωn s+ωn² = s²+10s+100. Unit-step steady state equals the DC gain, so the numerator must be 1.02×100=102.",
+  "question_hi": "द्वितीय-क्रम वास्तविक तंत्र के निम्नलिखित गुण हैं: (a) अवमंदन अनुपात ξ = 0.5 और अनवमंदित प्राकृतिक आवृत्ति ωn = 10 rad/s, (b) इकाई सोपान निवेश के लिए निर्गम का स्थायी-अवस्था मान 1.02 है। तंत्र का स्थानांतरण फलन है",
+  "options_hi": [
+   "1.02/(s² + 5s + 100)",
+   "102/(s² + 10s + 100)",
+   "100/(s² + 10s + 100)",
+   "102/(s² + 5s + 100)"
+  ],
+  "solution_hi": "हर s²+2ξωn s+ωn² = s²+10s+100 है। इकाई सोपान का स्थायी-अवस्था मान DC लाभ के बराबर होता है, अतः अंश 1.02×100=102 होना चाहिए।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2016,
+  "source": "GATE EE 2016 Set 2 Q62 | https://www.qualifygate.com/gate-previous-years-papers/ee/2016-2/",
+  "subject": "Control Systems",
+  "topic": "Root Locus Techniques",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The gain at the breakaway point of the root locus of a unity feedback system with open loop transfer function G(s) = Ks/((s-1)(s-4)) is",
+  "options": [
+   "1",
+   "2",
+   "5",
+   "9"
+  ],
+  "answer": 0,
+  "solution": "K = -(s-1)(s-4)/s. Setting dK/ds=0 gives s²=4; the breakaway point on the locus is s=2, where K = -(1)(-2)/2 = 1.",
+  "question_hi": "खुले-लूप स्थानांतरण फलन G(s) = Ks/((s-1)(s-4)) वाले इकाई फीडबैक तंत्र के रूट लोकस के विच्छेदन बिंदु पर लाभ है",
+  "options_hi": [
+   "1",
+   "2",
+   "5",
+   "9"
+  ],
+  "solution_hi": "K = -(s-1)(s-4)/s है। dK/ds=0 रखने पर s²=4 मिलता है; लोकस पर विच्छेदन बिंदु s=2 है, जहाँ K = -(1)(-2)/2 = 1 है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2016,
+  "source": "GATE EE 2016 Set 2 Q42 | https://www.qualifygate.com/gate-previous-years-papers/ee/2016-2/",
+  "subject": "Engineering Mathematics",
+  "topic": "Linear Algebra",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let P = [[3,1],[1,3]]. Consider the set S of all vectors [x,y]^T such that a²+b²=1, where [a,b]^T = P[x,y]^T. Then S is",
+  "options": [
+   "a circle of radius √10",
+   "a circle of radius 1/√10",
+   "an ellipse with major axis along [1,1]^T",
+   "an ellipse with minor axis along [1,1]^T"
+  ],
+  "answer": 3,
+  "solution": "P has eigenvalues 4 along [1,1]^T and 2 along [1,-1]^T. The condition |P[x,y]^T|=1 gives semi-axes 1/4 along [1,1]^T and 1/2 along [1,-1]^T, an ellipse whose minor axis is along [1,1]^T.",
+  "question_hi": "मान लीजिए P = [[3,1],[1,3]] है। उन सभी सदिशों [x,y]^T के समुच्चय S पर विचार कीजिए जिनके लिए a²+b²=1 है, जहाँ [a,b]^T = P[x,y]^T है। तब S है",
+  "options_hi": [
+   "√10 त्रिज्या का वृत्त",
+   "1/√10 त्रिज्या का वृत्त",
+   "दीर्घवृत्त जिसका दीर्घ अक्ष [1,1]^T के अनुदिश है",
+   "दीर्घवृत्त जिसका लघु अक्ष [1,1]^T के अनुदिश है"
+  ],
+  "solution_hi": "P के अभिलक्षणिक मान [1,1]^T के अनुदिश 4 और [1,-1]^T के अनुदिश 2 हैं। प्रतिबंध |P[x,y]^T|=1 से [1,1]^T के अनुदिश अर्ध-अक्ष 1/4 और [1,-1]^T के अनुदिश 1/2 मिलते हैं, अर्थात दीर्घवृत्त जिसका लघु अक्ष [1,1]^T के अनुदिश है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 2016,
+  "source": "GATE EE 2016 Set 1 Q14 | https://www.qualifygate.com/gate-previous-years-papers/ee/2016-1/",
+  "subject": "Engineering Mathematics",
+  "topic": "Higher Order Linear Equations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A function y(t), such that y(0)=1 and y(1)=3e^(-1), is a solution of the differential equation d²y/dt² + 2dy/dt + y = 0. Then y(2) is",
+  "options": [
+   "5e^(-1)",
+   "5e^(-2)",
+   "7e^(-1)",
+   "7e^(-2)"
+  ],
+  "answer": 1,
+  "solution": "The general solution is y=(A+Bt)e^(-t). y(0)=1 gives A=1; y(1)=3e^(-1) gives A+B=3, so B=2. Hence y(2)=(1+4)e^(-2)=5e^(-2).",
+  "question_hi": "फलन y(t), जिसके लिए y(0)=1 और y(1)=3e^(-1) है, अवकल समीकरण d²y/dt² + 2dy/dt + y = 0 का हल है। तब y(2) है",
+  "options_hi": [
+   "5e^(-1)",
+   "5e^(-2)",
+   "7e^(-1)",
+   "7e^(-2)"
+  ],
+  "solution_hi": "सामान्य हल y=(A+Bt)e^(-t) है। y(0)=1 से A=1; y(1)=3e^(-1) से A+B=3, अतः B=2। इसलिए y(2)=(1+4)e^(-2)=5e^(-2)।"
+ }
+]

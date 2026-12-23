@@ -1,0 +1,574 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2015,
+  "source": "GATE CSE 2015 Set 3, official answer key via https://www.iaeacademy.in/study/papers/cs-2015-3",
+  "subject": "Programming",
+  "topic": "C strings",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the output of the following C program? char s1[7] = \"1234\", *p; p = s1 + 2; *p = '0'; printf(\"%s\", s1);",
+  "options": [
+   "12",
+   "120400",
+   "1204",
+   "1034"
+  ],
+  "answer": 2,
+  "solution": "p points to s1[2], so replacing it with '0' changes \"1234\" to \"1204\".",
+  "question_hi": "निम्न C प्रोग्राम का आउटपुट क्या है? char s1[7] = \"1234\", *p; p = s1 + 2; *p = '0'; printf(\"%s\", s1);",
+  "options_hi": [
+   "12",
+   "120400",
+   "1204",
+   "1034"
+  ],
+  "solution_hi": "p, s1[2] की ओर इशारा करता है, इसलिए उसे '0' से बदलने पर \"1234\" बदलकर \"1204\" हो जाता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2015,
+  "source": "GATE CSE 2015 Set 3, official answer key via https://www.iaeacademy.in/study/papers/cs-2015-3",
+  "subject": "Compiler Design",
+  "topic": "LR parsers",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Among the following parsers, SLR, canonical LR and LALR, which pair identifies the one that is easiest to implement and the one that is the most powerful, in that order?",
+  "options": [
+   "SLR, LALR",
+   "Canonical LR, LALR",
+   "SLR, canonical LR",
+   "LALR, canonical LR"
+  ],
+  "answer": 2,
+  "solution": "SLR has the smallest parsing table and is easiest to implement; canonical LR(1) is the most powerful of the three.",
+  "question_hi": "SLR, canonical LR और LALR पार्सरों में से, क्रमशः सबसे आसान कार्यान्वयन वाला और सबसे शक्तिशाली पार्सर कौन-सी जोड़ी है?",
+  "options_hi": [
+   "SLR, LALR",
+   "Canonical LR, LALR",
+   "SLR, canonical LR",
+   "LALR, canonical LR"
+  ],
+  "solution_hi": "SLR की पार्सिंग तालिका सबसे छोटी होती है और canonical LR(1) तीनों में सबसे शक्तिशाली है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2015,
+  "source": "GATE CSE 2015 Set 3, official answer key via https://www.iaeacademy.in/study/papers/cs-2015-3",
+  "subject": "Discrete Mathematics",
+  "topic": "Logic",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A person is of Type 1 if he always tells the truth, and of Type 2 if he always lies. A coin is tossed. The person says: \"The result of the toss is head if and only if I am telling the truth.\" Which of the following is correct?",
+  "options": [
+   "The result of the toss is head",
+   "The result of the toss is tail",
+   "If the person is of Type 2, the result is tail",
+   "If the person is of Type 1, the result is tail"
+  ],
+  "answer": 0,
+  "solution": "If Type 1, the statement is true, so head. If Type 2, the statement is false; 'head iff lying' being false also forces head.",
+  "question_hi": "Type 1 व्यक्ति हमेशा सत्य बोलता है और Type 2 हमेशा झूठ। सिक्का उछाला गया और व्यक्ति कहता है: \"परिणाम head है यदि और केवल यदि मैं सत्य बोल रहा हूँ।\" सही कथन कौन-सा है?",
+  "options_hi": [
+   "The result of the toss is head",
+   "The result of the toss is tail",
+   "If the person is of Type 2, the result is tail",
+   "If the person is of Type 1, the result is tail"
+  ],
+  "solution_hi": "दोनों स्थितियों में परिणाम head ही निकलता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2015,
+  "source": "GATE CSE 2015 Set 3, official answer key via https://www.iaeacademy.in/study/papers/cs-2015-3",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Binary search tree",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The elements 71, 65, 84, 69, 67, 83 are inserted in that order into an initially empty binary search tree. The element in the lowest level is",
+  "options": [
+   "65",
+   "67",
+   "69",
+   "83"
+  ],
+  "answer": 1,
+  "solution": "71 is root, 65 its left child, 69 right of 65, and 67 left of 69, which is the deepest node.",
+  "question_hi": "तत्व 71, 65, 84, 69, 67, 83 क्रम से खाली binary search tree में डाले जाते हैं। सबसे निचले स्तर का तत्व कौन-सा है?",
+  "options_hi": [
+   "65",
+   "67",
+   "69",
+   "83"
+  ],
+  "solution_hi": "67 सबसे गहरा नोड है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2015,
+  "source": "GATE CSE 2015 Set 3, official answer key via https://www.iaeacademy.in/study/papers/cs-2015-3",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Heap",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The minimum number of interchanges needed to convert the array <89, 19, 50, 17, 12, 15, 2, 5, 7, 11, 6, 9, 100> into a max-heap is",
+  "options": [
+   "4",
+   "5",
+   "2",
+   "3"
+  ],
+  "answer": 3,
+  "solution": "Heapifying from the last parent upwards requires three swaps in total to restore the max-heap property everywhere.",
+  "question_hi": "Array <89, 19, 50, 17, 12, 15, 2, 5, 7, 11, 6, 9, 100> को max-heap में बदलने के लिए न्यूनतम कितने interchange चाहिए?",
+  "options_hi": [
+   "4",
+   "5",
+   "2",
+   "3"
+  ],
+  "solution_hi": "Heapify करने पर कुल तीन swap लगते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2015,
+  "source": "GATE CSE 2015 Set 3, official answer key via https://www.iaeacademy.in/study/papers/cs-2015-3",
+  "subject": "Theory of Computation",
+  "topic": "DFA",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let L be the language represented by the regular expression Σ*0011Σ* where Σ = {0,1}. What is the minimum number of states in a DFA that recognizes the complement of L?",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "8"
+  ],
+  "answer": 1,
+  "solution": "Tracking the longest prefix of 0011 seen so far needs 5 states including the accepting sink; complementing swaps acceptance without adding states.",
+  "question_hi": "Σ = {0,1} पर L = Σ*0011Σ* है। L के complement को पहचानने वाले DFA में न्यूनतम कितने state होंगे?",
+  "options_hi": [
+   "4",
+   "5",
+   "6",
+   "8"
+  ],
+  "solution_hi": "0011 की सबसे लंबी prefix tracking के लिए 5 state चाहिए; complement में state नहीं बढ़ते।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2015,
+  "source": "GATE CSE 2015 Set 3, official answer key via https://www.iaeacademy.in/study/papers/cs-2015-3",
+  "subject": "Computer Organization",
+  "topic": "Cache memory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider a byte-addressable main memory of size 2^20 bytes, block size 16 bytes, and a direct-mapped cache with 2^12 lines. What are the tag and cache line address, in hexadecimal, for the memory address (E201F) in base 16?",
+  "options": [
+   "E, 201",
+   "F, 201",
+   "E, E20",
+   "2, 01F"
+  ],
+  "answer": 0,
+  "solution": "Offset is 4 bits and line index 12 bits: E201F splits as tag E, line 201, offset F.",
+  "question_hi": "2^20 byte main memory, 16 byte block और 2^12 line direct-mapped cache है। Address (E201F)16 के tag और cache line address (hex) क्या हैं?",
+  "options_hi": [
+   "E, 201",
+   "F, 201",
+   "E, E20",
+   "2, 01F"
+  ],
+  "solution_hi": "Offset 4 bit और line index 12 bit है, इसलिए tag E और line 201 है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2015,
+  "source": "GATE CSE 2015 Set 3, official answer key via https://www.iaeacademy.in/study/papers/cs-2015-3",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Sorting complexity",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The worst-case running time of mergesort is 30 seconds for an input of size 64. Which of the following most closely approximates the maximum input size that can be solved in 6 minutes?",
+  "options": [
+   "256",
+   "512",
+   "1024",
+   "2048"
+  ],
+  "answer": 1,
+  "solution": "Time scales as n log n: 64x6=384; in 12 times the time we need n log n = 4608 = 512x9, so n=512.",
+  "question_hi": "Mergesort का worst-case समय size 64 पर 30 second है। 6 minute में हल हो सकने वाला अधिकतम input size लगभग कितना है?",
+  "options_hi": [
+   "256",
+   "512",
+   "1024",
+   "2048"
+  ],
+  "solution_hi": "समय n log n के अनुसार बढ़ता है; 512x9 = 4608 सही बैठता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2015,
+  "source": "GATE CSE 2015 Set 3, official answer key via https://www.iaeacademy.in/study/papers/cs-2015-3",
+  "subject": "Programming",
+  "topic": "Recursion",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the C function: void get(int n) { if (n < 1) return; get(n-1); get(n-3); printf(\"%d\", n); } If get(6) is called in main, how many times is get() invoked before returning to main?",
+  "options": [
+   "15",
+   "25",
+   "35",
+   "45"
+  ],
+  "answer": 1,
+  "solution": "With f(n)=1+f(n-1)+f(n-3) and f(n)=1 for n<1, f(6)=25.",
+  "question_hi": "C function void get(int n) { if (n < 1) return; get(n-1); get(n-3); printf(\"%d\", n); } में get(6) बुलाने पर get() कुल कितनी बार invoked होगा?",
+  "options_hi": [
+   "15",
+   "25",
+   "35",
+   "45"
+  ],
+  "solution_hi": "f(n)=1+f(n-1)+f(n-3) से f(6)=25 मिलता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2015,
+  "source": "GATE CSE 2015 Set 3, official answer key via https://www.iaeacademy.in/study/papers/cs-2015-3",
+  "subject": "Operating Systems",
+  "topic": "Deadlock prevention",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following policies can prevent deadlock? I. Acquire all resources at the beginning and release them if not available. II. Request resources only in increasing order of resource numbers. III. Request resources only in decreasing order of resource numbers. IV. Request a resource only if its number is larger than all currently held resources.",
+  "options": [
+   "Any one of I and III but not II or IV",
+   "Any one of I, III and IV but not II",
+   "Any one of II and III but not I or IV",
+   "Any one of I, II, III and IV"
+  ],
+  "answer": 3,
+  "solution": "I breaks hold-and-wait; II, III and IV each impose a global ordering that breaks circular wait.",
+  "question_hi": "कौन-सी नीतियाँ deadlock रोक सकती हैं? I. सभी resource शुरू में लेना। II. बढ़ते क्रम में माँगना। III. घटते क्रम में माँगना। IV. केवल वर्तमान से बड़े number वाला resource माँगना।",
+  "options_hi": [
+   "Any one of I and III but not II or IV",
+   "Any one of I, III and IV but not II",
+   "Any one of II and III but not I or IV",
+   "Any one of I, II, III and IV"
+  ],
+  "solution_hi": "I hold-and-wait तोड़ता है; II, III, IV circular wait तोड़ते हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2015,
+  "source": "GATE CSE 2015 Set 3, official answer key via https://www.iaeacademy.in/study/papers/cs-2015-3",
+  "subject": "Computer Organization",
+  "topic": "Pipelining dependencies",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider instructions I1: ADD R1, R2, R3; I2: MUL R7, R1, R3; I3: SUB R4, R1, R5; I4: ADD R3, R2, R4; I5: MUL R7, R8, R9. S1: There is an anti-dependence between I2 and I5. S2: There is an anti-dependence between I2 and I4. S3: In an instruction pipeline an anti-dependence always creates one or more stalls. Which statements are correct?",
+  "options": [
+   "Only S1 is true",
+   "Only S2 is true",
+   "Only S1 and S3 are true",
+   "Only S2 and S3 are true"
+  ],
+  "answer": 1,
+  "solution": "I2 reads R3 and I4 writes R3, a WAR anti-dependence. I2-I5 is output dependence, and anti-dependence need not stall.",
+  "question_hi": "Instructions I1: ADD R1,R2,R3; I2: MUL R7,R1,R3; I3: SUB R4,R1,R5; I4: ADD R3,R2,R4; I5: MUL R7,R8,R9 दिए हैं। S1: I2-I5 anti-dependence, S2: I2-I4 anti-dependence, S3: anti-dependence हमेशा stall करता है। सही कथन कौन-से हैं?",
+  "options_hi": [
+   "Only S1 is true",
+   "Only S2 is true",
+   "Only S1 and S3 are true",
+   "Only S2 and S3 are true"
+  ],
+  "solution_hi": "केवल S2 सही है; I2 R3 पढ़ता है और I4 R3 लिखता है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2015,
+  "source": "GATE CSE 2015 Set 3, official answer key via https://www.iaeacademy.in/study/papers/cs-2015-3",
+  "subject": "DBMS",
+  "topic": "Transaction recoverability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider schedule S: T1 read(A); T1 write(A); T2 read(C); T2 write(C); T2 read(B); T2 write(B); T2 read(A); T2 commit; T1 read(B). T1 fails immediately after its last read. Which statement is correct?",
+  "options": [
+   "S is recoverable and ensures transaction atomicity",
+   "S is non-recoverable and cannot ensure transaction atomicity",
+   "S is recoverable but does not ensure transaction atomicity",
+   "S is non-recoverable but ensures transaction atomicity"
+  ],
+  "answer": 1,
+  "solution": "T2 read A written by uncommitted T1 and committed before T1; if T1 then fails, T2 cannot be undone, so S is non-recoverable.",
+  "question_hi": "Schedule S: T1 read(A), write(A); T2 read(C), write(C), read(B), write(B), read(A), commit; T1 read(B), फिर T1 fail हो जाता है। सही कथन कौन-सा है?",
+  "options_hi": [
+   "S is recoverable and ensures transaction atomicity",
+   "S is non-recoverable and cannot ensure transaction atomicity",
+   "S is recoverable but does not ensure transaction atomicity",
+   "S is non-recoverable but ensures transaction atomicity"
+  ],
+  "solution_hi": "T2 ने uncommitted T1 का लिखा A पढ़कर commit कर दिया, इसलिए schedule non-recoverable है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2015,
+  "source": "GATE CSE 2015 Set 3, official answer key via https://www.iaeacademy.in/study/papers/cs-2015-3",
+  "subject": "Discrete Mathematics",
+  "topic": "Relations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A relation R is defined on ordered pairs of positive integers as ((p,q),(r,s)) is in R if and only if p - s = q - r. Which statement about R is correct?",
+  "options": [
+   "Both reflexive and symmetric",
+   "Reflexive but not symmetric",
+   "Not reflexive but symmetric",
+   "Neither reflexive nor symmetric"
+  ],
+  "answer": 2,
+  "solution": "Reflexivity needs p-q = q-p, i.e. p=q, so not reflexive. The condition rearranges symmetrically, so R is symmetric.",
+  "question_hi": "धनात्मक पूर्णांकों के ordered pairs पर R: ((p,q),(r,s)) ∈ R यदि और केवल यदि p - s = q - r। R के बारे में सही कथन कौन-सा है?",
+  "options_hi": [
+   "Both reflexive and symmetric",
+   "Reflexive but not symmetric",
+   "Not reflexive but symmetric",
+   "Neither reflexive nor symmetric"
+  ],
+  "solution_hi": "Reflexive नहीं है क्योंकि p=q आवश्यक होगा; symmetric है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2015,
+  "source": "GATE CSE 2015 Set 2, official answer key via https://www.iaeacademy.in/study/papers/cs-2015-2",
+  "subject": "General Aptitude",
+  "topic": "English grammar",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Choose the most suitable sentence.",
+  "options": [
+   "Since the report lacked needed information, it was of no use to them.",
+   "The report was useless because there were no needed information in it.",
+   "Since the report did not contain needed information, it was not real useful to them.",
+   "Since the report lacked needed information, it would not had been useful to them."
+  ],
+  "answer": 0,
+  "solution": "Only the first sentence is grammatically correct.",
+  "question_hi": "सबसे उपयुक्त वाक्य चुनिए।",
+  "options_hi": [
+   "Since the report lacked needed information, it was of no use to them.",
+   "The report was useless because there were no needed information in it.",
+   "Since the report did not contain needed information, it was not real useful to them.",
+   "Since the report lacked needed information, it would not had been useful to them."
+  ],
+  "solution_hi": "केवल पहला वाक्य व्याकरण की दृष्टि से सही है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2015,
+  "source": "GATE CSE 2015 Set 2, official answer key via https://www.iaeacademy.in/study/papers/cs-2015-2",
+  "subject": "Theory of Computation",
+  "topic": "Decidability and NP",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider statements: I. The complement of every Turing decidable language is Turing decidable. II. There exists some language in NP that is not Turing decidable. III. If L is in NP, then L is Turing decidable. Which are correct?",
+  "options": [
+   "Only II",
+   "Only III",
+   "Only I and II",
+   "Only I and III"
+  ],
+  "answer": 3,
+  "solution": "Decidable languages are closed under complement, and every NP language is decidable by exhaustive verification.",
+  "question_hi": "कथन: I. हर Turing decidable language का complement decidable है। II. NP में कोई language decidable नहीं है। III. L ∈ NP हो तो L decidable है। सही कौन-से हैं?",
+  "options_hi": [
+   "Only II",
+   "Only III",
+   "Only I and II",
+   "Only I and III"
+  ],
+  "solution_hi": "I और III सही हैं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2015,
+  "source": "GATE CSE 2015 Set 2, official answer key via https://www.iaeacademy.in/study/papers/cs-2015-2",
+  "subject": "Computer Networks",
+  "topic": "HTTP cookies",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following statements about HTTP cookies is NOT correct?",
+  "options": [
+   "A cookie is a piece of code that can compromise the security of an Internet user",
+   "A cookie gains entry to a user's computer through an HTTP header",
+   "A cookie has an expiry date and time",
+   "Cookies can be used to track the browsing pattern of a user at a particular site"
+  ],
+  "answer": 0,
+  "solution": "A cookie is data, not executable code; the other statements are true.",
+  "question_hi": "HTTP cookies के बारे में कौन-सा कथन सही नहीं है?",
+  "options_hi": [
+   "A cookie is a piece of code that can compromise the security of an Internet user",
+   "A cookie gains entry to a user's computer through an HTTP header",
+   "A cookie has an expiry date and time",
+   "Cookies can be used to track the browsing pattern of a user at a particular site"
+  ],
+  "solution_hi": "Cookie data होता है, executable code नहीं।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2015,
+  "source": "GATE CSE 2015 Set 2, official answer key via https://www.iaeacademy.in/study/papers/cs-2015-2",
+  "subject": "Computer Networks",
+  "topic": "TCP window scaling",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A TCP connection has bandwidth 1048560 bits/sec. Let alpha be the RTT in milliseconds after which the window scale option is needed, and beta the maximum window size achievable with the window scale option. What are alpha and beta?",
+  "options": [
+   "63 ms, 65535 x 2^14",
+   "63 ms, 65535 x 2^16",
+   "500 ms, 65535 x 2^14",
+   "500 ms, 65535 x 2^16"
+  ],
+  "answer": 2,
+  "solution": "The 16-bit window of 65535 bytes fills the pipe up to about 500 ms RTT at this bandwidth, and scaling by up to 2^14 gives the maximum window.",
+  "question_hi": "TCP bandwidth 1048560 bits/sec है। Window scale option कब चाहिए (alpha ms RTT) और अधिकतम window (beta) क्या है?",
+  "options_hi": [
+   "63 ms, 65535 x 2^14",
+   "63 ms, 65535 x 2^16",
+   "500 ms, 65535 x 2^14",
+   "500 ms, 65535 x 2^16"
+  ],
+  "solution_hi": "Alpha लगभग 500 ms और beta = 65535 x 2^14 है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2015,
+  "source": "GATE CSE 2015 Set 2, official answer key via https://www.iaeacademy.in/study/papers/cs-2015-2",
+  "subject": "DBMS",
+  "topic": "Recovery",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A log contains: (start,T4); (write,T4,y,2,3); (start,T1); (commit,T4); (write,T1,z,5,7); (checkpoint); (start,T2); (write,T2,x,1,9); (commit,T2); (start,T3); (write,T3,z,7,2). The system crashes and recovers using undo/redo. Which transactions are undone and redone?",
+  "options": [
+   "Undo T3,T1; Redo T2",
+   "Undo T3,T1; Redo T2,T4",
+   "Undo none; Redo T2,T4,T3,T1",
+   "Undo T3,T1,T4; Redo T2"
+  ],
+  "answer": 0,
+  "solution": "T4 committed before checkpoint. T2 committed after, so redo; T1 and T3 were active at crash, so undo.",
+  "question_hi": "Log: (start,T4),(write,T4,y,2,3),(start,T1),(commit,T4),(write,T1,z,5,7),(checkpoint),(start,T2),(write,T2,x,1,9),(commit,T2),(start,T3),(write,T3,z,7,2)। Crash के बाद undo/redo कौन-से transaction होंगे?",
+  "options_hi": [
+   "Undo T3,T1; Redo T2",
+   "Undo T3,T1; Redo T2,T4",
+   "Undo none; Redo T2,T4,T3,T1",
+   "Undo T3,T1,T4; Redo T2"
+  ],
+  "solution_hi": "T3,T1 undo और T2 redo होगा।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2015,
+  "source": "GATE CSE 2015 Set 2, official answer key via https://www.iaeacademy.in/study/papers/cs-2015-2",
+  "subject": "Operating Systems",
+  "topic": "Memory allocation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Memory partitions are 200, 400, 600, 500, 300 and 250 KB in order. Processes of sizes 357, 210, 468 and 491 KB are allocated in order using best fit. Which partitions remain unallotted?",
+  "options": [
+   "200 and 300 KB",
+   "200 and 250 KB",
+   "250 and 300 KB",
+   "300 and 400 KB"
+  ],
+  "answer": 0,
+  "solution": "Best fit: 357->400, 210->250, 468->500, 491->600, leaving 200 and 300 KB.",
+  "question_hi": "Partitions 200,400,600,500,300,250 KB हैं। Processes 357,210,468,491 KB best fit से आवंटित हों तो कौन-से partition खाली रहेंगे?",
+  "options_hi": [
+   "200 and 300 KB",
+   "200 and 250 KB",
+   "250 and 300 KB",
+   "300 and 400 KB"
+  ],
+  "solution_hi": "200 और 300 KB खाली रहेंगे।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2015,
+  "source": "GATE CSE 2015 Set 2, official answer key via https://www.iaeacademy.in/study/papers/cs-2015-2",
+  "subject": "Discrete Mathematics",
+  "topic": "Graph theory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A graph is isomorphic to its complement. If the graph has n vertices, then n must satisfy:",
+  "options": [
+   "n is a multiple of 4",
+   "n is even",
+   "n is odd",
+   "n is congruent to 0 mod 4 or 1 mod 4"
+  ],
+  "answer": 3,
+  "solution": "Edges equal half of n(n-1)/2, so n(n-1) must be divisible by 4, giving n = 0 or 1 mod 4.",
+  "question_hi": "कोई graph अपने complement के isomorphic है और उसमें n vertices हैं, तो n के लिए क्या आवश्यक है?",
+  "options_hi": [
+   "n is a multiple of 4",
+   "n is even",
+   "n is odd",
+   "n is congruent to 0 mod 4 or 1 mod 4"
+  ],
+  "solution_hi": "n(n-1) 4 से विभाज्य होना चाहिए, अतः n ≡ 0 या 1 (mod 4)।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2015,
+  "source": "GATE CSE 2015 Set 2, official answer key via https://www.iaeacademy.in/study/papers/cs-2015-2",
+  "subject": "Computer Organization",
+  "topic": "Stack and CALL",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A byte-addressable processor has 2-byte registers, PC and PSW. The stack starts at (0100)16 and grows upward; SP currently contains (016E)16. A CALL instruction is two words long and stores PC then PSW on the stack. PC before fetching CALL is (5FA0)16. What is SP after CALL executes?",
+  "options": [
+   "(016A)16",
+   "(016C)16",
+   "(0170)16",
+   "(0172)16"
+  ],
+  "answer": 3,
+  "solution": "Two 2-byte values are pushed upward, so SP increases by 4: 016E+4=0172.",
+  "question_hi": "Byte-addressable processor में register/PC/PSW 2 byte के हैं, stack (0100)16 से ऊपर बढ़ता है, SP=(016E)16 है। CALL PC और PSW stack पर रखता है। CALL के बाद SP क्या होगा?",
+  "options_hi": [
+   "(016A)16",
+   "(016C)16",
+   "(0170)16",
+   "(0172)16"
+  ],
+  "solution_hi": "दो 2-byte मान push होंगे, SP 4 बढ़कर (0172)16 होगा।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2015,
+  "source": "GATE CSE 2015 Set 1, official answer key via https://www.iaeacademy.in/study/papers/cs-2015-1",
+  "subject": "Programming",
+  "topic": "C pointers",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the output of the following C code? Assume address of x is 2000 and an integer requires four bytes. unsigned int x[4][3] = {{1,2,3},{4,5,6},{7,8,9},{10,11,12}}; printf(\"%u, %u, %u\", x+3, *(x+3), *(x+2)+3);",
+  "options": [
+   "2036, 2036, 2036",
+   "2012, 4, 2204",
+   "2036, 10, 10",
+   "2012, 4, 6"
+  ],
+  "answer": 0,
+  "solution": "Each row is 12 bytes; all three expressions evaluate to address 2000+36=2036.",
+  "question_hi": "C code का आउटपुट क्या है? x का address 2000, int 4 byte: unsigned int x[4][3]={{1,2,3},{4,5,6},{7,8,9},{10,11,12}}; printf(\"%u,%u,%u\", x+3, *(x+3), *(x+2)+3);",
+  "options_hi": [
+   "2036, 2036, 2036",
+   "2012, 4, 2204",
+   "2036, 10, 10",
+   "2012, 4, 6"
+  ],
+  "solution_hi": "हर row 12 byte की है; तीनों expression 2036 देते हैं।"
+ }
+]

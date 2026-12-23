@@ -1,0 +1,340 @@
+[
+ {
+  "exam": "CAT",
+  "year": 2004,
+  "source": "CAT 2004 Q26 https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2004-paper/",
+  "subject": "Reasoning",
+  "topic": "Data Sufficiency",
+  "type": "MCQ",
+  "difficulty": 4,
+  "question": "Nandini paid for an article using currency notes of denominations Re. 1, Rs. 2, Rs. 5 and Rs. 10, using at least one note of each denomination. The total number of five and ten rupee notes used was one more than the total number of one and two rupee notes used. What was the price of the article? A. Nandini used a total of 13 currency notes. B. The price of the article was a multiple of Rs. 10.",
+  "options": [
+   "The question can be answered by using one of the statements alone but not by using the other statement alone.",
+   "The question can be answered by using either of the statements alone.",
+   "The question can be answered by using both statements together but not by either statement alone.",
+   "The question cannot be answered on the basis of the two statements."
+  ],
+  "answer": 3,
+  "solution": "Let the numbers of Re.1, Rs.2, Rs.5 and Rs.10 notes be a, b, c, d; then c+d=a+b+1 and price P=a+2b+5c+10d. Statement A gives a+b=6 and c+d=7, so P=41+b+5d, which is not unique. Statement B alone also allows many prices. Together, P=41+b+5d must be a multiple of 10, forcing b=4 and d odd (1, 3 or 5), giving P=50, 60 or 70. The price is still not unique, so the question cannot be answered even from both statements.",
+  "question_hi": "नंदिनी ने एक वस्तु का भुगतान 1 रुपये, 2 रुपये, 5 रुपये और 10 रुपये के नोटों से किया, प्रत्येक मूल्यवर्ग का कम से कम एक नोट प्रयोग करके। पाँच और दस रुपये के नोटों की कुल संख्या, एक और दो रुपये के नोटों की कुल संख्या से एक अधिक थी। वस्तु की कीमत क्या थी? A. नंदिनी ने कुल 13 नोट प्रयोग किए। B. वस्तु की कीमत 10 रुपये का गुणज थी।",
+  "options_hi": [
+   "प्रश्न का उत्तर केवल एक कथन से दिया जा सकता है, दूसरे से नहीं।",
+   "प्रश्न का उत्तर किसी भी एक कथन से दिया जा सकता है।",
+   "प्रश्न का उत्तर दोनों कथनों को मिलाकर दिया जा सकता है, पर किसी एक से नहीं।",
+   "दोनों कथनों के आधार पर प्रश्न का उत्तर नहीं दिया जा सकता।"
+  ],
+  "solution_hi": "मान लें 1, 2, 5 और 10 रुपये के नोटों की संख्याएँ a, b, c, d हैं; तब c+d=a+b+1 और कीमत P=a+2b+5c+10d है। कथन A से a+b=6 और c+d=7 मिलता है, अतः P=41+b+5d, जो अद्वितीय नहीं है। केवल कथन B से भी अनेक कीमतें संभव हैं। दोनों मिलाकर P=41+b+5d को 10 का गुणज होना चाहिए, जिससे b=4 और d विषम (1, 3 या 5) मिलता है, अर्थात P=50, 60 या 70। कीमत फिर भी अद्वितीय नहीं है, अतः दोनों कथनों से भी उत्तर नहीं दिया जा सकता।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2004,
+  "source": "CAT 2004 Q64 https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2004-paper/",
+  "subject": "Quantitative Aptitude",
+  "topic": "Functions",
+  "type": "MCQ",
+  "difficulty": 4,
+  "question": "Let f1(x) = x if 0 <= x <= 1, f1(x) = 1 if x >= 1, and f1(x) = 0 otherwise. Let f2(x) = f1(-x), f3(x) = -f2(x) and f4(x) = f3(-x) for all x. Which of the following is necessarily true?",
+  "options": [
+   "f4(x) = f1(x) for all x",
+   "f1(x) = -f3(-x) for all x",
+   "f2(-x) = f4(x) for all x",
+   "f1(x) = f3(x) = 0 for all x"
+  ],
+  "answer": 1,
+  "solution": "f3(-x) = -f2(-x) = -f1(x), so -f3(-x) = f1(x) for every x. The other options fail, e.g. at x=1: f4(1)=-f1(1)=-1 while f1(1)=1, and f3 is not identically zero.",
+  "question_hi": "मान लें f1(x) = x यदि 0 <= x <= 1, f1(x) = 1 यदि x >= 1, और अन्यथा f1(x) = 0। सभी x के लिए f2(x) = f1(-x), f3(x) = -f2(x) और f4(x) = f3(-x) है। निम्नलिखित में से कौन-सा कथन अनिवार्यतः सत्य है?",
+  "options_hi": [
+   "सभी x के लिए f4(x) = f1(x)",
+   "सभी x के लिए f1(x) = -f3(-x)",
+   "सभी x के लिए f2(-x) = f4(x)",
+   "सभी x के लिए f1(x) = f3(x) = 0"
+  ],
+  "solution_hi": "f3(-x) = -f2(-x) = -f1(x), अतः प्रत्येक x के लिए -f3(-x) = f1(x) है। अन्य विकल्प असत्य हैं, जैसे x=1 पर f4(1)=-f1(1)=-1 जबकि f1(1)=1 है, और f3 सर्वत्र शून्य नहीं है।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2004,
+  "source": "CAT 2004 Q68 https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2004-paper/",
+  "subject": "Quantitative Aptitude",
+  "topic": "Geometry - Circles",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A circle with radius 2 is placed against a right angle, touching both sides of the angle. Another smaller circle is placed in the gap between the circle and the corner of the right angle, touching both sides of the angle and the larger circle. What is the radius of the smaller circle?",
+  "options": [
+   "3 - 2√2",
+   "4 - 2√2",
+   "7 - 4√2",
+   "6 - 4√2"
+  ],
+  "answer": 3,
+  "solution": "Let the smaller radius be r. Its centre is at distance r from each side and the larger centre is at distance 2 from each side, so the distance between centres is √2(2-r). Since the circles touch externally, √2(2-r)=2+r, giving r=2(√2-1)/(√2+1)=6-4√2.",
+  "question_hi": "त्रिज्या 2 वाला एक वृत्त एक समकोण के विरुद्ध इस प्रकार रखा है कि वह कोण की दोनों भुजाओं को स्पर्श करता है। एक अन्य छोटा वृत्त, वृत्त और समकोण के शीर्ष के बीच के अंतराल में इस प्रकार रखा है कि वह कोण की दोनों भुजाओं और बड़े वृत्त को स्पर्श करता है। छोटे वृत्त की त्रिज्या क्या है?",
+  "options_hi": [
+   "3 - 2√2",
+   "4 - 2√2",
+   "7 - 4√2",
+   "6 - 4√2"
+  ],
+  "solution_hi": "छोटी त्रिज्या r मान लें। उसका केंद्र प्रत्येक भुजा से r दूरी पर है और बड़े वृत्त का केंद्र प्रत्येक भुजा से 2 दूरी पर है, अतः केंद्रों के बीच की दूरी √2(2-r) है। वृत्त बाह्य रूप से स्पर्श करते हैं, इसलिए √2(2-r)=2+r, जिससे r=2(√2-1)/(√2+1)=6-4√2 मिलता है।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2004,
+  "source": "CAT 2004 Q69 https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2004-paper/",
+  "subject": "Quantitative Aptitude",
+  "topic": "Geometry - Circles",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Points A, B, C, D and E lie on a circle. AC is a diameter of the circle and chord ED is parallel to AC. If angle CBE = 65°, then what is the value of angle DEC?",
+  "options": [
+   "35°",
+   "55°",
+   "45°",
+   "25°"
+  ],
+  "answer": 3,
+  "solution": "Angles in the same segment on chord CE are equal, so angle CAE = angle CBE = 65°. Since AC is a diameter, angle AEC = 90° (angle in a semicircle). Hence in triangle AEC, angle ACE = 180°-90°-65° = 25°. As ED is parallel to AC, alternate angles give angle DEC = angle ACE = 25°.",
+  "question_hi": "बिंदु A, B, C, D और E एक वृत्त पर स्थित हैं। AC वृत्त का व्यास है और जीवा ED, AC के समांतर है। यदि कोण CBE = 65° है, तो कोण DEC का मान क्या है?",
+  "options_hi": [
+   "35°",
+   "55°",
+   "45°",
+   "25°"
+  ],
+  "solution_hi": "जीवा CE पर एक ही खंड के कोण बराबर होते हैं, अतः कोण CAE = कोण CBE = 65° है। AC व्यास है, इसलिए अर्धवृत्त का कोण AEC = 90° है। अतः त्रिभुज AEC में कोण ACE = 180°-90°-65° = 25° है। ED, AC के समांतर है, इसलिए एकांतर कोणों से कोण DEC = कोण ACE = 25° मिलता है।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2004,
+  "source": "CAT 2004 Q93 https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2004-paper/",
+  "subject": "English",
+  "topic": "Para Jumble",
+  "type": "MCQ",
+  "difficulty": 4,
+  "question": "The sentences given below, when properly sequenced, form a coherent paragraph. Each sentence is labelled with a letter. Choose the most logical order of sentences from among the given choices to construct a coherent paragraph. A. The two neighbours never fought each other. B. Fights involving three male fiddler crabs have been recorded, but the status of the participants was unknown. C. They pushed or grappled only with the intruder. D. We recorded 17 cases in which a resident that was fighting an intruder was joined by an immediate neighbour, an ally. E. We therefore tracked 268 intruder males until we saw them fighting a resident male.",
+  "options": [
+   "BEDAC",
+   "DEBAC",
+   "BDCAE",
+   "BCEDA"
+  ],
+  "answer": 0,
+  "solution": "B introduces the recorded three-crab fights with unknown status; E follows with 'therefore' (tracking intruders); D reports the 17 cases of a neighbour joining as ally; A states the two neighbours never fought each other; C concludes they grappled only with the intruder. Hence BEDAC.",
+  "question_hi": "नीचे दिए गए वाक्य, सही क्रम में रखने पर, एक सुसंगत अनुच्छेद बनाते हैं। प्रत्येक वाक्य को एक अक्षर से चिह्नित किया गया है। सुसंगत अनुच्छेद बनाने के लिए दिए गए विकल्पों में से सबसे तार्किक क्रम चुनिए। (वाक्य अंग्रेज़ी में ही दिए गए हैं।) A. The two neighbours never fought each other. B. Fights involving three male fiddler crabs have been recorded, but the status of the participants was unknown. C. They pushed or grappled only with the intruder. D. We recorded 17 cases in which a resident that was fighting an intruder was joined by an immediate neighbour, an ally. E. We therefore tracked 268 intruder males until we saw them fighting a resident male.",
+  "options_hi": [
+   "BEDAC",
+   "DEBAC",
+   "BDCAE",
+   "BCEDA"
+  ],
+  "solution_hi": "B तीन केकड़ों की दर्ज लड़ाइयों और अज्ञात स्थिति का परिचय देता है; E 'therefore' के साथ घुसपैठियों को ट्रैक करने की बात आगे बढ़ाता है; D पड़ोसी के सहयोगी बनने के 17 मामलों को बताता है; A कहता है कि दोनों पड़ोसी आपस में कभी नहीं लड़े; C निष्कर्ष देता है कि वे केवल घुसपैठिए से ही उलझे। अतः क्रम BEDAC है।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2004,
+  "source": "CAT 2004 Q95 https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2004-paper/",
+  "subject": "English",
+  "topic": "Para Jumble",
+  "type": "MCQ",
+  "difficulty": 5,
+  "question": "The sentences given below, when properly sequenced, form a coherent paragraph. Each sentence is labelled with a letter. Choose the most logical order of sentences from among the given choices to construct a coherent paragraph. A. He felt justified in bypassing Congress altogether on a variety of moves. B. At times he was fighting the entire Congress. C. Bush felt he had a mission to restore power to the presidency. D. Bush was not fighting just the democrats. E. Representative democracy is a messy business, and a CEO of the White House does not like a legislature of second guessers and time wasters.",
+  "options": [
+   "CAEDB",
+   "DBAEC",
+   "CEADB",
+   "ECDBA"
+  ],
+  "answer": 3,
+  "solution": "E opens with the general premise about a White House CEO disliking the legislature; C narrows to Bush's mission to restore presidential power; D and B escalate (not just the democrats, at times the entire Congress); A concludes that he felt justified in bypassing Congress. Hence ECDBA.",
+  "question_hi": "नीचे दिए गए वाक्य, सही क्रम में रखने पर, एक सुसंगत अनुच्छेद बनाते हैं। प्रत्येक वाक्य को एक अक्षर से चिह्नित किया गया है। सुसंगत अनुच्छेद बनाने के लिए दिए गए विकल्पों में से सबसे तार्किक क्रम चुनिए। (वाक्य अंग्रेज़ी में ही दिए गए हैं।) A. He felt justified in bypassing Congress altogether on a variety of moves. B. At times he was fighting the entire Congress. C. Bush felt he had a mission to restore power to the presidency. D. Bush was not fighting just the democrats. E. Representative democracy is a messy business, and a CEO of the White House does not like a legislature of second guessers and time wasters.",
+  "options_hi": [
+   "CAEDB",
+   "DBAEC",
+   "CEADB",
+   "ECDBA"
+  ],
+  "solution_hi": "E व्हाइट हाउस के CEO को विधायिका नापसंद होने की सामान्य पृष्ठभूमि से शुरू होता है; C बुश के राष्ट्रपति-पद की शक्ति बहाल करने के मिशन पर आता है; D और B क्रमशः बढ़ते हैं (केवल डेमोक्रेट नहीं, कभी-कभी पूरी कांग्रेस); A निष्कर्ष देता है कि वह कांग्रेस को दरकिनार करना उचित समझता था। अतः क्रम ECDBA है।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2004,
+  "source": "CAT 2004 Q96 https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2004-paper/",
+  "subject": "English",
+  "topic": "Paragraph Summary",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Choose the option that best captures the essence of the text. The human race is spread all over the world, from the polar regions to the tropics. The people of whom it is made up eat different kinds of food, partly according to the climate in which they live, and partly according to the kind of food which their country produces. In hot climates, meat and fat are not much needed; but in the Arctic regions they seem to be very necessary for keeping up the heat of the body. Thus, in India, people live chiefly on different kinds of grains, eggs, milk, or sometimes fish and meat. In Europe people eat more meat and less grain. In the Arctic regions, where no grains and fruits are produced, the Eskimo and other races live almost entirely on meat and fish.",
+  "options": [
+   "Food eaten by people in different regions of the world depends on the climate and produce of the region, and varies from meat and fish in the Arctic to predominantly grains in the tropics.",
+   "Hot climates require people to eat grains while cold regions require people to eat meat and fish.",
+   "In hot countries people eat mainly grains while in the Arctic, they eat meat and fish because they cannot grow grains.",
+   "While people in Arctic regions like meat and fish and those in hot regions like India prefer mainly grains, they have to change what they eat depending on the local climate and the local produce."
+  ],
+  "answer": 0,
+  "solution": "The text says food differs partly by climate and partly by what the country produces, ranging from grains in hot regions to meat and fish in the Arctic. Option 1 captures both factors and the range; the others drop one factor or distort it into liking or compulsion.",
+  "question_hi": "वह विकल्प चुनिए जो पाठ का सार सबसे अच्छी तरह व्यक्त करता है। (पाठ और विकल्प अंग्रेज़ी में ही दिए गए हैं।) The human race is spread all over the world, from the polar regions to the tropics. The people of whom it is made up eat different kinds of food, partly according to the climate in which they live, and partly according to the kind of food which their country produces. In hot climates, meat and fat are not much needed; but in the Arctic regions they seem to be very necessary for keeping up the heat of the body. Thus, in India, people live chiefly on different kinds of grains, eggs, milk, or sometimes fish and meat. In Europe people eat more meat and less grain. In the Arctic regions, where no grains and fruits are produced, the Eskimo and other races live almost entirely on meat and fish.",
+  "options_hi": [
+   "Food eaten by people in different regions of the world depends on the climate and produce of the region, and varies from meat and fish in the Arctic to predominantly grains in the tropics.",
+   "Hot climates require people to eat grains while cold regions require people to eat meat and fish.",
+   "In hot countries people eat mainly grains while in the Arctic, they eat meat and fish because they cannot grow grains.",
+   "While people in Arctic regions like meat and fish and those in hot regions like India prefer mainly grains, they have to change what they eat depending on the local climate and the local produce."
+  ],
+  "solution_hi": "पाठ कहता है कि भोजन आंशिक रूप से जलवायु और आंशिक रूप से देश की उपज पर निर्भर करता है, गर्म क्षेत्रों में अनाज से लेकर आर्कटिक में मांस-मछली तक। विकल्प 1 दोनों कारकों और इस विस्तार को समेटता है; अन्य विकल्प एक कारक छोड़ देते हैं या उसे पसंद अथवा मजबूरी में बदल देते हैं।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2004,
+  "source": "CAT 2004 Q97 https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2004-paper/",
+  "subject": "English",
+  "topic": "Paragraph Summary",
+  "type": "MCQ",
+  "difficulty": 4,
+  "question": "Choose the option that best captures the essence of the text. You seemed at first to take no notice of your school-fellows, or rather to set yourself against them because they were strangers to you. They knew as little of you as you did of them; this would have been the reason for their keeping aloof from you as well, which you would have felt as a hardship. Learn never to conceive a prejudice against others because you know nothing of them. It is bad reasoning, and makes enemies of half the world. Do not think ill of them till they behave ill to you; and then strive to avoid the faults which you see in them. This will disarm their hostility sooner than pique or resentment or complaint.",
+  "options": [
+   "The discomfort you felt with your school fellows was because both sides knew little of each other. You should not complain unless you find others prejudiced against you and have attempted to carefully analyze the faults you have observed in them.",
+   "The discomfort you felt with your school fellows was because both sides knew little of each other. Avoid prejudice and negative thoughts till you encounter bad behaviour from others, and then win them over by shunning the faults you have observed.",
+   "You encountered hardship amongst your school fellows because you did not know them well. You should learn not to make enemies because of your prejudices irrespective of their behaviour towards you.",
+   "You encountered hardship amongst your school fellows because you did not know them well. You should learn to not make enemies because of your prejudices unless they behave badly with you."
+  ],
+  "answer": 1,
+  "solution": "Both sides knew little of each other, causing mutual aloofness. The advice is to avoid prejudice until others actually behave ill, and then to disarm hostility by avoiding the faults seen in them. Option 2 captures both parts; options 3 and 4 drop the second step and option 1 distorts it.",
+  "question_hi": "वह विकल्प चुनिए जो पाठ का सार सबसे अच्छी तरह व्यक्त करता है। (पाठ और विकल्प अंग्रेज़ी में ही दिए गए हैं।) You seemed at first to take no notice of your school-fellows, or rather to set yourself against them because they were strangers to you. They knew as little of you as you did of them; this would have been the reason for their keeping aloof from you as well, which you would have felt as a hardship. Learn never to conceive a prejudice against others because you know nothing of them. It is bad reasoning, and makes enemies of half the world. Do not think ill of them till they behave ill to you; and then strive to avoid the faults which you see in them. This will disarm their hostility sooner than pique or resentment or complaint.",
+  "options_hi": [
+   "The discomfort you felt with your school fellows was because both sides knew little of each other. You should not complain unless you find others prejudiced against you and have attempted to carefully analyze the faults you have observed in them.",
+   "The discomfort you felt with your school fellows was because both sides knew little of each other. Avoid prejudice and negative thoughts till you encounter bad behaviour from others, and then win them over by shunning the faults you have observed.",
+   "You encountered hardship amongst your school fellows because you did not know them well. You should learn not to make enemies because of your prejudices irrespective of their behaviour towards you.",
+   "You encountered hardship amongst your school fellows because you did not know them well. You should learn to not make enemies because of your prejudices unless they behave badly with you."
+  ],
+  "solution_hi": "दोनों पक्ष एक-दूसरे को कम जानते थे, जिससे परस्पर दूरी बनी। सलाह है कि जब तक दूसरे वास्तव में बुरा व्यवहार न करें, पूर्वाग्रह से बचें, और फिर उनमें दिखने वाले दोषों से स्वयं बचकर उनकी शत्रुता समाप्त करें। विकल्प 2 दोनों भागों को समेटता है; विकल्प 3 और 4 दूसरा चरण छोड़ देते हैं और विकल्प 1 उसे विकृत करता है।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2004,
+  "source": "CAT 2004 Q119 https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2004-paper/",
+  "subject": "English",
+  "topic": "Para Jumble",
+  "type": "MCQ",
+  "difficulty": 4,
+  "question": "The sentences given below, when properly sequenced, form a coherent paragraph. Each sentence is labelled with a letter. Choose the most logical order of sentences from among the given choices to construct a coherent paragraph. A. But this does not mean that death was the Egyptians' only preoccupation. B. Even papyri come mainly from pyramid temples. C. Most of our traditional sources of information about the Old Kingdom are monuments of the rich like pyramids and tombs. D. Houses in which ordinary Egyptians lived have not been preserved, and when most people died they were buried in simple graves. E. We know infinitely more about the wealthy people of Egypt than we do about the ordinary people, as most monuments were made for the rich.",
+  "options": [
+   "CDBEA",
+   "ECDAB",
+   "EDCBA",
+   "DECAB"
+  ],
+  "answer": 0,
+  "solution": "C states the sources are monuments of the rich; D contrasts the unpreserved houses and simple graves of ordinary people; B adds that even papyri come from pyramid temples; E draws the conclusion that we know far more about the wealthy; A qualifies that death was not their only preoccupation. Hence CDBEA.",
+  "question_hi": "नीचे दिए गए वाक्य, सही क्रम में रखने पर, एक सुसंगत अनुच्छेद बनाते हैं। प्रत्येक वाक्य को एक अक्षर से चिह्नित किया गया है। सुसंगत अनुच्छेद बनाने के लिए दिए गए विकल्पों में से सबसे तार्किक क्रम चुनिए। (वाक्य अंग्रेज़ी में ही दिए गए हैं।) A. But this does not mean that death was the Egyptians' only preoccupation. B. Even papyri come mainly from pyramid temples. C. Most of our traditional sources of information about the Old Kingdom are monuments of the rich like pyramids and tombs. D. Houses in which ordinary Egyptians lived have not been preserved, and when most people died they were buried in simple graves. E. We know infinitely more about the wealthy people of Egypt than we do about the ordinary people, as most monuments were made for the rich.",
+  "options_hi": [
+   "CDBEA",
+   "ECDAB",
+   "EDCBA",
+   "DECAB"
+  ],
+  "solution_hi": "C कहता है कि स्रोत अमीरों के स्मारक हैं; D साधारण लोगों के न बचे घरों और साधारण कब्रों से विरोधाभास दिखाता है; B जोड़ता है कि पैपाइरी भी मुख्यतः पिरामिड मंदिरों से आते हैं; E निष्कर्ष देता है कि हम अमीरों के बारे में कहीं अधिक जानते हैं; A स्पष्ट करता है कि मृत्यु ही उनकी एकमात्र चिंता नहीं थी। अतः क्रम CDBEA है।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2004,
+  "source": "CAT 2004 Q120 https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2004-paper/",
+  "subject": "English",
+  "topic": "Para Jumble",
+  "type": "MCQ",
+  "difficulty": 4,
+  "question": "The sentences given below, when properly sequenced, form a coherent paragraph. Each sentence is labelled with a letter. Choose the most logical order of sentences from among the given choices to construct a coherent paragraph. A. Experts such as Larry Burns, head of research at GM, reckon that only such a full-hearted leap will allow the world to cope with the mass motorization that will one day come to China or India. B. But once hydrogen is being produced from biomass or extracted from underground coal or made from water, using nuclear or renewable electricity, the way will be open for a huge reduction in carbon emissions from the whole system. C. In theory, once all the bugs have been sorted out, fuel cells should deliver better total fuel economy than any existing engines. D. That is twice as good as the internal combustion engine, but only five percentage points better than a diesel hybrid. E. Allowing for the resources needed to extract hydrogen from hydrocarbon, oil, coal or gas, the fuel cell has an efficiency of 30%.",
+  "options": [
+   "CEDBA",
+   "CEBDA",
+   "AEDBC",
+   "ACEBD"
+  ],
+  "answer": 0,
+  "solution": "C introduces the fuel cell's theoretical economy; E gives its 30% efficiency after extraction costs; D compares that figure with the internal combustion engine and diesel hybrid; B turns to cleaner hydrogen sources and large emission cuts; A concludes with the experts' view on coping with mass motorization. Hence CEDBA.",
+  "question_hi": "नीचे दिए गए वाक्य, सही क्रम में रखने पर, एक सुसंगत अनुच्छेद बनाते हैं। प्रत्येक वाक्य को एक अक्षर से चिह्नित किया गया है। सुसंगत अनुच्छेद बनाने के लिए दिए गए विकल्पों में से सबसे तार्किक क्रम चुनिए। (वाक्य अंग्रेज़ी में ही दिए गए हैं।) A. Experts such as Larry Burns, head of research at GM, reckon that only such a full-hearted leap will allow the world to cope with the mass motorization that will one day come to China or India. B. But once hydrogen is being produced from biomass or extracted from underground coal or made from water, using nuclear or renewable electricity, the way will be open for a huge reduction in carbon emissions from the whole system. C. In theory, once all the bugs have been sorted out, fuel cells should deliver better total fuel economy than any existing engines. D. That is twice as good as the internal combustion engine, but only five percentage points better than a diesel hybrid. E. Allowing for the resources needed to extract hydrogen from hydrocarbon, oil, coal or gas, the fuel cell has an efficiency of 30%.",
+  "options_hi": [
+   "CEDBA",
+   "CEBDA",
+   "AEDBC",
+   "ACEBD"
+  ],
+  "solution_hi": "C ईंधन सेल की सैद्धांतिक दक्षता का परिचय देता है; E निष्कर्षण लागत के बाद उसकी 30% दक्षता बताता है; D उस आंकड़े की तुलना आंतरिक दहन इंजन और डीजल हाइब्रिड से करता है; B स्वच्छ हाइड्रोजन स्रोतों और उत्सर्जन में बड़ी कटौती की ओर मुड़ता है; A व्यापक मोटरीकरण से निपटने पर विशेषज्ञों के मत से समाप्त होता है। अतः क्रम CEDBA है।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2004,
+  "source": "CAT 2004 Q121 https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2004-paper/",
+  "subject": "English",
+  "topic": "Paragraph Summary",
+  "type": "MCQ",
+  "difficulty": 4,
+  "question": "Choose the option that best captures the essence of the text. Local communities have often come in conflict with agents trying to exploit resources, at a faster pace, for an expanding commercial-industrial economy. More often than not, such agents of resource-intensification are given preferential treatment by the state, through the grant of generous long leases over mineral or fish stocks, for example, or the provision of raw material at an enormously subsidized price. With the injustice so compounded, local communities at the receiving end of this process have no recourse except direct action, resisting both the state and outside exploiters through a variety of protest techniques. These struggles might perhaps be seen as a manifestation of a new kind of class conflict.",
+  "options": [
+   "A new kind of class conflict arises from preferential treatments given to agents of resource-intensification by the state, which the local community sees as unfair.",
+   "The grant of long leases to agents of resource-intensification for an expanding commercial-industrial economy leads to direct protests from the local community, which sees it as unfair.",
+   "Preferential treatment given by the state to agents of resource-intensification for an expanding commercial-industrial economy exacerbates injustice to local communities and leads to direct protests from them, resulting in a new type of class conflict.",
+   "Local communities have no option but to protest against agents of resource-intensification and create a new type of class conflict when they are given raw material at subsidized prices for an expanding commercial-industrial economy."
+  ],
+  "answer": 2,
+  "solution": "The chain in the text is: state preferential treatment to resource-intensification agents, compounded injustice to local communities, direct protest as the only recourse, and a new kind of class conflict. Option 3 alone keeps every link; the others omit the injustice, the direct action, or the class-conflict conclusion.",
+  "question_hi": "वह विकल्प चुनिए जो पाठ का सार सबसे अच्छी तरह व्यक्त करता है। (पाठ और विकल्प अंग्रेज़ी में ही दिए गए हैं।) Local communities have often come in conflict with agents trying to exploit resources, at a faster pace, for an expanding commercial-industrial economy. More often than not, such agents of resource-intensification are given preferential treatment by the state, through the grant of generous long leases over mineral or fish stocks, for example, or the provision of raw material at an enormously subsidized price. With the injustice so compounded, local communities at the receiving end of this process have no recourse except direct action, resisting both the state and outside exploiters through a variety of protest techniques. These struggles might perhaps be seen as a manifestation of a new kind of class conflict.",
+  "options_hi": [
+   "A new kind of class conflict arises from preferential treatments given to agents of resource-intensification by the state, which the local community sees as unfair.",
+   "The grant of long leases to agents of resource-intensification for an expanding commercial-industrial economy leads to direct protests from the local community, which sees it as unfair.",
+   "Preferential treatment given by the state to agents of resource-intensification for an expanding commercial-industrial economy exacerbates injustice to local communities and leads to direct protests from them, resulting in a new type of class conflict.",
+   "Local communities have no option but to protest against agents of resource-intensification and create a new type of class conflict when they are given raw material at subsidized prices for an expanding commercial-industrial economy."
+  ],
+  "solution_hi": "पाठ की शृंखला है: संसाधन-गहनता के एजेंटों को राज्य का तरजीही व्यवहार, स्थानीय समुदायों के साथ बढ़ता अन्याय, एकमात्र उपाय के रूप में प्रत्यक्ष विरोध, और एक नए प्रकार का वर्ग-संघर्ष। केवल विकल्प 3 हर कड़ी को बनाए रखता है; अन्य विकल्प अन्याय, प्रत्यक्ष कार्रवाई या वर्ग-संघर्ष के निष्कर्ष को छोड़ देते हैं।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2004,
+  "source": "CAT 2004 Q122 https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2004-paper/",
+  "subject": "English",
+  "topic": "Paragraph Summary",
+  "type": "MCQ",
+  "difficulty": 4,
+  "question": "Choose the option that best captures the essence of the text. Although almost all climate scientists agree that the Earth is gradually warming, they have long been of two minds about the process of rapid climate shifts within larger periods of change. Some have speculated that the process works like a giant oven or freezer, warming or cooling the whole planet at the same time. Others think that shifts occur on opposing schedules in the Northern and Southern Hemispheres, like exaggerated seasons. Recent research in Germany examining climate patterns in the Southern Hemisphere at the end of the last Ice Age strengthens the idea that warming and cooling occur at alternate times in the two hemispheres. A more definitive answer to this debate will allow scientists to better predict when and how quickly the next climate shift will happen.",
+  "options": [
+   "Scientists have been unsure whether rapid shifts in the Earth's climate happen all at once or on opposing schedules in different hemispheres; research will help find a definitive answer and better predict climate shifts in future.",
+   "Scientists have been unsure whether rapid shifts in the Earth's climate happen all at once or on opposing schedules in different hemispheres; finding a definitive answer will help them better predict climate shifts in future.",
+   "Research in Germany will help scientists find a definitive answer about warming and cooling of the Earth and predict climate shifts in the future in a better manner.",
+   "More research rather than debates on warming or cooling of the Earth and exaggerated seasons in its hemispheres will help scientists in Germany predict changes better in future."
+  ],
+  "answer": 1,
+  "solution": "The essence is the unresolved debate (simultaneous worldwide shifts versus opposing hemispheric schedules) and that a definitive answer will improve prediction of the next shift. Option 2 states exactly this; option 1 wrongly credits future research with finding the answer, and options 3 and 4 narrow or distort the point.",
+  "question_hi": "वह विकल्प चुनिए जो पाठ का सार सबसे अच्छी तरह व्यक्त करता है। (पाठ और विकल्प अंग्रेज़ी में ही दिए गए हैं।) Although almost all climate scientists agree that the Earth is gradually warming, they have long been of two minds about the process of rapid climate shifts within larger periods of change. Some have speculated that the process works like a giant oven or freezer, warming or cooling the whole planet at the same time. Others think that shifts occur on opposing schedules in the Northern and Southern Hemispheres, like exaggerated seasons. Recent research in Germany examining climate patterns in the Southern Hemisphere at the end of the last Ice Age strengthens the idea that warming and cooling occur at alternate times in the two hemispheres. A more definitive answer to this debate will allow scientists to better predict when and how quickly the next climate shift will happen.",
+  "options_hi": [
+   "Scientists have been unsure whether rapid shifts in the Earth's climate happen all at once or on opposing schedules in different hemispheres; research will help find a definitive answer and better predict climate shifts in future.",
+   "Scientists have been unsure whether rapid shifts in the Earth's climate happen all at once or on opposing schedules in different hemispheres; finding a definitive answer will help them better predict climate shifts in future.",
+   "Research in Germany will help scientists find a definitive answer about warming and cooling of the Earth and predict climate shifts in the future in a better manner.",
+   "More research rather than debates on warming or cooling of the Earth and exaggerated seasons in its hemispheres will help scientists in Germany predict changes better in future."
+  ],
+  "solution_hi": "सार यह है कि विवाद अनसुलझा है (विश्वभर में एक साथ बदलाव बनाम गोलार्धों में विपरीत समय पर बदलाव) और निश्चित उत्तर मिलने से अगले बदलाव का पूर्वानुमान बेहतर होगा। विकल्प 2 ठीक यही कहता है; विकल्प 1 भविष्य के शोध को उत्तर खोजने का श्रेय गलत ढंग से देता है, और विकल्प 3 व 4 बात को संकुचित या विकृत करते हैं।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2004,
+  "source": "CAT 2004 Q123 https://examvictor.com/cat-exam-overview/cat-previous-year-papers/cat-2004-paper/",
+  "subject": "English",
+  "topic": "Paragraph Summary",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Choose the option that best captures the essence of the text. Modern bourgeois society, said Nietzsche, was decadent and enfeebled - a victim of the excessive development of the rational faculties at the expense of will and instinct. Against the liberal-rationalist stress on the intellect, Nietzsche urged recognition of the dark mysterious world of instinctual desires - the true forces of life. Smother the will by excessive intellectualizing and you destroy the spontaneity that sparks cultural creativity and ignites a zest for living. The critical and theoretical outlook destroyed the creative instincts. For man's manifold potential to be realized, he must forego relying on the intellect and nurture again the instinctual roots of human existence.",
+  "options": [
+   "Nietzsche urges the decadent and enfeebled modern society to forego intellect and give importance to creative instincts.",
+   "Nietzsche urges the decadent and enfeebled modern society to smother the will with excessive intellectualizing and ignite a zest for living.",
+   "Nietzsche criticizes the intellectuals for enfeebling the modern bourgeois society by not nurturing man's creative instincts.",
+   "Nietzsche blames excessive intellectualization for the decline of modern society and suggests nurturing creative instincts instead."
+  ],
+  "answer": 3,
+  "solution": "Nietzsche attributes modern society's decadence to excessive intellectualizing at the expense of will and instinct, and urges nurturing the instinctual, creative roots of existence. Option 4 captures both the blame and the remedy; option 1 overstates it as foregoing intellect altogether and option 2 reverses the argument.",
+  "question_hi": "वह विकल्प चुनिए जो पाठ का सार सबसे अच्छी तरह व्यक्त करता है। (पाठ और विकल्प अंग्रेज़ी में ही दिए गए हैं।) Modern bourgeois society, said Nietzsche, was decadent and enfeebled - a victim of the excessive development of the rational faculties at the expense of will and instinct. Against the liberal-rationalist stress on the intellect, Nietzsche urged recognition of the dark mysterious world of instinctual desires - the true forces of life. Smother the will by excessive intellectualizing and you destroy the spontaneity that sparks cultural creativity and ignites a zest for living. The critical and theoretical outlook destroyed the creative instincts. For man's manifold potential to be realized, he must forego relying on the intellect and nurture again the instinctual roots of human existence.",
+  "options_hi": [
+   "Nietzsche urges the decadent and enfeebled modern society to forego intellect and give importance to creative instincts.",
+   "Nietzsche urges the decadent and enfeebled modern society to smother the will with excessive intellectualizing and ignite a zest for living.",
+   "Nietzsche criticizes the intellectuals for enfeebling the modern bourgeois society by not nurturing man's creative instincts.",
+   "Nietzsche blames excessive intellectualization for the decline of modern society and suggests nurturing creative instincts instead."
+  ],
+  "solution_hi": "नीत्शे आधुनिक समाज के पतन का कारण इच्छाशक्ति और सहज प्रवृत्ति की कीमत पर अत्यधिक बौद्धिकीकरण को मानते हैं, और अस्तित्व की सहज, सृजनात्मक जड़ों को पोषित करने का आग्रह करते हैं। विकल्प 4 दोष और उपाय दोनों को समेटता है; विकल्प 1 इसे बुद्धि को पूरी तरह छोड़ने तक बढ़ा देता है और विकल्प 2 तर्क को उलट देता है।"
+ }
+]

@@ -1,0 +1,366 @@
+[
+ {
+  "exam": "CAT",
+  "year": 2008,
+  "source": "CAT 2008 Q3; original paper had 5 options, one distractor removed to make 4 options; https://zollege.in/news/e-242-cat-2008-question-paper-with-solutions",
+  "subject": "Quantitative Aptitude",
+  "topic": "Quadratic Equations",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Let f(x) = a x^2 + b x + c, where a, b and c are constants and a != 0. It is known that f(5) = -3 f(2) and that 3 is a root of f(x) = 0. What is the value of a + b + c?",
+  "options": [
+   "9",
+   "14",
+   "13",
+   "Cannot be determined"
+  ],
+  "answer": 3,
+  "solution": "Write f(x)=a(x-3)(x-r). f(5)=-3f(2) gives 2(5-r)=3(2-r), so r=-4. Then a+b+c=f(1)=a(-2)(5)=-10a, which depends on the unknown a. Hence it cannot be determined.",
+  "question_hi": "माना f(x) = a x^2 + b x + c, जहाँ a, b और c अचर हैं और a != 0 है। ज्ञात है कि f(5) = -3 f(2) और 3, f(x) = 0 का एक मूल है। a + b + c का मान क्या है?",
+  "options_hi": [
+   "9",
+   "14",
+   "13",
+   "Cannot be determined"
+  ],
+  "solution_hi": "f(x)=a(x-3)(x-r) लिखें। f(5)=-3f(2) से 2(5-r)=3(2-r), अतः r=-4। तब a+b+c=f(1)=a(-2)(5)=-10a, जो अज्ञात a पर निर्भर है। अतः यह निर्धारित नहीं किया जा सकता।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2008,
+  "source": "CAT 2008 Q16; original paper had 5 options, one distractor removed to make 4 options; https://zollege.in/news/e-242-cat-2008-question-paper-with-solutions",
+  "subject": "Quantitative Aptitude",
+  "topic": "Geometry",
+  "type": "MCQ",
+  "difficulty": 4,
+  "question": "Consider a square ABCD with midpoints E, F, G, H of AB, BC, CD, DA respectively. Let L denote the line passing through F and H. Consider points P and Q, on L and inside ABCD, such that the angles APD and BQC both equal 120 degrees. What is the ratio of the area of ABQCDP to the remaining area inside ABCD?",
+  "options": [
+   "2 + sqrt(3)",
+   "(10 - 3 sqrt(3))/9",
+   "1 + 1/sqrt(3)",
+   "2 sqrt(3) - 1"
+  ],
+  "answer": 3,
+  "solution": "Take the square of side 1. L is the horizontal midline. If P is at distance x from AD, cos(angle APD)=(x^2-1/4)/(x^2+1/4)=-1/2, giving x=1/(2 sqrt(3)). Similarly Q is at distance 1/(2 sqrt(3)) from BC. The two excluded triangles APD and BQC each have area 1/(4 sqrt(3)), total remaining area 1/(2 sqrt(3)). The polygon area is 1-1/(2 sqrt(3)), so the ratio is 2 sqrt(3)-1.",
+  "question_hi": "एक वर्ग ABCD लीजिए जिसके AB, BC, CD, DA के मध्य-बिंदु क्रमशः E, F, G, H हैं। L, F और H से जाने वाली रेखा है। L पर और ABCD के अंदर स्थित बिंदुओं P और Q पर विचार कीजिए, जिनके लिए कोण APD और BQC दोनों 120 डिग्री हैं। ABQCDP के क्षेत्रफल का ABCD के अंदर शेष क्षेत्रफल से अनुपात क्या है?",
+  "options_hi": [
+   "2 + sqrt(3)",
+   "(10 - 3 sqrt(3))/9",
+   "1 + 1/sqrt(3)",
+   "2 sqrt(3) - 1"
+  ],
+  "solution_hi": "वर्ग की भुजा 1 लें। L क्षैतिज मध्य-रेखा है। यदि P की AD से दूरी x है, तो cos(कोण APD)=(x^2-1/4)/(x^2+1/4)=-1/2, जिससे x=1/(2 sqrt(3)) मिलता है। इसी प्रकार Q की BC से दूरी 1/(2 sqrt(3)) है। बाहर रहे दो त्रिभुजों APD और BQC में से प्रत्येक का क्षेत्रफल 1/(4 sqrt(3)) है, कुल शेष क्षेत्रफल 1/(2 sqrt(3)) है। बहुभुज का क्षेत्रफल 1-1/(2 sqrt(3)) है, अतः अनुपात 2 sqrt(3)-1 है।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2008,
+  "source": "CAT 2008 Q18; original paper had 5 options, one distractor removed to make 4 options; https://zollege.in/news/e-242-cat-2008-question-paper-with-solutions",
+  "subject": "Quantitative Aptitude",
+  "topic": "Sequences and Series",
+  "type": "MCQ",
+  "difficulty": 4,
+  "question": "Find the sum sqrt(1 + 1/1^2 + 1/2^2) + sqrt(1 + 1/2^2 + 1/3^2) + ... + sqrt(1 + 1/2007^2 + 1/2008^2).",
+  "options": [
+   "2008 - 1/2008",
+   "2007 - 1/2007",
+   "2007 - 1/2008",
+   "2008 - 1/2007"
+  ],
+  "answer": 0,
+  "solution": "For each k, 1+1/k^2+1/(k+1)^2 = (k^2+k+1)^2/(k^2(k+1)^2), so the term equals 1+1/k-1/(k+1). Summing k=1 to 2007 telescopes to 2007+(1-1/2008)=2008-1/2008.",
+  "question_hi": "योग sqrt(1 + 1/1^2 + 1/2^2) + sqrt(1 + 1/2^2 + 1/3^2) + ... + sqrt(1 + 1/2007^2 + 1/2008^2) ज्ञात कीजिए।",
+  "options_hi": [
+   "2008 - 1/2008",
+   "2007 - 1/2007",
+   "2007 - 1/2008",
+   "2008 - 1/2007"
+  ],
+  "solution_hi": "प्रत्येक k के लिए 1+1/k^2+1/(k+1)^2 = (k^2+k+1)^2/(k^2(k+1)^2), इसलिए पद 1+1/k-1/(k+1) के बराबर है। k=1 से 2007 तक योग करने पर बीच के पद कट जाते हैं और 2007+(1-1/2008)=2008-1/2008 मिलता है।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2008,
+  "source": "CAT 2008 Q19; original paper had 5 options, one distractor removed to make 4 options; https://zollege.in/news/e-242-cat-2008-question-paper-with-solutions",
+  "subject": "Quantitative Aptitude",
+  "topic": "Geometry",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Two circles, both of radii 1 cm, intersect such that the circumference of each one passes through the centre of the other. What is the area (in sq cm) of the intersecting region?",
+  "options": [
+   "pi/3 - sqrt(3)/4",
+   "2 pi/3 + sqrt(3)/2",
+   "4 pi/3 - sqrt(3)/2",
+   "2 pi/3 - sqrt(3)/2"
+  ],
+  "answer": 3,
+  "solution": "The distance between centres is 1. Each half of the lens is a sector of angle 120 degrees minus an equilateral triangle of side 1: pi/3 - sqrt(3)/4. Doubling gives 2 pi/3 - sqrt(3)/2 sq cm.",
+  "question_hi": "दो वृत्तों, दोनों की त्रिज्या 1 cm है, इस प्रकार प्रतिच्छेद करते हैं कि प्रत्येक की परिधि दूसरे के केंद्र से गुजरती है। प्रतिच्छेद क्षेत्र का क्षेत्रफल (वर्ग cm में) क्या है?",
+  "options_hi": [
+   "pi/3 - sqrt(3)/4",
+   "2 pi/3 + sqrt(3)/2",
+   "4 pi/3 - sqrt(3)/2",
+   "2 pi/3 - sqrt(3)/2"
+  ],
+  "solution_hi": "केंद्रों के बीच की दूरी 1 है। लेंस का प्रत्येक आधा भाग 120 डिग्री के त्रिज्यखंड में से भुजा 1 के समबाहु त्रिभुज को घटाने से मिलता है: pi/3 - sqrt(3)/4। दोगुना करने पर 2 pi/3 - sqrt(3)/2 वर्ग cm मिलता है।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2008,
+  "source": "CAT 2008 Q22; original paper had 5 options, one distractor removed to make 4 options; https://zollege.in/news/e-242-cat-2008-question-paper-with-solutions",
+  "subject": "Quantitative Aptitude",
+  "topic": "Arithmetic",
+  "type": "MCQ",
+  "difficulty": 4,
+  "question": "Five horses - Red, White, Grey, Black, Spotted - ran a race. The first place pays 4 times the bet, the second place pays 3 times the bet, the third place returns the bet, and the others lose. Raju bet Rs. 3000 on Red, Rs. 2000 on White and Rs. 1000 on Black, and ended with no profit and no loss. Which of the following cannot be true?",
+  "options": [
+   "At least two horses finished before Spotted",
+   "Red finished last",
+   "There were three horses between Black and Spotted",
+   "There were three horses between White and Red"
+  ],
+  "answer": 3,
+  "solution": "With payout factors f in {4,3,1,0}, 3000 f_Red+2000 f_White+1000 f_Black=6000. The only possibilities are: Red 3rd and Black 2nd; White 2nd; or Black 1st and White 3rd. In none of these can White and Red occupy 1st and 5th places, so three horses between White and Red is impossible. The other statements are each possible.",
+  "question_hi": "पाँच घोड़े - Red, White, Grey, Black, Spotted - एक दौड़ में दौड़े। पहला स्थान दाँव का 4 गुना, दूसरा स्थान दाँव का 3 गुना देता है, तीसरा स्थान दाँव वापस करता है, और अन्य हार जाते हैं। Raju ने Red पर Rs. 3000, White पर Rs. 2000 और Black पर Rs. 1000 का दाँव लगाया, और अंत में न लाभ हुआ न हानि। निम्नलिखित में से कौन-सा सत्य नहीं हो सकता?",
+  "options_hi": [
+   "At least two horses finished before Spotted",
+   "Red finished last",
+   "There were three horses between Black and Spotted",
+   "There were three horses between White and Red"
+  ],
+  "solution_hi": "भुगतान गुणक f के {4,3,1,0} में होने पर 3000 f_Red+2000 f_White+1000 f_Black=6000 है। केवल संभावनाएँ हैं: Red तीसरा और Black दूसरा; White दूसरा; या Black पहला और White तीसरा। इनमें से किसी में भी White और Red पहले और पाँचवें स्थान पर नहीं हो सकते, इसलिए White और Red के बीच तीन घोड़े होना असंभव है। अन्य कथन प्रत्येक संभव हैं।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2008,
+  "source": "CAT 2008 Q24; original paper had 5 options, one distractor removed to make 4 options; https://zollege.in/news/e-242-cat-2008-question-paper-with-solutions",
+  "subject": "Quantitative Aptitude",
+  "topic": "Data Sufficiency",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "In a single-elimination tournament, any player is eliminated with a single loss. If the number of players n in a round is even, they form n/2 pairs and the winners move on; if n is odd, one player gets a bye and the remaining n-1 form (n-1)/2 pairs. No player gets more than one bye in the entire tournament. The process continues till the final round between two players. What is the number of matches played by the champion? A. The entry list for the tournament consists of 83 players. B. The champion received one bye.",
+  "options": [
+   "The question can be answered from A alone but not from B alone",
+   "The question can be answered from B alone but not from A alone",
+   "The question can be answered from A and B together but not from either alone",
+   "The question cannot be answered even from A and B together"
+  ],
+  "answer": 2,
+  "solution": "From A, players per round are 83, 42, 21, 11, 6, 3, 2, so there are 7 rounds; but A does not say whether the champion got a bye, so he played 6 or 7 matches. B alone gives no number of rounds. Together: 7 rounds minus 1 bye = 6 matches. Both statements together are needed.",
+  "question_hi": "एकल-उन्मूलन टूर्नामेंट में कोई भी खिलाड़ी एक हार से बाहर हो जाता है। यदि किसी चरण में खिलाड़ियों की संख्या n सम है, तो वे n/2 जोड़े बनाते हैं और विजेता आगे बढ़ते हैं; यदि n विषम है, तो एक खिलाड़ी को बाई मिलती है और शेष n-1 खिलाड़ी (n-1)/2 जोड़े बनाते हैं। पूरे टूर्नामेंट में किसी खिलाड़ी को एक से अधिक बाई नहीं मिलती। प्रक्रिया दो खिलाड़ियों के बीच अंतिम चरण तक चलती है। विजेता द्वारा खेले गए मैचों की संख्या क्या है? A. टूर्नामेंट की प्रवेश सूची में 83 खिलाड़ी हैं। B. विजेता को एक बाई मिली।",
+  "options_hi": [
+   "The question can be answered from A alone but not from B alone",
+   "The question can be answered from B alone but not from A alone",
+   "The question can be answered from A and B together but not from either alone",
+   "The question cannot be answered even from A and B together"
+  ],
+  "solution_hi": "A से प्रत्येक चरण में खिलाड़ी 83, 42, 21, 11, 6, 3, 2 हैं, इसलिए 7 चरण हैं; परंतु A यह नहीं बताता कि विजेता को बाई मिली या नहीं, इसलिए उसने 6 या 7 मैच खेले। B अकेले चरणों की संख्या नहीं देता। दोनों साथ में: 7 चरण ऋण 1 बाई = 6 मैच। दोनों कथन एक साथ आवश्यक हैं।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2008,
+  "source": "CAT 2008 Q25; original paper had 5 options, one distractor removed to make 4 options; https://zollege.in/news/e-242-cat-2008-question-paper-with-solutions",
+  "subject": "Quantitative Aptitude",
+  "topic": "Data Sufficiency",
+  "type": "MCQ",
+  "difficulty": 4,
+  "question": "In a single-elimination tournament, any player is eliminated with a single loss. If the number of players n in a round is even, they form n/2 pairs and the winners move on; if n is odd, one player gets a bye and the remaining n-1 form (n-1)/2 pairs. No player gets more than one bye in the entire tournament. The process continues till the final round between two players. If the number of players n in the first round was between 65 and 128, then what is the exact value of n? A. Exactly one player received a bye in the entire tournament. B. One player received a bye while moving on to the fourth round from the third round.",
+  "options": [
+   "The question can be answered from A alone but not from B alone",
+   "The question can be answered from B alone but not from A alone",
+   "The question can be answered from A and B together but not from either alone",
+   "The question cannot be answered even from A and B together"
+  ],
+  "answer": 2,
+  "solution": "A alone allows other values (for example n=96 gives exactly one bye, in a later round), and B alone allows byes in other rounds too. Together, the only bye is in round 3, so rounds 1 and 2 are even and no later round is odd; with 65<=n<=128 this forces the sequence 124, 62, 31, 16, 8, 4, 2, so n=124. Both statements together are needed.",
+  "question_hi": "एकल-उन्मूलन टूर्नामेंट में कोई भी खिलाड़ी एक हार से बाहर हो जाता है। यदि किसी चरण में खिलाड़ियों की संख्या n सम है, तो वे n/2 जोड़े बनाते हैं और विजेता आगे बढ़ते हैं; यदि n विषम है, तो एक खिलाड़ी को बाई मिलती है और शेष n-1 खिलाड़ी (n-1)/2 जोड़े बनाते हैं। पूरे टूर्नामेंट में किसी खिलाड़ी को एक से अधिक बाई नहीं मिलती। प्रक्रिया दो खिलाड़ियों के बीच अंतिम चरण तक चलती है। यदि पहले चरण में खिलाड़ियों की संख्या n, 65 और 128 के बीच थी, तो n का यथार्थ मान क्या है? A. पूरे टूर्नामेंट में ठीक एक खिलाड़ी को बाई मिली। B. तीसरे चरण से चौथे चरण में जाते समय एक खिलाड़ी को बाई मिली।",
+  "options_hi": [
+   "The question can be answered from A alone but not from B alone",
+   "The question can be answered from B alone but not from A alone",
+   "The question can be answered from A and B together but not from either alone",
+   "The question cannot be answered even from A and B together"
+  ],
+  "solution_hi": "A अकेले अन्य मान भी संभव हैं (उदाहरणतः n=96 पर ठीक एक बाई बाद के चरण में मिलती है), और B अकेले अन्य चरणों में भी बाई संभव है। दोनों साथ में, एकमात्र बाई तीसरे चरण में है, इसलिए पहले दो चरण सम हैं और बाद का कोई चरण विषम नहीं है; 65<=n<=128 के साथ इससे क्रम 124, 62, 31, 16, 8, 4, 2 निश्चित होता है, अतः n=124। दोनों कथन एक साथ आवश्यक हैं।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2008,
+  "source": "CAT 2008 Q55; original paper had 5 options, one distractor removed to make 4 options; https://www.india.com/education/cat-2014-preparation-practise-lr-questions-paper-2008-1587150/",
+  "subject": "English",
+  "topic": "Grammar",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Identify the sentence(s) or part(s) of sentence(s) that is/are correct in terms of grammar and usage (including spelling, punctuation and logical consistency). A. In 1849, a poor Bavarian imigrant named Levi Strauss B. landed in San Francisco, California, C. at the invitation of his brother-in-law David Stern D. owner of dry goods business. E. This dry goods business would later became known as Levi Strauss & Company.",
+  "options": [
+   "B only",
+   "B and C",
+   "A and B",
+   "A only"
+  ],
+  "answer": 0,
+  "solution": "A misspells immigrant as imigrant. C needs a comma before David Stern. D is missing an article before owner / dry goods business. E should read would later become. Only B is correct.",
+  "question_hi": "व्याकरण और प्रयोग (वर्तनी, विराम-चिह्न और तार्किक संगति सहित) की दृष्टि से सही वाक्य/भाग पहचानिए। A. In 1849, a poor Bavarian imigrant named Levi Strauss B. landed in San Francisco, California, C. at the invitation of his brother-in-law David Stern D. owner of dry goods business. E. This dry goods business would later became known as Levi Strauss & Company.",
+  "options_hi": [
+   "B only",
+   "B and C",
+   "A and B",
+   "A only"
+  ],
+  "solution_hi": "A में immigrant की वर्तनी imigrant गलत है। C में David Stern से पहले अल्पविराम चाहिए। D में owner / dry goods business से पहले आर्टिकल छूटा है। E में would later become होना चाहिए। केवल B सही है।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2008,
+  "source": "CAT 2008 Q56; original paper had 5 options, one distractor removed to make 4 options; https://www.india.com/education/cat-2014-preparation-practise-lr-questions-paper-2008-1587150/",
+  "subject": "English",
+  "topic": "Grammar",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Identify the sentence(s) or part(s) of sentence(s) that is/are correct in terms of grammar and usage (including spelling, punctuation and logical consistency). A. In response to the allegations and condemnation pouring in, B. Nike implemented comprehensive changes in their labour policy. C. Perhaps sensing the rising tide of global labour concerns, D. from the public would become a prominent media issue, E. Nike sought to be a industry leader in employee relations.",
+  "options": [
+   "D and E",
+   "D only",
+   "A and E",
+   "A and D"
+  ],
+  "answer": 3,
+  "solution": "B should use its, not their, for Nike. C needs sensing that the rising tide... E should read an industry leader. A and D are correct as they stand.",
+  "question_hi": "व्याकरण और प्रयोग (वर्तनी, विराम-चिह्न और तार्किक संगति सहित) की दृष्टि से सही वाक्य/भाग पहचानिए। A. In response to the allegations and condemnation pouring in, B. Nike implemented comprehensive changes in their labour policy. C. Perhaps sensing the rising tide of global labour concerns, D. from the public would become a prominent media issue, E. Nike sought to be a industry leader in employee relations.",
+  "options_hi": [
+   "D and E",
+   "D only",
+   "A and E",
+   "A and D"
+  ],
+  "solution_hi": "B में Nike के लिए their के स्थान पर its होना चाहिए। C में sensing that the rising tide... चाहिए। E में an industry leader होना चाहिए। A और D जैसे हैं वैसे सही हैं।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2008,
+  "source": "CAT 2008 Q58; original paper had 5 options, one distractor removed to make 4 options; https://www.india.com/education/cat-2014-preparation-practise-lr-questions-paper-2008-1587150/",
+  "subject": "English",
+  "topic": "Grammar",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Identify the sentence(s) or part(s) of sentence(s) that is/are correct in terms of grammar and usage (including spelling, punctuation and logical consistency). A. I did not know what to make of you. B. Because you'd lived in India, I associate you more with my parents than with me. C. And yet you were unlike my cousins in Calcutta, who seem so innocent and obedient when I visited them. D. You were not curious about me in the least. E. Although you did make effort to meet me.",
+  "options": [
+   "A only",
+   "A and B",
+   "D only",
+   "A and D"
+  ],
+  "answer": 3,
+  "solution": "B needs the past tense associated to match the narration. C needs seemed, not seem. E needs make an effort. A and D are correct.",
+  "question_hi": "व्याकरण और प्रयोग (वर्तनी, विराम-चिह्न और तार्किक संगति सहित) की दृष्टि से सही वाक्य/भाग पहचानिए। A. I did not know what to make of you. B. Because you'd lived in India, I associate you more with my parents than with me. C. And yet you were unlike my cousins in Calcutta, who seem so innocent and obedient when I visited them. D. You were not curious about me in the least. E. Although you did make effort to meet me.",
+  "options_hi": [
+   "A only",
+   "A and B",
+   "D only",
+   "A and D"
+  ],
+  "solution_hi": "B में कथन के काल से मेल के लिए भूतकाल associated चाहिए। C में seem के स्थान पर seemed चाहिए। E में make an effort चाहिए। A और D सही हैं।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2008,
+  "source": "CAT 2008 Q67; original paper had 5 options, one distractor removed to make 4 options; https://www.india.com/education/cat-2014-preparation-practise-lr-questions-paper-2008-1587150/",
+  "subject": "English",
+  "topic": "Paragraph Completion",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Choose the option that completes the paragraph in the most appropriate way. Most people at their first consultation take a furtive look at the surgeon's hands in the hope of reassurance. Prospective patients look for delicacy, sensitivity, steadiness, perhaps unblemished pallor. On this basis, Henry Perowne loses a number of cases each year. Generally, he knows it's about to happen before the patient does: the downward glance repeated, the prepared questions beginning to falter, the overemphatic thanks during the retreat to the door.",
+  "options": [
+   "Other people do not communicate due to their poor observation.",
+   "But Perowne himself is not concerned.",
+   "But others will take their place, he thought.",
+   "These hands are steady enough, but they are large."
+  ],
+  "answer": 3,
+  "solution": "The paragraph builds up what patients look for in the surgeon's hands and why Perowne loses cases; the closing line must explain what patients see in his hands. His hands are steady but large, which completes the thought.",
+  "question_hi": "अनुच्छेद को सबसे उपयुक्त ढंग से पूरा करने वाला विकल्प चुनिए। Most people at their first consultation take a furtive look at the surgeon's hands in the hope of reassurance. Prospective patients look for delicacy, sensitivity, steadiness, perhaps unblemished pallor. On this basis, Henry Perowne loses a number of cases each year. Generally, he knows it's about to happen before the patient does: the downward glance repeated, the prepared questions beginning to falter, the overemphatic thanks during the retreat to the door.",
+  "options_hi": [
+   "Other people do not communicate due to their poor observation.",
+   "But Perowne himself is not concerned.",
+   "But others will take their place, he thought.",
+   "These hands are steady enough, but they are large."
+  ],
+  "solution_hi": "अनुच्छेद बताता है कि मरीज़ सर्जन के हाथों में क्या खोजते हैं और Perowne मामले क्यों खोता है; अंतिम पंक्ति को यह समझाना चाहिए कि मरीज़ उसके हाथों में क्या देखते हैं। उसके हाथ स्थिर हैं परंतु बड़े हैं, यही विचार को पूरा करता है।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2008,
+  "source": "CAT 2008 Q68; original paper had 5 options, one distractor removed to make 4 options; https://www.india.com/education/cat-2014-preparation-practise-lr-questions-paper-2008-1587150/",
+  "subject": "English",
+  "topic": "Paragraph Completion",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Choose the option that completes the paragraph in the most appropriate way. Trade protectionism, disguised as concern for the climate, is raising its head. Citing competitiveness concerns, powerful industrialized countries are holding out threats of a levy on imports of energy-intensive products from developing countries that refuse to accept their demands. The actual source of protectionist sentiment in the OECD countries is, of course, their current lacklustre economic performance, combined with the challenges posed by the rapid economic rise of China and India - in that order.",
+  "options": [
+   "Climate change is evoked to bring trade protectionism through the back door.",
+   "OECD countries are taking refuge in climate change issues to erect trade barriers against these two countries.",
+   "Climate change concerns have come as a convenient stick to beat the rising trade power of China and India.",
+   "Defenders of the global economic status quo are posing as climate change champions."
+  ],
+  "answer": 2,
+  "solution": "The paragraph moves from disguised protectionism to its real cause, the rise of China and India; the concluding sentence should tie climate concerns to beating that rising trade power.",
+  "question_hi": "अनुच्छेद को सबसे उपयुक्त ढंग से पूरा करने वाला विकल्प चुनिए। Trade protectionism, disguised as concern for the climate, is raising its head. Citing competitiveness concerns, powerful industrialized countries are holding out threats of a levy on imports of energy-intensive products from developing countries that refuse to accept their demands. The actual source of protectionist sentiment in the OECD countries is, of course, their current lacklustre economic performance, combined with the challenges posed by the rapid economic rise of China and India - in that order.",
+  "options_hi": [
+   "Climate change is evoked to bring trade protectionism through the back door.",
+   "OECD countries are taking refuge in climate change issues to erect trade barriers against these two countries.",
+   "Climate change concerns have come as a convenient stick to beat the rising trade power of China and India.",
+   "Defenders of the global economic status quo are posing as climate change champions."
+  ],
+  "solution_hi": "अनुच्छेद छिपे संरक्षणवाद से उसके वास्तविक कारण, China और India के उत्थान, तक जाता है; अंतिम वाक्य को जलवायु चिंताओं को उस बढ़ती व्यापार शक्ति को दबाने से जोड़ना चाहिए।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2008,
+  "source": "CAT 2008 Q69; original paper had 5 options, one distractor removed to make 4 options; https://www.india.com/education/cat-2014-preparation-practise-lr-questions-paper-2008-1587150/",
+  "subject": "English",
+  "topic": "Paragraph Completion",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Choose the option that completes the paragraph in the most appropriate way. Mattancherry is Indian Jewry's most famous settlement. Its pretty streets of pastel coloured houses, connected by first-floor passages and home to the last twelve saree-and-sarong-wearing, white-skinned Indian Jews are visited by thousands of tourists each year. Its synagogue, built in 1568, with a floor of blue-and-white Chinese tiles, a carpet given by Haile Selassie and the frosty Yaheh selling tickets at the door, stands as an image of religious tolerance.",
+  "options": [
+   "Mattancherry represents, therefore, the perfect picture of peaceful co-existence.",
+   "India's Jews have almost never suffered discrimination, except from European colonizers and each other.",
+   "Jews in India were always tolerant.",
+   "The pretty pastel streets are, thus, very popular with the tourists."
+  ],
+  "answer": 1,
+  "solution": "After the synagogue as an image of religious tolerance, the natural close is the wider point that India's Jews have almost never suffered discrimination, with the stated exceptions.",
+  "question_hi": "अनुच्छेद को सबसे उपयुक्त ढंग से पूरा करने वाला विकल्प चुनिए। Mattancherry is Indian Jewry's most famous settlement. Its pretty streets of pastel coloured houses, connected by first-floor passages and home to the last twelve saree-and-sarong-wearing, white-skinned Indian Jews are visited by thousands of tourists each year. Its synagogue, built in 1568, with a floor of blue-and-white Chinese tiles, a carpet given by Haile Selassie and the frosty Yaheh selling tickets at the door, stands as an image of religious tolerance.",
+  "options_hi": [
+   "Mattancherry represents, therefore, the perfect picture of peaceful co-existence.",
+   "India's Jews have almost never suffered discrimination, except from European colonizers and each other.",
+   "Jews in India were always tolerant.",
+   "The pretty pastel streets are, thus, very popular with the tourists."
+  ],
+  "solution_hi": "सिनागॉग को धार्मिक सहिष्णुता की छवि बताने के बाद स्वाभाविक समापन यह व्यापक बिंदु है कि भारत के यहूदियों को बताए गए अपवादों के सिवा लगभग कभी भेदभाव नहीं झेलना पड़ा।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2008,
+  "source": "CAT 2008 Q70; original paper had 5 options, one distractor removed to make 4 options; https://www.india.com/education/cat-2014-preparation-practise-lr-questions-paper-2008-1587150/",
+  "subject": "English",
+  "topic": "Paragraph Completion",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Choose the option that completes the paragraph in the most appropriate way. Given the cultural and intellectual interconnections, the question of what is 'Western' and what is 'Eastern' (or 'Indian') is often hard to decide, and the issue can be discussed only in more dialectical terms. The diagnosis of a thought as 'purely Western' or 'purely Indian' can be very illusory.",
+  "options": [
+   "Thoughts are not the kind of things that can be easily categorized.",
+   "Though 'occidentalism' and 'orientalism' as dichotomous concepts have found many adherents.",
+   "'East is East and West is West' has been a discredited notion for a long time now.",
+   "The origin of a thought is not the kind of thing to which 'purity' happens easily."
+  ],
+  "answer": 3,
+  "solution": "The paragraph stresses interconnection and the illusion of purity; the close that matches this is that the origin of a thought is not something to which purity applies easily.",
+  "question_hi": "अनुच्छेद को सबसे उपयुक्त ढंग से पूरा करने वाला विकल्प चुनिए। Given the cultural and intellectual interconnections, the question of what is 'Western' and what is 'Eastern' (or 'Indian') is often hard to decide, and the issue can be discussed only in more dialectical terms. The diagnosis of a thought as 'purely Western' or 'purely Indian' can be very illusory.",
+  "options_hi": [
+   "Thoughts are not the kind of things that can be easily categorized.",
+   "Though 'occidentalism' and 'orientalism' as dichotomous concepts have found many adherents.",
+   "'East is East and West is West' has been a discredited notion for a long time now.",
+   "The origin of a thought is not the kind of thing to which 'purity' happens easily."
+  ],
+  "solution_hi": "अनुच्छेद अंतर्संबंध और शुद्धता के भ्रम पर बल देता है; इससे मेल खाता समापन यह है कि विचार की उत्पत्ति ऐसी चीज़ नहीं है जिस पर शुद्धता आसानी से लागू हो।"
+ }
+]

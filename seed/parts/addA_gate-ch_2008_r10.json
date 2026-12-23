@@ -1,0 +1,54 @@
+[
+  {
+    "exam": "GATE-CH",
+    "year": 2008,
+    "source": "GATE CH 2008 Q52 | https://msubbu.in/gate-ch/mt/ConvectiveMassTransfer.htm | independently solved/verified",
+    "subject": "Mass Transfer",
+    "topic": "Convective Mass Transfer",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "A sparingly soluble circular disk of area A is dissolving in a volume V of an organic solvent, initially pure. The disk is rotated so that the concentration in the solvent remains uniform. If kc is the mass transfer coefficient and C* is the saturation concentration, the time t required for the concentration in the solvent to reach 1% of the saturation concentration is given by",
+    "options": [
+      "exp(-kc A t / V) = 0.99",
+      "exp(-kc A t / V) = 0.01",
+      "(V/(A kc)) exp(-0.99) = t",
+      "(V/(A kc)) exp(0.01) = t"
+    ],
+    "answer": 0,
+    "solution": "Mass balance: V dC/dt = kc A (C* - C), giving C/C* = 1 - exp(-kc A t/V). Setting C/C* = 0.01 gives exp(-kc A t/V) = 0.99.",
+    "question_hi": "क्षेत्रफल A वाली एक अल्प विलेय वृत्ताकार डिस्क आयतन V वाले कार्बनिक विलायक में घुल रही है, जो प्रारंभ में शुद्ध है। डिस्क को इस प्रकार घुमाया जाता है कि विलायक में सांद्रता एकसमान रहे। यदि kc द्रव्यमान स्थानांतरण गुणांक और C* संतृप्ति सांद्रता है, तो विलायक में सांद्रता के संतृप्ति सांद्रता के 1% तक पहुँचने के लिए आवश्यक समय t दिया जाता है",
+    "options_hi": [
+      "exp(-kc A t / V) = 0.99",
+      "exp(-kc A t / V) = 0.01",
+      "(V/(A kc)) exp(-0.99) = t",
+      "(V/(A kc)) exp(0.01) = t"
+    ],
+    "solution_hi": "द्रव्यमान संतुलन: V dC/dt = kc A (C* - C), जिससे C/C* = 1 - exp(-kc A t/V)। C/C* = 0.01 रखने पर exp(-kc A t/V) = 0.99।"
+  },
+  {
+    "exam": "GATE-CH",
+    "year": 2008,
+    "source": "GATE CH 2008 Q59 | https://msubbu.in/gate-ch/cre/HeterogeneousReactions.htm | independently solved/verified",
+    "subject": "Chemical Reaction Engineering",
+    "topic": "Heterogeneous Reactions",
+    "type": "MCQ",
+    "difficulty": 2,
+    "question": "An irreversible zero-order reaction A -> B takes place in a porous cylindrical catalyst sealed at both ends, with dilute concentration of A and no axial variation. The concentration profile is C_A/C_AS = 1 + (phi_o^2/4)[(r/R)^2 - 1], where phi_o is the Thiele modulus, R is the catalyst radius and C_AS is the surface concentration. For phi_o = 4, the range of r over which C_A = 0 is",
+    "options": [
+      "0 < r < R/4",
+      "0 < r < R/2",
+      "0 <= r <= sqrt(3/4) R",
+      "0 <= r <= R"
+    ],
+    "answer": 2,
+    "solution": "With phi_o=4, C_A/C_AS = 1 + 4[(r/R)^2-1] = 4(r/R)^2 - 3, which vanishes at (r/R)^2 = 3/4. Inside this radius the profile would be negative, so a dead core with C_A=0 exists for 0 <= r <= sqrt(3/4) R.",
+    "question_hi": "दोनों सिरों से बंद छिद्रयुक्त बेलनाकार उत्प्रेरक में एक अनुक्रमणीय शून्य-कोटि अभिक्रिया A -> B होती है, A की सांद्रता तनु है और अक्षीय परिवर्तन नहीं है। सांद्रता प्रोफ़ाइल C_A/C_AS = 1 + (phi_o^2/4)[(r/R)^2 - 1] है, जहाँ phi_o थीले मापांक, R उत्प्रेरक त्रिज्या और C_AS पृष्ठ सांद्रता है। phi_o = 4 के लिए, r का वह परिसर जिसमें C_A = 0 है",
+    "options_hi": [
+      "0 < r < R/4",
+      "0 < r < R/2",
+      "0 <= r <= sqrt(3/4) R",
+      "0 <= r <= R"
+    ],
+    "solution_hi": "phi_o=4 पर C_A/C_AS = 1 + 4[(r/R)^2-1] = 4(r/R)^2 - 3, जो (r/R)^2 = 3/4 पर शून्य होता है। इस त्रिज्या के भीतर प्रोफ़ाइल ऋणात्मक होगा, अतः 0 <= r <= sqrt(3/4) R में C_A=0 वाला मृत क्रोड (dead core) रहता है।"
+  }
+]

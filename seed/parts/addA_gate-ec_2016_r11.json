@@ -1,0 +1,80 @@
+[
+ {
+  "exam": "GATE-EC",
+  "year": 2016,
+  "source": "GATE EC 2016 Set 1, GA Q9 — https://www.qualifygate.com/gate-previous-years-papers/ec/2016-1/",
+  "subject": "General Aptitude",
+  "topic": "Algebra",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If q^{-a} = 1/r and r^{-b} = 1/s and s^{-c} = 1/q, value of abc is",
+  "options": [
+   "(rqs)^{-1}",
+   "0",
+   "1",
+   "r+q+s"
+  ],
+  "answer": 2,
+  "solution": "q^a=r,r^b=s,s^c=q, so q=q^{abc}, hence abc=1.",
+  "question_hi": "यदि q^{-a} = 1/r, r^{-b} = 1/s और s^{-c} = 1/q, तो abc का मान है",
+  "options_hi": [
+   "(rqs)^{-1}",
+   "0",
+   "1",
+   "r+q+s"
+  ],
+  "solution_hi": "q^a=r,r^b=s,s^c=q, अतः q=q^{abc}, इसलिए abc=1।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2016,
+  "source": "GATE EC 2016 Set 1, EC Q31 — https://www.qualifygate.com/gate-previous-years-papers/ec/2016-1/",
+  "subject": "Electric Circuits",
+  "topic": "Sinusoidal Steady State",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A network consisting of a finite number of linear resistor (R), inductor (L), and capacitor (C) elements, connected all in series or all in parallel, is excited with a source of the form Σ_{k=1}^{3} a_k cos(kω0t), where a_k ≠ 0, ω0 ≠ 0. The source has nonzero impedance. Which one of the following is a possible form of the output measured across a resistor in the network?",
+  "options": [
+   "Σ_{k=1}^{3} b_k cos(kω0 t + φ_k), b_k ≠ a_k for all k",
+   "Σ_{k=1}^{4} b_k cos(kω0 t + φ_k), b_k ≠ 0 for all k",
+   "Σ_{k=1}^{3} a_k cos(kω0 t + φ_k)",
+   "Σ_{k=1}^{2} a_k cos(kω0 t + φ_k)"
+  ],
+  "answer": 0,
+  "solution": "Linear network creates no new frequencies; source impedance changes amplitudes/phases, so b_k≠a_k, k=1..3.",
+  "question_hi": "रैखिक resistor (R), inductor (L) और capacitor (C) तत्वों की परिमित संख्या से बना नेटवर्क, सभी श्रेणी में या सभी समांतर में जुड़े हुए, Σ_{k=1}^{3} a_k cos(kω0t) रूप के स्रोत से उत्तेजित है, जहाँ a_k ≠ 0, ω0 ≠ 0। स्रोत की प्रतिबाधा शून्य नहीं है। नेटवर्क में किसी resistor के आर-पार मापे गए निर्गम का संभावित रूप निम्न में से कौन-सा है?",
+  "options_hi": [
+   "Σ_{k=1}^{3} b_k cos(kω0 t + φ_k), सभी k के लिए b_k ≠ a_k",
+   "Σ_{k=1}^{4} b_k cos(kω0 t + φ_k), सभी k के लिए b_k ≠ 0",
+   "Σ_{k=1}^{3} a_k cos(kω0 t + φ_k)",
+   "Σ_{k=1}^{2} a_k cos(kω0 t + φ_k)"
+  ],
+  "solution_hi": "रैखिक जाल नई आवृत्तियाँ नहीं बनाता; स्रोत प्रतिबाधा आयाम/कला बदलती है।"
+ },
+ {
+  "exam": "GATE-EC",
+  "year": 2016,
+  "source": "GATE EC 2016 Set 1, EC Q50 — https://www.qualifygate.com/gate-previous-years-papers/ec/2016-1/",
+  "subject": "Communications",
+  "topic": "Matched Filter",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An analog pulse s(t) is transmitted over an additive white Gaussian noise (AWGN) channel. The received signal is r(t) = s(t) + n(t), where n(t) is additive white Gaussian noise with power spectral density N0/2. The received signal is passed through a filter with impulse response h(t). Let E_s and E_h denote the energies of the pulse s(t) and the filter h(t), respectively. When the signal-to-noise ratio (SNR) is maximized at the output of the filter (SNR_max), which of the following holds?",
+  "options": [
+   "E_s = E_h; SNR_max = 2E_s/N0",
+   "E_s = E_h; SNR_max = E_s/(2N0)",
+   "E_s > E_h; SNR_max > 2E_s/N0",
+   "E_s < E_h; SNR_max = 2E_h/N0"
+  ],
+  "answer": 0,
+  "solution": "Cauchy-Schwarz gives SNR≤2E_s/N0, equality matched filter h(t)=s(T-t) energy E_s.",
+  "question_hi": "एक analog pulse s(t) additive white Gaussian noise (AWGN) चैनल पर भेजा जाता है। प्राप्त संकेत r(t) = s(t) + n(t) है, जहाँ n(t) शक्ति वर्णक्रमीय घनत्व N0/2 वाला additive white Gaussian noise है। प्राप्त संकेत impulse response h(t) वाले filter से गुजारा जाता है। E_s और E_h क्रमशः pulse s(t) और filter h(t) की ऊर्जाएँ हैं। जब filter के निर्गम पर signal-to-noise ratio (SNR) अधिकतम होता है (SNR_max), तो निम्न में से क्या सत्य है?",
+  "options_hi": [
+   "E_s = E_h; SNR_max = 2E_s/N0",
+   "E_s = E_h; SNR_max = E_s/(2N0)",
+   "E_s > E_h; SNR_max > 2E_s/N0",
+   "E_s < E_h; SNR_max = 2E_h/N0"
+  ],
+  "solution_hi": "कॉशी-श्वार्ज़ से SNR≤2E_s/N0, समानता मैच्ड फ़िल्टर पर मिलती है।"
+ }
+]

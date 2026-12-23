@@ -1,0 +1,54 @@
+[
+  {
+    "exam": "GATE-EE",
+    "year": 1993,
+    "source": "GATE EE 1993 paper, ExamSIDE https://questions.examside.com/past-years/year-wise/gate/gate-ee/gate-ee-1993/XHXg1JJdrhJDpnoK ; independently solved",
+    "subject": "Signals and Systems",
+    "topic": "Step and impulse response",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "question": "s(t) is step response and h(t) is impulse response of a system. Its response y(t) for any input u(t) is given by",
+    "options": [
+      "d/dt ∫₀ᵗ s(t−τ)u(τ)dτ",
+      "∫₀ᵗ s(t−τ)u(τ)dτ",
+      "∫₀ᵗ∫₀^τ s(t−τ₁)u(τ₁)dτ₁dτ",
+      "d/dt ∫₀ᵗ h(t−τ)u(τ)dτ"
+    ],
+    "answer": 0,
+    "solution": "Impulse response h(t)=ds(t)/dt. Convolution y(t)=∫₀ᵗ h(t−τ)u(τ)dτ = d/dt ∫₀ᵗ s(t−τ)u(τ)dτ. Hence option A.",
+    "question_hi": "किसी तंत्र की स्टेप अनुक्रिया s(t) और आवेग अनुक्रिया h(t) है। किसी भी निवेश u(t) के लिए उसकी अनुक्रिया y(t) किससे दी जाती है?",
+    "options_hi": [
+      "d/dt ∫₀ᵗ s(t−τ)u(τ)dτ",
+      "∫₀ᵗ s(t−τ)u(τ)dτ",
+      "∫₀ᵗ∫₀^τ s(t−τ₁)u(τ₁)dτ₁dτ",
+      "d/dt ∫₀ᵗ h(t−τ)u(τ)dτ"
+    ],
+    "solution_hi": "आवेग अनुक्रिया h(t)=ds(t)/dt होती है। संवलन y(t)=∫₀ᵗ h(t−τ)u(τ)dτ = d/dt ∫₀ᵗ s(t−τ)u(τ)dτ है। अतः विकल्प A सही है।"
+  },
+  {
+    "exam": "GATE-EE",
+    "year": 1993,
+    "source": "GATE EE 1993 paper, ExamSIDE https://questions.examside.com/past-years/year-wise/gate/gate-ee/gate-ee-1993/XHXg1JJdrhJDpnoK ; independently solved",
+    "subject": "Electrical Machines",
+    "topic": "Parallel alternators",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "question": "Two 550 kVA alternators operate in parallel to supply loads (i) 250 kW at 0.95 pf lag, (ii) 100 kW at 0.8 pf lead. One machine is supplying 200 kW at 0.9 pf lag. The power factor of the other machine must be",
+    "options": [
+      "0.86 lead",
+      "0.95 lead",
+      "0.95 lag",
+      "0.86 lag"
+    ],
+    "answer": 0,
+    "solution": "Total load P=350 kW. Total Q=250 tan(cos⁻¹0.95)−100 tan(cos⁻¹0.8)≈82.17−75=7.17 kVAR lag. Machine 1: P=200 kW, Q=200 tan(cos⁻¹0.9)≈96.86 kVAR lag. Machine 2: P=150 kW, Q=7.17−96.86=−89.69 kVAR, i.e. leading. pf=150/√(150²+89.69²)≈0.86 lead. Hence option A.",
+    "question_hi": "दो 550 kVA प्रत्यावर्तक समानांतर में भारों को आपूर्ति करते हैं: (i) 250 kW, 0.95 pf पश्चगामी, (ii) 100 kW, 0.8 pf अग्रगामी। एक मशीन 200 kW, 0.9 pf पश्चगामी पर आपूर्ति कर रही है। दूसरी मशीन का शक्ति गुणांक होगा",
+    "options_hi": [
+      "0.86 अग्रगामी",
+      "0.95 अग्रगामी",
+      "0.95 पश्चगामी",
+      "0.86 पश्चगामी"
+    ],
+    "solution_hi": "कुल P=350 kW और कुल Q≈82.17−75=7.17 kVAR पश्चगामी है। पहली मशीन का Q≈96.86 kVAR पश्चगामी है, इसलिए दूसरी मशीन का P=150 kW और Q≈−89.69 kVAR अर्थात अग्रगामी है। pf=150/√(150²+89.69²)≈0.86 अग्रगामी। अतः विकल्प A सही है।"
+  }
+]

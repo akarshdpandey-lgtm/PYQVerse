@@ -1,0 +1,314 @@
+[
+ {
+  "exam": "CAT",
+  "year": 2007,
+  "source": "CAT 2007 (18 Nov 2007) Q9, 5-option paper — one distractor removed for 4-option format; https://collegedunia.com/articles/e-242-cat-2007-question-paper-with-answer-key-pdfs",
+  "subject": "Reasoning",
+  "topic": "Data Sufficiency",
+  "type": "MCQ",
+  "difficulty": 4,
+  "question": "Consider integers x, y and z. What is the minimum possible value of x^2 + y^2 + z^2? A: x + y + z = 89. B: Among x, y, z two are equal.",
+  "options": [
+   "The question can be answered using A alone but not using B alone.",
+   "The question can be answered using B alone but not using A alone.",
+   "The question can be answered using A and B together, but not using either A or B alone.",
+   "The question cannot be answered even using A and B together."
+  ],
+  "answer": 0,
+  "solution": "Using A alone, the sum of squares for a fixed sum is minimised when the integers are as equal as possible: 29, 30, 30, giving 841+900+900 = 2641. So A alone determines the minimum. B alone fixes no sum, so the values can go arbitrarily negative and there is no minimum. Hence A alone suffices.",
+  "question_hi": "पूर्णांक x, y और z पर विचार कीजिए। x^2 + y^2 + z^2 का न्यूनतम संभव मान क्या है? A: x + y + z = 89. B: x, y, z में से दो बराबर हैं।",
+  "options_hi": [
+   "प्रश्न का उत्तर केवल A से दिया जा सकता है, केवल B से नहीं।",
+   "प्रश्न का उत्तर केवल B से दिया जा सकता है, केवल A से नहीं।",
+   "प्रश्न का उत्तर A और B दोनों से मिलकर दिया जा सकता है, किसी एक से अकेले नहीं।",
+   "प्रश्न का उत्तर A और B दोनों से मिलकर भी नहीं दिया जा सकता।"
+  ],
+  "solution_hi": "केवल A से, निश्चित योग के लिए वर्गों का योग तब न्यूनतम होता है जब पूर्णांक यथासंभव बराबर हों: 29, 30, 30, जिससे 841+900+900 = 2641 मिलता है। अतः केवल A न्यूनतम निर्धारित करता है। केवल B कोई योग निश्चित नहीं करता, इसलिए मान कितने भी ऋणात्मक हो सकते हैं और कोई न्यूनतम नहीं है।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2007,
+  "source": "CAT 2007 (18 Nov 2007) Q24, 5-option paper — one distractor removed for 4-option format; https://collegedunia.com/articles/e-242-cat-2007-question-paper-with-answer-key-pdfs",
+  "subject": "Quantitative Aptitude",
+  "topic": "Sequences and Series",
+  "type": "MCQ",
+  "difficulty": 4,
+  "question": "Let a_1 = p and b_1 = q, where p and q are positive quantities. Define a_n = p b_(n-1), b_n = q b_(n-1) for even n > 1, and a_n = p a_(n-1), b_n = q a_(n-1) for odd n > 1. Which of the following best describes a_n + b_n for even n?",
+  "options": [
+   "q(pq)^((n/2)-1)(p+q)",
+   "q(pq)^((n/2)-1)(p+q)^(n/2)",
+   "q p^(n/2)(p+q)",
+   "q^(n/2)(p+q)"
+  ],
+  "answer": 0,
+  "solution": "For even n, a_n + b_n = (p+q) b_(n-1). For odd m > 1, b_m = q a_(m-1) = pq b_(m-2), so stepping back from b_(n-1) to b_1 = q gives b_(n-1) = q(pq)^((n/2)-1). Hence a_n + b_n = q(pq)^((n/2)-1)(p+q).",
+  "question_hi": "मान लीजिए a_1 = p और b_1 = q है, जहाँ p और q धनात्मक राशियाँ हैं। सम n > 1 के लिए a_n = p b_(n-1), b_n = q b_(n-1) और विषम n > 1 के लिए a_n = p a_(n-1), b_n = q a_(n-1) परिभाषित है। सम n के लिए a_n + b_n का सर्वोत्तम वर्णन कौन-सा है?",
+  "options_hi": [
+   "q(pq)^((n/2)-1)(p+q)",
+   "q(pq)^((n/2)-1)(p+q)^(n/2)",
+   "q p^(n/2)(p+q)",
+   "q^(n/2)(p+q)"
+  ],
+  "solution_hi": "सम n के लिए a_n + b_n = (p+q) b_(n-1) है। विषम m > 1 के लिए b_m = q a_(m-1) = pq b_(m-2) है, अतः b_(n-1) से b_1 = q तक पीछे जाने पर b_(n-1) = q(pq)^((n/2)-1) मिलता है। इसलिए a_n + b_n = q(pq)^((n/2)-1)(p+q)।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2007,
+  "source": "CAT 2007 (18 Nov 2007) Q25, 5-option paper — one distractor removed for 4-option format; https://collegedunia.com/articles/e-242-cat-2007-question-paper-with-answer-key-pdfs",
+  "subject": "Quantitative Aptitude",
+  "topic": "Sequences and Series",
+  "type": "MCQ",
+  "difficulty": 4,
+  "question": "Let a_1 = p and b_1 = q, where p and q are positive quantities. Define a_n = p b_(n-1), b_n = q b_(n-1) for even n > 1, and a_n = p a_(n-1), b_n = q a_(n-1) for odd n > 1. If p = 1/3 and q = 2/3, then what is the smallest odd n such that a_n + b_n < 0.01?",
+  "options": [
+   "7",
+   "13",
+   "9",
+   "11"
+  ],
+  "answer": 2,
+  "solution": "For odd n, a_n + b_n = (p+q) a_(n-1), and stepping back two places multiplies by pq. With p+q = 1 and pq = 2/9, the odd sums are 1, 2/9, (2/9)^2, (2/9)^3 approx 0.0110 at n=7, and (2/9)^4 approx 0.00243 at n=9. The first below 0.01 is at n = 9.",
+  "question_hi": "मान लीजिए a_1 = p और b_1 = q है, जहाँ p और q धनात्मक राशियाँ हैं। सम n > 1 के लिए a_n = p b_(n-1), b_n = q b_(n-1) और विषम n > 1 के लिए a_n = p a_(n-1), b_n = q a_(n-1) परिभाषित है। यदि p = 1/3 और q = 2/3 है, तो सबसे छोटा विषम n क्या है जिसके लिए a_n + b_n < 0.01 हो?",
+  "options_hi": [
+   "7",
+   "13",
+   "9",
+   "11"
+  ],
+  "solution_hi": "विषम n के लिए a_n + b_n = (p+q) a_(n-1) है और दो स्थान पीछे जाने पर pq से गुणा होता है। p+q = 1 और pq = 2/9 के साथ विषम योग 1, 2/9, (2/9)^2, n=7 पर (2/9)^3 लगभग 0.0110 और n=9 पर (2/9)^4 लगभग 0.00243 हैं। 0.01 से पहला छोटा मान n = 9 पर है।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2007,
+  "source": "CAT 2007 (18 Nov 2007) Q30, 5-option paper — one distractor removed for 4-option format; https://collegedunia.com/articles/e-242-cat-2007-question-paper-with-answer-key-pdfs",
+  "subject": "Reasoning",
+  "topic": "Data Sufficiency",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "In a particular school, sixty students were athletes. Ten among them were also among the top academic performers. How many top academic performers were in the school? A: Sixty per cent of the top academic performers were not athletes. B: All the top academic performers were not necessarily athletes.",
+  "options": [
+   "The question can be answered using A alone but not using B alone.",
+   "The question can be answered using B alone but not using A alone.",
+   "The question can be answered using either of the statements alone.",
+   "The question cannot be answered even using A and B together."
+  ],
+  "answer": 0,
+  "solution": "Using A alone: 60% of top performers were not athletes, so 40% were athletes. Those 40% are the 10 athlete top performers, so the total is 10/0.40 = 25. B only says not all top performers need be athletes, giving no number. Hence A alone suffices.",
+  "question_hi": "किसी विद्यालय में साठ विद्यार्थी खिलाड़ी थे। उनमें से दस शीर्ष शैक्षणिक प्रदर्शनकर्ताओं में भी थे। विद्यालय में कितने शीर्ष शैक्षणिक प्रदर्शनकर्ता थे? A: शीर्ष शैक्षणिक प्रदर्शनकर्ताओं के साठ प्रतिशत खिलाड़ी नहीं थे। B: सभी शीर्ष शैक्षणिक प्रदर्शनकर्ताओं का खिलाड़ी होना आवश्यक नहीं था।",
+  "options_hi": [
+   "प्रश्न का उत्तर केवल A से दिया जा सकता है, केवल B से नहीं।",
+   "प्रश्न का उत्तर केवल B से दिया जा सकता है, केवल A से नहीं।",
+   "प्रश्न का उत्तर दोनों कथनों में से किसी एक से अकेले दिया जा सकता है।",
+   "प्रश्न का उत्तर A और B दोनों से मिलकर भी नहीं दिया जा सकता।"
+  ],
+  "solution_hi": "केवल A से: शीर्ष प्रदर्शनकर्ताओं के 60% खिलाड़ी नहीं थे, अतः 40% खिलाड़ी थे। ये 40% ही वे 10 खिलाड़ी शीर्ष प्रदर्शनकर्ता हैं, अतः कुल संख्या 10/0.40 = 25 है। B केवल इतना कहता है कि सभी का खिलाड़ी होना आवश्यक नहीं, कोई संख्या नहीं देता। अतः केवल A पर्याप्त है।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2007,
+  "source": "CAT 2007 (18 Nov 2007) Q31, 5-option paper — one distractor removed for 4-option format; https://collegedunia.com/articles/e-242-cat-2007-question-paper-with-answer-key-pdfs",
+  "subject": "Reasoning",
+  "topic": "Data Sufficiency",
+  "type": "MCQ",
+  "difficulty": 4,
+  "question": "Five students Atul, Bala, Chetan, Dev and Ernesto participated in a quiz contest. They were ranked based on scores. Dev ranked higher than Ernesto; Bala ranked higher than Chetan; Chetan's rank was lower than median. Who got the highest rank? A: Atul was the last rank holder. B: Bala was not among the top two rank holders.",
+  "options": [
+   "The question can be answered using A alone but not using B alone.",
+   "The question can be answered using B alone but not using A alone.",
+   "The question can be answered using A and B together, but not using either A or B alone.",
+   "The question cannot be answered even using A and B together."
+  ],
+  "answer": 2,
+  "solution": "A alone leaves Dev or Bala possibly first. B alone also leaves the top rank open. Together: Atul is 5th; Bala is not in the top two and is above Chetan, whose rank is below the median, so Bala is 3rd and Chetan 4th. Dev and Ernesto take ranks 1 and 2, and Dev is above Ernesto, so Dev got the highest rank. Both statements together are needed.",
+  "question_hi": "पाँच विद्यार्थी Atul, Bala, Chetan, Dev और Ernesto एक प्रश्नोत्तरी प्रतियोगिता में शामिल हुए। अंकों के आधार पर उनकी रैंक तय हुई। Dev की रैंक Ernesto से ऊँची थी; Bala की रैंक Chetan से ऊँची थी; Chetan की रैंक माध्यिका से नीचे थी। सबसे ऊँची रैंक किसे मिली? A: Atul अंतिम रैंक वाला था। B: Bala शीर्ष दो रैंक वालों में नहीं था।",
+  "options_hi": [
+   "प्रश्न का उत्तर केवल A से दिया जा सकता है, केवल B से नहीं।",
+   "प्रश्न का उत्तर केवल B से दिया जा सकता है, केवल A से नहीं।",
+   "प्रश्न का उत्तर A और B दोनों से मिलकर दिया जा सकता है, किसी एक से अकेले नहीं।",
+   "प्रश्न का उत्तर A और B दोनों से मिलकर भी नहीं दिया जा सकता।"
+  ],
+  "solution_hi": "केवल A से Dev या Bala पहला हो सकता है। केवल B से भी शीर्ष रैंक खुली रहती है। दोनों मिलकर: Atul पाँचवाँ है; Bala शीर्ष दो में नहीं है और Chetan से ऊपर है, जिसकी रैंक माध्यिका से नीचे है, अतः Bala तीसरा और Chetan चौथा है। Dev और Ernesto रैंक 1 और 2 पर हैं तथा Dev, Ernesto से ऊपर है, अतः सबसे ऊँची रैंक Dev को मिली। दोनों कथन मिलकर आवश्यक हैं।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2007,
+  "source": "CAT 2007 (18 Nov 2007) Q33, 5-option paper — one distractor removed for 4-option format; https://collegedunia.com/articles/e-242-cat-2007-question-paper-with-answer-key-pdfs",
+  "subject": "Reasoning",
+  "topic": "Data Sufficiency",
+  "type": "MCQ",
+  "difficulty": 4,
+  "question": "In a football match, at the half-time, Mahindra and Mahindra Club was trailing by three goals. Did it win the match? A: In the second half Mahindra and Mahindra Club scored four goals. B: The opponent scored four goals in the match.",
+  "options": [
+   "The question can be answered using A alone but not using B alone.",
+   "The question can be answered using B alone but not using A alone.",
+   "The question can be answered using either of the statements alone.",
+   "The question cannot be answered even using A and B together."
+  ],
+  "answer": 3,
+  "solution": "A alone says nothing about the opponent's second-half goals. B alone says nothing about Mahindra's total. Together: if Mahindra had m first-half goals, the opponent had m+3 at half-time and 4 in all, so m is 0 or 1. Mahindra's total is then 4 (a draw) or 5 (a win), so even together the statements do not settle it.",
+  "question_hi": "एक फुटबॉल मैच में मध्यांतर पर Mahindra and Mahindra Club तीन गोल से पीछे था। क्या उसने मैच जीता? A: दूसरे हाफ में Mahindra and Mahindra Club ने चार गोल किए। B: प्रतिद्वंद्वी ने मैच में चार गोल किए।",
+  "options_hi": [
+   "प्रश्न का उत्तर केवल A से दिया जा सकता है, केवल B से नहीं।",
+   "प्रश्न का उत्तर केवल B से दिया जा सकता है, केवल A से नहीं।",
+   "प्रश्न का उत्तर दोनों कथनों में से किसी एक से अकेले दिया जा सकता है।",
+   "प्रश्न का उत्तर A और B दोनों से मिलकर भी नहीं दिया जा सकता।"
+  ],
+  "solution_hi": "केवल A प्रतिद्वंद्वी के दूसरे हाफ के गोलों के बारे में कुछ नहीं कहता। केवल B Mahindra के कुल गोलों के बारे में कुछ नहीं कहता। दोनों मिलकर: यदि Mahindra के पहले हाफ में m गोल थे, तो मध्यांतर पर प्रतिद्वंद्वी के m+3 और कुल 4 गोल थे, अतः m या तो 0 है या 1। तब Mahindra के कुल गोल 4 (बराबरी) या 5 (जीत) होते हैं, अतः दोनों मिलकर भी उत्तर निश्चित नहीं होता।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2007,
+  "source": "CAT 2007 (18 Nov 2007) Q54, 5-option paper — one distractor removed for 4-option format; https://collegedunia.com/articles/e-242-cat-2007-question-paper-with-answer-key-pdfs",
+  "subject": "English",
+  "topic": "Grammar and Usage",
+  "type": "MCQ",
+  "difficulty": 4,
+  "question": "In each question, there are five sentences or parts of sentences that form a paragraph. Identify the sentence(s) or part(s) of sentence(s) that is/are correct in terms of grammar and usage. A. When I returned to home, I began to read B. everything I could get my hand on about Israel. C. That same year Israel's Jewish Agency sent D. a Shaliach a sort of recruiter to Minneapolis. E. I became one of his most active devotees.",
+  "options": [
+   "B, C & E",
+   "C only",
+   "E only",
+   "C & E"
+  ],
+  "answer": 0,
+  "solution": "A is wrong: one 'returns home', not 'to home'. D is wrong: the appositive 'a sort of recruiter' needs a comma or hyphen after 'Shaliach'. B, C and E are correct in grammar and usage.",
+  "question_hi": "प्रत्येक प्रश्न में पाँच वाक्य या वाक्यांश हैं जो एक अनुच्छेद बनाते हैं। व्याकरण और प्रयोग की दृष्टि से सही वाक्य/वाक्यांश पहचानिए। A. When I returned to home, I began to read B. everything I could get my hand on about Israel. C. That same year Israel's Jewish Agency sent D. a Shaliach a sort of recruiter to Minneapolis. E. I became one of his most active devotees.",
+  "options_hi": [
+   "B, C & E",
+   "C only",
+   "E only",
+   "C & E"
+  ],
+  "solution_hi": "A गलत है: 'returns home' होता है, 'to home' नहीं। D गलत है: 'a sort of recruiter' समानाधिकरण के लिए 'Shaliach' के बाद अल्पविराम या हाइफ़न चाहिए। B, C और E व्याकरण और प्रयोग में सही हैं।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2007,
+  "source": "CAT 2007 (18 Nov 2007) Q55, 5-option paper — one distractor removed for 4-option format; https://collegedunia.com/articles/e-242-cat-2007-question-paper-with-answer-key-pdfs",
+  "subject": "English",
+  "topic": "Grammar and Usage",
+  "type": "MCQ",
+  "difficulty": 4,
+  "question": "In each question, there are five sentences or parts of sentences that form a paragraph. Identify the sentence(s) or part(s) of sentence(s) that is/are correct in terms of grammar and usage. A. So once an economy is actually in recession, B. the authorities can, in principle, move the economy C. out of slump - assuming hypothetically D. that they know how to - by a temporary stimuli. E. In the longer term, however, such policies have no affect on the overall behaviour of the economy.",
+  "options": [
+   "A, B & E",
+   "B, C & E",
+   "C & D",
+   "B only"
+  ],
+  "answer": 3,
+  "solution": "A misuses 'so' redundantly with 'once'. C has the redundant 'assuming hypothetically' (and 'out of slump'). D uses the plural 'stimuli' after 'a temporary'; it should be 'stimulus'. E uses 'affect' where the noun 'effect' is needed. Only B is correct.",
+  "question_hi": "प्रत्येक प्रश्न में पाँच वाक्य या वाक्यांश हैं जो एक अनुच्छेद बनाते हैं। व्याकरण और प्रयोग की दृष्टि से सही वाक्य/वाक्यांश पहचानिए। A. So once an economy is actually in recession, B. the authorities can, in principle, move the economy C. out of slump - assuming hypothetically D. that they know how to - by a temporary stimuli. E. In the longer term, however, such policies have no affect on the overall behaviour of the economy.",
+  "options_hi": [
+   "A, B & E",
+   "B, C & E",
+   "C & D",
+   "B only"
+  ],
+  "solution_hi": "A में 'once' के साथ 'so' का अनावश्यक प्रयोग है। C में 'assuming hypothetically' अनावश्यक दोहराव है (और 'out of slump' भी)। D में 'a temporary' के बाद बहुवचन 'stimuli' है; 'stimulus' होना चाहिए। E में संज्ञा 'effect' के स्थान पर 'affect' है। केवल B सही है।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2007,
+  "source": "CAT 2007 (18 Nov 2007) Q56, 5-option paper — one distractor removed for 4-option format; https://collegedunia.com/articles/e-242-cat-2007-question-paper-with-answer-key-pdfs",
+  "subject": "English",
+  "topic": "Grammar and Usage",
+  "type": "MCQ",
+  "difficulty": 4,
+  "question": "In each question, there are five sentences or parts of sentences that form a paragraph. Identify the sentence(s) or part(s) of sentence(s) that is/are correct in terms of grammar and usage. A. It is sometimes told that democratic B. government originated in the city-states C. of ancient Greece. Democratic ideals have been handed to us from that time. D. In truth, however, this is an unhelpful assertion. E. The Greeks gave us the word, hence did not provide us with a model.",
+  "options": [
+   "A, B & D",
+   "B, C & D",
+   "B & D",
+   "D only"
+  ],
+  "answer": 2,
+  "solution": "A is wrong: 'it is sometimes said', not 'told'. C uses the wrong idiom 'handed to us' for 'handed down to us'. E misuses 'hence' as a conjunction; 'but' is needed. B and D are correct.",
+  "question_hi": "प्रत्येक प्रश्न में पाँच वाक्य या वाक्यांश हैं जो एक अनुच्छेद बनाते हैं। व्याकरण और प्रयोग की दृष्टि से सही वाक्य/वाक्यांश पहचानिए। A. It is sometimes told that democratic B. government originated in the city-states C. of ancient Greece. Democratic ideals have been handed to us from that time. D. In truth, however, this is an unhelpful assertion. E. The Greeks gave us the word, hence did not provide us with a model.",
+  "options_hi": [
+   "A, B & D",
+   "B, C & D",
+   "B & D",
+   "D only"
+  ],
+  "solution_hi": "A गलत है: 'it is sometimes said' होता है, 'told' नहीं। C में 'handed down to us' के स्थान पर गलत मुहावरा 'handed to us' है। E में 'hence' का संयोजक के रूप में गलत प्रयोग है; 'but' चाहिए। B और D सही हैं।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2007,
+  "source": "CAT 2007 (18 Nov 2007) Q62, 5-option paper — one distractor removed for 4-option format; https://collegedunia.com/articles/e-242-cat-2007-question-paper-with-answer-key-pdfs",
+  "subject": "English",
+  "topic": "Paragraph Completion",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Each of the following questions has a paragraph from which the last sentence has been deleted. From the given options, choose the sentence that completes the paragraph in the most appropriate way. Mma Ramotswe had a detective agency in Africa, at the foot of Kgale Hill. These were its assets: a tiny white van, two desks, two chairs, a telephone, and an old typewriter. Then there was a teapot, in which Mma Ramotswe - the only private lady detective in Botswana - brewed red bush tea. And three mugs - one for herself, one for her secretary and one for the client. What else does a detective agency really need? Detective agencies rely on human intuition and intelligence, both of which Mma Ramotswe had in abundance.",
+  "options": [
+   "But there was also the view, which again would appear on no inventory.",
+   "No inventory would ever include those, of course.",
+   "She had an intelligent secretary too.",
+   "What she lacked in possessions was more than made up by a natural shrewdness."
+  ],
+  "answer": 1,
+  "solution": "The paragraph lists physical assets on an inventory, then contrasts them with intuition and intelligence. The closing line must refer back to those two qualities: 'No inventory would ever include those, of course.'",
+  "question_hi": "निम्नलिखित प्रत्येक प्रश्न में एक अनुच्छेद है जिसका अंतिम वाक्य हटा दिया गया है। विकल्पों में से वह वाक्य चुनिए जो अनुच्छेद को सबसे उपयुक्त ढंग से पूरा करता है। Mma Ramotswe had a detective agency in Africa, at the foot of Kgale Hill. These were its assets: a tiny white van, two desks, two chairs, a telephone, and an old typewriter. Then there was a teapot, in which Mma Ramotswe - the only private lady detective in Botswana - brewed red bush tea. And three mugs - one for herself, one for her secretary and one for the client. What else does a detective agency really need? Detective agencies rely on human intuition and intelligence, both of which Mma Ramotswe had in abundance.",
+  "options_hi": [
+   "But there was also the view, which again would appear on no inventory.",
+   "No inventory would ever include those, of course.",
+   "She had an intelligent secretary too.",
+   "What she lacked in possessions was more than made up by a natural shrewdness."
+  ],
+  "solution_hi": "अनुच्छेद सूची में आने वाली भौतिक संपत्तियों को गिनाकर उनकी तुलना अंतर्ज्ञान और बुद्धि से करता है। अंतिम पंक्ति को इन्हीं दो गुणों की ओर लौटना चाहिए: 'No inventory would ever include those, of course.'"
+ },
+ {
+  "exam": "CAT",
+  "year": 2007,
+  "source": "CAT 2007 (18 Nov 2007) Q74, 5-option paper — one distractor removed for 4-option format; https://collegedunia.com/articles/e-242-cat-2007-question-paper-with-answer-key-pdfs",
+  "subject": "English",
+  "topic": "Paragraph Jumble",
+  "type": "MCQ",
+  "difficulty": 4,
+  "question": "Sentence A is in its correct place. Arrange B, C, D and E in logical order to form a coherent paragraph. A. Indonesia has experienced dramatic shifts in its formal governance arrangements since the fall of President Soeharto and the close of his centralized, authoritarian \"New Order\" regime in 1997. B. The political system has taken its place in the nearly 10 years since Reformasi began. It has featured the active contest for political office among a proliferation of parties at central, provincial and district levels; direct elections for the presidency (since 2004); and radical changes in centre-local government relations towards administrative, fiscal, and political decentralization. C. The mass media, once tidily under Soeharto's thumb, has experienced significant liberalization, as has the legal basis for non-governmental organizations, including many dedicated to such controversial issues as corruption control and human rights. D. Such developments are seen optimistically by a number of donors and some external analysts, who interpret them as signs of Indonesia's political normalization. E. A different group of analysts paint a picture in which the institutional forms have changed, but power relations have not. Vedi Hadiz argues that Indonesia's \"democratic transition\" has been anything but linear.",
+  "options": [
+   "BDEC",
+   "CBDE",
+   "CEBD",
+   "BCDE"
+  ],
+  "answer": 3,
+  "solution": "B follows A by describing the new political system, C adds the liberalization of media and NGOs, D then refers to 'such developments' optimistically, and E closes with the contrasting group of analysts. The order is BCDE.",
+  "question_hi": "वाक्य A अपने सही स्थान पर है। सुसंगत अनुच्छेद बनाने के लिए B, C, D और E को तार्किक क्रम में लगाइए। A. Indonesia has experienced dramatic shifts in its formal governance arrangements since the fall of President Soeharto and the close of his centralized, authoritarian \"New Order\" regime in 1997. B. The political system has taken its place in the nearly 10 years since Reformasi began. It has featured the active contest for political office among a proliferation of parties at central, provincial and district levels; direct elections for the presidency (since 2004); and radical changes in centre-local government relations towards administrative, fiscal, and political decentralization. C. The mass media, once tidily under Soeharto's thumb, has experienced significant liberalization, as has the legal basis for non-governmental organizations, including many dedicated to such controversial issues as corruption control and human rights. D. Such developments are seen optimistically by a number of donors and some external analysts, who interpret them as signs of Indonesia's political normalization. E. A different group of analysts paint a picture in which the institutional forms have changed, but power relations have not. Vedi Hadiz argues that Indonesia's \"democratic transition\" has been anything but linear.",
+  "options_hi": [
+   "BDEC",
+   "CBDE",
+   "CEBD",
+   "BCDE"
+  ],
+  "solution_hi": "B, A के बाद नई राजनीतिक व्यवस्था का वर्णन करता है, C मीडिया और गैर-सरकारी संगठनों के उदारीकरण को जोड़ता है, D फिर 'such developments' को आशावादी दृष्टि से देखता है और E विश्लेषकों के विपरीत समूह के साथ समाप्त करता है। क्रम BCDE है।"
+ },
+ {
+  "exam": "CAT",
+  "year": 2007,
+  "source": "CAT 2007 (18 Nov 2007) Q75, 5-option paper — one distractor removed for 4-option format; https://collegedunia.com/articles/e-242-cat-2007-question-paper-with-answer-key-pdfs",
+  "subject": "English",
+  "topic": "Paragraph Jumble",
+  "type": "MCQ",
+  "difficulty": 4,
+  "question": "Sentence A is in its correct place. Arrange B, C, D and E in logical order to form a coherent paragraph. A. I had six thousand acres of land, and had thus got much spare land besides the coffee plantation. Part of the farm was native forest, and about one thousand acres were squatters' land, what [the Kikuyu] called their shambas. B. The squatters' land was more intensely alive than the rest of the farm, and was changing with the seasons the year round. The maize grew up higher than your head as you walked on the narrow hard-trampled footpaths in between the tall green rustling regiments. C. The squatters are Natives, who with their families hold a few acres on a white man's farm, and in return have to work for him a certain number of days in the year. My squatters, I think, saw the relationship in a different light, for many of them were born on the farm, and their fathers before them, and they very likely regarded me as a sort of superior squatter on their estates. D. The Kikuyu also grew the sweet potatoes that have a vine like leaf and spread over the ground like a dense entangled mat, and many varieties of big yellow and green speckled pumpkins. E. The beans ripened in the fields, were gathered and thrashed by the women, and the maize stalks and coffee pods were collected and burned, so that in certain seasons thin blue columns of smoke rose here and there all over the farm.",
+  "options": [
+   "CBED",
+   "BCDE",
+   "CBDE",
+   "DBCE"
+  ],
+  "answer": 2,
+  "solution": "C first explains who the squatters are, B then describes their land and maize, D adds what else the Kikuyu grew, and E closes with the seasonal ripening and burning. The order is CBDE.",
+  "question_hi": "वाक्य A अपने सही स्थान पर है। सुसंगत अनुच्छेद बनाने के लिए B, C, D और E को तार्किक क्रम में लगाइए। A. I had six thousand acres of land, and had thus got much spare land besides the coffee plantation. Part of the farm was native forest, and about one thousand acres were squatters' land, what [the Kikuyu] called their shambas. B. The squatters' land was more intensely alive than the rest of the farm, and was changing with the seasons the year round. The maize grew up higher than your head as you walked on the narrow hard-trampled footpaths in between the tall green rustling regiments. C. The squatters are Natives, who with their families hold a few acres on a white man's farm, and in return have to work for him a certain number of days in the year. My squatters, I think, saw the relationship in a different light, for many of them were born on the farm, and their fathers before them, and they very likely regarded me as a sort of superior squatter on their estates. D. The Kikuyu also grew the sweet potatoes that have a vine like leaf and spread over the ground like a dense entangled mat, and many varieties of big yellow and green speckled pumpkins. E. The beans ripened in the fields, were gathered and thrashed by the women, and the maize stalks and coffee pods were collected and burned, so that in certain seasons thin blue columns of smoke rose here and there all over the farm.",
+  "options_hi": [
+   "CBED",
+   "BCDE",
+   "CBDE",
+   "DBCE"
+  ],
+  "solution_hi": "C पहले बताता है कि squatters कौन हैं, B फिर उनकी भूमि और मक्का का वर्णन करता है, D जोड़ता है कि Kikuyu और क्या उगाते थे, और E मौसमी पकने और जलाने के साथ समाप्त करता है। क्रम CBDE है।"
+ }
+]

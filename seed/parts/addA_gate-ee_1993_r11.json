@@ -1,0 +1,54 @@
+[
+ {
+  "exam": "GATE-EE",
+  "year": 1993,
+  "source": "GATE EE 1993 Q6.9 | https://www.onestopgate.com/sample-papers/gate-ee-1993-electrical-questi-53",
+  "subject": "Digital Circuits",
+  "topic": "Microprocessor",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Three devices A, B and C have to be connected to a 8085 microprocessor. Device A has highest priority and device C has the lowest priority. In this context which of the following is correct assignment of interrupt inputs?",
+  "options": [
+   "A uses TRAP, B uses RST 5.5 and C uses RST 6.5",
+   "A uses RST 7.5, B uses RST 6.5 and C uses RST 5.5",
+   "A uses RST 5.5, B uses RST 6.5 and C uses RST 7.5",
+   "A uses RST 5.5, B uses RST 6.5 and C uses TRAP"
+  ],
+  "answer": 1,
+  "solution": "8085 interrupt priority is TRAP > RST 7.5 > RST 6.5 > RST 5.5. Among the options, only B assigns priorities in decreasing order A > B > C.",
+  "question_hi": "तीन युक्तियों A, B और C को 8085 माइक्रोप्रोसेसर से जोड़ना है। युक्ति A की प्राथमिकता सबसे अधिक और C की सबसे कम है। इस संदर्भ में इंटरप्ट निवेशों का सही निर्धारण कौन-सा है?",
+  "options_hi": [
+   "A TRAP, B RST 5.5 और C RST 6.5 का प्रयोग करता है",
+   "A RST 7.5, B RST 6.5 और C RST 5.5 का प्रयोग करता है",
+   "A RST 5.5, B RST 6.5 और C RST 7.5 का प्रयोग करता है",
+   "A RST 5.5, B RST 6.5 और C TRAP का प्रयोग करता है"
+  ],
+  "solution_hi": "8085 इंटरप्ट प्राथमिकता TRAP > RST 7.5 > RST 6.5 > RST 5.5 है। विकल्पों में केवल B ही A > B > C घटते क्रम में प्राथमिकताएँ देता है।"
+ },
+ {
+  "exam": "GATE-EE",
+  "year": 1993,
+  "source": "GATE EE 1993 Q6.14 | https://www.onestopgate.com/sample-papers/gate-ee-1993-electrical-questi-53",
+  "subject": "Electrical Machines",
+  "topic": "Transformers",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 220/440 V, 50 Hz, 5 kVA single phase transformer operates on 220 V, 40 Hz supply with secondary winding open. Then",
+  "options": [
+   "the eddy current loss and hysteresis loss of the transformer decrease",
+   "the eddy current loss and hysteresis loss of the transformer increase",
+   "the hysteresis loss of the transformer increases while eddy current loss remains the same",
+   "the hysteresis loss remains the same whereas eddy current loss decreases"
+  ],
+  "answer": 2,
+  "solution": "At constant voltage, flux density rises in inverse proportion to frequency. Eddy-current loss, proportional to (fB)² and hence to V², stays the same, while hysteresis loss, proportional to fB^1.6, increases.",
+  "question_hi": "220/440 V, 50 Hz, 5 kVA एकल-प्रावस्था ट्रांसफॉर्मर द्वितीयक कुंडली खुली रखकर 220 V, 40 Hz आपूर्ति पर चलाया जाता है। तब",
+  "options_hi": [
+   "ट्रांसफॉर्मर की भँवर-धारा हानि और शैथिल्य हानि घटती हैं",
+   "ट्रांसफॉर्मर की भँवर-धारा हानि और शैथिल्य हानि बढ़ती हैं",
+   "ट्रांसफॉर्मर की शैथिल्य हानि बढ़ती है जबकि भँवर-धारा हानि समान रहती है",
+   "शैथिल्य हानि समान रहती है जबकि भँवर-धारा हानि घटती है"
+  ],
+  "solution_hi": "नियत वोल्टता पर फ्लक्स घनत्व आवृत्ति के व्युत्क्रमानुपात में बढ़ता है। भँवर-धारा हानि (fB)² अर्थात V² के समानुपाती होने से समान रहती है, जबकि शैथिल्य हानि fB^1.6 के समानुपाती होने से बढ़ती है।"
+ }
+]
