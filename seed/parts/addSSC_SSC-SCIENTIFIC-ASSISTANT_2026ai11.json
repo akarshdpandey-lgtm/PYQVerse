@@ -1,0 +1,1744 @@
+[
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant E&T 2026 Paper-I, 2 Nov 2026 Shift 1 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/a-shunt-regulator-has-a-series-resistor-current-of--6b0005f683374b74ee62c271",
+  "subject": "Electronics",
+  "topic": "Voltage Regulator",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A shunt regulator has a series-resistor current of 109 mA and a load current of 89 mA. What is the approximate collector current of the shunt transistor?",
+  "options": [
+   "10 mA",
+   "20 mA",
+   "89 mA",
+   "198 mA"
+  ],
+  "answer": 1,
+  "solution": "By KCL, collector current = 109 - 89 = 20 mA.",
+  "question_hi": "एक शंट रेगुलेटर में श्रेणी-प्रतिरोध धारा 109 mA और भार धारा 89 mA है। शंट ट्रांजिस्टर की अनुमानित कलेक्टर धारा क्या है?",
+  "options_hi": [
+   "10 mA",
+   "20 mA",
+   "89 mA",
+   "198 mA"
+  ],
+  "solution_hi": "हल: KCL से कलेक्टर धारा = 109 - 89 = 20 mA।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant E&T 2026 Paper-I, 2 Nov 2026 Shift 1 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/a-four-bit-input-represents-a-decimal-digit-using--6b0005fe2ec808652cae9489",
+  "subject": "Electronics",
+  "topic": "Digital Codes",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A four-bit input represents a decimal digit using Binary-Coded Decimal (BCD). Which of the following input patterns represents an unused or invalid BCD combination?",
+  "options": [
+   "1001",
+   "0111",
+   "1010",
+   "0101"
+  ],
+  "answer": 2,
+  "solution": "BCD is valid only for 0000-1001; 1010 = 10 is invalid.",
+  "question_hi": "चार-बिट इनपुट BCD द्वारा दशमलव अंक दर्शाता है। निम्नलिखित में से कौन-सा पैटर्न अप्रयुक्त या अमान्य BCD संयोजन है?",
+  "options_hi": [
+   "1001",
+   "0111",
+   "1010",
+   "0101"
+  ],
+  "solution_hi": "हल: BCD केवल 0000-1001 तक मान्य है; 1010 = 10 अमान्य है।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT 2026 Paper-I, 2 Nov 2026 Shift 3 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/which-sql-clause-filters-individual-rows-before-gr--6aff04fd75893d6aa59c02b9",
+  "subject": "Computer",
+  "topic": "SQL",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which SQL clause filters individual rows before grouping?",
+  "options": [
+   "ORDER BY",
+   "WHERE",
+   "HAVING",
+   "GROUP BY"
+  ],
+  "answer": 1,
+  "solution": "WHERE filters rows before grouping; HAVING filters groups afterwards.",
+  "question_hi": "कौन-सा SQL खंड समूहन से पहले अलग-अलग पंक्तियों को छांटता है?",
+  "options_hi": [
+   "ORDER BY",
+   "WHERE",
+   "HAVING",
+   "GROUP BY"
+  ],
+  "solution_hi": "हल: WHERE समूहन से पहले पंक्तियां छांटता है; HAVING बाद में समूह छांटता है।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT 2026 Paper-I, 2 Nov 2026 Shift 3 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/which-component-is-commonly-used-to-store-one-bit--6aff0505d28302a3a156bd50",
+  "subject": "Computer",
+  "topic": "Digital Logic",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which component is commonly used to store one bit of information?",
+  "options": [
+   "Flip-flop",
+   "Multiplexer",
+   "Decoder",
+   "Comparator"
+  ],
+  "answer": 0,
+  "solution": "A flip-flop stores one bit of binary data.",
+  "question_hi": "एक बिट सूचना संग्रहित करने के लिए सामान्यतः किस घटक का उपयोग होता है?",
+  "options_hi": [
+   "Flip-flop",
+   "Multiplexer",
+   "Decoder",
+   "Comparator"
+  ],
+  "solution_hi": "हल: फ्लिप-फ्लॉप एक बिट द्विआधारी डेटा संग्रहित करता है।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT 2026 Paper-I, 3 Nov 2026 Shift 2 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/considers-%e2%86%92-aba-%e2%86%92-a-%ce%b5b-%e2%86%92-bwhat-is-first--6b0005f64641dc31707e75ab",
+  "subject": "Computer",
+  "topic": "Compiler Design",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider: S -> AB, A -> a | epsilon, B -> b. What is FIRST(S)?",
+  "options": [
+   "{a}",
+   "{b}",
+   "{a, b}",
+   "{epsilon}"
+  ],
+  "answer": 2,
+  "solution": "A can derive a or epsilon, so FIRST(S) = {a} union FIRST(B) = {a, b}.",
+  "question_hi": "मान लीजिए: S -> AB, A -> a | epsilon, B -> b। FIRST(S) क्या है?",
+  "options_hi": [
+   "{a}",
+   "{b}",
+   "{a, b}",
+   "{epsilon}"
+  ],
+  "solution_hi": "हल: A से a या epsilon बन सकता है, अतः FIRST(S) = {a, b}।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT 2026 Paper-I, 3 Nov 2026 Shift 2 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/which-of-the-following-is-a-major-sea-route-passin--6b0005d083374b74ee62bf8a",
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following is a major sea route passing through the Indian Ocean?",
+  "options": [
+   "Panama Canal",
+   "Suez Canal",
+   "Strait of Malacca",
+   "English Channel"
+  ],
+  "answer": 2,
+  "solution": "The Strait of Malacca is a major Indian Ocean sea route.",
+  "question_hi": "निम्नलिखित में से कौन-सा हिंद महासागर से गुजरने वाला प्रमुख समुद्री मार्ग है?",
+  "options_hi": [
+   "Panama Canal",
+   "Suez Canal",
+   "Strait of Malacca",
+   "English Channel"
+  ],
+  "solution_hi": "हल: मलक्का जलडमरूमध्य हिंद महासागर का प्रमुख समुद्री मार्ग है।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant Physics 2026 Paper-I, 4 Nov 2026 Shift 2 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/carbon-c-silicon-si-and-germanium-ge-have--6b00062e83374b74ee62c5f2",
+  "subject": "Physics",
+  "topic": "Semiconductors",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Carbon (C), silicon (Si), and germanium (Ge) have four valence electrons each. If their energy band gaps are denoted by (Eg)C, (Eg)Si, and (Eg)Ge, respectively, which of the following relations is correct?",
+  "options": [
+   "(Eg)C < (Eg)Ge",
+   "(Eg)C > (Eg)Si",
+   "(Eg)C = (Eg)Si",
+   "(Eg)C < (Eg)Si"
+  ],
+  "answer": 1,
+  "solution": "Band gap decreases down the group: (Eg)C > (Eg)Si > (Eg)Ge.",
+  "question_hi": "कार्बन (C), सिलिकॉन (Si) और जर्मेनियम (Ge) प्रत्येक में चार संयोजकता इलेक्ट्रॉन हैं। यदि उनके ऊर्जा बैंड अंतराल क्रमशः (Eg)C, (Eg)Si, (Eg)Ge हों, तो कौन-सा संबंध सही है?",
+  "options_hi": [
+   "(Eg)C < (Eg)Ge",
+   "(Eg)C > (Eg)Si",
+   "(Eg)C = (Eg)Si",
+   "(Eg)C < (Eg)Si"
+  ],
+  "solution_hi": "हल: वर्ग में नीचे जाने पर बैंड अंतराल घटता है: (Eg)C > (Eg)Si > (Eg)Ge।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant Physics 2026 Paper-I, 4 Nov 2026 Shift 2 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/a-semiconductor-is-used-to-fabricate-an-led-that-e--6b00062d39e9faba0296e820",
+  "subject": "Physics",
+  "topic": "Semiconductors",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A semiconductor is used to fabricate an LED that emits violet light of wavelength 4000 angstrom. What should be the approximate energy band gap of the semiconductor?",
+  "options": [
+   "1 eV",
+   "3 eV",
+   "5 eV",
+   "7 eV"
+  ],
+  "answer": 1,
+  "solution": "Eg = hc/lambda = 1240/400 = 3.1 eV, about 3 eV.",
+  "question_hi": "एक अर्धचालक से 4000 एंग्स्ट्रॉम तरंगदैर्घ्य का बैंगनी प्रकाश उत्सर्जित करने वाला LED बनाया गया है। अर्धचालक का अनुमानित ऊर्जा बैंड अंतराल क्या होना चाहिए?",
+  "options_hi": [
+   "1 eV",
+   "3 eV",
+   "5 eV",
+   "7 eV"
+  ],
+  "solution_hi": "हल: Eg = hc/lambda = 1240/400 = 3.1 eV, लगभग 3 eV।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant Physics 2026 Paper-I, 4 Nov 2026 Shift 2 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/an-electron-in-a-hydrogen-atom-transitions-from-n--6b0006204641dc31707e7790",
+  "subject": "Physics",
+  "topic": "Atomic Physics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An electron in a hydrogen atom transitions from n = 3 to n = 2. The magnitude of the ground-state energy is 13.600 eV, and the value of hc is 1240.000 eV nm. The wavelength of the emitted photon is approximately:",
+  "options": [
+   "434.174 nm",
+   "486.275 nm",
+   "656.471 nm",
+   "121.569 nm"
+  ],
+  "answer": 2,
+  "solution": "Photon energy = 13.6(1/4 - 1/9) = 1.889 eV; lambda = 1240/1.889 = 656.471 nm.",
+  "question_hi": "हाइड्रोजन परमाणु में इलेक्ट्रॉन n = 3 से n = 2 में संक्रमण करता है। मूल अवस्था ऊर्जा का परिमाण 13.600 eV और hc = 1240.000 eV nm है। उत्सर्जित फोटॉन की तरंगदैर्घ्य लगभग है:",
+  "options_hi": [
+   "434.174 nm",
+   "486.275 nm",
+   "656.471 nm",
+   "121.569 nm"
+  ],
+  "solution_hi": "हल: फोटॉन ऊर्जा = 13.6(1/4 - 1/9) = 1.889 eV; lambda = 1240/1.889 = 656.471 nm।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant Physics 2026 Paper-I, 4 Nov 2026 Shift 2 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/at-a-given-state-fracpartial-upartial-v--6b000625923c437659469d2f",
+  "subject": "Physics",
+  "topic": "Thermodynamics",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "At a given state, (dU/dV)T = 2.0 x 10^5 J m^-3, P = 1.0 x 10^5 Pa, and T = 300 K. Using the relation (dU/dV)T = T(dP/dT)V - P, calculate (dP/dT)V.",
+  "options": [
+   "3.33 x 10^2 Pa K^-1",
+   "6.67 x 10^2 Pa K^-1",
+   "1.00 x 10^3 Pa K^-1",
+   "2.00 x 10^3 Pa K^-1"
+  ],
+  "answer": 2,
+  "solution": "(dP/dT)V = ((dU/dV)T + P)/T = 3.0 x 10^5 / 300 = 1.00 x 10^3 Pa K^-1.",
+  "question_hi": "किसी अवस्था में (dU/dV)T = 2.0 x 10^5 J m^-3, P = 1.0 x 10^5 Pa, T = 300 K है। संबंध (dU/dV)T = T(dP/dT)V - P से (dP/dT)V ज्ञात कीजिए।",
+  "options_hi": [
+   "3.33 x 10^2 Pa K^-1",
+   "6.67 x 10^2 Pa K^-1",
+   "1.00 x 10^3 Pa K^-1",
+   "2.00 x 10^3 Pa K^-1"
+  ],
+  "solution_hi": "हल: (dP/dT)V = ((dU/dV)T + P)/T = 3.0 x 10^5 / 300 = 1.00 x 10^3 Pa K^-1।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant Physics 2026 Paper-I, 4 Nov 2026 Shift 2 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/which-of-the-following-quantities-measures-the-loc--6b000600ac6a7278bdc3078c",
+  "subject": "Physics",
+  "topic": "Vector Calculus",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following quantities measures the local rotational tendency of a vector field?",
+  "options": [
+   "Gradient",
+   "Divergence",
+   "Curl",
+   "Laplacian"
+  ],
+  "answer": 2,
+  "solution": "Curl measures local rotation or circulation density of a vector field.",
+  "question_hi": "निम्नलिखित में से कौन-सी राशि सदिश क्षेत्र की स्थानीय घूर्णन प्रवृत्ति मापती है?",
+  "options_hi": [
+   "Gradient",
+   "Divergence",
+   "Curl",
+   "Laplacian"
+  ],
+  "solution_hi": "हल: कर्ल सदिश क्षेत्र के स्थानीय घूर्णन को मापता है।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant Physics 2026 Paper-I, 4 Nov 2026 Shift 2 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/according-to-keplers-third-law-of-planetary-motio--6b00060691037279353eed72",
+  "subject": "Physics",
+  "topic": "Gravitation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "According to Kepler's Third Law of Planetary Motion, which relationship connects the orbital period (T) of a planet to the semi-major axis (a) of its orbit?",
+  "options": [
+   "T proportional to a",
+   "T^2 proportional to a^2",
+   "T^2 proportional to a^3",
+   "T^3 proportional to a^2"
+  ],
+  "answer": 2,
+  "solution": "Kepler's third law: T^2 is proportional to a^3.",
+  "question_hi": "केपलर के तृतीय ग्रह-गति नियम के अनुसार, ग्रह के कक्षीय आवर्तकाल (T) और कक्षा के अर्ध-दीर्घ अक्ष (a) में कौन-सा संबंध है?",
+  "options_hi": [
+   "T proportional to a",
+   "T^2 proportional to a^2",
+   "T^2 proportional to a^3",
+   "T^3 proportional to a^2"
+  ],
+  "solution_hi": "हल: केपलर का तृतीय नियम: T^2, a^3 के समानुपाती है।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant Physics 2026 Paper-I, 4 Nov 2026 Shift 2 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/if-both-inputs-of-a-nand-gate-are-connected-togeth--6b0006373a06b7e8703bca32",
+  "subject": "Electronics",
+  "topic": "Digital Logic",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If both inputs of a NAND gate are connected together, the resulting circuit behaves as which of the following gates?",
+  "options": [
+   "OR gate",
+   "AND gate",
+   "NOT gate",
+   "XOR gate"
+  ],
+  "answer": 2,
+  "solution": "NAND with tied inputs gives NOT of the input.",
+  "question_hi": "यदि NAND गेट के दोनों इनपुट आपस में जोड़ दिए जाएं, तो परिणामी परिपथ किस गेट जैसा व्यवहार करता है?",
+  "options_hi": [
+   "OR gate",
+   "AND gate",
+   "NOT gate",
+   "XOR gate"
+  ],
+  "solution_hi": "हल: जुड़े इनपुट वाला NAND इनपुट का NOT देता है।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant Physics 2026 Paper-I, 4 Nov 2026 Shift 2 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/which-of-the-following-is-the-most-likely-result-i--6b0005fa5bffefc423df4ae0",
+  "subject": "General Awareness",
+  "topic": "Economy",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following is the most likely result if a government consistently finances its deficit by printing money?",
+  "options": [
+   "Increase in exports",
+   "Deflation",
+   "Rapid currency appreciation",
+   "Inflation or hyperinflation"
+  ],
+  "answer": 3,
+  "solution": "Financing deficits by printing money increases money supply and causes inflation or hyperinflation.",
+  "question_hi": "यदि सरकार लगातार नोट छापकर घाटा पूरा करे तो निम्नलिखित में से सबसे संभावित परिणाम कौन-सा है?",
+  "options_hi": [
+   "Increase in exports",
+   "Deflation",
+   "Rapid currency appreciation",
+   "Inflation or hyperinflation"
+  ],
+  "solution_hi": "हल: नोट छापकर घाटा पूरा करने से मुद्रा आपूर्ति बढ़ती है और मुद्रास्फीति होती है।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant Physics 2026 Paper-I, 4 Nov 2026 Shift 2 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/which-of-the-following-boolean-expressions-is-equi--6b00063529f047bcc809eec2",
+  "subject": "Electronics",
+  "topic": "Digital Logic",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following Boolean expressions is equivalent to AB + AC?",
+  "options": [
+   "AB + AC + BC",
+   "A'B'C + ABC' + A'BC",
+   "ABC + A'BC + B'C'",
+   "ABC + ABC' + AB'C"
+  ],
+  "answer": 3,
+  "solution": "AB + AC = AB(C+C') + AC(B+B') = ABC + ABC' + AB'C.",
+  "question_hi": "निम्नलिखित में से कौन-सा बूलियन व्यंजक AB + AC के तुल्य है?",
+  "options_hi": [
+   "AB + AC + BC",
+   "A'B'C + ABC' + A'BC",
+   "ABC + A'BC + B'C'",
+   "ABC + ABC' + AB'C"
+  ],
+  "solution_hi": "हल: AB + AC = ABC + ABC' + AB'C।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant E&T 2026 Paper-I, 2 Nov 2026 Shift 1 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/what-is-the-approximate-forbidden-energy-gap-of-ge--6b000602db258d4c61690b28",
+  "subject": "Electronics",
+  "topic": "Semiconductors",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the approximate forbidden energy gap of germanium at room temperature?",
+  "options": [
+   "2.3 eV",
+   "3.5 eV",
+   "0.72 eV",
+   "1.1 eV"
+  ],
+  "answer": 2,
+  "solution": "Germanium band gap at room temperature is about 0.72 eV.",
+  "question_hi": "कमरे के तापमान पर जर्मेनियम का अनुमानित निषिद्ध ऊर्जा अंतराल क्या है?",
+  "options_hi": [
+   "2.3 eV",
+   "3.5 eV",
+   "0.72 eV",
+   "1.1 eV"
+  ],
+  "solution_hi": "हल: कमरे के तापमान पर जर्मेनियम का बैंड अंतराल लगभग 0.72 eV है।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant E&T 2026 Paper-I, 3 Nov 2026 Shift 1 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/which-of-the-following-is-the-primary-role-of-the--6b0005d635bfc11a0deafaab",
+  "subject": "General Awareness",
+  "topic": "Science and Technology",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following is the primary role of the Anusandhan National Research Foundation (ANRF) as an apex body in India?",
+  "options": [
+   "To regulate higher education admissions",
+   "To promote, fund, and coordinate research and innovation",
+   "To conduct scientific recruitment exams",
+   "To manage patents and intellectual property"
+  ],
+  "answer": 1,
+  "solution": "ANRF promotes, funds and coordinates research and innovation in India.",
+  "question_hi": "भारत में शीर्ष निकाय के रूप में अनुसंधान राष्ट्रीय अनुसंधान फाउंडेशन (ANRF) की प्राथमिक भूमिका निम्नलिखित में से कौन-सी है?",
+  "options_hi": [
+   "To regulate higher education admissions",
+   "To promote, fund, and coordinate research and innovation",
+   "To conduct scientific recruitment exams",
+   "To manage patents and intellectual property"
+  ],
+  "solution_hi": "हल: ANRF भारत में अनुसंधान और नवाचार को बढ़ावा, वित्तपोषण और समन्वय करता है।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT 2026 Paper-I, 3 Nov 2026 Shift 3 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/decode-10220342012340jbdcl1fiajh2dakl--6b0005ca24c79dcc3ce38298",
+  "subject": "Reasoning",
+  "topic": "Coding-Decoding",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Decode: (1,0)(2,2)(0,3)(4,2) using the matrix rows 0-4: row0 J B D C L; row1 F I A J H; row2 D A K L E; row3 B K G I A; row4 K C E L L (columns 0-4).",
+  "options": [
+   "FKEE",
+   "FKCE",
+   "FCKE",
+   "FCKL"
+  ],
+  "answer": 1,
+  "solution": "(1,0)=F, (2,2)=K, (0,3)=C, (4,2)=E, giving FKCE.",
+  "question_hi": "मैट्रिक्स पंक्तियों 0-4 का उपयोग कर कूट खोलिए: (1,0)(2,2)(0,3)(4,2); पंक्ति0 J B D C L; पंक्ति1 F I A J H; पंक्ति2 D A K L E; पंक्ति3 B K G I A; पंक्ति4 K C E L L (स्तंभ 0-4)।",
+  "options_hi": [
+   "FKEE",
+   "FKCE",
+   "FCKE",
+   "FCKL"
+  ],
+  "solution_hi": "हल: (1,0)=F, (2,2)=K, (0,3)=C, (4,2)=E, अतः FKCE।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT 2026 Paper-I, 3 Nov 2026 Shift 3 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/which-of-the-following-statements-about-aurangzeb--6b0005e54e779a96566c90cf",
+  "subject": "General Awareness",
+  "topic": "History",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following statements about Aurangzeb is correct in the context of his administration and its impact on the Mughal Empire?",
+  "options": [
+   "He appointed Muhtasibs to promote scientific learning and secular education in all provinces",
+   "Before becoming emperor, he served as Subahdar of Deccan, showing early interest in western coastal trade.",
+   "His strict religious policies and revival of jizya tax contributed to internal dissent and decline of the Mughal Empire",
+   "He abolished religious censorship and promoted inclusive cultural festivals to unify the empire."
+  ],
+  "answer": 2,
+  "solution": "Aurangzeb's strict religious policies and jizya revival contributed to dissent and Mughal decline.",
+  "question_hi": "औरंगज़ेब के प्रशासन और मुगल साम्राज्य पर उसके प्रभाव के संदर्भ में निम्नलिखित में से कौन-सा कथन सही है?",
+  "options_hi": [
+   "He appointed Muhtasibs to promote scientific learning and secular education in all provinces",
+   "Before becoming emperor, he served as Subahdar of Deccan, showing early interest in western coastal trade.",
+   "His strict religious policies and revival of jizya tax contributed to internal dissent and decline of the Mughal Empire",
+   "He abolished religious censorship and promoted inclusive cultural festivals to unify the empire."
+  ],
+  "solution_hi": "हल: औरंगज़ेब की कठोर धार्मिक नीतियों और जज़िया पुनरुद्धार ने असंतोष और मुगल पतन में योगदान दिया।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT 2026 Paper-I, 3 Nov 2026 Shift 3 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/which-of-the-following-statements-about-block-moun--6b0005dd4e779a96566c8fb4",
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following statements about block mountains is correct?",
+  "options": [
+   "They are formed by folding due to compressional forces.",
+   "They are associated with divergent plate boundaries.",
+   "They consist mainly of volcanic rocks.",
+   "They form in regions of heavy river deposition."
+  ],
+  "answer": 1,
+  "solution": "Block mountains are associated with faulting at divergent plate boundaries.",
+  "question_hi": "ब्लॉक पर्वतों के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
+  "options_hi": [
+   "They are formed by folding due to compressional forces.",
+   "They are associated with divergent plate boundaries.",
+   "They consist mainly of volcanic rocks.",
+   "They form in regions of heavy river deposition."
+  ],
+  "solution_hi": "हल: ब्लॉक पर्वत अपसारी प्लेट सीमाओं पर भ्रंशन से जुड़े हैं।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT 2026 Paper-I, 3 Nov 2026 Shift 2 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/what-is-the-primary-function-of-the-transport-laye--6b00060835bfc11a0deafd3d",
+  "subject": "Computer",
+  "topic": "Computer Networks",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the primary function of the transport layer in a computer network?",
+  "options": [
+   "Delivering frames across a local network",
+   "Delivering data between application processes",
+   "Selecting physical paths between routers",
+   "Converting signals into binary information"
+  ],
+  "answer": 1,
+  "solution": "Transport layer provides process-to-process delivery between application processes.",
+  "question_hi": "कंप्यूटर नेटवर्क में ट्रांसपोर्ट परत का प्राथमिक कार्य क्या है?",
+  "options_hi": [
+   "Delivering frames across a local network",
+   "Delivering data between application processes",
+   "Selecting physical paths between routers",
+   "Converting signals into binary information"
+  ],
+  "solution_hi": "हल: ट्रांसपोर्ट परत अनुप्रयोग प्रक्रियाओं के बीच डेटा पहुंचाती है।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT 2026 Paper-I, 3 Nov 2026 Shift 2 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/what-is-the-primary-purpose-of-a-base-case-in-recu--6b00061335bfc11a0deafe33",
+  "subject": "Computer",
+  "topic": "Programming",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the primary purpose of a base case in recursion?",
+  "options": [
+   "To increase the number of recursive calls",
+   "To stop recursion when a condition is satisfied",
+   "To allocate memory for every local variable",
+   "To repeat the function without any condition"
+  ],
+  "answer": 1,
+  "solution": "Base case stops recursion when its condition is satisfied.",
+  "question_hi": "पुनरावर्तन में बेस केस का प्राथमिक उद्देश्य क्या है?",
+  "options_hi": [
+   "To increase the number of recursive calls",
+   "To stop recursion when a condition is satisfied",
+   "To allocate memory for every local variable",
+   "To repeat the function without any condition"
+  ],
+  "solution_hi": "हल: बेस केस शर्त पूरी होने पर पुनरावर्तन रोकता है।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant E&T 2026 Paper-I, 2 Nov 2026 Shift 1 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/the-following-question-is-based-on-the-column-patt--6b0005c135bfc11a0deaf8f1",
+  "subject": "Reasoning",
+  "topic": "Coding-Decoding",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The following question is based on the column pattern. Understand the coding pattern and answer the question. HOUSE = lfyqx, PAGES = pyfgm, LUNGS = nhmzf, PHONE = xqygh, LANDS = hofzp, HOUND = qnoxh. What is the code used for the letter N?",
+  "options": [
+   "f",
+   "z",
+   "n",
+   "h"
+  ],
+  "answer": 3,
+  "solution": "Comparing words containing N (LUNGS, PHONE, LANDS, HOUND), the common code letter for N is h.",
+  "question_hi": "स्तंभ पैटर्न पर आधारित प्रश्न में HOUSE = lfyqx, PAGES = pyfgm, LUNGS = nhmzf, PHONE = xqygh, LANDS = hofzp, HOUND = qnoxh है। अक्षर N का कोड क्या है?",
+  "options_hi": [
+   "f",
+   "z",
+   "n",
+   "h"
+  ],
+  "solution_hi": "हल: N वाले शब्दों की तुलना करने पर N का सामान्य कोड अक्षर h है।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant E&T 2026 Paper-I, 3 Nov 2026 Shift 1 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/what-is-the-expression-for-the-resonant-frequency--6b0006098ecdd859157077c2",
+  "subject": "Electronics",
+  "topic": "Resonance",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the expression for the resonant frequency fr of a series RLC circuit?",
+  "options": [
+   "fr = 1/(2πL)",
+   "fr = 1/(2π√LC)",
+   "fr = 1/(2πC)",
+   "fr = 1/(2πLC)"
+  ],
+  "answer": 1,
+  "solution": "At resonance XL = XC, so ωr = 1/√LC and fr = 1/(2π√LC).",
+  "question_hi": "श्रेणी RLC परिपथ की अनुनादी आवृत्ति fr का व्यंजक क्या है?",
+  "options_hi": [
+   "fr = 1/(2πL)",
+   "fr = 1/(2π√LC)",
+   "fr = 1/(2πC)",
+   "fr = 1/(2πLC)"
+  ],
+  "solution_hi": "हल: अनुनाद पर XL = XC, अतः fr = 1/(2π√LC)।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant E&T 2026 Paper-I, 3 Nov 2026 Shift 1 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/what-is-the-main-purpose-of-using-the-geometric-me--6b0005e62ec808652cae93d8",
+  "subject": "General Awareness",
+  "topic": "Human Development Index",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What is the main purpose of using the geometric mean in the calculation of HDI?",
+  "options": [
+   "To promote balanced achievements across all dimensions",
+   "To reduce the contribution of life expectancy",
+   "To exclude educational indicators",
+   "To increase the weight of income only"
+  ],
+  "answer": 0,
+  "solution": "Geometric mean penalises imbalance, so a low score in one HDI dimension cannot be fully offset by another.",
+  "question_hi": "HDI की गणना में ज्यामितीय माध्य का उपयोग करने का मुख्य उद्देश्य क्या है?",
+  "options_hi": [
+   "सभी आयामों में संतुलित उपलब्धियों को बढ़ावा देना",
+   "जीवन प्रत्याशा का योगदान घटाना",
+   "शैक्षणिक संकेतकों को बाहर करना",
+   "केवल आय का भार बढ़ाना"
+  ],
+  "solution_hi": "हल: ज्यामितीय माध्य असंतुलन को दंडित करता है, इसलिए एक आयाम की कमी दूसरे से पूरी तरह पूरी नहीं होती।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant E&T 2026 Paper-I, 3 Nov 2026 Shift 1 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/the-following-question-is-based-on-the-column-patt--6b0005c891037279353ee811",
+  "subject": "Reasoning",
+  "topic": "Coding-Decoding",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The following question is based on the column pattern. Understand the coding pattern and answer the question. TRAIN = qmkvx, PLANT = hzqmp, STONE = xrqhy, PRINT = vkqzn, GRANT = mwqpt, TOKEN = qynxr. What is the code used for the letter T?",
+  "options": [
+   "q",
+   "m",
+   "p",
+   "t"
+  ],
+  "answer": 0,
+  "solution": "Comparing words containing T, the common code letter for T is q.",
+  "question_hi": "स्तंभ पैटर्न पर आधारित प्रश्न में TRAIN = qmkvx, PLANT = hzqmp, STONE = xrqhy, PRINT = vkqzn, GRANT = mwqpt, TOKEN = qynxr है। अक्षर T का कोड क्या है?",
+  "options_hi": [
+   "q",
+   "m",
+   "p",
+   "t"
+  ],
+  "solution_hi": "हल: T वाले शब्दों की तुलना करने पर T का सामान्य कोड अक्षर q है।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT 2026 Paper-I, 3 Nov 2026 Shift 3 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/what-is-the-complement-of-a-%c2%b7-b-according-to-de-m--6b00061c14188de2fc02c6c4",
+  "subject": "Computer",
+  "topic": "Boolean Algebra",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the complement of A · B according to De Morgan's theorem?",
+  "options": [
+   "A' + B'",
+   "A' · B'",
+   "A + B",
+   "A · B'"
+  ],
+  "answer": 0,
+  "solution": "De Morgan's first theorem: (A · B)' = A' + B'.",
+  "question_hi": "डी मॉर्गन प्रमेय के अनुसार A · B का पूरक क्या है?",
+  "options_hi": [
+   "A' + B'",
+   "A' · B'",
+   "A + B",
+   "A · B'"
+  ],
+  "solution_hi": "हल: डी मॉर्गन का पहला प्रमेय: (A · B)' = A' + B'।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant E&T, 3 Nov 2026 Shift 1 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/x-residing-near-an-international-border-village--6b0005dc7820438c1fe753fe",
+  "subject": "General Awareness",
+  "topic": "Law",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "X, residing near an international border village, learns that a person plans to commit an act outside India which, if committed in India, would constitute an offence punishable under Sections 103 to 105 of the Bharatiya Nyaya Sanhita, 2023 (BNS). X intentionally suppresses this information. Which of the following statements is correct under the Bharatiya Nyaya Sanhita, 2023?",
+  "options": [
+   "No duty exists because the intended act is outside India.",
+   "X is obligated to report because Section 34 covers certain extra-territorial acts.",
+   "Reporting duty applies only to offenses committed inside the village.",
+   "Duty arises only if the offender is an Indian citizen."
+  ],
+  "answer": 1,
+  "solution": "BNS Section 34 extends the reporting duty to certain acts committed outside India that would be offences under Sections 103-105 if committed in India.",
+  "question_hi": "अंतरराष्ट्रीय सीमा के गाँव के पास रहने वाले X को पता चलता है कि कोई व्यक्ति भारत के बाहर ऐसा कार्य करने की योजना बना रहा है जो भारत में BNS की धारा 103 से 105 के तहत अपराध होता। X जानबूझकर यह सूचना छिपाता है। BNS, 2023 के तहत कौन-सा कथन सही है?",
+  "options_hi": [
+   "कोई कर्तव्य नहीं है क्योंकि कार्य भारत के बाहर है।",
+   "X को रिपोर्ट करना होगा क्योंकि धारा 34 कुछ बाह्य-क्षेत्रीय कार्यों को कवर करती है।",
+   "रिपोर्टिंग कर्तव्य केवल गाँव के भीतर के अपराधों पर लागू है।",
+   "कर्तव्य केवल तब है जब अपराधी भारतीय नागरिक हो।"
+  ],
+  "solution_hi": "हल: BNS धारा 34 रिपोर्टिंग कर्तव्य को कुछ बाह्य-क्षेत्रीय कार्यों तक बढ़ाती है।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant E&T, 3 Nov 2026 Shift 1 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/a-deputy-superintendent-of-police-is-below-the-req--6b0005db923c43765946943a",
+  "subject": "General Awareness",
+  "topic": "Law",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A deputy superintendent of police is below the required statutory rank. The state government maintains a regular cadre of prosecuting officers, including promotional posts up to public prosecutor. However, it appoints an outside advocate directly as public prosecutor without recording that no suitable cadre officer was available. Which of the following is the best legal conclusion under the Bharatiya Nagarik Suraksha Sanhita, 2023 in India?",
+  "options": [
+   "The appointment is valid because advocates with 7 years' practice are always eligible.",
+   "The appointment is invalid because preference must ordinarily be given to the regular prosecuting cadre.",
+   "The appointment is valid because the District Magistrate recommended the advocate.",
+   "The appointment is invalid only if challenged before the High Court."
+  ],
+  "answer": 1,
+  "solution": "BNSS Section 18(6): where a regular cadre exists, public prosecutors must ordinarily be appointed from that cadre.",
+  "question_hi": "राज्य सरकार अभियोजन अधिकारियों का नियमित कैडर रखती है, फिर भी उपयुक्त कैडर अधिकारी न होने का अभिलेख किए बिना बाहरी अधिवक्ता को सीधे लोक अभियोजक नियुक्त करती है। BNSS, 2023 के तहत सर्वोत्तम विधिक निष्कर्ष क्या है?",
+  "options_hi": [
+   "नियुक्ति वैध है क्योंकि 7 वर्ष अभ्यास वाले अधिवक्ता हमेशा पात्र हैं।",
+   "नियुक्ति अवैध है क्योंकि सामान्यतः नियमित अभियोजन कैडर को प्राथमिकता देनी होती है।",
+   "नियुक्ति वैध है क्योंकि जिला मजिस्ट्रेट ने सिफारिश की।",
+   "नियुक्ति केवल उच्च न्यायालय में चुनौती पर अवैध है।"
+  ],
+  "solution_hi": "हल: BNSS धारा 18(6) के अनुसार नियमित कैडर होने पर सामान्यतः उसी से नियुक्ति होनी चाहिए।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant Physics, 4 Nov 2026 Shift 2 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/read-the-criteria-given-for-a-position-along-with--6b0005dc923c437659469441",
+  "subject": "Reasoning",
+  "topic": "Decision Making",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Read the criteria given for a position along with some exceptions and then decide what decision should be taken for the case given. Criteria for Clinical Pharmacist: 1. Pharm.D degree with ≥ 60% marks. 2. Age: 24-35 years. 3. Valid State Pharmacy Registration. Exception: If (2) is not met, but the candidate has 10 years of clinical experience, refer to 'Head of Clinical Services'. Case: Mr. Arjun, 38, has a Pharm.D with 65% marks, valid registration, and 12 years of clinical experience. What decision should be taken regarding Arjun?",
+  "options": [
+   "Select the candidate.",
+   "Reject the candidate.",
+   "Refer to Head of Clinical Services.",
+   "Refer to Medical Board."
+  ],
+  "answer": 2,
+  "solution": "Age criterion fails but 12 years experience triggers the exception referral.",
+  "question_hi": "नैदानिक फार्मासिस्ट के मानदंड: 1. Pharm.D ≥60% अंक। 2. आयु 24-35 वर्ष। 3. वैध राज्य फार्मेसी पंजीकरण। अपवाद: यदि (2) पूरा न हो पर 10 वर्ष नैदानिक अनुभव हो तो 'Head of Clinical Services' को भेजें। मामला: श्री अर्जुन, 38 वर्ष, Pharm.D 65%, वैध पंजीकरण, 12 वर्ष अनुभव। क्या निर्णय लिया जाए?",
+  "options_hi": [
+   "उम्मीदवार चुनें।",
+   "उम्मीदवार अस्वीकार करें।",
+   "Head of Clinical Services को भेजें।",
+   "Medical Board को भेजें।"
+  ],
+  "solution_hi": "हल: आयु मानदंड पूरा नहीं है पर 12 वर्ष अनुभव अपवाद लागू करता है।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT, 2 Nov 2026 Shift 3 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/if-an-intermediate-core-switch-crashes-and-loses-v--6aff04f13a06b7e87030c385",
+  "subject": "Computer",
+  "topic": "Computer Networks",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If an intermediate core switch crashes and loses volatile memory, how do active Virtual Circuit (VC) and Datagram transfers react on backup links?",
+  "options": [
+   "Both VC and Datagram flows continue without loss.",
+   "VC aborts completely; Datagram routes around it.",
+   "Datagram aborts completely; VC auto-recovers fast.",
+   "Both modes immediately switch to physical circuits."
+  ],
+  "answer": 1,
+  "solution": "VC state is stored in switch memory and is lost; datagram packets carry full addresses and reroute.",
+  "question_hi": "यदि मध्यवर्ती कोर स्विच क्रैश होकर वाष्पशील मेमोरी खो दे, तो सक्रिय Virtual Circuit (VC) और Datagram स्थानांतरण बैकअप लिंक पर कैसे प्रतिक्रिया करते हैं?",
+  "options_hi": [
+   "दोनों प्रवाह बिना हानि जारी रहते हैं।",
+   "VC पूरी तरह रुकता है; Datagram उसके आसपास मार्ग लेता है।",
+   "Datagram पूरी तरह रुकता है; VC तेज़ी से पुनः ठीक होता है।",
+   "दोनों भौतिक परिपथों पर बदल जाते हैं।"
+  ],
+  "solution_hi": "हल: VC स्थिति स्विच मेमोरी में होती है और खो जाती है; Datagram पुनः मार्ग लेता है।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT, 2 Nov 2026 Shift 3 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/if-a-process-has-a-turnaround-time-of-12-units-and--6aff04e63a06b7e87030c346",
+  "subject": "Computer",
+  "topic": "Operating System",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If a process has a turnaround time of 12 units and a burst time of 7 units, its waiting time is",
+  "options": [
+   "84 units",
+   "19 units",
+   "5 units",
+   "2 units"
+  ],
+  "answer": 2,
+  "solution": "Waiting = turnaround - burst = 12 - 7 = 5 units.",
+  "question_hi": "यदि प्रक्रिया का टर्नअराउंड समय 12 इकाई और बर्स्ट समय 7 इकाई है, तो प्रतीक्षा समय है",
+  "options_hi": [
+   "84 units",
+   "19 units",
+   "5 units",
+   "2 units"
+  ],
+  "solution_hi": "हल: प्रतीक्षा = 12 - 7 = 5 इकाई।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT, 3 Nov 2026 Shift 2 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/which-file-organization-stores-records-in-no-parti--6b00060c35bfc11a0deafe20",
+  "subject": "Computer",
+  "topic": "Database",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which file organization stores records in no particular order?",
+  "options": [
+   "Sequential file organization",
+   "Heap file organization",
+   "Indexed file organization",
+   "Clustered file organization"
+  ],
+  "answer": 1,
+  "solution": "Heap (unordered) file stores records in no particular order.",
+  "question_hi": "कौन-सा फ़ाइल संगठन रिकॉर्ड किसी विशेष क्रम में नहीं रखता?",
+  "options_hi": [
+   "क्रमिक फ़ाइल संगठन",
+   "हीप फ़ाइल संगठन",
+   "अनुक्रमित फ़ाइल संगठन",
+   "क्लस्टर्ड फ़ाइल संगठन"
+  ],
+  "solution_hi": "हल: हीप फ़ाइल में रिकॉर्ड बिना विशेष क्रम के रहते हैं।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant E&T, 2 Nov 2026 Shift 1 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/an-linear-monolithic-lm317-adjustable-regulator--6b0005f803783befc5fef971",
+  "subject": "Electronics",
+  "topic": "Voltage Regulator",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An LM317 adjustable regulator uses R1 = 240 Ω, R2 = 2.4 kΩ, Vref = 1.25 V, and Iadj = 100 μA. What is the approximate regulated output voltage?",
+  "options": [
+   "11.25 V",
+   "12.50 V",
+   "13.00 V",
+   "13.99 V"
+  ],
+  "answer": 3,
+  "solution": "Vout = 1.25(1+2400/240)+100μA×2400 = 13.75+0.24 = 13.99 V.",
+  "question_hi": "LM317 नियामक में R1 = 240 Ω, R2 = 2.4 kΩ, Vref = 1.25 V और Iadj = 100 μA है। अनुमानित आउटपुट वोल्टेज क्या है?",
+  "options_hi": [
+   "11.25 V",
+   "12.50 V",
+   "13.00 V",
+   "13.99 V"
+  ],
+  "solution_hi": "हल: Vout = 1.25(1+10)+0.24 = 13.99 V।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant E&T, 2 Nov 2026 Shift 1 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/a-7805-power-supply-has-a-peak-voltage-of-15-v-acr--6b0005f703783befc5fef8d4",
+  "subject": "Electronics",
+  "topic": "Voltage Regulator",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A 7805 power supply has a peak voltage of 15 V across its filter capacitor and requires at least 7.3 V at its input to maintain regulation. What is the maximum allowable peak-to-peak ripple voltage?",
+  "options": [
+   "5.7 V",
+   "7.0 V",
+   "7.7 V",
+   "8.3 V"
+  ],
+  "answer": 2,
+  "solution": "Max ripple = 15 - 7.3 = 7.7 V.",
+  "question_hi": "7805 आपूर्ति के फ़िल्टर संधारित्र पर शिखर वोल्टेज 15 V है और नियमन के लिए इनपुट पर कम से कम 7.3 V चाहिए। अधिकतम अनुमेय पीक-टू-पीक रिपल वोल्टेज क्या है?",
+  "options_hi": [
+   "5.7 V",
+   "7.0 V",
+   "7.7 V",
+   "8.3 V"
+  ],
+  "solution_hi": "हल: अधिकतम रिपल = 15 - 7.3 = 7.7 V।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant E&T, 3 Nov 2026 Shift 1 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/which-legal-protection-was-severely-restricted-by--6b0005eaaec735ec5fccbd07",
+  "subject": "General Awareness",
+  "topic": "History",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which legal protection was severely restricted by the provisions of the Rowlatt Act?",
+  "options": [
+   "Right to property",
+   "Right to vote",
+   "Right to habeas corpus",
+   "Right to education"
+  ],
+  "answer": 2,
+  "solution": "Rowlatt Act allowed detention without trial, restricting habeas corpus.",
+  "question_hi": "रॉलेट अधिनियम के प्रावधानों से कौन-सा कानूनी संरक्षण गंभीर रूप से सीमित हुआ?",
+  "options_hi": [
+   "संपत्ति का अधिकार",
+   "मतदान का अधिकार",
+   "बंदी प्रत्यक्षीकरण का अधिकार",
+   "शिक्षा का अधिकार"
+  ],
+  "solution_hi": "हल: रॉलेट अधिनियम ने बंदी प्रत्यक्षीकरण सीमित किया।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT, 3 Nov 2026 Shift 3 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/wangala-festival-celebrated-with-drums-and-gongs--6b0005effe429beb336280f9",
+  "subject": "General Awareness",
+  "topic": "Culture",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Wangala Festival, celebrated with drums and gongs, is associated with which tribal community?",
+  "options": [
+   "Khasi",
+   "Santhal",
+   "Garo",
+   "Gond"
+  ],
+  "answer": 2,
+  "solution": "Wangala is Garo harvest festival.",
+  "question_hi": "ढोल और घड़ियाल के साथ मनाया जाने वाला वांगाला त्योहार किस जनजातीय समुदाय से जुड़ा है?",
+  "options_hi": [
+   "खासी",
+   "संथाल",
+   "गारो",
+   "गोंड"
+  ],
+  "solution_hi": "हल: वांगाला गारो जनजाति का त्योहार है।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT, 3 Nov 2026 Shift 3 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/the-gotipua-dance-of-odisha-is-considered-a-precur--6b0005ea83374b74ee62c1a0",
+  "subject": "General Awareness",
+  "topic": "Culture",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The Gotipua dance of Odisha is considered a precursor to which classical dance form?",
+  "options": [
+   "Sattriya",
+   "Odissi",
+   "Mohiniyattam",
+   "Bharatanatyam"
+  ],
+  "answer": 1,
+  "solution": "Gotipua is precursor to Odissi.",
+  "question_hi": "ओडिशा का गोटिपुआ नृत्य किस शास्त्रीय नृत्य का पूर्ववर्ती माना जाता है?",
+  "options_hi": [
+   "सत्त्रिया",
+   "ओडिसी",
+   "मोहिनीअट्टम",
+   "भरतनाट्यम"
+  ],
+  "solution_hi": "हल: गोटिपुआ ओडिसी का पूर्ववर्ती है।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant Physics, 4 Nov 2026 Shift 2 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/a-series-lcr-circuit-has-resistance-r-24-ome--6b000637db258d4c6169115d",
+  "subject": "Physics",
+  "topic": "AC Circuits",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A series LCR circuit has resistance R = 24 Ω, an inductive reactance XL = 40 Ω, and capacitive reactance XC = 8 Ω. It is connected to a 240 V RMS source. Calculate the average power consumed.",
+  "options": [
+   "576 W",
+   "720 W",
+   "864 W",
+   "1200 W"
+  ],
+  "answer": 2,
+  "solution": "Z=√(24²+32²)=40 Ω; I=6 A; P=I²R=36×24=864 W.",
+  "question_hi": "श्रेणी LCR परिपथ में R = 24 Ω, XL = 40 Ω, XC = 8 Ω है। यह 240 V RMS स्रोत से जुड़ा है। औसत शक्ति ज्ञात कीजिए।",
+  "options_hi": [
+   "576 W",
+   "720 W",
+   "864 W",
+   "1200 W"
+  ],
+  "solution_hi": "हल: Z=40 Ω, I=6 A, P=36×24=864 W।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant Physics, 4 Nov 2026 Shift 2 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/if-blue-is-written-as-yofv-in-a-certain-code-l--6b0005cc91037279353ee83f",
+  "subject": "Reasoning",
+  "topic": "Coding-Decoding",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If 'BLUE' is written as 'YOFV' in a certain code language, how is 'GREEN' written?",
+  "options": [
+   "TIVVM",
+   "TIVVL",
+   "TIVLM",
+   "TIVML"
+  ],
+  "answer": 0,
+  "solution": "Opposite letters: G→T,R→I,E→V,E→V,N→M = TIVVM.",
+  "question_hi": "यदि 'BLUE' को 'YOFV' लिखा जाता है, तो 'GREEN' कैसे लिखा जाएगा?",
+  "options_hi": [
+   "TIVVM",
+   "TIVVL",
+   "TIVLM",
+   "TIVML"
+  ],
+  "solution_hi": "हल: विपरीत अक्षर: GREEN → TIVVM।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant Physics, 4 Nov 2026 Shift 2 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/according-to-maxwell-boltzmann-statistics-what-is--6b00062412e7791d043d7639",
+  "subject": "Physics",
+  "topic": "Statistical Mechanics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "According to Maxwell-Boltzmann statistics, what is the ratio of the population (occupation) of a higher energy state to that of a lower energy state if their energy difference is equal to kB T?",
+  "options": [
+   "e",
+   "1/e",
+   "e²",
+   "1/e³"
+  ],
+  "answer": 1,
+  "solution": "Ratio = exp(-ΔE/kBT)=exp(-1)=1/e.",
+  "question_hi": "मैक्सवेल-बोल्ट्ज़मान सांख्यिकी के अनुसार उच्च ऊर्जा अवस्था और निम्न ऊर्जा अवस्था की जनसंख्या का अनुपात क्या है यदि ऊर्जा अंतर kB T है?",
+  "options_hi": [
+   "e",
+   "1/e",
+   "e²",
+   "1/e³"
+  ],
+  "solution_hi": "हल: अनुपात = e^-1 = 1/e।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant Physics, 4 Nov 2026 Shift 2 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/the-indus-river-enters-pakistan-near-which-of-the--6b0005ea8ecdd859157074b8",
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The Indus River enters Pakistan near which of the following regions?",
+  "options": [
+   "Ladakh",
+   "Chilas",
+   "Gilgit",
+   "Manali"
+  ],
+  "answer": 1,
+  "solution": "Indus enters Pakistan near Chilas region.",
+  "question_hi": "सिंधु नदी निम्नलिखित में से किस क्षेत्र के पास पाकिस्तान में प्रवेश करती है?",
+  "options_hi": [
+   "लद्दाख",
+   "चिलास",
+   "गिलगित",
+   "मनाली"
+  ],
+  "solution_hi": "हल: चिलास के पास।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant Physics, 4 Nov 2026 Shift 2 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/which-indian-state-has-the-highest-population-as-p--6b0005f0ac6a7278bdc3069f",
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which Indian state has the highest population as per Census 2011?",
+  "options": [
+   "Maharashtra",
+   "Bihar",
+   "Uttar Pradesh",
+   "West Bengal"
+  ],
+  "answer": 2,
+  "solution": "Uttar Pradesh most populous in Census 2011.",
+  "question_hi": "जनगणना 2011 के अनुसार किस भारतीय राज्य की जनसंख्या सबसे अधिक है?",
+  "options_hi": [
+   "महाराष्ट्र",
+   "बिहार",
+   "उत्तर प्रदेश",
+   "पश्चिम बंगाल"
+  ],
+  "solution_hi": "हल: उत्तर प्रदेश।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant Physics, 4 Nov 2026 Shift 2 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/in-an-orthorhombic-crystal-system-the-axial-lengt--6b00062a790a97bc1ff5154d",
+  "subject": "Physics",
+  "topic": "Solid State",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In an orthorhombic crystal system, the axial lengths satisfy a ≠ b ≠ c. What is the relation among the interaxial angles α, β, and γ?",
+  "options": [
+   "α = β = γ = 60°",
+   "α = β = γ = 90°",
+   "α = β = 90°, γ ≠ 90°",
+   "α ≠ β ≠ γ ≠ 90°"
+  ],
+  "answer": 1,
+  "solution": "Orthorhombic angles all 90°.",
+  "question_hi": "विषमलंबाक्ष क्रिस्टल में a≠b≠c है। अंतराक्षीय कोणों α,β,γ का संबंध है:",
+  "options_hi": [
+   "α = β = γ = 60°",
+   "α = β = γ = 90°",
+   "α = β = 90°, γ ≠ 90°",
+   "α ≠ β ≠ γ ≠ 90°"
+  ],
+  "solution_hi": "हल: α=β=γ=90°।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant Physics, 4 Nov 2026 Shift 2 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/nickel-crystallizes-in-a-face-centred-cubic-struct--6b00062fde528a309c05c5b6",
+  "subject": "Physics",
+  "topic": "Solid State",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Nickel crystallizes in a face-centred cubic structure with a lattice parameter of 3.52 Å. What is the atomic planar density on the (111) plane?",
+  "options": [
+   "1.86 × 10^19 atoms m-2",
+   "2.63 × 10^19 atoms m-2",
+   "3.72 × 10^19 atoms m-2",
+   "5.26 × 10^19 atoms m-2"
+  ],
+  "answer": 0,
+  "solution": "PD=4/(√3 a²)≈1.86×10^19.",
+  "question_hi": "निकेल FCC, जालक प्राचल 3.52 Å है। (111) तल पर परमाणु तलीय घनत्व है:",
+  "options_hi": [
+   "1.86 × 10^19 atoms m-2",
+   "2.63 × 10^19 atoms m-2",
+   "3.72 × 10^19 atoms m-2",
+   "5.26 × 10^19 atoms m-2"
+  ],
+  "solution_hi": "हल: 1.86×10^19 atoms/m2।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant Physics, 4 Nov 2026 Shift 2 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/a-cubic-close-packed-crystal-contains-4-atoms-per--6b00062c89ccdac6184ec6e6",
+  "subject": "Physics",
+  "topic": "Solid State",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A cubic close-packed crystal contains 4 atoms per unit cell. If the number of tetrahedral voids is twice the number of atoms, how many tetrahedral voids are present per unit cell?",
+  "options": [
+   "4",
+   "6",
+   "8",
+   "12"
+  ],
+  "answer": 2,
+  "solution": "2×4=8.",
+  "question_hi": "घनीय निविड संकुलित क्रिस्टल में प्रति एकक कोष्ठ 4 परमाणु हैं। चतुष्फलकीय रिक्तियाँ परमाणुओं की दोगुनी हों तो संख्या है:",
+  "options_hi": [
+   "4",
+   "6",
+   "8",
+   "12"
+  ],
+  "solution_hi": "हल: 8।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant Physics, 4 Nov 2026 Shift 2 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/pohela-boishakh-celebrated-as-bengali-new-year-i--6b0005fc477230a0f7951a21",
+  "subject": "General Awareness",
+  "topic": "Culture",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Pohela Boishakh, celebrated as Bengali New Year, is also observed by —",
+  "options": [
+   "Nepali Gurungs",
+   "Assamese tribes",
+   "Bangladeshi communities",
+   "Marwaris"
+  ],
+  "answer": 2,
+  "solution": "Pohela Boishakh observed by Bangladeshi communities.",
+  "question_hi": "पोहेला बोइशाख, बंगाली नववर्ष, किसके द्वारा भी मनाया जाता है?",
+  "options_hi": [
+   "नेपाली गुरुंग",
+   "असमिया जनजातियाँ",
+   "बांग्लादेशी समुदाय",
+   "मारवाड़ी"
+  ],
+  "solution_hi": "हल: बांग्लादेशी समुदाय।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT, 3 Nov 2026 Shift 2 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/which-synchronization-mechanism-uses-a-counter--6b0005ff34a8dc1b78f5c591",
+  "subject": "Computer",
+  "topic": "Operating System",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which synchronization mechanism uses a counter?",
+  "options": [
+   "Semaphore",
+   "Mutex",
+   "Pipe",
+   "Register"
+  ],
+  "answer": 0,
+  "solution": "Semaphore uses integer counter.",
+  "question_hi": "कौन-सा तुल्यकालन तंत्र काउंटर का उपयोग करता है?",
+  "options_hi": [
+   "Semaphore",
+   "Mutex",
+   "Pipe",
+   "Register"
+  ],
+  "solution_hi": "हल: सेमाफोर।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant Physics, 4 Nov 2026 Shift 2 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/which-among-the-following-had-associated-with-the--6b0005f27820438c1fe7552a",
+  "subject": "General Awareness",
+  "topic": "History",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which among the following had associated with the Charter Act of 1833?",
+  "options": [
+   "Portfolio system",
+   "English education",
+   "Law commission",
+   "Court of directors"
+  ],
+  "answer": 2,
+  "solution": "Charter Act 1833 provided first Law Commission.",
+  "question_hi": "1833 के चार्टर अधिनियम से निम्न में से कौन संबंधित था?",
+  "options_hi": [
+   "पोर्टफोलियो प्रणाली",
+   "अंग्रेज़ी शिक्षा",
+   "विधि आयोग",
+   "कोर्ट ऑफ डायरेक्टर्स"
+  ],
+  "solution_hi": "हल: विधि आयोग।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT, 3 Nov 2026 Shift 3 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/why-were-fii-foreign-institutional-investors-enc--6b0005ee3a06b7e8703bc39d",
+  "subject": "General Awareness",
+  "topic": "Economy",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Why were FII (Foreign Institutional Investors) encouraged post-1991?",
+  "options": [
+   "To replace domestic investment",
+   "To manage rural employment",
+   "To deepen the capital market",
+   "To invest only in public banks"
+  ],
+  "answer": 2,
+  "solution": "FIIs deepen capital market liquidity.",
+  "question_hi": "1991 के बाद FII को क्यों प्रोत्साहित किया गया?",
+  "options_hi": [
+   "घरेलू निवेश बदलने हेतु",
+   "ग्रामीण रोजगार हेतु",
+   "पूंजी बाज़ार गहरा करने हेतु",
+   "केवल सार्वजनिक बैंकों हेतु"
+  ],
+  "solution_hi": "हल: पूंजी बाज़ार गहरा करने हेतु।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant E&T, 2 Nov 2026 Shift 1 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/a-circuit-has-the-boolean-expression-f-a-b--6b0005fd5828397bf2013470",
+  "subject": "Electronics",
+  "topic": "Digital Electronics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A circuit has the Boolean expression F = (A + B)(A + B') (A' + C). What is the simplified Boolean expression for F?",
+  "options": [
+   "F = AC",
+   "F = AB + C",
+   "F = (A + B)(A + B')(A' + C)",
+   "F = (A + B)(A' + B')(A' + C)"
+  ],
+  "answer": 0,
+  "solution": "(A+B)(A+B')=A; A(A'+C)=AC.",
+  "question_hi": "बूलियन व्यंजक F = (A + B)(A + B')(A' + C) का सरलीकृत रूप क्या है?",
+  "options_hi": [
+   "F = AC",
+   "F = AB + C",
+   "F = (A + B)(A + B')(A' + C)",
+   "F = (A + B)(A' + B')(A' + C)"
+  ],
+  "solution_hi": "हल: (A+B)(A+B')=A; A(A'+C)=AC।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant Physics, 4 Nov 2026 Shift 2 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/the-ashta-nayika-concept-used-in-thumri-and-bha--6b0005febc5dbcceabda173d",
+  "subject": "General Awareness",
+  "topic": "Culture",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The 'Ashta Nayika' concept, used in Thumri and Bhajan compositions, is originally drawn from which classical text?",
+  "options": [
+   "Sangita Makaranda",
+   "Natya Shastra",
+   "Abhinaya Darpana",
+   "Gita Govinda"
+  ],
+  "answer": 1,
+  "solution": "Ashta Nayika from Natya Shastra.",
+  "question_hi": "ठुमरी/भजन में प्रयुक्त 'अष्ट नायिका' अवधारणा किस ग्रंथ से ली गई है?",
+  "options_hi": [
+   "Sangita Makaranda",
+   "Natya Shastra",
+   "Abhinaya Darpana",
+   "Gita Govinda"
+  ],
+  "solution_hi": "हल: नाट्य शास्त्र।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant Physics, 4 Nov 2026 Shift 2 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/which-athlete-won-the-gold-medal-in-womens-long-j--6b0005e4b56eada61329bee7",
+  "subject": "General Awareness",
+  "topic": "Sports",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which athlete won the gold medal in women's long jump at the 2022 National Games?",
+  "options": [
+   "Anju Bobby George",
+   "Shaili Singh",
+   "Nayana James",
+   "Priyanka Goswami"
+  ],
+  "answer": 1,
+  "solution": "Shaili Singh won gold.",
+  "question_hi": "2022 राष्ट्रीय खेलों में महिला लंबी कूद स्वर्ण किसने जीता?",
+  "options_hi": [
+   "Anju Bobby George",
+   "Shaili Singh",
+   "Nayana James",
+   "Priyanka Goswami"
+  ],
+  "solution_hi": "हल: शैली सिंह।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT, 3 Nov 2026 Shift 2 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/a-singly-linked-list-contains-15-nodes-if-travers--6b000615477230a0f7951af5",
+  "subject": "Computer",
+  "topic": "Data Structures",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A singly linked list contains 15 nodes. If traversal starts at the head and visits every node once, how many nodes are visited?",
+  "options": [
+   "10 nodes",
+   "12 nodes",
+   "15 nodes",
+   "30 nodes"
+  ],
+  "answer": 2,
+  "solution": "All 15 visited once.",
+  "question_hi": "15 नोड वाली एकल लिंक्ड सूची के ट्रैवर्सल में कितने नोड देखे जाएँगे?",
+  "options_hi": [
+   "10 nodes",
+   "12 nodes",
+   "15 nodes",
+   "30 nodes"
+  ],
+  "solution_hi": "हल: 15 नोड।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant Physics, 4 Nov 2026 Shift 2 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/a-semiconductor-sample-contains-electrons-and-hole--6b0006397b634a8166d9c59d",
+  "subject": "Physics",
+  "topic": "Semiconductor",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A semiconductor sample contains electrons and holes with concentrations 4 × 10^21 m-3 and 1 × 10^21 m-3, respectively. Their mobilities are 0.20 m2V-1s-1 for electrons and 0.05 m2V-1s-1 for holes. Taking the electronic charge magnitude as 1.6 × 10-19 C, which value represents the conductivity of the sample?",
+  "options": [
+   "68 S m-1",
+   "128 S m-1",
+   "136 S m-1",
+   "160 S m-1"
+  ],
+  "answer": 2,
+  "solution": "sigma=e(n mu_e+p mu_h)=136.",
+  "question_hi": "अर्धचालक नमूने की चालकता कितनी है? (n=4×10^21, p=1×10^21, गतिशीलताएँ 0.20 व 0.05)",
+  "options_hi": [
+   "68 S m-1",
+   "128 S m-1",
+   "136 S m-1",
+   "160 S m-1"
+  ],
+  "solution_hi": "हल: σ=e(nμe+pμh)=136 S/m।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant Physics, 4 Nov 2026 Shift 2 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/a-pure-intrinsic-semiconductor-has-a-conduction-el--6b00062f03783befc5fefdc1",
+  "subject": "Physics",
+  "topic": "Semiconductor",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A pure intrinsic semiconductor has a conduction-electron concentration of 6 × 10^18 m-3. How many holes are present in a sample of dimensions 1 cm × 1 cm × 1 mm?",
+  "options": [
+   "6 × 10^11",
+   "6 × 10^12",
+   "6 × 10^13",
+   "6 × 10^14"
+  ],
+  "answer": 0,
+  "solution": "Volume 1e-7 m3; holes=6e18*1e-7.",
+  "question_hi": "शुद्ध नैज अर्धचालक (6×10^18 m-3) के 1cm×1cm×1mm नमूने में होल कितने?",
+  "options_hi": [
+   "6 × 10^11",
+   "6 × 10^12",
+   "6 × 10^13",
+   "6 × 10^14"
+  ],
+  "solution_hi": "हल: आयतन 10^-7 m³; होल=6×10^11।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT, 3 Nov 2026 Shift 3 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/a-16-to-1-multiplexer-uses-four-select-lines-s3s2s--6b00061f35bfc11a0deafe9b",
+  "subject": "Computer",
+  "topic": "Digital Electronics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A 16-to-1 multiplexer uses four select lines S3S2S1S0. If the select input is 1101, which data input is selected?",
+  "options": [
+   "I11",
+   "I12",
+   "I13",
+   "I14"
+  ],
+  "answer": 2,
+  "solution": "1101 binary =13.",
+  "question_hi": "16-से-1 मल्टीप्लेक्सर में चयन 1101 हो तो कौन-सा इनपुट चुना जाएगा?",
+  "options_hi": [
+   "I11",
+   "I12",
+   "I13",
+   "I14"
+  ],
+  "solution_hi": "हल: 1101₂=13, अतः I13।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant E&T, 3 Nov 2026 Shift 1 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/an-ideal-parallel-resistor%e2%80%93inductor%e2%80%93capacitor--6b00060c91037279353eedb6",
+  "subject": "Electronics",
+  "topic": "Network Theory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An ideal parallel resistor-inductor-capacitor (RLC) circuit consists of a resistor (R) of 5 kΩ, an inductor (L), and a capacitor (C) of 0.1 μF connected in separate branches. What is the approximate bandwidth of the circuit?",
+  "options": [
+   "159.15 Hz",
+   "318.31 Hz",
+   "636.62 Hz",
+   "795.77 Hz"
+  ],
+  "answer": 1,
+  "solution": "BW=1/(2piRC)=318.31 Hz.",
+  "question_hi": "समांतर RLC (R=5kΩ, C=0.1μF) की बैंडविड्थ?",
+  "options_hi": [
+   "159.15 Hz",
+   "318.31 Hz",
+   "636.62 Hz",
+   "795.77 Hz"
+  ],
+  "solution_hi": "हल: BW=1/(2πRC)=318.31 Hz।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant E&T, 3 Nov 2026 Shift 1 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/an-ideal-8-bit-unipolar-digital-to-analog-converte--6b00061c923c437659469aea",
+  "subject": "Electronics",
+  "topic": "Digital Electronics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "An ideal 8-bit unipolar Digital-to-Analog Converter (DAC) produces an output voltage of 0.05 V for the binary input 00000001. What is its output voltage for the binary input 00101010?",
+  "options": [
+   "1.60 V",
+   "2.10 V",
+   "2.15 V",
+   "2.55 V"
+  ],
+  "answer": 1,
+  "solution": "42*0.05=2.10 V.",
+  "question_hi": "8-बिट DAC का LSB 0.05 V हो तो 00101010 पर आउटपुट?",
+  "options_hi": [
+   "1.60 V",
+   "2.10 V",
+   "2.15 V",
+   "2.55 V"
+  ],
+  "solution_hi": "हल: 42×0.05=2.10 V।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant Physics, 4 Nov 2026 Shift 2 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/how-does-the-coriolis-effect-influence-weather-pat--6b0005e2db258d4c6169094a",
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "How does the Coriolis effect influence weather patterns?",
+  "options": [
+   "It creates ocean tides",
+   "It deflects winds due to Earth's rotation",
+   "It warms Earth's atmosphere",
+   "It causes earthquakes"
+  ],
+  "answer": 1,
+  "solution": "Deflects winds.",
+  "question_hi": "कोरियोलिस प्रभाव मौसम को कैसे प्रभावित करता है?",
+  "options_hi": [
+   "It creates ocean tides",
+   "It deflects winds due to Earth's rotation",
+   "It warms Earth's atmosphere",
+   "It causes earthquakes"
+  ],
+  "solution_hi": "हल: पृथ्वी घूर्णन से पवन विक्षेपित होती है।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant E&T, 2 Nov 2026 Shift 1 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/which-numerical-value-represents-one-megahertz-mh--6b0006232ec808652cae9833",
+  "subject": "Electronics",
+  "topic": "Frequency Units",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which numerical value represents one megahertz (MHz) in hertz (Hz)?",
+  "options": [
+   "1,000 Hz",
+   "1,000,000 Hz",
+   "1,000,000,000 Hz",
+   "1,000,000,000,000 Hz"
+  ],
+  "answer": 1,
+  "solution": "Mega means 10^6, so 1 MHz = 1,000,000 Hz.",
+  "question_hi": "हर्ट्ज़ (Hz) में एक मेगाहर्ट्ज़ (MHz) का संख्यात्मक मान क्या है?",
+  "options_hi": [
+   "1,000 Hz",
+   "1,000,000 Hz",
+   "1,000,000,000 Hz",
+   "1,000,000,000,000 Hz"
+  ],
+  "solution_hi": "हल: मेगा का अर्थ 10^6 है, अतः 1 MHz = 1,000,000 Hz।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant Physics, 4 Nov 2026 Shift 2 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/the-hungry-tide-set-in-the-sundarbans-and-involvi--6b0005f3bc5dbcceabda1607",
+  "subject": "General Awareness",
+  "topic": "Literature",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The Hungry Tide, set in the Sundarbans and involving dolphins, mythology, and local struggles, was written by which Indian novelist?",
+  "options": [
+   "Arundhati Roy",
+   "Amitav Ghosh",
+   "Vikram Seth",
+   "Kiran Desai"
+  ],
+  "answer": 1,
+  "solution": "The Hungry Tide (2004) is by Amitav Ghosh.",
+  "question_hi": "सुंदरबन में स्थित और डॉल्फ़िन, पौराणिक कथाओं व स्थानीय संघर्षों से जुड़ा उपन्यास द हंग्री टाइड किस भारतीय उपन्यासकार ने लिखा था?",
+  "options_hi": [
+   "अरुंधति रॉय",
+   "अमिताव घोष",
+   "विक्रम सेठ",
+   "किरण देसाई"
+  ],
+  "solution_hi": "हल: द हंग्री टाइड (2004) अमिताव घोष का उपन्यास है।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT, 3 Nov 2026 Shift 2 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/a-round-robin-scheduler-uses-a-time-quantum-of-4-m--6b00060335bfc11a0deafc8e",
+  "subject": "Computer",
+  "topic": "Operating System Scheduling",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A Round Robin scheduler uses a time quantum of 4 ms. A process requires a total CPU burst of 17 ms and does not block for I/O. How many times will the process be preempted before completing its execution?",
+  "options": [
+   "2 times before the process completes",
+   "3 times before the process completes",
+   "4 times before the process completes",
+   "5 times before the process completes"
+  ],
+  "answer": 2,
+  "solution": "Preemptions = ceil(17/4) - 1 = 5 - 1 = 4.",
+  "question_hi": "एक राउंड रॉबिन शेड्यूलर 4 ms का टाइम क्वांटम उपयोग करता है। एक प्रक्रिया को कुल 17 ms CPU बर्स्ट चाहिए और वह I/O के लिए नहीं रुकती। निष्पादन पूर्ण होने से पहले प्रक्रिया कितनी बार प्रीएम्प्ट होगी?",
+  "options_hi": [
+   "प्रक्रिया पूर्ण होने से पहले 2 बार",
+   "प्रक्रिया पूर्ण होने से पहले 3 बार",
+   "प्रक्रिया पूर्ण होने से पहले 4 बार",
+   "प्रक्रिया पूर्ण होने से पहले 5 बार"
+  ],
+  "solution_hi": "हल: प्रीएम्प्शन = ceil(17/4) - 1 = 4।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT, 3 Nov 2026 Shift 2 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/what-is-the-decimal-value-of-the-8-bit-2s-complem--6b000611db258d4c61690e2d",
+  "subject": "Computer",
+  "topic": "Number System",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the decimal value of the 8-bit 2's complement number 11110110?",
+  "options": [
+   "-10",
+   "-9",
+   "-11",
+   "-12"
+  ],
+  "answer": 0,
+  "solution": "11110110 = -128 + 64 + 32 + 16 + 4 + 2 = -10.",
+  "question_hi": "8-बिट 2's पूरक संख्या 11110110 का दशमलव मान क्या है?",
+  "options_hi": [
+   "-10",
+   "-9",
+   "-11",
+   "-12"
+  ],
+  "solution_hi": "हल: 11110110 = -128 + 64 + 32 + 16 + 4 + 2 = -10।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant E&T, 3 Nov 2026 Shift 1 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/what-was-the-main-short-term-objective-of-the-stab--6b0005e5790a97bc1ff51074",
+  "subject": "General Awareness",
+  "topic": "Indian Economy",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "What was the main short-term objective of the Stabilisation Programme introduced under India's 1991 economic reforms?",
+  "options": [
+   "To promote cooperative farming and expand agricultural collectives across the country",
+   "To expand government ownership and control of major industries",
+   "To correct fiscal, inflationary, and Balance of Payments imbalances",
+   "To increase government expenditure and public spending on all economic activities"
+  ],
+  "answer": 2,
+  "solution": "The 1991 Stabilisation Programme aimed at fiscal consolidation, inflation control and correcting the Balance of Payments crisis.",
+  "question_hi": "भारत के 1991 के आर्थिक सुधारों के अंतर्गत शुरू किए गए स्थिरीकरण कार्यक्रम का मुख्य अल्पकालिक उद्देश्य क्या था?",
+  "options_hi": [
+   "देश भर में सहकारी खेती और कृषि सामूहिकों का विस्तार करना",
+   "प्रमुख उद्योगों पर सरकारी स्वामित्व और नियंत्रण बढ़ाना",
+   "राजकोषीय, मुद्रास्फीति और भुगतान संतुलन के असंतुलन को ठीक करना",
+   "सभी आर्थिक गतिविधियों पर सरकारी व्यय और सार्वजनिक खर्च बढ़ाना"
+  ],
+  "solution_hi": "हल: 1991 के स्थिरीकरण कार्यक्रम का उद्देश्य राजकोषीय समेकन, मुद्रास्फीति नियंत्रण और भुगतान संतुलन संकट को ठीक करना था।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT, 2 Nov 2026 Shift 3 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/a-password-consists-of-3-distinct-uppercase-letter--6aff04b96db3deba4fefc512",
+  "subject": "Mathematics",
+  "topic": "Permutation and Combination",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A password consists of 3 distinct uppercase letters followed by 2 distinct digits. Letters are chosen from 26 uppercase letters and digits from 10 digits. How many such passwords are possible?",
+  "options": [
+   "1,560,000",
+   "1,444,000",
+   "1,586,000",
+   "1,404,000"
+  ],
+  "answer": 3,
+  "solution": "Letters: 26×25×24=15,600. Digits: 10×9=90. Total 15,600×90=1,404,000.",
+  "question_hi": "एक पासवर्ड में 3 भिन्न बड़े अक्षरों के बाद 2 भिन्न अंक हैं। अक्षर 26 बड़े अक्षरों से और अंक 10 अंकों से चुने जाते हैं। ऐसे कितने पासवर्ड संभव हैं?",
+  "options_hi": [
+   "1,560,000",
+   "1,444,000",
+   "1,586,000",
+   "1,404,000"
+  ],
+  "solution_hi": "हल: अक्षर: 26×25×24=15,600। अंक: 10×9=90। कुल 15,600×90=1,404,000।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT, 3 Nov 2026 Shift 2 2026 Paper-I (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/which-of-the-following-is-not-a-part-of-the-human--6b0005d02ec808652cae9319",
+  "subject": "Biology",
+  "topic": "Human Circulatory System",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following is not a part of the human circulatory system?",
+  "options": [
+   "Heart",
+   "Blood",
+   "Lungs",
+   "Blood vessels"
+  ],
+  "answer": 2,
+  "solution": "The circulatory system comprises heart, blood and blood vessels; lungs belong to the respiratory system.",
+  "question_hi": "निम्नलिखित में से कौन मानव परिसंचरण तंत्र का भाग नहीं है?",
+  "options_hi": [
+   "हृदय",
+   "रक्त",
+   "फेफड़े",
+   "रक्त वाहिकाएँ"
+  ],
+  "solution_hi": "हल: परिसंचरण तंत्र में हृदय, रक्त और रक्त वाहिकाएँ होती हैं; फेफड़े श्वसन तंत्र का भाग हैं।"
+ }
+]

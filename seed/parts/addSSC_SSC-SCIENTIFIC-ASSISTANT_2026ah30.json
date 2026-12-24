@@ -1,0 +1,548 @@
+[
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT Paper-I, 2 Nov 2026 Shift 3 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/departmentdept_id-dept_namestudentstudent_id--6aff04c65366dc64d491851a",
+  "subject": "Computer",
+  "topic": "DBMS integrity",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "DEPARTMENT(Dept_ID, Dept_Name) STUDENT(Student_ID, Student_Name, Dept_ID) If a student is inserted with a Dept_ID that does not exist in DEPARTMENT, which constraint is violated?",
+  "options": [
+   "The entity integrity constraint",
+   "The referential integrity constraint",
+   "The domain integrity constraint",
+   "The functional dependency constraint"
+  ],
+  "answer": 1,
+  "solution": "Dept_ID in STUDENT is a foreign key referencing DEPARTMENT, so a non-existent Dept_ID violates referential integrity.",
+  "question_hi": "DEPARTMENT(Dept_ID, Dept_Name) STUDENT(Student_ID, Student_Name, Dept_ID) यदि किसी छात्र को ऐसे Dept_ID के साथ डाला जाए जो DEPARTMENT में मौजूद नहीं है, तो कौन-सा बंधन (constraint) टूटता है?",
+  "options_hi": [
+   "एंटिटी इंटेग्रिटी बंधन",
+   "रेफरेंशियल इंटेग्रिटी बंधन",
+   "डोमेन इंटेग्रिटी बंधन",
+   "फंक्शनल डिपेंडेंसी बंधन"
+  ],
+  "solution_hi": "हल: STUDENT में Dept_ID एक foreign key है जो DEPARTMENT को संदर्भित करती है, इसलिए अस्तित्वहीन Dept_ID रेफरेंशियल इंटेग्रिटी तोड़ता है।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT Paper-I, 2 Nov 2026 Shift 3 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/a-major-criticism-of-the-licensing-policy-for-in--6aff04b0afdd932a121bbf05",
+  "subject": "General Awareness",
+  "topic": "Indian economy",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A major criticism of the 'licensing policy' for industries during the 1950-1990 period was that it:",
+  "options": [
+   "Encouraged healthy competition among firms.",
+   "Led to inefficient monopolies and limited consumer choice.",
+   "Was easy to obtain for new entrepreneurs.",
+   "Promoted rapid technological advancement."
+  ],
+  "answer": 1,
+  "solution": "Industrial licensing restricted entry and expansion, protecting inefficient producers and limiting consumer choice.",
+  "question_hi": "1950-1990 की अवधि में उद्योगों के लिए 'लाइसेंस नीति' की एक प्रमुख आलोचना यह थी कि इसने:",
+  "options_hi": [
+   "फर्मों के बीच स्वस्थ प्रतिस्पर्धा को बढ़ावा दिया।",
+   "अकुशल एकाधिकारों को जन्म दिया और उपभोक्ता विकल्प सीमित किए।",
+   "नए उद्यमियों के लिए इसे प्राप्त करना आसान था।",
+   "तीव्र तकनीकी प्रगति को बढ़ावा दिया।"
+  ],
+  "solution_hi": "हल: औद्योगिक लाइसेंसिंग ने प्रवेश और विस्तार पर रोक लगाई, जिससे अकुशल उत्पादक सुरक्षित रहे और उपभोक्ता विकल्प सीमित हुए।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT Paper-I, 2 Nov 2026 Shift 3 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/a-producer-adds-items-to-a-bounded-buffer-while-a--6aff04e03e0b7a27da230252",
+  "subject": "Computer",
+  "topic": "Operating systems",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A producer adds items to a bounded buffer, while a consumer removes them. Which synchronization problem does this represent?",
+  "options": [
+   "Readers-writers problem",
+   "Producer-consumer problem",
+   "Dining philosophers problem",
+   "Banker allocation problem"
+  ],
+  "answer": 1,
+  "solution": "A bounded buffer shared by a producer and a consumer is the classic producer-consumer problem.",
+  "question_hi": "एक उत्पादक (producer) सीमित बफर में वस्तुएँ डालता है, जबकि उपभोक्ता (consumer) उन्हें निकालता है। यह कौन-सी सिंक्रोनाइज़ेशन समस्या है?",
+  "options_hi": [
+   "रीडर्स-राइटर्स समस्या",
+   "प्रोड्यूसर-कंज्यूमर समस्या",
+   "डाइनिंग फिलॉसफर्स समस्या",
+   "बैंकर आवंटन समस्या"
+  ],
+  "solution_hi": "हल: उत्पादक और उपभोक्ता द्वारा साझा किया गया सीमित बफर क्लासिक प्रोड्यूसर-कंज्यूमर समस्या है।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT Paper-I, 2 Nov 2026 Shift 3 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/when-comparing-head-recursion-and-tail-recursion--6aff051575893d6aa59c0549",
+  "subject": "Computer",
+  "topic": "Recursion",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "When comparing head recursion and tail recursion, which statement correctly explains when the remaining operations of a function are generally performed?",
+  "options": [
+   "Both perform work before recursion.",
+   "Both perform work after recursion.",
+   "Neither performs work after recursion.",
+   "Head performs work after; tail performs none."
+  ],
+  "answer": 3,
+  "solution": "In head recursion the recursive call comes first and remaining work is done while unwinding; in tail recursion the call is last, leaving no remaining work.",
+  "question_hi": "हेड रिकर्शन और टेल रिकर्शन की तुलना में, कौन-सा कथन सही बताता है कि फ़ंक्शन के शेष कार्य सामान्यतः कब किए जाते हैं?",
+  "options_hi": [
+   "दोनों रिकर्शन से पहले कार्य करते हैं।",
+   "दोनों रिकर्शन के बाद कार्य करते हैं।",
+   "कोई भी रिकर्शन के बाद कार्य नहीं करता।",
+   "हेड बाद में कार्य करता है; टेल कोई शेष कार्य नहीं करता।"
+  ],
+  "solution_hi": "हल: हेड रिकर्शन में रिकर्सिव कॉल पहले आती है और शेष कार्य वापसी पर होता है; टेल रिकर्शन में कॉल अंतिम होती है, इसलिए शेष कार्य नहीं बचता।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT Paper-I, 2 Nov 2026 Shift 3 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/what-cosmic-phenomenon-is-often-studied-using-mult--6aff04b275893d6aa59bfdb7",
+  "subject": "General Awareness",
+  "topic": "Space science",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What cosmic phenomenon is often studied using multi-messenger signals?",
+  "options": [
+   "Venusian winds",
+   "Neutron star mergers",
+   "Solar flares",
+   "Planetary formation"
+  ],
+  "answer": 1,
+  "solution": "Neutron star mergers emit gravitational waves and electromagnetic radiation, making them multi-messenger events.",
+  "question_hi": "कौन-सी ब्रह्मांडीय घटना अक्सर मल्टी-मेसेंजर संकेतों से अध्ययन की जाती है?",
+  "options_hi": [
+   "शुक्र की हवाएँ",
+   "न्यूट्रॉन तारा विलय",
+   "सौर ज्वालाएँ",
+   "ग्रह निर्माण"
+  ],
+  "solution_hi": "हल: न्यूट्रॉन तारा विलय गुरुत्वाकर्षण तरंगें और विद्युतचुंबकीय विकिरण दोनों उत्सर्जित करता है, इसलिए यह मल्टी-मेसेंजर घटना है।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT Paper-I, 2 Nov 2026 Shift 3 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/a-programmer-computes-fibonacci-numbers-using-ordi--6aff051b941d00761d73f0f8",
+  "subject": "Computer",
+  "topic": "Algorithms",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A programmer computes Fibonacci numbers using ordinary recursion without storing previously computed values. Why can this approach be inefficient?",
+  "options": [
+   "It performs repeated additions for each Fibonacci value.",
+   "It recomputes the same Fibonacci subproblems many times.",
+   "It stores every Fibonacci value in a separate memory table.",
+   "It performs a linear search before every recursive call."
+  ],
+  "answer": 1,
+  "solution": "Naive recursion has overlapping subproblems, so the same Fibonacci values are recomputed many times.",
+  "question_hi": "एक प्रोग्रामर पहले से गणना किए मानों को संग्रहीत किए बिना साधारण रिकर्शन से फिबोनाची संख्याएँ निकालता है। यह तरीका अकुशल क्यों हो सकता है?",
+  "options_hi": [
+   "यह प्रत्येक फिबोनाची मान के लिए बार-बार जोड़ करता है।",
+   "यह उन्हीं फिबोनाची उप-समस्याओं की कई बार पुनः गणना करता है।",
+   "यह प्रत्येक फिबोनाची मान को अलग मेमोरी तालिका में रखता है।",
+   "यह प्रत्येक रिकर्सिव कॉल से पहले रैखिक खोज करता है।"
+  ],
+  "solution_hi": "हल: साधारण रिकर्शन में उप-समस्याएँ अतिव्यापी होती हैं, इसलिए वही फिबोनाची मान कई बार गणना होते हैं।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT Paper-I, 3 Nov 2026 Shift 3 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/for-the-grammare-%e2%86%92-e-t-tt-%e2%86%92-idwhich-of-th--6b000607fe429beb33628372",
+  "subject": "Computer",
+  "topic": "Compiler grammar",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For the grammar: E → E + T | T, T → id. Which of the following is a valid derivation for id + id?",
+  "options": [
+   "E ⇒ T ⇒ E+T ⇒ id+id",
+   "E ⇒ E+T ⇒ T+T ⇒ id+id",
+   "E ⇒ T+E ⇒ id+id",
+   "E ⇒ E+E ⇒ id+id"
+  ],
+  "answer": 1,
+  "solution": "E ⇒ E+T by E→E+T, then E⇒T gives T+T, then T→id twice gives id+id.",
+  "question_hi": "व्याकरण: E → E + T | T, T → id के लिए id + id का वैध व्युत्पादन (derivation) कौन-सा है?",
+  "options_hi": [
+   "E ⇒ T ⇒ E+T ⇒ id+id",
+   "E ⇒ E+T ⇒ T+T ⇒ id+id",
+   "E ⇒ T+E ⇒ id+id",
+   "E ⇒ E+E ⇒ id+id"
+  ],
+  "solution_hi": "हल: E ⇒ E+T (E→E+T से), फिर E⇒T से T+T, फिर T→id दो बार लगाने से id+id मिलता है।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT Paper-I, 3 Nov 2026 Shift 3 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/evaluate-lim-x-to-0-fractan2x-sin--6b0005fd83374b74ee62c2d1",
+  "subject": "Mathematics",
+  "topic": "Limits",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Evaluate: lim (x → 0) (tan(2x) − sin(2x)) / x³",
+  "options": [
+   "1",
+   "2",
+   "4",
+   "6"
+  ],
+  "answer": 2,
+  "solution": "tan(2x)−sin(2x)=tan(2x)·2sin²x, so the limit is 2·2·1·1²=4.",
+  "question_hi": "मान ज्ञात कीजिए: lim (x → 0) (tan(2x) − sin(2x)) / x³",
+  "options_hi": [
+   "1",
+   "2",
+   "4",
+   "6"
+  ],
+  "solution_hi": "हल: tan(2x)−sin(2x)=tan(2x)·2sin²x, इसलिए सीमा 2·2·1·1²=4 है।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT Paper-I, 3 Nov 2026 Shift 3 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/which-of-the-following-is-a-secondary-pollutant-fo--6b0005e77820438c1fe754a2",
+  "subject": "Environment",
+  "topic": "Pollution",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following is a secondary pollutant formed in the presence of sunlight?",
+  "options": [
+   "Nitrogen dioxide",
+   "Carbon monoxide",
+   "Ozone",
+   "Sulfur dioxide"
+  ],
+  "answer": 2,
+  "solution": "Ground-level ozone is not emitted directly; it forms photochemically in sunlight, so it is a secondary pollutant.",
+  "question_hi": "निम्नलिखित में से कौन-सा सूर्य के प्रकाश की उपस्थिति में बनने वाला द्वितीयक प्रदूषक है?",
+  "options_hi": [
+   "नाइट्रोजन डाइऑक्साइड",
+   "कार्बन मोनोऑक्साइड",
+   "ओज़ोन",
+   "सल्फर डाइऑक्साइड"
+  ],
+  "solution_hi": "हल: धरातलीय ओज़ोन सीधे उत्सर्जित नहीं होती; यह सूर्य के प्रकाश में प्रकाश-रासायनिक अभिक्रिया से बनती है, इसलिए द्वितीयक प्रदूषक है।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT Paper-I, 3 Nov 2026 Shift 3 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/if-pa-0-2-pba-0-5-and-pb-0-4-then--6b0005fbe2eb85f23a685aca",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If P(A) = 0.2, P(B|A) = 0.5, and P(B) = 0.4, then P(A|B) is:",
+  "options": [
+   "0.25",
+   "0.35",
+   "0.5",
+   "0.75"
+  ],
+  "answer": 0,
+  "solution": "P(A∩B)=P(B|A)P(A)=0.5×0.2=0.1, so P(A|B)=0.1/0.4=0.25.",
+  "question_hi": "यदि P(A) = 0.2, P(B|A) = 0.5 और P(B) = 0.4 है, तो P(A|B) है:",
+  "options_hi": [
+   "0.25",
+   "0.35",
+   "0.5",
+   "0.75"
+  ],
+  "solution_hi": "हल: P(A∩B)=P(B|A)P(A)=0.5×0.2=0.1, इसलिए P(A|B)=0.1/0.4=0.25।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant E&T Paper-I, 3 Nov 2026 Shift 1 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/a-mosfet-bias-circuit-must-maintain-a-stable-opera--6b0005f403783befc5fef890",
+  "subject": "Electronics",
+  "topic": "MOSFET biasing",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A MOSFET bias circuit must maintain a stable operating point despite variations in device threshold voltage. Which approach is most appropriate?",
+  "options": [
+   "Fixed gate bias",
+   "Zero-bias operation",
+   "Direct drain coupling",
+   "Feedback-based biasing"
+  ],
+  "answer": 3,
+  "solution": "Feedback-based biasing compensates threshold-voltage variation and stabilises the operating point.",
+  "question_hi": "एक MOSFET बायस परिपथ को डिवाइस थ्रेशोल्ड वोल्टेज के बदलावों के बावजूद स्थिर ऑपरेटिंग बिंदु बनाए रखना है। कौन-सा तरीका सबसे उपयुक्त है?",
+  "options_hi": [
+   "फिक्स्ड गेट बायस",
+   "ज़ीरो-बायस संचालन",
+   "डायरेक्ट ड्रेन कपलिंग",
+   "फीडबैक-आधारित बायसिंग"
+  ],
+  "solution_hi": "हल: फीडबैक-आधारित बायसिंग थ्रेशोल्ड वोल्टेज के बदलाव की भरपाई करके ऑपरेटिंग बिंदु को स्थिर रखती है।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant E&T Paper-I, 3 Nov 2026 Shift 1 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/a-balanced-three-phase-load-draws-a-line-current-o--6b00062c72b2961c2387ffa8",
+  "subject": "Electronics",
+  "topic": "Three-phase power",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A balanced three-phase load draws a line current of 20 A from a 400 V line-to-line supply at a power factor of 0.8 lagging. What is the approximate total real power consumed?",
+  "options": [
+   "6.40 kW",
+   "16.00 kW",
+   "11.09 kW",
+   "13.86 kW"
+  ],
+  "answer": 2,
+  "solution": "P=√3·VL·IL·cosφ=1.732×400×20×0.8≈11085 W≈11.09 kW.",
+  "question_hi": "एक संतुलित त्रि-कला (three-phase) लोड 400 V लाइन-से-लाइन आपूर्ति से 0.8 पश्चगामी शक्ति गुणांक पर 20 A लाइन धारा लेता है। कुल वास्तविक शक्ति लगभग कितनी है?",
+  "options_hi": [
+   "6.40 kW",
+   "16.00 kW",
+   "11.09 kW",
+   "13.86 kW"
+  ],
+  "solution_hi": "हल: P=√3·VL·IL·cosφ=1.732×400×20×0.8≈11085 W≈11.09 kW।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant E&T Paper-I, 3 Nov 2026 Shift 1 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/a-zener-diode-voltage-regulator-maintains-an-appro--6b0005f78ecdd85915707659",
+  "subject": "Electronics",
+  "topic": "Zener diode",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A Zener-diode voltage regulator maintains an approximately constant load voltage despite variations in the input voltage. Which operating principle is primarily responsible for this regulation?",
+  "options": [
+   "Forward conduction of the Zener diode",
+   "Capacitive charge storage",
+   "Reverse-breakdown operation of the Zener diode",
+   "Thermal expansion of the junction"
+  ],
+  "answer": 2,
+  "solution": "In reverse breakdown the Zener voltage stays nearly constant over a range of current, clamping the load voltage.",
+  "question_hi": "एक ज़ेनर-डायोड वोल्टेज नियामक इनपुट वोल्टेज के बदलावों के बावजूद लोड वोल्टेज लगभग स्थिर रखता है। इस नियमन का मुख्य सिद्धांत कौन-सा है?",
+  "options_hi": [
+   "ज़ेनर डायोड का अग्र चालन",
+   "धारिता आवेश संचय",
+   "ज़ेनर डायोड का उत्क्रम-भंजन संचालन",
+   "संधि का तापीय प्रसार"
+  ],
+  "solution_hi": "हल: उत्क्रम भंजन में ज़ेनर वोल्टेज धारा की एक सीमा में लगभग स्थिर रहता है, जिससे लोड वोल्टेज स्थिर रहता है।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant Physics Paper-I, 4 Nov 2026 Shift 2 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/statements-about-indias-spadex-docking-mission1--6b0005e789ccdac6184ec163",
+  "subject": "General Awareness",
+  "topic": "Space missions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Statements about India's SpaDeX docking mission: 1. It made India the fourth nation to achieve on-orbit spacecraft docking. 2. The SpaDeX satellites were launched on a GSLV-Mk III rocket. 3. Docking capability paves the way for Indian satellite servicing and future space-station work. Which statement(s) is/are correct?",
+  "options": [
+   "1 and 2 only",
+   "2 and 3 only",
+   "1 and 3 only",
+   "1, 2 and 3 all"
+  ],
+  "answer": 2,
+  "solution": "Statement 2 is wrong: SpaDeX was launched on PSLV-C60, not GSLV-Mk III. Statements 1 and 3 are correct.",
+  "question_hi": "भारत के SpaDeX डॉकिंग मिशन के बारे में कथन: 1. इसने भारत को कक्षा में अंतरिक्ष यान डॉकिंग करने वाला चौथा देश बनाया। 2. SpaDeX उपग्रह GSLV-Mk III रॉकेट से छोड़े गए थे। 3. डॉकिंग क्षमता भारतीय उपग्रह सर्विसिंग और भविष्य के अंतरिक्ष स्टेशन कार्य का मार्ग प्रशस्त करती है। कौन-सा/से कथन सही है/हैं?",
+  "options_hi": [
+   "केवल 1 और 2",
+   "केवल 2 और 3",
+   "केवल 1 और 3",
+   "1, 2 और 3 सभी"
+  ],
+  "solution_hi": "हल: कथन 2 गलत है: SpaDeX PSLV-C60 से छोड़ा गया था, GSLV-Mk III से नहीं। कथन 1 और 3 सही हैं।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant Physics Paper-I, 4 Nov 2026 Shift 2 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/two-shms-of-the-same-angular-frequency-are-x_1--6b00060c29f047bcc809eaf0",
+  "subject": "Physics",
+  "topic": "SHM superposition",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Two SHMs of the same angular frequency are x1 = 4 cos ωt and x2 = 3 sin ωt. The resultant motion can be written as x = A cos(ωt − φ). The values of A and φ are:",
+  "options": [
+   "A = 5 cm, φ = 36.9°",
+   "A = 7 cm, φ = 36.9°",
+   "A = 5 cm, φ = 53.1°",
+   "A = 7 cm, φ = 53.1°"
+  ],
+  "answer": 0,
+  "solution": "A=√(4²+3²)=5 cm and tanφ=3/4, so φ≈36.9°.",
+  "question_hi": "समान कोणीय आवृत्ति की दो SHM हैं: x1 = 4 cos ωt और x2 = 3 sin ωt। परिणामी गति x = A cos(ωt − φ) लिखी जा सकती है। A और φ के मान हैं:",
+  "options_hi": [
+   "A = 5 cm, φ = 36.9°",
+   "A = 7 cm, φ = 36.9°",
+   "A = 5 cm, φ = 53.1°",
+   "A = 7 cm, φ = 53.1°"
+  ],
+  "solution_hi": "हल: A=√(4²+3²)=5 cm और tanφ=3/4, इसलिए φ≈36.9°।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant Physics Paper-I, 4 Nov 2026 Shift 2 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/a-semiconductor-is-used-to-fabricate-an-led-that-e--6b00062d39e9faba0296e820",
+  "subject": "Physics",
+  "topic": "Semiconductor band gap",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A semiconductor is used to fabricate an LED that emits violet light of wavelength 4000 Å. What should be the approximate energy band gap of the semiconductor?",
+  "options": [
+   "1 eV",
+   "3 eV",
+   "5 eV",
+   "7 eV"
+  ],
+  "answer": 1,
+  "solution": "Eg≈hc/λ≈12400 eV·Å/4000 Å≈3.1 eV≈3 eV.",
+  "question_hi": "एक अर्धचालक से 4000 Å तरंगदैर्घ्य का बैंगनी प्रकाश उत्सर्जित करने वाली LED बनाई जाती है। अर्धचालक का ऊर्जा बैंड गैप लगभग कितना होना चाहिए?",
+  "options_hi": [
+   "1 eV",
+   "3 eV",
+   "5 eV",
+   "7 eV"
+  ],
+  "solution_hi": "हल: Eg≈hc/λ≈12400 eV·Å/4000 Å≈3.1 eV≈3 eV।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant E&T Paper-I, 2 Nov 2026 Shift 1 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/in-a-pulse-code-modulation-pcm-transmitter-what--6b0005f18ecdd85915707646",
+  "subject": "Electronics",
+  "topic": "PCM",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In a Pulse Code Modulation (PCM) transmitter, what is the correct sequence of operations used to convert an analogue input signal into a binary data stream?",
+  "options": [
+   "Encoding → Sampling → Quantisation",
+   "Quantisation → Encoding → Sampling",
+   "Sampling → Quantisation → Encoding",
+   "Sampling → Encoding → Quantisation"
+  ],
+  "answer": 2,
+  "solution": "PCM first samples the analogue signal, then quantises the samples, then encodes them in binary.",
+  "question_hi": "पल्स कोड मॉड्यूलेशन (PCM) ट्रांसमीटर में, एनालॉग इनपुट संकेत को बाइनरी डेटा स्ट्रीम में बदलने का सही क्रम क्या है?",
+  "options_hi": [
+   "एन्कोडिंग → सैंपलिंग → क्वांटाइज़ेशन",
+   "क्वांटाइज़ेशन → एन्कोडिंग → सैंपलिंग",
+   "सैंपलिंग → क्वांटाइज़ेशन → एन्कोडिंग",
+   "सैंपलिंग → एन्कोडिंग → क्वांटाइज़ेशन"
+  ],
+  "solution_hi": "हल: PCM में पहले एनालॉग संकेत का सैंपलिंग, फिर क्वांटाइज़ेशन और अंत में बाइनरी एन्कोडिंग होती है।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT Paper-I, 3 Nov 2026 Shift 2 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/which-indian-female-athlete-won-multiple-medals-in--6b0005c7f541159ec02a25a2",
+  "subject": "General Awareness",
+  "topic": "Sports awards",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which Indian female athlete won multiple medals in Boxing and was awarded the Padma Vibhushan?",
+  "options": [
+   "Lovlina Borgohain",
+   "Nikhat Zareen",
+   "Mary Kom",
+   "Sarita Devi"
+  ],
+  "answer": 2,
+  "solution": "Mary Kom is the multiple-medal-winning Indian boxer awarded the Padma Vibhushan.",
+  "question_hi": "किस भारतीय महिला खिलाड़ी ने मुक्केबाज़ी में कई पदक जीते और पद्म विभूषण प्राप्त किया?",
+  "options_hi": [
+   "लवलीना बोरगोहैन",
+   "निखत ज़रीन",
+   "मैरी कॉम",
+   "सरिता देवी"
+  ],
+  "solution_hi": "हल: मैरी कॉम कई पदक जीतने वाली भारतीय मुक्केबाज़ हैं जिन्हें पद्म विभूषण मिला।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant CS/IT Paper-I, 3 Nov 2026 Shift 2 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/in-a-school-50-students-are-surveyed-30-like-mat--6b0005ae72b2961c2387f338",
+  "subject": "Reasoning",
+  "topic": "Venn diagram",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "In a school, 50 students are surveyed. 30 like Math, 25 like Science, 20 like English. 10 like both Math and Science, 8 like both Math and English, 6 like both Science and English. 4 like all three. How many students like both Science and English but not Math?",
+  "options": [
+   "2",
+   "4",
+   "6",
+   "8"
+  ],
+  "answer": 0,
+  "solution": "Science and English but not Math = 6 − 4 = 2.",
+  "question_hi": "एक विद्यालय में 50 छात्रों का सर्वेक्षण किया गया। 30 को गणित, 25 को विज्ञान, 20 को अंग्रेज़ी पसंद है। 10 को गणित और विज्ञान दोनों, 8 को गणित और अंग्रेज़ी दोनों, 6 को विज्ञान और अंग्रेज़ी दोनों पसंद हैं। 4 को तीनों पसंद हैं। कितने छात्रों को विज्ञान और अंग्रेज़ी दोनों पसंद हैं पर गणित नहीं?",
+  "options_hi": [
+   "2",
+   "4",
+   "6",
+   "8"
+  ],
+  "solution_hi": "हल: विज्ञान और अंग्रेज़ी पर गणित नहीं = 6 − 4 = 2।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant E&T Paper-I, 2 Nov 2026 Shift 1 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/what-was-the-target-growth-rate-set-for-indias-fi--6b0005dbdb258d4c616908be",
+  "subject": "General Awareness",
+  "topic": "Five-Year Plans",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What was the target growth rate set for India's First Five-Year Plan (1951–56)?",
+  "options": [
+   "2.1%",
+   "3.6%",
+   "4.5%",
+   "5.0%"
+  ],
+  "answer": 0,
+  "solution": "The First Five-Year Plan targeted 2.1% annual GDP growth.",
+  "question_hi": "भारत की पहली पंचवर्षीय योजना (1951–56) के लिए निर्धारित लक्ष्य वृद्धि दर क्या थी?",
+  "options_hi": [
+   "2.1%",
+   "3.6%",
+   "4.5%",
+   "5.0%"
+  ],
+  "solution_hi": "हल: पहली पंचवर्षीय योजना का लक्ष्य 2.1% वार्षिक GDP वृद्धि था।"
+ },
+ {
+  "exam": "SSC-SCIENTIFIC-ASSISTANT",
+  "year": 2026,
+  "source": "SSC Scientific Assistant Physics Paper-I, 4 Nov 2026 Shift 2 (Testbook PYQ page, key independently verified) https://testbook.com/question-answer/at-a-given-state-fracpartial-upartial-v--6b000625923c437659469d2f",
+  "subject": "Physics",
+  "topic": "Thermodynamics",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "At a given state, (∂U/∂V)T = 2.0×10⁵ J m⁻³, P = 1.0×10⁵ Pa, and T = 300 K. Using the relation (∂U/∂V)T = T(∂P/∂T)V − P, calculate (∂P/∂T)V. (U is internal energy, P is pressure, T is temperature and V is volume).",
+  "options": [
+   "3.33 × 10² Pa K⁻¹",
+   "6.67 × 10² Pa K⁻¹",
+   "1.00 × 10³ Pa K⁻¹",
+   "2.00 × 10³ Pa K⁻¹"
+  ],
+  "answer": 2,
+  "solution": "(∂P/∂T)V=[(∂U/∂V)T+P]/T=(2.0×10⁵+1.0×10⁵)/300=1.00×10³ Pa K⁻¹.",
+  "question_hi": "एक दी गई अवस्था में (∂U/∂V)T = 2.0×10⁵ J m⁻³, P = 1.0×10⁵ Pa और T = 300 K है। संबंध (∂U/∂V)T = T(∂P/∂T)V − P का उपयोग करके (∂P/∂T)V ज्ञात कीजिए। (U आंतरिक ऊर्जा, P दाब, T तापमान और V आयतन है)।",
+  "options_hi": [
+   "3.33 × 10² Pa K⁻¹",
+   "6.67 × 10² Pa K⁻¹",
+   "1.00 × 10³ Pa K⁻¹",
+   "2.00 × 10³ Pa K⁻¹"
+  ],
+  "solution_hi": "हल: (∂P/∂T)V=[(∂U/∂V)T+P]/T=(2.0×10⁵+1.0×10⁵)/300=1.00×10³ Pa K⁻¹।"
+ }
+]
