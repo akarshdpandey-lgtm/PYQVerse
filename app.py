@@ -1666,6 +1666,7 @@ def init_db():
                            (name, code))
             db.commit()
             db.close()
+            _invalidate_catalogue_cache()
             return
     except (OSError, ValueError, KeyError, TypeError):
         pass
@@ -1778,6 +1779,7 @@ def init_db():
         db.execute("UPDATE exams SET name=? WHERE code=?", (name, code))
     db.commit()
     db.close()
+    _invalidate_catalogue_cache()
 
 
 # --------------------------------------------------------------------------
@@ -3095,36 +3097,67 @@ def me():
 # --------------------------------------------------------------------------
 # API: catalogue (guest-readable)
 # --------------------------------------------------------------------------
-@app.get("/api/exams")
-def exams():
-    db = get_db()
+# Catalogue payload cache: counts only change when seeding tops up, so a
+# short TTL avoids re-running aggregates on every hit (Render 512MB).
+_CATALOGUE_CACHE = {"at": 0.0, "payload": None}
+_CATALOGUE_LOCK = threading.Lock()
+_CATALOGUE_TTL = 600
+
+
+def _invalidate_catalogue_cache():
+    with _CATALOGUE_LOCK:
+        _CATALOGUE_CACHE["at"] = 0.0
+        _CATALOGUE_CACHE["payload"] = None
+
+
+def _catalogue_payload(db):
+    """Exam->subject->topic counts in 3 aggregate queries total.
+    The old N+1 version ran a COUNT per topic/subject (thousands of
+    queries over a 287k bank) and OOM-killed the worker."""
+    exam_rows = sorted(db.execute(
+        "SELECT id, code, name FROM exams").fetchall(),
+        key=lambda e: exam_sort_key(e["code"]))
+    subj_rows = db.execute(
+        """SELECT s.id, s.exam_id, s.name, COUNT(q.id) AS n
+           FROM subjects s LEFT JOIN questions q ON q.subject_id = s.id
+           GROUP BY s.id, s.exam_id, s.name ORDER BY s.name""").fetchall()
+    topic_rows = db.execute(
+        """SELECT t.id, t.subject_id, t.name, COUNT(q.id) AS n
+           FROM topics t JOIN questions q ON q.topic_id = t.id
+           GROUP BY t.id, t.subject_id, t.name ORDER BY t.name""").fetchall()
+    topics_by_subject = {}
+    for t in topic_rows:
+        topics_by_subject.setdefault(t["subject_id"], []).append(
+            {"id": t["id"], "name": t["name"], "questions": t["n"]})
+    subjects_by_exam = {}
+    for subj in subj_rows:
+        subjects_by_exam.setdefault(subj["exam_id"], []).append(
+            {"id": subj["id"], "name": subj["name"], "questions": subj["n"],
+             "topics": topics_by_subject.get(subj["id"], [])})
     out = []
-    exam_rows = sorted(db.execute("SELECT * FROM exams").fetchall(),
-                       key=lambda e: exam_sort_key(e["code"]))
     for exam in exam_rows:
-        subjects = []
-        for subj in db.execute(
-                "SELECT * FROM subjects WHERE exam_id=? ORDER BY name", (exam["id"],)):
-            topics = []
-            for topic in db.execute(
-                    "SELECT * FROM topics WHERE subject_id=? ORDER BY name", (subj["id"],)):
-                n = db.execute(
-                    "SELECT COUNT(*) FROM questions WHERE topic_id=?", (topic["id"],)
-                ).fetchone()[0]
-                if n:
-                    topics.append({"id": topic["id"], "name": topic["name"],
-                                   "questions": n})
-            n = db.execute(
-                "SELECT COUNT(*) FROM questions WHERE subject_id=?", (subj["id"],)
-            ).fetchone()[0]
-            subjects.append({"id": subj["id"], "name": subj["name"],
-                             "questions": n, "topics": topics})
-        total = sum(s["questions"] for s in subjects)
+        subjects = subjects_by_exam.get(exam["id"], [])
+        total = sum(s_["questions"] for s_ in subjects)
         out.append({"id": exam["id"], "code": exam["code"], "name": exam["name"],
                     "category": exam_category(exam["code"]),
                     "questions": total, "available": total > 0,
                     "coming_soon": total == 0, "subjects": subjects})
-    return jsonify({"exams": out, "categories": categories_payload(db)})
+    return {"exams": out, "categories": categories_payload(db)}
+
+
+@app.get("/api/exams")
+def exams():
+    now = time.time()
+    with _CATALOGUE_LOCK:
+        cached = _CATALOGUE_CACHE["payload"]
+        fresh = cached is not None and now - _CATALOGUE_CACHE["at"] < _CATALOGUE_TTL
+    if fresh:
+        return jsonify(cached)
+    payload = _catalogue_payload(get_db())
+    with _CATALOGUE_LOCK:
+        _CATALOGUE_CACHE["at"] = now
+        _CATALOGUE_CACHE["payload"] = payload
+    return jsonify(payload)
 
 
 @app.get("/api/overview")
@@ -3152,20 +3185,20 @@ def overview():
     types = {r["type"]: r["n"] for r in db.execute(
         "SELECT type, COUNT(*) AS n FROM questions GROUP BY type")}
     exams = []
-    exam_rows = sorted(db.execute("SELECT * FROM exams").fetchall(),
-                       key=lambda e: exam_sort_key(e["code"]))
+    exam_rows = sorted(db.execute(
+        """SELECT e.id, e.code, e.name,
+                  (SELECT COUNT(*) FROM questions q WHERE q.exam_id = e.id) AS n,
+                  (SELECT COUNT(*) FROM subjects s WHERE s.exam_id = e.id) AS subjects,
+                  (SELECT COUNT(*) FROM topics t JOIN subjects s2
+                     ON s2.id = t.subject_id WHERE s2.exam_id = e.id) AS topics
+           FROM exams e""").fetchall(),
+        key=lambda e: exam_sort_key(e["code"]))
     for exam in exam_rows:
-        n = db.execute("SELECT COUNT(*) FROM questions WHERE exam_id=?",
-                       (exam["id"],)).fetchone()[0]
-        subjects = db.execute(
-            "SELECT COUNT(*) FROM subjects WHERE exam_id=?", (exam["id"],)).fetchone()[0]
-        topics = db.execute(
-            """SELECT COUNT(*) FROM topics t JOIN subjects s ON s.id = t.subject_id
-               WHERE s.exam_id=?""", (exam["id"],)).fetchone()[0]
+        n = exam["n"]
         exams.append({"id": exam["id"], "code": exam["code"], "name": exam["name"],
                       "category": exam_category(exam["code"]),
                       "questions": n, "available": n > 0, "coming_soon": n == 0,
-                      "subjects": subjects, "topics": topics})
+                      "subjects": exam["subjects"], "topics": exam["topics"]})
     # One real, medium, solution-backed MCQ as the landing "try a question" demo.
     demo_row = db.execute(
         QUESTION_SELECT + """ WHERE q.type='MCQ' AND q.difficulty=2
@@ -5161,14 +5194,16 @@ def admin_updates_delete(uid):
 @app.get("/api/chapters")
 def chapters():
     """Exam -> subject -> chapter tree with real counts and (when logged in)
-    per-chapter attempted/correct progress."""
+    per-chapter attempted/correct progress. Aggregate queries only -
+    the old per-subject loop OOM'd on the 287k bank."""
     db = get_db()
     user = current_user()
     exam_id = request.args.get("exam_id")
-    exams = sorted(db.execute("SELECT * FROM exams").fetchall(),
-                   key=lambda e: exam_sort_key(e["code"]))
+    exam_rows = sorted(db.execute(
+        "SELECT id, code, name FROM exams").fetchall(),
+        key=lambda e: exam_sort_key(e["code"]))
     if exam_id:
-        exams = [e for e in exams if str(e["id"]) == str(exam_id)]
+        exam_rows = [e for e in exam_rows if str(e["id"]) == str(exam_id)]
     progress = {}
     if user:
         for r in db.execute(
@@ -5177,32 +5212,36 @@ def chapters():
                    FROM attempts a JOIN questions q ON q.id = a.question_id
                    WHERE a.user_id=? GROUP BY q.topic_id""", (user["id"],)):
             progress[r["tid"]] = (r["attempted"], r["correct"])
+    subj_rows = db.execute(
+        "SELECT id, exam_id, name FROM subjects ORDER BY name").fetchall()
+    topic_rows = db.execute(
+        """SELECT t.id, t.subject_id, t.name, COUNT(q.id) AS n,
+                  SUM(CASE WHEN q.difficulty=1 THEN 1 ELSE 0 END) AS easy,
+                  SUM(CASE WHEN q.difficulty=3 THEN 1 ELSE 0 END) AS hard
+           FROM topics t LEFT JOIN questions q ON q.topic_id = t.id
+           GROUP BY t.id, t.subject_id, t.name ORDER BY t.name""").fetchall()
+    chapters_by_subject = {}
+    for topic in topic_rows:
+        attempted, correct = progress.get(topic["id"], (0, 0))
+        chapters_by_subject.setdefault(topic["subject_id"], []).append({
+            "id": topic["id"], "name": topic["name"],
+            "questions": topic["n"], "easy": topic["easy"] or 0,
+            "hard": topic["hard"] or 0,
+            "attempted": attempted, "correct": correct,
+            "progress": round(100.0 * attempted / topic["n"], 1)
+            if topic["n"] else 0,
+        })
+    subjects_by_exam = {}
+    for subj in subj_rows:
+        chapters_ = chapters_by_subject.get(subj["id"], [])
+        subjects_by_exam.setdefault(subj["exam_id"], []).append(
+            {"id": subj["id"], "name": subj["name"],
+             "questions": sum(c["questions"] for c in chapters_),
+             "chapters": chapters_})
     out = []
-    for exam in exams:
-        subjects = []
-        for subj in db.execute(
-                "SELECT * FROM subjects WHERE exam_id=? ORDER BY name", (exam["id"],)):
-            chapters_ = []
-            for topic in db.execute(
-                    """SELECT t.id, t.name, COUNT(q.id) AS n,
-                              SUM(CASE WHEN q.difficulty=1 THEN 1 ELSE 0 END) AS easy,
-                              SUM(CASE WHEN q.difficulty=3 THEN 1 ELSE 0 END) AS hard
-                       FROM topics t LEFT JOIN questions q ON q.topic_id = t.id
-                       WHERE t.subject_id=? GROUP BY t.id, t.name ORDER BY t.name""",
-                    (subj["id"],)):
-                attempted, correct = progress.get(topic["id"], (0, 0))
-                chapters_.append({
-                    "id": topic["id"], "name": topic["name"],
-                    "questions": topic["n"], "easy": topic["easy"] or 0,
-                    "hard": topic["hard"] or 0,
-                    "attempted": attempted, "correct": correct,
-                    "progress": round(100.0 * attempted / topic["n"], 1)
-                    if topic["n"] else 0,
-                })
-            subjects.append({"id": subj["id"], "name": subj["name"],
-                             "questions": sum(c["questions"] for c in chapters_),
-                             "chapters": chapters_})
-        total = sum(s["questions"] for s in subjects)
+    for exam in exam_rows:
+        subjects = subjects_by_exam.get(exam["id"], [])
+        total = sum(s_["questions"] for s_ in subjects)
         out.append({"id": exam["id"], "code": exam["code"], "name": exam["name"],
                     "category": exam_category(exam["code"]),
                     "questions": total, "available": total > 0,
@@ -5279,25 +5318,33 @@ def _challenge_ids(db, user):
     if exam_id and not db.execute(
             "SELECT id FROM exams WHERE id=?", (exam_id,)).fetchone():
         exam_id = None
-    sql = "SELECT id, difficulty FROM questions"
-    params = ()
-    if exam_id:
-        sql += " WHERE exam_id=?"
-        params = (exam_id,)
-    pool = db.execute(sql, params).fetchall()
+    # Sample in SQL: loading every id+difficulty (287k rows) OOM'd.
     rng = random.Random(f"pyqverse-{user['id']}-{today}")
-    by_diff = {1: [], 2: [], 3: []}
-    for r in pool:
-        by_diff[r["difficulty"]].append(r["id"])
     picked = []
     for diff, want in ((1, 3), (2, 4), (3, 3)):
-        ids = by_diff[diff][:]
-        rng.shuffle(ids)
-        picked.extend(ids[:want])
+        sql = "SELECT id FROM questions WHERE difficulty=?"
+        params = [diff]
+        if exam_id:
+            sql += " AND exam_id=?"
+            params.append(exam_id)
+        sql += " ORDER BY RANDOM() LIMIT ?"
+        params.append(want)
+        picked.extend(r["id"] for r in db.execute(sql, params))
     if len(picked) < 10:
-        rest = [r["id"] for r in pool if r["id"] not in picked]
-        rng.shuffle(rest)
-        picked.extend(rest[:10 - len(picked)])
+        sql = "SELECT id FROM questions"
+        params = []
+        clauses = []
+        if exam_id:
+            clauses.append("exam_id=?")
+            params.append(exam_id)
+        if picked:
+            clauses.append("id NOT IN (%s)" % ",".join("?" * len(picked)))
+            params.extend(picked)
+        if clauses:
+            sql += " WHERE " + " AND ".join(clauses)
+        sql += " ORDER BY RANDOM() LIMIT ?"
+        params.append(10 - len(picked))
+        picked.extend(r["id"] for r in db.execute(sql, params))
     rng.shuffle(picked)
     db.execute(
         "INSERT OR IGNORE INTO daily_challenges(user_id, date, question_ids) VALUES (?, ?, ?)",
