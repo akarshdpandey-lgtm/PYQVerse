@@ -1206,8 +1206,17 @@ class Cursor:
     def fetchall(self):
         return [self._wrap(r) for r in self._cur.fetchall()]
 
+    def fetchmany(self, n=2000):
+        return [self._wrap(r) for r in self._cur.fetchmany(n)]
+
     def __iter__(self):
-        return iter(self.fetchall())
+        # Stream in batches: fetchall() on the questions table (250k+
+        # rows) blew Render's 512MB and OOM-restarted the instance.
+        while True:
+            rows = self.fetchmany()
+            if not rows:
+                return
+            yield from rows
 
 
 def _translate_pg(sql):
@@ -1618,17 +1627,27 @@ def init_db():
     # Pre-existing rows (production had ~14k): remember them so the same
     # streaming pass can backfill Hindi/subject/topic/metadata into them
     # without a second full-bank scan.
+    # Memory: holding every row (250k+, with Hindi text) in a dict OOM'd
+    # Render's 512MB on restart. Backfill dict only for a small legacy
+    # bank; a large bank just needs the existing-key set.
+    total_rows = db.execute("SELECT COUNT(*) AS n FROM questions") \
+        .fetchone()["n"]
     old = {}
-    for r in db.execute(
-            "SELECT q.id AS id, e.code AS code, q.text AS text, "
-            "q.text_hi AS text_hi, s.name AS subject_name, "
-            "t.name AS topic_name, q.chapter AS chapter, "
-            "q.session AS session, q.shift AS shift, q.paper AS paper "
-            "FROM questions q JOIN exams e ON e.id = q.exam_id "
-            "JOIN subjects s ON s.id = q.subject_id "
-            "JOIN topics t ON t.id = q.topic_id"):
-        old[_seed_key(r["code"], r["text"])] = dict(r)
-    existing = set(old)
+    if total_rows < 50000:
+        for r in db.execute(
+                "SELECT q.id AS id, e.code AS code, q.text AS text, "
+                "q.text_hi AS text_hi, s.name AS subject_name, "
+                "t.name AS topic_name, q.chapter AS chapter, "
+                "q.session AS session, q.shift AS shift, q.paper AS paper "
+                "FROM questions q JOIN exams e ON e.id = q.exam_id "
+                "JOIN subjects s ON s.id = q.subject_id "
+                "JOIN topics t ON t.id = q.topic_id"):
+            old[_seed_key(r["code"], r["text"])] = dict(r)
+        existing = set(old)
+    else:
+        existing = {_seed_key(r["code"], r["text"]) for r in db.execute(
+            "SELECT e.code AS code, q.text AS text FROM questions q "
+            "JOIN exams e ON e.id = q.exam_id")}
     # Fast path: a manifest written at deploy time records the bank's
     # unique-question total and every part file's size. If the DB already
     # holds that many questions and no part file changed, skip streaming
@@ -1640,7 +1659,7 @@ def init_db():
         files_ok = all(
             os.path.getsize(os.path.join(SEED_PARTS_DIR, n)) == s
             for n, s in manifest["files"].items())
-        if files_ok and len(old) >= manifest["unique_total"]:
+        if files_ok and total_rows >= manifest["unique_total"]:
             sync_seed_updates(db)
             for code, name in EXAM_NAMES.items():
                 db.execute("UPDATE exams SET name=? WHERE code=?",
