@@ -1,0 +1,808 @@
+[
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Electrical Engineering",
+  "topic": "Signals and Systems",
+  "question": "The unit step sequence u[n] and impulse sequence δ[n] are related as",
+  "options": [
+   "u[n] = Σ (p=0 to n) δ[p−1]",
+   "u[n] = Σ (p=0 to −n) δ[p]",
+   "u[n] = Σ (p=0 to +∞) δ[p]",
+   "u[n] = Σ (p=−∞ to n) δ[p]"
+  ],
+  "answer": 3,
+  "solution": "u[n] is the running sum of impulses: u[n] = Σ_{p=−∞}^{n} δ[p].",
+  "difficulty": 2,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering (Prelims) Exam 2014, Paper-II Second Shift, Electrical Engineering, Q1, Provisional Model Answer Key embedded in mirror, independently verified https://blogmedia.testbook.com/blog/wp-content/uploads/2022/04/mppsc-ae-paper-ii-electrical-engineering-2014-shift-2-c9a3ac68.pdf",
+  "question_hi": "इकाई चरण अनुक्रम u[n] और आवेग अनुक्रम δ[n] का संबंध है",
+  "options_hi": [
+   "u[n] = Σ (p=0 to n) δ[p−1]",
+   "u[n] = Σ (p=0 to −n) δ[p]",
+   "u[n] = Σ (p=0 to +∞) δ[p]",
+   "u[n] = Σ (p=−∞ to n) δ[p]"
+  ],
+  "solution_hi": "हल: u[n] आवेगों का संचयी योग है: u[n] = Σ_{p=−∞}^{n} δ[p]।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Electrical Engineering",
+  "topic": "Signals and Systems",
+  "question": "If f(t) is a function, then the Laplace transform of df(t)/dt will be",
+  "options": [
+   "F(s)",
+   "sF(s) − f(0)",
+   "s²F(s)",
+   "s³F(s) − f(0)"
+  ],
+  "answer": 1,
+  "solution": "Differentiation property: L{f′(t)} = sF(s) − f(0).",
+  "difficulty": 1,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering (Prelims) Exam 2014, Paper-II Second Shift, Electrical Engineering, Q3, Provisional Model Answer Key embedded in mirror, independently verified https://blogmedia.testbook.com/blog/wp-content/uploads/2022/04/mppsc-ae-paper-ii-electrical-engineering-2014-shift-2-c9a3ac68.pdf",
+  "question_hi": "यदि f(t) एक फलन है, तो df(t)/dt का लाप्लास रूपांतरण होगा",
+  "options_hi": [
+   "F(s)",
+   "sF(s) − f(0)",
+   "s²F(s)",
+   "s³F(s) − f(0)"
+  ],
+  "solution_hi": "हल: अवकलन गुण से L{f′(t)} = sF(s) − f(0) होता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Electrical Engineering",
+  "topic": "Signals and Systems",
+  "question": "The autocorrelation function of a real signal x(t), denoted by Rx(τ), satisfies the following condition",
+  "options": [
+   "Rx(τ) = Rx(−τ)",
+   "Rx(0) < Rx(−τ)",
+   "Rx(τ) > Rx(−τ)",
+   "Rx(τ) = 1"
+  ],
+  "answer": 0,
+  "solution": "Autocorrelation of a real signal is an even function of τ.",
+  "difficulty": 1,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering (Prelims) Exam 2014, Paper-II Second Shift, Electrical Engineering, Q4, Provisional Model Answer Key embedded in mirror, independently verified https://blogmedia.testbook.com/blog/wp-content/uploads/2022/04/mppsc-ae-paper-ii-electrical-engineering-2014-shift-2-c9a3ac68.pdf",
+  "question_hi": "वास्तविक संकेत x(t) का स्वसहसंबंध फलन Rx(τ) निम्नलिखित शर्त पूरी करता है",
+  "options_hi": [
+   "Rx(τ) = Rx(−τ)",
+   "Rx(0) < Rx(−τ)",
+   "Rx(τ) > Rx(−τ)",
+   "Rx(τ) = 1"
+  ],
+  "solution_hi": "हल: वास्तविक संकेत का स्वसहसंबंध τ का सम फलन होता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Electrical Engineering",
+  "topic": "Signals and Systems",
+  "question": "The discrete-time system denoted by y[n] = x[n³] is",
+  "options": [
+   "Linear, time-varying and causal system",
+   "Nonlinear, time-varying and causal system",
+   "Linear, time-invariant and non-causal system",
+   "Linear, time-variant and non-causal system"
+  ],
+  "answer": 3,
+  "solution": "The mapping is linear, depends on n (time-variant), and for n > 1 uses future input (non-causal).",
+  "difficulty": 2,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering (Prelims) Exam 2014, Paper-II Second Shift, Electrical Engineering, Q5, Provisional Model Answer Key embedded in mirror, independently verified https://blogmedia.testbook.com/blog/wp-content/uploads/2022/04/mppsc-ae-paper-ii-electrical-engineering-2014-shift-2-c9a3ac68.pdf",
+  "question_hi": "विविक्त-काल तंत्र y[n] = x[n³] है",
+  "options_hi": [
+   "रैखिक, काल-परिवर्ती और कारणिक तंत्र",
+   "अरैखिक, काल-परिवर्ती और कारणिक तंत्र",
+   "रैखिक, काल-अपरिवर्ती और अकारणिक तंत्र",
+   "रैखिक, काल-परिवर्ती और अकारणिक तंत्र"
+  ],
+  "solution_hi": "हल: तंत्र रैखिक और काल-परिवर्ती है तथा n > 1 पर भविष्य का निवेश लेता है, अतः अकारणिक है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Electrical Engineering",
+  "topic": "Analog Electronics",
+  "question": "If the voltage gain |Vo/Vi| of an amplifier is 1/√2, its value in dB is",
+  "options": [
+   "+10 dB",
+   "−6.93 dB",
+   "−3 dB",
+   "+3 dB"
+  ],
+  "answer": 2,
+  "solution": "20 log10(1/√2) = −3.01 dB ≈ −3 dB.",
+  "difficulty": 1,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering (Prelims) Exam 2014, Paper-II Second Shift, Electrical Engineering, Q6, Provisional Model Answer Key embedded in mirror, independently verified https://blogmedia.testbook.com/blog/wp-content/uploads/2022/04/mppsc-ae-paper-ii-electrical-engineering-2014-shift-2-c9a3ac68.pdf",
+  "question_hi": "यदि प्रवर्धक का वोल्टेज लब्धि |Vo/Vi| = 1/√2 है, तो dB में मान है",
+  "options_hi": [
+   "+10 dB",
+   "−6.93 dB",
+   "−3 dB",
+   "+3 dB"
+  ],
+  "solution_hi": "हल: 20 log10(1/√2) ≈ −3 dB होता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Electrical Engineering",
+  "topic": "Signals and Systems",
+  "question": "The power of a sinusoid signal x(t) = (A/2)cos(ωt) is given by",
+  "options": [
+   "A²/4",
+   "A²/2",
+   "A²",
+   "A²/8"
+  ],
+  "answer": 3,
+  "solution": "Power = (amplitude)²/2 = (A/2)²/2 = A²/8.",
+  "difficulty": 1,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering (Prelims) Exam 2014, Paper-II Second Shift, Electrical Engineering, Q10, Provisional Model Answer Key embedded in mirror, independently verified https://blogmedia.testbook.com/blog/wp-content/uploads/2022/04/mppsc-ae-paper-ii-electrical-engineering-2014-shift-2-c9a3ac68.pdf",
+  "question_hi": "ज्यावक्रीय संकेत x(t) = (A/2)cos(ωt) की शक्ति है",
+  "options_hi": [
+   "A²/4",
+   "A²/2",
+   "A²",
+   "A²/8"
+  ],
+  "solution_hi": "हल: शक्ति = (आयाम)²/2 = (A/2)²/2 = A²/8 होती है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Electrical Engineering",
+  "topic": "Network Theory",
+  "question": "F1 and F2 denote the lower and upper half-power frequencies of a series RLC circuit respectively and F0 denotes the resonance frequency. The selectivity of this RLC circuit is given by",
+  "options": [
+   "(F2−F0)/(F0−F1)",
+   "F0/(F2−F1)",
+   "(F1−F2)/(2F0)",
+   "(F2−F0)/(F1−F0)"
+  ],
+  "answer": 1,
+  "solution": "Selectivity (Q) = resonant frequency / bandwidth = F0/(F2−F1).",
+  "difficulty": 2,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering (Prelims) Exam 2014, Paper-II Second Shift, Electrical Engineering, Q11, Provisional Model Answer Key embedded in mirror, independently verified https://blogmedia.testbook.com/blog/wp-content/uploads/2022/04/mppsc-ae-paper-ii-electrical-engineering-2014-shift-2-c9a3ac68.pdf",
+  "question_hi": "श्रेणी RLC परिपथ की निम्न व उच्च अर्ध-शक्ति आवृत्तियाँ F1 व F2 और अनुनाद आवृत्ति F0 है। चयनात्मकता है",
+  "options_hi": [
+   "(F2−F0)/(F0−F1)",
+   "F0/(F2−F1)",
+   "(F1−F2)/(2F0)",
+   "(F2−F0)/(F1−F0)"
+  ],
+  "solution_hi": "हल: चयनात्मकता = F0/(F2−F1) होती है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Electrical Engineering",
+  "topic": "Network Theory",
+  "question": "A 100 V DC source is connected in series with a 20 Ω resistor and a 50 H inductor (initially relaxed). The current i(0+) and di/dt at 0+ are given by",
+  "options": [
+   "0, 0",
+   "0, 2",
+   "5, 0",
+   "0, 5"
+  ],
+  "answer": 1,
+  "solution": "Inductor current cannot change instantaneously, i(0+) = 0; di/dt = V/L = 100/50 = 2 A/s.",
+  "difficulty": 2,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering (Prelims) Exam 2014, Paper-II Second Shift, Electrical Engineering, Q13, Provisional Model Answer Key embedded in mirror, independently verified https://blogmedia.testbook.com/blog/wp-content/uploads/2022/04/mppsc-ae-paper-ii-electrical-engineering-2014-shift-2-c9a3ac68.pdf",
+  "question_hi": "100 V DC स्रोत 20 Ω प्रतिरोधक और 50 H प्रेरक (प्रारंभ में शिथिल) के श्रेणी में जुड़ा है। i(0+) और 0+ पर di/dt हैं",
+  "options_hi": [
+   "0, 0",
+   "0, 2",
+   "5, 0",
+   "0, 5"
+  ],
+  "solution_hi": "हल: i(0+) = 0 और di/dt = V/L = 100/50 = 2 A/s है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Electrical Engineering",
+  "topic": "Signals and Systems",
+  "question": "The plot of a signal x(t) is a straight-line ramp rising from the origin for t ≥ 0. It represents",
+  "options": [
+   "Energy signal",
+   "Power signal",
+   "Energy signal and power signal",
+   "None of these is correct"
+  ],
+  "answer": 3,
+  "solution": "A ramp has infinite energy and infinite average power, so it is neither an energy nor a power signal.",
+  "difficulty": 2,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering (Prelims) Exam 2014, Paper-II Second Shift, Electrical Engineering, Q14, Provisional Model Answer Key embedded in mirror, independently verified https://blogmedia.testbook.com/blog/wp-content/uploads/2022/04/mppsc-ae-paper-ii-electrical-engineering-2014-shift-2-c9a3ac68.pdf",
+  "question_hi": "संकेत x(t) का आलेख t ≥ 0 के लिए मूलबिंदु से उठती सीधी रैंप रेखा है। यह दर्शाता है",
+  "options_hi": [
+   "ऊर्जा संकेत",
+   "शक्ति संकेत",
+   "ऊर्जा संकेत और शक्ति संकेत",
+   "इनमें से कोई सही नहीं है"
+  ],
+  "solution_hi": "हल: रैंप की ऊर्जा और औसत शक्ति दोनों अनंत हैं, अतः यह न ऊर्जा न शक्ति संकेत है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Electrical Engineering",
+  "topic": "Network Theory",
+  "question": "The magnitude of the impedance of a series RLC circuit running at angular frequency ω is",
+  "options": [
+   "[R² + ω²L² + 1/(ω²C²)]^(1/2)",
+   "[R² + ω²L² − 1/(ω²C²)]^(1/2)",
+   "[R² + (ωL + 1/(ωC))²]^(1/2)",
+   "[R² + (ωL − 1/(ωC))²]^(1/2)"
+  ],
+  "answer": 3,
+  "solution": "|Z| = √[R² + (ωL − 1/(ωC))²] for series RLC.",
+  "difficulty": 1,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering (Prelims) Exam 2014, Paper-II Second Shift, Electrical Engineering, Q15, Provisional Model Answer Key embedded in mirror, independently verified https://blogmedia.testbook.com/blog/wp-content/uploads/2022/04/mppsc-ae-paper-ii-electrical-engineering-2014-shift-2-c9a3ac68.pdf",
+  "question_hi": "कोणीय आवृत्ति ω पर श्रेणी RLC परिपथ की प्रतिबाधा का परिमाण है",
+  "options_hi": [
+   "[R² + ω²L² + 1/(ω²C²)]^(1/2)",
+   "[R² + ω²L² − 1/(ω²C²)]^(1/2)",
+   "[R² + (ωL + 1/(ωC))²]^(1/2)",
+   "[R² + (ωL − 1/(ωC))²]^(1/2)"
+  ],
+  "solution_hi": "हल: श्रेणी RLC के लिए |Z| = √[R² + (ωL − 1/(ωC))²] होता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Electrical Engineering",
+  "topic": "Network Theory",
+  "question": "A 20 V source in series with a 10 Ω resistor feeds a parallel combination of a 20 Ω resistor (voltage V across it) and a 10 A upward current source. The value of V is",
+  "options": [
+   "80 V",
+   "70 V",
+   "20 V",
+   "10 V"
+  ],
+  "answer": 0,
+  "solution": "KCL at the top node: (V−20)/10 + V/20 = 10, giving V = 80 V.",
+  "difficulty": 2,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering (Prelims) Exam 2014, Paper-II Second Shift, Electrical Engineering, Q16, Provisional Model Answer Key embedded in mirror, independently verified https://blogmedia.testbook.com/blog/wp-content/uploads/2022/04/mppsc-ae-paper-ii-electrical-engineering-2014-shift-2-c9a3ac68.pdf",
+  "question_hi": "20 V स्रोत 10 Ω प्रतिरोधक के श्रेणी में 20 Ω प्रतिरोधक (जिस पर वोल्टेज V है) और 10 A ऊपर की ओर धारा स्रोत के समांतर संयोजन को देता है। V का मान है",
+  "options_hi": [
+   "80 V",
+   "70 V",
+   "20 V",
+   "10 V"
+  ],
+  "solution_hi": "हल: शीर्ष नोड पर KCL: (V−20)/10 + V/20 = 10, अतः V = 80 V।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Electrical Engineering",
+  "topic": "Electromagnetic Fields",
+  "question": "The mathematical expression for the velocity of a travelling electromagnetic wave in free space can be given as",
+  "options": [
+   "(μ0ε0)^(1/2)",
+   "(μ0ε0)^(−1)",
+   "μ0ε0",
+   "(μ0ε0)^(−1/2)"
+  ],
+  "answer": 3,
+  "solution": "c = 1/√(μ0ε0) = (μ0ε0)^(−1/2).",
+  "difficulty": 1,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering (Prelims) Exam 2014, Paper-II Second Shift, Electrical Engineering, Q19, Provisional Model Answer Key embedded in mirror, independently verified https://blogmedia.testbook.com/blog/wp-content/uploads/2022/04/mppsc-ae-paper-ii-electrical-engineering-2014-shift-2-c9a3ac68.pdf",
+  "question_hi": "मुक्त आकाश में गतिमान विद्युतचुंबकीय तरंग के वेग का गणितीय व्यंजक है",
+  "options_hi": [
+   "(μ0ε0)^(1/2)",
+   "(μ0ε0)^(−1)",
+   "μ0ε0",
+   "(μ0ε0)^(−1/2)"
+  ],
+  "solution_hi": "हल: c = 1/√(μ0ε0) = (μ0ε0)^(−1/2) होता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Electrical Engineering",
+  "topic": "Electromagnetic Fields",
+  "question": "The energy density corresponding to a static magnetic field is",
+  "options": [
+   "μH²",
+   "(1/2)μH²",
+   "(1/2)H²",
+   "(1/(2μ))H²"
+  ],
+  "answer": 1,
+  "solution": "Magnetic energy density = (1/2)μH².",
+  "difficulty": 1,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering (Prelims) Exam 2014, Paper-II Second Shift, Electrical Engineering, Q20, Provisional Model Answer Key embedded in mirror, independently verified https://blogmedia.testbook.com/blog/wp-content/uploads/2022/04/mppsc-ae-paper-ii-electrical-engineering-2014-shift-2-c9a3ac68.pdf",
+  "question_hi": "स्थैतिक चुंबकीय क्षेत्र के संगत ऊर्जा घनत्व है",
+  "options_hi": [
+   "μH²",
+   "(1/2)μH²",
+   "(1/2)H²",
+   "(1/(2μ))H²"
+  ],
+  "solution_hi": "हल: चुंबकीय ऊर्जा घनत्व = (1/2)μH² होता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Electrical Engineering",
+  "topic": "Electromagnetic Fields",
+  "question": "The equation ∇²V = −ρ/ε is",
+  "options": [
+   "Maxwell’s equation",
+   "Laplace’s equation",
+   "Fourier equation",
+   "Poisson’s equation"
+  ],
+  "answer": 3,
+  "solution": "∇²V = −ρ/ε is Poisson’s equation; Laplace’s equation has zero right-hand side.",
+  "difficulty": 1,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering (Prelims) Exam 2014, Paper-II Second Shift, Electrical Engineering, Q22, Provisional Model Answer Key embedded in mirror, independently verified https://blogmedia.testbook.com/blog/wp-content/uploads/2022/04/mppsc-ae-paper-ii-electrical-engineering-2014-shift-2-c9a3ac68.pdf",
+  "question_hi": "समीकरण ∇²V = −ρ/ε है",
+  "options_hi": [
+   "मैक्सवेल समीकरण",
+   "लाप्लास समीकरण",
+   "फूरियर समीकरण",
+   "प्वासों समीकरण"
+  ],
+  "solution_hi": "हल: ∇²V = −ρ/ε प्वासों समीकरण है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Electrical Engineering",
+  "topic": "Electromagnetic Fields",
+  "question": "The divergence of electric flux density D = e^(−x) sin y î − e^(−x) cos y ĵ + 2z k̂ at the origin is",
+  "options": [
+   "2",
+   "4",
+   "−2",
+   "0"
+  ],
+  "answer": 0,
+  "solution": "∇·D = −e^(−x)sin y + e^(−x)sin y + 2 = 2 everywhere, including the origin.",
+  "difficulty": 2,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering (Prelims) Exam 2014, Paper-II Second Shift, Electrical Engineering, Q26, Provisional Model Answer Key embedded in mirror, independently verified https://blogmedia.testbook.com/blog/wp-content/uploads/2022/04/mppsc-ae-paper-ii-electrical-engineering-2014-shift-2-c9a3ac68.pdf",
+  "question_hi": "मूलबिंदु पर विद्युत अभिवाह घनत्व D = e^(−x) sin y î − e^(−x) cos y ĵ + 2z k̂ का अपसरण है",
+  "options_hi": [
+   "2",
+   "4",
+   "−2",
+   "0"
+  ],
+  "solution_hi": "हल: ∇·D = −e^(−x)sin y + e^(−x)sin y + 2 = 2 होता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Electrical Engineering",
+  "topic": "Control Systems",
+  "question": "The transfer function of an LTI system with zero initial conditions described by d³y/dt³ + 6d²y/dt² + 11dy/dt + 6y(t) = x(t) is",
+  "options": [
+   "1/[(s+1)(s+2)(s+3)]",
+   "1/[(s+1)(s+2)(s+2)]",
+   "1/[(s+1)(s+2)(s+4)]",
+   "1/[(s+3)(s−1)(s−2)]"
+  ],
+  "answer": 0,
+  "solution": "Y(s)/X(s) = 1/(s³+6s²+11s+6) = 1/[(s+1)(s+2)(s+3)].",
+  "difficulty": 2,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering (Prelims) Exam 2014, Paper-II Second Shift, Electrical Engineering, Q37, Provisional Model Answer Key embedded in mirror, independently verified https://blogmedia.testbook.com/blog/wp-content/uploads/2022/04/mppsc-ae-paper-ii-electrical-engineering-2014-shift-2-c9a3ac68.pdf",
+  "question_hi": "शून्य प्रारंभिक दशाओं वाले LTI तंत्र d³y/dt³ + 6d²y/dt² + 11dy/dt + 6y(t) = x(t) का स्थानांतरण फलन है",
+  "options_hi": [
+   "1/[(s+1)(s+2)(s+3)]",
+   "1/[(s+1)(s+2)(s+2)]",
+   "1/[(s+1)(s+2)(s+4)]",
+   "1/[(s+3)(s−1)(s−2)]"
+  ],
+  "solution_hi": "हल: Y(s)/X(s) = 1/(s³+6s²+11s+6) = 1/[(s+1)(s+2)(s+3)] है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Electrical Engineering",
+  "topic": "Signals and Systems",
+  "question": "The power spectral density of stationary noise whose autocorrelation is R(τ) = e^(−3|τ|) will be",
+  "options": [
+   "3/(ω²+3)",
+   "3/(3−ω²)",
+   "6/(9−ω²)",
+   "6/(ω²+9)"
+  ],
+  "answer": 3,
+  "solution": "Fourier transform of e^(−a|τ|) is 2a/(ω²+a²); with a = 3 this is 6/(ω²+9).",
+  "difficulty": 2,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering (Prelims) Exam 2014, Paper-II Second Shift, Electrical Engineering, Q45, Provisional Model Answer Key embedded in mirror, independently verified https://blogmedia.testbook.com/blog/wp-content/uploads/2022/04/mppsc-ae-paper-ii-electrical-engineering-2014-shift-2-c9a3ac68.pdf",
+  "question_hi": "स्थिर रव, जिसका स्वसहसंबंध R(τ) = e^(−3|τ|) है, का शक्ति वर्णक्रमीय घनत्व होगा",
+  "options_hi": [
+   "3/(ω²+3)",
+   "3/(3−ω²)",
+   "6/(9−ω²)",
+   "6/(ω²+9)"
+  ],
+  "solution_hi": "हल: e^(−a|τ|) का फूरियर रूपांतरण 2a/(ω²+a²) है; a = 3 पर 6/(ω²+9) मिलता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Electrical Engineering",
+  "topic": "Digital Electronics",
+  "question": "The expression T = XȲZ + XȲZ̄ + XYZ can be simplified as",
+  "options": [
+   "T = XZ + XȲ",
+   "T = X̄Z + XY",
+   "T = XZ̄ + XY",
+   "T = XZ̄ + XȲ"
+  ],
+  "answer": 0,
+  "solution": "T = XȲ(Z+Z̄) + XYZ = XȲ + XYZ = X(Ȳ+Z) = XȲ + XZ.",
+  "difficulty": 2,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering (Prelims) Exam 2014, Paper-II Second Shift, Electrical Engineering, Q88, Provisional Model Answer Key embedded in mirror, independently verified https://blogmedia.testbook.com/blog/wp-content/uploads/2022/04/mppsc-ae-paper-ii-electrical-engineering-2014-shift-2-c9a3ac68.pdf",
+  "question_hi": "व्यंजक T = XȲZ + XȲZ̄ + XYZ को सरल किया जा सकता है",
+  "options_hi": [
+   "T = XZ + XȲ",
+   "T = X̄Z + XY",
+   "T = XZ̄ + XY",
+   "T = XZ̄ + XȲ"
+  ],
+  "solution_hi": "हल: T = XȲ + XYZ = X(Ȳ+Z) = XȲ + XZ होता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Electrical Engineering",
+  "topic": "Electronic Devices",
+  "question": "The value of β = Ic/Ib of a BJT is",
+  "options": [
+   "> 1",
+   "About 0.1",
+   "About 10⁻³",
+   "About 10⁻⁵"
+  ],
+  "answer": 0,
+  "solution": "Current gain β = Ic/Ib is much greater than unity, typically 50–300.",
+  "difficulty": 1,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering (Prelims) Exam 2014, Paper-II Second Shift, Electrical Engineering, Q92, Provisional Model Answer Key embedded in mirror, independently verified https://blogmedia.testbook.com/blog/wp-content/uploads/2022/04/mppsc-ae-paper-ii-electrical-engineering-2014-shift-2-c9a3ac68.pdf",
+  "question_hi": "BJT के β = Ic/Ib का मान है",
+  "options_hi": [
+   "> 1",
+   "लगभग 0.1",
+   "लगभग 10⁻³",
+   "लगभग 10⁻⁵"
+  ],
+  "solution_hi": "हल: धारा लब्धि β = Ic/Ib एक से बहुत अधिक, सामान्यतः 50–300, होती है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Electrical Engineering",
+  "topic": "Electronic Devices",
+  "question": "BJT is considered better than MOSFET when",
+  "options": [
+   "There is a requirement of low cost",
+   "There is a requirement of low power dissipation",
+   "There is a requirement of high noise margin",
+   "None of these is correct"
+  ],
+  "answer": 0,
+  "solution": "As per the provisional model answer key, verified independently, BJT is preferred where low cost is required.",
+  "difficulty": 1,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering (Prelims) Exam 2014, Paper-II Second Shift, Electrical Engineering, Q100, Provisional Model Answer Key embedded in mirror, independently verified https://blogmedia.testbook.com/blog/wp-content/uploads/2022/04/mppsc-ae-paper-ii-electrical-engineering-2014-shift-2-c9a3ac68.pdf",
+  "question_hi": "BJT को MOSFET से बेहतर माना जाता है जब",
+  "options_hi": [
+   "कम लागत की आवश्यकता हो",
+   "कम शक्ति क्षय की आवश्यकता हो",
+   "उच्च रव मार्जिन की आवश्यकता हो",
+   "इनमें से कोई सही नहीं है"
+  ],
+  "solution_hi": "हल: कम लागत की आवश्यकता में BJT को प्राथमिकता दी जाती है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Mechanical Engineering",
+  "topic": "Thermodynamics",
+  "question": "Availability of a system at any given state is",
+  "options": [
+   "A property of the system",
+   "The maximum work obtained as the system goes to dead state",
+   "The total energy of the system",
+   "The maximum useful work obtainable as the system goes to dead state"
+  ],
+  "answer": 3,
+  "solution": "Availability is the maximum useful work obtainable as the system comes to the dead state.",
+  "difficulty": 2,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering Service Prelims Exam 2014, Mechanical Engineering, Q57, mirror answer key, independently verified, official key not retrieved https://iasexamportal.com/mppsc/state-engineering-service-pre-exam-paper-2014-mechanical-engineering",
+  "question_hi": "किसी दी गई अवस्था में निकाय की उपलब्धता है",
+  "options_hi": [
+   "निकाय का एक गुण",
+   "निकाय के मृत अवस्था तक जाने पर प्राप्त अधिकतम कार्य",
+   "निकाय की कुल ऊर्जा",
+   "निकाय के मृत अवस्था तक जाने पर प्राप्त अधिकतम उपयोगी कार्य"
+  ],
+  "solution_hi": "हल: उपलब्धता मृत अवस्था तक आने पर प्राप्त अधिकतम उपयोगी कार्य है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Mechanical Engineering",
+  "topic": "Industrial Engineering",
+  "question": "Control charts for variables are examples of",
+  "options": [
+   "P, np, C, u charts",
+   "X̄, R, σ charts",
+   "A, B, C charts",
+   "None of these is correct"
+  ],
+  "answer": 1,
+  "solution": "Variables control charts are X̄, R and σ charts; P, np, C, u are attributes charts.",
+  "difficulty": 1,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering Service Prelims Exam 2014, Mechanical Engineering, Q69, mirror answer key, independently verified, official key not retrieved https://iasexamportal.com/mppsc/state-engineering-service-pre-exam-paper-2014-mechanical-engineering",
+  "question_hi": "चरों के लिए नियंत्रण चार्ट उदाहरण हैं",
+  "options_hi": [
+   "P, np, C, u चार्ट",
+   "X̄, R, σ चार्ट",
+   "A, B, C चार्ट",
+   "इनमें से कोई सही नहीं है"
+  ],
+  "solution_hi": "हल: चरों के नियंत्रण चार्ट X̄, R और σ चार्ट होते हैं।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Mechanical Engineering",
+  "topic": "Thermodynamics",
+  "question": "A perfect gas flows through a nozzle where it expands in a reversible adiabatic manner. The inlet conditions are 22 bar, 500°C, 38 m/s. At exit the pressure is 2 bar. Given R = 190 J/kg·K and γ = 1.35, the exit velocity will be",
+  "options": [
+   "700 m/s",
+   "726 m/s",
+   "801 m/s",
+   "701 m/s"
+  ],
+  "answer": 1,
+  "solution": "cp = γR/(γ−1) ≈ 733 J/kg·K; T2 = 773(2/22)^(0.35/1.35) ≈ 415 K; v2 = √(38² + 2cp(773−415)) ≈ 726 m/s.",
+  "difficulty": 3,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering Service Prelims Exam 2014, Mechanical Engineering, Q72, mirror answer key, independently verified, official key not retrieved https://iasexamportal.com/mppsc/state-engineering-service-pre-exam-paper-2014-mechanical-engineering",
+  "question_hi": "पूर्ण गैस नॉज़ल में उत्क्रमणीय रुद्धोष्म प्रसार करती है। प्रवेश दशाएँ 22 bar, 500°C, 38 m/s हैं और निकास दाब 2 bar है। R = 190 J/kg·K, γ = 1.35 हो, तो निकास वेग होगा",
+  "options_hi": [
+   "700 m/s",
+   "726 m/s",
+   "801 m/s",
+   "701 m/s"
+  ],
+  "solution_hi": "हल: cp ≈ 733 J/kg·K, T2 ≈ 415 K, अतः v2 ≈ 726 m/s है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Mechanical Engineering",
+  "topic": "Manufacturing",
+  "question": "In economics of machining, which one of the following costs remains constant?",
+  "options": [
+   "Machining cost per piece",
+   "Tool changing cost per piece",
+   "Tool handling cost per piece",
+   "Tool cost per piece"
+  ],
+  "answer": 2,
+  "solution": "Tool handling (loading/unloading) cost per piece is independent of cutting speed and remains constant.",
+  "difficulty": 2,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering Service Prelims Exam 2014, Mechanical Engineering, Q81, mirror answer key, independently verified, official key not retrieved https://iasexamportal.com/mppsc/state-engineering-service-pre-exam-paper-2014-mechanical-engineering",
+  "question_hi": "मशीनन के अर्थशास्त्र में निम्नलिखित में से कौन-सी लागत स्थिर रहती है?",
+  "options_hi": [
+   "प्रति नग मशीनन लागत",
+   "प्रति नग औज़ार बदलने की लागत",
+   "प्रति नग औज़ार संभालने की लागत",
+   "प्रति नग औज़ार लागत"
+  ],
+  "solution_hi": "हल: औज़ार संभालने की लागत प्रति नग कर्तन चाल से स्वतंत्र और स्थिर रहती है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Mechanical Engineering",
+  "topic": "Heat Transfer",
+  "question": "The heat production from a normal healthy man when asleep is about",
+  "options": [
+   "20 Watts",
+   "40 Watts",
+   "60 Watts",
+   "80 Watts"
+  ],
+  "answer": 2,
+  "solution": "Metabolic heat production during sleep is about 60 W.",
+  "difficulty": 1,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering Service Prelims Exam 2014, Mechanical Engineering, Q82, mirror answer key, independently verified, official key not retrieved https://iasexamportal.com/mppsc/state-engineering-service-pre-exam-paper-2014-mechanical-engineering",
+  "question_hi": "सोते समय सामान्य स्वस्थ मनुष्य से ऊष्मा उत्पादन लगभग है",
+  "options_hi": [
+   "20 Watts",
+   "40 Watts",
+   "60 Watts",
+   "80 Watts"
+  ],
+  "solution_hi": "हल: नींद में चयापचय ऊष्मा उत्पादन लगभग 60 W होता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Mechanical Engineering",
+  "topic": "Manufacturing",
+  "question": "Deep hole drilling of small diameter (say 200 µm) is done with EDM by selecting the tool material as",
+  "options": [
+   "Copper wire",
+   "Tungsten wire",
+   "Brass wire",
+   "Tungsten carbide wire"
+  ],
+  "answer": 2,
+  "solution": "Brass wire is used as the EDM tool electrode for small-diameter deep hole drilling.",
+  "difficulty": 2,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering Service Prelims Exam 2014, Mechanical Engineering, Q83, mirror answer key, independently verified, official key not retrieved https://iasexamportal.com/mppsc/state-engineering-service-pre-exam-paper-2014-mechanical-engineering",
+  "question_hi": "छोटे व्यास (लगभग 200 µm) के गहरे छिद्र का EDM द्वारा वेधन किस औज़ार पदार्थ से किया जाता है",
+  "options_hi": [
+   "ताँबे का तार",
+   "टंगस्टन तार",
+   "पीतल का तार",
+   "टंगस्टन कार्बाइड तार"
+  ],
+  "solution_hi": "हल: छोटे व्यास के गहरे छिद्र के EDM वेधन में पीतल का तार उपयोग होता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Mechanical Engineering",
+  "topic": "Machine Design",
+  "question": "For a band brake, the width of the band for a drum diameter greater than 1 m should not exceed",
+  "options": [
+   "150 mm",
+   "200 mm",
+   "250 mm",
+   "300 mm"
+  ],
+  "answer": 0,
+  "solution": "Standard design practice limits band width to 150 mm for drum diameter above 1 m.",
+  "difficulty": 2,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering Service Prelims Exam 2014, Mechanical Engineering, Q93, mirror answer key, independently verified, official key not retrieved https://iasexamportal.com/mppsc/state-engineering-service-pre-exam-paper-2014-mechanical-engineering",
+  "question_hi": "बैंड ब्रेक में 1 m से अधिक ड्रम व्यास के लिए बैंड की चौड़ाई इससे अधिक नहीं होनी चाहिए",
+  "options_hi": [
+   "150 mm",
+   "200 mm",
+   "250 mm",
+   "300 mm"
+  ],
+  "solution_hi": "हल: मानक डिज़ाइन अभ्यास में बैंड चौड़ाई 150 mm तक सीमित रखी जाती है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Civil Engineering",
+  "topic": "Strength of Materials",
+  "question": "If all the dimensions of a prismatic bar are increased in the proportion n:1, the proportion with which the maximum stress produced in the bar by its own weight will change is",
+  "options": [
+   "1:n²",
+   "1:n",
+   "√n:1",
+   "n:1"
+  ],
+  "answer": 3,
+  "solution": "Self-weight stress σ ∝ L (weight ∝ n³, area ∝ n²), so stress increases in proportion n:1.",
+  "difficulty": 2,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering Service Prelims Exam 2014, Civil Engineering, Q11, mirror answer key, independently verified, official key not retrieved https://iasexamportal.com/mppsc/state-engineering-service-pre-exam-paper-2014-civil-engineering",
+  "question_hi": "यदि प्रिज़्मीय छड़ के सभी आयाम n:1 अनुपात में बढ़ाए जाएँ, तो अपने भार से उत्पन्न अधिकतम प्रतिबल किस अनुपात में बदलेगा",
+  "options_hi": [
+   "1:n²",
+   "1:n",
+   "√n:1",
+   "n:1"
+  ],
+  "solution_hi": "हल: स्वभार प्रतिबल लंबाई के समानुपाती है, अतः अनुपात n:1 होगा।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Civil Engineering",
+  "topic": "Steel Structures",
+  "question": "For an I-beam the shape factor is 1.12 and the factor of safety in bending is 1.5. If the allowable stress is increased by 20% for wind and earthquake loads, then the load factor is",
+  "options": [
+   "1.10",
+   "1.25",
+   "1.35",
+   "1.40"
+  ],
+  "answer": 3,
+  "solution": "Load factor = shape factor × factor of safety / 1.20 = 1.12 × 1.5/1.2 = 1.40.",
+  "difficulty": 2,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering Service Prelims Exam 2014, Civil Engineering, Q27, mirror answer key, independently verified, official key not retrieved https://iasexamportal.com/mppsc/state-engineering-service-pre-exam-paper-2014-civil-engineering",
+  "question_hi": "I-बीम का आकार गुणांक 1.12 और बंकन में सुरक्षा गुणांक 1.5 है। पवन व भूकंप भार के लिए अनुमेय प्रतिबल 20% बढ़ाया जाए, तो भार गुणांक है",
+  "options_hi": [
+   "1.10",
+   "1.25",
+   "1.35",
+   "1.40"
+  ],
+  "solution_hi": "हल: भार गुणांक = 1.12 × 1.5/1.2 = 1.40 होता है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Civil Engineering",
+  "topic": "Steel Structures",
+  "question": "For a standard 45° fillet weld, the ratio of size of fillet to throat thickness is",
+  "options": [
+   "1:1",
+   "1:√2",
+   "√2:1",
+   "2:1"
+  ],
+  "answer": 2,
+  "solution": "Throat thickness = 0.7 × size, so size : throat = 1 : 0.7 ≈ √2 : 1.",
+  "difficulty": 1,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering Service Prelims Exam 2014, Civil Engineering, Q31, mirror answer key, independently verified, official key not retrieved https://iasexamportal.com/mppsc/state-engineering-service-pre-exam-paper-2014-civil-engineering",
+  "question_hi": "मानक 45° फिलेट वेल्ड के लिए फिलेट आकार और कंठ मोटाई का अनुपात है",
+  "options_hi": [
+   "1:1",
+   "1:√2",
+   "√2:1",
+   "2:1"
+  ],
+  "solution_hi": "हल: कंठ मोटाई = 0.7 × आकार, अतः अनुपात √2 : 1 है।"
+ },
+ {
+  "exam": "MPPSC-AE",
+  "year": 2014,
+  "subject": "Civil Engineering",
+  "topic": "Transportation Engineering",
+  "question": "Dowel bars in concrete pavement are placed",
+  "options": [
+   "Along 45° to direction of traffic",
+   "Perpendicular to direction of traffic",
+   "Along direction of traffic",
+   "Can be placed in any direction"
+  ],
+  "answer": 2,
+  "solution": "Dowel bars are placed along the direction of traffic across transverse joints.",
+  "difficulty": 1,
+  "type": "MCQ",
+  "source": "MPPSC State Engineering Service Prelims Exam 2014, Civil Engineering, Q45, mirror answer key, independently verified, official key not retrieved https://iasexamportal.com/mppsc/state-engineering-service-pre-exam-paper-2014-civil-engineering",
+  "question_hi": "कंक्रीट फुटपाथ में डॉवेल छड़ें रखी जाती हैं",
+  "options_hi": [
+   "यातायात दिशा से 45° पर",
+   "यातायात दिशा के लंबवत",
+   "यातायात दिशा के अनुदिश",
+   "किसी भी दिशा में"
+  ],
+  "solution_hi": "हल: डॉवेल छड़ें अनुप्रस्थ जोड़ों पर यातायात दिशा के अनुदिश रखी जाती हैं।"
+ }
+]

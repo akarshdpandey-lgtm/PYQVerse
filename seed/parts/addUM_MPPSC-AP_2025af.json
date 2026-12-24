@@ -1,0 +1,1536 @@
+[
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "question": "The solution of differential equation x^2 d^2y/dx^2 - (x^2+2x) dy/dx + (x+2)y = 0 is",
+  "options": [
+   "y = c1 x + c2 e^x",
+   "y = c1 x^2 + c2 e^(-x)",
+   "y = c1 x + c2 x e^x",
+   "y = c1 x^2 + c2 x^2 e^x"
+  ],
+  "answer": 2,
+  "solution": "y=x and y=x e^x both satisfy the equation and are linearly independent, so y=c1 x + c2 x e^x.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q86, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "अवकल समीकरण x^2 d^2y/dx^2 - (x^2+2x) dy/dx + (x+2)y = 0 का हल है",
+  "options_hi": [
+   "y = c1 x + c2 e^x",
+   "y = c1 x^2 + c2 e^(-x)",
+   "y = c1 x + c2 x e^x",
+   "y = c1 x^2 + c2 x^2 e^x"
+  ],
+  "solution_hi": "हल: y=x तथा y=x e^x दोनों समीकरण को संतुष्ट करते हैं और रैखिकतः स्वतंत्र हैं, अतः y=c1 x + c2 x e^x।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Laplace Transform",
+  "question": "L^(-1)[ 1/((p+3)(p-2)) ] = ?",
+  "options": [
+   "(1/5)e^(2t) - (1/5)e^(-3t)",
+   "(1/3)e^(3t) - (1/15)e^(2t)",
+   "(1/5)e^(-3t) - e^(2t)",
+   "(1/3)e^(-3t) - (1/5)e^(2t)"
+  ],
+  "answer": 0,
+  "solution": "Partial fractions: 1/((p+3)(p-2)) = (1/5)[1/(p-2) - 1/(p+3)], giving (e^(2t)-e^(-3t))/5.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q88, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "प्रश्न: L^(-1)[ 1/((p+3)(p-2)) ] = ?",
+  "options_hi": [
+   "(1/5)e^(2t) - (1/5)e^(-3t)",
+   "(1/3)e^(3t) - (1/15)e^(2t)",
+   "(1/5)e^(-3t) - e^(2t)",
+   "(1/3)e^(-3t) - (1/5)e^(2t)"
+  ],
+  "solution_hi": "हल: आंशिक भिन्नों से 1/((p+3)(p-2)) = (1/5)[1/(p-2) - 1/(p+3)], अतः व्युत्क्रम रूपांतरण (e^(2t)-e^(-3t))/5 है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Laplace Transform",
+  "question": "Find the Laplace transformation of cos(√t)/√t.",
+  "options": [
+   "√(π/2) e^(1/(4p))",
+   "√(π/p) e^(-1/(4p))",
+   "(π/p) e^(p/4)",
+   "(π/2) e^(-1/(4p))"
+  ],
+  "answer": 1,
+  "solution": "The standard transform L{cos(√t)/√t} = √(π/p) e^(-1/(4p)).",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q89, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "cos(√t)/√t का लाप्लास रूपांतरण ज्ञात कीजिए।",
+  "options_hi": [
+   "√(π/2) e^(1/(4p))",
+   "√(π/p) e^(-1/(4p))",
+   "(π/p) e^(p/4)",
+   "(π/2) e^(-1/(4p))"
+  ],
+  "solution_hi": "हल: मानक रूपांतरण L{cos(√t)/√t} = √(π/p) e^(-1/(4p)) है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Partial Differential Equations",
+  "question": "The complete solution of x^2(y-z)p + y^2(z-x)q = z^2(x-y) is",
+  "options": [
+   "xy = f(x+y+z)",
+   "xyz = f(x+y+z)",
+   "xyz = f(1/x + 1/y + 1/z)",
+   "xy = f(1/x + 1/y + 1/z)"
+  ],
+  "answer": 2,
+  "solution": "Lagrange's auxiliary equations give the first integrals xyz = constant type relation with 1/x+1/y+1/z, so xyz = f(1/x+1/y+1/z).",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q90, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "x^2(y-z)p + y^2(z-x)q = z^2(x-y) का पूर्ण हल है",
+  "options_hi": [
+   "xy = f(x+y+z)",
+   "xyz = f(x+y+z)",
+   "xyz = f(1/x + 1/y + 1/z)",
+   "xy = f(1/x + 1/y + 1/z)"
+  ],
+  "solution_hi": "हल: लैग्रेंज के सहायक समीकरणों से प्रथम समाकल xyz तथा 1/x+1/y+1/z के रूप में मिलते हैं, अतः xyz = f(1/x+1/y+1/z)।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Ring Theory",
+  "question": "Let R be an Euclidean domain such that R is not a field. Then, the polynomial ring R[x] is always",
+  "options": [
+   "an Euclidean domain",
+   "a principal ideal domain, but not a Euclidean domain",
+   "a unique factorization domain, but not a principal ideal domain",
+   "not a unique factorization domain"
+  ],
+  "answer": 2,
+  "solution": "An Euclidean domain is a UFD, and R[x] over a UFD is a UFD; R[x] is a PID only when R is a field.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q91, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "मान लीजिए R एक यूक्लिडीय डोमेन है जो क्षेत्र नहीं है। तब बहुपद वलय R[x] सदैव है",
+  "options_hi": [
+   "एक यूक्लिडीय डोमेन",
+   "एक मुख्य आदर्श डोमेन, परंतु यूक्लिडीय डोमेन नहीं",
+   "एक अद्वितीय गुणनखंडन डोमेन, परंतु मुख्य आदर्श डोमेन नहीं",
+   "अद्वितीय गुणनखंडन डोमेन नहीं"
+  ],
+  "solution_hi": "हल: यूक्लिडीय डोमेन UFD होता है और UFD पर R[x] भी UFD होता है; R[x] PID तभी होता है जब R क्षेत्र हो।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Field Theory",
+  "question": "The degree of the extension of Q(√2 + ∛2) over the field Q(√2) is",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "6"
+  ],
+  "answer": 2,
+  "solution": "∛2 satisfies x^3-2=0, irreducible over Q(√2), so the degree is 3.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q92, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "क्षेत्र Q(√2) पर Q(√2 + ∛2) के विस्तार की घात है",
+  "options_hi": [
+   "1",
+   "2",
+   "3",
+   "6"
+  ],
+  "solution_hi": "हल: ∛2 समीकरण x^3-2=0 को संतुष्ट करता है, जो Q(√2) पर अखंडनीय है, अतः घात 3 है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Field Theory",
+  "question": "The number of subfields of a field of cardinality 2^500 is",
+  "options": [
+   "9",
+   "12",
+   "81",
+   "64"
+  ],
+  "answer": 1,
+  "solution": "Subfields of GF(2^500) correspond to divisors of 500, of which there are 12.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q93, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "2^500 संख्या वाले क्षेत्र के उपक्षेत्रों की संख्या है",
+  "options_hi": [
+   "9",
+   "12",
+   "81",
+   "64"
+  ],
+  "solution_hi": "हल: GF(2^500) के उपक्षेत्र 500 के भाजकों के संगत होते हैं, जिनकी संख्या 12 है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Group Theory",
+  "question": "How many normal subgroups does a non-Abelian group G of order 21 have other than the identity subgroup {e} and G?",
+  "options": [
+   "0",
+   "3",
+   "1",
+   "7"
+  ],
+  "answer": 2,
+  "solution": "The Sylow 7-subgroup is unique (n7 divides 3 and is 1 mod 7), hence normal; it is the only proper nontrivial normal subgroup.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q94, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "क्रम 21 के गैर-आबेली समूह G के, तत्समक उपसमूह {e} और G के अतिरिक्त, कितने प्रसामान्य उपसमूह हैं?",
+  "options_hi": [
+   "0",
+   "3",
+   "1",
+   "7"
+  ],
+  "solution_hi": "हल: साइलो 7-उपसमूह अद्वितीय है (n7, 3 का भाजक और 1 mod 7 है), अतः प्रसामान्य है; यही एकमात्र उचित अतुच्छ प्रसामान्य उपसमूह है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Group Theory",
+  "question": "If N(a) be the normalizer of an element 'a' in the finite group G and the sum runs over one element 'a' in each conjugate class, the class equation of group G is",
+  "options": [
+   "O(G) = Σ O(G)/O(N(a))",
+   "O(G) = Σ O(N(a))",
+   "O(G) = Σ O(N(a))/O(G)",
+   "O(G) = O(N(a))"
+  ],
+  "answer": 0,
+  "solution": "Each conjugacy class has O(G)/O(N(a)) elements; summing over classes gives the class equation.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q95, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "यदि N(a) परिमित समूह G के अवयव 'a' का प्रसामान्यकारक हो और योग प्रत्येक संयुग्मी वर्ग के एक अवयव 'a' पर लिया जाए, तो G का वर्ग समीकरण है",
+  "options_hi": [
+   "O(G) = Σ O(G)/O(N(a))",
+   "O(G) = Σ O(N(a))",
+   "O(G) = Σ O(N(a))/O(G)",
+   "O(G) = O(N(a))"
+  ],
+  "solution_hi": "हल: प्रत्येक संयुग्मी वर्ग में O(G)/O(N(a)) अवयव होते हैं; वर्गों पर योग करने से वर्ग समीकरण मिलता है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Complex Numbers",
+  "question": "If z = (1-i)/(2-i), in which quadrant does z^2 lie?",
+  "options": [
+   "First",
+   "Second",
+   "Third",
+   "Fourth"
+  ],
+  "answer": 3,
+  "solution": "z=(3-i)/5, so z^2=(8-6i)/25, which lies in the fourth quadrant.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q96, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "यदि z = (1-i)/(2-i) हो, तो z^2 किस चतुर्थांश में है?",
+  "options_hi": [
+   "प्रथम",
+   "द्वितीय",
+   "तृतीय",
+   "चतुर्थ"
+  ],
+  "solution_hi": "हल: z=(3-i)/5, अतः z^2=(8-6i)/25, जो चतुर्थ चतुर्थांश में है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Complex Numbers",
+  "question": "If |z - 4/z| = 2, z = x + iy, then the maximum value of |z| is",
+  "options": [
+   "1-√3",
+   "1+√3",
+   "1-√5",
+   "1+√5"
+  ],
+  "answer": 3,
+  "solution": "For real positive z=r, r-4/r=2 gives r=1+√5, the largest possible modulus.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q97, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "यदि |z - 4/z| = 2, z = x + iy हो, तो |z| का अधिकतम मान है",
+  "options_hi": [
+   "1-√3",
+   "1+√3",
+   "1-√5",
+   "1+√5"
+  ],
+  "solution_hi": "हल: धनात्मक वास्तविक z=r के लिए r-4/r=2 से r=1+√5 मिलता है, जो अधिकतम संभव मापांक है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Complex Analysis",
+  "question": "Find the point where the function f(z) = |z|^2 + i z̄ is complex differentiable.",
+  "options": [
+   "z = i",
+   "z = -i",
+   "z = 0",
+   "Nowhere"
+  ],
+  "answer": 1,
+  "solution": "With u=x^2+y^2+y, v=x, Cauchy-Riemann equations give x=0 and y=-1, i.e. z=-i.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q98, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "वह बिंदु ज्ञात कीजिए जहाँ फलन f(z) = |z|^2 + i z̄ सम्मिश्र अवकलनीय है।",
+  "options_hi": [
+   "z = i",
+   "z = -i",
+   "z = 0",
+   "कहीं नहीं"
+  ],
+  "solution_hi": "हल: u=x^2+y^2+y, v=x लेने पर कॉशी-रीमान समीकरणों से x=0 और y=-1 मिलता है, अर्थात z=-i।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Complex Analysis",
+  "question": "Consider the statements: I. There exists no analytic function f(z) such that Re(f(z)) = y - 2x. II. The function φ(x,y) = y^2 + 2x does not satisfy the equation ∂^2φ/∂x^2 + ∂^2φ/∂y^2 = 0. Which of the above statements is/are true?",
+  "options": [
+   "Only I",
+   "Only II",
+   "I and II both",
+   "Neither I nor II"
+  ],
+  "answer": 1,
+  "solution": "y-2x is harmonic, so an analytic function with that real part exists (I false); for φ=y^2+2x, φxx+φyy=2≠0 (II true).",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q99, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "कथनों पर विचार कीजिए: I. ऐसा कोई विश्लेषिक फलन f(z) नहीं है कि Re(f(z)) = y - 2x हो। II. फलन φ(x,y) = y^2 + 2x समीकरण ∂^2φ/∂x^2 + ∂^2φ/∂y^2 = 0 को संतुष्ट नहीं करता। उपर्युक्त में से कौन-सा/से कथन सत्य है/हैं?",
+  "options_hi": [
+   "केवल I",
+   "केवल II",
+   "I और II दोनों",
+   "न I न II"
+  ],
+  "solution_hi": "हल: y-2x हार्मोनिक है, अतः उस वास्तविक भाग वाला विश्लेषिक फलन विद्यमान है (I असत्य); φ=y^2+2x के लिए φxx+φyy=2≠0 (II सत्य)।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Complex Analysis",
+  "question": "The property of analyticity of a function in Cauchy's Integral Theorem is a condition that is",
+  "options": [
+   "Necessary",
+   "Sufficient",
+   "Necessary and sufficient",
+   "Neither necessary nor sufficient"
+  ],
+  "answer": 1,
+  "solution": "Analyticity inside and on the contour is sufficient (not necessary) for the integral to vanish.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q100, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "कॉशी के समाकल प्रमेय में फलन की विश्लेषिकता का गुण ऐसी शर्त है जो है",
+  "options_hi": [
+   "आवश्यक",
+   "पर्याप्त",
+   "आवश्यक और पर्याप्त",
+   "न आवश्यक न पर्याप्त"
+  ],
+  "solution_hi": "हल: परिरेखा के अंदर और उस पर विश्लेषिकता समाकल के शून्य होने के लिए पर्याप्त है, आवश्यक नहीं।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Partial Differential Equations",
+  "question": "The complete solution of 2xz - px^2 - 2qxy + pq = 0 is",
+  "options": [
+   "z = ay + bx^2",
+   "z = ay + bx",
+   "z = ax + b(x^2-a)",
+   "z = ay + b(x^2-a)"
+  ],
+  "answer": 3,
+  "solution": "For z=ay+b(x^2-a), p=2bx and q=a; substitution makes the left side zero.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q102, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "2xz - px^2 - 2qxy + pq = 0 का पूर्ण हल है",
+  "options_hi": [
+   "z = ay + bx^2",
+   "z = ay + bx",
+   "z = ax + b(x^2-a)",
+   "z = ay + b(x^2-a)"
+  ],
+  "solution_hi": "हल: z=ay+b(x^2-a) के लिए p=2bx और q=a है; प्रतिस्थापन से बायाँ पक्ष शून्य हो जाता है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Partial Differential Equations",
+  "question": "The complete solution of 2∂^2z/∂x^2 + 5∂^2z/∂x∂y + 2∂^2z/∂y^2 = 0 is",
+  "options": [
+   "φ1(y+2x) + φ2(y - x/2)",
+   "φ1(y-2x) + φ2(y - x/2)",
+   "φ1(y-2x) + φ2(y + x/2)",
+   "φ1(y+2x) + φ2(y + x/2)"
+  ],
+  "answer": 1,
+  "solution": "Auxiliary equation 2m^2+5m+2=0 gives m=-2,-1/2, hence z=φ1(y-2x)+φ2(y-x/2).",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q103, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "2∂^2z/∂x^2 + 5∂^2z/∂x∂y + 2∂^2z/∂y^2 = 0 का पूर्ण हल है",
+  "options_hi": [
+   "φ1(y+2x) + φ2(y - x/2)",
+   "φ1(y-2x) + φ2(y - x/2)",
+   "φ1(y-2x) + φ2(y + x/2)",
+   "φ1(y+2x) + φ2(y + x/2)"
+  ],
+  "solution_hi": "हल: सहायक समीकरण 2m^2+5m+2=0 से m=-2,-1/2 मिलता है, अतः z=φ1(y-2x)+φ2(y-x/2)।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Partial Differential Equations",
+  "question": "The particular integral of (D^2 + 4DD' - 5D'^2)z = sin(2x+3y) is",
+  "options": [
+   "(1/15) sin 2x",
+   "(1/15) sin(2x+3y)",
+   "(1/17) sin(3x+2y)",
+   "(1/17) sin(2x+3y)"
+  ],
+  "answer": 3,
+  "solution": "Putting D^2=-4, DD'=-6, D'^2=-9 gives denominator -4-24+45=17, so the particular integral is sin(2x+3y)/17.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q104, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "(D^2 + 4DD' - 5D'^2)z = sin(2x+3y) का विशिष्ट समाकल है",
+  "options_hi": [
+   "(1/15) sin 2x",
+   "(1/15) sin(2x+3y)",
+   "(1/17) sin(3x+2y)",
+   "(1/17) sin(2x+3y)"
+  ],
+  "solution_hi": "हल: D^2=-4, DD'=-6, D'^2=-9 रखने पर हर -4-24+45=17 मिलता है, अतः विशिष्ट समाकल sin(2x+3y)/17 है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Partial Differential Equations",
+  "question": "Which one of the following is the Laplace's equation of three dimension?",
+  "options": [
+   "∂^2u/∂x^2 + ∂^2u/∂y^2 = 0",
+   "∂u/∂x = 4∂^2u/∂y^2",
+   "∂^2u/∂x^2 + ∂^2u/∂y^2 + ∂^2u/∂z^2 = 0",
+   "∂^2u/∂x^2 = c^2 ∂^2u/∂y^2"
+  ],
+  "answer": 2,
+  "solution": "The three-dimensional Laplace equation is uxx+uyy+uzz=0.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q105, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "निम्नलिखित में से कौन-सा त्रिविमीय लाप्लास समीकरण है?",
+  "options_hi": [
+   "∂^2u/∂x^2 + ∂^2u/∂y^2 = 0",
+   "∂u/∂x = 4∂^2u/∂y^2",
+   "∂^2u/∂x^2 + ∂^2u/∂y^2 + ∂^2u/∂z^2 = 0",
+   "∂^2u/∂x^2 = c^2 ∂^2u/∂y^2"
+  ],
+  "solution_hi": "हल: त्रिविमीय लाप्लास समीकरण uxx+uyy+uzz=0 है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Ring Theory",
+  "question": "Let p be a prime number, then how many distinct sub-rings (with unity) of cardinality p does the field F_(p^2) have?",
+  "options": [
+   "1",
+   "0",
+   "p",
+   "p^2"
+  ],
+  "answer": 0,
+  "solution": "The prime subfield of F_(p^2), isomorphic to F_p, is the unique subring with unity of cardinality p.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q107, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "मान लीजिए p एक अभाज्य संख्या है, तब क्षेत्र F_(p^2) के cardinality p वाले कितने भिन्न उप-वलय (इकाई सहित) हैं?",
+  "options_hi": [
+   "1",
+   "0",
+   "p",
+   "p^2"
+  ],
+  "solution_hi": "हल: F_(p^2) का अभाज्य उपक्षेत्र, जो F_p के समरूपी है, cardinality p वाला अद्वितीय इकाई-सहित उप-वलय है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Ring Theory",
+  "question": "If q ∈ Z is a prime such that q ≡ 3 mod 4, then the quotient ring Z[i]/(q) is",
+  "options": [
+   "An integral domain but not a field",
+   "A field with q elements",
+   "A field with q^2 elements",
+   "A field with q^3 elements"
+  ],
+  "answer": 2,
+  "solution": "A rational prime q≡3 (mod 4) remains prime in Z[i], so Z[i]/(q) is a field with q^2 elements.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q108, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "यदि q ∈ Z एक अभाज्य है कि q ≡ 3 mod 4, तो भागफल वलय Z[i]/(q) है",
+  "options_hi": [
+   "एक पूर्णांकीय डोमेन परंतु क्षेत्र नहीं",
+   "q अवयवों वाला क्षेत्र",
+   "q^2 अवयवों वाला क्षेत्र",
+   "q^3 अवयवों वाला क्षेत्र"
+  ],
+  "solution_hi": "हल: q≡3 (mod 4) वाला परिमेय अभाज्य Z[i] में अभाज्य रहता है, अतः Z[i]/(q) q^2 अवयवों वाला क्षेत्र है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Ring Theory",
+  "question": "Which of the following ideals of the ring Z[i] of Gaussian integers is not maximal?",
+  "options": [
+   "⟨1+i⟩",
+   "⟨2+i⟩",
+   "⟨1-i⟩",
+   "⟨3+i⟩"
+  ],
+  "answer": 3,
+  "solution": "Norms are 2,5,2,10 respectively; ⟨3+i⟩ has quotient of 10 elements, not a field, so it is not maximal.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q109, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "गाउसीय पूर्णांकों के वलय Z[i] के निम्नलिखित आदर्शों में से कौन-सा अधिकतम नहीं है?",
+  "options_hi": [
+   "⟨1+i⟩",
+   "⟨2+i⟩",
+   "⟨1-i⟩",
+   "⟨3+i⟩"
+  ],
+  "solution_hi": "हल: मानक क्रमशः 2,5,2,10 हैं; ⟨3+i⟩ का भागफल 10 अवयवों वाला है, क्षेत्र नहीं, अतः यह अधिकतम नहीं है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Group Theory",
+  "question": "Let G be a group satisfying the property that f: G → Z_221 is a homomorphism implies f(g) = 0 for all g ∈ G. Then, the possible group G is",
+  "options": [
+   "Z_51",
+   "Z_119",
+   "Z_91",
+   "Z_21"
+  ],
+  "answer": 3,
+  "solution": "221=13×17; only Z_21 has order coprime to 221, so every homomorphism to Z_221 is trivial.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q110, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "मान लीजिए G ऐसा समूह है कि f: G → Z_221 समाकारिता होने पर सभी g ∈ G के लिए f(g) = 0 हो। तब संभव समूह G है",
+  "options_hi": [
+   "Z_51",
+   "Z_119",
+   "Z_91",
+   "Z_21"
+  ],
+  "solution_hi": "हल: 221=13×17; केवल Z_21 का क्रम 221 से सह-अभाज्य है, अतः Z_221 में प्रत्येक समाकारिता तुच्छ है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "question": "An unbiased coin is tossed four times. What will be the probability of the event that number of heads exceeds number of tails?",
+  "options": [
+   "3/8",
+   "1/2",
+   "7/16",
+   "5/16"
+  ],
+  "answer": 3,
+  "solution": "Heads exceed tails for 3 or 4 heads: (C(4,3)+C(4,4))/16 = 5/16.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q111, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "एक निष्पक्ष सिक्का चार बार उछाला जाता है। चितों की संख्या पटों की संख्या से अधिक होने की प्रायिकता क्या होगी?",
+  "options_hi": [
+   "3/8",
+   "1/2",
+   "7/16",
+   "5/16"
+  ],
+  "solution_hi": "हल: चित पट से अधिक तब होते हैं जब 3 या 4 चित आएँ: (C(4,3)+C(4,4))/16 = 5/16।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "question": "A machine produces articles of which 20% are defective. In a random sample of 100 articles, 30 are found to be defective. Calculate the value of appropriate test statistic to test this hypothesis.",
+  "options": [
+   "2.00",
+   "2.25",
+   "2.50",
+   "2.75"
+  ],
+  "answer": 2,
+  "solution": "z = (0.30-0.20)/√(0.2×0.8/100) = 0.10/0.04 = 2.50.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q112, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "एक मशीन के उत्पादों में 20% दोषपूर्ण हैं। 100 उत्पादों के यादृच्छिक प्रतिदर्श में 30 दोषपूर्ण पाए गए। इस परिकल्पना के परीक्षण के लिए उपयुक्त परीक्षण सांख्यिकी का मान ज्ञात कीजिए।",
+  "options_hi": [
+   "2.00",
+   "2.25",
+   "2.50",
+   "2.75"
+  ],
+  "solution_hi": "हल: z = (0.30-0.20)/√(0.2×0.8/100) = 0.10/0.04 = 2.50।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "question": "A random sample of size 16 from a normal population showed sample mean = 41.5 and sum of squares of deviation from mean = 135. To test the hypothesis that mean of the normal population is 43.5, calculate the value of t-statistic.",
+  "options": [
+   "-2.51",
+   "-2.62",
+   "-2.67",
+   "-2.71"
+  ],
+  "answer": 2,
+  "solution": "s^2=135/15=9, s=3; t=(41.5-43.5)/(3/√16) = -2/0.75 = -2.67.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q113, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "प्रसामान्य समष्टि से आकार 16 के यादृच्छिक प्रतिदर्श का माध्य 41.5 और माध्य से विचलनों के वर्गों का योग 135 है। समष्टि माध्य 43.5 की परिकल्पना के परीक्षण हेतु t-सांख्यिकी का मान ज्ञात कीजिए।",
+  "options_hi": [
+   "-2.51",
+   "-2.62",
+   "-2.67",
+   "-2.71"
+  ],
+  "solution_hi": "हल: s^2=135/15=9, s=3; t=(41.5-43.5)/(3/√16) = -2/0.75 = -2.67।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Numerical Methods",
+  "question": "Using Simpson's one third rule what will be the value of definite integral ∫_1^5 x^2 dx taking h = 1?",
+  "options": [
+   "40.31",
+   "40.52",
+   "40.91",
+   "41.33"
+  ],
+  "answer": 3,
+  "solution": "Simpson: (1/3)[1+25+4(4+16)+2(9)] = 124/3 = 41.33.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q114, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "सिम्पसन के एक-तिहाई नियम से h = 1 लेते हुए निश्चित समाकल ∫_1^5 x^2 dx का मान क्या होगा?",
+  "options_hi": [
+   "40.31",
+   "40.52",
+   "40.91",
+   "41.33"
+  ],
+  "solution_hi": "हल: सिम्पसन नियम: (1/3)[1+25+4(4+16)+2(9)] = 124/3 = 41.33।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Numerical Methods",
+  "question": "What will be the value of ∫_0^1 x^3 dx considering five sub intervals by using Trapezoidal rule?",
+  "options": [
+   "0.26",
+   "0.29",
+   "0.32",
+   "0.34"
+  ],
+  "answer": 0,
+  "solution": "h=0.2; trapezoidal value = 0.1[0+1+2(0.008+0.064+0.216+0.512)] = 0.26.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q115, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "पाँच उप-अंतराल लेकर समलंब नियम से ∫_0^1 x^3 dx का मान क्या होगा?",
+  "options_hi": [
+   "0.26",
+   "0.29",
+   "0.32",
+   "0.34"
+  ],
+  "solution_hi": "हल: h=0.2; समलंब मान = 0.1[0+1+2(0.008+0.064+0.216+0.512)] = 0.26।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Functional Analysis",
+  "question": "It is true for the operators defined on Hilbert space H",
+  "options": [
+   "I + T is singular (where I is identity and T is a positive operator)",
+   "Identity operator I is positive operator",
+   "Zero operator is not a positive operator",
+   "I + SS* is singular (where S is an arbitrary operator on H and S* is adjoint operator of S and I is identity operator on H)"
+  ],
+  "answer": 1,
+  "solution": "⟨Ix,x⟩=‖x‖^2 ≥ 0, so I is positive; I+T and I+SS* are nonsingular and the zero operator is positive.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q116, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "हिल्बर्ट समष्टि H पर परिभाषित संकारकों के लिए सत्य है",
+  "options_hi": [
+   "I + T व्युत्क्रमणीय नहीं है (जहाँ I तत्समक और T धनात्मक संकारक है)",
+   "तत्समक संकारक I धनात्मक संकारक है",
+   "शून्य संकारक धनात्मक संकारक नहीं है",
+   "I + SS* व्युत्क्रमणीय नहीं है (जहाँ S, H पर स्वेच्छ संकारक, S* उसका संलग्न और I तत्समक संकारक है)"
+  ],
+  "solution_hi": "हल: ⟨Ix,x⟩=‖x‖^2 ≥ 0, अतः I धनात्मक है; I+T और I+SS* व्युत्क्रमणीय हैं और शून्य संकारक भी धनात्मक है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Functional Analysis",
+  "question": "Let X and Y are two normed spaces and S: X→Y, T: X→Y be two bounded linear operators, S* and T* are adjoint operators of S and T respectively. Then following is not true.",
+  "options": [
+   "(S+T)* = S* + T*",
+   "(T*)^(-1) = T*",
+   "(αT)* = αT* (where α is scalar)",
+   "If T^(-1) exists then (T*)^(-1) also exists"
+  ],
+  "answer": 1,
+  "solution": "In general (T*)^(-1) = (T^(-1))*, not T*; the other statements hold.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q117, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "मान लीजिए X और Y दो मानक समष्टियाँ हैं तथा S: X→Y, T: X→Y दो परिबद्ध रैखिक संकारक हैं, S* और T* क्रमशः S और T के संलग्न संकारक हैं। तब निम्नलिखित सत्य नहीं है।",
+  "options_hi": [
+   "(S+T)* = S* + T*",
+   "(T*)^(-1) = T*",
+   "(αT)* = αT* (जहाँ α अदिश है)",
+   "यदि T^(-1) विद्यमान है तो (T*)^(-1) भी विद्यमान है"
+  ],
+  "solution_hi": "हल: सामान्यतः (T*)^(-1) = (T^(-1))* होता है, T* नहीं; अन्य कथन सत्य हैं।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Functional Analysis",
+  "question": "Which one of the following statements is not true?",
+  "options": [
+   "If a normed space is reflexive it is complete",
+   "Every finite dimensional normed space is reflexive",
+   "Every Hilbert space is reflexive",
+   "A separable normed space X with a nonseparable dual space X' is reflexive"
+  ],
+  "answer": 3,
+  "solution": "If X is reflexive and separable then X' is separable; so a separable X with nonseparable dual cannot be reflexive.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q118, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "निम्नलिखित कथनों में से कौन-सा सत्य नहीं है?",
+  "options_hi": [
+   "यदि मानक समष्टि प्रतिवर्ती है तो वह पूर्ण है",
+   "प्रत्येक परिमित-विमीय मानक समष्टि प्रतिवर्ती है",
+   "प्रत्येक हिल्बर्ट समष्टि प्रतिवर्ती है",
+   "अवियोज्य द्वैत समष्टि X' वाली वियोज्य मानक समष्टि X प्रतिवर्ती है"
+  ],
+  "solution_hi": "हल: यदि X प्रतिवर्ती और वियोज्य है तो X' भी वियोज्य होता है; अतः अवियोज्य द्वैत वाली वियोज्य X प्रतिवर्ती नहीं हो सकती।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Functional Analysis",
+  "question": "\"If a metric space X≠φ is complete, it is nonmeager in itself.\" It is a statement of",
+  "options": [
+   "Open mapping theorem",
+   "Hahn-Banach theorem",
+   "Baire's category theorem",
+   "Uniform boundedness theorem"
+  ],
+  "answer": 2,
+  "solution": "This is Baire's category theorem for complete metric spaces.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q119, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "\"यदि दूरीक समष्टि X≠φ पूर्ण है, तो वह स्वयं में अमेय (nonmeager) है।\" यह कथन है",
+  "options_hi": [
+   "विवृत प्रतिचित्रण प्रमेय का",
+   "हान-बानाख प्रमेय का",
+   "बेयर श्रेणी प्रमेय का",
+   "एकसमान परिबद्धता प्रमेय का"
+  ],
+  "solution_hi": "हल: यह पूर्ण दूरीक समष्टियों के लिए बेयर श्रेणी प्रमेय है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Functional Analysis",
+  "question": "Let {x_n} be a weakly convergent sequence in a normed space X, say x_n → x weakly. Then",
+  "options": [
+   "The sequence (‖x_n‖) is bounded",
+   "The weak limit x of {x_n} is not unique",
+   "Every subsequence of {x_n} need not converges weakly to x",
+   "lim inf ‖x_n‖ or lim ‖x_n‖ < ‖x‖"
+  ],
+  "answer": 0,
+  "solution": "Weakly convergent sequences are norm-bounded by the uniform boundedness principle.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q120, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "मान लीजिए {x_n} मानक समष्टि X में दुर्बलतः अभिसारी अनुक्रम है, x_n → x दुर्बलतः। तब",
+  "options_hi": [
+   "अनुक्रम (‖x_n‖) परिबद्ध है",
+   "{x_n} की दुर्बल सीमा x अद्वितीय नहीं है",
+   "{x_n} का प्रत्येक उपानुक्रम x की ओर दुर्बलतः अभिसरित होना आवश्यक नहीं",
+   "lim inf ‖x_n‖ या lim ‖x_n‖ < ‖x‖"
+  ],
+  "solution_hi": "हल: एकसमान परिबद्धता सिद्धांत से दुर्बलतः अभिसारी अनुक्रम मानक-परिबद्ध होते हैं।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "History of Mathematics",
+  "question": "Which of the following part is not included in the book \"Siddhant-Siromani\" written by Bhaskaracharya?",
+  "options": [
+   "Algebra",
+   "Trigonometry",
+   "Goladhyaya",
+   "Grahaganita"
+  ],
+  "answer": 1,
+  "solution": "Siddhanta Shiromani comprises Lilavati, Bijaganita (algebra), Grahaganita and Goladhyaya; trigonometry is not a separate part.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q121, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "भास्कराचार्य द्वारा लिखित पुस्तक \"सिद्धांत-शिरोमणि\" में निम्नलिखित में से कौन-सा भाग सम्मिलित नहीं है?",
+  "options_hi": [
+   "बीजगणित",
+   "त्रिकोणमिति",
+   "गोलाध्याय",
+   "ग्रहगणित"
+  ],
+  "solution_hi": "हल: सिद्धांत शिरोमणि में लीलावती, बीजगणित, ग्रहगणित और गोलाध्याय हैं; त्रिकोणमिति अलग भाग नहीं है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "History of Mathematics",
+  "question": "Whose date of birth is celebrated as 'National Mathematics day' in India?",
+  "options": [
+   "D. R. Kaprekar",
+   "C. V. Raman",
+   "Shakuntala Devi",
+   "Srinivas Ramanujan"
+  ],
+  "answer": 3,
+  "solution": "National Mathematics Day (22 December) marks Srinivasa Ramanujan's birth anniversary.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q122, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "भारत में किसकी जन्मतिथि 'राष्ट्रीय गणित दिवस' के रूप में मनाई जाती है?",
+  "options_hi": [
+   "डी. आर. कापरेकर",
+   "सी. वी. रमन",
+   "शकुंतला देवी",
+   "श्रीनिवास रामानुजन"
+  ],
+  "solution_hi": "हल: राष्ट्रीय गणित दिवस (22 दिसंबर) श्रीनिवास रामानुजन की जयंती पर मनाया जाता है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "History of Mathematics",
+  "question": "Vedic Mathematics was presented in its modern form by",
+  "options": [
+   "Baudhayan",
+   "Shridharacharya",
+   "Shri Bharti Krishna Tirtha",
+   "Srinivas Ramanujan"
+  ],
+  "answer": 2,
+  "solution": "Swami Bharati Krishna Tirtha presented Vedic Mathematics in its modern form.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q123, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "वैदिक गणित को आधुनिक रूप में प्रस्तुत किया",
+  "options_hi": [
+   "बौधायन ने",
+   "श्रीधराचार्य ने",
+   "श्री भारती कृष्ण तीर्थ ने",
+   "श्रीनिवास रामानुजन ने"
+  ],
+  "solution_hi": "हल: स्वामी भारती कृष्ण तीर्थ ने वैदिक गणित को आधुनिक रूप में प्रस्तुत किया।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "History of Mathematics",
+  "question": "Shridharacharya is associated with",
+  "options": [
+   "Calculus",
+   "Graph Theory",
+   "Mechanics",
+   "Quadratic Equations"
+  ],
+  "answer": 3,
+  "solution": "Shridharacharya is known for the rule (quadratic formula) for solving quadratic equations.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q124, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "श्रीधराचार्य संबंधित हैं",
+  "options_hi": [
+   "कलन से",
+   "ग्राफ सिद्धांत से",
+   "यांत्रिकी से",
+   "द्विघात समीकरणों से"
+  ],
+  "solution_hi": "हल: श्रीधराचार्य द्विघात समीकरण हल करने के नियम (द्विघात सूत्र) के लिए प्रसिद्ध हैं।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Graph Theory",
+  "question": "Which one of the following statement is incorrect?",
+  "options": [
+   "Each tree has exactly one centre",
+   "A tree with n vertices has n-1 edges",
+   "A graph is a tree if it is minimally connected",
+   "A connected graph with n vertices and n-1 edges is a tree"
+  ],
+  "answer": 0,
+  "solution": "A tree has either one centre or two adjacent centres, not necessarily exactly one.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q125, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "निम्नलिखित कथनों में से कौन-सा गलत है?",
+  "options_hi": [
+   "प्रत्येक वृक्ष का ठीक एक केंद्र होता है",
+   "n शीर्षों वाले वृक्ष में n-1 किनारे होते हैं",
+   "ग्राफ वृक्ष है यदि वह न्यूनतम संबद्ध है",
+   "n शीर्षों और n-1 किनारों वाला संबद्ध ग्राफ वृक्ष है"
+  ],
+  "solution_hi": "हल: वृक्ष के एक या दो आसन्न केंद्र होते हैं, ठीक एक होना आवश्यक नहीं।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Complex Analysis",
+  "question": "The value of the integral ∮_C e^z/(z+1)^3 dz where C is positively oriented circle |z| = 2, is",
+  "options": [
+   "πie",
+   "πi/e",
+   "2πie",
+   "2πi/e^2"
+  ],
+  "answer": 1,
+  "solution": "By Cauchy's formula for derivatives, integral = 2πi × f''(-1)/2! with f=e^z, giving πi/e.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q126, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "समाकल ∮_C e^z/(z+1)^3 dz का मान, जहाँ C धनात्मक अभिविन्यास वाला वृत्त |z| = 2 है, है",
+  "options_hi": [
+   "πie",
+   "πi/e",
+   "2πie",
+   "2πi/e^2"
+  ],
+  "solution_hi": "हल: कॉशी के अवकलज सूत्र से समाकल = 2πi × f''(-1)/2!, जहाँ f=e^z, अतः मान πi/e है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Complex Analysis",
+  "question": "The radius of convergence for the Taylor series of the function f(z) = 1/(z-3) expanded about the point z0 = 1+i is",
+  "options": [
+   "2",
+   "3",
+   "√3",
+   "√5"
+  ],
+  "answer": 3,
+  "solution": "Radius equals distance from centre 1+i to singularity z=3: |1+i-3| = √5.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q127, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "बिंदु z0 = 1+i के परितः विस्तारित फलन f(z) = 1/(z-3) की टेलर श्रेणी की अभिसरण त्रिज्या है",
+  "options_hi": [
+   "2",
+   "3",
+   "√3",
+   "√5"
+  ],
+  "solution_hi": "हल: त्रिज्या केंद्र 1+i से विचित्रता z=3 की दूरी के बराबर है: |1+i-3| = √5।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Complex Analysis",
+  "question": "Let f(z) be an analytic function satisfying the conditions of the Schwarz lemma. If f(1/2) = i/2, then the value of f(i/3) is",
+  "options": [
+   "-i/3",
+   "-1/3",
+   "1/3",
+   "i/2"
+  ],
+  "answer": 1,
+  "solution": "Equality in Schwarz lemma gives f(z)=e^(iθ)z; f(1/2)=i/2 gives e^(iθ)=i, so f(i/3)=-1/3.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q129, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "मान लीजिए f(z) श्वार्ज़ लेमा की शर्तों को संतुष्ट करने वाला विश्लेषिक फलन है। यदि f(1/2) = i/2 हो, तो f(i/3) का मान है",
+  "options_hi": [
+   "-i/3",
+   "-1/3",
+   "1/3",
+   "i/2"
+  ],
+  "solution_hi": "हल: श्वार्ज़ लेमा में समानता से f(z)=e^(iθ)z; f(1/2)=i/2 से e^(iθ)=i, अतः f(i/3)=-1/3।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Complex Analysis",
+  "question": "The bilinear transformation which maps z = 0, -i, -1 into points ω = i, 1, 0 is",
+  "options": [
+   "i(z+1)/(z-1)",
+   "-i(z+1)/(z-1)",
+   "i(z-1)/(z+1)",
+   "(z+1)/(z-1)"
+  ],
+  "answer": 1,
+  "solution": "ω=-i(z+1)/(z-1) sends 0→i, -i→1 and -1→0.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q130, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "वह द्विरैखिक रूपांतरण जो z = 0, -i, -1 को बिंदुओं ω = i, 1, 0 में प्रतिचित्रित करता है, है",
+  "options_hi": [
+   "i(z+1)/(z-1)",
+   "-i(z+1)/(z-1)",
+   "i(z-1)/(z+1)",
+   "(z+1)/(z-1)"
+  ],
+  "solution_hi": "हल: ω=-i(z+1)/(z-1) से 0→i, -i→1 और -1→0 होता है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Linear Algebra",
+  "question": "If J = [[1, α, 3],[1, 3, 3],[2, 4, 4]] is the adjoint of a 3x3 matrix A and det A = 4, then the value of α is:",
+  "options": [
+   "5",
+   "7",
+   "4",
+   "11"
+  ],
+  "answer": 3,
+  "solution": "det(adj A) = (det A)^2 = 16; det J = 2α-6, so α=11.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q131, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "यदि J = [[1, α, 3],[1, 3, 3],[2, 4, 4]] किसी 3x3 आव्यूह A का सहखंडज है और det A = 4 है, तो α का मान है:",
+  "options_hi": [
+   "5",
+   "7",
+   "4",
+   "11"
+  ],
+  "solution_hi": "हल: det(adj A) = (det A)^2 = 16; det J = 2α-6, अतः α=11।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Linear Algebra",
+  "question": "For a positive integer m, let P_m denote the vector space of polynomials in one variable x with real coefficients and with degree ≤ m. Consider the map T: P_2 → P_4 defined by T(p(x)) = p(x^2). Then,",
+  "options": [
+   "T is a linear transformation and dim range (T) = 5",
+   "T is a linear transformation and dim range (T) = 3",
+   "T is a linear transformation and dim range (T) = 2",
+   "T is not a linear transformation"
+  ],
+  "answer": 1,
+  "solution": "T is linear and its range is spanned by 1, x^2, x^4, of dimension 3.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q133, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "धनात्मक पूर्णांक m के लिए P_m वास्तविक गुणांकों वाले, घात ≤ m के एक चर x के बहुपदों की सदिश समष्टि है। T(p(x)) = p(x^2) द्वारा परिभाषित प्रतिचित्रण T: P_2 → P_4 पर विचार कीजिए। तब,",
+  "options_hi": [
+   "T रैखिक रूपांतरण है और dim range (T) = 5",
+   "T रैखिक रूपांतरण है और dim range (T) = 3",
+   "T रैखिक रूपांतरण है और dim range (T) = 2",
+   "T रैखिक रूपांतरण नहीं है"
+  ],
+  "solution_hi": "हल: T रैखिक है और इसका परिसर 1, x^2, x^4 से विस्तारित है, जिसकी विमा 3 है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Linear Algebra",
+  "question": "Let C = [(1,2), (2,1)] be a basis of R^2 and T: R^2 → R^2 be defined by T(x,y) = (x+y, x-2y). If T[C] represents the matrix of T with respect to the basis C then the true option is:",
+  "options": [
+   "T[C] = [[3,-1],[-3,2]]",
+   "T[C] = [[-3,-2],[3,1]]",
+   "T[C] = [[3,-2],[-3,1]]",
+   "T[C] = [[-3,-1],[3,2]]"
+  ],
+  "answer": 3,
+  "solution": "T(1,2)=(3,-3)=-3(1,2)+3(2,1) and T(2,1)=(3,0)=-(1,2)+2(2,1), giving [[-3,-1],[3,2]].",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q134, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "मान लीजिए C = [(1,2), (2,1)] R^2 का आधार है और T: R^2 → R^2, T(x,y) = (x+y, x-2y) द्वारा परिभाषित है। यदि T[C] आधार C के सापेक्ष T का आव्यूह है, तो सत्य विकल्प है:",
+  "options_hi": [
+   "T[C] = [[3,-1],[-3,2]]",
+   "T[C] = [[-3,-2],[3,1]]",
+   "T[C] = [[3,-2],[-3,1]]",
+   "T[C] = [[-3,-1],[3,2]]"
+  ],
+  "solution_hi": "हल: T(1,2)=(3,-3)=-3(1,2)+3(2,1) और T(2,1)=(3,0)=-(1,2)+2(2,1), अतः आव्यूह [[-3,-1],[3,2]] है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Linear Algebra",
+  "question": "Consider R^3 with the standard inner product. Let W be the subspace of R^3 spanned by (1, 0, -1). The basis for the orthogonal complement of W is",
+  "options": [
+   "{(1, 0, 1), (0, 1, 0)}",
+   "{(1, 2, 1), (0, 1, 1)}",
+   "{(2, -1, 2), (1, 3, 1), (-1, -1, -1)}",
+   "{(2, 1, 2), (4, -2, 4)}"
+  ],
+  "answer": 0,
+  "solution": "W⊥ = {(a,b,a)}; (1,0,1) and (0,1,0) form a basis.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q135, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "मानक आंतरिक गुणनफल सहित R^3 पर विचार कीजिए। W, (1, 0, -1) से विस्तारित R^3 की उपसमष्टि है। W के लंब पूरक का आधार है",
+  "options_hi": [
+   "{(1, 0, 1), (0, 1, 0)}",
+   "{(1, 2, 1), (0, 1, 1)}",
+   "{(2, -1, 2), (1, 3, 1), (-1, -1, -1)}",
+   "{(2, 1, 2), (4, -2, 4)}"
+  ],
+  "solution_hi": "हल: W⊥ = {(a,b,a)}; (1,0,1) और (0,1,0) इसका आधार बनाते हैं।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Numerical Methods",
+  "question": "Given that x: 1.0, 1.1, 1.2, 1.3 and y: 7.989, 8.403, 8.781, 9.129. Then dy/dx at x = 1.1 is",
+  "options": [
+   "3.85",
+   "3.93",
+   "3.95",
+   "3.98"
+  ],
+  "answer": 2,
+  "solution": "Newton's forward difference formula with h=0.1 gives dy/dx at x=1.1 ≈ 3.95.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q136, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "दिया है x: 1.0, 1.1, 1.2, 1.3 और y: 7.989, 8.403, 8.781, 9.129। तब x = 1.1 पर dy/dx है",
+  "options_hi": [
+   "3.85",
+   "3.93",
+   "3.95",
+   "3.98"
+  ],
+  "solution_hi": "हल: h=0.1 के साथ न्यूटन के अग्र अंतर सूत्र से x=1.1 पर dy/dx ≈ 3.95 मिलता है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Numerical Methods",
+  "question": "If we want to solve the system of equations 10x1 - x2 + 2x3 = 4; x1 + 10x2 - x3 = 3; 2x1 + 3x2 + 20x3 = 7 by Gauss elimination method, we find that",
+  "options": [
+   "system is diagonally dominant",
+   "pivoting is necessary",
+   "pivoting is not necessary",
+   "Both (A) and (C)"
+  ],
+  "answer": 3,
+  "solution": "Each diagonal entry dominates its row, so the system is diagonally dominant and pivoting is not necessary.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q137, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "यदि समीकरण निकाय 10x1 - x2 + 2x3 = 4; x1 + 10x2 - x3 = 3; 2x1 + 3x2 + 20x3 = 7 को गाउस विलोपन विधि से हल करना हो, तो पाते हैं कि",
+  "options_hi": [
+   "निकाय विकर्णतः प्रभावी है",
+   "पिवटिंग आवश्यक है",
+   "पिवटिंग आवश्यक नहीं है",
+   "(A) और (C) दोनों"
+  ],
+  "solution_hi": "हल: प्रत्येक विकर्ण अवयव अपनी पंक्ति पर प्रभावी है, अतः निकाय विकर्णतः प्रभावी है और पिवटिंग आवश्यक नहीं है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Numerical Methods",
+  "question": "If dy/dx = 1 - 2xy; y(0) = 0, h = 0.2, then by Euler's method what is the approximate value of y when x = 0.6?",
+  "options": [
+   "0.5226",
+   "0.5326",
+   "0.5336",
+   "0.5346"
+  ],
+  "answer": 0,
+  "solution": "Euler steps: y(0.2)=0.2, y(0.4)=0.384, y(0.6)=0.384+0.2(1-2×0.4×0.384)=0.5226.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q138, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "यदि dy/dx = 1 - 2xy; y(0) = 0, h = 0.2 हो, तो ऑयलर विधि से x = 0.6 पर y का सन्निकट मान क्या है?",
+  "options_hi": [
+   "0.5226",
+   "0.5326",
+   "0.5336",
+   "0.5346"
+  ],
+  "solution_hi": "हल: ऑयलर चरण: y(0.2)=0.2, y(0.4)=0.384, y(0.6)=0.384+0.2(1-2×0.4×0.384)=0.5226।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Numerical Methods",
+  "question": "Newton-Raphson iterative formula for finding the cube root of natural number N is",
+  "options": [
+   "x_(i+1) = (1/3)[2x_i - N/x_i^2]",
+   "x_(i+1) = (1/3)[x_i + N/x_i]",
+   "x_(i+1) = (1/3)[2x_i + N/x_i^2]",
+   "x_(i+1) = (1/3)[3 - Nx_i^2]x_i"
+  ],
+  "answer": 2,
+  "solution": "For f(x)=x^3-N, Newton iteration gives x_(i+1) = (1/3)[2x_i + N/x_i^2].",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q139, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "प्राकृतिक संख्या N का घनमूल ज्ञात करने का न्यूटन-रैफसन पुनरावृत्ति सूत्र है",
+  "options_hi": [
+   "x_(i+1) = (1/3)[2x_i - N/x_i^2]",
+   "x_(i+1) = (1/3)[x_i + N/x_i]",
+   "x_(i+1) = (1/3)[2x_i + N/x_i^2]",
+   "x_(i+1) = (1/3)[3 - Nx_i^2]x_i"
+  ],
+  "solution_hi": "हल: f(x)=x^3-N के लिए न्यूटन पुनरावृत्ति से x_(i+1) = (1/3)[2x_i + N/x_i^2] मिलता है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Numerical Methods",
+  "question": "In solving the algebraic equation f(x) = 0, Newton-Raphson method fails when",
+  "options": [
+   "f'(x) = 0",
+   "f''(x) = 0",
+   "f'''(x) = 0",
+   "f''''(x) = 0"
+  ],
+  "answer": 0,
+  "solution": "Newton-Raphson divides by f'(x), so it fails when f'(x)=0.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q140, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "बीजगणितीय समीकरण f(x) = 0 को हल करने में न्यूटन-रैफसन विधि विफल होती है जब",
+  "options_hi": [
+   "f'(x) = 0",
+   "f''(x) = 0",
+   "f'''(x) = 0",
+   "f''''(x) = 0"
+  ],
+  "solution_hi": "हल: न्यूटन-रैफसन विधि में f'(x) से भाग दिया जाता है, अतः f'(x)=0 होने पर यह विफल होती है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Graph Theory",
+  "question": "If A(G) is an incidence matrix of a connected graph G with n vertices, then the rank of A(G) is",
+  "options": [
+   "n",
+   "n+1",
+   "n-1",
+   "2n"
+  ],
+  "answer": 2,
+  "solution": "For a connected graph, the incidence matrix has rank n-1.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q141, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "यदि A(G) n शीर्षों वाले संबद्ध ग्राफ G का आपतन आव्यूह है, तो A(G) की कोटि है",
+  "options_hi": [
+   "n",
+   "n+1",
+   "n-1",
+   "2n"
+  ],
+  "solution_hi": "हल: संबद्ध ग्राफ के लिए आपतन आव्यूह की कोटि n-1 होती है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Linear Algebra",
+  "question": "Let A be an n×n matrix. Consider the statements: i. A is invertible. ii. The homogeneous system AX = 0 has only the trivial solution X = 0. iii. For every n×1 matrix Y, the system AX = Y has a solution. Which of the following options is correct?",
+  "options": [
+   "Only i implies ii",
+   "i and ii are equivalent, but iii is independent",
+   "All the statements i, ii and iii are equivalent",
+   "Only iii implies i"
+  ],
+  "answer": 2,
+  "solution": "For a square matrix, invertibility, trivial kernel and surjectivity are all equivalent.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q142, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "मान लीजिए A एक n×n आव्यूह है। कथनों पर विचार कीजिए: i. A व्युत्क्रमणीय है। ii. समघात निकाय AX = 0 का केवल तुच्छ हल X = 0 है। iii. प्रत्येक n×1 आव्यूह Y के लिए निकाय AX = Y का हल है। निम्नलिखित में से कौन-सा विकल्प सही है?",
+  "options_hi": [
+   "केवल i से ii निहित है",
+   "i और ii तुल्य हैं, परंतु iii स्वतंत्र है",
+   "सभी कथन i, ii और iii तुल्य हैं",
+   "केवल iii से i निहित है"
+  ],
+  "solution_hi": "हल: वर्ग आव्यूह के लिए व्युत्क्रमणीयता, तुच्छ कर्नेल और आच्छादकता सभी तुल्य हैं।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Linear Algebra",
+  "question": "If all column vectors of an m×n matrix A are linearly independent, then Rank A is equal to",
+  "options": [
+   "m",
+   "n",
+   "m+n",
+   "m+n-2"
+  ],
+  "answer": 1,
+  "solution": "Rank equals the number of linearly independent columns, which is n.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q143, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "यदि m×n आव्यूह A के सभी स्तंभ सदिश रैखिकतः स्वतंत्र हैं, तो Rank A बराबर है",
+  "options_hi": [
+   "m",
+   "n",
+   "m+n",
+   "m+n-2"
+  ],
+  "solution_hi": "हल: कोटि रैखिकतः स्वतंत्र स्तंभों की संख्या के बराबर होती है, जो n है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Mathematical Logic",
+  "question": "Determine the statement of which truth value is true.",
+  "options": [
+   "For A = {1, 2, 3, 4, 5}, ∀x ∈ A, x+3 < 9",
+   "∃x ∈ R, x^2 - 2x + 7 = 0",
+   "For A = {1, 2, 3, ..., 9, 10}, ∀x and y ∈ A, x+y < 14",
+   "∀x ∈ R, |x| = x"
+  ],
+  "answer": 0,
+  "solution": "For x≤5, x+3≤8<9; the other statements are false.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q144, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "वह कथन निर्धारित कीजिए जिसका सत्य मान सत्य है।",
+  "options_hi": [
+   "A = {1, 2, 3, 4, 5} के लिए, ∀x ∈ A, x+3 < 9",
+   "∃x ∈ R, x^2 - 2x + 7 = 0",
+   "A = {1, 2, 3, ..., 9, 10} के लिए, ∀x और y ∈ A, x+y < 14",
+   "∀x ∈ R, |x| = x"
+  ],
+  "solution_hi": "हल: x≤5 के लिए x+3≤8<9; अन्य कथन असत्य हैं।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Mathematical Logic",
+  "question": "To prove ~(p∨q)∨(~p∧q) ≡ ~p the correct order of the following laws will be: i. Complement law, ii. Identity law, iii. Distributive law, iv. De Morgan's law",
+  "options": [
+   "iv, iii, i, ii",
+   "iv, iii, ii, i",
+   "iv, i, ii, iii",
+   "iv, ii, i, iii"
+  ],
+  "answer": 0,
+  "solution": "De Morgan, then distributive, then complement, then identity law gives ~p.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q145, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "~(p∨q)∨(~p∧q) ≡ ~p सिद्ध करने के लिए निम्नलिखित नियमों का सही क्रम होगा: i. पूरक नियम, ii. तत्समक नियम, iii. वितरण नियम, iv. डी मॉर्गन नियम",
+  "options_hi": [
+   "iv, iii, i, ii",
+   "iv, iii, ii, i",
+   "iv, i, ii, iii",
+   "iv, ii, i, iii"
+  ],
+  "solution_hi": "हल: डी मॉर्गन, फिर वितरण, फिर पूरक और फिर तत्समक नियम से ~p मिलता है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Linear Algebra",
+  "question": "Let V be the subspace of R^3 spanned by u = (1, 1, 1) and v = (1, 1, -1). The orthonormal basis of V obtained by the Gram-Schmidt process on the ordered basis (u, v) of V is",
+  "options": [
+   "{(1/√3, 1/√3, 1/√3), (2/3, 2/3, -4/3)}",
+   "{(1,1,0), (1,0,1)}",
+   "{(1/√3, 1/√3, 1/√3), (1/√6, 1/√6, -2/√6)}",
+   "{(1/√3, 1/√3, 1/√3), (2/√6, -1/√6, -1/√6)}"
+  ],
+  "answer": 2,
+  "solution": "u/‖u‖=(1,1,1)/√3; v minus its projection on u is (2/3,2/3,-4/3), normalized to (1,1,-2)/√6.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q146, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "मान लीजिए V, u = (1, 1, 1) और v = (1, 1, -1) से विस्तारित R^3 की उपसमष्टि है। V के क्रमित आधार (u, v) पर ग्राम-श्मिट प्रक्रिया से प्राप्त V का लंब-सामान्य आधार है",
+  "options_hi": [
+   "{(1/√3, 1/√3, 1/√3), (2/3, 2/3, -4/3)}",
+   "{(1,1,0), (1,0,1)}",
+   "{(1/√3, 1/√3, 1/√3), (1/√6, 1/√6, -2/√6)}",
+   "{(1/√3, 1/√3, 1/√3), (2/√6, -1/√6, -1/√6)}"
+  ],
+  "solution_hi": "हल: u/‖u‖=(1,1,1)/√3; v में से u पर प्रक्षेप घटाने पर (2/3,2/3,-4/3) मिलता है, जिसका सामान्यीकरण (1,1,-2)/√6 है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Linear Algebra",
+  "question": "The dimension of the subspace W = {(x1, x2, x3, x4, x5): 2x1 - x2 + 3x3 = 0} of R^5 is",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 3,
+  "solution": "One independent linear constraint in R^5 gives dimension 5-1=4.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q148, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "R^5 की उपसमष्टि W = {(x1, x2, x3, x4, x5): 2x1 - x2 + 3x3 = 0} की विमा है",
+  "options_hi": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "solution_hi": "हल: R^5 में एक स्वतंत्र रैखिक प्रतिबंध से विमा 5-1=4 मिलती है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Linear Algebra",
+  "question": "Let U and W be two subspaces of R^24 such that dim(U) = 19 and dim(W) = 17. Then the",
+  "options": [
+   "Smallest possible value of dim(U∩W) is 2",
+   "Smallest possible value of dim(U+W) is 19",
+   "Largest possible value of dim(U∩W) is 18",
+   "Largest possible value of dim(U+W) is 22"
+  ],
+  "answer": 1,
+  "solution": "dim(U+W) is at least max(19,17)=19 and this is attainable; the other values contradict the dimension formula in R^24.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q149, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "मान लीजिए U और W, R^24 की दो उपसमष्टियाँ हैं कि dim(U) = 19 और dim(W) = 17। तब",
+  "options_hi": [
+   "dim(U∩W) का न्यूनतम संभव मान 2 है",
+   "dim(U+W) का न्यूनतम संभव मान 19 है",
+   "dim(U∩W) का अधिकतम संभव मान 18 है",
+   "dim(U+W) का अधिकतम संभव मान 22 है"
+  ],
+  "solution_hi": "हल: dim(U+W) कम से कम max(19,17)=19 है और यह प्राप्त किया जा सकता है; अन्य मान R^24 में विमा सूत्र के विरुद्ध हैं।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Linear Algebra",
+  "question": "Let T: R^4 → R^4 be the linear map satisfying T(e1) = e2, T(e2) = e3, T(e3) = 0, T(e4) = e3, where {e1, e2, e3, e4} is the standard basis of R^4. Then,",
+  "options": [
+   "T is idempotent",
+   "T is invertible",
+   "Rank(T) = 3",
+   "T is nilpotent"
+  ],
+  "answer": 3,
+  "solution": "T^3=0 (e1→e2→e3→0 and e4→e3→0), so T is nilpotent; its rank is 2.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q150, verified against official final answer key dated 23-10-2026 (9curry mirror of Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026.pdf) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "मान लीजिए T: R^4 → R^4 वह रैखिक प्रतिचित्रण है कि T(e1) = e2, T(e2) = e3, T(e3) = 0, T(e4) = e3, जहाँ {e1, e2, e3, e4} R^4 का मानक आधार है। तब,",
+  "options_hi": [
+   "T वर्गसम (idempotent) है",
+   "T व्युत्क्रमणीय है",
+   "Rank(T) = 3",
+   "T शून्यशक्त (nilpotent) है"
+  ],
+  "solution_hi": "हल: T^3=0 (e1→e2→e3→0 और e4→e3→0), अतः T शून्यशक्त है; इसकी कोटि 2 है।"
+ }
+]

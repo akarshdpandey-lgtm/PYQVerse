@@ -1,0 +1,392 @@
+[
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Functional Analysis",
+  "question": "Following statement is not true for equivalent norms",
+  "options": [
+   "Two equivalent norms on a linear space induce the same topology on X.",
+   "Two norms ||.||_1 and ||.||_2 are equivalent if and only if convergence in ||.||_1 implies and is implied by convergence in ||.||_2.",
+   "Let X = l_2. Define for each x = (x_1, x_2, ..., x_n, ...) in l_2, ||x||_1 = (sum_{i=1}^{infinity} |x_i|^2)^{1/2} and ||x||_2 = sum_{i=1}^{infinity} |x_i|/i. Then ||.||_1 and ||.||_2 are equivalent.",
+   "On a finite dimensional linear space all norms are equivalent."
+  ],
+  "answer": 2,
+  "solution": "For the unit vector e_n, ||e_n||_1 = 1 but ||e_n||_2 = 1/n, so no constant c > 0 can satisfy c||x||_1 <= ||x||_2 for all x; hence the two norms in (C) are not equivalent. The other three statements are standard facts about equivalent norms.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q17, verified against official final answer key Set A (Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "तुल्य मानकों (equivalent norms) के लिए निम्नलिखित कथन सत्य नहीं है",
+  "options_hi": [
+   "रैखिक समष्टि पर दो तुल्य मानक X पर एक ही टोपोलॉजी प्रेरित करते हैं।",
+   "दो मानक ||.||_1 और ||.||_2 तुल्य हैं यदि और केवल यदि ||.||_1 में अभिसरण से ||.||_2 में अभिसरण प्राप्त हो और विलोम भी सत्य हो।",
+   "मान लीजिए X = l_2 है। प्रत्येक x = (x_1, x_2, ..., x_n, ...) in l_2 के लिए ||x||_1 = (sum_{i=1}^{infinity} |x_i|^2)^{1/2} और ||x||_2 = sum_{i=1}^{infinity} |x_i|/i परिभाषित कीजिए। तब ||.||_1 और ||.||_2 तुल्य हैं।",
+   "परिमित-विमीय रैखिक समष्टि पर सभी मानक तुल्य होते हैं।"
+  ],
+  "solution_hi": "हल: इकाई सदिश e_n के लिए ||e_n||_1 = 1 किंतु ||e_n||_2 = 1/n है, अतः कोई स्थिरांक c > 0 ऐसा नहीं है कि सभी x के लिए c||x||_1 <= ||x||_2 हो; इसलिए (C) के दोनों मानक तुल्य नहीं हैं। शेष तीनों कथन तुल्य मानकों के मानक तथ्य हैं।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Vector Calculus",
+  "question": "If r = a cos t i + a sin t j + a t tan(alpha) k, then the value of [dr/dt, d^2r/dt^2, d^3r/dt^3] is",
+  "options": [
+   "a^2 sec(alpha)",
+   "a^3 tan(alpha)",
+   "a^3 cosec(alpha)",
+   "a^2 cos(alpha)"
+  ],
+  "answer": 1,
+  "solution": "r' = (-a sin t, a cos t, a tan(alpha)), r'' = (-a cos t, -a sin t, 0) and r''' = (a sin t, -a cos t, 0). Then r'' x r''' = (0, 0, a^2), so the scalar triple product r'.(r'' x r''') = a tan(alpha) x a^2 = a^3 tan(alpha).",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q24, verified against official final answer key Set A (Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "यदि r = a cos t i + a sin t j + a t tan(alpha) k है, तो [dr/dt, d^2r/dt^2, d^3r/dt^3] का मान है",
+  "options_hi": [
+   "a^2 sec(alpha)",
+   "a^3 tan(alpha)",
+   "a^3 cosec(alpha)",
+   "a^2 cos(alpha)"
+  ],
+  "solution_hi": "हल: r' = (-a sin t, a cos t, a tan(alpha)), r'' = (-a cos t, -a sin t, 0) और r''' = (a sin t, -a cos t, 0) है। तब r'' x r''' = (0, 0, a^2), अतः अदिश त्रिगुणनफल r'.(r'' x r''') = a tan(alpha) x a^2 = a^3 tan(alpha) है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Analytical Geometry",
+  "question": "The curve given by xy(x^2 - y^2) + 25y^2 + 9x^2 - 225 = 0 has four asymptotes which again cut this curve in eight points. These eight points are situated on an ellipse. The eccentricity of that ellipse will be",
+  "options": [
+   "2/3",
+   "4/5",
+   "2/5",
+   "3/4"
+  ],
+  "answer": 1,
+  "solution": "The asymptotes are given by the highest-degree terms xy(x^2 - y^2) = 0. The residual intersection of the curve with its asymptotes lies on 9x^2 + 25y^2 - 225 = 0, i.e. x^2/25 + y^2/9 = 1. For this ellipse a = 5, b = 3, so eccentricity e = sqrt(1 - 9/25) = 4/5.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q29, verified against official final answer key Set A (Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "वक्र xy(x^2 - y^2) + 25y^2 + 9x^2 - 225 = 0 की चार अनंतस्पर्शियाँ (asymptotes) इस वक्र को पुनः आठ बिंदुओं पर काटती हैं। ये आठ बिंदु एक दीर्घवृत्त पर स्थित हैं। उस दीर्घवृत्त की उत्केंद्रता होगी",
+  "options_hi": [
+   "2/3",
+   "4/5",
+   "2/5",
+   "3/4"
+  ],
+  "solution_hi": "हल: अनंतस्पर्शियाँ उच्चतम घात के पदों xy(x^2 - y^2) = 0 से प्राप्त होती हैं। वक्र का अपनी अनंतस्पर्शियों के साथ शेष प्रतिच्छेदन 9x^2 + 25y^2 - 225 = 0 अर्थात x^2/25 + y^2/9 = 1 पर स्थित है। इस दीर्घवृत्त के लिए a = 5, b = 3 है, अतः उत्केंद्रता e = sqrt(1 - 9/25) = 4/5 है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Real Analysis",
+  "question": "Which test will be most suitable for determining the convergence of the series (2^2/1^2 - 2/1)^{-1} + (3^3/2^3 - 3/2)^{-2} + (4^4/3^4 - 4/3)^{-3} + ... to infinity?",
+  "options": [
+   "D'Alembert Ratio Test",
+   "Cauchy Root Test",
+   "Raabe's Test",
+   "Kummer's Test"
+  ],
+  "answer": 1,
+  "solution": "The n-th term is of the form u_n = [(n+1)^{n+1}/n^{n+1} - (n+1)/n]^{-n}, i.e. a quantity raised to the power -n. Hence u_n^{1/n} = 1/[(1+1/n)^{n+1} - (1+1/n)] -> 1/(e-1) < 1, so Cauchy's root test applies most directly.",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q42, verified against official final answer key Set A (Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "श्रेणी (2^2/1^2 - 2/1)^{-1} + (3^3/2^3 - 3/2)^{-2} + (4^4/3^4 - 4/3)^{-3} + ... अनंत तक के अभिसरण को ज्ञात करने के लिए कौन-सा परीक्षण सबसे उपयुक्त होगा?",
+  "options_hi": [
+   "D'Alembert Ratio Test (द'आलम्बेयर अनुपात परीक्षण)",
+   "Cauchy Root Test (कोशी मूल परीक्षण)",
+   "Raabe's Test (राबे परीक्षण)",
+   "Kummer's Test (कुम्मर परीक्षण)"
+  ],
+  "solution_hi": "हल: n-वाँ पद u_n = [(n+1)^{n+1}/n^{n+1} - (n+1)/n]^{-n} के रूप का है, अर्थात किसी राशि की घात -n है। अतः u_n^{1/n} = 1/[(1+1/n)^{n+1} - (1+1/n)] -> 1/(e-1) < 1, इसलिए कोशी का मूल परीक्षण सबसे सीधे लागू होता है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Calculus",
+  "question": "The function u = a x^3 y^2 - x^4 y^2 - x^3 y^3 will have maxima",
+  "options": [
+   "at x = a/2, y = a/2",
+   "at x = a/2, y = a/3",
+   "at x = a/3, y = a/2",
+   "at x = a/3, y = a/3"
+  ],
+  "answer": 1,
+  "solution": "u = x^3 y^2 (a - x - y). u_x = x^2 y^2 (3a - 4x - 3y) and u_y = x^3 y (2a - 2x - 3y). Setting u_x = u_y = 0 (x, y nonzero) gives 4x + 3y = 3a and 2x + 3y = 2a, whence x = a/2 and y = a/3, the stationary point giving the maximum.",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q56, verified against official final answer key Set A (Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "फलन u = a x^3 y^2 - x^4 y^2 - x^3 y^3 का उच्चिष्ठ (maxima) होगा",
+  "options_hi": [
+   "x = a/2, y = a/2 पर",
+   "x = a/2, y = a/3 पर",
+   "x = a/3, y = a/2 पर",
+   "x = a/3, y = a/3 पर"
+  ],
+  "solution_hi": "हल: u = x^3 y^2 (a - x - y) है। u_x = x^2 y^2 (3a - 4x - 3y) और u_y = x^3 y (2a - 2x - 3y) है। u_x = u_y = 0 (x, y अशून्य) रखने पर 4x + 3y = 3a और 2x + 3y = 2a प्राप्त होता है, जिससे x = a/2 और y = a/3 मिलता है, जो उच्चिष्ठ देने वाला स्थिर बिंदु है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Integral Calculus",
+  "question": "The value of [integral from 0 to infinity of x^2 e^{-x^4} dx] x [integral from 0 to infinity of e^{-x^4} dx] will be",
+  "options": [
+   "pi/(2 sqrt(2))",
+   "pi/(3 sqrt(2))",
+   "pi/(5 sqrt(2))",
+   "pi/(8 sqrt(2))"
+  ],
+  "answer": 3,
+  "solution": "Using integral from 0 to infinity of x^{m-1} e^{-x^4} dx = (1/4) Gamma(m/4): the first integral is (1/4) Gamma(3/4) and the second is (1/4) Gamma(1/4). Their product is (1/16) Gamma(1/4) Gamma(3/4) = (1/16) x pi/sin(pi/4) = pi/(8 sqrt(2)).",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q58, verified against official final answer key Set A (Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "[0 से अनंत तक x^2 e^{-x^4} dx का समाकल] x [0 से अनंत तक e^{-x^4} dx का समाकल] का मान होगा",
+  "options_hi": [
+   "pi/(2 sqrt(2))",
+   "pi/(3 sqrt(2))",
+   "pi/(5 sqrt(2))",
+   "pi/(8 sqrt(2))"
+  ],
+  "solution_hi": "हल: 0 से अनंत तक x^{m-1} e^{-x^4} dx का समाकल = (1/4) Gamma(m/4) का प्रयोग करने पर पहला समाकल (1/4) Gamma(3/4) और दूसरा (1/4) Gamma(1/4) है। इनका गुणनफल (1/16) Gamma(1/4) Gamma(3/4) = (1/16) x pi/sin(pi/4) = pi/(8 sqrt(2)) है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Integral Calculus",
+  "question": "The value of integral from 0 to 2 of x (8 - x^3)^{1/3} dx will be",
+  "options": [
+   "16 pi/(9 sqrt(3))",
+   "16 pi/(9 sqrt(2))",
+   "16 pi/(3 sqrt(2))",
+   "16 pi/(5 sqrt(3))"
+  ],
+  "answer": 0,
+  "solution": "Put u = x^3/8, so x = 2 u^{1/3} and dx = (2/3) u^{-2/3} du. The integral becomes (8/3) integral from 0 to 1 of u^{-1/3} (1-u)^{1/3} du = (8/3) B(2/3, 4/3) = (8/9) Gamma(1/3) Gamma(2/3) = (8/9) x pi/sin(pi/3) = 16 pi/(9 sqrt(3)).",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q60, verified against official final answer key Set A (Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "0 से 2 तक x (8 - x^3)^{1/3} dx के समाकल का मान होगा",
+  "options_hi": [
+   "16 pi/(9 sqrt(3))",
+   "16 pi/(9 sqrt(2))",
+   "16 pi/(3 sqrt(2))",
+   "16 pi/(5 sqrt(3))"
+  ],
+  "solution_hi": "हल: u = x^3/8 रखने पर x = 2 u^{1/3} और dx = (2/3) u^{-2/3} du है। समाकल (8/3) x [0 से 1 तक u^{-1/3} (1-u)^{1/3} du का समाकल] = (8/3) B(2/3, 4/3) = (8/9) Gamma(1/3) Gamma(2/3) = (8/9) x pi/sin(pi/3) = 16 pi/(9 sqrt(3)) बन जाता है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Functional Analysis",
+  "question": "Let <e_1, e_2, ..., e_n> be a finite orthonormal set in Hilbert space H and x, y are elements of H. Then Bessel's inequality is",
+  "options": [
+   "sum_{k=1}^{infinity} |<x, e_k>|^2 >= ||x||^2",
+   "sum_{k=1}^{infinity} |<x, e_k>|^2 <= ||x||^2",
+   "sum_{k=1}^{infinity} |<x, e_k> <y, e_k>| >= ||x|| . ||y||",
+   "sum_{k=1}^{infinity} |<x, y>|^2 <= sum_{k=1}^{infinity} |<x, e_k>| . |<y, e_k>|"
+  ],
+  "answer": 1,
+  "solution": "Bessel's inequality states that for an orthonormal set {e_k} in a Hilbert space, the sum of the squares of the Fourier coefficients of x does not exceed ||x||^2, i.e. sum |<x, e_k>|^2 <= ||x||^2.",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q67, verified against official final answer key Set A (Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "मान लीजिए <e_1, e_2, ..., e_n> हिल्बर्ट समष्टि H में एक परिमित प्रसामान्य-लंबकोणीय (orthonormal) समुच्चय है और x, y, H के अवयव हैं। तब बेसेल की असमिका है",
+  "options_hi": [
+   "sum_{k=1}^{infinity} |<x, e_k>|^2 >= ||x||^2",
+   "sum_{k=1}^{infinity} |<x, e_k>|^2 <= ||x||^2",
+   "sum_{k=1}^{infinity} |<x, e_k> <y, e_k>| >= ||x|| . ||y||",
+   "sum_{k=1}^{infinity} |<x, y>|^2 <= sum_{k=1}^{infinity} |<x, e_k>| . |<y, e_k>|"
+  ],
+  "solution_hi": "हल: बेसेल की असमिका के अनुसार हिल्बर्ट समष्टि में प्रसामान्य-लंबकोणीय समुच्चय {e_k} के लिए x के फूरिये गुणांकों के वर्गों का योग ||x||^2 से अधिक नहीं होता, अर्थात sum |<x, e_k>|^2 <= ||x||^2 है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "question": "The general solution of x dy/dx + y = x^3 y^6 is",
+  "options": [
+   "x^3 y^5 (2.5 + c x^2) = 1",
+   "x^3 y^5 (2.5 + c x) = 1",
+   "x^2 y^5 (2.5 + c x) = 1",
+   "x^2 y^5 (2.5 + c x^2) = 1"
+  ],
+  "answer": 0,
+  "solution": "x dy/dx + y = d(xy)/dx = x^3 y^6. Put u = xy; then du/dx = u^6/x^3, so du/u^6 = dx/x^3. Integrating, -1/(5u^5) = -1/(2x^2) + constant, which rearranges to x^3 y^5 (2.5 + c x^2) = 1.",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q72, verified against official final answer key Set A (Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "x dy/dx + y = x^3 y^6 का व्यापक हल है",
+  "options_hi": [
+   "x^3 y^5 (2.5 + c x^2) = 1",
+   "x^3 y^5 (2.5 + c x) = 1",
+   "x^2 y^5 (2.5 + c x) = 1",
+   "x^2 y^5 (2.5 + c x^2) = 1"
+  ],
+  "solution_hi": "हल: x dy/dx + y = d(xy)/dx = x^3 y^6 है। u = xy रखने पर du/dx = u^6/x^3, अतः du/u^6 = dx/x^3 है। समाकलन करने पर -1/(5u^5) = -1/(2x^2) + स्थिरांक प्राप्त होता है, जो x^3 y^5 (2.5 + c x^2) = 1 के रूप में व्यवस्थित होता है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "question": "If an integral curve of the differential equation (y - x) dy/dx = 1 passes through (0, 0) and (alpha, 1), then what will be the value of alpha?",
+  "options": [
+   "-e",
+   "1 - 1/e",
+   "1/e",
+   "1 + e"
+  ],
+  "answer": 2,
+  "solution": "Writing the equation as dx/dy + x = y, the integrating factor is e^y, giving x e^y = (y - 1) e^y + C. Passing through (0, 0) gives C = 1. At y = 1, alpha e = 1, so alpha = 1/e.",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q73, verified against official final answer key Set A (Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "यदि अवकल समीकरण (y - x) dy/dx = 1 का एक समाकल वक्र (0, 0) और (alpha, 1) से होकर जाता है, तो alpha का मान क्या होगा?",
+  "options_hi": [
+   "-e",
+   "1 - 1/e",
+   "1/e",
+   "1 + e"
+  ],
+  "solution_hi": "हल: समीकरण को dx/dy + x = y के रूप में लिखने पर समाकलन गुणक e^y है, जिससे x e^y = (y - 1) e^y + C प्राप्त होता है। (0, 0) से जाने पर C = 1 मिलता है। y = 1 पर alpha e = 1 है, अतः alpha = 1/e है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "question": "A particular integral of (D^2 - 3D + 2) y = x e^x is",
+  "options": [
+   "e^x (x^2 + x + 1)",
+   "-e^x (x^2 + x + 1)",
+   "e^{-x} (x^2/2 + x + 1)",
+   "-e^x (x^2/2 + x + 1)"
+  ],
+  "answer": 3,
+  "solution": "P.I. = 1/(D^2 - 3D + 2) x e^x = e^x x 1/((D+1)^2 - 3(D+1) + 2) x = e^x x 1/(D^2 - D) x = -e^x (x^2/2 + x), which differs from -e^x (x^2/2 + x + 1) only by -e^x, a term of the complementary function; hence option (D) is a particular integral.",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q74, verified against official final answer key Set A (Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "(D^2 - 3D + 2) y = x e^x का एक विशिष्ट समाकल (particular integral) है",
+  "options_hi": [
+   "e^x (x^2 + x + 1)",
+   "-e^x (x^2 + x + 1)",
+   "e^{-x} (x^2/2 + x + 1)",
+   "-e^x (x^2/2 + x + 1)"
+  ],
+  "solution_hi": "हल: विशिष्ट समाकल = 1/(D^2 - 3D + 2) x e^x = e^x x 1/((D+1)^2 - 3(D+1) + 2) x = e^x x 1/(D^2 - D) x = -e^x (x^2/2 + x) है, जो -e^x (x^2/2 + x + 1) से केवल -e^x द्वारा भिन्न है, जो पूरक फलन का पद है; अतः विकल्प (D) एक विशिष्ट समाकल है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "question": "A particular integral of d^2y/dx^2 + 4y = tan 2x is",
+  "options": [
+   "(1/2) cos 2x log(sec 2x + tan 2x)",
+   "(1/4) cos 2x log(sec 2x + tan 2x)",
+   "-(1/4) cos 2x log(sec 2x + tan 2x)",
+   "-(1/2) cos 2x log(sec x + tan x)"
+  ],
+  "answer": 2,
+  "solution": "By variation of parameters with complementary functions cos 2x and sin 2x (Wronskian 2), a particular integral is -(1/4) cos 2x log|sec 2x + tan 2x| (up to complementary-function terms); direct differentiation confirms y'' + 4y = tan 2x.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q75, verified against official final answer key Set A (Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "d^2y/dx^2 + 4y = tan 2x का एक विशिष्ट समाकल (particular integral) है",
+  "options_hi": [
+   "(1/2) cos 2x log(sec 2x + tan 2x)",
+   "(1/4) cos 2x log(sec 2x + tan 2x)",
+   "-(1/4) cos 2x log(sec 2x + tan 2x)",
+   "-(1/2) cos 2x log(sec x + tan x)"
+  ],
+  "solution_hi": "हल: पूरक फलनों cos 2x और sin 2x (व्रॉन्स्कियन 2) के साथ प्राचल-विचरण विधि से एक विशिष्ट समाकल -(1/4) cos 2x log|sec 2x + tan 2x| है (पूरक फलन के पदों तक); सीधे अवकलन से y'' + 4y = tan 2x की पुष्टि होती है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Abstract Algebra",
+  "question": "In which of the following fields, the polynomial p(x) = x^3 - 312312x + 123123 is irreducible in F[x]?",
+  "options": [
+   "The field F_3 with 3 elements",
+   "The field F_13 with 13 elements",
+   "The field Q of rational numbers",
+   "The field F_7 with 7 elements"
+  ],
+  "answer": 2,
+  "solution": "Modulo 3, 7 and 13 both 312312 and 123123 are 0, so p(x) reduces to x^3, which is reducible over F_3, F_7 and F_13. Modulo 5, p(x) = x^3 - 2x + 3 has no root in F_5 (values at 0,1,2,3,4 are 3,2,2,4,4), so the cubic is irreducible over F_5 and hence irreducible over Q.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q80, verified against official final answer key Set A (Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "निम्नलिखित में से किस क्षेत्र (field) में बहुपद p(x) = x^3 - 312312x + 123123, F[x] में अखंडनीय (irreducible) है?",
+  "options_hi": [
+   "3 अवयवों वाला क्षेत्र F_3",
+   "13 अवयवों वाला क्षेत्र F_13",
+   "परिमेय संख्याओं का क्षेत्र Q",
+   "7 अवयवों वाला क्षेत्र F_7"
+  ],
+  "solution_hi": "हल: 3, 7 और 13 के सापेक्ष 312312 और 123123 दोनों 0 हैं, अतः p(x) घटकर x^3 हो जाता है, जो F_3, F_7 और F_13 पर खंडनीय है। 5 के सापेक्ष p(x) = x^3 - 2x + 3 का F_5 में कोई मूल नहीं है (0,1,2,3,4 पर मान 3,2,2,4,4 हैं), अतः यह त्रिघात F_5 पर अखंडनीय है और इसलिए Q पर भी अखंडनीय है।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Partial Differential Equations",
+  "question": "The complete solution of p + pq = qz is",
+  "options": [
+   "log(az + 1) = x + b",
+   "log(az - 1) = x + ay + b",
+   "log(az + 1) = cx + y + b",
+   "log(az - 1) = ay + b"
+  ],
+  "answer": 1,
+  "solution": "For log(az - 1) = x + ay + b, differentiating gives a p = az - 1 and a q = a(az - 1), i.e. p = z - 1/a and q = az - 1. Then p + pq = (z - 1/a)(1 + az - 1) = z(az - 1) = qz, so it satisfies the equation with two arbitrary constants a and b; the other options do not.",
+  "difficulty": "Hard",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q101, verified against official final answer key Set A (Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "p + pq = qz का पूर्ण हल है",
+  "options_hi": [
+   "log(az + 1) = x + b",
+   "log(az - 1) = x + ay + b",
+   "log(az + 1) = cx + y + b",
+   "log(az - 1) = ay + b"
+  ],
+  "solution_hi": "हल: log(az - 1) = x + ay + b का अवकलन करने पर a p = az - 1 और a q = a(az - 1) प्राप्त होता है, अर्थात p = z - 1/a और q = az - 1 है। तब p + pq = (z - 1/a)(1 + az - 1) = z(az - 1) = qz है, अतः यह दो स्वेच्छ स्थिरांकों a और b के साथ समीकरण को संतुष्ट करता है; अन्य विकल्प नहीं करते।"
+ },
+ {
+  "exam": "MPPSC-AP",
+  "year": 2025,
+  "subject": "Mathematics",
+  "topic": "Linear Algebra",
+  "question": "Let A be a 6x6 matrix over R with characteristic polynomial (x-3)^2 (x-2)^4 and minimal polynomial (x-3)(x-2)^2. Then, Jordan canonical form of matrix A can be:",
+  "options": [
+   "[3 0 0 0 0 0; 0 3 0 0 0 0; 0 0 2 1 0 0; 0 0 0 2 1 0; 0 0 0 0 2 1; 0 0 0 0 0 2]",
+   "[3 0 0 0 0 0; 0 3 0 0 0 0; 0 0 2 1 0 0; 0 0 0 2 0 0; 0 0 0 0 2 1; 0 0 0 0 0 2]",
+   "[3 1 0 0 0 0; 0 3 0 0 0 0; 0 0 2 0 0 0; 0 0 0 2 0 0; 0 0 0 0 2 1; 0 0 0 0 0 2]",
+   "[3 1 0 0 0 0; 0 3 0 0 0 0; 0 0 2 1 0 0; 0 0 0 2 0 0; 0 0 0 0 2 1; 0 0 0 0 0 2]"
+  ],
+  "answer": 1,
+  "solution": "The exponent of (x-3) in the minimal polynomial is 1, so both Jordan blocks for eigenvalue 3 are of size 1. The exponent of (x-2) in the minimal polynomial is 2, so the largest Jordan block for eigenvalue 2 has size 2; with algebraic multiplicity 4 the blocks can be 2+2. Only option (B) has this block structure; (A) has a size-4 block for 2, and (C) and (D) have a size-2 block for 3.",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "source": "MPPSC Assistant Professor Exam-2025, Paper-II Mathematics (AP/2725/2025, Set A, held 04-10-2026) Q132, verified against official final answer key Set A (Final_Answer_Key_Assistant_Professor_Exam_2025_04_Subjects_Dated_23_10_2026) | https://www.quiz20.in/papers/mppsc-assistant-professor-2025-mathematics-ap-2725-2025",
+  "question_hi": "मान लीजिए A, R पर एक 6x6 आव्यूह है जिसका अभिलाक्षणिक बहुपद (x-3)^2 (x-2)^4 और न्यूनतम बहुपद (x-3)(x-2)^2 है। तब आव्यूह A का जॉर्डन विहित रूप हो सकता है:",
+  "options_hi": [
+   "[3 0 0 0 0 0; 0 3 0 0 0 0; 0 0 2 1 0 0; 0 0 0 2 1 0; 0 0 0 0 2 1; 0 0 0 0 0 2]",
+   "[3 0 0 0 0 0; 0 3 0 0 0 0; 0 0 2 1 0 0; 0 0 0 2 0 0; 0 0 0 0 2 1; 0 0 0 0 0 2]",
+   "[3 1 0 0 0 0; 0 3 0 0 0 0; 0 0 2 0 0 0; 0 0 0 2 0 0; 0 0 0 0 2 1; 0 0 0 0 0 2]",
+   "[3 1 0 0 0 0; 0 3 0 0 0 0; 0 0 2 1 0 0; 0 0 0 2 0 0; 0 0 0 0 2 1; 0 0 0 0 0 2]"
+  ],
+  "solution_hi": "हल: न्यूनतम बहुपद में (x-3) की घात 1 है, अतः आइगेनमान 3 के दोनों जॉर्डन खंड आकार 1 के हैं। न्यूनतम बहुपद में (x-2) की घात 2 है, अतः आइगेनमान 2 का सबसे बड़ा जॉर्डन खंड आकार 2 का है; बीजगणितीय बहुलता 4 के साथ खंड 2+2 हो सकते हैं। केवल विकल्प (B) में यह खंड-संरचना है; (A) में 2 के लिए आकार-4 का खंड है, और (C) तथा (D) में 3 के लिए आकार-2 का खंड है।"
+ }
+]
