@@ -258,6 +258,11 @@ MESSAGES = {
     "unknown_question": {"en": "unknown question", "hi": "अज्ञात प्रश्न"},
     "pick_answer": {"en": "pick an answer first",
                     "hi": "पहले एक उत्तर चुनें"},
+    "test_in_progress": {
+        "en": "This question is part of your active test. Submit the "
+              "test first to see the answer.",
+        "hi": "यह प्रश्न आपके चल रहे टेस्ट का हिस्सा है। उत्तर देखने "
+              "के लिए पहले टेस्ट सबमिट करें।"},
     "unknown_topic": {"en": "unknown topic", "hi": "अज्ञात विषय"},
     "plan_limit": {"en": "plan limit reached",
                    "hi": "योजना की सीमा पूरी हो गई है"},
@@ -3386,7 +3391,7 @@ def questions_list():
     except ValueError:
         offset = 0
     limit = max(1, min(limit, 50))
-    offset = max(0, offset)
+    offset = max(0, min(offset, 50000))
     order = _SORT_ORDERS.get(request.args.get("sort") or "newest",
                              _SORT_ORDERS["newest"])
     rows = db.execute(QUESTION_SELECT + where +
@@ -3698,6 +3703,20 @@ def attempt():
     if not valid_choice(row, data.get("chosen")):
         # No real choice = no attempt = no answer/solution reveal.
         return jsonify({"error": msg("pick_answer")}), 400
+    # Active-test integrity: a question inside an unsubmitted mock/
+    # custom/paper session (last 6h) must not reveal its answer via
+    # the practice endpoint mid-test.
+    cutoff = (datetime.now(timezone.utc) - timedelta(hours=6)).strftime(
+        "%Y-%m-%d %H:%M:%S")
+    for sess in db.execute(
+            "SELECT question_ids FROM test_sessions WHERE user_id=? "
+            "AND submitted=0 AND created_at >= ?",
+            (g.user["id"], cutoff)):
+        try:
+            if row["id"] in json.loads(sess["question_ids"]):
+                return jsonify({"error": msg("test_in_progress")}), 403
+        except (ValueError, TypeError):
+            continue
     correct = is_correct(row, data.get("chosen"))
     db.execute(
         "INSERT INTO attempts(user_id, question_id, correct, chosen) VALUES (?, ?, ?, ?)",
@@ -5265,9 +5284,26 @@ def chapter_questions(topic_id):
         clauses.append("q.difficulty=?")
         params.append(difficulty)
     order = "RANDOM()" if request.args.get("order") == "random" else "q.year DESC, q.id"
+    # Bounded payload: an unbounded topic dump burns Neon transfer
+    # quota and can OOM the 512MB worker. Client may page with
+    # limit/offset (max 500 per call).
+    try:
+        limit = int(request.args.get("limit") or 500)
+    except ValueError:
+        limit = 500
+    try:
+        offset = int(request.args.get("offset") or 0)
+    except ValueError:
+        offset = 0
+    limit = max(1, min(limit, 500))
+    offset = max(0, min(offset, 50000))
+    total = db.execute(
+        "SELECT COUNT(*) AS n FROM questions q WHERE " + " AND ".join(clauses),
+        params).fetchone()["n"]
     rows = db.execute(
-        QUESTION_SELECT + " WHERE " + " AND ".join(clauses) + f" ORDER BY {order}",
-        params).fetchall()
+        QUESTION_SELECT + " WHERE " + " AND ".join(clauses) +
+        f" ORDER BY {order} LIMIT ? OFFSET ?",
+        params + [limit, offset]).fetchall()
     user = current_user()
     bookmarked, attempted = set(), {}
     if user:
@@ -5289,7 +5325,9 @@ def chapter_questions(topic_id):
         q["last_correct"] = attempted.get(r["id"])
         questions.append(q)
     return jsonify({"chapter": dict(meta), "questions": questions,
-                    "count": len(questions)})
+                    "count": total, "returned": len(questions),
+                    "limit": limit, "offset": offset,
+                    "has_more": offset + len(questions) < total})
 
 
 # --------------------------------------------------------------------------
@@ -6041,18 +6079,18 @@ def google_login():
     if row:
         if _strong_lang(data):
             db.execute(
-                "UPDATE users SET google_sub=?, name=COALESCE(name, ?), "
-                "lang=? WHERE id=?",
+                "UPDATE users SET google_sub=?, email_verified=1, "
+                "name=COALESCE(name, ?), lang=? WHERE id=?",
                 (sub, info.get("name"), _strong_lang(data), row["id"]))
         else:
             db.execute(
-                "UPDATE users SET google_sub=?, name=COALESCE(name, ?) "
-                "WHERE id=?",
+                "UPDATE users SET google_sub=?, email_verified=1, "
+                "name=COALESCE(name, ?) WHERE id=?",
                 (sub, info.get("name"), row["id"]))
     else:
         db.execute(
-            "INSERT INTO users(email, passhash, name, google_sub, lang) "
-            "VALUES (?, ?, ?, ?, ?)",
+            "INSERT INTO users(email, passhash, name, google_sub, lang, "
+            "email_verified) VALUES (?, ?, ?, ?, ?, 1)",
             (email, "", info.get("name"), sub, resolve_lang(data)))
     db.commit()
     user = dict(db.execute("SELECT * FROM users WHERE email=?", (email,)).fetchone())
