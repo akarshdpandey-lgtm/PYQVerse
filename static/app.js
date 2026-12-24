@@ -1194,6 +1194,75 @@ function categoryGroups(categories) {
   return Object.keys(byCat).map(name => ({ name, exams: byCat[name] }));
 }
 function availableExams() { return (EXAMS || []).filter(e => e.questions > 0); }
+/* Exam-first UX: one target exam, found by search — never 85 at once. */
+const POPULAR_EXAMS = ["SSC-CGL","UPSC-CSE","MPPSC","NEET","JEE-MAIN","GATE-CS","BANKING","RRB-NTPC","SSC-CHSL","UPSC-NDA","NDA","CDS"];
+function guestExamId(){ try{return parseInt(localStorage.getItem("pyqverse_exam_id")||"",10)||null;}catch(e){return null;} }
+function myExamId(){ return (USER && USER.target_exam_id) || guestExamId(); }
+function popularExams(exams){
+  const avail=(exams||EXAMS||[]).filter(e=>e.questions>0);
+  const picked=[];
+  POPULAR_EXAMS.forEach(c=>{const e=avail.find(x=>x.code===c); if(e&&!picked.includes(e))picked.push(e);});
+  avail.slice().sort((a,b)=>b.questions-a.questions).forEach(e=>{if(picked.length<10&&!picked.includes(e))picked.push(e);});
+  return picked.slice(0,10);
+}
+function examSearchHtml(id){
+  return `<div class="exam-find" id="${id}">
+    <input type="search" class="exam-search exam-find-input" autocomplete="off"
+      placeholder="Search your exam — MPPSC, SSC CGL, NEET, Bihar Police…"
+      aria-label="Search your exam">
+    <p class="muted small exam-find-label">Popular exams</p>
+    <div class="exam-find-results" role="listbox" aria-label="Exam results"></div>
+  </div>`;
+}
+function bindExamSearch(rootId, exams, onPick){
+  const root=document.getElementById(rootId); if(!root) return;
+  const input=root.querySelector(".exam-find-input");
+  const label=root.querySelector(".exam-find-label");
+  const box=root.querySelector(".exam-find-results");
+  const avail=(exams||[]).filter(e=>e.questions>0);
+  const render=list=>{
+    box.innerHTML=list.length?list.map(e=>`<button type="button" class="exam-find-item" data-exam-pick="${e.id}">
+      <span><b>${esc(e.code)}</b><small>${esc(e.name.replace(/\s*\(.*\)/,""))}</small></span>
+      <span class="exam-find-count">${fmt(e.questions)} PYQs</span></button>`).join("")
+      :`<p class="muted">No exam matches. Try a shorter name — MPPSC, SSC, NEET…</p>`;
+    box.querySelectorAll("[data-exam-pick]").forEach(b=>b.onclick=()=>{
+      const e=avail.find(x=>x.id==b.dataset.examPick); if(e) onPick(e);});
+  };
+  render(popularExams(avail));
+  input.addEventListener("input",()=>{
+    const q=input.value.trim().toLowerCase();
+    if(!q){label.textContent="Popular exams"; render(popularExams(avail)); return;}
+    label.textContent="Search results";
+    render(avail.filter(e=>(e.code+" "+e.name+" "+(e.category||"")).toLowerCase().includes(q))
+      .sort((a,b)=>b.questions-a.questions).slice(0,20));
+  });
+}
+async function saveMyExam(exam){
+  try{localStorage.setItem("pyqverse_exam_id",String(exam.id));}catch(e){}
+  if(USER){
+    const r=await api("/api/goal",{method:"POST",body:JSON.stringify({target_exam_id:exam.id})});
+    if(r.user) USER=r.user; else USER.target_exam_id=exam.id;
+  }
+}
+async function viewChooseExam(){
+  $app.innerHTML=`<div class="auth-wrap" style="max-width:640px"><div class="card">
+    <p class="eyebrow">One quick step</p>
+    <h1 style="font-size:1.8rem">Which exam are you preparing for?</h1>
+    <p class="muted">Search and pick your exam. PYQVerse will open its PYQs, chapters and mocks first — no long list of 85 exams.</p>
+    ${examSearchHtml("chooseExamFind")}
+    <p class="small muted" style="margin-top:1rem">You can change your exam anytime from your dashboard.
+    <a href="#/" id="chooseLater">Skip for now</a></p>
+  </div></div>`;
+  const exams=await loadExams();
+  bindExamSearch("chooseExamFind",exams,async e=>{
+    try{await saveMyExam(e); toast(e.code+" set as your exam ✓");
+      location.hash="#/"; route_();
+    }catch(err){toast(err.message);}
+  });
+  const later=document.getElementById("chooseLater");
+  if(later) later.onclick=()=>{try{sessionStorage.setItem("pyqverse_exam_later","1");}catch(e){}};
+}
+
 /* <select> options grouped by category; coming-soon exams are disabled. */
 function examOptionsHtml(opts) {
   opts = opts || {};
@@ -1664,33 +1733,8 @@ async function viewHome() {
   <h2 class="lp-h">${examCount} exams, one account</h2>
   <p class="lp-sub">Honest counts from the live bank — a curated, growing set, not a scraped dump.
   Search your exam and see exactly how many questions wait for you.</p>
-  <input type="search" class="exam-search" placeholder="Search your exam — MPPSC, SSC CGL, Bihar Police, NEET…"
-    aria-label="Search exams" data-filter="cards">
-  <div id="examNoResult" class="empty" hidden><h3>No exam matches your search</h3>
-    <p>Try a shorter name — MPPSC, SSC, NEET, Banking…</p></div>
+  ${examSearchHtml("homeExamFind")}
   `;
-  const ovById = {};
-  ov.exams.forEach(e => { ovById[e.id] = e; });
-  categoryGroups(ov.categories).forEach(cat => {
-    html += `<h3 class="cat-head">${esc(cat.name)}</h3><div class="grid cols4">`;
-    cat.exams.forEach(e => {
-      if (e.available) {
-        const full = ovById[e.id] || e;
-        html += `<a class="card hoverable exam-card" href="#/library" data-exam-link="${e.id}" data-search="${esc((e.code + " " + e.name + " " + cat.name).toLowerCase())}" style="color:var(--ink)">
-          <div class="code">${esc(e.code)}</div>
-          <div class="count">${fmt(e.questions)} <small>questions</small></div>
-          <div class="muted small">${esc(e.name.replace(/\s*\(.*\)/, ""))}${full.subjects != null ? ` · ${full.subjects} subject${full.subjects == 1 ? "" : "s"} · ${full.topics} topic${full.topics == 1 ? "" : "s"}` : ""}</div>
-        </a>`;
-      } else {
-        html += `<div class="card exam-card soon" data-search="${esc((e.code + " " + e.name + " " + cat.name).toLowerCase())}">
-          <div class="code">${esc(e.code)}</div>
-          <div class="count soon-text">Coming soon</div>
-          <div class="muted small">${esc(e.name.replace(/\s*\(.*\)/, ""))}</div>
-        </div>`;
-      }
-    });
-    html += `</div>`;
-  });
   html += `</section>
   <section class="lp-sec faq-sec">
     <p class="eyebrow center">Questions</p>
@@ -1782,12 +1826,15 @@ async function viewHome() {
     };
     show(0);
   })();
-  document.querySelectorAll("[data-exam-link]").forEach(a => {
-    a.href = "#/library?exam=" + a.dataset.examLink;
+  bindExamSearch("homeExamFind", ov.exams, async e => {
+    try{await saveMyExam(e);}catch(err){}
+    location.hash = "#/chapters?exam=" + e.id; route_();
   });
 }
 
 async function viewDashboard() {
+  if (USER && !USER.target_exam_id && !guestExamId()
+      && !sessionStorage.getItem("pyqverse_exam_later")) return viewChooseExam();
   $app.innerHTML = `<div class="skel"></div><div class="skel" style="margin-top:1rem"></div>`;
   const [stats, today, exams, daily] = await Promise.all([
     api("/api/stats"), api("/api/study/today"), loadExams(),
@@ -1822,6 +1869,19 @@ async function viewDashboard() {
       <a class="btn" href="#/daily">${daily.challenge.completed ? "View daily" : "Take today's challenge"}</a>
     </div>` : ""}
     ${updHtml}
+    ${(()=>{const t=exams.find(e=>e.id==myExamId()); return t?`<div class="card exam-banner" style="margin-top:1rem">
+      <div><p class="eyebrow" style="margin:0">Your exam</p>
+      <h3 style="margin:.2rem 0">${esc(t.code)} · ${fmt(t.questions)} PYQs</h3>
+      <p class="muted small" style="margin:0">${esc(t.name.replace(/\s*\(.*\)/,""))} — chapters, library and mocks open for this exam first.</p></div>
+      <div class="exam-banner-actions">
+        <a class="btn" href="#/chapters">Chapters</a>
+        <a class="btn secondary" href="#/library?exam=${t.id}">PYQs</a>
+        <a class="btn secondary" href="#/mock">Mock</a>
+        <a class="btn ghost" href="#/choose-exam">Change exam</a>
+      </div></div>`:`<div class="card exam-banner" style="margin-top:1rem"><div>
+      <h3 style="margin:.2rem 0">Which exam are you preparing for?</h3>
+      <p class="muted small" style="margin:0">Pick once, PYQVerse opens that exam first.</p></div>
+      <a class="btn" href="#/choose-exam">Choose exam</a></div>`;})()}
     <div class="card" style="margin-top:1rem">
       <h3 style="margin-top:0">What did you study today?</h3>
       <p class="muted small" style="margin-top:-.2rem">Mark a topic and today's fresh revision set is built from its PYQs.</p>
@@ -2016,8 +2076,9 @@ async function viewLibrary() {
   const exams = await loadExams();
   LIB = libParseHash();
   if (!LIB.exam.length) {
+    const mine = exams.find(e => e.id == myExamId() && e.questions > 0);
     const jee = exams.find(e => e.code === "JEE-MAIN" && e.questions > 0);
-    const first = jee || availableExams()[0];
+    const first = mine || jee || availableExams()[0];
     if (first) LIB.exam = [String(first.id)];
   }
   if (!USER) LIB.status = [];
@@ -2581,15 +2642,19 @@ let CH = { exam: null };
 async function viewChapters() {
   $app.innerHTML = `<h1>Chapter-wise PYQs</h1><div class="skel"></div>`;
   const exams = await loadExams();
+  const qExam = parseInt(new URLSearchParams((location.hash.split("?")[1]||"")).get("exam")||"",10);
+  if (qExam && exams.some(e => e.id == qExam && e.questions > 0)) CH.exam = qExam;
   if (!CH.exam || !exams.some(e => e.id == CH.exam && e.questions > 0))
-    CH.exam = (availableExams()[0] || exams[0] || {}).id;
+    CH.exam = myExamId() || (availableExams()[0] || exams[0] || {}).id;
   const data = await api("/api/chapters?exam_id=" + CH.exam);
   const exam = data.exams[0] || { subjects: [] };
   let html = `<p class="eyebrow">Subject → chapter → practice</p><h1>Chapter-wise PYQs</h1>
     <p class="muted">Real question counts per chapter${USER ? ", with your progress on each" : ""}.
     Pick a chapter and practice its PYQs one by one — solution after you answer.</p>
-    <div>${examChipsHtml({ attr: "data-chexam", value: e => e.id,
-      selected: e => e.id == CH.exam })}</div>`;
+    <div class="card" style="margin-bottom:1rem">
+      <p class="muted small" style="margin:0 0 .4rem">Showing <b>${esc((exams.find(e=>e.id==CH.exam)||{}).code||"")}</b> chapters. Search to switch exam:</p>
+      ${examSearchHtml("chapterExamFind")}
+    </div>`;
   exam.subjects.forEach((s, si) => {
     const attempted = s.chapters.reduce((a, c) => a + c.attempted, 0);
     html += `<div class="card chapter-subject">
@@ -2606,8 +2671,9 @@ async function viewChapters() {
       `</div></div>`;
   });
   $app.innerHTML = html;
-  document.querySelectorAll("[data-chexam]").forEach(b => b.onclick = () => {
-    CH.exam = parseInt(b.dataset.chexam, 10); viewChapters();
+  bindExamSearch("chapterExamFind", exams, async e => {
+    CH.exam = e.id; try{await saveMyExam(e);}catch(err){}
+    location.hash = "#/chapters?exam=" + e.id; viewChapters();
   });
   document.querySelectorAll("[data-subj]").forEach(b => b.onclick = () => {
     const list = b.parentElement.querySelector(".chapter-list");
@@ -3550,8 +3616,12 @@ function finishLogin(r, msg) {
   TOKEN = r.token; USER = r.user;
   localStorage.setItem("pyqverse_token", TOKEN);
   renderChrome();
+  if (USER && !USER.target_exam_id && guestExamId()) {
+    api("/api/goal",{method:"POST",body:JSON.stringify({target_exam_id:guestExamId()})})
+      .then(r=>{if(r.user)USER=r.user;}).catch(()=>{});
+  }
   toast(msg);
-  let dest = "#/";
+  let dest = (USER && !USER.target_exam_id && !guestExamId()) ? "#/choose-exam" : "#/";
   try {
     if (sessionStorage.getItem("pyqverse_admin_return")) {
       sessionStorage.removeItem("pyqverse_admin_return");
@@ -4856,7 +4926,7 @@ const ROUTES = {
   "/mistakes": viewMistakes, "/leaderboard": viewLeaderboard,
   "/stats": viewStats, "/profile": viewProfile,
   "/login": () => viewAuth("login"), "/register": () => viewAuth("register"),
-  "/forgot": viewForgot, "/admin": viewAdmin,
+  "/forgot": viewForgot, "/admin": viewAdmin, "/choose-exam": viewChooseExam,
 };
 let LAST_HASH = location.hash;
 async function route_() {

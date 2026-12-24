@@ -1120,3 +1120,19 @@ body.lib-lock{overflow:hidden}
   .upd-foot .btn{width:100%}
   .admin-upd-row{align-items:flex-start}
 }
+
+/* Exam-first picker */
+.exam-find{max-width:40rem;margin:0 auto;text-align:left}
+.exam-find .exam-search{max-width:none;margin-bottom:.3rem}
+.exam-find-label{margin:.4rem 0}
+.exam-find-results{display:grid;gap:.5rem}
+.exam-find-item{display:flex;justify-content:space-between;align-items:center;gap:1rem;width:100%;
+  text-align:left;background:var(--card,#fff);border:1px solid var(--line);border-radius:14px;
+  padding:.75rem 1rem;cursor:pointer;font:inherit;color:var(--ink)}
+.exam-find-item:hover{border-color:var(--accent)}
+.exam-find-item b{display:block}
+.exam-find-item small{color:var(--ink-soft)}
+.exam-find-count{white-space:nowrap;font-weight:700;color:var(--accent)}
+.exam-banner{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.exam-banner-actions{display:flex;gap:.5rem;flex-wrap:wrap}
+@media(max-width:640px){.exam-banner-actions .btn{flex:1;text-align:center}}
