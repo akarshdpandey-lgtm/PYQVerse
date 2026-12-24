@@ -1,0 +1,522 @@
+[
+ {
+  "exam": "JEE-MAIN",
+  "year": 2016,
+  "source": "JEE Main 2016 offline Paper 1, 3 Apr 2016 (Code F), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2016be-btechquestion-paper-with-answer-key-code-f-pdf-april-03-offline",
+  "subject": "Mathematics",
+  "topic": "Continuity and Differentiability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For x in R, f(x) = |log 2 - sin x| and g(x) = f(f(x)), then:",
+  "options": [
+   "g is not differentiable at x = 0",
+   "g'(0) = cos(log 2)",
+   "g'(0) = -cos(log 2)",
+   "g is differentiable at x = 0 and g'(0) = -sin(log 2)"
+  ],
+  "answer": 0,
+  "solution": "Near x = 0, f(x) = log 2 - sin x, so g(x) = |log 2 - (log 2 - sin x)| = |sin x|, which is not differentiable at x = 0.",
+  "question_hi": "x in R के लिए f(x) = |log 2 - sin x| और g(x) = f(f(x)), तब:",
+  "options_hi": [
+   "g, x = 0 पर अवकलनीय नहीं है",
+   "g'(0) = cos(log 2)",
+   "g'(0) = -cos(log 2)",
+   "g, x = 0 पर अवकलनीय है और g'(0) = -sin(log 2)"
+  ],
+  "solution_hi": "x = 0 के निकट f(x) = log 2 - sin x, अतः g(x) = |sin x|, जो x = 0 पर अवकलनीय नहीं है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2016,
+  "source": "JEE Main 2016 offline Paper 1, 3 Apr 2016 (Code F), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2016be-btechquestion-paper-with-answer-key-code-f-pdf-april-03-offline",
+  "subject": "Mathematics",
+  "topic": "Limits",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let p = limit as x tends to 0+ of (1 + tan^2 sqrt(x))^(1/(2x)). Then log p is equal to:",
+  "options": [
+   "2",
+   "1",
+   "1/2",
+   "1/4"
+  ],
+  "answer": 2,
+  "solution": "tan^2 sqrt(x) ~ x, so p = limit of (1 + x)^(1/(2x)) = e^(1/2) and log p = 1/2.",
+  "question_hi": "मान लीजिए p = x -> 0+ पर (1 + tan^2 sqrt(x))^(1/(2x)) की सीमा। तब log p बराबर है:",
+  "options_hi": [
+   "2",
+   "1",
+   "1/2",
+   "1/4"
+  ],
+  "solution_hi": "tan^2 sqrt(x) ~ x, अतः p = (1 + x)^(1/(2x)) की सीमा = e^(1/2) और log p = 1/2।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2016,
+  "source": "JEE Main 2016 offline Paper 1, 3 Apr 2016 (Code F), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2016be-btechquestion-paper-with-answer-key-code-f-pdf-april-03-offline",
+  "subject": "Mathematics",
+  "topic": "Probability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let two fair six-faced dice A and B be thrown simultaneously. If E1 is the event that die A shows up four, E2 is the event that die B shows up two and E3 is the event that the sum of numbers on both dice is odd, then which of the following statements is NOT true?",
+  "options": [
+   "E1 and E2 are independent",
+   "E2 and E3 are independent",
+   "E1 and E3 are independent",
+   "E1, E2 and E3 are independent"
+  ],
+  "answer": 3,
+  "solution": "Each pair is independent, but E1 and E2 together give sum 6, which is even, so P(E1 and E2 and E3) = 0, not the product of probabilities. They are not mutually independent.",
+  "question_hi": "मान लीजिए दो निष्पक्ष छह फलकों वाले पासे A और B एक साथ फेंके जाते हैं। यदि E1 वह घटना है कि पासा A चार दिखाता है, E2 वह घटना है कि पासा B दो दिखाता है और E3 वह घटना है कि दोनों पासों की संख्याओं का योग विषम है, तो निम्नलिखित में से कौन-सा कथन सत्य नहीं है?",
+  "options_hi": [
+   "E1 और E2 स्वतंत्र हैं",
+   "E2 और E3 स्वतंत्र हैं",
+   "E1 और E3 स्वतंत्र हैं",
+   "E1, E2 और E3 स्वतंत्र हैं"
+  ],
+  "solution_hi": "प्रत्येक युग्म स्वतंत्र है, परंतु E1 और E2 एक साथ योग 6 देते हैं, जो सम है, अतः P(E1 और E2 और E3) = 0, प्रायिकताओं का गुणनफल नहीं। ये परस्पर स्वतंत्र नहीं हैं।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2016,
+  "source": "JEE Main 2016 offline Paper 1, 3 Apr 2016 (Code F), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2016be-btechquestion-paper-with-answer-key-code-f-pdf-april-03-offline",
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If a curve y = f(x) passes through the point (1, -1) and satisfies the differential equation y(1 + xy) dx = x dy, then f(-1/2) is equal to:",
+  "options": [
+   "-2/5",
+   "-4/5",
+   "2/5",
+   "4/5"
+  ],
+  "answer": 3,
+  "solution": "This is Bernoulli's equation. With u = 1/y, u' + u/x = -1, giving xu = -x^2/2 - 1/2 using (1, -1). At x = -1/2, u = 5/4, so y = 4/5.",
+  "question_hi": "यदि वक्र y = f(x) बिंदु (1, -1) से गुजरता है और अवकल समीकरण y(1 + xy) dx = x dy को संतुष्ट करता है, तो f(-1/2) बराबर है:",
+  "options_hi": [
+   "-2/5",
+   "-4/5",
+   "2/5",
+   "4/5"
+  ],
+  "solution_hi": "यह बर्नूली समीकरण है। u = 1/y रखने पर u' + u/x = -1, और (1, -1) का प्रयोग करने पर xu = -x^2/2 - 1/2। x = -1/2 पर u = 5/4, अतः y = 4/5।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2016,
+  "source": "JEE Main 2016 offline Paper 1, 3 Apr 2016 (Code F), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2016be-btechquestion-paper-with-answer-key-code-f-pdf-april-03-offline",
+  "subject": "Mathematics",
+  "topic": "Matrices and Determinants",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The system of linear equations x + lambda y - z = 0, lambda x - y - z = 0, x + y - lambda z = 0 has a non-trivial solution for:",
+  "options": [
+   "infinitely many values of lambda",
+   "exactly one value of lambda",
+   "exactly two values of lambda",
+   "exactly three values of lambda"
+  ],
+  "answer": 3,
+  "solution": "The determinant is lambda(lambda - 1)(lambda + 1) up to sign, which vanishes for lambda = 0, 1, -1: exactly three values.",
+  "question_hi": "रैखिक समीकरण निकाय x + lambda y - z = 0, lambda x - y - z = 0, x + y - lambda z = 0 का अतुच्छ हल है:",
+  "options_hi": [
+   "lambda के अनंत मानों के लिए",
+   "lambda के ठीक एक मान के लिए",
+   "lambda के ठीक दो मानों के लिए",
+   "lambda के ठीक तीन मानों के लिए"
+  ],
+  "solution_hi": "सारणिक चिह्न सहित lambda(lambda - 1)(lambda + 1) है, जो lambda = 0, 1, -1 पर शून्य होता है: ठीक तीन मान।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2016,
+  "source": "JEE Main 2016 offline Paper 1, 3 Apr 2016 (Code F), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2016be-btechquestion-paper-with-answer-key-code-f-pdf-april-03-offline",
+  "subject": "Mathematics",
+  "topic": "Matrices and Determinants",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "If A = [[5a, -b], [3, 2]] and A adj A = AA^T, then 5a + b is equal to:",
+  "options": [
+   "-1",
+   "5",
+   "4",
+   "13"
+  ],
+  "answer": 1,
+  "solution": "A adj A = |A| I, so AA^T must be scalar: 15a - 2b = 0 and 25a^2 + b^2 = 13, with |A| = 13. This gives a = 2/5, b = 3, so 5a + b = 5.",
+  "question_hi": "यदि A = [[5a, -b], [3, 2]] और A adj A = AA^T, तो 5a + b बराबर है:",
+  "options_hi": [
+   "-1",
+   "5",
+   "4",
+   "13"
+  ],
+  "solution_hi": "A adj A = |A| I, अतः AA^T अदिश होना चाहिए: 15a - 2b = 0 और 25a^2 + b^2 = 13, तथा |A| = 13। इससे a = 2/5, b = 3, अतः 5a + b = 5।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2016,
+  "source": "JEE Main 2016 offline Paper 1, 3 Apr 2016 (Code F), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2016be-btechquestion-paper-with-answer-key-code-f-pdf-april-03-offline",
+  "subject": "Mathematics",
+  "topic": "Straight Lines",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Two sides of a rhombus are along the lines x - y + 1 = 0 and 7x - y - 5 = 0. If its diagonals intersect at (-1, -2), then which one of the following is a vertex of this rhombus?",
+  "options": [
+   "(-3, -9)",
+   "(-3, -8)",
+   "(1/3, -8/3)",
+   "(-10/3, -7/3)"
+  ],
+  "answer": 2,
+  "solution": "The two sides meet at (1, 2). Writing the adjacent vertices using direction vectors (1, 1) and (1, 7) and the centre (-1, -2) gives one vertex (1/3, -8/3).",
+  "question_hi": "एक समचतुर्भुज की दो भुजाएँ रेखाओं x - y + 1 = 0 और 7x - y - 5 = 0 के अनुदिश हैं। यदि इसके विकर्ण (-1, -2) पर प्रतिच्छेद करते हैं, तो निम्नलिखित में से कौन-सा इस समचतुर्भुज का एक शीर्ष है?",
+  "options_hi": [
+   "(-3, -9)",
+   "(-3, -8)",
+   "(1/3, -8/3)",
+   "(-10/3, -7/3)"
+  ],
+  "solution_hi": "दोनों भुजाएँ (1, 2) पर मिलती हैं। दिशा सदिशों (1, 1) और (1, 7) तथा केंद्र (-1, -2) का प्रयोग करने पर एक शीर्ष (1/3, -8/3) मिलता है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2016,
+  "source": "JEE Main 2016 offline Paper 1, 3 Apr 2016 (Code F), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2016be-btechquestion-paper-with-answer-key-code-f-pdf-april-03-offline",
+  "subject": "Mathematics",
+  "topic": "Vector Algebra",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let a, b and c be three unit vectors such that a x (b x c) = (sqrt(3)/2)(b + c). If b is not parallel to c, then the angle between a and b is:",
+  "options": [
+   "2 pi/3",
+   "5 pi/6",
+   "3 pi/4",
+   "pi/2"
+  ],
+  "answer": 1,
+  "solution": "a x (b x c) = (a.c) b - (a.b) c. Comparing coefficients, a.b = -sqrt(3)/2, so the angle between unit vectors a and b is 5 pi/6.",
+  "question_hi": "मान लीजिए a, b और c तीन इकाई सदिश हैं जिनके लिए a x (b x c) = (sqrt(3)/2)(b + c)। यदि b, c के समांतर नहीं है, तो a और b के बीच का कोण है:",
+  "options_hi": [
+   "2 pi/3",
+   "5 pi/6",
+   "3 pi/4",
+   "pi/2"
+  ],
+  "solution_hi": "a x (b x c) = (a.c) b - (a.b) c। गुणांकों की तुलना से a.b = -sqrt(3)/2, अतः इकाई सदिशों a और b के बीच का कोण 5 pi/6 है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2016,
+  "source": "JEE Main 2016 offline Paper 1, 3 Apr 2016 (Code F), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2016be-btechquestion-paper-with-answer-key-code-f-pdf-april-03-offline",
+  "subject": "Mathematics",
+  "topic": "Sequences and Series",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If the sum of the first ten terms of the series (1 3/5)^2 + (2 2/5)^2 + (3 1/5)^2 + 4^2 + (4 4/5)^2 + ... is (16/5) m, then m is equal to:",
+  "options": [
+   "102",
+   "101",
+   "100",
+   "99"
+  ],
+  "answer": 1,
+  "solution": "Terms are (4k/5)^2 for k = 2 to 11. Sum = (16/25)(2^2 + ... + 11^2) = (16/25)(505) = (16/5)(101), so m = 101.",
+  "question_hi": "यदि श्रेणी (1 3/5)^2 + (2 2/5)^2 + (3 1/5)^2 + 4^2 + (4 4/5)^2 + ... के पहले दस पदों का योग (16/5) m है, तो m बराबर है:",
+  "options_hi": [
+   "102",
+   "101",
+   "100",
+   "99"
+  ],
+  "solution_hi": "पद k = 2 से 11 के लिए (4k/5)^2 हैं। योग = (16/25)(2^2 + ... + 11^2) = (16/25)(505) = (16/5)(101), अतः m = 101।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2016,
+  "source": "JEE Main 2016 offline Paper 1, 3 Apr 2016 (Code F), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2016be-btechquestion-paper-with-answer-key-code-f-pdf-april-03-offline",
+  "subject": "Mathematics",
+  "topic": "Limits",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The value of limit as n tends to infinity of [(n+1)(n+2)...(3n)/n^(2n)]^(1/n) is equal to:",
+  "options": [
+   "9/e^2",
+   "3 log 3 - 2",
+   "18/e^4",
+   "27/e^2"
+  ],
+  "answer": 3,
+  "solution": "Taking logarithms gives a Riemann sum: integral from 0 to 2 of log(1 + x) dx = 3 log 3 - 2. Exponentiating gives 27/e^2.",
+  "question_hi": "n -> अनंत पर [(n+1)(n+2)...(3n)/n^(2n)]^(1/n) की सीमा का मान है:",
+  "options_hi": [
+   "9/e^2",
+   "3 log 3 - 2",
+   "18/e^4",
+   "27/e^2"
+  ],
+  "solution_hi": "लघुगणक लेने पर रीमान योग मिलता है: 0 से 2 तक log(1 + x) dx का समाकल = 3 log 3 - 2। घातांक लेने पर 27/e^2 मिलता है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2016,
+  "source": "JEE Main 2016 offline Paper 1, 3 Apr 2016 (Code F), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2016be-btechquestion-paper-with-answer-key-code-f-pdf-april-03-offline",
+  "subject": "Mathematics",
+  "topic": "Three Dimensional Geometry",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If the line (x-3)/2 = (y+2)/(-1) = (z+4)/3 lies in the plane lx + my - z = 9, then l^2 + m^2 is equal to:",
+  "options": [
+   "5",
+   "2",
+   "26",
+   "18"
+  ],
+  "answer": 1,
+  "solution": "Point (3, -2, -4) on the plane gives 3l - 2m = 5. Direction (2, -1, 3) perpendicular to normal (l, m, -1) gives 2l - m = 3. Hence l = 1, m = -1 and l^2 + m^2 = 2.",
+  "question_hi": "यदि रेखा (x-3)/2 = (y+2)/(-1) = (z+4)/3 समतल lx + my - z = 9 में स्थित है, तो l^2 + m^2 बराबर है:",
+  "options_hi": [
+   "5",
+   "2",
+   "26",
+   "18"
+  ],
+  "solution_hi": "समतल पर बिंदु (3, -2, -4) से 3l - 2m = 5। दिशा (2, -1, 3) अभिलंब (l, m, -1) के लंबवत है, जिससे 2l - m = 3। अतः l = 1, m = -1 और l^2 + m^2 = 2।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2016,
+  "source": "JEE Main 2016 offline Paper 1, 3 Apr 2016 (Code F), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2016be-btechquestion-paper-with-answer-key-code-f-pdf-april-03-offline",
+  "subject": "Mathematics",
+  "topic": "Application of Derivatives",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider f(x) = tan^-1(sqrt((1 + sin x)/(1 - sin x))), x in (0, pi/2). A normal to y = f(x) at x = pi/6 also passes through the point:",
+  "options": [
+   "(pi/6, 0)",
+   "(pi/4, 0)",
+   "(0, 0)",
+   "(0, 2 pi/3)"
+  ],
+  "answer": 3,
+  "solution": "In the given interval f(x) = pi/4 + x/2, so f(pi/6) = pi/3 and f' = 1/2. The normal y - pi/3 = -2(x - pi/6) passes through (0, 2 pi/3).",
+  "question_hi": "f(x) = tan^-1(sqrt((1 + sin x)/(1 - sin x))), x in (0, pi/2), पर विचार कीजिए। x = pi/6 पर y = f(x) का अभिलंब निम्न बिंदु से भी गुजरता है:",
+  "options_hi": [
+   "(pi/6, 0)",
+   "(pi/4, 0)",
+   "(0, 0)",
+   "(0, 2 pi/3)"
+  ],
+  "solution_hi": "दिए गए अंतराल में f(x) = pi/4 + x/2, अतः f(pi/6) = pi/3 और f' = 1/2। अभिलंब y - pi/3 = -2(x - pi/6) बिंदु (0, 2 pi/3) से गुजरता है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2016,
+  "source": "JEE Main 2016 offline Paper 1, 3 Apr 2016 (Code F), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2016be-btechquestion-paper-with-answer-key-code-f-pdf-april-03-offline",
+  "subject": "Physics",
+  "topic": "Wave Optics",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The box of a pin hole camera, of length L, has a hole of radius a. It is assumed that when the hole is illuminated by a parallel beam of light of wavelength lambda the spread of the spot (obtained on the opposite wall of the camera) is the sum of its geometrical spread and the spread due to diffraction. The spot would then have its minimum size (say b_min) when:",
+  "options": [
+   "a = lambda^2/L and b_min = 2 lambda^2/L",
+   "a = sqrt(lambda L) and b_min = 2 lambda^2/L",
+   "a = sqrt(lambda L) and b_min = sqrt(4 lambda L)",
+   "a = lambda^2/L and b_min = sqrt(4 lambda L)"
+  ],
+  "answer": 2,
+  "solution": "Spot size b = a + lambda L/a in the convention of the paper. Minimising gives a = sqrt(lambda L) and b_min = 2 sqrt(lambda L) = sqrt(4 lambda L).",
+  "question_hi": "लंबाई L वाले पिन-होल कैमरे के डिब्बे में त्रिज्या a का छिद्र है। माना जाता है कि जब छिद्र तरंगदैर्ध्य lambda के समांतर प्रकाश पुंज से प्रदीप्त होता है, तो धब्बे का फैलाव (कैमरे की विपरीत दीवार पर) ज्यामितीय फैलाव और विवर्तन के कारण फैलाव का योग है। धब्बे का आकार न्यूनतम (b_min) होगा, जब:",
+  "options_hi": [
+   "a = lambda^2/L और b_min = 2 lambda^2/L",
+   "a = sqrt(lambda L) और b_min = 2 lambda^2/L",
+   "a = sqrt(lambda L) और b_min = sqrt(4 lambda L)",
+   "a = lambda^2/L और b_min = sqrt(4 lambda L)"
+  ],
+  "solution_hi": "प्रश्नपत्र की परिपाटी में धब्बे का आकार b = a + lambda L/a है। न्यूनतम करने पर a = sqrt(lambda L) और b_min = 2 sqrt(lambda L) = sqrt(4 lambda L) मिलता है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2016,
+  "source": "JEE Main 2016 offline Paper 1, 3 Apr 2016 (Code F), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2016be-btechquestion-paper-with-answer-key-code-f-pdf-april-03-offline",
+  "subject": "Physics",
+  "topic": "Magnetic Effects of Current",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Two identical wires A and B, each of length l, carry the same current I. Wire A is bent into a circle of radius R and wire B is bent to form a square of side a. If B_A and B_B are the values of magnetic field at the centres of the circle and square respectively, then the ratio B_A/B_B is:",
+  "options": [
+   "pi^2/8",
+   "pi^2/(16 sqrt(2))",
+   "pi^2/16",
+   "pi^2/(8 sqrt(2))"
+  ],
+  "answer": 3,
+  "solution": "B_A = mu0 I pi/l. For the square of side l/4, B_B = 8 sqrt(2) mu0 I/(pi l). Hence B_A/B_B = pi^2/(8 sqrt(2)).",
+  "question_hi": "दो सर्वसम तार A और B, प्रत्येक की लंबाई l, समान धारा I वहन करते हैं। तार A को त्रिज्या R के वृत्त में और तार B को भुजा a के वर्ग में मोड़ा जाता है। यदि B_A और B_B क्रमशः वृत्त और वर्ग के केंद्रों पर चुंबकीय क्षेत्र के मान हैं, तो अनुपात B_A/B_B है:",
+  "options_hi": [
+   "pi^2/8",
+   "pi^2/(16 sqrt(2))",
+   "pi^2/16",
+   "pi^2/(8 sqrt(2))"
+  ],
+  "solution_hi": "B_A = mu0 I pi/l। भुजा l/4 वाले वर्ग के लिए B_B = 8 sqrt(2) mu0 I/(pi l)। अतः B_A/B_B = pi^2/(8 sqrt(2))।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2016,
+  "source": "JEE Main 2016 offline Paper 1, 3 Apr 2016 (Code F), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2016be-btechquestion-paper-with-answer-key-code-f-pdf-april-03-offline",
+  "subject": "Physics",
+  "topic": "Simple Harmonic Motion",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A particle performs simple harmonic motion with amplitude A. Its speed is trebled at the instant that it is at a distance 2A/3 from equilibrium position. The new amplitude of the motion is:",
+  "options": [
+   "(A/3) sqrt(41)",
+   "3A",
+   "A sqrt(3)",
+   "7A/3"
+  ],
+  "answer": 3,
+  "solution": "Initially v^2 = omega^2(A^2 - 4A^2/9) = (5/9) omega^2 A^2. After trebling, 9v^2 = 5 omega^2 A^2 = omega^2(A_new^2 - 4A^2/9), giving A_new = 7A/3.",
+  "question_hi": "एक कण आयाम A से सरल आवर्त गति करता है। साम्य स्थिति से 2A/3 दूरी पर उसकी चाल तिगुनी कर दी जाती है। गति का नया आयाम है:",
+  "options_hi": [
+   "(A/3) sqrt(41)",
+   "3A",
+   "A sqrt(3)",
+   "7A/3"
+  ],
+  "solution_hi": "प्रारंभ में v^2 = omega^2(A^2 - 4A^2/9) = (5/9) omega^2 A^2। तिगुना करने पर 9v^2 = 5 omega^2 A^2 = omega^2(A_new^2 - 4A^2/9), जिससे A_new = 7A/3।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2016,
+  "source": "JEE Main 2016 offline Paper 1, 3 Apr 2016 (Code F), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2016be-btechquestion-paper-with-answer-key-code-f-pdf-april-03-offline",
+  "subject": "Physics",
+  "topic": "Electrostatics",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The region between two concentric spheres of radii a and b has volume charge density rho = A/r, where A is a constant and r is the distance from the centre. At the centre of the spheres is a point charge Q. The value of A such that the electric field in the region between the spheres will be constant is:",
+  "options": [
+   "Q/(2 pi a^2)",
+   "Q/(2 pi (b^2 - a^2))",
+   "Q/(pi (a^2 - b^2))",
+   "2Q/(pi a^2)"
+  ],
+  "answer": 0,
+  "solution": "Enclosed charge at radius r is Q + 2 pi A(r^2 - a^2). For E proportional to enclosed charge/r^2 to be constant, Q - 2 pi A a^2 = 0, so A = Q/(2 pi a^2).",
+  "question_hi": "त्रिज्याओं a और b वाले दो संकेंद्रीय गोलों के बीच के क्षेत्र में आयतन आवेश घनत्व rho = A/r है, जहाँ A नियतांक है और r केंद्र से दूरी है। गोलों के केंद्र पर बिंदु आवेश Q है। A का वह मान, जिससे गोलों के बीच के क्षेत्र में विद्युत क्षेत्र नियत रहे:",
+  "options_hi": [
+   "Q/(2 pi a^2)",
+   "Q/(2 pi (b^2 - a^2))",
+   "Q/(pi (a^2 - b^2))",
+   "2Q/(pi a^2)"
+  ],
+  "solution_hi": "त्रिज्या r पर परिबद्ध आवेश Q + 2 pi A(r^2 - a^2) है। E के नियत रहने के लिए Q - 2 pi A a^2 = 0, अतः A = Q/(2 pi a^2)।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2016,
+  "source": "JEE Main 2016 offline Paper 1, 3 Apr 2016 (Code F), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2016be-btechquestion-paper-with-answer-key-code-f-pdf-april-03-offline",
+  "subject": "Physics",
+  "topic": "Waves",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A uniform string of length 20 m is suspended from a rigid support. A short wave pulse is introduced at its lowest end. It starts moving up the string. The time taken to reach the support is (take g = 10 m/s^2):",
+  "options": [
+   "2 pi sqrt(2) s",
+   "2 s",
+   "2 sqrt(2) s",
+   "sqrt(2) s"
+  ],
+  "answer": 2,
+  "solution": "At height x above the bottom, tension gives wave speed sqrt(gx). Time = integral from 0 to 20 of dx/sqrt(gx) = 2 sqrt(20/10) = 2 sqrt(2) s.",
+  "question_hi": "20 m लंबी एकसमान डोरी दृढ़ आधार से लटकी है। इसके सबसे निचले सिरे पर छोटा तरंग स्पंद उत्पन्न किया जाता है। वह डोरी पर ऊपर चलना शुरू करता है। आधार तक पहुँचने में लगा समय है (g = 10 m/s^2 लीजिए):",
+  "options_hi": [
+   "2 pi sqrt(2) s",
+   "2 s",
+   "2 sqrt(2) s",
+   "sqrt(2) s"
+  ],
+  "solution_hi": "निचले सिरे से ऊँचाई x पर तरंग चाल sqrt(gx) है। समय = 0 से 20 तक dx/sqrt(gx) का समाकल = 2 sqrt(20/10) = 2 sqrt(2) s।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2016,
+  "source": "JEE Main 2016 offline Paper 1, 3 Apr 2016 (Code F), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2016be-btechquestion-paper-with-answer-key-code-f-pdf-april-03-offline",
+  "subject": "Physics",
+  "topic": "Thermodynamics",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "An ideal gas undergoes a quasi-static, reversible process in which its molar heat capacity C remains constant. If during this process the relation of pressure P and volume V is given by PV^n = constant, then n is given by (here Cp and Cv are molar specific heats at constant pressure and constant volume respectively):",
+  "options": [
+   "n = Cp/Cv",
+   "n = (C - Cp)/(C - Cv)",
+   "n = (Cp - C)/(C - Cv)",
+   "n = (C - Cv)/(C - Cp)"
+  ],
+  "answer": 1,
+  "solution": "For a polytropic process C = Cv + R/(1 - n). Using Cp - Cv = R gives (C - Cp)/(C - Cv) = n.",
+  "question_hi": "एक आदर्श गैस अर्ध-स्थैतिक, उत्क्रमणीय प्रक्रिया से गुजरती है जिसमें उसकी मोलर ऊष्मा धारिता C नियत रहती है। यदि इस प्रक्रिया में दाब P और आयतन V का संबंध PV^n = नियतांक है, तो n दिया जाता है (यहाँ Cp और Cv क्रमशः नियत दाब और नियत आयतन पर मोलर विशिष्ट ऊष्माएँ हैं):",
+  "options_hi": [
+   "n = Cp/Cv",
+   "n = (C - Cp)/(C - Cv)",
+   "n = (Cp - C)/(C - Cv)",
+   "n = (C - Cv)/(C - Cp)"
+  ],
+  "solution_hi": "बहुदैशिक प्रक्रिया के लिए C = Cv + R/(1 - n)। Cp - Cv = R का प्रयोग करने पर (C - Cp)/(C - Cv) = n मिलता है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2016,
+  "source": "JEE Main 2016 offline Paper 1, 3 Apr 2016 (Code F), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2016be-btechquestion-paper-with-answer-key-code-f-pdf-april-03-offline",
+  "subject": "Physics",
+  "topic": "Thermal Expansion",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A pendulum clock loses 12 s a day if the temperature is 40 degrees C and gains 4 s a day if the temperature is 20 degrees C. The temperature at which the clock will show correct time, and the coefficient of linear expansion (alpha) of the metal of the pendulum shaft are respectively:",
+  "options": [
+   "25 degrees C; alpha = 1.85 x 10^-5 per degree C",
+   "60 degrees C; alpha = 1.85 x 10^-4 per degree C",
+   "30 degrees C; alpha = 1.85 x 10^-3 per degree C",
+   "55 degrees C; alpha = 1.85 x 10^-2 per degree C"
+  ],
+  "answer": 0,
+  "solution": "Rate changes linearly with temperature: zero error is 4/(4+12) of the 20 degree interval above 20 degrees C, i.e. 25 degrees C. The fractional rate change gives alpha = 1.85 x 10^-5 per degree C.",
+  "question_hi": "एक लोलक घड़ी 40 डिग्री C तापमान पर प्रतिदिन 12 s पीछे हो जाती है और 20 डिग्री C पर प्रतिदिन 4 s आगे हो जाती है। वह तापमान, जिस पर घड़ी सही समय दिखाएगी, और लोलक शाफ्ट की धातु का रैखिक प्रसार गुणांक (alpha) क्रमशः हैं:",
+  "options_hi": [
+   "25 डिग्री C; alpha = 1.85 x 10^-5 प्रति डिग्री C",
+   "60 डिग्री C; alpha = 1.85 x 10^-4 प्रति डिग्री C",
+   "30 डिग्री C; alpha = 1.85 x 10^-3 प्रति डिग्री C",
+   "55 डिग्री C; alpha = 1.85 x 10^-2 प्रति डिग्री C"
+  ],
+  "solution_hi": "दर तापमान के साथ रैखिक रूप से बदलती है: शून्य त्रुटि 20 डिग्री C से 20 डिग्री अंतराल का 4/(4+12) भाग ऊपर, अर्थात 25 डिग्री C, है। भिन्नात्मक दर परिवर्तन से alpha = 1.85 x 10^-5 प्रति डिग्री C मिलता है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2016,
+  "source": "JEE Main 2016 offline Paper 1, 3 Apr 2016 (Code F), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2016be-btechquestion-paper-with-answer-key-code-f-pdf-april-03-offline",
+  "subject": "Physics",
+  "topic": "Work, Energy and Power",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A person trying to lose weight by burning fat lifts a mass of 10 kg up to a height of 1 m 1000 times. Assume that the potential energy lost each time he lowers the mass is dissipated. How much fat will he use up considering the work done only when the weight is lifted up? Fat supplies 3.8 x 10^7 J of energy per kg which is converted to mechanical energy with a 20 percent efficiency rate. Take g = 9.8 m/s^2:",
+  "options": [
+   "2.45 x 10^-3 kg",
+   "6.45 x 10^-3 kg",
+   "9.89 x 10^-3 kg",
+   "12.89 x 10^-3 kg"
+  ],
+  "answer": 3,
+  "solution": "Work done = 10 x 9.8 x 1 x 1000 = 98000 J. Fat mass = 98000/(0.20 x 3.8 x 10^7) = 12.89 x 10^-3 kg.",
+  "question_hi": "वसा जलाकर वजन घटाने का प्रयास करने वाला व्यक्ति 10 kg द्रव्यमान को 1 m ऊँचाई तक 1000 बार उठाता है। माना जाता है कि प्रत्येक बार द्रव्यमान नीचे लाने पर खोई स्थितिज ऊर्जा क्षय हो जाती है। केवल वजन उठाते समय किए गए कार्य को लेते हुए वह कितनी वसा खर्च करेगा? वसा प्रति kg 3.8 x 10^7 J ऊर्जा देती है, जो 20 प्रतिशत दक्षता से यांत्रिक ऊर्जा में बदलती है। g = 9.8 m/s^2 लीजिए:",
+  "options_hi": [
+   "2.45 x 10^-3 kg",
+   "6.45 x 10^-3 kg",
+   "9.89 x 10^-3 kg",
+   "12.89 x 10^-3 kg"
+  ],
+  "solution_hi": "किया गया कार्य = 10 x 9.8 x 1 x 1000 = 98000 J। वसा द्रव्यमान = 98000/(0.20 x 3.8 x 10^7) = 12.89 x 10^-3 kg।"
+ }
+]

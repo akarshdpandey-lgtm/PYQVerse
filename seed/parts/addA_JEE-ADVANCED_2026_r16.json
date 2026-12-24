@@ -1,0 +1,28 @@
+[
+ {
+  "exam": "JEE-ADVANCED",
+  "year": 2026,
+  "source": "JEE Advanced 2026 Paper 2 Mathematics Q3 - https://jeeadv.ac.in/documents/p2_provisional_keys.pdf",
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Let y: (-infinity, infinity) -> (0, infinity) be the solution of the differential equation dy/dx = (e^(5x) y^3 + y^3)/(e^x + e^x y^4), satisfying y(0) = 1/sqrt(2). Then the value of y(log_e 2) is",
+  "options": [
+   "sqrt((5 + sqrt(35))/2)",
+   "sqrt((7 + sqrt(53))/2)",
+   "(7 + sqrt(53))/2",
+   "(5 + sqrt(35))/2"
+  ],
+  "answer": 1,
+  "solution": "Separating variables, (y^-3 + y) dy = (e^(4x) + e^-x) dx. Integrating and using y(0)=1/sqrt(2) gives -1/(2y^2)+y^2/2 = e^(4x)/4 - e^-x. At x=log_e 2, y^2 = (7+sqrt(53))/2, so y = sqrt((7+sqrt(53))/2).",
+  "question_hi": "मान लीजिए y: (-infinity, infinity) -> (0, infinity) अवकल समीकरण dy/dx = (e^(5x) y^3 + y^3)/(e^x + e^x y^4) का हल है, जो y(0) = 1/sqrt(2) को संतुष्ट करता है। तब y(log_e 2) का मान है",
+  "options_hi": [
+   "sqrt((5 + sqrt(35))/2)",
+   "sqrt((7 + sqrt(53))/2)",
+   "(7 + sqrt(53))/2",
+   "(5 + sqrt(35))/2"
+  ],
+  "solution_hi": "चर अलग करने पर (y^-3 + y) dy = (e^(4x) + e^-x) dx मिलता है। समाकलन करके y(0)=1/sqrt(2) रखने पर -1/(2y^2)+y^2/2 = e^(4x)/4 - e^-x मिलता है। x=log_e 2 पर y^2 = (7+sqrt(53))/2, अतः y = sqrt((7+sqrt(53))/2)।"
+ }
+]

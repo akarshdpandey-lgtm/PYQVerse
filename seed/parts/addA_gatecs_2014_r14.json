@@ -1,0 +1,54 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2014,
+  "source": "GATE CS 2014 Set 3 (official key D) https://www.iaeacademy.in/study/papers/cs-2014-3",
+  "subject": "Discrete Mathematics",
+  "topic": "Predicate Logic",
+  "type": "MCQ",
+  "difficulty": "Medium",
+  "question": "The CORRECT formula for the sentence, \"not all rainy days are cold\" is",
+  "options": [
+   "∀d (Rainy(d) ∧ ~Cold(d))",
+   "∀d (~Rainy(d) → Cold(d))",
+   "∃d (~Rainy(d) → Cold(d))",
+   "∃d (Rainy(d) ∧ ~Cold(d))"
+  ],
+  "answer": 3,
+  "solution": "Negate ∀d (Rainy(d) → Cold(d)): ∃d ¬(Rainy(d) → Cold(d)) ≡ ∃d (Rainy(d) ∧ ¬Cold(d)). Some day is rainy and not cold. Option D.",
+  "question_hi": "वाक्य \"सभी वर्षा वाले दिन ठंडे नहीं होते\" का सही सूत्र है",
+  "options_hi": [
+   "∀d (Rainy(d) ∧ ~Cold(d))",
+   "∀d (~Rainy(d) → Cold(d))",
+   "∃d (~Rainy(d) → Cold(d))",
+   "∃d (Rainy(d) ∧ ~Cold(d))"
+  ],
+  "solution_hi": "∀d (Rainy(d) → Cold(d)) का निषेध ∃d (Rainy(d) ∧ ¬Cold(d)) है, अर्थात कोई दिन वर्षा वाला है और ठंडा नहीं है। विकल्प D सही है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2014,
+  "source": "GATE CS 2014 Set 3 (official key D) https://www.iaeacademy.in/study/papers/cs-2014-3",
+  "subject": "Digital Circuits",
+  "topic": "Boolean Algebra",
+  "type": "MCQ",
+  "difficulty": "Medium",
+  "question": "Let ⊕ denote the Exclusive OR (XOR) operation. Let '1' and '0' denote the binary constants. Consider the following Boolean expression for F over two variables P and Q: F(P, Q) = ((1 ⊕ P) ⊕ (P ⊕ Q)) ⊕ ((P ⊕ Q) ⊕ (Q ⊕ 0)). The equivalent expression for F is",
+  "options": [
+   "P + Q",
+   "(P + Q)'",
+   "P ⊕ Q",
+   "(P ⊕ Q)'"
+  ],
+  "answer": 3,
+  "solution": "XOR is associative/commutative, X⊕X=0, X⊕0=X. F = 1⊕P⊕P⊕Q⊕P⊕Q⊕Q = 1⊕P⊕Q = (P⊕Q)'. Option D.",
+  "question_hi": "मान लीजिए ⊕ Exclusive OR (XOR) संक्रिया है। '1' और '0' बाइनरी स्थिरांक हैं। दो चरों P और Q पर बूलियन व्यंजक F(P, Q) = ((1 ⊕ P) ⊕ (P ⊕ Q)) ⊕ ((P ⊕ Q) ⊕ (Q ⊕ 0)) का समतुल्य व्यंजक है",
+  "options_hi": [
+   "P + Q",
+   "(P + Q)'",
+   "P ⊕ Q",
+   "(P ⊕ Q)'"
+  ],
+  "solution_hi": "XOR साहचर्य और क्रमविनिमेय है, X⊕X=0 और X⊕0=X होता है। अतः F = 1⊕P⊕Q = (P⊕Q)' है। विकल्प D सही है।"
+ }
+]

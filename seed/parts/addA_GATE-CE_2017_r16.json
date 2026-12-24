@@ -1,0 +1,54 @@
+[
+ {
+  "exam": "GATE-CE",
+  "year": 2017,
+  "source": "GATE CE 2017 Set 2 paper, QualifyGate archive: https://www.qualifygate.com/gate-previous-years-papers/ce/2017-2/ (independently solved/verified)",
+  "subject": "Engineering Mathematics",
+  "topic": "Definite Integrals",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the definite integral I = integral from 0 to 1 of (sin^-1 x)^2 / sqrt(1 - x^2) dx. The value of the integral is",
+  "options": [
+   "pi^3/24",
+   "pi^3/12",
+   "pi^3/48",
+   "pi^3/64"
+  ],
+  "answer": 0,
+  "solution": "Put u = sin^-1 x, so du = dx / sqrt(1 - x^2) and u goes from 0 to pi/2. I = integral of u^2 du from 0 to pi/2 = (pi/2)^3/3 = pi^3/24. Hence option A.",
+  "question_hi": "निश्चित समाकल I = 0 से 1 तक (sin^-1 x)^2 / sqrt(1 - x^2) dx पर विचार करें। समाकल का मान है",
+  "options_hi": [
+   "pi^3/24",
+   "pi^3/12",
+   "pi^3/48",
+   "pi^3/64"
+  ],
+  "solution_hi": "u = sin^-1 x रखने पर du = dx / sqrt(1 - x^2) मिलता है और u की सीमा 0 से pi/2 होती है। I = (pi/2)^3/3 = pi^3/24 है। अतः विकल्प A सही है।"
+ },
+ {
+  "exam": "GATE-CE",
+  "year": 2017,
+  "source": "GATE CE 2017 Set 1 paper, QualifyGate archive: https://www.qualifygate.com/gate-previous-years-papers/ce/2017-1/ (independently solved/verified)",
+  "subject": "Engineering Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The solution of the equation dQ/dt + Q = 1 with Q = 0 at t = 0 is",
+  "options": [
+   "Q(t) = e^(-t) - 1",
+   "Q(t) = 1 + e^(-t)",
+   "Q(t) = 1 - e^t",
+   "Q(t) = 1 - e^(-t)"
+  ],
+  "answer": 3,
+  "solution": "The general solution is Q = 1 + C e^(-t). With Q(0) = 0, C = -1, so Q(t) = 1 - e^(-t). Hence option D.",
+  "question_hi": "समीकरण dQ/dt + Q = 1 का हल, जब t = 0 पर Q = 0 है, है",
+  "options_hi": [
+   "Q(t) = e^(-t) - 1",
+   "Q(t) = 1 + e^(-t)",
+   "Q(t) = 1 - e^t",
+   "Q(t) = 1 - e^(-t)"
+  ],
+  "solution_hi": "सामान्य हल Q = 1 + C e^(-t) है। Q(0) = 0 से C = -1 मिलता है, इसलिए Q(t) = 1 - e^(-t) है। अतः विकल्प D सही है।"
+ }
+]

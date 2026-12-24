@@ -1,0 +1,496 @@
+[
+ {
+  "exam": "CSIR-NET",
+  "year": 2023,
+  "source": "CSIR NET Mathematical Sciences held 7 June 2023; solved key https://testbook.com/question-answer/consider-with-the-usual-topology-which-of-the-f--64935a75b273c6b5c0c7f09a",
+  "subject": "Mathematics",
+  "topic": "Topology",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider R with the usual topology. Which of the following assertions is correct?",
+  "options": [
+   "A finite set with 33 elements has at least three Hausdorff topologies",
+   "If X is a finite Hausdorff space, then every function f: X x X -> R is continuous",
+   "If X is discrete, f: R -> X and g: X -> R is non-constant, then the range of g o f has at least two elements",
+   "If a metric space has a finite dense subset, then there exists a discontinuous function on it"
+  ],
+  "answer": 1,
+  "solution": "A finite Hausdorff space is discrete, so X x X is discrete and every function from it is continuous.",
+  "question_hi": "R को सामान्य टोपोलॉजी सहित मानिए। निम्न में से कौन-सा कथन सही है:",
+  "options_hi": [
+   "33 अवयवों वाले परिमित समुच्चय की कम से कम तीन हॉसडॉर्फ टोपोलॉजियाँ होती हैं",
+   "यदि X परिमित हॉसडॉर्फ समष्टि है, तो प्रत्येक फलन f: X x X -> R सतत होता है",
+   "यदि X विविक्त है, f: R -> X और g: X -> R अचर नहीं है, तो g o f के परिसर में कम से कम दो अवयव होते हैं",
+   "यदि किसी मीट्रिक समष्टि का परिमित सघन उपसमुच्चय है, तो उस पर असतत फलन विद्यमान होता है"
+  ],
+  "solution_hi": "परिमित हॉसडॉर्फ समष्टि विविक्त होती है, अतः X x X विविक्त है और उससे प्रत्येक फलन सतत होता है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2023,
+  "source": "CSIR NET Mathematical Sciences held 7 June 2023; solved key https://testbook.com/question-answer/which-of-the-following-assertions-is-correct--64934ee0eb979b0a1cb61670",
+  "subject": "Mathematics",
+  "topic": "Real Analysis",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Which of the following assertions is correct?",
+  "options": [
+   "lim sup e^{cos((n pi + (-1)^n 2e)/(2n))} > 1",
+   "lim e^{log((n pi^2 + (-1)^n e^2)/(7n))} does not exist",
+   "lim inf e^{sin((n pi + (-1)^n 2e)/(2n))} < pi",
+   "lim e^{tan((n pi^2 + (-1)^n e^2)/(7n))} does not exist"
+  ],
+  "answer": 2,
+  "solution": "sin((n pi+(-1)^n 2e)/(2n)) has lim inf -1/sqrt(2)-type values below 1, so the exponential lim inf is below e < pi; other limits exist or equal 1.",
+  "question_hi": "निम्न में से कौन-सा कथन सही है:",
+  "options_hi": [
+   "lim sup e^{cos((n pi + (-1)^n 2e)/(2n))} > 1",
+   "lim e^{log((n pi^2 + (-1)^n e^2)/(7n))} विद्यमान नहीं है",
+   "lim inf e^{sin((n pi + (-1)^n 2e)/(2n))} < pi",
+   "lim e^{tan((n pi^2 + (-1)^n e^2)/(7n))} विद्यमान नहीं है"
+  ],
+  "solution_hi": "sin वाले व्यंजक का lim inf 1 से कम है, अतः घातांकीय lim inf, e < pi से कम है; अन्य सीमाएँ विद्यमान हैं या 1 के बराबर हैं।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2023,
+  "source": "CSIR NET Mathematical Sciences held 7 June 2023; solved key https://testbook.com/question-answer/let-x1-x7-and-y1-y9-be-two-r--649351a37a0ba98f1fde2d97",
+  "subject": "Mathematics",
+  "topic": "Statistics",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Let X1,...,X7 and Y1,...,Y9 be two independent random samples from continuous distributions. In the Wald-Wolfowitz runs test, let R denote the total number of runs in the combined ordered sample. Which of the following is correct?",
+  "options": [
+   "P(R=6)=28/286 and P(R=9)=28/143",
+   "P(R=6)=21/286 and P(R=9)=15/280",
+   "P(R=6)=21/286 and P(R=9)=28/143",
+   "P(R=6)=21/286 and P(R=9)=15/286"
+  ],
+  "answer": 2,
+  "solution": "Counting run arrangements for sample sizes 7 and 9 gives P(R=6)=21/286 and P(R=9)=28/143.",
+  "question_hi": "X1,...,X7 और Y1,...,Y9 को सतत बंटनों से दो स्वतंत्र यादृच्छिक प्रतिदर्श मानिए। वाल्ड-वोल्फोविट्ज़ रन परीक्षण में R संयुक्त क्रमित प्रतिदर्श में कुल रनों की संख्या है। निम्न में से कौन-सा सही है:",
+  "options_hi": [
+   "P(R=6)=28/286 और P(R=9)=28/143",
+   "P(R=6)=21/286 और P(R=9)=15/280",
+   "P(R=6)=21/286 और P(R=9)=28/143",
+   "P(R=6)=21/286 और P(R=9)=15/286"
+  ],
+  "solution_hi": "प्रतिदर्श आकार 7 और 9 के लिए रन व्यवस्थाएँ गिनने से P(R=6)=21/286 और P(R=9)=28/143 मिलता है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2023,
+  "source": "CSIR NET Mathematical Sciences held 7 June 2023; solved key https://testbook.com/question-answer/let-fz-exprmleftzfrac1zright-z--64934052eb979b0a1cb3f167",
+  "subject": "Mathematics",
+  "topic": "Complex Analysis",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Let f(z) = exp(z + 1/z), z != 0. The residue of f at z = 0 is:",
+  "options": [
+   "sum_{l=0}^{infinity} 1/(l+1)!",
+   "sum_{l=0}^{infinity} 1/(l!(l+1))",
+   "sum_{l=0}^{infinity} 1/(l!(l+1)!)",
+   "sum_{l=0}^{infinity} 1/((l^2+l)!)"
+  ],
+  "answer": 2,
+  "solution": "Multiplying Laurent series of e^z and e^{1/z}, coefficient of 1/z is sum_l 1/(l!(l+1)!).",
+  "question_hi": "f(z) = exp(z + 1/z), z != 0 मानिए। z = 0 पर f का अवशेष है:",
+  "options_hi": [
+   "sum_{l=0}^{infinity} 1/(l+1)!",
+   "sum_{l=0}^{infinity} 1/(l!(l+1))",
+   "sum_{l=0}^{infinity} 1/(l!(l+1)!)",
+   "sum_{l=0}^{infinity} 1/((l^2+l)!)"
+  ],
+  "solution_hi": "e^z और e^{1/z} की लॉरेंट श्रेणियों के गुणन में 1/z का गुणांक sum_l 1/(l!(l+1)!) है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2023,
+  "source": "CSIR NET Mathematical Sciences held 7 June 2023; solved key https://testbook.com/question-answer/let-f-2-be-a-locally-lipschitz-fu--64934738bf6da9433cec6ce5",
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let f be a locally Lipschitz function. For an initial condition (t0, x0), the maximal interval of existence J(t0, x0) of the solution:",
+  "options": [
+   "is equal to R",
+   "is an open set",
+   "is a closed set",
+   "could be empty"
+  ],
+  "answer": 1,
+  "solution": "The maximal interval of existence for a locally Lipschitz ODE is an open interval containing t0.",
+  "question_hi": "f को स्थानीय रूप से लिपशिट्ज़ फलन मानिए। प्रारंभिक शर्त (t0, x0) के लिए हल का अधिकतम अस्तित्व अंतराल J(t0, x0):",
+  "options_hi": [
+   "R के बराबर है",
+   "एक खुला समुच्चय है",
+   "एक बंद समुच्चय है",
+   "रिक्त हो सकता है"
+  ],
+  "solution_hi": "स्थानीय लिपशिट्ज़ ODE का अधिकतम अस्तित्व अंतराल t0 को सम्मिलित करने वाला खुला अंतराल होता है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2023,
+  "source": "CSIR NET Mathematical Sciences held 7 June 2023; solved key https://testbook.com/question-answer/let-f-be-an-entire-function-that-satisfies-fz--649366e1eb979b0a1cb8d44d",
+  "subject": "Mathematics",
+  "topic": "Complex Analysis",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Let f be an entire function that satisfies |f(z)| <= e^y for z = x + iy. Then:",
+  "options": [
+   "f(z) = c e^{-iz} for some constant c with |c| <= 1",
+   "f(z) = c e^{iz} for some constant c with |c| <= 1",
+   "f(z) = e^{-ciz} for some constant c with |c| <= 1",
+   "f(z) = e^{ciz} for some constant c with |c| <= 1"
+  ],
+  "answer": 0,
+  "solution": "g(z)=f(z)e^{iz} is entire and bounded by 1, so constant c with |c|<=1; hence f(z)=c e^{-iz}.",
+  "question_hi": "f को पूर्ण फलन मानिए जो z = x + iy के लिए |f(z)| <= e^y संतुष्ट करता है। तब:",
+  "options_hi": [
+   "f(z) = c e^{-iz}, किसी नियतांक c के लिए |c| <= 1",
+   "f(z) = c e^{iz}, किसी नियतांक c के लिए |c| <= 1",
+   "f(z) = e^{-ciz}, किसी नियतांक c के लिए |c| <= 1",
+   "f(z) = e^{ciz}, किसी नियतांक c के लिए |c| <= 1"
+  ],
+  "solution_hi": "g(z)=f(z)e^{iz} पूर्ण और 1 से परिबद्ध है, अतः नियतांक c, |c|<=1; इसलिए f(z)=c e^{-iz}।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2023,
+  "source": "CSIR NET Mathematical Sciences held 7 June 2023; solved key https://testbook.com/question-answer/which-of-the-following-equations-can-occur-as-the--64935e23218dee380bb66f42",
+  "subject": "Mathematics",
+  "topic": "Group Theory",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following equations can occur as the class equation of a group of order 10?",
+  "options": [
+   "10 = 1+1+1+1+1+1+1+1+1+1",
+   "10 = 1+1+2+2+2+2",
+   "10 = 1+1+1+2+5",
+   "10 = 1+2+3+4"
+  ],
+  "answer": 0,
+  "solution": "An abelian group of order 10 has every conjugacy class of size 1; other options violate class-size divisibility/centre constraints.",
+  "question_hi": "निम्न में से कौन-सा समीकरण कोटि 10 के समूह के वर्ग समीकरण के रूप में आ सकता है:",
+  "options_hi": [
+   "10 = 1+1+1+1+1+1+1+1+1+1",
+   "10 = 1+1+2+2+2+2",
+   "10 = 1+1+1+2+5",
+   "10 = 1+2+3+4"
+  ],
+  "solution_hi": "कोटि 10 के आबेली समूह में प्रत्येक संयुग्मता वर्ग का आकार 1 होता है; अन्य विकल्प वर्ग-आकार विभाज्यता/केंद्र शर्तों का उल्लंघन करते हैं।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2023,
+  "source": "CSIR NET Mathematical Sciences Part A held 7 June 2023; solved key https://testbook.com/question-answer/a-person-takes-loan-of-rs-150000-at-a-compound--6492c2f6341ed9f32b7f328f",
+  "subject": "General Aptitude",
+  "topic": "Interest",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A person takes a loan of Rs. 1,50,000 at a compound interest rate of 10% per annum. If the loan is repaid at the end of the third year, the total interest paid is:",
+  "options": [
+   "Rs. 45,000",
+   "Rs. 82,600",
+   "Rs. 94,600",
+   "Rs. 49,650"
+  ],
+  "answer": 3,
+  "solution": "Amount = 150000(1.1)^3 = 199650; interest = 49650.",
+  "question_hi": "एक व्यक्ति 10% वार्षिक चक्रवृद्धि ब्याज दर पर Rs. 1,50,000 का ऋण लेता है। यदि ऋण तीसरे वर्ष के अंत में चुकाया जाता है, तो कुल ब्याज है:",
+  "options_hi": [
+   "Rs. 45,000",
+   "Rs. 82,600",
+   "Rs. 94,600",
+   "Rs. 49,650"
+  ],
+  "solution_hi": "राशि = 150000(1.1)^3 = 199650; ब्याज = 49650।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2023,
+  "source": "CSIR NET Mathematical Sciences Part A held 7 June 2023; solved key https://testbook.com/question-answer/if-the-speed-of-a-train-is-increased-by-20-its-t--6492c030290797d8e88b8205",
+  "subject": "General Aptitude",
+  "topic": "Speed and Distance",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If the speed of a train is increased by 20%, its journey time decreases by 2 hours. If its speed is decreased by 20%, its journey time increases by 3 hours. The normal duration of the journey is:",
+  "options": [
+   "11.5 hours",
+   "12.0 hours",
+   "13.2 hours",
+   "14.0 hours"
+  ],
+  "answer": 1,
+  "solution": "Let normal time t; t - t/1.2 = 2 gives t=12 hours (also t/0.8 - t = 3).",
+  "question_hi": "यदि किसी ट्रेन की चाल 20% बढ़ाई जाए, तो उसकी यात्रा का समय 2 घंटे घट जाता है। यदि चाल 20% घटाई जाए, तो यात्रा का समय 3 घंटे बढ़ जाता है। यात्रा की सामान्य अवधि है:",
+  "options_hi": [
+   "11.5 घंटे",
+   "12.0 घंटे",
+   "13.2 घंटे",
+   "14.0 घंटे"
+  ],
+  "solution_hi": "सामान्य समय t मानिए; t - t/1.2 = 2 से t=12 घंटे (t/0.8 - t = 3 भी)।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2023,
+  "source": "CSIR NET Mathematical Sciences Part A held 7 June 2023; solved key https://testbook.com/question-answer/ques--6492c1cd8ba63690913483d2",
+  "subject": "General Aptitude",
+  "topic": "Ages",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The ratio of the ages of a mother and her daughter is 14:1 at present. After 4 years, the ratio will be 16:3. The age of the mother at the time of the daughter's birth was:",
+  "options": [
+   "26 years",
+   "28 years",
+   "30 years",
+   "32 years"
+  ],
+  "answer": 0,
+  "solution": "Let ages be 14x and x; (14x+4)/(x+4)=16/3 gives x=2, mother 28, daughter 2, so mother was 26 at birth.",
+  "question_hi": "वर्तमान में माँ और उसकी बेटी की आयु का अनुपात 14:1 है। 4 वर्ष बाद अनुपात 16:3 होगा। बेटी के जन्म के समय माँ की आयु थी:",
+  "options_hi": [
+   "26 वर्ष",
+   "28 वर्ष",
+   "30 वर्ष",
+   "32 वर्ष"
+  ],
+  "solution_hi": "आयु 14x और x मानिए; (14x+4)/(x+4)=16/3 से x=2, माँ 28, बेटी 2, अतः जन्म पर माँ 26 वर्ष की थी।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2023,
+  "source": "CSIR NET Mathematical Sciences Part A held 7 June 2023; solved key https://testbook.com/question-answer/consider-the-following-paragraphthe-ability-to--6492bbde8d4773a1da05f6b9",
+  "subject": "General Aptitude",
+  "topic": "Logic",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider the following paragraph: THE ABILITY TO REASON ACCURATELY IS VERY IMPORTANT, AS IS THE ABILITY TO COUNT. AS AN EXERCISE IN BOTH, LET US COUNT HOW MANY TIMES THE LETTER \"E\" OCCURS IN THIS PARAGRAPH. THE CORRECT COUNT IS ________. Which option when put in the blank in the above paragraph will make the final sentence accurate?",
+  "options": [
+   "SIXTEEN",
+   "SEVENTEEN",
+   "EIGHTEEN",
+   "NINETEEN"
+  ],
+  "answer": 3,
+  "solution": "The paragraph before the blank contains 16 E's; NINETEEN adds 3, making 19 in total.",
+  "question_hi": "निम्न अनुच्छेद पर विचार कीजिए: THE ABILITY TO REASON ACCURATELY IS VERY IMPORTANT, AS IS THE ABILITY TO COUNT. AS AN EXERCISE IN BOTH, LET US COUNT HOW MANY TIMES THE LETTER \"E\" OCCURS IN THIS PARAGRAPH. THE CORRECT COUNT IS ________. रिक्त स्थान में कौन-सा विकल्प रखने से अंतिम वाक्य सही होगा?",
+  "options_hi": [
+   "SIXTEEN",
+   "SEVENTEEN",
+   "EIGHTEEN",
+   "NINETEEN"
+  ],
+  "solution_hi": "रिक्त स्थान से पहले अनुच्छेद में 16 E हैं; NINETEEN 3 और जोड़ता है, कुल 19।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2023,
+  "source": "CSIR NET Earth Sciences 2023 (session not stated on source page); answer verified by solving https://www.doorsteptutor.com/Exams/CSIR/Earth-Sciences/Questions/Topic-The-Earth-and-the-Solar-System-0/Subtopic-Milky-Way-and-the-Solar-System-0/Part-3.html",
+  "subject": "Earth Sciences",
+  "topic": "Earth Structure",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which layer of the Earth contributes the maximum to the Earth's gravity?",
+  "options": [
+   "Inner core",
+   "Outer core",
+   "Crust",
+   "Mantle"
+  ],
+  "answer": 3,
+  "solution": "The mantle holds most of Earth's mass and contributes most to gravity.",
+  "question_hi": "पृथ्वी की कौन-सी परत पृथ्वी के गुरुत्व में अधिकतम योगदान देती है?",
+  "options_hi": [
+   "आंतरिक क्रोड",
+   "बाह्य क्रोड",
+   "भूपर्पटी",
+   "मेंटल"
+  ],
+  "solution_hi": "मेंटल में पृथ्वी का अधिकांश द्रव्यमान है और गुरुत्व में सर्वाधिक योगदान देता है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2023,
+  "source": "CSIR NET Earth Sciences 2023 (session not stated on source page); answer verified by solving https://www.doorsteptutor.com/Exams/CSIR/Earth-Sciences/Questions/Topic-The-Earth-and-the-Solar-System-0/Subtopic-Milky-Way-and-the-Solar-System-0/Part-3.html",
+  "subject": "Earth Sciences",
+  "topic": "Solar System",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "More than 99% of the mass of the solar system is contained in:",
+  "options": [
+   "The Sun",
+   "The outer planets",
+   "The inner planets",
+   "Comets and the Kuiper belt"
+  ],
+  "answer": 0,
+  "solution": "The Sun contains about 99.86% of solar system mass.",
+  "question_hi": "सौर मंडल के द्रव्यमान का 99% से अधिक किसमें है:",
+  "options_hi": [
+   "सूर्य",
+   "बाह्य ग्रह",
+   "आंतरिक ग्रह",
+   "धूमकेतु और कुइपर बेल्ट"
+  ],
+  "solution_hi": "सूर्य में सौर मंडल के द्रव्यमान का लगभग 99.86% है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2023,
+  "source": "CSIR NET Earth Sciences 2023 (session not stated on source page); answer verified by solving https://www.doorsteptutor.com/Exams/CSIR/Earth-Sciences/Questions/Topic-Interior-of-the-Earth-Deformation-and-Tectonics-3/Subtopic-Basic-Concepts-of-Seismology-and-Internal-Structure-of-the-Earth-0/Part-3.html",
+  "subject": "Earth Sciences",
+  "topic": "Geophysics",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "For oceanic lithosphere of age 25 My, heat flow q = 70 mW/m^2 and depth b = 2.5 km. In the cooling half-space model, at age 50 My the values of (q, b) will be:",
+  "options": [
+   "49.5 mW/m^2, 3.54 km",
+   "51.5 mW/m^2, 2.96 km",
+   "44.2 mW/m^2, 3.82 km",
+   "35.0 mW/m^2, 5.0 km"
+  ],
+  "answer": 0,
+  "solution": "q proportional 1/sqrt(t) and b proportional sqrt(t); doubling age gives q=70/sqrt2=49.5 and b=2.5 sqrt2=3.54.",
+  "question_hi": "25 My आयु के महासागरीय स्थलमंडल के लिए ऊष्मा प्रवाह q = 70 mW/m^2 और गहराई b = 2.5 km है। शीतलन अर्ध-समष्टि मॉडल में 50 My आयु पर (q, b) के मान होंगे:",
+  "options_hi": [
+   "49.5 mW/m^2, 3.54 km",
+   "51.5 mW/m^2, 2.96 km",
+   "44.2 mW/m^2, 3.82 km",
+   "35.0 mW/m^2, 5.0 km"
+  ],
+  "solution_hi": "q, 1/sqrt(t) और b, sqrt(t) के समानुपाती है; आयु दोगुनी होने पर q=49.5 और b=3.54।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2023,
+  "source": "CSIR NET Earth Sciences 2023 (session not stated on source page); answer verified by solving https://www.doorsteptutor.com/Exams/CSIR/Earth-Sciences/Questions/Topic-Interior-of-the-Earth-Deformation-and-Tectonics-3/Subtopic-Earthquakes-Their-Causes-and-Measurement-4/Part-4.html",
+  "subject": "Earth Sciences",
+  "topic": "Seismology",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "An earthquake of moment magnitude Mw 6.6 occurs on a fault 100 km long and 10 km wide. If the rigidity is 10 GPa, the average slip is:",
+  "options": [
+   "100 m",
+   "10 m",
+   "0.1 m",
+   "1 m"
+  ],
+  "answer": 3,
+  "solution": "M0=10^(1.5x6.6+9.1)=10^19 N m = mu A slip = 10^10 x 10^9 x slip, so slip=1 m.",
+  "question_hi": "100 km लंबी और 10 km चौड़ी भ्रंश पर Mw 6.6 का भूकंप आता है। यदि दृढ़ता 10 GPa है, तो औसत विस्थापन है:",
+  "options_hi": [
+   "100 m",
+   "10 m",
+   "0.1 m",
+   "1 m"
+  ],
+  "solution_hi": "M0=10^19 N m = mu A विस्थापन = 10^10 x 10^9 x विस्थापन, अतः विस्थापन=1 m।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2023,
+  "source": "CSIR NET Earth Sciences 2023 (session not stated on source page); answer verified by solving https://www.doorsteptutor.com/Exams/CSIR/Earth-Sciences/Questions/Topic-Interior-of-the-Earth-Deformation-and-Tectonics-3/Subtopic-Sea-Floor-Spreading-and-Plate-Tectonics-7/Part-2.html",
+  "subject": "Earth Sciences",
+  "topic": "Plate Tectonics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The highest heat flow is observed in which domain?",
+  "options": [
+   "Oceanic trench",
+   "Mid-oceanic ridge",
+   "Collisional belt",
+   "Craton"
+  ],
+  "answer": 1,
+  "solution": "New hot lithosphere at mid-oceanic ridges gives the highest heat flow.",
+  "question_hi": "सर्वाधिक ऊष्मा प्रवाह किस क्षेत्र में देखा जाता है?",
+  "options_hi": [
+   "महासागरीय खाई",
+   "मध्य-महासागरीय कटक",
+   "संघट्ट पट्टी",
+   "क्रेटॉन"
+  ],
+  "solution_hi": "मध्य-महासागरीय कटकों पर नया गर्म स्थलमंडल सर्वाधिक ऊष्मा प्रवाह देता है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2023,
+  "source": "CSIR NET Earth Sciences 2023 (session not stated on source page); answer verified by solving https://www.doorsteptutor.com/Exams/CSIR/Earth-Sciences/Questions/Topic-Oceans-and-Atmosphere-4/Subtopic-General-Circulation-of-the-Atmosphere-and-Ocean-18/Part-4.html",
+  "subject": "Earth Sciences",
+  "topic": "Oceanography",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following is NOT responsible for the formation of the oxygen minimum zone (OMZ) in the ocean?",
+  "options": [
+   "High respiration",
+   "Denitrification",
+   "High primary production",
+   "Slow vertical mixing"
+  ],
+  "answer": 1,
+  "solution": "OMZ forms from high production/respiration and slow ventilation; denitrification is a consequence, not a cause.",
+  "question_hi": "निम्न में से कौन महासागर में ऑक्सीजन न्यूनतम क्षेत्र (OMZ) के निर्माण के लिए उत्तरदायी नहीं है:",
+  "options_hi": [
+   "उच्च श्वसन",
+   "विनाइट्रीकरण",
+   "उच्च प्राथमिक उत्पादन",
+   "मंद ऊर्ध्वाधर मिश्रण"
+  ],
+  "solution_hi": "OMZ उच्च उत्पादन/श्वसन और मंद वातन से बनता है; विनाइट्रीकरण परिणाम है, कारण नहीं।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2023,
+  "source": "CSIR NET Earth Sciences 2023 (session not stated on source page); answer verified by solving https://www.doorsteptutor.com/Exams/CSIR/Earth-Sciences/Questions/Topic-Oceans-and-Atmosphere-4/Subtopic-General-Circulation-of-the-Atmosphere-and-Ocean-18/Part-4.html",
+  "subject": "Earth Sciences",
+  "topic": "Oceanography",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The shortest ocean food chain is found in:",
+  "options": [
+   "Downwelling region",
+   "Oligotrophic gyre",
+   "Warm-core eddies",
+   "Upwelling region"
+  ],
+  "answer": 3,
+  "solution": "Nutrient-rich upwelling supports large phytoplankton and short food chains.",
+  "question_hi": "सबसे छोटी महासागरीय खाद्य शृंखला कहाँ पाई जाती है:",
+  "options_hi": [
+   "अधःप्रवाह क्षेत्र",
+   "अल्पपोषी गायर",
+   "उष्ण-क्रोड भंवर",
+   "उत्प्रवाह क्षेत्र"
+  ],
+  "solution_hi": "पोषक-समृद्ध उत्प्रवाह बड़े पादपप्लवक और छोटी खाद्य शृंखलाओं को सहारा देता है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2023,
+  "source": "CSIR NET Earth Sciences 2023 (session not stated on source page); answer verified by solving https://www.doorsteptutor.com/Exams/CSIR/Earth-Sciences/Questions/Topic-Oceans-and-Atmosphere-4/Subtopic-General-Circulation-of-the-Atmosphere-and-Ocean-18/Part-4.html",
+  "subject": "Earth Sciences",
+  "topic": "Oceanography",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The rain ratio is defined as the ratio of:",
+  "options": [
+   "calcareous material to organic material",
+   "lithogenic material to organic material",
+   "dust to organic material",
+   "rainfall to primary production"
+  ],
+  "answer": 0,
+  "solution": "Rain ratio = CaCO3 (calcareous) flux relative to organic carbon flux.",
+  "question_hi": "रेन अनुपात किसके अनुपात के रूप में परिभाषित है:",
+  "options_hi": [
+   "कैल्सियमी पदार्थ का कार्बनिक पदार्थ से",
+   "शैलजन्य पदार्थ का कार्बनिक पदार्थ से",
+   "धूल का कार्बनिक पदार्थ से",
+   "वर्षा का प्राथमिक उत्पादन से"
+  ],
+  "solution_hi": "रेन अनुपात = CaCO3 (कैल्सियमी) फ्लक्स का कार्बनिक कार्बन फ्लक्स से अनुपात।"
+ }
+]

@@ -1,0 +1,80 @@
+[
+ {
+  "exam": "CSIR-NET",
+  "year": 2013,
+  "source": "CSIR-NET June 2013 Mathematical Sciences Part B Q21; answer verified by solving | https://ndl.iitkgp.ac.in/cd_document/csir_net/csirnet/ms_jun_2013",
+  "subject": "Mathematics",
+  "topic": "Abstract Algebra",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Let G be a simple group of order 168. What is the number of subgroups of G of order 7?",
+  "options": [
+   "1",
+   "7",
+   "8",
+   "28"
+  ],
+  "answer": 2,
+  "solution": "By Sylow, n7 ≡ 1 (mod 7) and n7 divides 24, so n7 = 1 or 8; n7=1 would make the Sylow 7-subgroup normal, contradicting simplicity, so n7 = 8.",
+  "question_hi": "मानें G कोटि 168 का साधारण समूह है। कोटि 7 के G के उपसमूहों की संख्या क्या है?",
+  "options_hi": [
+   "1",
+   "7",
+   "8",
+   "28"
+  ],
+  "solution_hi": "सिलो से n7 ≡ 1 (mod 7) और n7, 24 को विभाजित करता है, अतः n7 = 1 या 8; n7=1 पर उपसमूह प्रसामान्य होगा जो साधारणता के विरुद्ध है, अतः n7 = 8।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2013,
+  "source": "CSIR-NET June 2013 Mathematical Sciences Part B Q22; answer verified by solving | https://ndl.iitkgp.ac.in/cd_document/csir_net/csirnet/ms_jun_2013",
+  "subject": "Mathematics",
+  "topic": "Partial Differential Equations",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The solution of the Cauchy problem for the first order PDE x(∂z/∂x) + y(∂z/∂y) = z, on D = {(x,y,z) | x² + y² ≠ 0, z > 0}, with the initial condition x² + y² = 1, z = 1 is",
+  "options": [
+   "z = x² + y²",
+   "z = (x² + y²)²",
+   "z = (2 - (x² + y²))^{1/2}",
+   "z = (x² + y²)^{1/2}"
+  ],
+  "answer": 3,
+  "solution": "Along characteristics z is homogeneous of degree 1 in (x,y); z = √(x²+y²) satisfies x z_x + y z_y = z and equals 1 on x²+y²=1.",
+  "question_hi": "प्रारंभिक प्रतिबंध x² + y² = 1, z = 1 के साथ, D = {(x,y,z) | x² + y² ≠ 0, z > 0} पर प्रथम कोटि आंशिक अवकल समीकरण x(∂z/∂x) + y(∂z/∂y) = z के लिए कौशी समस्या का हल है",
+  "options_hi": [
+   "z = x² + y²",
+   "z = (x² + y²)²",
+   "z = (2 - (x² + y²))^{1/2}",
+   "z = (x² + y²)^{1/2}"
+  ],
+  "solution_hi": "z = √(x²+y²) के लिए x z_x + y z_y = z होता है और x²+y²=1 पर z=1 है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2013,
+  "source": "CSIR-NET June 2013 Mathematical Sciences Part B Q24; answer verified by solving | https://ndl.iitkgp.ac.in/cd_document/csir_net/csirnet/ms_jun_2013",
+  "subject": "Mathematics",
+  "topic": "Calculus of Variations",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider the functional I(y) = ∫_a^b F(y, y') dx, y' = dy/dx, y(a) = y1, y(b) = y2, where y ∈ C²[a,b], F has second order continuous partial derivatives with respect to y, y', and y1, y2 are given real numbers. Let y = y(x) be an extremizing function for the functional I. Then, along the extremizing curve",
+  "options": [
+   "F remains constant",
+   "∂F/∂y = 0",
+   "F - y(∂F/∂y') = constant",
+   "F - y'(∂F/∂y') = constant"
+  ],
+  "answer": 3,
+  "solution": "F does not depend explicitly on x, so the Beltrami identity gives F - y' F_{y'} = constant along an extremal.",
+  "question_hi": "फलनज I(y) = ∫_a^b F(y, y') dx, y' = dy/dx, y(a) = y1, y(b) = y2 पर विचार करें, जहाँ y ∈ C²[a,b] है, y, y' के संदर्भ में F के द्वितीय कोटि के संतत आंशिक अवकलज हैं और y1, y2 दिए गए वास्तविक संख्याएँ हैं। मानें y = y(x) फलनज I को चरमीकृत करने वाला फलन है। तो चरमीकृत करने वाली वक्र के ऊपर",
+  "options_hi": [
+   "F अचर रहता है",
+   "∂F/∂y = 0",
+   "F - y(∂F/∂y') = अचर",
+   "F - y'(∂F/∂y') = अचर"
+  ],
+  "solution_hi": "F स्पष्ट रूप से x पर निर्भर नहीं है, अतः बेल्ट्रामी सर्वसमिका से चरम वक्र पर F - y' F_{y'} = अचर होता है।"
+ }
+]

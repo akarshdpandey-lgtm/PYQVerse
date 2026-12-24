@@ -1,0 +1,158 @@
+[
+ {
+  "exam": "CSIR-NET",
+  "year": 2012,
+  "source": "CSIR-NET December 2012 Mathematical Sciences Part B Q21; answer verified by solving | https://ndl.iitkgp.ac.in/cd_document/csir_net/csirnet/ms_dec_2012",
+  "subject": "Mathematics",
+  "topic": "Real Analysis",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Let f be a twice differentiable function on ℝ. Given that f''(x) > 0 for all x ∈ ℝ,",
+  "options": [
+   "f(x) = 0 has exactly two solutions on ℝ",
+   "f(x) = 0 has a positive solution if f(0) = 0 and f'(0) = 0",
+   "f(x) = 0 has no positive solution if f(0) = 0 and f'(0) > 0",
+   "f(x) = 0 has no positive solution if f(0) = 0 and f'(0) < 0"
+  ],
+  "answer": 2,
+  "solution": "f' is strictly increasing; if f(0)=0 and f'(0)>0 then f'>0 for x>0, so f increases from 0 and cannot vanish again for x>0.",
+  "question_hi": "मानें f, ℝ पर दो बार अवकलनीय फलन है। सभी x ∈ ℝ के लिए f''(x) > 0 दिया है, तो",
+  "options_hi": [
+   "f(x) = 0 का ℝ पर ठीक दो हल हैं",
+   "f(x) = 0 का धनात्मक हल है यदि f(0) = 0 और f'(0) = 0",
+   "f(x) = 0 का कोई धनात्मक हल नहीं है यदि f(0) = 0 और f'(0) > 0",
+   "f(x) = 0 का कोई धनात्मक हल नहीं है यदि f(0) = 0 और f'(0) < 0"
+  ],
+  "solution_hi": "f' निरंतर बढ़ता है; f(0)=0 और f'(0)>0 होने पर x>0 के लिए f'>0, अतः f शून्य से बढ़ता है और फिर शून्य नहीं हो सकता।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2012,
+  "source": "CSIR-NET December 2012 Mathematical Sciences Part B Q22; answer verified by solving | https://ndl.iitkgp.ac.in/cd_document/csir_net/csirnet/ms_dec_2012",
+  "subject": "Mathematics",
+  "topic": "Real Analysis",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Let f be a continuously differentiable real-valued function on [a,b] such that |f'(x)| ≤ K for all x ∈ [a,b]. For a partition P = {a = a0 < a1 < ... < an = b}, let U(f,P) and L(f,P) denote the upper and lower Riemann sums of f with respect to P. Then",
+  "options": [
+   "|L(f,P)| ≤ K(b-a) ≤ |U(f,P)|",
+   "U(f,P) - L(f,P) ≤ K(b-a)",
+   "U(f,P) - L(f,P) ≤ K||P||, where ||P|| = max(a_{i+1} - a_i) is the norm of the partition",
+   "U(f,P) - L(f,P) ≤ K||P||(b-a)"
+  ],
+  "answer": 3,
+  "solution": "On each subinterval oscillation ≤ K(a_{i+1}-a_i) ≤ K||P||; summing with weights (a_{i+1}-a_i) gives U-L ≤ K||P||(b-a).",
+  "question_hi": "मानें [a,b] पर f एक संतत अवकलनीय वास्तविक-मान फलन है ताकि सभी x ∈ [a,b] के लिए |f'(x)| ≤ K। विभाजन P = {a = a0 < a1 < ... < an = b} के लिए U(f,P) व L(f,P) क्रमशः ऊपरी और निम्न रीमान योग हैं। तो",
+  "options_hi": [
+   "|L(f,P)| ≤ K(b-a) ≤ |U(f,P)|",
+   "U(f,P) - L(f,P) ≤ K(b-a)",
+   "U(f,P) - L(f,P) ≤ K||P||, जहाँ ||P|| = max(a_{i+1} - a_i) विभाजन का मानक है",
+   "U(f,P) - L(f,P) ≤ K||P||(b-a)"
+  ],
+  "solution_hi": "प्रत्येक उपअंतराल पर दोलन ≤ K(a_{i+1}-a_i) ≤ K||P|| है; भार सहित जोड़ने पर U-L ≤ K||P||(b-a) मिलता है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2012,
+  "source": "CSIR-NET December 2012 Mathematical Sciences Part B Q23; answer verified by solving | https://ndl.iitkgp.ac.in/cd_document/csir_net/csirnet/ms_dec_2012",
+  "subject": "Mathematics",
+  "topic": "Real Analysis",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let f be a monotone nondecreasing real-valued function on ℝ. Then",
+  "options": [
+   "lim_{x→a} f(x) exists at each point a",
+   "If a < b, then lim_{x→a+} f(x) ≤ lim_{x→b-} f(x)",
+   "f is an unbounded function",
+   "The function g(x) = e^{-f(x)} is a bounded function"
+  ],
+  "answer": 1,
+  "solution": "For a<b, values just right of a are ≤ values just left of b by monotonicity, giving the stated inequality of one-sided limits.",
+  "question_hi": "मानें f, ℝ पर एकदिष्ट अघटमान वास्तविक-मान फलन है। तो",
+  "options_hi": [
+   "lim_{x→a} f(x) हर बिंदु a पर अस्तित्व रखता है",
+   "यदि a < b, तो lim_{x→a+} f(x) ≤ lim_{x→b-} f(x)",
+   "f एक अपरिबद्ध फलन है",
+   "फलन g(x) = e^{-f(x)} एक परिबद्ध फलन है"
+  ],
+  "solution_hi": "a<b पर a के ठीक दाईं ओर के मान एकदिष्टता से b के ठीक बाईं ओर के मानों से अधिक नहीं होते।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2012,
+  "source": "CSIR-NET December 2012 Mathematical Sciences Part B Q24; answer verified by solving | https://ndl.iitkgp.ac.in/cd_document/csir_net/csirnet/ms_dec_2012",
+  "subject": "Mathematics",
+  "topic": "Real Analysis",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Let f be a real-valued function on ℝ³ satisfying (for a fixed α ∈ ℝ) f(rx) = r^α f(x) for any r > 0 and x ∈ ℝ³.",
+  "options": [
+   "If f(x) = f(y) whenever ||x|| = ||y|| = β for a β > 0, then f(x) = β||x||^α",
+   "If f(x) = f(y) whenever ||x|| = ||y|| = 1, then f(x) = ||x||^α",
+   "If f(x) = f(y) whenever ||x|| = ||y|| = 1, then f(x) = c||x||^α, for some constant c",
+   "If f(x) = f(y) whenever ||x|| = ||y||, then f must be a constant function"
+  ],
+  "answer": 2,
+  "solution": "For x≠0 write x = ||x||·u with ||u||=1; homogeneity gives f(x)=||x||^α f(u)=c||x||^α where c is the common value on the unit sphere.",
+  "question_hi": "मानें ℝ³ पर f एक वास्तविक-मान फलन है जो (स्थिर α ∈ ℝ के लिए) किसी भी r > 0 और x ∈ ℝ³ के लिए f(rx) = r^α f(x) संतुष्ट करता है।",
+  "options_hi": [
+   "यदि ||x|| = ||y|| = β (β > 0) होने पर f(x) = f(y), तो f(x) = β||x||^α",
+   "यदि ||x|| = ||y|| = 1 होने पर f(x) = f(y), तो f(x) = ||x||^α",
+   "यदि ||x|| = ||y|| = 1 होने पर f(x) = f(y), तो किसी अचर c के लिए f(x) = c||x||^α",
+   "यदि ||x|| = ||y|| होने पर f(x) = f(y), तो f अचर फलन होना चाहिए"
+  ],
+  "solution_hi": "x≠0 के लिए x = ||x||·u (||u||=1) लिखने पर समघातता से f(x)=||x||^α f(u)=c||x||^α मिलता है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2012,
+  "source": "CSIR-NET December 2012 Mathematical Sciences Part B Q25; answer verified by solving | https://ndl.iitkgp.ac.in/cd_document/csir_net/csirnet/ms_dec_2012",
+  "subject": "Mathematics",
+  "topic": "Real Analysis",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following real-valued functions on (0,1) is uniformly continuous?",
+  "options": [
+   "f(x) = 1/x",
+   "f(x) = (sin x)/x",
+   "f(x) = sin(1/x)",
+   "f(x) = (cos x)/x"
+  ],
+  "answer": 1,
+  "solution": "(sin x)/x extends continuously to [0,1] with value 1 at 0, hence is uniformly continuous on (0,1); the others blow up or oscillate near 0.",
+  "question_hi": "(0,1) पर निम्न वास्तविक-मान फलनों में से कौन सा एकसमानतः संतत है?",
+  "options_hi": [
+   "f(x) = 1/x",
+   "f(x) = (sin x)/x",
+   "f(x) = sin(1/x)",
+   "f(x) = (cos x)/x"
+  ],
+  "solution_hi": "(sin x)/x का [0,1] पर संतत विस्तार है (0 पर मान 1), अतः यह एकसमानतः संतत है; अन्य 0 के पास अपरिबद्ध या दोलनशील हैं।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "year": 2012,
+  "source": "CSIR-NET December 2012 Mathematical Sciences Part B Q26; answer verified by solving | https://ndl.iitkgp.ac.in/cd_document/csir_net/csirnet/ms_dec_2012",
+  "subject": "Mathematics",
+  "topic": "Topology",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Let X be a metric space and A ⊆ X be a connected set with at least two distinct points. Then the number of distinct points in A is",
+  "options": [
+   "2",
+   "more than 2, but finite",
+   "countably infinite",
+   "uncountable"
+  ],
+  "answer": 3,
+  "solution": "Distance from a fixed point of A gives a non-constant continuous real function on a connected set, whose image contains an interval; hence A is uncountable.",
+  "question_hi": "मानें X एक दूरीक समष्टि है और A ⊆ X एक संबद्ध समुच्चय है जिसमें कम से कम दो भिन्न बिंदु हैं। तो A में भिन्न बिंदुओं की संख्या है",
+  "options_hi": [
+   "2",
+   "2 से अधिक, पर सीमित",
+   "गणनीयतः असीमित",
+   "अगणनीय"
+  ],
+  "solution_hi": "A के स्थिर बिंदु से दूरी संबद्ध समुच्चय पर असतत-नहीं संतत फलन देती है जिसका प्रतिबिंब अंतराल रखता है; अतः A अगणनीय है।"
+ }
+]

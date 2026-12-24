@@ -1,0 +1,912 @@
+[
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electronics Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/a-signal-has-a-maximum-frequency-of-3-khz-what-is--68478c94fae4a0f7cc0b9f68",
+  "subject": "Signals and Systems",
+  "topic": "Nyquist sampling",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "A signal has a maximum frequency of 3 kHz. What is the minimum sampling rate required to satisfy the Nyquist criterion?",
+  "options": [
+   "6 kHz",
+   "9 kHz",
+   "16 kHz",
+   "3 kHz"
+  ],
+  "answer": 0,
+  "solution": "Nyquist rate fs = 2 x fm = 2 x 3 kHz = 6 kHz.",
+  "question_hi": "एक सिग्नल की अधिकतम आवृत्ति 3 kHz है। नाइक्विस्ट मानदंड को पूरा करने के लिए न्यूनतम सैंपलिंग दर कितनी चाहिए?",
+  "options_hi": [
+   "6 kHz",
+   "9 kHz",
+   "16 kHz",
+   "3 kHz"
+  ],
+  "solution_hi": "नाइक्विस्ट दर fs = 2 × fm = 2 × 3 kHz = 6 kHz।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electrical Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/a-current-impulse-signal-of-4-t-is-forced--6846d466d1fd767f785c2673",
+  "subject": "Signals and Systems",
+  "topic": "Impulse response",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A current impulse signal of 4 δ(t) is forced through a capacitor C. The voltage Vc(t) across capacitor is given by:",
+  "options": [
+   "4t/C",
+   "4u(t)/C",
+   "4u(t)-C",
+   "4t"
+  ],
+  "answer": 1,
+  "solution": "Vc = (1/C) integral of 4 δ(t) dt = 4u(t)/C.",
+  "question_hi": "4 δ(t) का धारा आवेग सिग्नल संधारित्र C से प्रवाहित किया जाता है। संधारित्र पर वोल्टेज Vc(t) किसके द्वारा दिया जाता है?",
+  "options_hi": [
+   "4t/C",
+   "4u(t)/C",
+   "4u(t)-C",
+   "4t"
+  ],
+  "solution_hi": "Vc = (1/C) ∫4 δ(t) dt = 4u(t)/C।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electronics Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/which-of-the-following-best-describes-impulse-nois--684792b4d2cec53c2524c333",
+  "subject": "Signals and Systems",
+  "topic": "Noise",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following best describes impulse noise?",
+  "options": [
+   "Short bursts of high-amplitude interference",
+   "Noise caused by temperature fluctuations",
+   "Continuous low-frequency noise",
+   "Gradual signal degradation over time"
+  ],
+  "answer": 0,
+  "solution": "Impulse noise consists of short, high-amplitude bursts of interference.",
+  "question_hi": "निम्नलिखित में से कौन-सा आवेग शोर का सर्वोत्तम वर्णन करता है?",
+  "options_hi": [
+   "उच्च आयाम वाले हस्तक्षेप के छोटे विस्फोट",
+   "तापमान उतार-चढ़ाव से उत्पन्न शोर",
+   "निरंतर निम्न-आवृत्ति शोर",
+   "समय के साथ धीरे-धीरे सिग्नल का क्षरण"
+  ],
+  "solution_hi": "आवेग शोर में उच्च आयाम वाले हस्तक्षेप के छोटे विस्फोट होते हैं।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electronics Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/a-pn-junction-is-formed-using-p-type-and-n-type-se--684790d2986e61a17ba91877/amp",
+  "subject": "Electronic Devices",
+  "topic": "PN junction built-in voltage",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A PN junction is formed using P-type and N-type semiconductors with doping concentrations: NA = 10^12/cm3, ND = 10^10/cm3. Given: Thermal voltage VT = 25 mV, intrinsic carrier concentration ni = 10^6/cm3. What is the built-in voltage V0 across the PN junction?",
+  "options": [
+   "250 ln(10) mV",
+   "125 ln(10) mV",
+   "250 ln(100) V",
+   "500 ln(100) V"
+  ],
+  "answer": 0,
+  "solution": "V0 = VT ln(NA ND/ni^2) = 25 ln(10^22/10^12) mV = 25 ln(10^10) = 250 ln(10) mV.",
+  "question_hi": "एक PN जंक्शन P-प्रकार और N-प्रकार अर्धचालकों से बना है जिनकी डोपिंग सांद्रता NA = 10^12/cm3, ND = 10^10/cm3 है। तापीय वोल्टेज VT = 25 mV, आंतरिक वाहक सांद्रता ni = 10^6/cm3 दी गई है। PN जंक्शन पर अंतर्निहित वोल्टेज V0 कितना है?",
+  "options_hi": [
+   "250 ln(10) mV",
+   "125 ln(10) mV",
+   "250 ln(100) V",
+   "500 ln(100) V"
+  ],
+  "solution_hi": "V0 = VT ln(NA ND/ni^2) = 25 ln(10^22/10^12) mV = 250 ln(10) mV।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electronics Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/which-of-the-following-statements-about-the-energy--68479034b28a6d2338fe4daa/amp",
+  "subject": "Electronic Devices",
+  "topic": "Energy bands",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following statements about the energy band structure of P-type and N-type semiconductors is true?",
+  "options": [
+   "For a N-type semiconductor, the valence band energy is higher than the conduction band energy.",
+   "For a P-type semiconductor, the valence band energy is higher than the conduction band energy.",
+   "For a semiconductor, the energy gap between the conduction band and the valence band is larger than that of an insulator.",
+   "For Si, the energy gap between the conduction band and the valence band is larger than that of Ge."
+  ],
+  "answer": 3,
+  "solution": "Si band gap is about 1.1 eV, larger than Ge at about 0.67 eV; valence band lies below conduction band.",
+  "question_hi": "P-प्रकार और N-प्रकार अर्धचालकों की ऊर्जा बैंड संरचना के बारे में निम्नलिखित में से कौन-सा कथन सत्य है?",
+  "options_hi": [
+   "N-प्रकार अर्धचालक में संयोजकता बैंड की ऊर्जा चालन बैंड से अधिक होती है।",
+   "P-प्रकार अर्धचालक में संयोजकता बैंड की ऊर्जा चालन बैंड से अधिक होती है।",
+   "अर्धचालक में चालन और संयोजकता बैंड के बीच ऊर्जा अंतराल कुचालक से बड़ा होता है।",
+   "Si में चालन और संयोजकता बैंड के बीच ऊर्जा अंतराल Ge से बड़ा होता है।"
+  ],
+  "solution_hi": "Si का बैंड अंतराल लगभग 1.1 eV है, जो Ge के लगभग 0.67 eV से बड़ा है।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electronics Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/which-of-the-following-best-describes-a-semiconduc--6847920621c55dabee25ba20",
+  "subject": "Electronic Devices",
+  "topic": "Semiconductor basics",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following best describes a semiconductor material?",
+  "options": [
+   "A material that behaves as a conductor at low temperatures and as an insulator at high temperatures.",
+   "A material that only conducts electricity at high temperatures.",
+   "A material that allows electric current to pass freely in both directions",
+   "A material that can conduct electricity under certain conditions but not others."
+  ],
+  "answer": 3,
+  "solution": "A semiconductor conducts under certain conditions (doping, temperature, light, bias) but not others.",
+  "question_hi": "निम्नलिखित में से कौन-सा अर्धचालक पदार्थ का सर्वोत्तम वर्णन करता है?",
+  "options_hi": [
+   "वह पदार्थ जो निम्न ताप पर चालक और उच्च ताप पर कुचालक जैसा व्यवहार करता है।",
+   "वह पदार्थ जो केवल उच्च ताप पर विद्युत चालन करता है।",
+   "वह पदार्थ जो विद्युत धारा को दोनों दिशाओं में स्वतंत्र रूप से बहने देता है",
+   "वह पदार्थ जो कुछ परिस्थितियों में विद्युत चालन कर सकता है परंतु अन्य में नहीं।"
+  ],
+  "solution_hi": "अर्धचालक कुछ परिस्थितियों (डोपिंग, ताप, प्रकाश, बायस) में चालन करता है, अन्य में नहीं।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electronics Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/an-npn-transistor-is-configured-to-amplify-an-audi--684791f26e820b894720e262",
+  "subject": "Electronic Devices",
+  "topic": "BJT operation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An NPN transistor is configured to amplify an audio signal. Which of the following statements is correct?",
+  "options": [
+   "The depletion regions of the collector junction and emitter junction are almost equal.",
+   "The emitter junction is reverse biased, and the collector junction is forward biased.",
+   "Very few charge carriers from the emitter recombine in the base region.",
+   "Only a small number of electrons from the emitter cross the collector junction because it is reverse biased."
+  ],
+  "answer": 2,
+  "solution": "In active mode emitter junction is forward biased, collector reverse biased, base is thin and lightly doped so very few emitter carriers recombine in base.",
+  "question_hi": "एक NPN ट्रांजिस्टर ऑडियो सिग्नल को प्रवर्धित करने के लिए लगाया गया है। निम्नलिखित में से कौन-सा कथन सही है?",
+  "options_hi": [
+   "कलेक्टर जंक्शन और एमिटर जंक्शन के अवक्षय क्षेत्र लगभग बराबर होते हैं।",
+   "एमिटर जंक्शन उत्क्रम बायसित और कलेक्टर जंक्शन अग्र बायसित होता है।",
+   "एमिटर से आए बहुत कम आवेश वाहक बेस क्षेत्र में पुनर्संयोजित होते हैं।",
+   "एमिटर के केवल थोड़े इलेक्ट्रॉन कलेक्टर जंक्शन पार करते हैं क्योंकि वह उत्क्रम बायसित है।"
+  ],
+  "solution_hi": "सक्रिय मोड में एमिटर जंक्शन अग्र बायसित, कलेक्टर उत्क्रम बायसित होता है और पतले बेस में बहुत कम पुनर्संयोजन होता है।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electronics Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/bipolar-ram-primarily-utilises-which-type-of-trans--6847908e9d94c70ff5e9f9e6",
+  "subject": "Electronic Devices",
+  "topic": "Bipolar RAM",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Bipolar RAM primarily utilises which type of transistor?",
+  "options": [
+   "CMOS transistors",
+   "Field-effect transistors",
+   "MOSFETs",
+   "BJTs"
+  ],
+  "answer": 3,
+  "solution": "Bipolar RAM cells are built with bipolar junction transistors (BJTs).",
+  "question_hi": "द्विध्रुवी RAM मुख्यतः किस प्रकार के ट्रांजिस्टर का उपयोग करती है?",
+  "options_hi": [
+   "CMOS ट्रांजिस्टर",
+   "क्षेत्र-प्रभाव ट्रांजिस्टर",
+   "MOSFET",
+   "BJT"
+  ],
+  "solution_hi": "द्विध्रुवी RAM सेल द्विध्रुवी जंक्शन ट्रांजिस्टर (BJT) से बनती हैं।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electronics Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/a-full-wave-rectifier-is-designed-using-a-center-t--6847926b8e6e03f976671666",
+  "subject": "Analog Circuits",
+  "topic": "Full-wave rectifier",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A full-wave rectifier is designed using a center-tapped transformer and two diodes. The primary winding of the transformer, with N1 turns, is connected to a 240V (RMS) AC supply, and the secondary winding has N2 turns. What is the approximate rectified DC output voltage (V) if N1/N2 = 15: 1?",
+  "options": [
+   "16/π",
+   "16√2/π",
+   "8√2/π",
+   "8/π"
+  ],
+  "answer": 1,
+  "solution": "Secondary RMS = 240/15 = 16 V, each half 8 V RMS, Vm = 8√2, Vdc = 2Vm/π = 16√2/π V.",
+  "question_hi": "केंद्र-टैप वाले ट्रांसफॉर्मर और दो डायोड से पूर्ण-तरंग दिष्टकारी बनाया गया है। N1 फेरों वाली प्राथमिक कुंडली 240V (RMS) AC आपूर्ति से जुड़ी है और द्वितीयक कुंडली में N2 फेरे हैं। यदि N1/N2 = 15:1 हो तो सन्निकट दिष्टकृत DC निर्गत वोल्टेज (V) कितना है?",
+  "options_hi": [
+   "16/π",
+   "16√2/π",
+   "8√2/π",
+   "8/π"
+  ],
+  "solution_hi": "द्वितीयक RMS = 240/15 = 16 V, प्रत्येक आधा भाग 8 V RMS, Vm = 8√2, Vdc = 2Vm/π = 16√2/π V।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electronics Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/which-of-the-following-cannot-be-done-to-minimise--68478f58a96ea99f850ac0e4",
+  "subject": "Analog Circuits",
+  "topic": "Ripple factor",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following CANNOT be done to minimise the ripple factor in a rectifier?",
+  "options": [
+   "Increasing the inductance of the inductive filter",
+   "Using an inductor in series with the load resistor",
+   "Decreasing the capacitance of the capacitive filter",
+   "Using a capacitor in parallel with the load resistor"
+  ],
+  "answer": 2,
+  "solution": "Decreasing filter capacitance increases ripple; larger L or C and proper filter connection reduce ripple.",
+  "question_hi": "दिष्टकारी में तरंग गुणांक न्यूनतम करने के लिए निम्नलिखित में से क्या नहीं किया जा सकता?",
+  "options_hi": [
+   "प्रेरणिक फिल्टर का प्रेरकत्व बढ़ाना",
+   "लोड प्रतिरोध के श्रेणी में प्रेरक लगाना",
+   "धारितीय फिल्टर की धारिता घटाना",
+   "लोड प्रतिरोध के समांतर संधारित्र लगाना"
+  ],
+  "solution_hi": "फिल्टर धारिता घटाने से तरंग बढ़ती है; बड़ा L या C तरंग घटाता है।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electronics Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/determine-the-dc-current-gain-of-a-common-collecto--68478b51f69f50579361827c",
+  "subject": "Analog Circuits",
+  "topic": "Common-collector gain",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Determine the DC current gain of a common collector (CC) amplifier given: Emitter current (IE) = 3.02 mA, Collector current (IC) = 3 mA.",
+  "options": [
+   "150",
+   "0.99",
+   "99",
+   "151"
+  ],
+  "answer": 3,
+  "solution": "IB = IE - IC = 0.02 mA; CC current gain = IE/IB = 3.02/0.02 = 151.",
+  "question_hi": "सामान्य कलेक्टर (CC) प्रवर्धक का DC धारा लाभ ज्ञात कीजिए, दिया है: एमिटर धारा (IE) = 3.02 mA, कलेक्टर धारा (IC) = 3 mA।",
+  "options_hi": [
+   "150",
+   "0.99",
+   "99",
+   "151"
+  ],
+  "solution_hi": "IB = IE − IC = 0.02 mA; CC धारा लाभ = IE/IB = 3.02/0.02 = 151।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electronics Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/which-of-the-following-options-is-incorrect-for-a--68478b2b28d91eda5593f230/amp",
+  "subject": "Analog Circuits",
+  "topic": "Feedback amplifier",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following options is INCORRECT for a feedback amplifier?",
+  "options": [
+   "In a feedback topology, sampling the output voltage reduces the output impedance.",
+   "In a feedback topology, sampling the output current reduces the output impedance.",
+   "The gain-bandwidth product remains constant for a negative feedback amplifier.",
+   "Negative feedback minimises nonlinear distortion in the amplifier's output."
+  ],
+  "answer": 1,
+  "solution": "Current sampling increases output impedance; voltage sampling reduces it.",
+  "question_hi": "फीडबैक प्रवर्धक के लिए निम्नलिखित में से कौन-सा विकल्प गलत है?",
+  "options_hi": [
+   "फीडबैक टोपोलॉजी में निर्गत वोल्टेज का प्रतिचयन निर्गत प्रतिबाधा घटाता है।",
+   "फीडबैक टोपोलॉजी में निर्गत धारा का प्रतिचयन निर्गत प्रतिबाधा घटाता है।",
+   "ऋणात्मक फीडबैक प्रवर्धक में लाभ-बैंडविड्थ गुणनफल स्थिर रहता है।",
+   "ऋणात्मक फीडबैक प्रवर्धक के निर्गत में अरैखिक विरूपण न्यूनतम करता है।"
+  ],
+  "solution_hi": "धारा प्रतिचयन निर्गत प्रतिबाधा बढ़ाता है; वोल्टेज प्रतिचयन उसे घटाता है।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electronics Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/which-of-the-following-options-is-incorrect-for-a--68478b9363d20c9beb86feec/amp",
+  "subject": "Analog Circuits",
+  "topic": "Voltage-shunt feedback",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following options is INCORRECT for a voltage-shunt feedback amplifier?",
+  "options": [
+   "An inverting operational amplifier uses a voltage-shunt feedback mechanism",
+   "A collector-base bias circuit is an example of a voltage-shunt feedback amplifier.",
+   "A non-inverting op-amp is an example of a voltage-shunt feedback amplifier.",
+   "It is also known as a transresistance amplifier."
+  ],
+  "answer": 2,
+  "solution": "Non-inverting op-amp uses voltage-series feedback, not voltage-shunt.",
+  "question_hi": "वोल्टेज-शंट फीडबैक प्रवर्धक के लिए निम्नलिखित में से कौन-सा विकल्प गलत है?",
+  "options_hi": [
+   "प्रतिलोमन संक्रियात्मक प्रवर्धक वोल्टेज-शंट फीडबैक तंत्र का उपयोग करता है",
+   "कलेक्टर-बेस बायस परिपथ वोल्टेज-शंट फीडबैक प्रवर्धक का उदाहरण है।",
+   "अप्रतिलोमन ऑप-एम्प वोल्टेज-शंट फीडबैक प्रवर्धक का उदाहरण है।",
+   "इसे ट्रांसप्रतिरोध प्रवर्धक भी कहते हैं।"
+  ],
+  "solution_hi": "अप्रतिलोमन ऑप-एम्प वोल्टेज-श्रेणी फीडबैक उपयोग करता है, वोल्टेज-शंट नहीं।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electronics Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/which-of-the-following-options-is-correct-for-an-o--684792c448f393199244ef8d",
+  "subject": "Analog Circuits",
+  "topic": "Op-amp open loop",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following options is correct for an open-loop configuration of an op-amp?",
+  "options": [
+   "The output voltage is linearly proportional to the input voltage",
+   "It has a feedback connection between output and input.",
+   "It has zero output voltage",
+   "It has a very high open-loop voltage gain."
+  ],
+  "answer": 3,
+  "solution": "Open-loop op-amp has very high voltage gain and saturates for small differential input.",
+  "question_hi": "ऑप-एम्प के खुले-लूप विन्यास के लिए निम्नलिखित में से कौन-सा विकल्प सही है?",
+  "options_hi": [
+   "निर्गत वोल्टेज निवेश वोल्टेज के रैखिक समानुपाती होता है",
+   "इसमें निर्गत और निवेश के बीच फीडबैक संयोजन होता है।",
+   "इसका निर्गत वोल्टेज शून्य होता है",
+   "इसका खुला-लूप वोल्टेज लाभ बहुत अधिक होता है।"
+  ],
+  "solution_hi": "खुले-लूप ऑप-एम्प का वोल्टेज लाभ बहुत अधिक होता है और छोटा अंतर निवेश भी संतृप्ति देता है।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electronics Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/a-common-emitter-amplifier-with-a-gain-of-10-is-us--68479117b219c18511f2e030/amp",
+  "subject": "Analog Circuits",
+  "topic": "Oscillator Barkhausen",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A common emitter amplifier with a gain of 10 is used to design an oscillator. What should be the gain and phase shift of the feedback network for sustained oscillation?",
+  "options": [
+   "0.1, 360°",
+   "1, 360°",
+   "0.1, 180°",
+   "10, 180°"
+  ],
+  "answer": 2,
+  "solution": "Barkhausen: Aβ = 1 so β = 0.1; CE gives 180°, feedback must add 180° for total 360°.",
+  "question_hi": "10 लाभ वाला सामान्य एमिटर प्रवर्धक दोलक बनाने में उपयोग होता है। सतत दोलन के लिए फीडबैक नेटवर्क का लाभ और कला विस्थापन कितना होना चाहिए?",
+  "options_hi": [
+   "0.1, 360°",
+   "1, 360°",
+   "0.1, 180°",
+   "10, 180°"
+  ],
+  "solution_hi": "बार्कहाउज़ेन: Aβ = 1 अतः β = 0.1; CE 180° देता है, फीडबैक को 180° और देना चाहिए।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electronics Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/a-superheterodyne-receiver-consists-of-blocks-in-s--68478d3c66aeb1e84f37630c/amp",
+  "subject": "Communications",
+  "topic": "Superheterodyne receiver",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A superheterodyne receiver consists of blocks in sequence as given in the options. Which of them gives the correct order?",
+  "options": [
+   "Antenna → IF Amplifier → Local Oscillator → Mixer → Detector → RF stage → Audio Amplifier",
+   "Antenna → RF stage → Mixer (other input from local oscillator) → IF Amplifier → Detector → Audio Amplifier",
+   "Antenna → Audio Amplifier → IF Amplifier → Mixer → Local Oscillator → Detector",
+   "Antenna → IF Amplifier → Mixer → Detector → Audio Amplifier → Local Oscillator"
+  ],
+  "answer": 1,
+  "solution": "Signal flows antenna, RF stage, mixer with local oscillator, IF amplifier, detector, audio amplifier.",
+  "question_hi": "एक सुपरहेटेरोडाइन रिसीवर में विकल्पों में दिए क्रम में ब्लॉक होते हैं। कौन-सा सही क्रम देता है?",
+  "options_hi": [
+   "एंटीना → IF प्रवर्धक → स्थानीय दोलक → मिक्सर → संसूचक → RF चरण → ऑडियो प्रवर्धक",
+   "एंटीना → RF चरण → मिक्सर (दूसरा निवेश स्थानीय दोलक से) → IF प्रवर्धक → संसूचक → ऑडियो प्रवर्धक",
+   "एंटीना → ऑडियो प्रवर्धक → IF प्रवर्धक → मिक्सर → स्थानीय दोलक → संसूचक",
+   "एंटीना → IF प्रवर्धक → मिक्सर → संसूचक → ऑडियो प्रवर्धक → स्थानीय दोलक"
+  ],
+  "solution_hi": "सिग्नल एंटीना, RF चरण, स्थानीय दोलक सहित मिक्सर, IF प्रवर्धक, संसूचक, ऑडियो प्रवर्धक से जाता है।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electronics Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/which-of-the-following-statements-isare-correct-r--6847917fbf0d6562da2127d6",
+  "subject": "Communications",
+  "topic": "FM vs AM",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which of the following statements is/are correct regarding Frequency Modulation (FM) and Amplitude Modulation (AM)? a) FM provides better noise immunity. b) AM requires lower bandwidth than FM. c) FM utilises transmitted power more efficiently.",
+  "options": [
+   "Only a and c",
+   "a, b and c",
+   "Only a",
+   "Only b"
+  ],
+  "answer": 1,
+  "solution": "FM has better noise immunity and constant-envelope power use; AM needs lower bandwidth than FM.",
+  "question_hi": "आवृत्ति मॉडुलन (FM) और आयाम मॉडुलन (AM) के बारे में कौन-सा/से कथन सही है/हैं? a) FM बेहतर शोर प्रतिरक्षा देता है। b) AM को FM से कम बैंडविड्थ चाहिए। c) FM प्रेषित शक्ति का अधिक कुशल उपयोग करता है।",
+  "options_hi": [
+   "केवल a और c",
+   "a, b और c",
+   "केवल a",
+   "केवल b"
+  ],
+  "solution_hi": "FM में बेहतर शोर प्रतिरक्षा और स्थिर आवरण शक्ति उपयोग है; AM को FM से कम बैंडविड्थ चाहिए।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electronics Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/select-the-correct-statements-regarding-a-voltag--68478a35b219c18511f2bbff",
+  "subject": "Communications",
+  "topic": "PLL VCO",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Select the correct statement(s) regarding a voltage controlled oscillator (VCO) in a phase lock loop. S1: The control-voltage is applied at the input of a VCO. S2: Phase detector compared the VCO frequency with the input frequency.",
+  "options": [
+   "Both S1 and S2",
+   "Only S2",
+   "Only S1",
+   "Neither S1 nor S2"
+  ],
+  "answer": 0,
+  "solution": "Control voltage drives VCO input; phase detector compares VCO output phase/frequency with input.",
+  "question_hi": "फेज़ लॉक लूप में वोल्टेज नियंत्रित दोलक (VCO) के बारे में सही कथन चुनिए। S1: नियंत्रण-वोल्टेज VCO के निवेश पर लगाया जाता है। S2: फेज़ संसूचक VCO आवृत्ति की तुलना निवेश आवृत्ति से करता है।",
+  "options_hi": [
+   "S1 और S2 दोनों",
+   "केवल S2",
+   "केवल S1",
+   "न S1 न S2"
+  ],
+  "solution_hi": "नियंत्रण वोल्टेज VCO निवेश चलाता है; फेज़ संसूचक VCO निर्गत की तुलना निवेश से करता है।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electronics Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/which-of-the-following-isare-true-about-demodulat--68478ff2dcc443e708b2a5bf/amp",
+  "subject": "Communications",
+  "topic": "Demodulation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following is/are true about demodulation? a) It is performed at the transmitting end. b) It is performed at the receiving end. c) It recovers the original information signal from the modulated carrier wave.",
+  "options": [
+   "Only b",
+   "Only a and c",
+   "Only b and c",
+   "Only a"
+  ],
+  "answer": 2,
+  "solution": "Demodulation is done at receiver and recovers original information from modulated carrier.",
+  "question_hi": "विमॉडुलन के बारे में कौन-सा/से सत्य है/हैं? a) यह प्रेषण सिरे पर होता है। b) यह अभिग्रहण सिरे पर होता है। c) यह मॉडुलित वाहक तरंग से मूल सूचना सिग्नल पुनः प्राप्त करता है।",
+  "options_hi": [
+   "केवल b",
+   "केवल a और c",
+   "केवल b और c",
+   "केवल a"
+  ],
+  "solution_hi": "विमॉडुलन रिसीवर पर होता है और मॉडुलित वाहक से मूल सूचना पुनः प्राप्त करता है।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electronics Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/what-is-the-primary-role-of-a-modulator-in-a-commu--68478b18f69f505793618159",
+  "subject": "Communications",
+  "topic": "Modulator",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the primary role of a modulator in a communication system?",
+  "options": [
+   "To filter out noise from the received signal",
+   "To amplify the transmitted signal",
+   "To extract the message signal from the carrier wave",
+   "To superimpose the message signal onto the carrier wave"
+  ],
+  "answer": 3,
+  "solution": "A modulator superimposes message signal onto carrier wave for transmission.",
+  "question_hi": "संचार प्रणाली में मॉडुलेटर की प्राथमिक भूमिका क्या है?",
+  "options_hi": [
+   "प्राप्त सिग्नल से शोर छानना",
+   "प्रेषित सिग्नल को प्रवर्धित करना",
+   "वाहक तरंग से संदेश सिग्नल निकालना",
+   "संदेश सिग्नल को वाहक तरंग पर अध्यारोपित करना"
+  ],
+  "solution_hi": "मॉडुलेटर संदेश सिग्नल को प्रेषण हेतु वाहक तरंग पर अध्यारोपित करता है।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electronics Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/what-is-the-typical-maximum-frequency-deviation-fo--684793fc200cedc6a5e8b80d",
+  "subject": "Communications",
+  "topic": "WBFM deviation",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What is the typical maximum frequency deviation for Wide Band FM (WBFM) used in FM broadcasting?",
+  "options": [
+   "25 kHz",
+   "105 kHz",
+   "75 kHz",
+   "5 kHz"
+  ],
+  "answer": 2,
+  "solution": "FM broadcast WBFM maximum deviation is typically 75 kHz.",
+  "question_hi": "FM प्रसारण में प्रयुक्त वाइड बैंड FM (WBFM) का विशिष्ट अधिकतम आवृत्ति विचलन कितना है?",
+  "options_hi": [
+   "25 kHz",
+   "105 kHz",
+   "75 kHz",
+   "5 kHz"
+  ],
+  "solution_hi": "FM प्रसारण WBFM का अधिकतम विचलन सामान्यतः 75 kHz होता है।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electronics Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/which-type-of-am-signal-is-generated-using-only-ba--68478f7bfae4a0f7cc0baf71/amp",
+  "subject": "Communications",
+  "topic": "DSB-SC generation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Which type of AM signal is generated using only balanced modulator and/or ring modulator without using any additional processing?",
+  "options": [
+   "Single Sideband Suppressed Carrier (SSB-SC)",
+   "Vestigial Sideband Modulation (VSB)",
+   "Double Sideband Suppressed Carrier (DSB-SC)",
+   "Wideband FM Signal"
+  ],
+  "answer": 2,
+  "solution": "Balanced/ring modulator directly produces DSB-SC; SSB/VSB need extra filtering or phasing.",
+  "question_hi": "बिना अतिरिक्त प्रसंस्करण केवल संतुलित मॉडुलेटर और/या रिंग मॉडुलेटर से किस प्रकार का AM सिग्नल बनता है?",
+  "options_hi": [
+   "एकल साइडबैंड दमित वाहक (SSB-SC)",
+   "अवशेषी साइडबैंड मॉडुलन (VSB)",
+   "द्वि साइडबैंड दमित वाहक (DSB-SC)",
+   "वाइडबैंड FM सिग्नल"
+  ],
+  "solution_hi": "संतुलित/रिंग मॉडुलेटर सीधे DSB-SC बनाता है; SSB/VSB को अतिरिक्त छानन चाहिए।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electronics Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/which-device-connects-multiple-networks-and-determ--68479020c790d20d9cbc8f30/amp",
+  "subject": "Computer Networks",
+  "topic": "Router",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which device connects multiple networks and determines the best path for data to travel?",
+  "options": [
+   "Switch",
+   "Router",
+   "Bridge",
+   "Hub"
+  ],
+  "answer": 1,
+  "solution": "A router interconnects networks and selects best path using routing tables.",
+  "question_hi": "कौन-सी युक्ति कई नेटवर्क जोड़ती है और डेटा के लिए सर्वोत्तम पथ तय करती है?",
+  "options_hi": [
+   "स्विच",
+   "राउटर",
+   "ब्रिज",
+   "हब"
+  ],
+  "solution_hi": "राउटर नेटवर्कों को जोड़ता है और रूटिंग तालिका से सर्वोत्तम पथ चुनता है।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electronics Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/which-of-the-following-network-types-is-ideal-for--684791c1b28a6d2338fe5a05/amp",
+  "subject": "Computer Networks",
+  "topic": "WAN",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following network types is ideal for connecting branches of a company located in different cities?",
+  "options": [
+   "MAN",
+   "PAN",
+   "WAN",
+   "LAN"
+  ],
+  "answer": 2,
+  "solution": "Different cities need a wide area network (WAN).",
+  "question_hi": "विभिन्न शहरों में स्थित कंपनी की शाखाओं को जोड़ने के लिए कौन-सा नेटवर्क प्रकार आदर्श है?",
+  "options_hi": [
+   "MAN",
+   "PAN",
+   "WAN",
+   "LAN"
+  ],
+  "solution_hi": "विभिन्न शहरों के लिए वाइड एरिया नेटवर्क (WAN) चाहिए।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electronics Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/what-happens-to-the-output-of-a-jk-flip-flop-when--68478fa48e6e03f9766702af",
+  "subject": "Digital Circuits",
+  "topic": "JK flip-flop",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "What happens to the output of a JK Flip-Flop when J = 1, K = 1, and clock is active?",
+  "options": [
+   "It resets",
+   "It remains unchanged.",
+   "It sets.",
+   "It toggles."
+  ],
+  "answer": 3,
+  "solution": "JK with J=K=1 toggles output on active clock edge.",
+  "question_hi": "जब J = 1, K = 1 और क्लॉक सक्रिय हो तो JK फ्लिप-फ्लॉप के निर्गत का क्या होता है?",
+  "options_hi": [
+   "यह रीसेट होता है",
+   "यह अपरिवर्तित रहता है।",
+   "यह सेट होता है।",
+   "यह टॉगल होता है।"
+  ],
+  "solution_hi": "J=K=1 पर JK सक्रिय क्लॉक किनारे पर निर्गत टॉगल करता है।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electronics Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/which-of-the-following-is-true-about-the-behaviour--68479001e87bd4f0fecc096f/amp",
+  "subject": "Digital Circuits",
+  "topic": "D flip-flop",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which of the following is true about the behaviour of a D Flip-Flop when the clock input is NOT transitioning?",
+  "options": [
+   "The output remains at the last value.",
+   "The output is undefined.",
+   "The output will always be zero",
+   "The output follows the input."
+  ],
+  "answer": 0,
+  "solution": "Edge-triggered D flip-flop holds last value when no clock transition occurs.",
+  "question_hi": "जब क्लॉक निवेश संक्रमण नहीं कर रहा हो तो D फ्लिप-फ्लॉप के व्यवहार के बारे में कौन-सा सत्य है?",
+  "options_hi": [
+   "निर्गत अंतिम मान पर रहता है।",
+   "निर्गत अपरिभाषित होता है।",
+   "निर्गत सदैव शून्य होगा",
+   "निर्गत निवेश का अनुसरण करता है।"
+  ],
+  "solution_hi": "किनारा-प्रेरित D फ्लिप-फ्लॉप क्लॉक संक्रमण न होने पर अंतिम मान धारण करता है।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electronics Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/for-a-2-to-1-multiplexer-with-inputs-i0-0-i1--68478a98c790d20d9cbc723f",
+  "subject": "Digital Circuits",
+  "topic": "Multiplexer",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "For a 2-to-1 Multiplexer with inputs I0 = 0, I1 = 1, and select line S = 1, what is the value of the output Y?",
+  "options": [
+   "0",
+   "0.5",
+   "1",
+   "Undefined"
+  ],
+  "answer": 2,
+  "solution": "S=1 selects I1, so Y = I1 = 1.",
+  "question_hi": "I0 = 0, I1 = 1 और चयन लाइन S = 1 वाले 2-से-1 मल्टीप्लेक्सर के निर्गत Y का मान क्या है?",
+  "options_hi": [
+   "0",
+   "0.5",
+   "1",
+   "अपरिभाषित"
+  ],
+  "solution_hi": "S=1, I1 चुनता है, अतः Y = I1 = 1।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electronics Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/the-8085-microprocessor-is-a-_____-pin-ic--684789dc48f393199244b80a/amp",
+  "subject": "Digital Circuits",
+  "topic": "8085 microprocessor",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The 8085 microprocessor is a _____ pin IC.",
+  "options": [
+   "20",
+   "45",
+   "40",
+   "30"
+  ],
+  "answer": 2,
+  "solution": "8085 is a 40-pin DIP IC.",
+  "question_hi": "8085 माइक्रोप्रोसेसर _____ पिन IC है।",
+  "options_hi": [
+   "20",
+   "45",
+   "40",
+   "30"
+  ],
+  "solution_hi": "8085 एक 40-पिन DIP IC है।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electronics Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/in-8085-mpu-to-operate-a-system-at-3-mhz-the-crys--684792e319aad1d95e6ad828/amp",
+  "subject": "Digital Circuits",
+  "topic": "8085 crystal",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In 8085 MPU to operate a system at 3 MHz, the crystal connected to pins X1 and X2 should have a frequency of _____.",
+  "options": [
+   "4 MHz",
+   "3 MHz",
+   "1.5 MHz",
+   "6 MHz"
+  ],
+  "answer": 3,
+  "solution": "8085 internal clock is half crystal frequency, so crystal = 2 x 3 = 6 MHz.",
+  "question_hi": "8085 MPU में तंत्र को 3 MHz पर चलाने के लिए पिन X1 और X2 से जुड़े क्रिस्टल की आवृत्ति _____ होनी चाहिए।",
+  "options_hi": [
+   "4 MHz",
+   "3 MHz",
+   "1.5 MHz",
+   "6 MHz"
+  ],
+  "solution_hi": "8085 आंतरिक क्लॉक क्रिस्टल आवृत्ति की आधी होती है, अतः क्रिस्टल = 2 × 3 = 6 MHz।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electronics Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/which-adc-type-is-known-for-its-high-speed-but-rel--6847909c19aad1d95e6ac90b",
+  "subject": "Digital Circuits",
+  "topic": "Flash ADC",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "Which ADC type is known for its high speed but relatively low resolution?",
+  "options": [
+   "Flash ADC",
+   "Sigma-Delta ADC",
+   "Successive Approximation ADC",
+   "Dual-Slope ADC"
+  ],
+  "answer": 0,
+  "solution": "Flash ADC uses parallel comparators, fastest but limited resolution.",
+  "question_hi": "कौन-सा ADC प्रकार उच्च गति परंतु अपेक्षाकृत कम विभेदन के लिए जाना जाता है?",
+  "options_hi": [
+   "फ्लैश ADC",
+   "सिग्मा-डेल्टा ADC",
+   "क्रमिक सन्निकटन ADC",
+   "द्वि-ढलान ADC"
+  ],
+  "solution_hi": "फ्लैश ADC समांतर तुलनित्र उपयोग करता है, सबसे तेज़ परंतु सीमित विभेदन वाला है।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electrical Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/two-capacitors-a-and-b-are-connected-in-series-acr--6846cde116922829d9be1cec",
+  "subject": "Electric Circuits",
+  "topic": "Series capacitors",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Two capacitors A and B are connected in series across a 200 V DC supply. The PD across A is 60 V. This PD is increased to 80 V when a 3 μF capacitor is connected in parallel with B. Calculate the capacitance of B.",
+  "options": [
+   "7.8 µF",
+   "3.5 µF",
+   "5.4 µF",
+   "2.7 µF"
+  ],
+  "answer": 2,
+  "solution": "Initially VA/VB=60/140=CB/CA. Later 80/120=(CB+3)/CA. Dividing gives CB=5.4 µF.",
+  "question_hi": "दो संधारित्र A और B 200 V DC आपूर्ति के श्रेणी में जुड़े हैं। A पर विभवांतर 60 V है। जब B के समांतर 3 μF संधारित्र जोड़ा जाता है तो यह विभवांतर 80 V हो जाता है। B की धारिता ज्ञात कीजिए।",
+  "options_hi": [
+   "7.8 µF",
+   "3.5 µF",
+   "5.4 µF",
+   "2.7 µF"
+  ],
+  "solution_hi": "प्रारंभ में VA/VB=60/140=CB/CA। बाद में 80/120=(CB+3)/CA। भाग देने पर CB=5.4 µF।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electrical Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/the-real-part-of-admittance-in-phasor-form-is-call--6846c86f3dd5b3d40b9bd77b/amp",
+  "subject": "Electric Circuits",
+  "topic": "Admittance",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The real part of admittance in phasor form is called _______ and the imaginary part is called _________.",
+  "options": [
+   "impedance; reactance",
+   "reactance; conductance",
+   "resistance; reactance",
+   "conductance; susceptance"
+  ],
+  "answer": 3,
+  "solution": "Y = G + jB; G is conductance, B is susceptance.",
+  "question_hi": "फेज़र रूप में प्रवेश्यता का वास्तविक भाग _______ और काल्पनिक भाग _________ कहलाता है।",
+  "options_hi": [
+   "प्रतिबाधा; प्रतिघात",
+   "प्रतिघात; चालकता",
+   "प्रतिरोध; प्रतिघात",
+   "चालकता; ससेप्टेंस"
+  ],
+  "solution_hi": "Y = G + jB; G चालकता और B ससेप्टेंस है।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electrical Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/in-a-three-phase-balanced-system-if-the-phase-vol--6846cfc7386678cf09e197b7/amp",
+  "subject": "Electric Circuits",
+  "topic": "Three-phase phasors",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a three-phase balanced system, if the phase voltage is represented as VA = 230 ∠0°, then the voltage for phase B will be _____.",
+  "options": [
+   "VB = 230∠90°",
+   "VB = 230∠120°",
+   "VB = 230∠-120°",
+   "VB = 230∠100°"
+  ],
+  "answer": 2,
+  "solution": "Balanced phases are 120° apart; B lags A by 120°, so VB = 230∠-120°.",
+  "question_hi": "तीन-फेज़ संतुलित तंत्र में यदि फेज़ वोल्टेज VA = 230 ∠0° हो, तो फेज़ B का वोल्टेज _____ होगा।",
+  "options_hi": [
+   "VB = 230∠90°",
+   "VB = 230∠120°",
+   "VB = 230∠-120°",
+   "VB = 230∠100°"
+  ],
+  "solution_hi": "संतुलित फेज़ 120° अलग होते हैं; B, A से 120° पीछे है, अतः VB = 230∠-120°।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electrical Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/if-a-straight-long-conductor-is-carrying-current--6846cabf0473d6a633f9feaf",
+  "subject": "Electric Circuits",
+  "topic": "Magnetic field of conductor",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "If a straight long conductor is carrying current, the magnetic lines of force will be:",
+  "options": [
+   "only anticlockwise around the conductor",
+   "only clockwise around the conductor",
+   "concentric circles clockwise/anticlockwise around the conductor",
+   "in straight line across the conductor"
+  ],
+  "answer": 2,
+  "solution": "Magnetic field lines are concentric circles around conductor, direction by right-hand rule.",
+  "question_hi": "यदि सीधा लंबा चालक धारा ले जा रहा हो, तो चुंबकीय बल रेखाएँ होंगी:",
+  "options_hi": [
+   "केवल चालक के चारों ओर वामावर्त",
+   "केवल चालक के चारों ओर दक्षिणावर्त",
+   "चालक के चारों ओर दक्षिणावर्त/वामावर्त संकेन्द्रित वृत्त",
+   "चालक के आर-पार सीधी रेखा में"
+  ],
+  "solution_hi": "चुंबकीय क्षेत्र रेखाएँ चालक के चारों ओर संकेन्द्रित वृत्त होती हैं, दिशा दाएँ हाथ नियम से मिलती है।"
+ },
+ {
+  "exam": "RRB-JE",
+  "year": 2025,
+  "source": "RRB JE CBT 2 Electrical Engineering ReExam Official Paper (Held On: 04 Jun, 2025) - Testbook: https://testbook.com/question-answer/the-load-on-a-power-plant-on-a-typical-day-is-as-g--6846c75ebc5abc743ac25e8b/amp",
+  "subject": "Electrical Engineering",
+  "topic": "Load factor",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The load on a power plant on a typical day is as given in the following table. Time: 0-6, 6-9, 9-18, 18-22, 22-24; Load (MW): 2, 40, 80, 100, 25. Find the load factor of the plant.",
+  "options": [
+   "55%",
+   "40%",
+   "50%",
+   "80%"
+  ],
+  "answer": 0,
+  "solution": "Energy = 12+120+720+400+50 = 1302 MWh; average = 54.25 MW; load factor = 54.25/100 ≈ 55%.",
+  "question_hi": "एक विशिष्ट दिन में विद्युत संयंत्र पर लोड तालिका अनुसार है। समय: 0-6, 6-9, 9-18, 18-22, 22-24; लोड (MW): 2, 40, 80, 100, 25। संयंत्र का लोड गुणांक ज्ञात कीजिए।",
+  "options_hi": [
+   "55%",
+   "40%",
+   "50%",
+   "80%"
+  ],
+  "solution_hi": "ऊर्जा = 12+120+720+400+50 = 1302 MWh; औसत = 54.25 MW; लोड गुणांक = 54.25/100 ≈ 55%।"
+ }
+]

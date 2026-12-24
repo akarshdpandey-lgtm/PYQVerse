@@ -1,0 +1,80 @@
+[
+ {
+  "exam": "GATE-CE",
+  "year": 2020,
+  "source": "GATE CE 2020 Set 1 | https://questions.examside.com/past-years/year-wise/gate/gate-ce/gate-ce-2020-set-1/mvu7f324 | answer per source explanation, independently verified",
+  "subject": "Engineering Mathematics",
+  "topic": "Numerical Methods",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A continuous function f(x) is defined. If the third derivative at x_i is to be computed by using the fourth order central finite-divided-difference scheme (with step length = h), the correct formula is",
+  "options": [
+   "[f(x_{i+3}) - 8f(x_{i+2}) + 13f(x_{i+1}) + 13f(x_{i-1}) - 8f(x_{i-2}) - f(x_{i-3})] / (8h^3)",
+   "[f(x_{i+3}) - 8f(x_{i+2}) - 13f(x_{i+1}) + 13f(x_{i-1}) + 8f(x_{i-2}) + f(x_{i-3})] / (8h^3)",
+   "[-f(x_{i+3}) - 8f(x_{i+2}) - 13f(x_{i+1}) + 13f(x_{i-1}) + 8f(x_{i-2}) - f(x_{i-3})] / (8h^3)",
+   "[-f(x_{i+3}) + 8f(x_{i+2}) - 13f(x_{i+1}) + 13f(x_{i-1}) - 8f(x_{i-2}) + f(x_{i-3})] / (8h^3)"
+  ],
+  "answer": 3,
+  "solution": "The third derivative needs an antisymmetric combination about x_i. The fourth-order central scheme uses coefficients -1, 8, -13, 0, 13, -8, 1 over 8h^3. Hence option D.",
+  "question_hi": "एक संतत फलन f(x) परिभाषित है। यदि x_i पर तृतीय अवकलज चतुर्थ-क्रम केंद्रीय परिमित-विभाजित-अंतर योजना (चरण लंबाई = h) द्वारा ज्ञात किया जाना है, तो सही सूत्र है",
+  "options_hi": [
+   "[f(x_{i+3}) - 8f(x_{i+2}) + 13f(x_{i+1}) + 13f(x_{i-1}) - 8f(x_{i-2}) - f(x_{i-3})] / (8h^3)",
+   "[f(x_{i+3}) - 8f(x_{i+2}) - 13f(x_{i+1}) + 13f(x_{i-1}) + 8f(x_{i-2}) + f(x_{i-3})] / (8h^3)",
+   "[-f(x_{i+3}) - 8f(x_{i+2}) - 13f(x_{i+1}) + 13f(x_{i-1}) + 8f(x_{i-2}) - f(x_{i-3})] / (8h^3)",
+   "[-f(x_{i+3}) + 8f(x_{i+2}) - 13f(x_{i+1}) + 13f(x_{i-1}) - 8f(x_{i-2}) + f(x_{i-3})] / (8h^3)"
+  ],
+  "solution_hi": "तृतीय अवकलज के लिए x_i के सापेक्ष प्रतिसममित संयोजन आवश्यक है। चतुर्थ-क्रम केंद्रीय योजना में गुणांक -1, 8, -13, 0, 13, -8, 1 बटा 8h^3 होते हैं। अतः विकल्प D सही है।"
+ },
+ {
+  "exam": "GATE-CE",
+  "year": 2020,
+  "source": "GATE CE 2020 Set 1 | https://questions.examside.com/past-years/year-wise/gate/gate-ce/gate-ce-2020-set-1/mvuahlhi | answer per source explanation, independently verified",
+  "subject": "Engineering Mathematics",
+  "topic": "Numerical Methods",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The true value of ln(2) is 0.69. If the value of ln(2) is obtained by linear interpolation between ln(1) and ln(6), the percentage of absolute error (round off to the nearest integer), is",
+  "options": [
+   "35",
+   "69",
+   "48",
+   "84"
+  ],
+  "answer": 2,
+  "solution": "ln(1) = 0 and ln(6) = 1.79, so interpolation gives ln(2) approx 0 + (1.79/5)(1) = 0.358. Error = (0.69 - 0.358)/0.69 x 100 approx 48 percent. Hence option C.",
+  "question_hi": "ln(2) का सत्य मान 0.69 है। यदि ln(2) का मान ln(1) और ln(6) के बीच रैखिक अंतर्वेशन द्वारा प्राप्त किया जाता है, तो निरपेक्ष त्रुटि का प्रतिशत (निकटतम पूर्णांक तक) है",
+  "options_hi": [
+   "35",
+   "69",
+   "48",
+   "84"
+  ],
+  "solution_hi": "ln(1) = 0 और ln(6) = 1.79 है, इसलिए अंतर्वेशन से ln(2) लगभग 0.358 मिलता है। त्रुटि = (0.69 - 0.358)/0.69 x 100 लगभग 48 प्रतिशत है। अतः विकल्प C सही है।"
+ },
+ {
+  "exam": "GATE-CE",
+  "year": 2020,
+  "source": "GATE CE 2020 Set 1 | https://questions.examside.com/past-years/year-wise/gate/gate-ce/gate-ce-2020-set-1/mvuahlhi | answer per source explanation, independently verified",
+  "subject": "Engineering Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For the ordinary differential equation d2x/dt2 - 5 dx/dt + 6x = 0, with initial conditions x(0) = 0 and dx/dt(0) = 10, the solution is",
+  "options": [
+   "10e^(2t) + 10e^(3t)",
+   "5e^(2t) + 6e^(3t)",
+   "-10e^(2t) + 10e^(3t)",
+   "-5e^(2t) + 6e^(3t)"
+  ],
+  "answer": 2,
+  "solution": "The auxiliary roots are 2 and 3, so x = C1 e^(2t) + C2 e^(3t). x(0) = 0 gives C1 + C2 = 0 and x'(0) = 10 gives 2C1 + 3C2 = 10, hence C2 = 10, C1 = -10. Hence option C.",
+  "question_hi": "साधारण अवकल समीकरण d2x/dt2 - 5 dx/dt + 6x = 0 के लिए, प्रारंभिक शर्तों x(0) = 0 और dx/dt(0) = 10 के साथ, हल है",
+  "options_hi": [
+   "10e^(2t) + 10e^(3t)",
+   "5e^(2t) + 6e^(3t)",
+   "-10e^(2t) + 10e^(3t)",
+   "-5e^(2t) + 6e^(3t)"
+  ],
+  "solution_hi": "सहायक मूल 2 और 3 हैं, इसलिए x = C1 e^(2t) + C2 e^(3t) है। x(0) = 0 से C1 + C2 = 0 और x'(0) = 10 से 2C1 + 3C2 = 10 मिलता है, इसलिए C2 = 10, C1 = -10 है। अतः विकल्प C सही है।"
+ }
+]

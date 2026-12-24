@@ -1,0 +1,288 @@
+[
+ {
+  "exam": "CSIR-NET",
+  "subject": "Physics",
+  "topic": "Experimental Methods",
+  "year": 2011,
+  "type": "MCQ",
+  "question": "A battery powers two circuits C1 and C2. The total current I drawn from the battery is estimated by measuring the currents I1 and I2 through the individual circuits. If I1 and I2 are both 200 mA and if the errors in their measurement are 3 mA and 4 mA respectively, the error in the estimate of I is",
+  "options": [
+   "7.0 mA",
+   "7.5 mA",
+   "5.0 mA",
+   "10.5 mA"
+  ],
+  "answer": 2,
+  "difficulty": 1,
+  "solution": "Independent errors add in quadrature: sqrt(3^2 + 4^2) = 5.0 mA.",
+  "source": "CSIR NET Physical Sciences December 2011 Q42; answer verified by solving https://www.crackpyq.com/csir-net/physical-sciences/2011-december-question-paper-solutions",
+  "question_hi": "एक बैटरी दो परिपथों C1 और C2 को शक्ति देती है। बैटरी से ली गई कुल धारा I का आकलन अलग-अलग परिपथों की धाराओं I1 और I2 को मापकर किया जाता है। यदि I1 और I2 दोनों 200 mA हैं और उनके मापन में त्रुटियाँ क्रमशः 3 mA और 4 mA हैं, तो I के आकलन में त्रुटि है",
+  "options_hi": [
+   "7.0 mA",
+   "7.5 mA",
+   "5.0 mA",
+   "10.5 mA"
+  ],
+  "solution_hi": "स्वतंत्र त्रुटियाँ वर्ग-योग से जुड़ती हैं: sqrt(3^2 + 4^2) = 5.0 mA।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "subject": "Physics",
+  "topic": "Particle Physics",
+  "year": 2011,
+  "type": "MCQ",
+  "question": "An electron of energy 27 GeV collides head-on with a proton of energy 820 GeV. The heaviest particle which can be produced in this collision has mass close to",
+  "options": [
+   "300 GeV",
+   "821 GeV",
+   "850 GeV",
+   "1127 GeV"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "Centre-of-mass energy sqrt(s) ≈ sqrt(4 x 27 x 820) GeV ≈ 298 GeV, close to 300 GeV.",
+  "source": "CSIR NET Physical Sciences December 2011 Q47; answer verified by solving https://www.crackpyq.com/csir-net/physical-sciences/2011-december-question-paper-solutions",
+  "question_hi": "27 GeV ऊर्जा का इलेक्ट्रॉन 820 GeV ऊर्जा के प्रोटॉन से आमने-सामने टकराता है। इस टक्कर में उत्पन्न हो सकने वाले सबसे भारी कण का द्रव्यमान निकट है",
+  "options_hi": [
+   "300 GeV",
+   "821 GeV",
+   "850 GeV",
+   "1127 GeV"
+  ],
+  "solution_hi": "द्रव्यमान-केंद्र ऊर्जा sqrt(s) ≈ sqrt(4 x 27 x 820) GeV ≈ 298 GeV, जो 300 GeV के निकट है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "subject": "Physics",
+  "topic": "Mathematical Methods",
+  "year": 2011,
+  "type": "MCQ",
+  "question": "The function f(x) = 1 for 2n <= x <= 2n+1 and f(x) = 0 for 2n+1 <= x <= 2n+2, where n = 0, 1, 2, ..., has Laplace transform",
+  "options": [
+   "(1 + e^{-s})/s",
+   "(1 - e^{-s})/s",
+   "1/(s(1 + e^{-s}))",
+   "1/(s(1 - e^{-s}))"
+  ],
+  "answer": 2,
+  "difficulty": 2,
+  "solution": "Period is 2. Transform = [integral_0^1 e^{-sx} dx] / (1 - e^{-2s}) = (1 - e^{-s})/(s(1 - e^{-2s})) = 1/(s(1 + e^{-s})).",
+  "source": "CSIR NET Physical Sciences December 2011 Q53; answer verified by solving https://www.crackpyq.com/csir-net/physical-sciences/2011-december-question-paper-solutions",
+  "question_hi": "फलन f(x) = 1 (2n <= x <= 2n+1 के लिए) और f(x) = 0 (2n+1 <= x <= 2n+2 के लिए), जहाँ n = 0, 1, 2, ..., का लाप्लास रूपांतरण है",
+  "options_hi": [
+   "(1 + e^{-s})/s",
+   "(1 - e^{-s})/s",
+   "1/(s(1 + e^{-s}))",
+   "1/(s(1 - e^{-s}))"
+  ],
+  "solution_hi": "आवर्तकाल 2 है। रूपांतरण = [integral_0^1 e^{-sx} dx] / (1 - e^{-2s}) = (1 - e^{-s})/(s(1 - e^{-2s})) = 1/(s(1 + e^{-s}))।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "subject": "Physics",
+  "topic": "Mathematical Methods",
+  "year": 2011,
+  "type": "MCQ",
+  "question": "The principal value of the real integral I = integral_{-3}^{+3} dx/(x^2 + 3x + 2) is",
+  "options": [
+   "3π/2",
+   "ln(2/5)",
+   "infinity",
+   "0"
+  ],
+  "answer": 1,
+  "difficulty": 3,
+  "solution": "1/((x+1)(x+2)) = 1/(x+1) - 1/(x+2). Principal value = [ln|(x+1)/(x+2)|] from -3 to 3 = ln(4/5) - ln 2 = ln(2/5).",
+  "source": "CSIR NET Physical Sciences December 2011 Q56; answer verified by solving https://www.crackpyq.com/csir-net/physical-sciences/2011-december-question-paper-solutions",
+  "question_hi": "वास्तविक समाकल I = integral_{-3}^{+3} dx/(x^2 + 3x + 2) का मुख्य मान है",
+  "options_hi": [
+   "3π/2",
+   "ln(2/5)",
+   "अनंत",
+   "0"
+  ],
+  "solution_hi": "1/((x+1)(x+2)) = 1/(x+1) - 1/(x+2)। मुख्य मान = [ln|(x+1)/(x+2)|] -3 से 3 तक = ln(4/5) - ln 2 = ln(2/5)।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "subject": "Physics",
+  "topic": "Quantum Mechanics",
+  "year": 2011,
+  "type": "MCQ",
+  "question": "The wave function of a particle at time t = 0 is |ψ(0)> = (1/sqrt(2))(|u1> + |u2>), where |u1> and |u2> are normalized eigenstates with eigenvalues E1 and E2 respectively (E2 > E1). The shortest time after which |ψ(t)> will become orthogonal to |ψ(0)> is",
+  "options": [
+   "-ħπ/(2(E2 - E1))",
+   "ħπ/(E2 - E1)",
+   "sqrt(2) ħπ/(E2 - E1)",
+   "2ħπ/(E2 - E1)"
+  ],
+  "answer": 1,
+  "difficulty": 2,
+  "solution": "Overlap is (e^{-iE1 t/ħ} + e^{-iE2 t/ħ})/2, zero first when (E2-E1)t/ħ = π, i.e. t = ħπ/(E2-E1).",
+  "source": "CSIR NET Physical Sciences December 2011 Q61; answer verified by solving https://www.crackpyq.com/csir-net/physical-sciences/2011-december-question-paper-solutions",
+  "question_hi": "समय t = 0 पर कण का तरंग फलन |ψ(0)> = (1/sqrt(2))(|u1> + |u2>) है, जहाँ |u1> और |u2> क्रमशः आइगेनमान E1 और E2 (E2 > E1) वाली प्रसामान्यीकृत आइगेन अवस्थाएँ हैं। वह न्यूनतम समय जिसके बाद |ψ(t)>, |ψ(0)> के लंबवत हो जाएगा, है",
+  "options_hi": [
+   "-ħπ/(2(E2 - E1))",
+   "ħπ/(E2 - E1)",
+   "sqrt(2) ħπ/(E2 - E1)",
+   "2ħπ/(E2 - E1)"
+  ],
+  "solution_hi": "अतिव्यापन (e^{-iE1 t/ħ} + e^{-iE2 t/ħ})/2 है, जो पहले तब शून्य होता है जब (E2-E1)t/ħ = π, अर्थात t = ħπ/(E2-E1)।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "subject": "Physics",
+  "topic": "Statistical Mechanics",
+  "year": 2011,
+  "type": "MCQ",
+  "question": "A gas of N non-interacting particles is in thermal equilibrium at temperature T. Each particle can be in any of the possible non-degenerate states of energy 0, 2ε and 4ε. The average energy per particle of the gas, when βε << 1, is",
+  "options": [
+   "2ε",
+   "3ε",
+   "2ε/3",
+   "ε"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "At high temperature all three states are almost equally probable, so average energy = (0 + 2ε + 4ε)/3 = 2ε.",
+  "source": "CSIR NET Physical Sciences December 2011 Q62; answer verified by solving https://www.crackpyq.com/csir-net/physical-sciences/2011-december-question-paper-solutions",
+  "question_hi": "N अन्योन्यक्रिया-रहित कणों की गैस तापमान T पर तापीय साम्य में है। प्रत्येक कण ऊर्जा 0, 2ε और 4ε की संभव अपभ्रष्ट-रहित अवस्थाओं में से किसी में हो सकता है। जब βε << 1 हो, तो गैस की प्रति कण औसत ऊर्जा है",
+  "options_hi": [
+   "2ε",
+   "3ε",
+   "2ε/3",
+   "ε"
+  ],
+  "solution_hi": "उच्च तापमान पर तीनों अवस्थाएँ लगभग समान प्रायिक हैं, अतः औसत ऊर्जा = (0 + 2ε + 4ε)/3 = 2ε।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "subject": "Physics",
+  "topic": "Mathematical Methods",
+  "year": 2011,
+  "type": "MCQ",
+  "question": "The first few terms in the Taylor series expansion of the function f(x) = sin x around x = π/4 are",
+  "options": [
+   "(1/sqrt(2))[1 + (x - π/4) + (1/2!)(x - π/4)^2 + (1/3!)(x - π/4)^3 + ...]",
+   "(1/sqrt(2))[1 + (x - π/4) - (1/2!)(x - π/4)^2 - (1/3!)(x - π/4)^3 + ...]",
+   "[(x - π/4) - (1/3!)(x - π/4)^3 + ...]",
+   "(1/sqrt(2))[1 - x + x^2/2! - x^3/3! + ...]"
+  ],
+  "answer": 1,
+  "difficulty": 1,
+  "solution": "sin(π/4 + h) = (1/sqrt(2))(cos h + sin h) = (1/sqrt(2))[1 + h - h^2/2! - h^3/3! + ...] with h = x - π/4.",
+  "source": "CSIR NET Physical Sciences December 2011 Q63; answer verified by solving https://www.crackpyq.com/csir-net/physical-sciences/2011-december-question-paper-solutions",
+  "question_hi": "x = π/4 के आसपास फलन f(x) = sin x के टेलर श्रेणी प्रसार के पहले कुछ पद हैं",
+  "options_hi": [
+   "(1/sqrt(2))[1 + (x - π/4) + (1/2!)(x - π/4)^2 + (1/3!)(x - π/4)^3 + ...]",
+   "(1/sqrt(2))[1 + (x - π/4) - (1/2!)(x - π/4)^2 - (1/3!)(x - π/4)^3 + ...]",
+   "[(x - π/4) - (1/3!)(x - π/4)^3 + ...]",
+   "(1/sqrt(2))[1 - x + x^2/2! - x^3/3! + ...]"
+  ],
+  "solution_hi": "sin(π/4 + h) = (1/sqrt(2))(cos h + sin h) = (1/sqrt(2))[1 + h - h^2/2! - h^3/3! + ...], जहाँ h = x - π/4।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "subject": "Physics",
+  "topic": "Atomic Physics",
+  "year": 2011,
+  "type": "MCQ",
+  "question": "If the hyperfine interaction in an atom is given by H = a S_e · S_p, where S_e and S_p denote the electron and proton spins respectively, the splitting between the ^3S_1 and ^1S_0 states is",
+  "options": [
+   "aħ^2/sqrt(2)",
+   "aħ^2",
+   "aħ^2/2",
+   "2aħ^2"
+  ],
+  "answer": 1,
+  "difficulty": 2,
+  "solution": "S_e · S_p = ħ^2/4 for triplet and -3ħ^2/4 for singlet; difference times a is aħ^2.",
+  "source": "CSIR NET Physical Sciences December 2011 Q65; answer verified by solving https://www.crackpyq.com/csir-net/physical-sciences/2011-december-question-paper-solutions",
+  "question_hi": "यदि किसी परमाणु में अतिसूक्ष्म अन्योन्यक्रिया H = a S_e · S_p द्वारा दी जाती है, जहाँ S_e और S_p क्रमशः इलेक्ट्रॉन और प्रोटॉन स्पिन दर्शाते हैं, तो ^3S_1 और ^1S_0 अवस्थाओं के बीच विभाजन है",
+  "options_hi": [
+   "aħ^2/sqrt(2)",
+   "aħ^2",
+   "aħ^2/2",
+   "2aħ^2"
+  ],
+  "solution_hi": "S_e · S_p त्रिक के लिए ħ^2/4 और एकल के लिए -3ħ^2/4 है; a से गुणा किया अंतर aħ^2 है।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "subject": "Physics",
+  "topic": "Electromagnetism",
+  "year": 2011,
+  "type": "MCQ",
+  "question": "Consider a solenoid of radius R with n turns per unit length, in which a time dependent current I = I0 sin ωt (where ωR/c << 1) flows. The magnitude of the electric field at a perpendicular distance r < R from the axis of symmetry of the solenoid is",
+  "options": [
+   "0",
+   "(1/(2r)) ω μ0 n I0 R^2 cos ωt",
+   "(1/2) ω μ0 n I0 r sin ωt",
+   "(1/2) ω μ0 n I0 r cos ωt"
+  ],
+  "answer": 3,
+  "difficulty": 2,
+  "solution": "B = μ0 n I0 sin ωt inside. Faraday: E(2πr) = πr^2 |dB/dt| = πr^2 μ0 n I0 ω cos ωt, so E = (1/2) ω μ0 n I0 r cos ωt.",
+  "source": "CSIR NET Physical Sciences December 2011 Q66; answer verified by solving https://www.crackpyq.com/csir-net/physical-sciences/2011-december-question-paper-solutions",
+  "question_hi": "त्रिज्या R की परिनालिका पर विचार करें जिसमें प्रति इकाई लंबाई n फेरे हैं और समय-निर्भर धारा I = I0 sin ωt (जहाँ ωR/c << 1) बहती है। परिनालिका की सममिति अक्ष से लंबवत दूरी r < R पर विद्युत क्षेत्र का परिमाण है",
+  "options_hi": [
+   "0",
+   "(1/(2r)) ω μ0 n I0 R^2 cos ωt",
+   "(1/2) ω μ0 n I0 r sin ωt",
+   "(1/2) ω μ0 n I0 r cos ωt"
+  ],
+  "solution_hi": "अंदर B = μ0 n I0 sin ωt। फैराडे: E(2πr) = πr^2 |dB/dt| = πr^2 μ0 n I0 ω cos ωt, अतः E = (1/2) ω μ0 n I0 r cos ωt।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "subject": "Physics",
+  "topic": "Atomic Physics",
+  "year": 2011,
+  "type": "MCQ",
+  "question": "The ratio of intensities of the D1 and D2 lines of sodium at high temperature is",
+  "options": [
+   "1:1",
+   "2:3",
+   "1:3",
+   "1:2"
+  ],
+  "answer": 3,
+  "difficulty": 2,
+  "solution": "At high temperature intensity follows statistical weights 2J+1 of the upper levels: D1 (J=1/2) weight 2, D2 (J=3/2) weight 4, ratio 1:2.",
+  "source": "CSIR NET Physical Sciences December 2011 Q68; answer verified by solving https://www.crackpyq.com/csir-net/physical-sciences/2011-december-question-paper-solutions",
+  "question_hi": "उच्च तापमान पर सोडियम की D1 और D2 रेखाओं की तीव्रताओं का अनुपात है",
+  "options_hi": [
+   "1:1",
+   "2:3",
+   "1:3",
+   "1:2"
+  ],
+  "solution_hi": "उच्च तापमान पर तीव्रता ऊपरी स्तरों के सांख्यिकीय भार 2J+1 का पालन करती है: D1 (J=1/2) भार 2, D2 (J=3/2) भार 4, अनुपात 1:2।"
+ },
+ {
+  "exam": "CSIR-NET",
+  "subject": "Physics",
+  "topic": "Semiconductor Physics",
+  "year": 2011,
+  "type": "MCQ",
+  "question": "Monochromatic light of wavelength 660 nm and intensity 100 mW/cm^2 falls on a solar cell of area 30 cm^2. The conversion efficiency of the solar cell is 10%. If each converted photon results in an electron-hole pair, what is the maximum circuit current supplied by the solar cell? (Take h = 6.6 x 10^{-34} J-s, c = 3 x 10^8 m/s and e = 1.6 x 10^{-19} C.)",
+  "options": [
+   "160 mA",
+   "320 mA",
+   "1600 mA",
+   "3200 mA"
+  ],
+  "answer": 0,
+  "difficulty": 2,
+  "solution": "Incident power = 3 W, converted = 0.3 W. Photon energy = hc/λ = 3 x 10^{-19} J, so pairs per second = 10^{18}, current = 10^{18} x 1.6 x 10^{-19} = 0.16 A = 160 mA.",
+  "source": "CSIR NET Physical Sciences December 2011 Q75; answer verified by solving https://www.crackpyq.com/csir-net/physical-sciences/2011-december-question-paper-solutions",
+  "question_hi": "660 nm तरंगदैर्घ्य और 100 mW/cm^2 तीव्रता का एकवर्णी प्रकाश 30 cm^2 क्षेत्रफल वाले सौर सेल पर पड़ता है। सौर सेल की रूपांतरण दक्षता 10% है। यदि प्रत्येक रूपांतरित फोटॉन एक इलेक्ट्रॉन-छिद्र युग्म बनाता है, तो सौर सेल द्वारा दी जाने वाली अधिकतम परिपथ धारा क्या है? (h = 6.6 x 10^{-34} J-s, c = 3 x 10^8 m/s और e = 1.6 x 10^{-19} C लें।)",
+  "options_hi": [
+   "160 mA",
+   "320 mA",
+   "1600 mA",
+   "3200 mA"
+  ],
+  "solution_hi": "आपतित शक्ति = 3 W, रूपांतरित = 0.3 W। फोटॉन ऊर्जा = hc/λ = 3 x 10^{-19} J, अतः प्रति सेकंड युग्म = 10^{18}, धारा = 10^{18} x 1.6 x 10^{-19} = 0.16 A = 160 mA।"
+ }
+]

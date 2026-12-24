@@ -1,0 +1,54 @@
+[
+ {
+  "exam": "GATE-CS",
+  "year": 2015,
+  "source": "GATE CS 2015 Set 2 (official key) https://www.iaeacademy.in/study/papers/cs-2015-2",
+  "subject": "Data Structures and Algorithms",
+  "topic": "Binary Heaps",
+  "type": "MCQ",
+  "difficulty": "Medium",
+  "question": "Consider a complete binary tree where the left and the right subtrees of the root are max-heaps. The lower bound for the number of operations to convert the tree to a heap is",
+  "options": [
+   "Ω(log n)",
+   "Ω(n)",
+   "Ω(n log n)",
+   "Ω(n^2)"
+  ],
+  "answer": 0,
+  "solution": "Only the root may violate heap order; one sift-down along a root-to-leaf path of height Θ(log n) fixes it, and worst case needs that many steps. Lower bound Ω(log n). Option A.",
+  "question_hi": "एक पूर्ण बाइनरी ट्री पर विचार करें जहाँ रूट के बाएँ और दाएँ सबट्री max-heap हैं। ट्री को heap में बदलने के लिए संक्रियाओं की निचली सीमा है",
+  "options_hi": [
+   "Ω(log n)",
+   "Ω(n)",
+   "Ω(n log n)",
+   "Ω(n^2)"
+  ],
+  "solution_hi": "केवल रूट ही heap क्रम का उल्लंघन कर सकता है। ऊँचाई Θ(log n) वाले रूट-से-पत्ते पथ पर एक sift-down इसे ठीक करता है और सबसे खराब स्थिति में इतने ही चरण चाहिए। निचली सीमा Ω(log n) है। विकल्प A सही है।"
+ },
+ {
+  "exam": "GATE-CS",
+  "year": 2015,
+  "source": "GATE CS 2015 Set 2 (official key) https://www.iaeacademy.in/study/papers/cs-2015-2",
+  "subject": "Discrete Mathematics",
+  "topic": "Graph Theory",
+  "type": "MCQ",
+  "difficulty": "Medium",
+  "question": "A graph is self-complementary if it is isomorphic to its complement. For all self-complementary graphs on n vertices, n is",
+  "options": [
+   "A multiple of 4",
+   "Even",
+   "Odd",
+   "Congruent to 0 mod 4, or 1 mod 4"
+  ],
+  "answer": 3,
+  "solution": "G and its complement together have n(n-1)/2 edges; isomorphic graphs have equal edges, so G has n(n-1)/4 edges, requiring 4 | n(n-1), hence n ≡ 0 or 1 (mod 4). Option D.",
+  "question_hi": "कोई ग्राफ़ self-complementary होता है यदि वह अपने complement के समरूप हो। n शीर्षों वाले सभी self-complementary ग्राफ़ों के लिए n है",
+  "options_hi": [
+   "4 का गुणज",
+   "सम",
+   "विषम",
+   "0 mod 4, या 1 mod 4 के सर्वांगसम"
+  ],
+  "solution_hi": "G और उसके complement में कुल n(n-1)/2 किनारे हैं। समरूप ग्राफ़ों के किनारे बराबर होते हैं, अतः G में n(n-1)/4 किनारे हैं, जिससे 4 | n(n-1) और n ≡ 0 या 1 (mod 4) मिलता है। विकल्प D सही है।"
+ }
+]

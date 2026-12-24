@@ -1,0 +1,236 @@
+[
+ {
+  "answer": 0,
+  "difficulty": 3,
+  "exam": "GATE-CE",
+  "options": [
+   "M2 and S2",
+   "M2 only",
+   "S2 only",
+   "S2 and hydraulic jump"
+  ],
+  "options_hi": [
+   "M2 और S2",
+   "केवल M2",
+   "केवल S2",
+   "S2 और हाइड्रोलिक जंप"
+  ],
+  "question": "A very wide rectangular channel carries a discharge of 70 m^3/s per metre width. Its bed slope changes from 0.0001 to 0.0009 at a point P. The Manning's roughness coefficient of the channel is 0.01. What water surface profile(s) exist(s) near the point P?",
+  "question_hi": "एक बहुत चौड़ा आयताकार चैनल प्रति मीटर चौड़ाई 70 m^3/s निस्सरण ले जाता है। बिंदु P पर इसकी तल ढलान 0.0001 से 0.0009 हो जाती है। चैनल का मैニング खुरदरापन गुणांक 0.01 है। बिंदु P के निकट कौन-सी जल-सतह प्रोफ़ाइल(एँ) विद्यमान है/हैं?",
+  "solution": "Critical depth yc=(q^2/g)^(1/3)=(70^2/9.81)^(1/3)=7.93 m. Normal depth yn=(qn/sqrt(S))^(3/5): for S=0.0001, yn=12.80 m > yc (mild slope); for S=0.0009, yn=6.62 m < yc (steep slope). Flow passes through critical depth at P, giving an M2 profile upstream and an S2 profile downstream.",
+  "solution_hi": "क्रांतिक गहराई yc=(q^2/g)^(1/3)=7.93 m है। सामान्य गहराई yn=(qn/sqrt(S))^(3/5): S=0.0001 पर yn=12.80 m > yc (मंद ढलान); S=0.0009 पर yn=6.62 m < yc (तीव्र ढलान)। P पर प्रवाह क्रांतिक गहराई से गुजरता है, इसलिए ऊपर की ओर M2 और नीचे की ओर S2 प्रोफ़ाइल बनती है।",
+  "source": "GATE CE 2023 Session 1 Q43 | https://www.qualifygate.com/gate-previous-years-papers/ce/2023-1/ | key independently verified (yc=7.93 m; yn=12.80 m mild, 6.62 m steep)",
+  "subject": "Fluid Mechanics",
+  "topic": "Open Channel Flow",
+  "type": "MCQ",
+  "year": 2023
+ },
+ {
+  "answer": 2,
+  "difficulty": 2,
+  "exam": "GATE-CE",
+  "options": [
+   "kA/kB",
+   "uA/uB",
+   "(kA x uA)/(kB x uB)",
+   "(kA x uB)/(kB x uA)"
+  ],
+  "options_hi": [
+   "kA/kB",
+   "uA/uB",
+   "(kA x uA)/(kB x uB)",
+   "(kA x uB)/(kB x uA)"
+  ],
+  "question": "The speed-density relationship (linear) of two roads, Road A and Road B, is plotted with free-flow speeds uA and uB and jam densities kA and kB respectively. If the capacity of Road A is CA and the capacity of Road B is CB, what is CA/CB?",
+  "question_hi": "दो सड़कों, सड़क A और सड़क B, का गति-घनत्व संबंध (रैखिक) क्रमशः मुक्त-प्रवाह गतियों uA, uB और जाम घनत्वों kA, kB के साथ दर्शाया गया है। यदि सड़क A की क्षमता CA और सड़क B की क्षमता CB है, तो CA/CB क्या है?",
+  "solution": "For a linear (Greenshield) speed-density relation, capacity is maximum flow qmax = k_jam x u_free/4. Hence CA = kA.uA/4 and CB = kB.uB/4, so CA/CB = (kA.uA)/(kB.uB).",
+  "solution_hi": "रैखिक (ग्रीनशील्ड) गति-घनत्व संबंध में क्षमता अधिकतम प्रवाह qmax = k_jam x u_free/4 होती है। अतः CA = kA.uA/4 और CB = kB.uB/4, इसलिए CA/CB = (kA.uA)/(kB.uB)।",
+  "source": "GATE CE 2023 Session 1 Q46 | https://questions.examside.com/past-years/year-wise/gate/gate-ce/gate-ce-2023-set-1/tllyh766ow | key independently verified",
+  "subject": "Transportation Engineering",
+  "topic": "Traffic capacity",
+  "type": "MCQ",
+  "year": 2023
+ },
+ {
+  "answer": 3,
+  "difficulty": 1,
+  "exam": "GATE-CE",
+  "options": [
+   "2",
+   "9",
+   "3",
+   "6"
+  ],
+  "options_hi": [
+   "2",
+   "9",
+   "3",
+   "6"
+  ],
+  "question": "In how many ways can cells in a 3 x 3 grid be shaded, such that each row and each column have exactly one shaded cell?",
+  "question_hi": "3 x 3 ग्रिड की कोशिकाओं को कितने तरीकों से छायांकित किया जा सकता है, ताकि प्रत्येक पंक्ति और प्रत्येक स्तंभ में ठीक एक छायांकित कोशिका हो?",
+  "solution": "Choose the shaded column row by row: 3 choices for row 1, 2 remaining columns for row 2, and 1 for row 3. Total = 3 x 2 x 1 = 6 (permutations of the three columns).",
+  "solution_hi": "पंक्ति-दर-पंक्ति छायांकित स्तंभ चुनें: पंक्ति 1 के लिए 3 विकल्प, पंक्ति 2 के लिए शेष 2 स्तंभ, पंक्ति 3 के लिए 1। कुल = 3 x 2 x 1 = 6।",
+  "source": "GATE CE 2023 Session 2 Q3 | https://questions.examside.com/past-years/gate/question/pin-how-many-ways-can-cells-in-a-3--3-grid-be-shaded-suc-gate-ce-general-aptitude-v7qiz5pwtzqeivsu | official key D",
+  "subject": "General Aptitude",
+  "topic": "Counting",
+  "type": "MCQ",
+  "year": 2023
+ },
+ {
+  "answer": 3,
+  "difficulty": 2,
+  "exam": "GATE-CE",
+  "options": [
+   "The mother was embarrassed about her daughter's singing at home.",
+   "The mother's feelings about her daughter's singing at home were only of annoyance.",
+   "The mother was not sure if Apenyo had inherited her love of singing from her father.",
+   "When Apenyo hummed at home, her mother tended to become thoughtful."
+  ],
+  "options_hi": [
+   "माँ घर पर बेटी के गायन से शर्मिंदा थी।",
+   "घर पर बेटी के गायन के प्रति माँ की भावनाएँ केवल चिढ़ की थीं।",
+   "माँ को निश्चित नहीं था कि अपेन्यो को गायन का प्रेम पिता से विरासत में मिला था।",
+   "जब अपेन्यो घर पर गुनगुनाती थी, तो उसकी माँ विचारमग्न हो जाती थी।"
+  ],
+  "question": "Based only on the following passage, which one of the options can be inferred with certainty? Passage: When the congregation sang together, Apenyo would also join, though her little screams were not quite audible because of the group singing. But whenever there was a special number, trouble would begin; Apenyo would try singing along, much to the embarrassment of her mother. After two or three such mortifying Sunday evenings, the mother stopped going to church altogether until Apenyo became older and learnt to behave. At home too, Apenyo never kept quiet; she hummed or made up silly songs to sing by herself, which annoyed her mother at times but most often made her become pensive. She was by now convinced that her daughter had inherited her love of singing from her father who had died unexpectedly away from home. [Excerpt from These Hills Called Home by Temsula Ao]",
+  "question_hi": "केवल निम्नलिखित गद्यांश के आधार पर, कौन-सा विकल्प निश्चित रूप से निष्कर्षित किया जा सकता है? गद्यांश: जब मंडली एक साथ गाती थी, अपेन्यो भी शामिल हो जाती थी, यद्यपि उसकी छोटी चीखें सामूहिक गायन के कारण ठीक से सुनाई नहीं देती थीं। लेकिन जब भी कोई विशेष गीत होता, परेशानी शुरू हो जाती; अपेन्यो साथ गाने की कोशिश करती, जिससे उसकी माँ बहुत शर्मिंदा होती। दो-तीन ऐसी शर्मनाक रविवार संध्याओं के बाद माँ ने चर्च जाना पूरी तरह बंद कर दिया, जब तक अपेन्यो बड़ी होकर व्यवहार सीख न ले। घर पर भी अपेन्यो कभी चुप नहीं रहती थी; वह गुनगुनाती या अपने लिए मूर्खतापूर्ण गीत बनाकर गाती, जिससे उसकी माँ कभी-कभी चिढ़ जाती लेकिन अधिकतर विचारमग्न हो जाती। अब उसे विश्वास हो गया था कि उसकी बेटी को गायन का प्रेम अपने पिता से विरासत में मिला था, जिनकी घर से दूर अचानक मृत्यु हो गई थी। [तेम्सुला आओ की These Hills Called Home से उद्धरण]",
+  "solution": "The passage says Apenyo's singing at home annoyed her mother at times but most often made her pensive, i.e. thoughtful. Embarrassment was at church, annoyance was not the only feeling, and the mother was convinced (not unsure) about the inheritance.",
+  "solution_hi": "गद्यांश कहता है कि घर पर अपेन्यो का गायन माँ को कभी-कभी चिढ़ाता था लेकिन अधिकतर विचारमग्न कर देता था। शर्मिंदगी चर्च में थी, चिढ़ एकमात्र भावना नहीं थी, और माँ विरासत के बारे में आश्वस्त थी, अनिश्चित नहीं।",
+  "source": "GATE CE 2023 Session 2 Q8 | https://questions.examside.com/past-years/gate/question/pbased-only-on-the-following-passage-which-one-of-the-opt-gate-ce-general-aptitude-k1o6oluqtydamtx7 | official key D",
+  "subject": "General Aptitude",
+  "topic": "Reading comprehension",
+  "type": "MCQ",
+  "year": 2023
+ },
+ {
+  "answer": 0,
+  "difficulty": 2,
+  "exam": "GATE-CE",
+  "options": [
+   "The solitary man described in the passage is dead.",
+   "Strangers helped create a grand reputation for the solitary man described in the passage.",
+   "The solitary man described in the passage found joy in scattering fruits.",
+   "The solitary man worked in a court where he fell ill."
+  ],
+  "options_hi": [
+   "गद्यांश में वर्णित एकांतप्रिय व्यक्ति मृत है।",
+   "अजनबियों ने गद्यांश में वर्णित एकांतप्रिय व्यक्ति के लिए बड़ी प्रतिष्ठा बनाने में सहायता की।",
+   "गद्यांश में वर्णित एकांतप्रिय व्यक्ति को फल बिखेरने में आनंद आता था।",
+   "एकांतप्रिय व्यक्ति एक अदालत में काम करता था जहाँ वह बीमार पड़ा।"
+  ],
+  "question": "Based only on the information provided in the following passage, which one of the following statements is true? Passage: His life was divided between the books, his friends, and long walks. A solitary man, he worked at all hours without much method, and probably courted his fatal illness in this way. To his own name there is not much to show; but such was his liberality that he was continually helping others, and fruits of his erudition are widely scattered, and have gone to increase many a comparative stranger's reputation. (From E.V. Lucas's 'A Funeral')",
+  "question_hi": "केवल निम्नलिखित गद्यांश में दी गई जानकारी के आधार पर, कौन-सा कथन सत्य है? गद्यांश: उसका जीवन किताबों, उसके मित्रों और लंबी सैर के बीच बँटा था। एक एकांतप्रिय व्यक्ति, वह बिना अधिक विधि के हर समय काम करता था, और संभवतः इसी तरह उसने अपनी घातक बीमारी को आमंत्रित किया। उसके अपने नाम के लिए दिखाने को अधिक नहीं है; लेकिन उसकी उदारता ऐसी थी कि वह निरंतर दूसरों की सहायता करता था, और उसके पांडित्य के फल व्यापक रूप से बिखरे हैं और कई अपेक्षाकृत अजनबियों की प्रतिष्ठा बढ़ा गए हैं। (ई.वी. लुकास की 'A Funeral' से)",
+  "solution": "The passage is from 'A Funeral' and speaks of his fatal illness and of what remains to his name, so the man is dead. His erudition increased strangers' reputations (not his own), 'fruits' is figurative, and 'courted his fatal illness' does not mean he worked in a court.",
+  "solution_hi": "गद्यांश 'A Funeral' से है और उसकी घातक बीमारी तथा उसके नाम के लिए शेष का उल्लेख करता है, अतः व्यक्ति मृत है। उसके पांडित्य ने अजनबियों की प्रतिष्ठा बढ़ाई (अपनी नहीं), 'फल' लाक्षणिक है, और 'घातक बीमारी को आमंत्रित किया' का अर्थ अदालत में काम करना नहीं है।",
+  "source": "GATE CE 2025 Session 2 Q6 | https://www.qualifygate.com/gate-previous-years-papers/ce/2025-2/ | key independently verified",
+  "subject": "General Aptitude",
+  "topic": "Reading comprehension",
+  "type": "MCQ",
+  "year": 2025
+ },
+ {
+  "answer": 2,
+  "difficulty": 2,
+  "exam": "GATE-CE",
+  "options": [
+   "10.5",
+   "11.0",
+   "12.0",
+   "12.5"
+  ],
+  "options_hi": [
+   "10.5",
+   "11.0",
+   "12.0",
+   "12.5"
+  ],
+  "question": "Three villages P, Q, and R are located such that the distance PQ = 13 km, QR = 14 km, and RP = 15 km. A straight road joins Q and R. It is proposed to connect P to this road QR by constructing another road. What is the minimum possible length (in km) of this connecting road?",
+  "question_hi": "तीन गाँव P, Q और R इस प्रकार स्थित हैं कि दूरी PQ = 13 km, QR = 14 km और RP = 15 km है। एक सीधी सड़क Q और R को जोड़ती है। P को इस सड़क QR से एक अन्य सड़क बनाकर जोड़ने का प्रस्ताव है। इस जोड़ने वाली सड़क की न्यूनतम संभव लंबाई (km में) क्या है?",
+  "solution": "The shortest distance from P to line QR is the altitude. By Heron's formula, s=(13+14+15)/2=21, area=sqrt(21x8x7x6)=84 km^2. Altitude = 2xarea/QR = 168/14 = 12 km.",
+  "solution_hi": "P से रेखा QR की न्यूनतम दूरी लंब है। हीरोन सूत्र से s=(13+14+15)/2=21, क्षेत्रफल=sqrt(21x8x7x6)=84 km^2। लंब = 2xक्षेत्रफल/QR = 168/14 = 12 km।",
+  "source": "GATE CE 2025 Session 2 Q10 | https://www.qualifygate.com/gate-previous-years-papers/ce/2025-2/ | key independently verified",
+  "subject": "General Aptitude",
+  "topic": "Geometry",
+  "type": "MCQ",
+  "year": 2025
+ },
+ {
+  "answer": 2,
+  "difficulty": 1,
+  "exam": "GATE-IN",
+  "options": [
+   "Re(z) = z - z*",
+   "Re(z) = (z - z*)/2",
+   "Re(z) = (z + z*)/2",
+   "Re(z) = z + z*"
+  ],
+  "options_hi": [
+   "Re(z) = z - z*",
+   "Re(z) = (z - z*)/2",
+   "Re(z) = (z + z*)/2",
+   "Re(z) = z + z*"
+  ],
+  "question": "The real part of the complex number z = x + iy is given by",
+  "question_hi": "सम्मिश्र संख्या z = x + iy का वास्तविक भाग दिया जाता है",
+  "solution": "With z* = x - iy, z + z* = 2x, so Re(z) = x = (z + z*)/2.",
+  "solution_hi": "z* = x - iy होने पर z + z* = 2x, अतः Re(z) = x = (z + z*)/2।",
+  "source": "GATE IN 1994 Q33 | https://questions.examside.com/past-years/gate/question/the-real-part-of-the-complex-number-z-x-iy-is-given-by-gate-in-1994-marks-1-gjq1hbong4tyknhj.htm | key independently verified",
+  "subject": "Engineering Mathematics",
+  "topic": "Complex numbers",
+  "type": "MCQ",
+  "year": 1994
+ },
+ {
+  "answer": 3,
+  "difficulty": 1,
+  "exam": "GATE-IN",
+  "options": [
+   "(e^(i.phi) - e^(-i.phi))/2",
+   "(e^(i.phi) - e^(-i.phi))/(2i)",
+   "(e^(i.phi) + e^(-i.phi))/i",
+   "(e^(i.phi) + e^(-i.phi))/2"
+  ],
+  "options_hi": [
+   "(e^(i.phi) - e^(-i.phi))/2",
+   "(e^(i.phi) - e^(-i.phi))/(2i)",
+   "(e^(i.phi) + e^(-i.phi))/i",
+   "(e^(i.phi) + e^(-i.phi))/2"
+  ],
+  "question": "cos(phi) can be represented as",
+  "question_hi": "cos(phi) को इस प्रकार दर्शाया जा सकता है",
+  "solution": "By Euler's formula e^(i.phi)=cos(phi)+i.sin(phi) and e^(-i.phi)=cos(phi)-i.sin(phi). Adding gives 2cos(phi), so cos(phi)=(e^(i.phi)+e^(-i.phi))/2.",
+  "solution_hi": "ऑयलर सूत्र से e^(i.phi)=cos(phi)+i.sin(phi) और e^(-i.phi)=cos(phi)-i.sin(phi)। जोड़ने पर 2cos(phi) मिलता है, अतः cos(phi)=(e^(i.phi)+e^(-i.phi))/2।",
+  "source": "GATE IN 1994 Q34 | https://questions.examside.com/past-years/gate/question/cos-phi-can-be-represented-as-gate-in-1994-marks-1-sxef721iwwuc4oyu.htm | key independently verified",
+  "subject": "Engineering Mathematics",
+  "topic": "Complex numbers",
+  "type": "MCQ",
+  "year": 1994
+ },
+ {
+  "exam": "GATE-IN",
+  "year": 1997,
+  "source": "GATE IN 1997 Q32 | https://questions.examside.com/past-years/gate/question/the-complex-number-z-x-jy-which-satisfy-the-equation-left-z-gate-in-1997-marks-1-s720iwnpeldypi3s.htm | key independently verified",
+  "subject": "Engineering Mathematics",
+  "topic": "Complex numbers",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The complex number z = x + jy which satisfy the equation |z + 1| = 1 lie on",
+  "options": [
+   "a circle with (1, 0) as the center and radius 1",
+   "a circle with (-1, 0) as the center and radius 1",
+   "y-axis",
+   "x-axis"
+  ],
+  "answer": 1,
+  "solution": "|z+1|=1 means the distance of z from -1+0j is 1, i.e. (x+1)^2+y^2=1, a circle with centre (-1,0) and radius 1.",
+  "question_hi": "सम्मिश्र संख्या z = x + jy, जो समीकरण |z + 1| = 1 को संतुष्ट करती है, किस पर स्थित है?",
+  "options_hi": [
+   "केंद्र (1, 0) और त्रिज्या 1 वाला वृत्त",
+   "केंद्र (-1, 0) और त्रिज्या 1 वाला वृत्त",
+   "y-अक्ष",
+   "x-अक्ष"
+  ],
+  "solution_hi": "|z+1|=1 का अर्थ है z की -1+0j से दूरी 1 है, अर्थात (x+1)^2+y^2=1, जो केंद्र (-1,0) और त्रिज्या 1 वाला वृत्त है।"
+ }
+]

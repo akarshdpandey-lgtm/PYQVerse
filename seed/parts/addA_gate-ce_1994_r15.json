@@ -1,0 +1,54 @@
+[
+  {
+    "exam": "GATE-CE",
+    "year": 1994,
+    "source": "GATE-CE 1994 paper Q5, ExamSIDE archive https://questions.examside.com/past-years/year-wise/gate/gate-ce/gate-ce-1994/vxp3ihaBHA4jYVji ; independently solved (official key unavailable)",
+    "subject": "Engineering Mathematics",
+    "topic": "Laplace Transform",
+    "type": "MCQ",
+    "difficulty": "easy",
+    "question": "The Laplace transform of f(t) = e^(at) for t > 0 is",
+    "options": [
+      "1/(s - a)",
+      "1/(s + a)",
+      "1/(s - a)^(-1)",
+      "1/(s + a)^(-1)"
+    ],
+    "answer": 0,
+    "solution": "L{e^(at)} = integral from 0 to infinity of e^(-st)e^(at) dt = integral of e^(-(s-a)t) dt = 1/(s-a), for s > a.",
+    "question_hi": "t > 0 के लिए f(t) = e^(at) का लाप्लास रूपांतरण है",
+    "options_hi": [
+      "1/(s - a)",
+      "1/(s + a)",
+      "1/(s - a)^(-1)",
+      "1/(s + a)^(-1)"
+    ],
+    "solution_hi": "L{e^(at)} = 0 से अनंत तक e^(-st)e^(at) dt का समाकल = e^(-(s-a)t) का समाकल = 1/(s-a), जहाँ s > a है।"
+  },
+  {
+    "exam": "GATE-CE",
+    "year": 1994,
+    "source": "GATE-CE 1994 paper Q8, ExamSIDE archive https://questions.examside.com/past-years/gate/question/pthe-inverse-of-the-matrix-abeginbmatrix-3521end-gate-ce-engineering-mathematics-vdfbidpchndkayxe ; independently solved (official key unavailable)",
+    "subject": "Engineering Mathematics",
+    "topic": "Matrix Inverse",
+    "type": "MCQ",
+    "difficulty": "easy",
+    "question": "The inverse of the matrix A = [[-3, 5], [2, 1]] is",
+    "options": [
+      "[[5/13, -1/13], [2/13, 3/13]]",
+      "[[2/13, 5/13], [-1/13, 3/13]]",
+      "[[-1/13, 5/13], [2/13, 3/13]]",
+      "[[1/13, -5/13], [2/13, 3/13]]"
+    ],
+    "answer": 2,
+    "solution": "det(A) = (-3)(1) - (5)(2) = -13. adj(A) = [[1, -5], [-2, -3]]. Hence A^(-1) = adj(A)/det(A) = [[-1/13, 5/13], [2/13, 3/13]].",
+    "question_hi": "आव्यूह A = [[-3, 5], [2, 1]] का व्युत्क्रम है",
+    "options_hi": [
+      "[[5/13, -1/13], [2/13, 3/13]]",
+      "[[2/13, 5/13], [-1/13, 3/13]]",
+      "[[-1/13, 5/13], [2/13, 3/13]]",
+      "[[1/13, -5/13], [2/13, 3/13]]"
+    ],
+    "solution_hi": "det(A) = (-3)(1) - (5)(2) = -13 है। adj(A) = [[1, -5], [-2, -3]] है। अतः A^(-1) = adj(A)/det(A) = [[-1/13, 5/13], [2/13, 3/13]] है।"
+  }
+]

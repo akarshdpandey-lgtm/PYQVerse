@@ -1,0 +1,496 @@
+[
+ {
+  "exam": "JEE-MAIN",
+  "year": 2015,
+  "source": "JEE Main 2015 offline Paper 1, 4 Apr 2015 (Code B), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2015-be-btech-question-paper-with-answer-keys-code-b-april-04-forenoon",
+  "subject": "Mathematics",
+  "topic": "Continuity and Differentiability",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If the function g(x) = k sqrt(x+1) for 0 <= x <= 3 and g(x) = mx + 2 for 3 < x <= 5 is differentiable, then the value of k + m is:",
+  "options": [
+   "10/3",
+   "4",
+   "2",
+   "16/5"
+  ],
+  "answer": 2,
+  "solution": "Continuity at x=3: 2k = 3m + 2. Differentiability: k/(2 sqrt(4)) = m, so k = 4m. Hence 8m = 3m + 2, m = 2/5, k = 8/5 and k + m = 2.",
+  "question_hi": "यदि फलन g(x) = k sqrt(x+1), 0 <= x <= 3 के लिए, और g(x) = mx + 2, 3 < x <= 5 के लिए, अवकलनीय है, तो k + m का मान है:",
+  "options_hi": [
+   "10/3",
+   "4",
+   "2",
+   "16/5"
+  ],
+  "solution_hi": "x=3 पर सततता से 2k = 3m + 2 और अवकलनीयता से k/4 = m, अर्थात k = 4m। अतः m = 2/5, k = 8/5 और k + m = 2।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2015,
+  "source": "JEE Main 2015 offline Paper 1, 4 Apr 2015 (Code B), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2015-be-btech-question-paper-with-answer-keys-code-b-april-04-forenoon",
+  "subject": "Mathematics",
+  "topic": "Limits",
+  "type": "MCQ",
+  "difficulty": 1,
+  "question": "The value of limit as x tends to 0 of (1 - cos 2x)(3 + cos x) / (x tan 4x) is equal to:",
+  "options": [
+   "2",
+   "1/2",
+   "4",
+   "3"
+  ],
+  "answer": 0,
+  "solution": "1 - cos 2x ~ 2x^2, 3 + cos x -> 4 and x tan 4x ~ 4x^2, so the limit is (2x^2 x 4)/(4x^2) = 2.",
+  "question_hi": "x -> 0 पर (1 - cos 2x)(3 + cos x) / (x tan 4x) की सीमा का मान है:",
+  "options_hi": [
+   "2",
+   "1/2",
+   "4",
+   "3"
+  ],
+  "solution_hi": "1 - cos 2x ~ 2x^2, 3 + cos x -> 4 और x tan 4x ~ 4x^2, इसलिए सीमा (2x^2 x 4)/(4x^2) = 2 है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2015,
+  "source": "JEE Main 2015 offline Paper 1, 4 Apr 2015 (Code B), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2015-be-btech-question-paper-with-answer-keys-code-b-april-04-forenoon",
+  "subject": "Mathematics",
+  "topic": "Definite Integration",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The integral from 2 to 4 of log(x^2) / [log(x^2) + log(36 - 12x + x^2)] dx is equal to:",
+  "options": [
+   "1",
+   "6",
+   "2",
+   "4"
+  ],
+  "answer": 0,
+  "solution": "Note 36 - 12x + x^2 = (6 - x)^2. Substituting x -> 6 - x shows the integral equals half the length of the interval, (4 - 2)/2 = 1.",
+  "question_hi": "2 से 4 तक log(x^2) / [log(x^2) + log(36 - 12x + x^2)] dx का समाकल बराबर है:",
+  "options_hi": [
+   "1",
+   "6",
+   "2",
+   "4"
+  ],
+  "solution_hi": "36 - 12x + x^2 = (6 - x)^2 है। x -> 6 - x रखने पर समाकल अंतराल की लंबाई का आधा, (4 - 2)/2 = 1, मिलता है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2015,
+  "source": "JEE Main 2015 offline Paper 1, 4 Apr 2015 (Code B), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2015-be-btech-question-paper-with-answer-keys-code-b-april-04-forenoon",
+  "subject": "Mathematics",
+  "topic": "Differential Equations",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let y(x) be the solution of the differential equation (x log x) dy/dx + y = 2x log x, x >= 1. Then y(e) is equal to:",
+  "options": [
+   "2",
+   "2e",
+   "e",
+   "0"
+  ],
+  "answer": 0,
+  "solution": "Dividing by x log x, the integrating factor is log x, giving y log x = 2(x log x - x) + C. At x = 1, C = 2, so y(e) = 2.",
+  "question_hi": "मान लीजिए y(x) अवकल समीकरण (x log x) dy/dx + y = 2x log x, x >= 1 का हल है। तब y(e) बराबर है:",
+  "options_hi": [
+   "2",
+   "2e",
+   "e",
+   "0"
+  ],
+  "solution_hi": "x log x से भाग देने पर समाकलन गुणक log x मिलता है, जिससे y log x = 2(x log x - x) + C। x = 1 पर C = 2, अतः y(e) = 2।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2015,
+  "source": "JEE Main 2015 offline Paper 1, 4 Apr 2015 (Code B), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2015-be-btech-question-paper-with-answer-keys-code-b-april-04-forenoon",
+  "subject": "Mathematics",
+  "topic": "Matrices and Determinants",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The set of all values of lambda for which the system 2x1 - 2x2 + x3 = lambda x1, 2x1 - 3x2 + 2x3 = lambda x2, -x1 + 2x2 = lambda x3 has a non-trivial solution:",
+  "options": [
+   "is an empty set",
+   "is a singleton",
+   "contains two elements",
+   "contains more than two elements"
+  ],
+  "answer": 2,
+  "solution": "Lambda must be an eigenvalue of the coefficient matrix. Its eigenvalues are -3, 1 and 1, so the set {-3, 1} contains two elements.",
+  "question_hi": "lambda के सभी मानों का समुच्चय, जिनके लिए निकाय 2x1 - 2x2 + x3 = lambda x1, 2x1 - 3x2 + 2x3 = lambda x2, -x1 + 2x2 = lambda x3 का अतुच्छ हल है:",
+  "options_hi": [
+   "रिक्त समुच्चय है",
+   "एकल समुच्चय है",
+   "दो अवयव रखता है",
+   "दो से अधिक अवयव रखता है"
+  ],
+  "solution_hi": "lambda गुणांक आव्यूह का अभिलक्षणिक मान होना चाहिए। अभिलक्षणिक मान -3, 1 और 1 हैं, अतः समुच्चय {-3, 1} में दो अवयव हैं।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2015,
+  "source": "JEE Main 2015 offline Paper 1, 4 Apr 2015 (Code B), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2015-be-btech-question-paper-with-answer-keys-code-b-april-04-forenoon",
+  "subject": "Mathematics",
+  "topic": "Matrices and Determinants",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If A = [[1, 2, 2], [2, 1, -2], [a, 2, b]] is a matrix satisfying AA^T = 9I, where I is the 3 x 3 identity matrix, then the ordered pair (a, b) is equal to:",
+  "options": [
+   "(2, -1)",
+   "(-2, 1)",
+   "(2, 1)",
+   "(-2, -1)"
+  ],
+  "answer": 3,
+  "solution": "Rows of A are mutually orthogonal with norm 3. Orthogonality gives a + 4 + 2b = 0 and 2a + 2 - 2b = 0, so a = -2 and b = -1.",
+  "question_hi": "यदि A = [[1, 2, 2], [2, 1, -2], [a, 2, b]] एक आव्यूह है जो AA^T = 9I को संतुष्ट करता है, जहाँ I 3 x 3 तत्समक आव्यूह है, तो क्रमित युग्म (a, b) बराबर है:",
+  "options_hi": [
+   "(2, -1)",
+   "(-2, 1)",
+   "(2, 1)",
+   "(-2, -1)"
+  ],
+  "solution_hi": "A की पंक्तियाँ परस्पर लंबवत हैं और उनका मानक 3 है। लंबवतता से a + 4 + 2b = 0 और 2a + 2 - 2b = 0, अतः a = -2 और b = -1।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2015,
+  "source": "JEE Main 2015 offline Paper 1, 4 Apr 2015 (Code B), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2015-be-btech-question-paper-with-answer-keys-code-b-april-04-forenoon",
+  "subject": "Mathematics",
+  "topic": "Inverse Trigonometric Functions",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Let tan^-1 y = tan^-1 x + tan^-1(2x/(1 - x^2)), where |x| < 1/sqrt(3). Then a value of y is:",
+  "options": [
+   "(3x - x^3)/(1 + 3x^2)",
+   "(3x + x^3)/(1 + 3x^2)",
+   "(3x - x^3)/(1 - 3x^2)",
+   "(3x + x^3)/(1 - 3x^2)"
+  ],
+  "answer": 2,
+  "solution": "tan^-1(2x/(1 - x^2)) = 2 tan^-1 x in the given range, so tan^-1 y = 3 tan^-1 x and y = tan(3 tan^-1 x) = (3x - x^3)/(1 - 3x^2).",
+  "question_hi": "मान लीजिए tan^-1 y = tan^-1 x + tan^-1(2x/(1 - x^2)), जहाँ |x| < 1/sqrt(3)। तब y का एक मान है:",
+  "options_hi": [
+   "(3x - x^3)/(1 + 3x^2)",
+   "(3x + x^3)/(1 + 3x^2)",
+   "(3x - x^3)/(1 - 3x^2)",
+   "(3x + x^3)/(1 - 3x^2)"
+  ],
+  "solution_hi": "दी गई सीमा में tan^-1(2x/(1 - x^2)) = 2 tan^-1 x, अतः tan^-1 y = 3 tan^-1 x और y = (3x - x^3)/(1 - 3x^2)।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2015,
+  "source": "JEE Main 2015 offline Paper 1, 4 Apr 2015 (Code B), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2015-be-btech-question-paper-with-answer-keys-code-b-april-04-forenoon",
+  "subject": "Mathematics",
+  "topic": "Straight Lines",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Locus of the image of the point (2, 3) in the line (2x - 3y + 4) + k(x - 2y + 3) = 0, k in R, is a:",
+  "options": [
+   "straight line parallel to x-axis",
+   "straight line parallel to y-axis",
+   "circle of radius sqrt(2)",
+   "circle of radius sqrt(3)"
+  ],
+  "answer": 2,
+  "solution": "All the lines pass through the intersection of 2x - 3y + 4 = 0 and x - 2y + 3 = 0, which is (1, 2). Images of (2, 3) lie on the circle centred at (1, 2) with radius equal to the distance sqrt(2).",
+  "question_hi": "रेखा (2x - 3y + 4) + k(x - 2y + 3) = 0, k in R, में बिंदु (2, 3) के प्रतिबिंब का बिंदुपथ है:",
+  "options_hi": [
+   "x-अक्ष के समांतर सरल रेखा",
+   "y-अक्ष के समांतर सरल रेखा",
+   "sqrt(2) त्रिज्या का वृत्त",
+   "sqrt(3) त्रिज्या का वृत्त"
+  ],
+  "solution_hi": "सभी रेखाएँ 2x - 3y + 4 = 0 और x - 2y + 3 = 0 के प्रतिच्छेद बिंदु (1, 2) से गुजरती हैं। (2, 3) के प्रतिबिंब केंद्र (1, 2) और त्रिज्या sqrt(2) वाले वृत्त पर स्थित हैं।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2015,
+  "source": "JEE Main 2015 offline Paper 1, 4 Apr 2015 (Code B), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2015-be-btech-question-paper-with-answer-keys-code-b-april-04-forenoon",
+  "subject": "Mathematics",
+  "topic": "Circles",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The number of common tangents to the circles x^2 + y^2 - 4x - 6y - 12 = 0 and x^2 + y^2 + 6x + 18y + 26 = 0 is:",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 2,
+  "solution": "Centres are (2, 3) and (-3, -9) with radii 5 and 8. The distance between centres is 13 = 5 + 8, so the circles touch externally and have 3 common tangents.",
+  "question_hi": "वृत्तों x^2 + y^2 - 4x - 6y - 12 = 0 और x^2 + y^2 + 6x + 18y + 26 = 0 की उभयनिष्ठ स्पर्श रेखाओं की संख्या है:",
+  "options_hi": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "solution_hi": "केंद्र (2, 3) और (-3, -9) तथा त्रिज्याएँ 5 और 8 हैं। केंद्रों के बीच दूरी 13 = 5 + 8 है, अतः वृत्त बाह्यतः स्पर्श करते हैं और उभयनिष्ठ स्पर्श रेखाएँ 3 हैं।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2015,
+  "source": "JEE Main 2015 offline Paper 1, 4 Apr 2015 (Code B), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2015-be-btech-question-paper-with-answer-keys-code-b-april-04-forenoon",
+  "subject": "Mathematics",
+  "topic": "Vector Algebra",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Let a, b and c be three non-zero vectors such that no two of them are collinear and (a x b) x c = (1/3)|b||c| a. If theta is the angle between vectors b and c, then a value of sin theta is:",
+  "options": [
+   "2/3",
+   "-2 sqrt(3)/3",
+   "2 sqrt(2)/3",
+   "-sqrt(2)/3"
+  ],
+  "answer": 2,
+  "solution": "(a x b) x c = (a.c) b - (b.c) a. Comparing with (1/3)|b||c| a gives cos theta = -1/3, so sin theta = 2 sqrt(2)/3.",
+  "question_hi": "मान लीजिए a, b और c तीन अशून्य सदिश हैं जिनमें कोई दो संरेख नहीं हैं और (a x b) x c = (1/3)|b||c| a। यदि theta सदिशों b और c के बीच का कोण है, तो sin theta का एक मान है:",
+  "options_hi": [
+   "2/3",
+   "-2 sqrt(3)/3",
+   "2 sqrt(2)/3",
+   "-sqrt(2)/3"
+  ],
+  "solution_hi": "(a x b) x c = (a.c) b - (b.c) a। (1/3)|b||c| a से तुलना करने पर cos theta = -1/3, अतः sin theta = 2 sqrt(2)/3।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2015,
+  "source": "JEE Main 2015 offline Paper 1, 4 Apr 2015 (Code B), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2015-be-btech-question-paper-with-answer-keys-code-b-april-04-forenoon",
+  "subject": "Mathematics",
+  "topic": "Binomial Theorem",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The sum of coefficients of integral powers of x in the binomial expansion of (1 - 2 sqrt(x))^50 is:",
+  "options": [
+   "(1/2)(3^50)",
+   "(1/2)(3^50 + 1)",
+   "(1/2)(3^50 - 1)",
+   "(1/2)(2^50 + 1)"
+  ],
+  "answer": 1,
+  "solution": "The required sum is [f(1) + f(-1)]/2 where f(t) = (1 - 2t)^50 with t = sqrt(x), giving [(-1)^50 + 3^50]/2 = (3^50 + 1)/2.",
+  "question_hi": "(1 - 2 sqrt(x))^50 के द्विपद प्रसार में x की पूर्णांक घातों के गुणांकों का योग है:",
+  "options_hi": [
+   "(1/2)(3^50)",
+   "(1/2)(3^50 + 1)",
+   "(1/2)(3^50 - 1)",
+   "(1/2)(2^50 + 1)"
+  ],
+  "solution_hi": "आवश्यक योग [f(1) + f(-1)]/2 है, जहाँ f(t) = (1 - 2t)^50 और t = sqrt(x), अर्थात [(-1)^50 + 3^50]/2 = (3^50 + 1)/2।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2015,
+  "source": "JEE Main 2015 offline Paper 1, 4 Apr 2015 (Code B), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2015-be-btech-question-paper-with-answer-keys-code-b-april-04-forenoon",
+  "subject": "Mathematics",
+  "topic": "Ellipse",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "The area (in square units) of the quadrilateral formed by the tangents at the end points of the latera recta to the ellipse x^2/9 + y^2/5 = 1 is:",
+  "options": [
+   "27/4",
+   "18",
+   "27/2",
+   "27"
+  ],
+  "answer": 3,
+  "solution": "The latera recta end points are (±2, ±5/3). The four tangents meet the axes at (±9/2, 0) and (0, ±3), forming a quadrilateral with diagonals 9 and 6, whose area is 27.",
+  "question_hi": "दीर्घवृत्त x^2/9 + y^2/5 = 1 के नाभिलंबों के सिरों पर खींची गई स्पर्श रेखाओं से बने चतुर्भुज का क्षेत्रफल (वर्ग इकाई में) है:",
+  "options_hi": [
+   "27/4",
+   "18",
+   "27/2",
+   "27"
+  ],
+  "solution_hi": "नाभिलंबों के सिरे (±2, ±5/3) हैं। चारों स्पर्श रेखाएँ अक्षों को (±9/2, 0) और (0, ±3) पर काटती हैं; विकर्ण 9 और 6 हैं, अतः क्षेत्रफल 27 है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2015,
+  "source": "JEE Main 2015 offline Paper 1, 4 Apr 2015 (Code B), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2015-be-btech-question-paper-with-answer-keys-code-b-april-04-forenoon",
+  "subject": "Mathematics",
+  "topic": "Application of Derivatives",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The normal to the curve x^2 + 2xy - 3y^2 = 0 at (1, 1):",
+  "options": [
+   "meets the curve again in the third quadrant",
+   "meets the curve again in the fourth quadrant",
+   "does not meet the curve again",
+   "meets the curve again in the second quadrant"
+  ],
+  "answer": 1,
+  "solution": "The curve factorises as (x + 3y)(x - y) = 0. At (1, 1) the branch is x = y, so the normal is x + y = 2, which meets the curve again at (3, -1), in the fourth quadrant.",
+  "question_hi": "वक्र x^2 + 2xy - 3y^2 = 0 का (1, 1) पर अभिलंब:",
+  "options_hi": [
+   "वक्र को पुनः तृतीय चतुर्थांश में मिलता है",
+   "वक्र को पुनः चतुर्थ चतुर्थांश में मिलता है",
+   "वक्र को पुनः नहीं मिलता है",
+   "वक्र को पुनः द्वितीय चतुर्थांश में मिलता है"
+  ],
+  "solution_hi": "वक्र (x + 3y)(x - y) = 0 है। (1, 1) पर शाखा x = y है, अतः अभिलंब x + y = 2 है, जो वक्र को पुनः (3, -1) पर, चतुर्थ चतुर्थांश में, मिलता है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2015,
+  "source": "JEE Main 2015 offline Paper 1, 4 Apr 2015 (Code B), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2015-be-btech-question-paper-with-answer-keys-code-b-april-04-forenoon",
+  "subject": "Mathematics",
+  "topic": "Heights and Distances",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If the angles of elevation of the top of a tower from three collinear points A, B and C on a line leading to the foot of the tower are 30 degrees, 45 degrees and 60 degrees respectively, then the ratio AB : BC is:",
+  "options": [
+   "sqrt(3) : 1",
+   "sqrt(3) : 2",
+   "1 : sqrt(3)",
+   "2 : 3"
+  ],
+  "answer": 0,
+  "solution": "For tower height h, distances from the foot are h sqrt(3), h and h/sqrt(3). Thus AB = h(sqrt(3) - 1) and BC = h(1 - 1/sqrt(3)), whose ratio is sqrt(3) : 1.",
+  "question_hi": "यदि मीनार के शीर्ष के उन्नयन कोण, मीनार के पाद की ओर जाने वाली रेखा पर स्थित तीन संरेख बिंदुओं A, B और C से क्रमशः 30 डिग्री, 45 डिग्री और 60 डिग्री हैं, तो अनुपात AB : BC है:",
+  "options_hi": [
+   "sqrt(3) : 1",
+   "sqrt(3) : 2",
+   "1 : sqrt(3)",
+   "2 : 3"
+  ],
+  "solution_hi": "मीनार की ऊँचाई h हो तो पाद से दूरियाँ h sqrt(3), h और h/sqrt(3) हैं। अतः AB = h(sqrt(3) - 1) और BC = h(1 - 1/sqrt(3)), जिनका अनुपात sqrt(3) : 1 है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2015,
+  "source": "JEE Main 2015 offline Paper 1, 4 Apr 2015 (Code B), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2015-be-btech-question-paper-with-answer-keys-code-b-april-04-forenoon",
+  "subject": "Physics",
+  "topic": "Ray Optics",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Monochromatic light is incident on a glass prism of angle A. If the refractive index of the material of the prism is mu, a ray incident at an angle theta on the face AB would get transmitted through the face AC of the prism provided:",
+  "options": [
+   "theta < cos^-1[mu sin(A + sin^-1(1/mu))]",
+   "theta < sin^-1[mu sin(A - sin^-1(1/mu))]",
+   "theta > cos^-1[mu sin(A + sin^-1(1/mu))]",
+   "theta > sin^-1[mu sin(A - sin^-1(1/mu)))"
+  ],
+  "answer": 3,
+  "solution": "Transmission through AC requires the internal angle at AC to be below the critical angle sin^-1(1/mu). This gives theta > sin^-1[mu sin(A - sin^-1(1/mu))].",
+  "question_hi": "एकवर्णी प्रकाश कोण A वाले काँच के प्रिज़्म पर आपतित होता है। यदि प्रिज़्म के पदार्थ का अपवर्तनांक mu है, तो फलक AB पर कोण theta से आपतित किरण फलक AC से पारगमित होगी, यदि:",
+  "options_hi": [
+   "theta < cos^-1[mu sin(A + sin^-1(1/mu))]",
+   "theta < sin^-1[mu sin(A - sin^-1(1/mu))]",
+   "theta > cos^-1[mu sin(A + sin^-1(1/mu))]",
+   "theta > sin^-1[mu sin(A - sin^-1(1/mu))]"
+  ],
+  "solution_hi": "AC से पारगमन के लिए AC पर आंतरिक कोण क्रांतिक कोण sin^-1(1/mu) से कम होना चाहिए। इससे theta > sin^-1[mu sin(A - sin^-1(1/mu))] मिलता है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2015,
+  "source": "JEE Main 2015 offline Paper 1, 4 Apr 2015 (Code B), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2015-be-btech-question-paper-with-answer-keys-code-b-april-04-forenoon",
+  "subject": "Physics",
+  "topic": "Magnetic Effects of Current",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Two long current carrying thin wires, both with current I, are held by insulating threads of length L and are in equilibrium with threads making an angle theta with the vertical. If wires have mass lambda per unit length, then the value of I is (g = gravitational acceleration):",
+  "options": [
+   "2 sin theta sqrt(pi lambda g L/(mu0 cos theta))",
+   "sin theta sqrt(pi lambda g L/(mu0 cos theta))",
+   "2 sqrt((pi g L/mu0) tan theta)",
+   "sqrt((pi lambda g L/mu0) tan theta)"
+  ],
+  "answer": 0,
+  "solution": "The wires are 2L sin theta apart. Equilibrium gives tan theta = [mu0 I^2/(2 pi x 2L sin theta)]/(lambda g), so I = 2 sin theta sqrt(pi lambda g L/(mu0 cos theta)).",
+  "question_hi": "दो लंबे धारावाही पतले तार, दोनों में धारा I, लंबाई L के कुचालक धागों से लटके हैं और संतुलन में धागे ऊर्ध्वाधर से theta कोण बनाते हैं। यदि तारों का प्रति इकाई लंबाई द्रव्यमान lambda है, तो I का मान है (g = गुरुत्वीय त्वरण):",
+  "options_hi": [
+   "2 sin theta sqrt(pi lambda g L/(mu0 cos theta))",
+   "sin theta sqrt(pi lambda g L/(mu0 cos theta))",
+   "2 sqrt((pi g L/mu0) tan theta)",
+   "sqrt((pi lambda g L/mu0) tan theta)"
+  ],
+  "solution_hi": "तारों के बीच दूरी 2L sin theta है। संतुलन से tan theta = [mu0 I^2/(2 pi x 2L sin theta)]/(lambda g), अतः I = 2 sin theta sqrt(pi lambda g L/(mu0 cos theta))।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2015,
+  "source": "JEE Main 2015 offline Paper 1, 4 Apr 2015 (Code B), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2015-be-btech-question-paper-with-answer-keys-code-b-april-04-forenoon",
+  "subject": "Physics",
+  "topic": "Electrostatics",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "A uniformly charged solid sphere of radius R has potential V0 (measured with respect to infinity) on its surface. For this sphere the equipotential surfaces with potentials 3V0/2, 5V0/4, 3V0/4 and V0/4 have radii R1, R2, R3 and R4 respectively. Then:",
+  "options": [
+   "R1 is not 0 and (R2 - R1) > (R4 - R3)",
+   "R1 = 0 and R2 > (R4 - R3)",
+   "2R < R4",
+   "R1 = 0 and R2 < (R4 - R3)"
+  ],
+  "answer": 3,
+  "solution": "Inside, V = (V0/2)(3 - r^2/R^2), maximum 3V0/2 at the centre, so R1 = 0 and R2 = R/sqrt(2). Outside, R3 = 4R/3 and R4 = 4R, so R4 - R3 = 8R/3 > R2.",
+  "question_hi": "त्रिज्या R के एकसमान आवेशित ठोस गोले की सतह पर विभव V0 (अनंत के सापेक्ष) है। इस गोले के लिए विभवों 3V0/2, 5V0/4, 3V0/4 और V0/4 वाली समविभव सतहों की त्रिज्याएँ क्रमशः R1, R2, R3 और R4 हैं। तब:",
+  "options_hi": [
+   "R1 शून्य नहीं है और (R2 - R1) > (R4 - R3)",
+   "R1 = 0 और R2 > (R4 - R3)",
+   "2R < R4",
+   "R1 = 0 और R2 < (R4 - R3)"
+  ],
+  "solution_hi": "अंदर V = (V0/2)(3 - r^2/R^2), केंद्र पर अधिकतम 3V0/2, अतः R1 = 0 और R2 = R/sqrt(2)। बाहर R3 = 4R/3 और R4 = 4R, अतः R4 - R3 = 8R/3 > R2।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2015,
+  "source": "JEE Main 2015 offline Paper 1, 4 Apr 2015 (Code B), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2015-be-btech-question-paper-with-answer-keys-code-b-april-04-forenoon",
+  "subject": "Physics",
+  "topic": "Gravitation",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "From a solid sphere of mass M and radius R, a spherical portion of radius R/2 is removed. Taking gravitational potential V = 0 at r = infinity, the potential at the centre of the cavity thus formed is (G = gravitational constant):",
+  "options": [
+   "-2GM/(3R)",
+   "-2GM/R",
+   "-GM/(2R)",
+   "-GM/R"
+  ],
+  "answer": 3,
+  "solution": "Potential at the cavity centre due to the full sphere is -11GM/(8R). Subtracting the removed sphere's contribution -3GM/(8R) gives -GM/R.",
+  "question_hi": "द्रव्यमान M और त्रिज्या R के ठोस गोले से त्रिज्या R/2 का गोलाकार भाग हटाया जाता है। r = अनंत पर गुरुत्वीय विभव V = 0 लेते हुए, इस प्रकार बनी गुहा के केंद्र पर विभव है (G = गुरुत्वीय नियतांक):",
+  "options_hi": [
+   "-2GM/(3R)",
+   "-2GM/R",
+   "-GM/(2R)",
+   "-GM/R"
+  ],
+  "solution_hi": "पूरे गोले के कारण गुहा केंद्र पर विभव -11GM/(8R) है। हटाए गए गोले का योगदान -3GM/(8R) घटाने पर -GM/R मिलता है।"
+ },
+ {
+  "exam": "JEE-MAIN",
+  "year": 2015,
+  "source": "JEE Main 2015 offline Paper 1, 4 Apr 2015 (Code B), solved source (official CBSE paper via CollegeDunia): https://collegedunia.com/articles/e-301-jee-main-2015-be-btech-question-paper-with-answer-keys-code-b-april-04-forenoon",
+  "subject": "Physics",
+  "topic": "Kinetic Theory of Gases",
+  "type": "MCQ",
+  "difficulty": 3,
+  "question": "Consider an ideal gas confined in an isolated closed chamber. As the gas undergoes an adiabatic expansion, the average time of collision between molecules increases as V^q, where V is the volume of the gas. The value of q is (gamma = Cp/Cv):",
+  "options": [
+   "(3 gamma + 5)/6",
+   "(gamma + 1)/2",
+   "(3 gamma - 5)/6",
+   "(gamma - 1)/2"
+  ],
+  "answer": 1,
+  "solution": "Collision time is proportional to V/(molecular speed). In adiabatic expansion speed is proportional to V^-(gamma-1)/2, so collision time is proportional to V^((gamma+1)/2) and q = (gamma + 1)/2.",
+  "question_hi": "एक पृथक बंद कक्ष में बंद आदर्श गैस पर विचार कीजिए। गैस के रुद्धोष्म प्रसार में अणुओं के बीच औसत संघट्ट समय V^q के अनुसार बढ़ता है, जहाँ V गैस का आयतन है। q का मान है (gamma = Cp/Cv):",
+  "options_hi": [
+   "(3 gamma + 5)/6",
+   "(gamma + 1)/2",
+   "(3 gamma - 5)/6",
+   "(gamma - 1)/2"
+  ],
+  "solution_hi": "संघट्ट समय V/(अणुओं की चाल) के समानुपाती है। रुद्धोष्म प्रसार में चाल V^-(gamma-1)/2 के समानुपाती है, अतः संघट्ट समय V^((gamma+1)/2) के समानुपाती है और q = (gamma + 1)/2।"
+ }
+]

@@ -1,0 +1,288 @@
+[
+  {
+    "exam": "GATE-CE",
+    "year": 2019,
+    "source": "GATE-CE 2019 Set 1 (Session 1, 10 Feb 2019 morning) Q11, https://www.qualifygate.com/gate-previous-years-papers/ce/2019-1/ ; independently solved and verified (official key printed inside paper file, not separately fetched)",
+    "subject": "Engineering Mathematics",
+    "topic": "Limits",
+    "type": "MCQ",
+    "difficulty": "easy",
+    "question": "Which one of the following is correct regarding lim (x->0) sin(4x)/sin(2x) and lim (x->0) tan(x)/x?",
+    "options": [
+      "lim (x->0) sin(4x)/sin(2x) = 2 and lim (x->0) tan(x)/x = 1",
+      "lim (x->0) sin(4x)/sin(2x) = 1 and lim (x->0) tan(x)/x = 1",
+      "lim (x->0) sin(4x)/sin(2x) = infinity and lim (x->0) tan(x)/x = 1",
+      "lim (x->0) sin(4x)/sin(2x) = 2 and lim (x->0) tan(x)/x = infinity"
+    ],
+    "answer": 0,
+    "solution": "sin(4x)/sin(2x) = 2cos(2x) -> 2 as x -> 0, and tan(x)/x -> 1. So the first statement is correct.",
+    "question_hi": "lim (x->0) sin(4x)/sin(2x) और lim (x->0) tan(x)/x के संबंध में निम्नलिखित में से कौन-सा सही है?",
+    "options_hi": [
+      "lim (x->0) sin(4x)/sin(2x) = 2 और lim (x->0) tan(x)/x = 1",
+      "lim (x->0) sin(4x)/sin(2x) = 1 और lim (x->0) tan(x)/x = 1",
+      "lim (x->0) sin(4x)/sin(2x) = अनंत और lim (x->0) tan(x)/x = 1",
+      "lim (x->0) sin(4x)/sin(2x) = 2 और lim (x->0) tan(x)/x = अनंत"
+    ],
+    "solution_hi": "sin(4x)/sin(2x) = 2cos(2x) है, जो x -> 0 पर 2 की ओर जाता है, और tan(x)/x -> 1 है। अतः पहला कथन सही है।"
+  },
+  {
+    "exam": "GATE-CE",
+    "year": 2019,
+    "source": "GATE-CE 2019 Set 1 (Session 1, 10 Feb 2019 morning) Q13, https://www.qualifygate.com/gate-previous-years-papers/ce/2019-1/ ; independently solved and verified (official key printed inside paper file, not separately fetched)",
+    "subject": "Engineering Mechanics",
+    "topic": "Free Vibration",
+    "type": "MCQ",
+    "difficulty": "easy",
+    "question": "A simple mass-spring oscillatory system consists of a mass m, suspended from a spring of stiffness k. Considering z as the displacement of the system at any time t, the equation of motion for the free vibration of the system is m z'' + k z = 0. The natural frequency of the system is",
+    "options": [
+      "k/m",
+      "sqrt(k/m)",
+      "m/k",
+      "sqrt(m/k)"
+    ],
+    "answer": 1,
+    "solution": "Dividing by m gives z'' + (k/m)z = 0, so omega_n^2 = k/m and omega_n = sqrt(k/m).",
+    "question_hi": "एक सरल द्रव्यमान-स्प्रिंग दोलन प्रणाली में द्रव्यमान m, कठोरता k वाले स्प्रिंग से लटका है। किसी समय t पर विस्थापन z मानने पर मुक्त कंपन का गति समीकरण m z'' + k z = 0 है। प्रणाली की प्राकृतिक आवृत्ति है",
+    "options_hi": [
+      "k/m",
+      "sqrt(k/m)",
+      "m/k",
+      "sqrt(m/k)"
+    ],
+    "solution_hi": "m से भाग देने पर z'' + (k/m)z = 0 मिलता है, अतः omega_n^2 = k/m और omega_n = sqrt(k/m) है।"
+  },
+  {
+    "exam": "GATE-CE",
+    "year": 2019,
+    "source": "GATE-CE 2019 Set 1 (Session 1, 10 Feb 2019 morning) Q14, https://www.qualifygate.com/gate-previous-years-papers/ce/2019-1/ ; independently solved and verified (official key printed inside paper file, not separately fetched)",
+    "subject": "Engineering Mathematics",
+    "topic": "Taylor Series",
+    "type": "MCQ",
+    "difficulty": "easy",
+    "question": "For a small value of h, the Taylor series expansion for f(x+h) is",
+    "options": [
+      "f(x) + h f'(x) + (h^2/2!) f''(x) + (h^3/3!) f'''(x) + ...",
+      "f(x) - h f'(x) + (h^2/2!) f''(x) - (h^3/3!) f'''(x) + ...",
+      "f(x) + h f'(x) + (h^2/2) f''(x) + (h^3/3) f'''(x) + ...",
+      "f(x) - h f'(x) + (h^2/2) f''(x) - (h^3/3) f'''(x) + ..."
+    ],
+    "answer": 0,
+    "solution": "Taylor's theorem: f(x+h) = f(x) + h f'(x) + (h^2/2!) f''(x) + (h^3/3!) f'''(x) + ... .",
+    "question_hi": "h के छोटे मान के लिए f(x+h) का टेलर श्रेणी प्रसार है",
+    "options_hi": [
+      "f(x) + h f'(x) + (h^2/2!) f''(x) + (h^3/3!) f'''(x) + ...",
+      "f(x) - h f'(x) + (h^2/2!) f''(x) - (h^3/3!) f'''(x) + ...",
+      "f(x) + h f'(x) + (h^2/2) f''(x) + (h^3/3) f'''(x) + ...",
+      "f(x) - h f'(x) + (h^2/2) f''(x) - (h^3/3) f'''(x) + ..."
+    ],
+    "solution_hi": "टेलर प्रमेय के अनुसार f(x+h) = f(x) + h f'(x) + (h^2/2!) f''(x) + (h^3/3!) f'''(x) + ... होता है।"
+  },
+  {
+    "exam": "GATE-CE",
+    "year": 2019,
+    "source": "GATE-CE 2019 Set 1 (Session 1, 10 Feb 2019 morning) Q23, https://www.qualifygate.com/gate-previous-years-papers/ce/2019-1/ ; independently solved and verified (official key printed inside paper file, not separately fetched)",
+    "subject": "Fluid Mechanics",
+    "topic": "Critical Flow",
+    "type": "MCQ",
+    "difficulty": "easy",
+    "question": "In a rectangular channel, the ratio of the velocity head to the flow depth for critical flow condition is",
+    "options": [
+      "1/2",
+      "2/3",
+      "3/2",
+      "2"
+    ],
+    "answer": 0,
+    "solution": "At critical flow in a rectangular channel, V_c^2 = g y_c. Velocity head = V_c^2/(2g) = y_c/2, so the ratio to depth y_c is 1/2.",
+    "question_hi": "आयताकार चैनल में क्रांतिक प्रवाह की स्थिति के लिए वेग शीर्ष और प्रवाह गहराई का अनुपात है",
+    "options_hi": [
+      "1/2",
+      "2/3",
+      "3/2",
+      "2"
+    ],
+    "solution_hi": "आयताकार चैनल में क्रांतिक प्रवाह पर V_c^2 = g y_c होता है। वेग शीर्ष = V_c^2/(2g) = y_c/2 है, अतः गहराई y_c से अनुपात 1/2 है।"
+  },
+  {
+    "exam": "GATE-CE",
+    "year": 2019,
+    "source": "GATE-CE 2019 Set 1 (Session 1, 10 Feb 2019 morning) Q36, https://www.qualifygate.com/gate-previous-years-papers/ce/2019-1/ ; independently solved and verified (official key printed inside paper file, not separately fetched)",
+    "subject": "Engineering Mathematics",
+    "topic": "Maxima and Minima",
+    "type": "MCQ",
+    "difficulty": "medium",
+    "question": "Which one of the following is NOT a correct statement about the functions x^(1/x) (x > 0), x^3 and |x|?",
+    "options": [
+      "The function x^(1/x), (x > 0), has the global maxima at x = e",
+      "The function x^(1/x), (x > 0), has the global minima at x = e",
+      "The function x^3 has neither global minima nor global maxima",
+      "The function |x| has the global minima at x = 0"
+    ],
+    "answer": 1,
+    "solution": "ln(x^(1/x)) = (ln x)/x is maximum at x = e, so x^(1/x) has a global maximum, not minimum, at x = e. The other statements are true.",
+    "question_hi": "फलनों x^(1/x) (x > 0), x^3 और |x| के बारे में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+    "options_hi": [
+      "फलन x^(1/x), (x > 0), का वैश्विक अधिकतम x = e पर है",
+      "फलन x^(1/x), (x > 0), का वैश्विक न्यूनतम x = e पर है",
+      "फलन x^3 का न वैश्विक न्यूनतम है न वैश्विक अधिकतम",
+      "फलन |x| का वैश्विक न्यूनतम x = 0 पर है"
+    ],
+    "solution_hi": "ln(x^(1/x)) = (ln x)/x का अधिकतम x = e पर होता है, अतः x^(1/x) का वैश्विक अधिकतम x = e पर है, न्यूनतम नहीं। अन्य कथन सत्य हैं।"
+  },
+  {
+    "exam": "GATE-CE",
+    "year": 2019,
+    "source": "GATE-CE 2019 Set 2 (Session 2, 10 Feb 2019 afternoon) Q15, https://www.qualifygate.com/gate-previous-years-papers/ce/2019-2/ ; independently solved and verified (official key printed inside paper file, not separately fetched)",
+    "subject": "Strength of Materials",
+    "topic": "Torsion of Thin-Walled Tube",
+    "type": "MCQ",
+    "difficulty": "easy",
+    "question": "A closed thin-walled tube has thickness t, mean enclosed area within the boundary of the centerline of the tube's thickness A_m, and shear stress tau. The torsional moment of resistance T of the section would be",
+    "options": [
+      "0.5 tau A_m t",
+      "tau A_m t",
+      "2 tau A_m t",
+      "4 tau A_m t"
+    ],
+    "answer": 2,
+    "solution": "By Bredt's formula for a closed thin-walled section, T = 2 A_m q where shear flow q = tau t, so T = 2 tau A_m t.",
+    "question_hi": "एक बंद पतली-दीवार वाली नली की मोटाई t, दीवार की केंद्र-रेखा से घिरा माध्य क्षेत्रफल A_m और अपरूपण प्रतिबल tau है। खंड का मरोड़ प्रतिरोध आघूर्ण T होगा",
+    "options_hi": [
+      "0.5 tau A_m t",
+      "tau A_m t",
+      "2 tau A_m t",
+      "4 tau A_m t"
+    ],
+    "solution_hi": "बंद पतली-दीवार वाले खंड के लिए ब्रेड्ट सूत्र से T = 2 A_m q होता है, जहाँ अपरूपण प्रवाह q = tau t है, अतः T = 2 tau A_m t है।"
+  },
+  {
+    "exam": "GATE-CE",
+    "year": 2019,
+    "source": "GATE-CE 2019 Set 2 (Session 2, 10 Feb 2019 afternoon) Q22, https://www.qualifygate.com/gate-previous-years-papers/ce/2019-2/ ; independently solved and verified (official key printed inside paper file, not separately fetched)",
+    "subject": "Fluid Mechanics",
+    "topic": "Hydrostatic Pressure",
+    "type": "MCQ",
+    "difficulty": "medium",
+    "question": "A solid sphere of radius r, made of material with density rho_s, is moving through the atmosphere (constant pressure p) with a velocity v. The net force ONLY due to atmospheric pressure (F_p) acting on the sphere at any time t is",
+    "options": [
+      "pi r^2 p",
+      "4 pi r^2 p",
+      "(4/3) pi r^3 rho_s (dv/dt)",
+      "zero"
+    ],
+    "answer": 3,
+    "solution": "Uniform pressure p acts normal to the closed spherical surface everywhere; opposite surface elements cancel, so the resultant pressure force is zero.",
+    "question_hi": "त्रिज्या r का एक ठोस गोला, जिसका पदार्थ घनत्व rho_s है, वायुमंडल (नियत दाब p) में वेग v से चल रहा है। किसी समय t पर केवल वायुमंडलीय दाब के कारण गोले पर नेट बल (F_p) है",
+    "options_hi": [
+      "pi r^2 p",
+      "4 pi r^2 p",
+      "(4/3) pi r^3 rho_s (dv/dt)",
+      "शून्य"
+    ],
+    "solution_hi": "एकसमान दाब p बंद गोलीय सतह पर हर जगह अभिलंबवत कार्य करता है; विपरीत सतह अवयव एक-दूसरे को निरस्त कर देते हैं, अतः परिणामी दाब बल शून्य है।"
+  },
+  {
+    "exam": "GATE-CE",
+    "year": 2019,
+    "source": "GATE-CE 2019 Set 2 (Session 2, 10 Feb 2019 afternoon) Q28, https://www.qualifygate.com/gate-previous-years-papers/ce/2019-2/ ; independently solved and verified (official key printed inside paper file, not separately fetched)",
+    "subject": "Engineering Mathematics",
+    "topic": "Interpolation",
+    "type": "MCQ",
+    "difficulty": "medium",
+    "question": "The value of the function f(x) is given at n distinct values of x and its value is to be interpolated at the point x*, using all the n points. The estimate is obtained first by the Lagrange polynomial, denoted by I_L, and then by the Newton polynomial, denoted by I_N. Which one of the following statements is correct?",
+    "options": [
+      "I_L is always greater than I_N",
+      "I_L and I_N are always equal",
+      "I_L is always less than I_N",
+      "No definite relation exists between I_L and I_N"
+    ],
+    "answer": 1,
+    "solution": "The interpolating polynomial of degree at most n-1 through n distinct points is unique; Lagrange and Newton forms are only different representations, so I_L = I_N.",
+    "question_hi": "फलन f(x) का मान x के n भिन्न मानों पर दिया है और सभी n बिंदुओं का उपयोग करके बिंदु x* पर इसका मान अंतर्वेशित करना है। आकलन पहले लैग्रेंज बहुपद I_L से और फिर न्यूटन बहुपद I_N से प्राप्त किया जाता है। निम्नलिखित में से कौन-सा कथन सही है?",
+    "options_hi": [
+      "I_L हमेशा I_N से बड़ा होता है",
+      "I_L और I_N हमेशा बराबर होते हैं",
+      "I_L हमेशा I_N से छोटा होता है",
+      "I_L और I_N के बीच कोई निश्चित संबंध नहीं है"
+    ],
+    "solution_hi": "n भिन्न बिंदुओं से गुजरने वाला अधिकतम घात n-1 का अंतर्वेशन बहुपद अद्वितीय होता है; लैग्रेंज और न्यूटन रूप केवल भिन्न निरूपण हैं, अतः I_L = I_N है।"
+  },
+  {
+    "exam": "GATE-CE",
+    "year": 2019,
+    "source": "GATE-CE 2019 Set 2 (Session 2, 10 Feb 2019 afternoon) Q29, https://www.qualifygate.com/gate-previous-years-papers/ce/2019-2/ ; independently solved and verified (official key printed inside paper file, not separately fetched)",
+    "subject": "Transportation Engineering",
+    "topic": "Traffic Flow Theory",
+    "type": "MCQ",
+    "difficulty": "easy",
+    "question": "The speed-density relationship in a mid-block section of a highway follows the Greenshield's model. If the free flow speed is v_f and the jam density is k_j, the maximum flow observed on this section is",
+    "options": [
+      "v_f k_j",
+      "v_f k_j / 2",
+      "v_f k_j / 4",
+      "v_f k_j / 8"
+    ],
+    "answer": 2,
+    "solution": "Greenshield: v = v_f(1 - k/k_j), flow q = k v is maximum at k = k_j/2, v = v_f/2, giving q_max = v_f k_j/4.",
+    "question_hi": "राजमार्ग के मध्य-खंड में गति-घनत्व संबंध ग्रीनशील्ड मॉडल का अनुसरण करता है। यदि मुक्त प्रवाह गति v_f और जाम घनत्व k_j है, तो इस खंड पर अधिकतम प्रवाह है",
+    "options_hi": [
+      "v_f k_j",
+      "v_f k_j / 2",
+      "v_f k_j / 4",
+      "v_f k_j / 8"
+    ],
+    "solution_hi": "ग्रीनशील्ड मॉडल में v = v_f(1 - k/k_j) है; प्रवाह q = k v अधिकतम तब होता है जब k = k_j/2 और v = v_f/2 हो, अतः q_max = v_f k_j/4 है।"
+  },
+  {
+    "exam": "GATE-CE",
+    "year": 2019,
+    "source": "GATE-CE 2019 Set 2 (Session 2, 10 Feb 2019 afternoon) Q38, https://www.qualifygate.com/gate-previous-years-papers/ce/2019-2/ ; independently solved and verified (official key printed inside paper file, not separately fetched)",
+    "subject": "Engineering Mathematics",
+    "topic": "Differential Equations",
+    "type": "MCQ",
+    "difficulty": "medium",
+    "question": "An ordinary differential equation is given below: (dy/dx)(x ln x) = y. The solution for the above equation is (Note: K denotes a constant in the options)",
+    "options": [
+      "y = K x ln x",
+      "y = K x e^x",
+      "y = K x e^(-x)",
+      "y = K ln x"
+    ],
+    "answer": 3,
+    "solution": "dy/y = dx/(x ln x). Integrating, ln y = ln(ln x) + C, so y = K ln x.",
+    "question_hi": "एक साधारण अवकल समीकरण दिया है: (dy/dx)(x ln x) = y। इस समीकरण का हल है (नोट: विकल्पों में K एक अचर है)",
+    "options_hi": [
+      "y = K x ln x",
+      "y = K x e^x",
+      "y = K x e^(-x)",
+      "y = K ln x"
+    ],
+    "solution_hi": "dy/y = dx/(x ln x) है। समाकलन करने पर ln y = ln(ln x) + C मिलता है, अतः y = K ln x है।"
+  },
+  {
+    "exam": "GATE-CE",
+    "year": 2019,
+    "source": "GATE-CE 2019 Set 2 (Session 2, 10 Feb 2019 afternoon) Q45, https://www.qualifygate.com/gate-previous-years-papers/ce/2019-2/ ; independently solved and verified (official key printed inside paper file, not separately fetched)",
+    "subject": "Engineering Mathematics",
+    "topic": "Matrix Inverse",
+    "type": "MCQ",
+    "difficulty": "hard",
+    "question": "The inverse of the matrix [[2, 3, 4], [4, 3, 1], [1, 2, 4]] is",
+    "options": [
+      "[[10, -4, -9], [-15, 4, 14], [5, -1, -6]]",
+      "[[-10, 4, 9], [15, -4, -14], [-5, 1, 6]]",
+      "[[-2, 4/5, 9/5], [3, -4/5, -14/5], [-1, 1/5, 6/5]]",
+      "[[2, -4/5, -9/5], [-3, 4/5, 14/5], [1, -1/5, -6/5]]"
+    ],
+    "answer": 2,
+    "solution": "The determinant is 2(12-2) - 3(16-1) + 4(8-3) = -5. Dividing the adjugate [[10, -4, -9], [-15, 4, 14], [5, -1, -6]] by -5 gives [[-2, 4/5, 9/5], [3, -4/5, -14/5], [-1, 1/5, 6/5]].",
+    "question_hi": "आव्यूह [[2, 3, 4], [4, 3, 1], [1, 2, 4]] का व्युत्क्रम है",
+    "options_hi": [
+      "[[10, -4, -9], [-15, 4, 14], [5, -1, -6]]",
+      "[[-10, 4, 9], [15, -4, -14], [-5, 1, 6]]",
+      "[[-2, 4/5, 9/5], [3, -4/5, -14/5], [-1, 1/5, 6/5]]",
+      "[[2, -4/5, -9/5], [-3, 4/5, 14/5], [1, -1/5, -6/5]]"
+    ],
+    "solution_hi": "सारणिक 2(12-2) - 3(16-1) + 4(8-3) = -5 है। सहखंडज आव्यूह [[10, -4, -9], [-15, 4, 14], [5, -1, -6]] को -5 से भाग देने पर [[-2, 4/5, 9/5], [3, -4/5, -14/5], [-1, 1/5, 6/5]] मिलता है।"
+  }
+]

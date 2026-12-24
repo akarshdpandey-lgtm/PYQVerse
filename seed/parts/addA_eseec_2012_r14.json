@@ -1,0 +1,132 @@
+[
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "UPSC ESE 2012 Electronics & Telecommunication Paper-I; no official UPSC key, independently solved/verified; https://testbook.com/question-answer/the-efficiency-of-an-led-for-generating-light-is-d--5fa4f06a6b8215a92b43af33",
+  "subject": "Electronic Devices",
+  "topic": "LED efficiency",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The efficiency of an LED for generating light is directly proportional to the:",
+  "options": [
+   "applied voltage",
+   "current injected",
+   "temperature",
+   "level of doping"
+  ],
+  "answer": 1,
+  "solution": "Light output follows the injected (forward) current that drives radiative recombination.",
+  "question_hi": "प्रकाश उत्पन्न करने में LED की दक्षता किसके सीधे समानुपाती है?",
+  "options_hi": [
+   "लगाया गया वोल्टेज",
+   "अंतःक्षेपित धारा",
+   "तापमान",
+   "डोपिंग का स्तर"
+  ],
+  "solution_hi": "प्रकाश उत्पादन अंतःक्षेपित (अग्र) धारा के अनुसार होता है जो विकिरणीय पुनर्संयोजन कराती है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "UPSC ESE 2012 Electronics & Telecommunication Paper-II; no official UPSC key, independently solved/verified; https://testbook.com/question-answer/an-intel-8085-processor-is-executing-the-program-g--5fbf4f2b2f22461b1d381193",
+  "subject": "Microprocessors",
+  "topic": "8085 program loop",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "An Intel 8085 processor executes: MVI A,10H; MVI B,10H; BACK: NOP; ADD B; RLC; JNC BACK; HLT. The number of times NOP will be executed is:",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 2,
+  "solution": "A goes 20H→40H, then 50H→A0H, then B0H→61H with carry, so the loop (and NOP) runs 3 times.",
+  "question_hi": "Intel 8085 प्रोसेसर यह प्रोग्राम चलाता है: MVI A,10H; MVI B,10H; BACK: NOP; ADD B; RLC; JNC BACK; HLT. NOP कितनी बार चलेगा?",
+  "options_hi": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "solution_hi": "A का मान 20H→40H, फिर 50H→A0H, फिर B0H→61H (कैरी सहित) होता है, अतः लूप (और NOP) 3 बार चलता है।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "UPSC ESE 2012 Electronics & Telecommunication Paper-II; no official UPSC key, independently solved/verified; https://testbook.com/question-answer/in-a-microwave-magic-t-e-plane-and-h-plane-arenb--5fbb934570cd6fbfb83ed2f8",
+  "subject": "Communications",
+  "topic": "Magic-T",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a microwave magic-T, E plane and H plane are:",
+  "options": [
+   "In phase",
+   "Out of phase",
+   "Isolated",
+   "90° out of phase"
+  ],
+  "answer": 2,
+  "solution": "The E-arm and H-arm of a magic-T are mutually isolated.",
+  "question_hi": "माइक्रोवेव मैजिक-T में E तल और H तल होते हैं:",
+  "options_hi": [
+   "एक ही कला में",
+   "कला से बाहर",
+   "पृथक (isolated)",
+   "90° कला-अंतर पर"
+  ],
+  "solution_hi": "मैजिक-T की E-भुजा और H-भुजा परस्पर पृथक होती हैं।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "UPSC ESE 2012 Electronics & Telecommunication Paper-II; no official UPSC key, independently solved/verified; https://testbook.com/question-answer/characteristic-equation-of-t-flip-flop-is--5d3ac8c2fdb8bb6f2d484685",
+  "subject": "Digital Circuits",
+  "topic": "T flip-flop",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Characteristic equation of T flip-flop is:",
+  "options": [
+   "Q(n+1) = T̅·Qn + T·Qn̅",
+   "Q(n+1) = T̅·Qn̅ + T·Qn",
+   "Q(n+1) = T·Q",
+   "Q(n+1) = T̅·Qn̅"
+  ],
+  "answer": 0,
+  "solution": "Q(n+1) = T ⊕ Qn = T̅·Qn + T·Qn̅.",
+  "question_hi": "T फ्लिप-फ्लॉप का अभिलक्षण समीकरण है:",
+  "options_hi": [
+   "Q(n+1) = T̅·Qn + T·Qn̅",
+   "Q(n+1) = T̅·Qn̅ + T·Qn",
+   "Q(n+1) = T·Q",
+   "Q(n+1) = T̅·Qn̅"
+  ],
+  "solution_hi": "Q(n+1) = T ⊕ Qn = T̅·Qn + T·Qn̅।"
+ },
+ {
+  "exam": "ESE-EC",
+  "year": 2012,
+  "source": "UPSC ESE 2012 Electronics & Telecommunication Paper-II; no official UPSC key, independently solved/verified; https://testbook.com/question-answer/if-both-inputs-of-s-r-nand-latch-are-low-the-outp--5fb647f8c3c7cd0aa6389ad5",
+  "subject": "Digital Circuits",
+  "topic": "SR NAND latch",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "If both inputs of an S-R NAND latch are low, the output will be:",
+  "options": [
+   "Unpredictable",
+   "Toggle",
+   "Reset",
+   "Remain same"
+  ],
+  "answer": 0,
+  "solution": "Both-low is the invalid state of a NAND SR latch; the output is unpredictable.",
+  "question_hi": "S-R NAND लैच के दोनों निवेश निम्न हों, तो निर्गत होगा:",
+  "options_hi": [
+   "अप्रत्याशित",
+   "टॉगल",
+   "रीसेट",
+   "वही रहेगा"
+  ],
+  "solution_hi": "दोनों-निम्न NAND SR लैच की अमान्य अवस्था है; निर्गत अप्रत्याशित होता है।"
+ }
+]

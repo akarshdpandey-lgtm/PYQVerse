@@ -1,0 +1,236 @@
+[
+ {
+  "exam": "ESE-EE",
+  "year": 2013,
+  "source": "UPSC ESE 2013 Electrical Engineering Paper-II; no official UPSC key, independently solved/verified; https://testbook.com/question-answer/in-a-bjt-ico-icbo-2-a-given-0--558db2122a396511d048e24f",
+  "subject": "Electronics",
+  "topic": "BJT leakage current",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "In a BJT, ICO = ICBO = 2 μA. Given α = 0.99, the value of ICEO is:",
+  "options": [
+   "200 μA",
+   "198 μA",
+   "2 μA",
+   "99 μA"
+  ],
+  "answer": 0,
+  "solution": "β = α/(1−α) = 99, so ICEO = (1+β)ICBO = 100×2 = 200 μA.",
+  "question_hi": "BJT में ICO = ICBO = 2 μA और α = 0.99 है। ICEO का मान है:",
+  "options_hi": [
+   "200 μA",
+   "198 μA",
+   "2 μA",
+   "99 μA"
+  ],
+  "solution_hi": "β = α/(1−α) = 99, अतः ICEO = (1+β)ICBO = 100×2 = 200 μA।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2013,
+  "source": "UPSC ESE 2013 Electrical Engineering Paper-II; no official UPSC key, independently solved/verified; https://testbook.com/question-answer/the-boolean-expression-f-overline-a-bar-b--57a8844e93898625ff21c0af",
+  "subject": "Digital Circuits",
+  "topic": "Boolean simplification",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The Boolean expression F = (A + B̅ + C)̅ + (A̅ + B̅ + C)̅ + (A + B̅ + C̅)̅ + ABC reduces to:",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "A + B + C"
+  ],
+  "answer": 1,
+  "solution": "De Morgan gives A̅·B·C̅ + A·B·C̅ + A̅·B·C + ABC = B.",
+  "question_hi": "बूलियन व्यंजक F = (A + B̅ + C)̅ + (A̅ + B̅ + C)̅ + (A + B̅ + C̅)̅ + ABC सरल होकर होगा:",
+  "options_hi": [
+   "A",
+   "B",
+   "C",
+   "A + B + C"
+  ],
+  "solution_hi": "De Morgan से A̅·B·C̅ + A·B·C̅ + A̅·B·C + ABC = B मिलता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2013,
+  "source": "UPSC ESE 2013 Electrical Engineering Paper-II; no official UPSC key, independently solved/verified; https://testbook.com/question-answer/find-the-content-of-the-accumulator-after-the-exec--5fcd95037b1e90877bc41f64",
+  "subject": "Microprocessors",
+  "topic": "8085 accumulator",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Find the content of the accumulator after execution of: MVI A,F0H; ORI FFH; XRI F0H.",
+  "options": [
+   "00H",
+   "F0H",
+   "0FH",
+   "FFH"
+  ],
+  "answer": 2,
+  "solution": "F0H OR FFH = FFH; FFH XOR F0H = 0FH.",
+  "question_hi": "इस प्रोग्राम के बाद accumulator की सामग्री ज्ञात कीजिए: MVI A,F0H; ORI FFH; XRI F0H.",
+  "options_hi": [
+   "00H",
+   "F0H",
+   "0FH",
+   "FFH"
+  ],
+  "solution_hi": "F0H OR FFH = FFH; FFH XOR F0H = 0FH।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2013,
+  "source": "UPSC ESE 2013 Electrical Engineering Paper-I; no official UPSC key, independently solved/verified; https://testbook.com/question-answer/for-a-certain-dynamometer-ammeter-the-mutual-induc--5822c755995a2d1a20560f6c",
+  "subject": "Measurements",
+  "topic": "Dynamometer torque",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "For a certain dynamometer ammeter the mutual inductance M varies with deflection θ as M = −6 cos(θ + 30°) mH. Find the deflecting torque for a direct current of 50 mA at a deflection of 60°.",
+  "options": [
+   "10 N-m",
+   "20 N-m",
+   "15 μN-m",
+   "1.5 μN-m"
+  ],
+  "answer": 2,
+  "solution": "Td = I²·dM/dθ = (0.05)²×6×10⁻³×sin90° = 15 μN-m.",
+  "question_hi": "किसी डायनेमोमीटर ऐमीटर में अन्योन्य प्रेरकत्व M विक्षेप θ के साथ M = −6 cos(θ + 30°) mH के अनुसार बदलता है। 60° विक्षेप पर 50 mA दिष्ट धारा के लिए विक्षेपक बलाघूर्ण ज्ञात कीजिए।",
+  "options_hi": [
+   "10 N-m",
+   "20 N-m",
+   "15 μN-m",
+   "1.5 μN-m"
+  ],
+  "solution_hi": "Td = I²·dM/dθ = (0.05)²×6×10⁻³×sin90° = 15 μN-m।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2013,
+  "source": "UPSC ESE 2013 Electrical Engineering Paper-I; no official UPSC key, independently solved/verified; https://testbook.com/question-answer/consider-a-transmission-line-of-characteristic-imp--5a81b3e69dcdd10f95c11b71",
+  "subject": "Electromagnetics",
+  "topic": "VSWR reactive load",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "Consider a transmission line of characteristic impedance 50 Ω terminated by +j50 Ω. The VSWR produced in the line will be:",
+  "options": [
+   "1",
+   "0",
+   "Infinity",
+   "+j"
+  ],
+  "answer": 2,
+  "solution": "|Γ| = |(j50−50)/(j50+50)| = 1, so VSWR = (1+|Γ|)/(1−|Γ|) is infinite.",
+  "question_hi": "50 Ω अभिलक्षणिक प्रतिबाधा वाली संचरण लाइन +j50 Ω से समाप्त है। लाइन में उत्पन्न VSWR होगा:",
+  "options_hi": [
+   "1",
+   "0",
+   "अनंत",
+   "+j"
+  ],
+  "solution_hi": "|Γ| = |(j50−50)/(j50+50)| = 1, अतः VSWR = (1+|Γ|)/(1−|Γ|) अनंत है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2013,
+  "source": "UPSC ESE 2013 Electrical Engineering Paper-I; no official UPSC key, independently solved/verified; https://testbook.com/question-answer/a-long-straight-wire-carries-a-current-i-10-a-t--5cf5305afdb8bb3cd524604e",
+  "subject": "Electromagnetics",
+  "topic": "Magnetic field of wire",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A long straight wire carries a current I = 10 A. The magnetic field intensity at a distance of 1.59 m is:",
+  "options": [
+   "0.1 A/m",
+   "1 A/m",
+   "10 A/m",
+   "100 A/m"
+  ],
+  "answer": 1,
+  "solution": "H = I/(2πr) = 10/(2π×1.59) ≈ 1 A/m.",
+  "question_hi": "एक लंबे सीधे तार में I = 10 A धारा है। 1.59 m दूरी पर चुंबकीय क्षेत्र तीव्रता है:",
+  "options_hi": [
+   "0.1 A/m",
+   "1 A/m",
+   "10 A/m",
+   "100 A/m"
+  ],
+  "solution_hi": "H = I/(2πr) = 10/(2π×1.59) ≈ 1 A/m।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2013,
+  "source": "UPSC ESE 2013 Electrical Engineering Paper-I; no official UPSC key, independently solved/verified; https://testbook.com/question-answer/the-galvanometer-is-protected-during-transport-by--5f1be9c063cfab0d10fb1082",
+  "subject": "Measurements",
+  "topic": "Galvanometer protection",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "The galvanometer is protected during transport by:",
+  "options": [
+   "connecting critical damping resistance across the galvanometer terminals",
+   "shorting the galvanometer terminals",
+   "keeping the galvanometer terminals open-circuited",
+   "connecting a capacitor across the galvanometer terminals"
+  ],
+  "answer": 0,
+  "solution": "A critical damping resistance across the terminals damps induced movement during transport.",
+  "question_hi": "परिवहन के दौरान गैल्वेनोमीटर की सुरक्षा किससे होती है?",
+  "options_hi": [
+   "गैल्वेनोमीटर टर्मिनलों पर क्रांतिक अवमंदन प्रतिरोध जोड़कर",
+   "गैल्वेनोमीटर टर्मिनलों को शॉर्ट करके",
+   "गैल्वेनोमीटर टर्मिनलों को खुला रखकर",
+   "गैल्वेनोमीटर टर्मिनलों पर संधारित्र जोड़कर"
+  ],
+  "solution_hi": "टर्मिनलों पर क्रांतिक अवमंदन प्रतिरोध परिवहन में प्रेरित गति को अवमंदित करता है।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2013,
+  "source": "UPSC ESE 2013 Electrical Engineering Paper-I; no official UPSC key, independently solved/verified; https://testbook.com/question-answer/a-transfer-function-has-its-zeros-in-the-right-hal--57a586ef995a2d6431146bc9",
+  "subject": "Control Systems",
+  "topic": "Non-minimum phase",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "A transfer function has its zeros in the right half of the s-plane. The function:",
+  "options": [
+   "is positive real",
+   "is minimum phase",
+   "will give stable impulse response",
+   "is non-minimum phase"
+  ],
+  "answer": 3,
+  "solution": "Right-half-plane zeros define a non-minimum-phase function.",
+  "question_hi": "किसी अंतरण फलन के शून्य s-तल के दाहिने अर्धभाग में हैं। वह फलन:",
+  "options_hi": [
+   "धनात्मक वास्तविक है",
+   "न्यूनतम कला है",
+   "स्थिर आवेग अनुक्रिया देगा",
+   "गैर-न्यूनतम कला है"
+  ],
+  "solution_hi": "दाहिने अर्ध-तल के शून्य गैर-न्यूनतम-कला फलन को परिभाषित करते हैं।"
+ },
+ {
+  "exam": "ESE-EE",
+  "year": 2013,
+  "source": "UPSC ESE 2013 Electrical Engineering Paper-II; no official UPSC key, independently solved/verified; https://www.india.com/education/upsc-engineering-services-exam-question-paper-2013-electrical-engineering-paper-ii-2-1590585/",
+  "subject": "Electrical Machines",
+  "topic": "Transformer inrush current",
+  "type": "MCQ",
+  "difficulty": 2,
+  "question": "When a transformer is first energized, the transient current during the first few cycles is:",
+  "options": [
+   "Less than full-load current",
+   "Equal to full-load current",
+   "Equal to no-load current",
+   "Much higher than full-load current"
+  ],
+  "answer": 3,
+  "solution": "Magnetising inrush current can be several times full-load current.",
+  "question_hi": "जब ट्रांसफॉर्मर पहली बार ऊर्जित होता है, तो पहले कुछ चक्रों में क्षणिक धारा होती है:",
+  "options_hi": [
+   "पूर्ण-भार धारा से कम",
+   "पूर्ण-भार धारा के बराबर",
+   "निर्भर धारा के बराबर",
+   "पूर्ण-भार धारा से बहुत अधिक"
+  ],
+  "solution_hi": "चुंबकन अंतःप्रवाह धारा पूर्ण-भार धारा से कई गुना हो सकती है।"
+ }
+]
