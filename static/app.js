@@ -1195,20 +1195,20 @@ function categoryGroups(categories) {
 }
 function availableExams() { return (EXAMS || []).filter(e => e.questions > 0); }
 /* Exam-first UX: one target exam, found by search — never 85 at once. */
-const POPULAR_EXAMS = ["SSC-CGL","UPSC-CSE","MPPSC","NEET","JEE-MAIN","GATE-CS","BANKING","RRB-NTPC","SSC-CHSL","UPSC-NDA","NDA","CDS"];
+const POPULAR_EXAMS = ["SSC-CGL","UPSC-CSE","MPPSC","NEET","JEE-MAIN","GATE-CS","GATE-DA","BANKING","RRB-NTPC","SSC-CHSL","UPSC-NDA","NDA","CDS"];
 function guestExamId(){ try{return parseInt(localStorage.getItem("pyqverse_exam_id")||"",10)||null;}catch(e){return null;} }
 function myExamId(){ return (USER && USER.target_exam_id) || guestExamId(); }
 function popularExams(exams){
   const avail=(exams||EXAMS||[]).filter(e=>e.questions>0);
   const picked=[];
   POPULAR_EXAMS.forEach(c=>{const e=avail.find(x=>x.code===c); if(e&&!picked.includes(e))picked.push(e);});
-  avail.slice().sort((a,b)=>b.questions-a.questions).forEach(e=>{if(picked.length<10&&!picked.includes(e))picked.push(e);});
-  return picked.slice(0,10);
+  avail.slice().sort((a,b)=>b.questions-a.questions).forEach(e=>{if(picked.length<11&&!picked.includes(e))picked.push(e);});
+  return picked.slice(0,11);
 }
 function examSearchHtml(id){
   return `<div class="exam-find" id="${id}">
     <input type="search" class="exam-search exam-find-input" autocomplete="off"
-      placeholder="Search your exam — MPPSC, SSC CGL, NEET, Bihar Police…"
+      placeholder="Search your exam — GATE DA, MPPSC, SSC CGL, NEET…"
       aria-label="Search your exam">
     <p class="muted small exam-find-label">Popular exams</p>
     <div class="exam-find-results" role="listbox" aria-label="Exam results"></div>
@@ -1233,7 +1233,12 @@ function bindExamSearch(rootId, exams, onPick){
     const q=input.value.trim().toLowerCase();
     if(!q){label.textContent="Popular exams"; render(popularExams(avail)); return;}
     label.textContent="Search results";
-    render(avail.filter(e=>(e.code+" "+e.name+" "+(e.category||"")).toLowerCase().includes(q))
+    const norm=s=>s.toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+    const nq=norm(q), compact=nq.replace(/ /g,"");
+    render(avail.filter(e=>{
+        const hay=norm(e.code+" "+e.name+" "+(e.category||""));
+        return hay.includes(nq)||hay.replace(/ /g,"").includes(compact);
+      })
       .sort((a,b)=>b.questions-a.questions).slice(0,20));
   });
 }
